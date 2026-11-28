@@ -1,4 +1,4 @@
-# GABARIT — vidéos de guide Shadow Ledger — v2 (2026-11-28 : gabarits POC et GB)
+# GABARIT — vidéos de guide Shadow Ledger — v3 (2026-11-28 : scène `team`) ; v2 (2026-11-28 : gabarits POC et GB)
 
 Demandeur : discussion 3 (Theorycraft & vidéos). Code : discussion 8. Vidéos 100 % schémas (CONTEXTE §4, étape 3b) : aucune image de tiers, tout est dessiné.
 
@@ -23,7 +23,7 @@ Modes : `poc`, `bot`, `gb` (HOTM arrêté le 28/11/2026, décision d'Alexis : pl
 | 4 | `timeline` | 15-25 s | Rotation relevée (`data/rotations/`), une ligne par run du top 3, curseur au rythme du chrono |
 | 5 | `points` | 10-15 s | 3-5 repères ; chaque estimation porte l'étiquette ESTIMATION |
 | 6 | `build` | 8-12 s | Composition et stuff (`data/builds/`) ; non lu = grisé, jamais complété |
-| 7 | `team` (à venir) | 15-30 s | Meilleure équipe théorique : chaque choix justifié, gain estimé et calcul cité |
+| 7 | `team` (§4.2) | 15-30 s | Meilleure équipe théorique : chaque choix justifié, gain estimé et calcul cité |
 | 8 | `points` (limites) | 5-8 s | Ce que la vidéo ne dit pas encore |
 | 9 | `outro` | 5 s exactement | Support de l'écran de fin YouTube : logo à gauche, 2 emplacements vides de 420 × 236 px à droite (x 900 et 1380, y 230 ; à vérifier dans l'éditeur YouTube au 1er envoi en « Privé »), comptes et site, crédits des joueurs (RESEAUX.md §4) |
 
@@ -38,7 +38,7 @@ Modes : `poc`, `bot`, `gb` (HOTM arrêté le 28/11/2026, décision d'Alexis : pl
 | 6 | `timeline` | 20-30 s | Une ligne par équipe de la meilleure run (`run_index` 1 et 2), puis 2e joueur |
 | 7 | `points` | 10-15 s | Repères (estimations signalées) |
 | 8 | `build` | 10-15 s | 2 colonnes : équipe 1, équipe 2 (élément informatif) |
-| 9 | `team` (à venir) | 20-30 s | Deux équipes théoriques sans chasseur commun ; gain estimé en % de PV, calcul cité |
+| 9 | `team` (§4.2) | 20-30 s | Deux équipes théoriques sans chasseur commun ; gain estimé en % de PV, calcul cité |
 | 10 | `points` (limites) | 5-8 s | |
 | 11 | `outro` | 5 s | |
 
@@ -53,7 +53,7 @@ Modes : `poc`, `bot`, `gb` (HOTM arrêté le 28/11/2026, décision d'Alexis : pl
 | 6 | `timeline` | 20-30 s | Une ligne par groupe (`run_index` 1 et 2) |
 | 7 | `points` | 10-15 s | |
 | 8 | `build` | 10-15 s | 2 colonnes : groupe 1, groupe 2 (6 chasseurs + SJW chacun) |
-| 9 | `team` (à venir) | 20-30 s | Deux groupes théoriques sans chasseur commun ; RC estimé, calcul cité |
+| 9 | `team` (§4.2) | 20-30 s | Deux groupes théoriques sans chasseur commun ; RC estimé, calcul cité |
 | 10 | `points` (limites) | 5-8 s | |
 | 11 | `outro` | 5 s | |
 
@@ -74,7 +74,7 @@ Clip vertical POC et GB (61-180 s) : intro, `tableau`, `barres` (scène 4), `tim
 {"gabarit": 1, "week": "2026-11-12", "mode": "bot", "boss": "Baruka", "season_week": "S20-4",
  "status": "essai-interne | final",
  "badge": {"fr": "...", "en": "..."}, "logo": "docs/reseaux/logo-b-sceau.svg", "size": [1920, 1080], "fps": 30,
- "scenes": [{"id": "", "type": "intro | titre | classement | phases | tableau | barres | timeline | points | build | outro",
+ "scenes": [{"id": "", "type": "intro | titre | classement | phases | tableau | barres | timeline | points | build | team | outro",
    "duration": 0, "title": {"fr": "", "en": ""},
    "narration": [{"t": 0.3, "fr": "", "en": ""}],
    "storyboard": "", "sources": [], "estimates": []}]}
@@ -88,3 +88,22 @@ Champs propres à chaque type : voir `videos/2026-11-12/bot/video.json` (exemple
 - **`build`** : nombre de colonnes libre (POC/GB : 2).
 
 Exemples à données **fictives** (pour tester le rendu, jamais publiés) : `videos/_exemples/poc/video.json`, `videos/_exemples/gb/video.json`.
+
+### 4.2 Type `team` (v3) : meilleure équipe théorique
+```json
+{"type": "team", "base_run": "bot-2026-11-12-<video_id>",
+ "columns": [{"head": {"fr": "Équipe", "en": "Team"}, "element": null,
+   "slots": [{"role": "sjw | hunter | shadow | successor", "id": "<id de la base>",
+     "weapon": "<id>", "set": "<id>", "core": "<id>",
+     "etat": "observe | choix", "seen_in": ["<run_id>"],
+     "why": {"fr": "", "en": ""}, "source": "data/db/... | slagate.com/..."}]}],
+ "rotation": {"fr": "", "en": ""},
+ "gain": {"base": 0, "estime": 0, "unit": "seconds | pct | rc", "calcul": {"fr": "", "en": ""}, "sources": []}}
+```
+- Colonnes : BOT 1 ; POC 2 (équipes) ; GB 2 (groupes A + B, 6 chasseurs + SJW chacun). POC et GB : aucun chasseur commun entre colonnes (règle du jeu à vérifier pour POC depuis la refonte du 19/11 : par prudence, jamais de commun).
+- `etat` : `observe` = vu dans une run du top (`seen_in` obligatoire, bordure verte) ; `choix` = remplacement théorique (bordure violette pointillée + étiquette THÉORIQUE). Tout `choix` a un `why` et une `source`.
+- Élément interdit (`data/rules/<semaine>.json` = `false`) : jamais proposé ; `null` = inconnu, signalé « à vérifier ».
+- `gain` : toujours une **estimation** (étiquette ESTIMATION), affiché en 2 barres (base observée / estimée) ; `calcul` = formule en une ligne avec ses valeurs ; sans calcul sourcé, `gain` = `null` et la barre estimée n'est pas dessinée.
+- Animation : une case après l'autre (≈ 1 s chacune), puis la barre de gain. Horizontal : colonnes côte à côte, `why` sous chaque case (2 lignes max). Vertical : colonnes empilées, `why` replié sur 830 px, zone sûre §1.
+- Exemple à données fictives : `videos/_exemples/bot/team.json`.
+
