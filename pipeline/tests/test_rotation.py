@@ -355,27 +355,27 @@ def _racine_modes(tmp_path):
 
 def test_selection_top3_de_chaque_mode_et_de_chaque_porte(tmp_path):
     racine = _racine_modes(tmp_path)
-    cfg = dict(R.charger_config(), modes=["bot", "poc", "gb", "hotm"], videos_calibration=[])
+    cfg = dict(R.charger_config(), modes=["bot", "poc", "gb"], videos_calibration=[])
     sel = R.selection("2026-11-12", racine, cfg)
-    assert [m for m, _ in sel] == ["bot"] * 3 + ["poc"] * 3 + ["gb"] * 3 + ["hotm"] * 5          # BOT d'abord ; HOTM : 3 (porte 1) + 2 (porte 2)
-    assert [l["video_id"] for m, l in sel if m == "hotm"] == ["h11", "h12", "h13", "h21", "h22"]
+    assert [m for m, _ in sel] == ["bot"] * 3 + ["poc"] * 3 + ["gb"] * 3          # BOT d'abord ; HOTM arrêté (v11)
+    assert not any(m == "hotm" for m, _ in sel)
 
 
 def test_a_traiter_toutes_les_videos_de_la_ligne_et_budget_par_groupe(tmp_path):
     racine = _racine_modes(tmp_path)
-    cfg = dict(R.charger_config(), modes=["bot", "poc", "gb", "hotm"], videos_calibration=[], budget_par_mode=2)
+    cfg = dict(R.charger_config(), modes=["bot", "poc", "gb"], videos_calibration=[], budget_par_mode=2)
     sortie = R.a_traiter("2026-11-12", {}, racine, cfg)
-    assert sortie == ["b1", "b2", "p1", "p2", "g1", "g1b", "g2", "h11", "h12", "h21", "h22"]       # 2 lignes par groupe ; g1 = 2 vidéos
+    assert sortie == ["b1", "b2", "p1", "p2", "g1", "g1b", "g2"]       # 2 lignes par groupe ; g1 = 2 vidéos
     fait = {"g1": {"pc": {"rotation": "fait", "rotation_version": cfg["version"]}}}
     assert "g1" not in R.a_traiter("2026-11-12", fait, racine, cfg) and "g1b" in R.a_traiter("2026-11-12", fait, racine, cfg)
 
 
 def test_contexte_run_de_la_video_dans_la_ligne(tmp_path):
     racine = _racine_modes(tmp_path)
-    cfg = dict(R.charger_config(), modes=["bot", "poc", "gb", "hotm"], videos_calibration=[])
+    cfg = dict(R.charger_config(), modes=["bot", "poc", "gb"], videos_calibration=[])
     c = R.contexte("2026-11-12", "g1b", racine, cfg)
     assert c["mode"] == "gb" and [r["run_index"] for r in c["runs_video"]] == [2] and c["chrono_s"] is None
-    assert R.contexte("2026-11-12", "h21", racine, cfg)["gate"] == 2 and R.contexte("2026-11-12", "inconnue", racine, cfg) is None
+    assert R.contexte("2026-11-12", "h21", racine, cfg) is None and R.contexte("2026-11-12", "inconnue", racine, cfg) is None
 
 
 def test_deux_runs_dans_une_meme_video_deux_entrees_runs(tmp_path):

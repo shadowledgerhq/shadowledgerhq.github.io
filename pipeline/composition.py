@@ -444,7 +444,7 @@ def _positions_portraits(images, ecrans, ctx, cfg, journal):
         return []
     try:
         import portraits as P
-        cle = "hotm_sans_sjw" if ctx.get("mode") == "hotm" and ctx.get("hunter_mode") is True else ctx.get("mode")
+        cle = ctx.get("mode")
         pers = ((cfg.get("zones") or {}).get(cle) or {}).get("personnages") or {}
         zones = [pers[f"hunter_{i}"]["hunter_face"] for i in (1, 2, 3) if f"hunter_{i}" in pers and "hunter_face" in pers[f"hunter_{i}"]]
         base = (images.get("personnages") or [])[:3]
@@ -467,7 +467,7 @@ def _positions_portraits(images, ecrans, ctx, cfg, journal):
         return []
 
 
-MODES_AUTO = ("poc", "hotm", "hotm_sans_sjw", "gb")       # BOT : zones déjà calibrées
+MODES_AUTO = ("poc", "gb")       # BOT : zones déjà calibrées
 
 
 def sauver_images_auto(racine, mode, vid, images, t, cfg, journal=None):
@@ -559,7 +559,7 @@ def fournisseur_pc(outils, cfg, journal=None, ocr_debug=None):
                     ecrans.extend(_positions_portraits(cache[cle][0], ecrans, ctx, cfg, journal))
                     try:         # v5 : images gardées pour que la discussion 2 définisse les zones (échec sans conséquence)
                         from donnees import RACINE
-                        mode_auto = "hotm_sans_sjw" if ctx.get("mode") == "hotm" and ctx.get("hunter_mode") is True else ctx.get("mode")
+                        mode_auto = ctx.get("mode")
                         sauver_images_auto(RACINE, mode_auto, vid, cache[cle][0], cache[cle][1], cfg, journal)
                     except OSError:
                         pass

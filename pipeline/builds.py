@@ -22,11 +22,11 @@ SLOTS_ARTEFACT = ("helmet", "chestplate", "gloves", "boots", "necklace", "bracel
 SLOTS_NOYAU = ("mind", "body", "spirit")
 SLOTS_GB = ("A1", "A2", "A3", "B1", "B2", "B3")
 CLES = ("sjw", "sjw_weapons", "sjw_artifacts", "sjw_cores", "sjw_stats", "sjw_skills", "blessings", "hunters", "weapons",
-        "artifacts", "cores", "stats", "shadows", "successor", "subjugation_support", "proof")
+        "artifacts", "cores", "stats", "shadows", "successor", "subjugation_support")
 CLES_SJW = ("sjw", "sjw_weapons", "sjw_artifacts", "sjw_cores", "sjw_stats", "sjw_skills", "blessings")
 CATEGORIE_DB = {"hunter": "hunters", "weapon": "weapons", "set": "artifact_sets", "core": "cores", "shadow": "shadows",
                 "successor": "successors", "skill": "sjw_skills", "blessing": "blessings",
-                "support": "subjugation_support", "modifier": "proof_modifiers"}
+                "support": "subjugation_support"}
 
 
 def charger_config(chemin=CONFIG):
@@ -42,7 +42,7 @@ def charger_db(racine=RACINE):
     """{fichier: {id: objet}} pour les catégories utilisées ; `stats` aussi."""
     db = {}
     for nom in ("hunters", "weapons", "artifact_sets", "cores", "shadows", "successors", "remnant_powers", "sjw_skills", "blessings",
-                "subjugation_support", "proof_modifiers", "stats"):
+                "subjugation_support", "stats"):
         db[nom] = {o["id"]: o for o in _json(Path(racine) / "data" / "db" / f"{nom}.json", []) if isinstance(o, dict) and "id" in o
                     and o.get("kind") != "rules"}      # entrées de règles (discussion 9) : pas des éléments reconnaissables
     return db
@@ -83,13 +83,7 @@ def elements_attendus(mode, regles, hunter_mode, cfg):
     r = regles
     if r is None:
         plafonds.append(f"règles {mode} inconnues")
-    sjw_possible, sjw_regle = True, True
-    if mode == "hotm":
-        if hunter_mode is True:
-            sjw_possible = False
-        elif hunter_mode is None:
-            plafonds.append("hunter_mode inconnu")
-            sjw_regle = False
+    sjw_possible, sjw_regle = True, True      # (HOTM sans SJW retiré, v11)
     def etat_regle(cle):
         """v5 : `true` -> attendu, `false` -> interdit (None), `null`/absent -> inconnu (facultatif, jamais d'alerte « interdit »)."""
         v = None if r is None else r.get(cle)
@@ -109,8 +103,6 @@ def elements_attendus(mode, regles, hunter_mode, cfg):
         exp[k] = etat_regle(cle_regle)
     if mode == "poc":
         exp["subjugation_support"] = "fac"
-    if mode == "hotm":
-        exp["proof"] = "fac"
     return exp, plafonds
 
 
@@ -165,11 +157,6 @@ def construire_build(ctx, obs, regles, cfg, db):
     notes = list(obs.get("notes") or [])
     n_hunters = 6 if mode == "gb" else 3
     hunter_mode = ctx.get("hunter_mode")
-    if mode == "hotm" and hunter_mode is None:
-        deduit = deduire_hunter_mode(obs)
-        if deduit is not None:
-            hunter_mode = deduit
-            notes.append("hunter_mode déduit")
     exp, plafonds = elements_attendus(mode, regles, hunter_mode, cfg)
     if obs.get("analyse_terminee") is False:
         plafonds.append("analyse en cours")
@@ -182,10 +169,7 @@ def construire_build(ctx, obs, regles, cfg, db):
     sjw = None
     found = {k: None for k in CLES}
     counts = {}
-    if mode == "hotm" and hunter_mode is True:
-        if sjw_vu:
-            alertes.append("SJW vu en mode sans SJW")
-    elif sjw_vu:
+    if sjw_vu:
         if exp["sjw"] is None:
             interdits.append("sjw")
         sjw = {"weapons": [{"id": (w or {}).get("id"), "level": (w or {}).get("level")} for w in list(sjw_vu.get("weapons") or [])[:2]],
@@ -261,9 +245,7 @@ def construire_build(ctx, obs, regles, cfg, db):
     support = obs.get("subjugation_support")
     if support:
         support = list(support)[:3] + [None] * (3 - len(list(support)[:3]))
-    proof = obs.get("proof")
-    for k, trouve in (("subjugation_support", bool(support and any(support))), ("proof", bool(proof))):
-        found[k] = True if trouve else None
+    found["subjugation_support"] = True if support and any(support) else None
     # --- v3 : statues, gemmes, stats du successeur (tous modes, facultatifs, jamais comptés dans le statut)
     statues = [dict(x) for x in (obs.get("statues") or [])][:5] or None
     gems = obs.get("gems") or None
@@ -271,18 +253,12 @@ def construire_build(ctx, obs, regles, cfg, db):
         gems = {"colors": [dict(c) for c in (gems.get("colors") or [])][:5], "bonuses": [dict(b) for b in (gems.get("bonuses") or [])]}
         gems = gems if gems["colors"] or gems["bonuses"] else None
     facultatifs = {"successor_stats": bool(successor["stats"]), "statues": bool(statues), "gems": bool(gems)}
-    if proof:
-        cout = sum((db.get("proof_modifiers", {}).get((m or {}).get("id"), {}).get("cost_per_level") or 0) * ((m or {}).get("level") or 0)
-                   for m in proof.get("modifiers") or [])
-        if proof.get("level") is not None and proof.get("modifiers") and cout != proof["level"]:
-            notes.append("contrôle preuve")
     for k in ("shadows", "successor"):
         if exp[k] is None and ((k == "shadows" and any(o["id"] for o in ombres)) or (k == "successor" and successor["id"])):
             interdits.append(k)
             found[k] = None
-    for k in ("subjugation_support", "proof"):
-        if exp[k] is None:
-            found[k] = None
+    if exp["subjugation_support"] is None:
+        found["subjugation_support"] = None
     # --- stats facultatives : jamais comptées dans le statut
     # --- doublons et armes exclusives (§2.3)
     ids_h = [h["id"] for h in hunters if h["id"]]
@@ -332,8 +308,6 @@ def construire_build(ctx, obs, regles, cfg, db):
     verifier(successor.get("category") or "successors", successor["id"], successor.get("category") or "successors")
     for s in support or []:
         verifier("subjugation_support", s, "subjugation_support")
-    for m in (proof or {}).get("modifiers") or []:
-        verifier("proof_modifiers", (m or {}).get("id"), "proof_modifiers")
     if any(a.get("empty") for h in hunters for a in h["artifacts"]) or (sjw and any(a.get("empty") for a in sjw["artifacts"])):
         notes.append("emplacement vide")
     notes += [e for e in erreurs if e not in notes]
@@ -382,7 +356,7 @@ def construire_build(ctx, obs, regles, cfg, db):
         "status": statut, "confidence": confiance, "sjw": sjw, "hunters": hunters,
         "set_bonuses": {**({"sjw": _bonus_sets(sjw["artifacts"], db)} if sjw else {}),
                         **{f"hunter_{h['position']}": _bonus_sets(h["artifacts"], db) for h in hunters}},
-        "shadows": ombres, "successor": successor, "subjugation_support": support, "proof": proof,
+        "shadows": ombres, "successor": successor, "subjugation_support": support,
         "statues": statues, "gems": gems,
         "found": {**found, **{k: (True if v else None) for k, v in facultatifs.items()}}, "counts": counts, "found_at": obs.get("found_at") or {}, "unmatched": list(obs.get("unmatched") or []),
         "attendus": {k: v for k, v in exp.items() if v is not None}, "plafonds": plafonds, "erreurs": erreurs,
@@ -521,12 +495,12 @@ def apprendre_cartes(obs, images, cfg, banque, mode_cle):
 
 def observer(images, mode, cfg, banque, db=None, ctx_note=None):
     """`images` = {onglet: [PIL.Image]} (plusieurs images d'un même onglet : vote ; ombres et successeur : vote entre onglets).
-    `mode` = clé de config (`poc`, `bot`, `hotm`, `hotm_sans_sjw`, `gb`). Zones : `cfg.zones.<mode>.<onglet>.<propriétaire>.<élément>`.
+    `mode` = clé de config (`poc`, `bot`, `gb` ; HOTM arrêté, v11). Zones : `cfg.zones.<mode>.<onglet>.<propriétaire>.<élément>`.
     Sans zones pour un onglet : rien n'est cherché, note `zones <mode>/<onglet> non définies`. Seuils, masques et candidats
     réduits : SPEC §2.1. Retourne les observations pour `construire_build`."""
     from icones import ECHELLES, recadrer, reconnaitre
     db = db or {}
-    obs = {"sjw": None, "hunters": [], "shadows": [], "successor": None, "subjugation_support": None, "proof": None,
+    obs = {"sjw": None, "hunters": [], "shadows": [], "successor": None, "subjugation_support": None,
            "unmatched": [], "notes": [], "conflits": [], "faibles": [], "found_at": {}}
     ecart = cfg.get("ecart_icone", 0.05)
     ech_cfg = cfg.get("echelles_icone") or ECHELLES       # liste, ou {catégorie: liste, "defaut": liste}
@@ -667,7 +641,7 @@ def observer(images, mode, cfg, banque, db=None, ctx_note=None):
 # --- lecture des classements, calcul, rapport ------------------------------------------------------------------------------
 
 def modes_du_top(week, racine=RACINE, cfg=None):
-    """[(dossier_mode, ligne)] des `top` premières lignes des fichiers poc, bot, gb et hotm-gate-<n> (jamais `inconnue`).
+    """[(dossier_mode, ligne)] des `top` premières lignes des fichiers poc, bot et gb (HOTM arrêté, v11).
     v8 « top 10 mixte » : lignes classées (`rank`) ET lignes `a_verifier` (score provisoire, `config.builds_provisoires`) triées ensemble par
     score (BOT du plus court au plus long, autres du plus haut au plus bas ; égalité : ordre du fichier). Une ligne `a_verifier` est copiée avec
     `line_provisional` true, `rank` null, `provisional_rank` = sa place dans cet ordre ; une ligne classée garde son `rank`.
@@ -678,7 +652,7 @@ def modes_du_top(week, racine=RACINE, cfg=None):
     sortie = []
     for f in sorted(dossier.glob("*.json")):
         nom = f.stem
-        if nom.startswith("_") or nom == "hotm-gate-inconnue" or not (nom in ("poc", "bot", "gb") or nom.startswith("hotm-gate-")):
+        if nom.startswith("_") or nom not in ("poc", "bot", "gb"):
             continue
         lignes = [r for r in _json(f, []) if isinstance(r, dict)]
         total = lambda r: (r.get("score") or {}).get("total")
@@ -687,7 +661,12 @@ def modes_du_top(week, racine=RACINE, cfg=None):
             candidats += [r for r in lignes if r.get("rank") is None and r.get("confidence") == "a_verifier" and isinstance(total(r), (int, float))
                           and "écart improbable" not in (r.get("notes") or "")]       # v35 : jamais dans le top 10 provisoire avant confirmation par l'écran
         signe = 1 if nom == "bot" else -1
-        candidats.sort(key=lambda r: signe * total(r))                                  # tri stable : égalité = ordre du fichier
+        if nom == "poc" and candidats and all((r.get("score") or {}).get("unit") == "rank_score" for r in candidats):
+            # v11 : POC refonte, même ordre que le classement de l'étape 1 (palier, Goal Progress, Rank Score ; SPEC_ETAPE1 §9 point 2 v45)
+            from classement import cle_poc_v45
+            candidats.sort(key=lambda r: tuple(-x for x in cle_poc_v45(r)))
+        else:
+            candidats.sort(key=lambda r: signe * total(r))                              # tri stable : égalité = ordre du fichier
         retenues = candidats[:cfg_top]
         # v9 : une ligne classée (rank 1..top) garde TOUJOURS son build, même repoussée au-delà de la `top`-ième place par des provisoires
         retenues += [r for r in candidats[cfg_top:] if r.get("rank") is not None and r["rank"] <= cfg_top]
@@ -776,7 +755,7 @@ def calculer(week, racine=RACINE, cfg=None, banque=None, fournisseur=None, force
                 builds.append(ancien)
                 continue
             images, extra = {}, {}
-            cle_cfg = "hotm_sans_sjw" if ctx["mode"] == "hotm" and ctx.get("hunter_mode") is True else ctx["mode"]
+            cle_cfg = ctx["mode"]
             if fournisseur and (cfg.get("zones") or {}).get(cle_cfg):       # sans zones définies : rien à chercher, pas de téléchargement
                 res = fournisseur(ctx)
                 images, extra = res if isinstance(res, tuple) else (res, {})
@@ -819,7 +798,6 @@ def calculer(week, racine=RACINE, cfg=None, banque=None, fournisseur=None, force
 
 
 NOTE_COMMUN = "chasseur commun aux 2 runs : "
-NOTE_COMMUN_REFONTE = " (interdit avant la refonte du POC du 19/11, règle actuelle non publiée : à vérifier)"
 
 
 def controler_chasseurs_communs(builds):
@@ -839,10 +817,10 @@ def controler_chasseurs_communs(builds):
                 communs = sorted({h["id"] for h in a["hunters"] if h.get("id")} & {h["id"] for h in b["hunters"] if h.get("id")})
                 for ident in communs:
                     for x in (a, b):
-                        note = NOTE_COMMUN + ident + (NOTE_COMMUN_REFONTE if x.get("mode") == "poc" and (x.get("week") or "") >= "2026-11-19" else "")
+                        note = NOTE_COMMUN + ident
                         if note not in x["notes"].split("; "):
                             x["notes"] = "; ".join(n for n in (x["notes"], note) if n)
-                            if not (x.get("mode") == "poc" and (x.get("week") or "") >= "2026-11-19"):   # v40 §6 : POC refonte = note seule
+                            if not (x.get("mode") == "poc" and (x.get("week") or "") >= "2026-11-19"):   # v11 : POC refonte (≥ 19/11) = note seule, jamais a_verifier
                                 x["confidence"] = "a_verifier"
                             if x not in modifies:
                                 modifies.append(x)
@@ -894,7 +872,7 @@ def build_essai(video_id, mode, racine=RACINE, cfg=None, banque=None, fournisseu
         banque = Banque(racine)
     ctx = {"run_id": f"essai-{video_id}", "run_index": 1, "week": "essai", "mode": mode, "gate": None, "hunter_mode": hunter_mode, "rank": None,
            "player": None, "channel_id": None, "video_id": video_id, "t_result": t_result, "team": None}
-    cle_cfg = "hotm_sans_sjw" if mode == "hotm" and hunter_mode is True else mode
+    cle_cfg = mode
     res = fournisseur(ctx) if fournisseur else ({}, {})
     images, extra = res if isinstance(res, tuple) else (res, {})
     obs = observer(images, cle_cfg, cfg, banque, db)

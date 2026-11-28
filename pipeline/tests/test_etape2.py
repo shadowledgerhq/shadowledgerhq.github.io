@@ -22,13 +22,14 @@ for cid, c in DB["cores"].items():
 STATS_OBLIG = B.stats_obligatoires(DB)
 STATS = {k: (1000 if DB["stats"][k]["display"] == "raw" else {"percent": 50.0, "rating": 19191}) for k in STATS_OBLIG}
 REGLES_TOUT = {"sjw": True, "sjw_skills": True, "blessings": True, "shadows": True, "successor": True}
+REGLES_SANS_SJW = {**REGLES_TOUT, "sjw": False, "sjw_skills": False, "blessings": False}
 SKILLS = list(DB["sjw_skills"])[:6]
 BLESS = list(DB["blessings"])[:8]
 WEAPONS = [w for w, o in DB["weapons"].items() if not o.get("hunter_id")][:2]
 
 
-def ctx(mode="hotm", hunter_mode=None, **kw):
-    c = {"run_id": f"{mode}-2026-11-19-ABCDEFGHIJK", "run_index": 1, "week": "2026-11-19", "mode": mode, "gate": 3 if mode == "hotm" else None,
+def ctx(mode="poc", hunter_mode=None, **kw):
+    c = {"run_id": f"{mode}-2026-11-19-ABCDEFGHIJK", "run_index": 1, "week": "2026-11-19", "mode": mode, "gate": None,
          "hunter_mode": hunter_mode, "rank": 1, "player": "Testeur", "channel_id": "UCtest", "video_id": "ABCDEFGHIJK", "t_result": 183, "team": 1}
     c.update(kw)
     return c
@@ -79,39 +80,20 @@ def textes(prs):
 
 # --- §7 ---------------------------------------------------------------------------------------------------------------
 
-def test_1_hotm_sans_sjw_complet():
-    b = build(ctx(hunter_mode=True), obs_hunters(), {**REGLES_TOUT})
-    assert b["status"] == "build_complet" and b["sjw"] is None and b["confidence"] == "sur"
-    assert all(b["found"][k] is None for k in B.CLES_SJW)
-    prs, n = pptx([b])
-    assert n == 7                                         # titre + 3 chasseurs + ombres + successeur + Sources
+# (tests 1, 3, 4 et 13 retirés en v11 : HOTM arrêté ; numérotation gardée)
 
 
-def test_2_hotm_avec_sjw_absent_partiel():
+def test_2_sjw_attendu_absent_partiel():
     b = build(ctx(hunter_mode=False), obs_hunters(), REGLES_TOUT)
     assert b["status"] == "build_partiel" and b["found"]["sjw"] is False
 
 
-def test_2b_hotm_avec_sjw_complet():
+def test_2b_sjw_complet():
     b = build(ctx(hunter_mode=False), obs_hunters(sjw=obs_sjw()), REGLES_TOUT)
     assert b["status"] == "build_complet", (b["status"], b["counts"], b["notes"])
     assert b["set_bonuses"]["sjw"][0]["pieces"] == 8
     prs, n = pptx([b])
     assert n == 10                                        # titre, SJW, 3 chasseurs, ombres, successeur, compétences, bénédictions, Sources
-
-
-def test_3_hotm_sans_sjw_mais_sjw_vu():
-    b = build(ctx(hunter_mode=True), obs_hunters(sjw=obs_sjw()), REGLES_TOUT)
-    assert b["status"] == "build_complet" and b["confidence"] == "a_verifier" and "SJW vu en mode sans SJW" in b["notes"]
-
-
-def test_4_hotm_hunter_mode_inconnu_plafond():
-    b = build(ctx(hunter_mode=None), obs_hunters(), REGLES_TOUT)
-    assert b["status"] == "build_partiel" and "hunter_mode inconnu" in b["notes"] and b["hunter_mode"] is None
-    d = build(ctx(hunter_mode=None), obs_hunters(hunter_mode_indices={"onglets": 4, "benedictions": False}), REGLES_TOUT)
-    assert d["hunter_mode"] is True and "hunter_mode déduit" in d["notes"] and d["status"] == "build_complet"
-    e = build(ctx(hunter_mode=None), obs_hunters(sjw=obs_sjw(), hunter_mode_indices={"onglets": 5}), REGLES_TOUT)
-    assert e["hunter_mode"] is False
 
 
 def test_5_poc_regles_inconnues_partiel():
@@ -158,7 +140,7 @@ def test_9_unmatched_case_icone_inconnue_non_comptee():
     o = obs_hunters()
     o["hunters"][1]["id"] = None
     o["unmatched"] = [{"element": "hunters", "owner": "hunter_2", "slot": None, "best_id": HUNTERS[1], "score": 0.61, "crop": None}]
-    b = build(ctx(hunter_mode=True), o, REGLES_TOUT)
+    b = build(ctx(), o, REGLES_SANS_SJW)
     assert b["status"] == "build_partiel" and b["counts"]["hunters"] == "2/3"
     prs, _ = pptx([b], "fr")
     assert "Icône inconnue" in textes(prs)
@@ -173,38 +155,35 @@ def test_interdit_doublon_arme_et_id_inconnu():
     assert b["confidence"] == "a_verifier" and "élément interdit détecté : sjw" in b["notes"]
     o = obs_hunters()
     o["hunters"][1]["id"] = o["hunters"][0]["id"]
-    assert "doublon : " + o["hunters"][0]["id"] in build(ctx(hunter_mode=True), o, REGLES_TOUT)["notes"]
+    assert "doublon : " + o["hunters"][0]["id"] in build(ctx(), o, REGLES_SANS_SJW)["notes"]
     o = obs_hunters()
     o["hunters"][0]["id"] = "n-existe-pas"
-    b = build(ctx(hunter_mode=True), o, REGLES_TOUT)
+    b = build(ctx(), o, REGLES_SANS_SJW)
     assert b["status"] == "build_partiel" and b["erreurs"] == ["id inconnu : hunters/n-existe-pas"]
     autre = next((w for w, ob in DB["weapons"].items() if ob.get("hunter_id")), None)
     if autre:
         o = obs_hunters()
         o["hunters"][0]["weapon"]["id"] = autre
         o["hunters"][0]["id"] = next(h for h in HUNTERS if h != DB["weapons"][autre]["hunter_id"])
-        assert "arme d'un autre chasseur" in build(ctx(hunter_mode=True), o, REGLES_TOUT)["notes"]
+        assert "arme d'un autre chasseur" in build(ctx(), o, REGLES_SANS_SJW)["notes"]
 
 
 def test_stats_facultatives_et_plafond_analyse():
     o = obs_hunters()
     for h in o["hunters"]:
         h["stats"] = {}
-    assert build(ctx(hunter_mode=True), o, REGLES_TOUT, {**CFG, "stats_obligatoires": True})["status"] == "build_partiel"
-    assert build(ctx(hunter_mode=True), o, REGLES_TOUT)["status"] == "build_complet"            # défaut v2 : stats facultatives
+    assert build(ctx(), o, REGLES_SANS_SJW, {**CFG, "stats_obligatoires": True})["status"] == "build_partiel"
+    assert build(ctx(), o, REGLES_SANS_SJW)["status"] == "build_complet"            # défaut v2 : stats facultatives
     o = obs_hunters(analyse_terminee=False)
-    b = build(ctx(hunter_mode=True), o, REGLES_TOUT)
+    b = build(ctx(), o, REGLES_SANS_SJW)
     assert b["status"] == "build_partiel" and "analyse en cours" in b["notes"]
 
 
-def test_emplacement_vide_compte_comme_lu_et_preuve():
+def test_emplacement_vide_compte_comme_lu():
     o = obs_hunters()
     o["hunters"][0]["artifacts"][7] = {"slot": "earrings", "set_id": None, "empty": True}
-    b = build(ctx(hunter_mode=True), o, REGLES_TOUT)
+    b = build(ctx(), o, REGLES_SANS_SJW)
     assert "emplacement vide" in b["notes"] and b["counts"]["artifacts"] == "24/24"
-    pm = next(k for k, v in DB["proof_modifiers"].items() if v.get("cost_per_level"))
-    o = obs_hunters(proof={"level": 1, "modifiers": [{"id": pm, "level": 1}]})
-    assert "contrôle preuve" in build(ctx(hunter_mode=True), o, REGLES_TOUT)["notes"] or DB["proof_modifiers"][pm]["cost_per_level"] == 1
 
 
 def test_reconnaissance_par_icone_et_seuils():
@@ -314,33 +293,8 @@ def test_12_bande_de_doute_reconnaissance_faible():
     assert obs["hunters"][0]["id"] == "a" and not obs["faibles"]
 
 
-def test_13_hotm_sans_sjw_et_vote_entre_onglets():
-    from PIL import Image, ImageDraw
-    assert "benedictions" not in CFG["onglets"]["hotm_sans_sjw"] and "benedictions" in CFG["onglets"]["hotm"]
-    banque = icones.Banque(RACINE)
-    def m(n):
-        im = Image.new("RGBA", (64, 64), (0, 0, 0, 0))
-        d = ImageDraw.Draw(im)
-        d.rectangle((4, 4, 60, 60), fill=(200, 60, 60, 255))
-        d.line((4, 4, 60, 60) if n else (4, 60, 60, 4), fill=(20, 220, 240, 255), width=8)
-        return im
-    banque.ajouter("shadows", "a", m(1))
-    banque.ajouter("shadows", "b", m(0))
-    zones = {"hotm_sans_sjw": {"personnages": {"hunter_1": {"hunter_face": [0, 0, 1, 1]}, "shadows": {"shadows": [[0, 0, 1, 1]]}},
-                               "artefacts": {"shadows": {"shadows": [[0, 0, 1, 1]]}}}}
-    cfg = {**CFG, "zones": zones}
-    ecran = lambda n: Image.new("RGBA", (80, 80), (20, 20, 40, 255))
-    e1, e2 = ecran(1), ecran(1)
-    e1.alpha_composite(m(1), (8, 8)); e2.alpha_composite(m(1), (8, 8))
-    obs = B.observer({"personnages": [e1], "artefacts": [e2]}, "hotm_sans_sjw", cfg, banque, DB)
-    assert obs["sjw"] is None and obs["shadows"][0]["id"] == "a" and not obs["conflits"]      # aucun recadrage SJW ; 2 onglets d'accord
-    e3 = ecran(0)
-    e3.alpha_composite(m(0), (8, 8))
-    obs = B.observer({"personnages": [e1], "artefacts": [e3]}, "hotm_sans_sjw", cfg, banque, DB)
-    assert obs["shadows"][0]["id"] is None and "shadows" in obs["conflits"]                  # égalité : null + conflit
-    assert "composition non filmée" in B.observer({}, "hotm_sans_sjw", cfg, banque, DB)["notes"]
-    # pièce isolée : valeur gardée, note ajoutée
-    b = build(ctx(hunter_mode=True), obs_hunters(notes=["pièce isolée : boots (hunter_1)"]), REGLES_TOUT)
+def test_piece_isolee_gardee_avec_note():
+    b = build(ctx(), obs_hunters(notes=["pièce isolée : boots (hunter_1)"]), REGLES_SANS_SJW)
     assert "pièce isolée : boots (hunter_1)" in b["notes"] and b["status"] == "build_complet"
 
 
@@ -352,21 +306,21 @@ def test_calculer_sur_arbre_de_test():
         for f in (RACINE / "data" / "db").glob("*.json"):
             (t / "data" / "db" / f.name).write_text(f.read_text(encoding="utf-8"), encoding="utf-8")
         (t / "data" / "rules").mkdir()
-        (t / "data" / "rules" / "2026-11-19.json").write_text(json.dumps({"week": "2026-11-19", "modes": {"hotm": REGLES_TOUT, "poc": None}}), encoding="utf-8")
+        (t / "data" / "rules" / "2026-11-19.json").write_text(json.dumps({"week": "2026-11-19", "modes": {"bot": REGLES_TOUT, "poc": None}}), encoding="utf-8")
         ligne = lambda rid, mode, rang, **kw: {"run_id": rid, "week": "2026-11-19", "mode": mode, "channel_id": "UC1", "player": "P", "video_id": "VID" + rid[-3:],
                                                "rank": rang, "score": {"total": 2, "runs": [1, 1], "unit": "damage"},
                                                "runs_detail": [{"video_id": "VID" + rid[-3:], "t": 100, "team": 1}, {"video_id": "VID" + rid[-3:], "t": 200, "team": 2}], **kw}
         (t / "data" / "runs" / "2026-11-19" / "poc.json").write_text(json.dumps([ligne("poc-x-001", "poc", 1), ligne("poc-x-002", "poc", None)]), encoding="utf-8")
-        (t / "data" / "runs" / "2026-11-19" / "hotm-gate-3.json").write_text(json.dumps([ligne("hotm-x-003", "hotm", 2, gate=3, hunter_mode=True, runs_detail=[{"video_id": "VID003", "t": 50}])]), encoding="utf-8")
-        (t / "data" / "runs" / "2026-11-19" / "hotm-gate-inconnue.json").write_text(json.dumps([ligne("hotm-x-004", "hotm", 1)]), encoding="utf-8")
+        (t / "data" / "runs" / "2026-11-19" / "bot.json").write_text(json.dumps([ligne("bot-x-003", "bot", 2, runs_detail=[{"video_id": "VID003", "t": 50}])]), encoding="utf-8")
+        (t / "data" / "runs" / "2026-11-19" / "hotm-gate-3.json").write_text(json.dumps([ligne("hotm-x-004", "hotm", 1)]), encoding="utf-8")      # HOTM arrêté : ignoré
         res = B.calculer("2026-11-19", t, CFG, banque=icones.Banque(t))
-        assert sorted((b["run_id"], b["run_index"]) for b in res) == [("hotm-x-003", 1), ("poc-x-001", 1), ("poc-x-001", 2)]
+        assert sorted((b["run_id"], b["run_index"]) for b in res) == [("bot-x-003", 1), ("poc-x-001", 1), ("poc-x-001", 2)]
         assert (t / "data" / "builds" / "2026-11-19" / "poc" / "poc-x-001-2.json").exists()
         assert all(b["status"] == "pas_de_build" for b in res)
         rap = (t / "data" / "builds" / "2026-11-19" / "_rapport.md").read_text(encoding="utf-8")
         assert "pas_de_build : 2" in rap and "Erreurs (id introuvables)" in rap
         # idempotent + un build complet n'est pas retraité
-        f = t / "data" / "builds" / "2026-11-19" / "hotm-gate-3" / "hotm-x-003-1.json"
+        f = t / "data" / "builds" / "2026-11-19" / "bot" / "bot-x-003-1.json"
         d = json.loads(f.read_text(encoding="utf-8"))
         d["status"] = "build_complet"
         d["notes"] = "gardé"
@@ -375,7 +329,7 @@ def test_calculer_sur_arbre_de_test():
         assert json.loads(f.read_text(encoding="utf-8"))["notes"] == "gardé"
         fichiers = P.exporter("2026-11-19", t)
         assert len(fichiers) == 4 and (t / "exports" / "2026-11-19" / "builds" / "poc" / "01-VID001-fr.pptx").exists()
-        assert (t / "exports" / "2026-11-19" / "builds" / "hotm-gate-3" / "02-VID003-en.pptx").exists()
+        assert (t / "exports" / "2026-11-19" / "builds" / "bot" / "02-VID003-en.pptx").exists()
         assert "01-VID001-fr.pptx" in (t / "data" / "builds" / "2026-11-19" / "_rapport.md").read_text(encoding="utf-8")
 
 

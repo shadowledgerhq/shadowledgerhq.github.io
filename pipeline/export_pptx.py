@@ -2,7 +2,7 @@
 `exports/<semaine>/builds/<mode>/<rang:02>-<video_id>-fr.pptx` et `-en.pptx`. Charte = `export_excel.py` (constantes
 importées, pas recopiées). Gratuit : `py -3 -m pip install python-pptx`.
 
-    python3 pipeline/export_pptx.py [AAAA-MM-JJ] [--mode poc|bot|gb|hotm] [--sortie DOSSIER]
+    python3 pipeline/export_pptx.py [AAAA-MM-JJ] [--mode poc|bot|gb] [--sortie DOSSIER]
 """
 import argparse
 import json
@@ -18,7 +18,7 @@ import sjw as sjw_mod
 
 RACINE = B.RACINE
 LANGUES = ("fr", "en")
-COULEUR_MODE = {"poc": "EF4444", "bot": X.BLEU, "gb": X.OR, "hotm": X.VIOLET}
+COULEUR_MODE = {"poc": "EF4444", "bot": X.BLEU, "gb": X.OR}
 COULEUR_STATUT = {"build_complet": X.VERT, "build_partiel": X.AMBRE, "pas_de_build": X.ROUGE}
 FICHE_VIDE = "—"
 W, H = 13.333, 7.5
@@ -316,9 +316,6 @@ def slide_titre(d, b, row):
         else:
             l.append(f"{lib(cfg, 'run', lang)} {b['run_index']}/{n_runs} · "
                      f"{lib(cfg, 'equipe' if b['mode'] == 'poc' else 'groupe', lang)} {b.get('team') or '?'}")
-    if b["mode"] == "hotm":
-        sj = {False: "avec_sjw", True: "sans_sjw"}.get(b.get("hunter_mode"))
-        l.append(f"{lib(cfg, 'porte', lang)} {b.get('gate') if b.get('gate') is not None else '?'}" + (f" · {lib(cfg, sj, lang)}" if sj else ""))
     d.texte(s, 2.4, 2.0, 8.0, 1.8, "\n".join(l), 20, X.TEXTE)
     d.rect(s, 2.4, 4.0, 3.6, 0.5, COULEUR_STATUT[b["status"]], arrondi=True)
     d.texte(s, 2.4, 4.0, 3.6, 0.5, lib(cfg, "statut_" + b["status"], lang), 16, X.NUIT, gras=True, align="c", ancre="m")
@@ -443,24 +440,6 @@ def slide_subjugation(d, b, row):
     return s
 
 
-def slide_preuve(d, b, row):
-    s = d.diapo(lib(d.cfg, "preuve", d.lang), b, row, _notes(b))
-    p = b.get("proof") or {}
-    d.texte(s, 0.6, 1.8, 6, 0.5, f"{lib(d.cfg, 'niveau_preuve', d.lang)} : {p.get('level') if p.get('level') is not None else '?'}", 20, X.OR, gras=True)
-    d.texte(s, 0.6, 2.5, 6, 0.3, lib(d.cfg, "handicaps", d.lang), 12, X.BLEU, gras=True)
-    for i, m in enumerate(p.get("modifiers") or []):
-        o = d.db.get("proof_modifiers", {}).get((m or {}).get("id")) or {}
-        nom, it = nom_affiche(d.db, "proof_modifiers", (m or {}).get("id"), d.lang)
-        y = 2.9 + i * 0.42
-        d.rect(s, 0.6, y, 12.0, 0.38, X.PANNEAU if i % 2 else X.PANNEAU2)
-        d.texte(s, 0.7, y, 8.2, 0.38, nom, 11, X.SOURD if it else X.TEXTE, italique=it, ancre="m")
-        mx = o.get("max_level")
-        d.texte(s, 9.0, y, 1.8, 0.38, f"{m.get('level')}/{mx if mx is not None else '?'}", 11, X.TEXTE, align="c", ancre="m")
-        cout = (o.get("cost_per_level") or 0) * (m.get("level") or 0) if o.get("cost_per_level") is not None else None
-        d.texte(s, 10.8, y, 1.7, 0.38, f"{lib(d.cfg, 'cout', d.lang)} {cout if cout is not None else '?'}", 11, X.TEXTE, align="r", ancre="m")
-    return s
-
-
 def slide_statues(d, b, row):
     """v3 : 5 cartes (grade en grand), 3 options dessous (grade + texte lu, en italique avec la langue ; jamais traduit)."""
     s = d.diapo(lib(d.cfg, "statues", d.lang), b, row, _notes(b))
@@ -542,8 +521,6 @@ def slides_build(d, b, row):
         slide_benedictions(d, b, row)
     if b.get("found", {}).get("subjugation_support"):
         slide_subjugation(d, b, row)
-    if b.get("found", {}).get("proof"):
-        slide_preuve(d, b, row)
     if b.get("found", {}).get("statues"):
         slide_statues(d, b, row)
     if b.get("found", {}).get("gems"):
@@ -601,7 +578,7 @@ def exporter(semaine, racine=RACINE, sortie=None, mode=None, cfg=None):
 def main(argv=None):
     ap = argparse.ArgumentParser(description="PowerPoint des builds (SPEC_ETAPE2 §3)")
     ap.add_argument("semaine", nargs="?")
-    ap.add_argument("--mode", choices=("poc", "bot", "gb", "hotm"))
+    ap.add_argument("--mode", choices=("poc", "bot", "gb"))
     ap.add_argument("--sortie")
     a = ap.parse_args(argv)
     from semaine import id_semaine, maintenant

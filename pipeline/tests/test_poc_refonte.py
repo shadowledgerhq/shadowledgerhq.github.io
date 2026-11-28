@@ -64,7 +64,7 @@ def test_note_chasseur_commun_poc_refonte():
         return {"mode": "poc", "run_id": "L", "run_index": i, "week": week, "dossier": "poc", "notes": "", "confidence": "sur", "hunters": [{"id": "x"}]}
     nouveaux = [b(1, "2026-11-19"), b(2, "2026-11-19")]
     B.controler_chasseurs_communs(nouveaux)
-    assert "règle actuelle non publiée" in nouveaux[0]["notes"] and nouveaux[0]["confidence"] == "sur"      # v40 : note seule
+    assert nouveaux[0]["notes"] == "chasseur commun aux 2 runs : x" and nouveaux[0]["confidence"] == "sur"      # v11 : note seule, jamais a_verifier
     anciens = [b(1, "2026-11-12"), b(2, "2026-11-12")]
     B.controler_chasseurs_communs(anciens)
     assert anciens[0]["notes"] == "chasseur commun aux 2 runs : x"

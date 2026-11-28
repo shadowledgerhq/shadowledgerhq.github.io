@@ -27,8 +27,8 @@ def _rects(z):
             yield from _rects(v)
 
 
-def test_spec_version_10_et_zone_equipe_sur_les_5_onglets():
-    assert CFG["spec_version"] == 10
+def test_spec_version_11_et_zone_equipe_sur_les_5_onglets():
+    assert CFG["spec_version"] == 11
     for o in C.ONGLETS:
         assert CFG["zones"]["poc"][o]["equipe"]["label"] == [0.35, 0.90, 0.44, 0.96], o
 
