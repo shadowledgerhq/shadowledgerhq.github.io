@@ -72,3 +72,31 @@ def test_barres_segment_estime_et_zone_sure_verticale():
 
 if __name__ == "__main__":
     raise SystemExit(pytest.main([__file__, "-q"]))
+
+
+# --- vertical : zone sûre Réseaux (RESEAUX.md §4.1) : rien au-dessus de y = 130, à droite de x = 940, sous y = 1536 -------------------
+
+def _fond_seul(im, box):
+    return im.crop(box).getextrema() == ((11, 11), (13, 13), (23, 23))
+
+
+@pytest.mark.parametrize("video", ["2026-11-12/bot", "_exemples/poc", "_exemples/gb"])
+def test_vertical_zone_sure_toutes_scenes(video, monkeypatch):
+    v = json.load(open(RACINE / "videos" / video / "video.json", encoding="utf-8"))
+    monkeypatch.setattr(R, "has_cjk", lambda s: False)             # polices CJK absentes du cloud : seule la mise en page compte
+    R.W, R.H, R.VERT = 1080, 1920, True
+    try:
+        vus = set()
+        for sc in v["scenes"]:
+            if sc["type"] in ("intro", "outro", "timeline") or sc["id"] not in v["vertical"]["scenes"]:      # logo (rsvg-convert), relevés de rotation, scènes absentes du clip vertical
+                continue
+            for lang in ("fr", "en"):
+                im = R.SCENES[sc["type"]](v, sc, lang, sc["duration"] - 0.6, {})
+                assert im.size == (1080, 1920)
+                assert _fond_seul(im, (0, 0, 1080, 130)), (video, sc["id"], "au-dessus de y = 130")
+                assert _fond_seul(im, (941, 130, 1080, 1300)), (video, sc["id"], "à droite de x = 940")
+                assert _fond_seul(im, (0, 1536, 1080, 1920)), (video, sc["id"], "sous y = 1536")
+            vus.add(sc["type"])
+        assert "build" in vus and vus & {"classement", "tableau", "barres"}
+    finally:
+        _retablir()

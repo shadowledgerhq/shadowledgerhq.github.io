@@ -85,23 +85,23 @@ def base(video, scene, lang, t):
     f = font(22, "SemiBold")
     tw = d.textlength(b, font=f)
     bx = 60 if VERT else W - tw - 80
-    by = 100 if VERT else 36
+    by = 180 if VERT else 36              # vertical : zone sûre Réseaux, rien au-dessus de y = 130
     d.rounded_rectangle((bx, by, bx + tw + 40, by + 44), 10, outline=WARN, width=2)
     d.text((bx + 20, by + 9), b, font=f, fill=WARN)
-    d.text((60, 44), "SHADOW LEDGER", font=font(24, "Bold"), fill=MUTED)
+    d.text((60, 140 if VERT else 44), "SHADOW LEDGER", font=font(24, "Bold"), fill=MUTED)
     if scene["type"] not in ("intro", "titre", "outro"):
         title = L(scene["title"], lang)
         if VERT:
             ft = tf(title, 52, "Bold")
             for i, ln in enumerate(wrap(d, title, ft, W - 200)):
-                d.text((60, 180 + 64 * i), ln, font=ft, fill=TXT)
+                d.text((60, 260 + 64 * i), ln, font=ft, fill=TXT)
         else:
             d.text((60, 110), title, font=tf(title, 56, "Bold"), fill=TXT)
     # sources (vertical : sous le titre, hors de la zone du bas)
     if scene.get("sources") and VERT:
         s = ("Sources : " if lang == "fr" else "Sources: ") + " · ".join(scene["sources"])
         for i, ln in enumerate(wrap(d, s, font(18), W - 200)[:2]):
-            d.text((60, 330 + 24 * i), ln, font=font(18), fill=MUTED)
+            d.text((60, 420 + 24 * i), ln, font=font(18), fill=MUTED)
     elif scene.get("sources"):
         s = ("Sources : " if lang == "fr" else "Sources: ") + " · ".join(scene["sources"])
         d.text((60, H - 205), s, font=font(18), fill=MUTED)
@@ -195,7 +195,34 @@ def s_outro(video, sc, lang, t, ctx):
     return im
 
 
+def s_classement_vert(video, sc, lang, t, ctx):
+    """Classement BOT en vertical (zone sûre x ≤ 940, y de 520 à 1380) : rang, joueur, chrono sur une ligne ; origine et badge sous le joueur."""
+    im, d = base(video, sc, lang, t)
+    y0, rh, x1 = 520, 140, 930
+    for i, r in enumerate(sc["rows"]):
+        a = ease((t - 0.4 - 0.35 * i) / 0.5)
+        if a <= 0:
+            continue
+        y = y0 + rh * i + 20 * (1 - a)
+        d.rounded_rectangle((40, y, x1 + 10, y + rh - 16), 12, fill=PANEL)
+        d.text((62, y + 14), str(i + 1), font=font(40, "Bold"), fill=TXT)
+        d.text((130, y + 14), r["player"], font=tf(r["player"], 38, "Bold"), fill=TXT)
+        tmps = r["time"] + " s"
+        d.text((x1 - d.textlength(tmps, font=font(38, "Bold")), y + 14), tmps, font=font(38, "Bold"), fill=SJW)
+        note = L(r["note"], lang)
+        fn = tf(note, 24)
+        d.text((130, y + 82), note, font=fn, fill=MUTED)
+        _etat_badge(d, x1 - 175, y + 76, lang, 22)
+    if t > 3:
+        fn = tf(L(sc["footnote"], lang), 28, "SemiBold")
+        for k, ln in enumerate(wrap(d, L(sc["footnote"], lang), fn, 860)[:3]):          # zone sûre : rien à droite de x = 940
+            d.text((60, y0 + rh * len(sc["rows"]) + 6 + 36 * k), ln, font=fn, fill=OK)
+    return im
+
+
 def s_classement(video, sc, lang, t, ctx):
+    if VERT:
+        return s_classement_vert(video, sc, lang, t, ctx)
     im, d = base(video, sc, lang, t)
     x0, y0, rh = 160, 230, 92
     heads = ["#", "Joueur" if lang == "fr" else "Player", "Chrono" if lang == "fr" else "Time", "Origine" if lang == "fr" else "Source", ""]
@@ -220,7 +247,43 @@ def s_classement(video, sc, lang, t, ctx):
     return im
 
 
+def s_phases_vert(video, sc, lang, t, ctx):
+    """Phases en vertical : axe 80-930 sur la largeur, une barre par run, joueur et note au-dessus."""
+    im, d = base(video, sc, lang, t)
+    x0, x1, vmax, top, rh = 80, 930, 20.0, 540, 230
+    X = lambda v: x0 + (x1 - x0) * v / vmax
+    cols = [(64, 54, 110), (98, 70, 170), (140, 110, 235)]
+    yb = top + rh * len(sc["rows"])
+    for k in range(0, 21, 4):
+        d.line((X(k), top - 10, X(k), yb - 40), fill=LINE, width=1)
+        d.text((min(X(k) - 10, 905), yb - 36), str(k), font=font(22), fill=MUTED)
+    for i, r in enumerate(sc["rows"]):
+        y = top + rh * i
+        d.text((x0, y), r["player"], font=tf(r["player"], 36, "Bold"), fill=TXT)
+        d.text((x0 + d.textlength(r["player"], font=tf(r["player"], 36, "Bold")) + 20, y + 12), L(r["note"], lang), font=tf(L(r["note"], lang), 22), fill=MUTED)
+        prev = 0.0
+        grow = ease((t - 0.5 - 0.6 * i) / 1.5) * vmax
+        for p, end in enumerate(r["phases"]):
+            e = min(end, grow)
+            if e > prev:
+                d.rectangle((X(prev), y + 60, X(e), y + 140), fill=cols[p])
+                if e == end:
+                    dur = f"{end - prev:.3f}".replace(".", "," if lang == "fr" else ".")
+                    lab = f"{p + 1} · {dur} s"
+                    if d.textlength(lab, font=font(24, "SemiBold")) + 12 < X(e) - X(prev):
+                        d.text((X(prev) + 8, y + 86), lab, font=font(24, "SemiBold"), fill=TXT)
+            prev = end
+    if t > 5 and len(sc["rows"]) >= 2:
+        a, b = sc["rows"][:2]
+        g = (b["phases"][1] - b["phases"][0]) - (a["phases"][1] - a["phases"][0])
+        txt = (f"Écart en phase 2 : {g:.3f} s".replace(".", ",") if lang == "fr" else f"Phase 2 gap: {g:.3f} s")
+        d.text((x0, yb + 6), txt, font=font(32, "Bold"), fill=TAG)
+    return im
+
+
 def s_phases(video, sc, lang, t, ctx):
+    if VERT:
+        return s_phases_vert(video, sc, lang, t, ctx)
     im, d = base(video, sc, lang, t)
     x0, x1, vmax = 420, 1760, 20.0
     X = lambda v: x0 + (x1 - x0) * v / vmax
@@ -309,7 +372,7 @@ def s_timeline(video, sc, lang, t, ctx):
     im, d = base(video, sc, lang, t)
     vmax = float(sc["axis_max"])
     if VERT:
-        x0, x1, top, rh = 80, W - 150, 470, 240
+        x0, x1, top, rh = 80, W - 150, 560, 225
     else:
         x0, x1, top, rh = 470, 1820, 250, 165
     X = lambda v: x0 + (x1 - x0) * v / vmax
@@ -364,12 +427,27 @@ def s_points(video, sc, lang, t, ctx):
     pts = sc["points"]
     step = min(2.5, (sc["duration"] - 3) / len(pts))
     est = {int(s.split("[")[1].rstrip("]")) for s in sc.get("estimates", [])}
-    y = 240
+    y = 520 if VERT else 240
     for i, p in enumerate(pts):
         a = ease((t - 0.5 - step * i) / 0.5)
         if a <= 0:
             continue
         txt = L(p, lang)
+        if VERT:          # zone sûre : texte replié sur 740 px (x de 150 à 890), jamais à droite de x = 940
+            f = tf(txt, 28, "SemiBold")
+            lines = wrap(d, txt, f, 740)
+            h = 30 + 36 * len(lines) + (40 if i in est else 0)
+            xo = 40 * (1 - a)
+            d.rounded_rectangle((40 + xo, y, 930, y + h), 14, fill=PANEL)
+            d.ellipse((58 + xo, y + 16, 106 + xo, y + 64), fill=SJW)
+            n = str(i + 1); fn = font(28, "Bold")
+            d.text((82 + xo - d.textlength(n, font=fn) / 2, y + 24), n, font=fn, fill=BG)
+            for k, ln in enumerate(lines):
+                d.text((130 + xo, y + 15 + 36 * k), ln, font=f, fill=TXT)
+            if i in est:
+                tag_estime(d, 130 + xo, y + h - 42, lang)
+            y += h + 14
+            continue
         f = tf(txt, 36, "SemiBold")
         lines = wrap(d, txt, f, 1480)
         h = 40 + 46 * len(lines)
@@ -386,7 +464,38 @@ def s_points(video, sc, lang, t, ctx):
     return im
 
 
+def s_build_vert(video, sc, lang, t, ctx):
+    """Build en vertical : colonnes empilées l'une sous l'autre (x de 40 à 930), police réduite pour rester au-dessus de y = 1380."""
+    im, d = base(video, sc, lang, t)
+    d.text((60, 495), L(sc["subtitle"], lang), font=tf(L(sc["subtitle"], lang), 26, "SemiBold"), fill=OK)
+    y = 545
+    n = max(1, len(sc["columns"]))
+    taille = 24 if n > 1 else 28
+    for c, col in enumerate(sc["columns"]):
+        a = ease((t - 0.4 - 0.8 * c) / 0.6)
+        if a <= 0:
+            continue
+        items = []
+        f = font(taille, "Regular")
+        for it in col["items"]:
+            txt = L(it, lang)
+            items.append((wrap(d, txt, tf(txt, taille), 850), ("non lu" in txt) or ("not read" in txt)))
+        h = 64 + sum(len(ls) * (taille + 8) + 10 for ls, _ in items)
+        d.rounded_rectangle((40, y, 930, y + h), 16, fill=PANEL)
+        d.text((62, y + 12), L(col["head"], lang), font=tf(L(col["head"], lang), 32, "Bold"), fill=SJW if c == 0 else HUN)
+        yy = y + 64
+        for ls, grey in items:
+            for ln in ls:
+                d.text((62, yy), ln, font=tf(ln, taille), fill=MUTED if grey else TXT)
+                yy += taille + 8
+            yy += 10
+        y += h + 20
+    return im
+
+
 def s_build(video, sc, lang, t, ctx):
+    if VERT:
+        return s_build_vert(video, sc, lang, t, ctx)
     im, d = base(video, sc, lang, t)
     d.text((60, 185), L(sc["subtitle"], lang), font=font(30, "SemiBold"), fill=OK)
     cw = (W - 160) / len(sc["columns"])
@@ -464,7 +573,7 @@ def s_tableau(video, sc, lang, t, ctx):
     im, d = base(video, sc, lang, t)
     cols, rows = sc["columns"], sc["rows"]
     x0, x1 = (60, W - 150) if VERT else (130, W - 130)
-    y0, rh = (400, 145) if VERT else (230, 100)
+    y0, rh = (520, 135) if VERT else (230, 100)
     taille = 30 if VERT else 40
     reserve = 0 if VERT else 210               # place du badge (horizontal) ; vertical : sous la valeur du joueur
     xr = x0 + 70                                # colonne du rang
@@ -482,7 +591,7 @@ def s_tableau(video, sc, lang, t, ctx):
         if a <= 0:
             continue
         y = y0 + 50 + rh * i + 20 * (1 - a)
-        d.rounded_rectangle((x0 - 30, y - 10, x1 + 20, y + rh - 22), 12, fill=PANEL)
+        d.rounded_rectangle((x0 - 30, y - 10, x1 + (10 if VERT else 20), y + rh - 22), 12, fill=PANEL)
         d.text((x0, y + 4), str(r.get("rang", i + 1)), font=font(taille, "Bold"), fill=TXT)
         for x, c, p in zip(xs, cols, poids):
             txt = formater(r.get(c["key"]), c.get("fmt", "texte"), lang, r.get("exact", True))
@@ -526,7 +635,7 @@ def s_barres(video, sc, lang, t, ctx):
     vmax = float(sc["axis_max"])
     fmt = {"%": "pct", "rc": "rc", "degats": "degats"}.get(unit, "entier")
     if VERT:
-        x0, x1, top, rh, hb = 60, W - 170, 430, 230, 96
+        x0, x1, top, rh, hb = 60, W - 170, 520, 230, 96
     else:
         x0, x1, top, rh, hb = 430, 1590, 250, 170, 100
     X = lambda v: x0 + (x1 - x0) * v / vmax
