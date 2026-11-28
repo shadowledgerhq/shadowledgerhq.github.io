@@ -8,7 +8,6 @@
 - Gabarit vidéo v2 : POC (palier → Goal Progress → Rank Score) et GB, types `tableau`/`barres` codés par Code et vérifiés (exemples fictifs `videos/_exemples/`) ; HOTM retiré
 ## En cours
 - Builds du top 3 BOT 12/11 attendus après relance PC (SPEC_ETAPE2 v8) ; YSJFLd_OXww reste 19.517 à vérifier (semaine d'essai, pas de relecture par défaut)
-- Code : mise en page verticale de classement/phases/points/build + zone sûre haute (y ≥ 130), docs/BOITE.md §8
 ## À faire
 - Équipe théorique + gain estimé dès que chasseurs identifiés (discussion 9) et builds du top 3 relus (discussion 2)
 - Vidéo BOT S21-1 (semaine du 26/11) dès que son classement existe (aucune vidéo BOT au 28/11 : S21 pas commencée [à vérifier], Classements prévient après le 03/12)
