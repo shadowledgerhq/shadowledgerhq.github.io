@@ -7,10 +7,11 @@
 - Clip vertical 1080 × 1920, 61-180 s (RESEAUX.md §4.1) : BOT = intro, classement, phases, timeline, points, build, outro (67 s)
 - Gabarit vidéo v2 : POC (palier → Goal Progress → Rank Score) et GB, types `tableau`/`barres` codés par Code et vérifiés (exemples fictifs `videos/_exemples/`) ; HOTM retiré
 ## En cours
+- Vidéo BOT 2026-11-26 = reprise des données du 12/11 (décision d'Alexis du 28/11 : pas de BOT cette semaine) : `videos/2026-11-26/bot/` (video.json + script.md), titre adapté ; scène `team` absente tant que les chasseurs sont `inconnu` (rotations 12/11) et que slagate n'est pas consulté
 - Builds du top 3 BOT 12/11 attendus après relance PC (SPEC_ETAPE2 v8) ; YSJFLd_OXww reste 19.517 à vérifier (semaine d'essai, pas de relecture par défaut)
 ## À faire
 - Équipe théorique + gain estimé dès que chasseurs identifiés (discussion 9) et builds du top 3 relus (discussion 2)
-- Vidéo BOT S21-1 (semaine du 26/11) dès que son classement existe (aucune vidéo BOT au 28/11 : S21 pas commencée [à vérifier], Classements prévient après le 03/12)
+- Vidéo BOT S21-1 quand Classements signale des runs S21 (contrôle du 03/12)
 - Voix FR/EN quand l'échantillon d'Alexis sera fourni (CONTEXTE §9)
 - 1res vidéos POC et GB sur données réelles après le gel du 03/12
 ## Besoin d'Alexis
