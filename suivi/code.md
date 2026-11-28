@@ -17,7 +17,7 @@
 ## À faire
 - (28/11, s.22) **SPEC v46 écran coréen codée** (`poc_palier`, `test_poc_palier_coreen_v46.py`, faux OCR) ; tesseract kor réel à confirmer sur le PC, puis relire Pj6QzXQ81jQ. `pc.py` : `pc_planif.py` extrait (relances, veille). 537 tests OK, 1 échec : `test_video_script_md` (exemple GB de Théorycraft sans `season_week`).
 - (28/11, s.22) **SPEC_ETAPE2 v11 codée** (HOTM retiré, chasseur commun POC = note, top 10 mixte POC par `cle_poc_v45`) ; Builds prévenu (§2).
-- **À coder** : Théorycraft gabarit vidéo v2 (`tableau`, `barres`, `run_index` dans `pipeline/video/rendu.py`).
+- (28/11, s.22) **Gabarit vidéo v2 codé** (`tableau`, `barres`, `run_index`, `test_video_gabarit_v2.py`) ; Théorycraft prévenu (§3).
 - Relectures posées jamais faites (`3y8yRhcSq4Y`…), gel de 2026-11-26 le 03/12 01:15 (`pc.geler`), relance PC des builds 2026-11-12 (Alexis), vidéos verticales 608x1080 (accord donné, à régler sur une vraie vidéo).
 - `pc.py` (~2190 lignes) : scission à poursuivre (rapports/rejets, lecture d'images).
 ## Besoin d'Alexis

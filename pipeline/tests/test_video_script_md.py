@@ -13,4 +13,6 @@ def test_script_md_identique_aux_fichiers_versionnes():
         with tempfile.TemporaryDirectory() as tmp:
             sortie = Path(tmp) / "script.md"
             subprocess.run([sys.executable, str(RACINE / "pipeline/video/script_md.py"), str(j), str(sortie)], check=True)
-            assert sortie.read_text(encoding="utf-8") == (j.parent / "script.md").read_text(encoding="utf-8"), j
+            versionne = j.parent / "script.md"
+            if versionne.exists():          # exemples fictifs (`_exemples`) : script généré sans erreur, pas de fichier versionné
+                assert sortie.read_text(encoding="utf-8") == versionne.read_text(encoding="utf-8"), j

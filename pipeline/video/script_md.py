@@ -3,7 +3,7 @@ Usage : python3 pipeline/video/script_md.py <video.json> <script.md>"""
 import json, sys
 v = json.load(open(sys.argv[1], encoding="utf-8"))
 L = lambda x, l: x.get(l, "") if isinstance(x, dict) else (x or "")
-out = [f"# Script et storyboard — {v['mode'].upper()} {v['week']} ({v['boss']}, {v['season_week']}) — {v['status']}", "",
+out = [f"# Script et storyboard — {v['mode'].upper()} {v['week']} ({v['boss']}{', ' + v['season_week'] if v.get('season_week') else ''}) — {v['status']}", "",
        "Généré depuis `video.json` (source unique ; ne pas modifier ce fichier à la main). Sans voix : la narration s'affiche en sous-titres.", ""]
 t0 = 0.0
 for i, s in enumerate(v["scenes"], 1):

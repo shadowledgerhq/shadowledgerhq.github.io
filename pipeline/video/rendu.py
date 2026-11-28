@@ -251,10 +251,23 @@ def s_phases(video, sc, lang, t, ctx):
     return im
 
 
+def choisir_run(runs, run_index=None):
+    """Entrée de `runs[]` du relevé de rotation : celle dont `run_index` (1, 2…) correspond (POC : équipe, GB : groupe), sinon la
+    position `run_index` (1-based) ; sans `run_index` : la dernière (défaut, BOT)."""
+    if run_index is None:
+        return runs[-1]
+    for r in runs:
+        if r.get("run_index") == run_index:
+            return r
+    if 1 <= run_index <= len(runs):
+        return runs[run_index - 1]
+    raise SystemExit(f"run_index {run_index} absent du relevé ({len(runs)} run(s))")
+
+
 def charger_events(root, row):
-    """Événements d'une run avec t_game ; t_game manquant = interpolé sur t_run (estimé)."""
+    """Événements d'une run avec t_game ; t_game manquant = interpolé sur t_run (estimé). `row["run_index"]` choisit la run (défaut : la dernière)."""
     data = json.load(open(os.path.join(root, row["file"]), encoding="utf-8"))
-    ev = data["runs"][-1]["events"]
+    ev = choisir_run(data["runs"], row.get("run_index"))["events"]
     known = [(e["t_run"], e["t_game"]) for e in ev if e.get("t_game") is not None]
     out = []
     for e in ev:
@@ -396,9 +409,190 @@ def s_build(video, sc, lang, t, ctx):
     return im
 
 
+# ---------- types génériques v2 : tableau, barres (GABARIT.md §4.1) ----------
+COULEURS_SEG = {"sjw": SJW, "hun": HUN, "tag": TAG, "ok": OK, "muted": (84, 86, 118), "warn": WARN}
+MILLIER = {"fr": "\u202f", "en": ","}
+
+
+def _entier(v, lang):
+    return f"{int(round(v)):,}".replace(",", MILLIER[lang])
+
+
+def _dec(v, nd, lang):
+    s = f"{v:.{nd}f}"
+    return s.replace(".", ",") if lang == "fr" else s
+
+
+def _abrege(v, lang):
+    """Dégâts abrégés : 13,27 T (10^12), 4,5 B (10^9), 1,2 M ; en dessous, entier."""
+    for seuil, lettre in ((1e12, "T"), (1e9, "B"), (1e6, "M")):
+        if abs(v) >= seuil:
+            return f"{_dec(v / seuil, 2, lang)} {lettre}"
+    return _entier(v, lang)
+
+
+def formater(v, fmt, lang, exact=True):
+    """Valeur d'une cellule de `tableau` ou d'un segment de `barres` ; None -> « — »."""
+    if v is None:
+        return "—"
+    if fmt in ("texte", None) or isinstance(v, str):
+        return str(v)
+    if fmt in ("entier", "rank_score"):
+        return _entier(v, lang)
+    if fmt == "pct":
+        return _dec(v, 2, lang) + (" %" if lang == "fr" else "%")
+    if fmt == "chrono":
+        return _dec(v, 3, lang) + " s"
+    if fmt == "rc":
+        return f"{_entier(v, lang)} RC"
+    if fmt == "degats":
+        return ("≈ " if exact is False else "") + _abrege(v, lang)
+    return str(v)
+
+
+def _etat_badge(d, x, y, lang, taille=26):
+    s = "à vérifier" if lang == "fr" else "to check"
+    f = font(taille, "SemiBold")
+    w = d.textlength(s, font=f)
+    d.rounded_rectangle((x, y, x + w + 36, y + taille + 18), 8, outline=WARN, width=2)
+    d.text((x + 18, y + 8), s, font=f, fill=WARN)
+    return w + 36
+
+
+def s_tableau(video, sc, lang, t, ctx):
+    """Tableau générique : colonnes `columns`, lignes `rows` (rang identique = ex aequo), badge « à vérifier » par ligne, colonne `accent` en avant."""
+    im, d = base(video, sc, lang, t)
+    cols, rows = sc["columns"], sc["rows"]
+    x0, x1 = (60, W - 150) if VERT else (130, W - 130)
+    y0, rh = (400, 145) if VERT else (230, 100)
+    taille = 30 if VERT else 40
+    reserve = 0 if VERT else 210               # place du badge (horizontal) ; vertical : sous la valeur du joueur
+    xr = x0 + 70                                # colonne du rang
+    poids = [(1.5 if VERT else 2.4) if c.get("fmt", "texte") == "texte" else 1.4 for c in cols]
+    largeur = (x1 - reserve - xr) / sum(poids)
+    xs, x = [], xr
+    for p in poids:
+        xs.append(x)
+        x += p * largeur
+    d.text((x0, y0), "#", font=font(26, "SemiBold"), fill=MUTED)
+    for x, c in zip(xs, cols):
+        d.text((x, y0), L(c["head"], lang), font=tf(L(c["head"], lang), 19 if VERT else 26, "SemiBold"), fill=MUTED)
+    for i, r in enumerate(rows):
+        a = ease((t - 0.4 - 0.35 * i) / 0.5)
+        if a <= 0:
+            continue
+        y = y0 + 50 + rh * i + 20 * (1 - a)
+        d.rounded_rectangle((x0 - 30, y - 10, x1 + 20, y + rh - 22), 12, fill=PANEL)
+        d.text((x0, y + 4), str(r.get("rang", i + 1)), font=font(taille, "Bold"), fill=TXT)
+        for x, c, p in zip(xs, cols, poids):
+            txt = formater(r.get(c["key"]), c.get("fmt", "texte"), lang, r.get("exact", True))
+            acc = bool(c.get("accent"))
+            f = tf(txt, taille + (4 if acc else 0), "Bold" if acc or c.get("fmt", "texte") == "texte" else "SemiBold")
+            while d.textlength(txt, font=f) > p * largeur - 20 and f.size > 20:       # jamais de débordement sur la colonne suivante
+                f = tf(txt, f.size - 2, "Bold" if acc else "SemiBold")
+            d.text((x, y + 4), txt, font=f, fill=SJW if acc else (MUTED if r.get(c["key"]) is None else TXT))
+        note = L(r["note"], lang) if r.get("note") else ""
+        if note:
+            d.text((xs[0], y + taille + 18), note, font=tf(note, 22), fill=MUTED)
+        if r.get("etat") == "a_verifier":
+            if VERT:
+                _etat_badge(d, xs[0], y + taille + (48 if note else 12), lang, 20)       # vertical : sur sa propre ligne, jamais sur la colonne suivante
+            else:
+                _etat_badge(d, x1 - reserve + 40, y + 8, lang)
+    if rows and t > 3 and sc.get("footnote"):
+        yf = y0 + 50 + rh * len(rows) + 6
+        for k, ln in enumerate(wrap(d, L(sc["footnote"], lang), tf(L(sc["footnote"], lang), 28, "SemiBold"), x1 - x0)[:2]):
+            d.text((x0, yf + 36 * k), ln, font=tf(ln, 28, "SemiBold"), fill=OK)
+    return im
+
+
+def _hachures(im, box, couleur):
+    """Segment estimé : fond creux + hachures diagonales."""
+    x0, y0, x1, y1 = (int(v) for v in box)
+    if x1 <= x0:
+        return
+    zone = Image.new("RGB", (x1 - x0, y1 - y0), (30, 28, 24))
+    dz = ImageDraw.Draw(zone)
+    for k in range(-(y1 - y0), x1 - x0, 14):
+        dz.line((k, y1 - y0, k + (y1 - y0), 0), fill=couleur, width=3)
+    im.paste(zone, (x0, y0))
+
+
+def s_barres(video, sc, lang, t, ctx):
+    """Barres empilées : segments de gauche à droite sur 0..`axis_max`, valeur écrite dans le segment si la place suffit, `est` = hachuré +
+    ESTIMATION ; croissance de gauche à droite, une ligne après l'autre. `unit` : `%`, `rc`, `degats` (abrégé T / B)."""
+    im, d = base(video, sc, lang, t)
+    rows, unit = sc["rows"], sc.get("unit")
+    vmax = float(sc["axis_max"])
+    fmt = {"%": "pct", "rc": "rc", "degats": "degats"}.get(unit, "entier")
+    if VERT:
+        x0, x1, top, rh, hb = 60, W - 170, 430, 230, 96
+    else:
+        x0, x1, top, rh, hb = 430, 1590, 250, 170, 100
+    X = lambda v: x0 + (x1 - x0) * v / vmax
+    for k in range(5):                                     # graduations
+        xv = X(vmax * k / 4)
+        d.line((xv, top - 10, xv, top + rh * len(rows) - 40), fill=LINE, width=1)
+    vus = {}
+    for i, r in enumerate(rows):
+        y = top + rh * i
+        lab = L(r["label"], lang)
+        if VERT:
+            d.text((x0, y), lab, font=tf(lab, 34, "Bold"), fill=TXT)
+            if r.get("sub"):
+                d.text((x0 + d.textlength(lab, font=tf(lab, 34, "Bold")) + 20, y + 10), L(r["sub"], lang), font=font(22), fill=MUTED)
+            yb = y + 56
+        else:
+            d.text((70, y + 10), lab, font=tf(lab, 36, "Bold"), fill=TXT)
+            if r.get("sub"):
+                d.text((70, y + 62), L(r["sub"], lang), font=tf(L(r["sub"], lang), 22), fill=MUTED)
+            yb = y
+        p = ease((t - 0.5 - 0.9 * i) / 1.2)
+        if p <= 0:
+            continue
+        cum, limite = 0.0, X(0) + (X(sum(sg["value"] for sg in r["segments"])) - X(0)) * p
+        est_vu = False
+        for sg in r["segments"]:
+            xa, xb = X(cum), min(X(cum + sg["value"]), limite)
+            cum += sg["value"]
+            if xb <= xa:
+                continue
+            col = COULEURS_SEG.get(sg.get("color", "muted"), COULEURS_SEG["muted"])
+            if sg.get("est"):
+                _hachures(im, (xa, yb, xb, yb + hb), col)
+                d.rectangle((xa, yb, xb, yb + hb), outline=col, width=3)
+                est_vu = True
+            else:
+                d.rectangle((xa, yb, xb, yb + hb), fill=col)
+            d.line((xa, yb, xa, yb + hb), fill=BG, width=3)            # séparateur entre segments de même couleur
+            vus.setdefault(L(sg["label"], lang), col)
+            txt = formater(sg["value"], fmt, lang)
+            f = font(26, "SemiBold")
+            if xb == X(cum) and d.textlength(txt, font=f) + 16 < xb - xa:
+                d.text(((xa + xb) / 2 - d.textlength(txt, font=f) / 2, yb + hb / 2 - 16), txt, font=f, fill=TXT if sg.get("est") or col in (SJW, COULEURS_SEG["muted"], WARN) else BG)
+        if r.get("total") and p >= 1:
+            tt = L(r["total"], lang)
+            ft = tf(tt, 34, "Bold")
+            if VERT:
+                d.text((x1 - d.textlength(tt, font=ft), y + 4), tt, font=ft, fill=TXT)
+            else:
+                d.text((x1 + 24, yb + hb / 2 - 22), tt, font=ft, fill=TXT)
+        if est_vu and p >= 1:
+            tag_estime(d, x0, yb + hb + 8, lang)
+    lx, ly = 60, top + rh * len(rows) + (0 if VERT else -20)           # légende des couleurs
+    for nom, col in vus.items():
+        w = d.textlength(nom, font=tf(nom, 24))
+        if lx + w + 50 > (W - 150 if VERT else W - 60):
+            lx, ly = 60, ly + 38
+        d.rectangle((lx, ly + 4, lx + 22, ly + 26), fill=col)
+        d.text((lx + 32, ly), nom, font=tf(nom, 24), fill=TXT)
+        lx += 70 + w
+    return im
+
+
 SCENES = {"intro": s_intro, "titre": s_titre, "outro": s_outro, "classement": s_classement, "phases": s_phases,
-          "timeline": s_timeline, "points": s_points, "build": s_build}
-ANIM = {"intro": 2.1, "titre": 0.0, "classement": 3.5, "phases": 5.5, "points": None, "build": 2.0, "outro": 0.0, "timeline": None}
+          "timeline": s_timeline, "points": s_points, "build": s_build, "tableau": s_tableau, "barres": s_barres}
+ANIM = {"intro": 2.1, "titre": 0.0, "classement": 3.5, "phases": 5.5, "points": None, "build": 2.0, "outro": 0.0, "timeline": None, "tableau": 3.5, "barres": 6.0}
 
 
 def render(video_path, root, lang, out, images=None, vertical=False):
