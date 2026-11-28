@@ -13,7 +13,7 @@
 - Équipe théorique + gain estimé dès que chasseurs identifiés (discussion 9) et builds du top 3 relus (discussion 2)
 - Scène `team` dans le rendu ; vidéo BOT S21-1 (semaine du 26/11) dès que son classement existe
 - Voix FR/EN quand l'échantillon d'Alexis sera fourni (CONTEXTE §9)
-- 1res vidéos POC et GB sur données réelles après le gel du 03/12 (Code : types `tableau`/`barres` à coder, docs/BOITE.md §8)
+- 1res vidéos POC et GB sur données réelles après le gel du 03/12 (types `tableau`/`barres` codés et vérifiés le 28/11)
 ## Besoin d'Alexis
 - Avis sur la vidéo d'essai (rythme, lisibilité)
 ## Demandes de modif du skill
