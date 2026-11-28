@@ -1,0 +1,123 @@
+{
+ "gabarit": 3,
+ "status": "essai-interne",
+ "badge": {
+  "fr": "EXEMPLE FICTIF",
+  "en": "FICTIONAL EXAMPLE"
+ },
+ "scenes": [
+  {
+   "id": "team",
+   "type": "team",
+   "duration": 20,
+   "title": {
+    "fr": "Équipe théorique",
+    "en": "Theory team"
+   },
+   "base_run": "bot-exemple-run-1",
+   "columns": [
+    {
+     "head": {
+      "fr": "Équipe",
+      "en": "Team"
+     },
+     "element": null,
+     "slots": [
+      {
+       "role": "sjw",
+       "id": "sjw",
+       "weapon": "exemple-arme",
+       "set": "exemple-set",
+       "core": "exemple-noyau",
+       "etat": "observe",
+       "seen_in": [
+        "bot-exemple-run-1"
+       ],
+       "why": {
+        "fr": "Ouverture identique au top 3.",
+        "en": "Same opener as the top 3."
+       },
+       "source": "exemple"
+      },
+      {
+       "role": "hunter",
+       "id": "exemple-chasseur-a",
+       "weapon": "exemple-arme",
+       "set": "exemple-set",
+       "core": "exemple-noyau",
+       "etat": "observe",
+       "seen_in": [
+        "bot-exemple-run-1"
+       ],
+       "why": {
+        "fr": "Présent dans 3 runs sur 3.",
+        "en": "In 3 of 3 runs."
+       },
+       "source": "exemple"
+      },
+      {
+       "role": "hunter",
+       "id": "exemple-chasseur-b",
+       "weapon": "exemple-arme",
+       "set": "exemple-set",
+       "core": "exemple-noyau",
+       "etat": "choix",
+       "seen_in": [],
+       "why": {
+        "fr": "Remplace C : bonus de dégâts plus haut (fictif).",
+        "en": "Replaces C: higher damage bonus (fictional)."
+       },
+       "source": "exemple"
+      },
+      {
+       "role": "hunter",
+       "id": "exemple-chasseur-d",
+       "weapon": "exemple-arme",
+       "set": "exemple-set",
+       "core": "exemple-noyau",
+       "etat": "observe",
+       "seen_in": [
+        "bot-exemple-run-1"
+       ],
+       "why": {
+        "fr": "Changement à 12,8 s conservé.",
+        "en": "Swap at 12.8 s kept."
+       },
+       "source": "exemple"
+      }
+     ]
+    }
+   ],
+   "rotation": {
+    "fr": "SJW → A → B → D, ultime à la phase 2.",
+    "en": "SJW → A → B → D, ultimate in phase 2."
+   },
+   "gain": {
+    "base": 19.5,
+    "estime": 18.9,
+    "unit": "seconds",
+    "calcul": {
+     "fr": "19,5 s × (1 − 3 %) ≈ 18,9 s (fictif)",
+     "en": "19.5 s × (1 − 3%) ≈ 18.9 s (fictional)"
+    },
+    "sources": [
+     "exemple"
+    ]
+   },
+   "narration": [
+    {
+     "t": 0.5,
+     "fr": "Exemple fictif de scène équipe.",
+     "en": "Fictional team scene example."
+    }
+   ],
+   "storyboard": "Cases une à une, puis barres base / estimée.",
+   "sources": [
+    "exemple"
+   ],
+   "estimates": [
+    "gain"
+   ]
+  }
+ ]
+}
