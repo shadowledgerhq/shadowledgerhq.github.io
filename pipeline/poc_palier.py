@@ -414,7 +414,7 @@ _RONDE_POURCENT = re.compile(r"(?<![a-z0-9])(\d{1,2})\s*(?:R|라운드|단계)(?
 MARQUES_POC = ("power of calamity", "calamity", "calamidad", "puissance de la calamité", "calamité")
 _MARQUE_POC = re.compile(r"(?<![a-z0-9])poc(?![a-z0-9])|권좌|" + "|".join(re.escape(m) for m in MARQUES_POC), re.IGNORECASE)
 _MARQUE_AUTRE = re.compile(r"unstable dungeon|(?<![a-z])instance(?![a-z])|(?<![a-z])encore(?![a-z])|simulation gate|battlefield|guild boss|"
-                           r"hall of (?:the )?monarchs", re.IGNORECASE)
+                           r"hall of (?:the )?monarchs|workshop of brilliant light|(?<![a-z])wobl(?![a-z])", re.IGNORECASE)      # v46.1 : WOBL, mode non suivi
 NOTE_PALIER_POURCENT = "palier et % du titre"
 NOTE_PALIER_TITRE = "palier du titre : rang prudent"
 NOTE_PALIER_CLEAR = "palier du titre : clear"

@@ -23,6 +23,8 @@ def test_autre_mode_pas_de_lecture_poc():                        # 1CvG1JEPGwo
     assert lire("Solo Leveling Arise - Unstable Dungeon - Giant Arachnid - Tier 25") is None
     assert lire("Tier 25 sans aucun mode") is None                 # pas de marque POC
     assert lire("Power of Calamity Tier 25 pendant Hall of the Monarchs") is None
+    assert lire("PoC WOBL TIER 13 LEGIA") is None and lire("Workshop of Brilliant Light - POC Tier 13") is None      # v46.1 : mode non suivi
+    assert lire("POC Tier 13 wobler")  is not None                                                           # « wobl » en mot entier seulement
 
 
 def test_intervalle():                                           # 3y8yRhcSq4Y

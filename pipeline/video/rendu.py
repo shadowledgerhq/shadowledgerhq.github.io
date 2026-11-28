@@ -372,7 +372,7 @@ def s_timeline(video, sc, lang, t, ctx):
     im, d = base(video, sc, lang, t)
     vmax = float(sc["axis_max"])
     if VERT:
-        x0, x1, top, rh = 80, W - 150, 560, 225
+        x0, x1, top, rh = 80, 900, 560, 225          # zone sûre : cadres jusqu'à x = 940
     else:
         x0, x1, top, rh = 470, 1820, 250, 165
     X = lambda v: x0 + (x1 - x0) * v / vmax
@@ -385,7 +385,7 @@ def s_timeline(video, sc, lang, t, ctx):
         for yy in range(top - 10, yb - 30, 18):
             d.line((X(pm), yy, X(pm), yy + 9), fill=MUTED, width=2)
         s = (f"fin phase {sc['phase_marks'].index(pm) + 1}" if lang == "fr" else f"end of phase {sc['phase_marks'].index(pm) + 1}")
-        d.text((X(pm) + 6, top - 40), s, font=font(20), fill=MUTED)
+        d.text((min(X(pm) + 6, 935 - d.textlength(s, font=font(20))) if VERT else X(pm) + 6, top - 40), s, font=font(20), fill=MUTED)
     play = min(vmax, max(0.0, (t - 0.5) * vmax / (sc["duration"] - 1.5)))
     for i, r in enumerate(rows):
         y = top + rh * i
@@ -405,9 +405,13 @@ def s_timeline(video, sc, lang, t, ctx):
                 yy = ym + {"sjw": -34, "hun": 0, "tag": 34}[e["kind"]]
                 marker(d, X(e["tg"]), yy, e["kind"], e["est"])
                 if e["lab"]:
-                    d.text((X(e["tg"]) + 20, yy - 13), e["lab"], font=font(20, "SemiBold"), fill=TXT)
+                    fl = font(20, "SemiBold")
+                    lx_ = X(e["tg"]) + 20
+                    if VERT and lx_ + d.textlength(e["lab"], font=fl) > 935:       # dernier libellé : à gauche du marqueur
+                        lx_ = X(e["tg"]) - 20 - d.textlength(e["lab"], font=fl)
+                    d.text((lx_, yy - 13), e["lab"], font=fl, fill=TXT)
     d.line((X(play), top - 10, X(play), yb - 30), fill=TXT, width=3)
-    d.text((X(play) - 120, yb + 4), f"{play:5.2f} s", font=font(24, "Bold"), fill=TXT)
+    d.text((min(X(play) - 120, 830) if VERT else X(play) - 120, yb + 4), f"{play:5.2f} s", font=font(24, "Bold"), fill=TXT)
     # légende
     lg = L(sc["legend"], lang)
     lx, ly = 60, yb + (45 if VERT else 50)
@@ -699,9 +703,152 @@ def s_barres(video, sc, lang, t, ctx):
     return im
 
 
+# ---------- type `team` (gabarit v3, GABARIT.md §4.2) : meilleure équipe théorique ----------
+CATEGORIES_NOMS = {"hunter": "hunters", "weapon": "weapons", "set": "artifact_sets", "core": "cores", "shadow": "shadows", "successor": "successors"}
+ROLES_TEAM = {"sjw": {"fr": "SJW", "en": "SJW"}, "hunter": {"fr": "CHASSEUR", "en": "HUNTER"}, "shadow": {"fr": "OMBRE", "en": "SHADOW"},
+              "successor": {"fr": "SUCCESSEUR", "en": "SUCCESSOR"}}
+ROLE_CATEGORIE = {"hunter": "hunter", "shadow": "shadow", "successor": "successor"}
+
+
+def charger_noms(root):
+    """{fichier: {id: objet}} des catégories de `data/db/` utilisées par `team` (noms FR / EN) ; fichier absent -> {}."""
+    noms = {}
+    for f in CATEGORIES_NOMS.values():
+        try:
+            data = json.load(open(os.path.join(root, "data", "db", f + ".json"), encoding="utf-8"))
+            noms[f] = {o["id"]: o for o in data if isinstance(o, dict) and "id" in o}
+        except (OSError, ValueError):
+            noms[f] = {}
+    return noms
+
+
+def nom_db(noms, categorie, ident, lang):
+    """Nom affiché d'un id de la base ; id inconnu ou nom vide = l'id tel quel (GABARIT §4.2)."""
+    if not ident:
+        return ""
+    n = ((noms or {}).get(CATEGORIES_NOMS[categorie]) or {}).get(ident, {}).get("name") or {}
+    return n.get(lang) or n.get("en") or str(ident)
+
+
+def _cadre_pointille(d, box, couleur, largeur=3, tiret=14):
+    x0, y0, x1, y1 = box
+    for x in range(int(x0), int(x1), tiret * 2):
+        d.line((x, y0, min(x + tiret, x1), y0), fill=couleur, width=largeur)
+        d.line((x, y1, min(x + tiret, x1), y1), fill=couleur, width=largeur)
+    for y in range(int(y0), int(y1), tiret * 2):
+        d.line((x0, y, x0, min(y + tiret, y1)), fill=couleur, width=largeur)
+        d.line((x1, y, x1, min(y + tiret, y1)), fill=couleur, width=largeur)
+
+
+def _valeur_gain(v, unite, lang):
+    if unite == "seconds":
+        return _dec(v, 1, lang) + " s"
+    if unite == "pct":
+        return _dec(v, 1, lang) + (" %" if lang == "fr" else "%")
+    if unite == "rc":
+        return f"{_entier(v, lang)} RC"
+    return str(v)
+
+
+def s_team(video, sc, lang, t, ctx):
+    """Colonnes de cases (rôle, chasseur, arme, set, noyau ; noms de `data/db/`), `observe` = bordure verte, `choix` = violet pointillé + THÉORIQUE,
+    `why` sous le nom (2 lignes), ligne `rotation`, barres de `gain` (base observée / estimée hachurée, ESTIMATION ; rien si `gain` est null).
+    Animation : une case par seconde, puis les barres."""
+    im, d = base(video, sc, lang, t)
+    noms = ctx.get("db") or {}
+    cols = sc["columns"]
+    n_cases = sum(len(c["slots"]) for c in cols)
+    if VERT:
+        x_a, x_b, y_a, y_fin = 40, 930, 480, 1130 if sc.get("gain") else 1300
+        par_ligne, larg_col = 1, x_b - x_a
+    else:
+        x_a, x_b, y_a, y_fin = 60, W - 60, 190, 680 if sc.get("gain") else 860
+        larg_col = (x_b - x_a - 40 * (len(cols) - 1)) / len(cols)
+        par_ligne = max(1, int(larg_col // 420))
+    # hauteur d'une case : tout doit tenir entre y_a et y_fin
+    lignes_tot = sum(-(-len(c["slots"]) // par_ligne) for c in cols) if VERT else max(-(-len(c["slots"]) // par_ligne) for c in cols)
+    dispo = y_fin - y_a - 44 * (len(cols) if VERT else 1) - (50 if sc.get("rotation") else 0)
+    h_case = max(84, min(150, int(dispo / max(1, lignes_tot)) - 10))
+    avec_why = h_case >= 112
+    k = 0
+    y_col = y_a
+    for c, col in enumerate(cols):
+        x0c = x_a if VERT else x_a + c * (larg_col + 40)
+        yc = y_col if VERT else y_a
+        d.text((x0c, yc), L(col["head"], lang) + (f" · {col['element']}" if col.get("element") else ""), font=tf(L(col["head"], lang), 30, "Bold"), fill=SJW if c == 0 else HUN)
+        yc += 44
+        cw = (larg_col - 16 * (par_ligne - 1)) / par_ligne
+        for i, sl in enumerate(col["slots"]):
+            a = ease((t - 0.5 - 1.0 * k) / 0.5)
+            k += 1
+            if a <= 0:
+                continue
+            x = x0c + (i % par_ligne) * (cw + 16) + 30 * (1 - a)
+            y = yc + (i // par_ligne) * (h_case + 10)
+            choix = sl.get("etat") == "choix"
+            coul = SJW if choix else OK
+            d.rounded_rectangle((x, y, x + cw, y + h_case), 12, fill=PANEL)
+            (_cadre_pointille(d, (x, y, x + cw, y + h_case), coul) if choix else d.rounded_rectangle((x, y, x + cw, y + h_case), 12, outline=coul, width=3))
+            role = ROLES_TEAM.get(sl["role"], {"fr": sl["role"].upper(), "en": sl["role"].upper()})[lang if lang in ("fr", "en") else "fr"]
+            d.text((x + 16, y + 10), role, font=font(16, "Bold"), fill=coul)
+            if choix:
+                lab = "THÉORIQUE" if lang == "fr" else "THEORETICAL"
+                d.text((x + cw - 16 - d.textlength(lab, font=font(16, "Bold")), y + 10), lab, font=font(16, "Bold"), fill=SJW)
+            nom = "SJW" if sl["role"] == "sjw" else nom_db(noms, ROLE_CATEGORIE.get(sl["role"], "hunter"), sl.get("id"), lang)
+            fn = tf(nom, 28, "Bold")
+            d.text((x + 16, y + 32), nom, font=fn, fill=TXT)
+            items = " · ".join(x_ for x_ in (nom_db(noms, "weapon", sl.get("weapon"), lang), nom_db(noms, "set", sl.get("set"), lang), nom_db(noms, "core", sl.get("core"), lang)) if x_)
+            if items:
+                li = wrap(d, items, tf(items, 17), cw - 32)
+                d.text((x + 16, y + 66), li[0] + ("…" if len(li) > 1 else ""), font=tf(items, 17), fill=MUTED)
+            if avec_why and sl.get("why"):
+                why = L(sl["why"], lang)
+                fw = tf(why, 19)
+                for j, ln in enumerate(wrap(d, why, fw, (830 if VERT else cw - 32))[:2]):
+                    d.text((x + 16, y + 92 + 24 * j), ln, font=fw, fill=TXT)
+        yc += (-(-len(col["slots"]) // par_ligne)) * (h_case + 10)
+        y_col = yc + 10
+    yb = (y_col if VERT else y_a + 44 + lignes_tot * (h_case + 10)) + 4
+    if sc.get("rotation") and t >= 0.5 + 1.0 * n_cases * 0.5:
+        rot = ("Rotation : " if lang == "fr" else "Rotation: ") + L(sc["rotation"], lang)
+        fr_ = tf(rot, 24, "SemiBold")
+        for j, ln in enumerate(wrap(d, rot, fr_, x_b - x_a)[:2]):
+            d.text((x_a, yb + 30 * j), ln, font=fr_, fill=TXT)
+        yb += 36 * min(2, len(wrap(d, rot, fr_, x_b - x_a)))
+    g = sc.get("gain")
+    if g and g.get("base") is not None:
+        deb = 0.5 + 1.0 * n_cases
+        top = yb + (8 if VERT else 24)
+        vmax = max(g["base"], g.get("estime") or 0) * 1.12 or 1
+        xl, xr = x_a + 190, x_b - (170 if not VERT else 40)
+        for j, (cle, lab, est) in enumerate((("base", "base observée" if lang == "fr" else "observed base", False), ("estime", "estimée" if lang == "fr" else "estimated", True))):
+            v = g.get(cle)
+            if v is None:
+                continue
+            p = ease((t - deb - 0.8 * j) / 1.0)
+            if p <= 0:
+                continue
+            y = top + 56 * j
+            d.text((x_a, y + 8), lab, font=tf(lab, 22, "SemiBold"), fill=MUTED)
+            xe = xl + (xr - xl) * (v / vmax) * p
+            if est:
+                _hachures(im, (xl, y, xe, y + 44), TAG)
+                d.rectangle((xl, y, xe, y + 44), outline=TAG, width=3)
+            else:
+                d.rectangle((xl, y, xe, y + 44), fill=HUN)
+            if p >= 1:
+                d.text((xe + 14, y + 6), _valeur_gain(v, g.get("unit"), lang), font=font(26, "Bold"), fill=TAG if est else TXT)
+        if g.get("estime") is not None and t >= deb + 1.8:
+            tag_estime(d, x_a, top + 112, lang)
+            if g.get("calcul"):
+                calc = L(g["calcul"], lang)
+                d.text((x_a + 160, top + 114), calc, font=tf(calc, 22), fill=MUTED)
+    return im
+
+
 SCENES = {"intro": s_intro, "titre": s_titre, "outro": s_outro, "classement": s_classement, "phases": s_phases,
-          "timeline": s_timeline, "points": s_points, "build": s_build, "tableau": s_tableau, "barres": s_barres}
-ANIM = {"intro": 2.1, "titre": 0.0, "classement": 3.5, "phases": 5.5, "points": None, "build": 2.0, "outro": 0.0, "timeline": None, "tableau": 3.5, "barres": 6.0}
+          "timeline": s_timeline, "points": s_points, "build": s_build, "tableau": s_tableau, "barres": s_barres, "team": s_team}
+ANIM = {"intro": 2.1, "titre": 0.0, "classement": 3.5, "phases": 5.5, "points": None, "build": 2.0, "outro": 0.0, "timeline": None, "tableau": 3.5, "barres": 6.0, "team": None}
 
 
 def render(video_path, root, lang, out, images=None, vertical=False):
@@ -726,6 +873,8 @@ def render(video_path, root, lang, out, images=None, vertical=False):
         ctx = {}
         if sc["type"] == "timeline":
             ctx["events"] = [charger_events(root, r) for r in sc["rows"]]
+        if sc["type"] == "team":
+            ctx["db"] = charger_noms(root)
         fn = SCENES[sc["type"]]
         dur = sc["duration"]
         nfr = int(round(dur * FPS))

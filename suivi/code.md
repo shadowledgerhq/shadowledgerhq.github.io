@@ -24,3 +24,5 @@
 - Attendre 1 à 2 h puis relancer `outils-pc\5_test_antibot.bat` (Firefox ouvert sur YouTube, connecté), puis `3_passage_complet.bat`.
 ## Demandes de modif du skill
 (aucune)
+
+- (28/11, s.22) v46.1 (WOBL), gabarit v3 `team`, `timeline` verticale : codés.

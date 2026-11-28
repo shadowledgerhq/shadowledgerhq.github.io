@@ -16,6 +16,18 @@ for i, s in enumerate(v["scenes"], 1):
         out.append("")
     if s.get("points"):
         out += ["Texte à l'écran :", ""] + [f"- {L(p,'fr')} / *{L(p,'en')}*" for p in s["points"]] + [""]
+    if s["type"] == "team":
+        out += ["Cases de l'équipe :", ""]
+        for c in s["columns"]:
+            out += [f"- **{L(c['head'], 'fr')}**" + (f" (élément {c['element']})" if c.get("element") else "")]
+            out += [f"  - {x['role']} `{x.get('id')}` — {'THÉORIQUE' if x.get('etat') == 'choix' else 'observé'}"
+                    + (f" : {L(x['why'], 'fr')} / *{L(x['why'], 'en')}*" if x.get("why") else "") + (f" (source : {x['source']})" if x.get("source") else "")
+                    for x in c["slots"]]
+        out.append("")
+        if s.get("rotation"):
+            out += [f"Rotation : {L(s['rotation'], 'fr')} / *{L(s['rotation'], 'en')}*", ""]
+        g = s.get("gain")
+        out += [("Gain estimé (ESTIMATION) : " + f"{g.get('base')} → {g.get('estime')} {g.get('unit')} — {L(g.get('calcul'), 'fr')}") if g else "Gain : non calculé (aucune barre estimée)", ""]
     if s.get("estimates"):
         out += [f"Estimations : {', '.join(s['estimates'])}", ""]
     if s.get("sources"):
