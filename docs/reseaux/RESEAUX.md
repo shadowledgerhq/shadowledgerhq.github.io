@@ -74,6 +74,29 @@ Verticale (TikTok, Shorts, Reels) : outro de 3 s, même texte en haut de l'écra
 
 Génération : script ffmpeg à écrire par la discussion 8 quand la 1re vidéo (discussion 3) sera prête à monter ; texte FR ou EN selon la piste.
 
+### 4.1 Clips verticaux (TikTok, Shorts, Reels) — découpage (28/11)
+
+Rendu automatique : `pipeline/video/rendu.py <video.json> . en <mode>-<semaine>-en-vertical.mp4 --vertical`, scènes lues dans `video.json["vertical"]["scenes"]` (pas de montage à la main). 1080 × 1920, 30 i/s, outro 3 s.
+
+**Durée : 61 à 180 s** (CONTEXTE §4 : TikTok rémunère au-delà de 1 min), cible 65-90 s = somme des `duration` des scènes retenues.
+
+**Ordre** : intro 2 s → résultat d'abord (`classement` / `tableau`) → explication (`phases` / `barres`, `timeline`) → `points` → outro 3 s. Pas de `titre` (le bandeau de l'intro suffit) ni de `limites` (les étiquettes « à vérifier » / « estimation » restent sur chaque scène).
+Réglage : < 61 s → ajouter `build`, puis `limites` ; > 180 s → retirer `build`, puis `points`.
+
+| Mode | Scènes du clip | Durée |
+| --- | --- | --- |
+| BOT | intro, classement, phases, timeline, points, build, outro | 2+9+10+21+13+9+3 = **67 s** (essai 12/11) |
+| POC | intro, tableau, barres (scène 4), timeline, points, outro | ≈ 63 s (milieu des fourchettes du GABARIT) ; < 61 s → + `build` |
+| GB | intro, tableau, barres (scène 4), timeline, points, outro | ≈ 63 s ; < 61 s → + `build` |
+
+**Zone sûre** : rien d'important dans les 20 % du bas (y > 1536 : légende, boutons), ni à droite de x = 940 (boutons j'aime / partager), ni au-dessus de y = 130 (barre de l'appli). Marges droite et haute [à vérifier au 1er envoi en « Privé »].
+
+**Langue** : piste `en` (texte à l'écran EN). Sous-titres FR (CONTEXTE §4) : fichier .srt tiré des champs FR de `video.json`, à demander à Code quand la voix EN existera ; d'ici là, légende FR/EN.
+
+**Légende** (TikTok ; titre Shorts = ses 100 premiers caractères) :
+`BOT S20-4 · Baruka: top 5 & rotation / top 5 et rotation · Full ranking: link in bio / classement complet : lien en bio #SoloLevelingArise #Shorts`
+Couverture : image de la scène `classement` / `tableau`. Publication : §6 (samedi et lundi 18h00), rien avant le lancement.
+
 ## 5. Post X du mercredi
 
 **Contenu** : 3 images dans un seul post — POC, BOT, GB (HOTM arrêté définitivement, décision d'Alexis du 28/11/2026). Gabarit : `gabarit-x-mode.svg` (1600 × 900, champs `{{…}}`), aperçu `apercu-post-x.png` (données fictives).
