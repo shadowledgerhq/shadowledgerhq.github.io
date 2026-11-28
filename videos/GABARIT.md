@@ -11,7 +11,7 @@ Demandeur : discussion 3 (Theorycraft & vidéos). Code : discussion 8. Vidéos 1
 
 Modes : `poc`, `bot`, `gb` (HOTM arrêté le 28/11/2026, décision d'Alexis : plus de vidéo HOTM).
 
-**Clip vertical** (TikTok, Shorts, Reels ; `--vertical`) : 1080 × 1920, scènes listées dans `video.json["vertical"]["scenes"]` (par défaut intro 2 s, timeline, outro 3 s). Zone sûre (`docs/reseaux/RESEAUX.md` §4) : rien dans les 20 % du bas ni le long du bord droit ; titre, bandeau et sources en haut, sous-titres juste au-dessus de la zone du bas. Intro sans son, la voix commence après l'intro.
+**Clip vertical** (TikTok, Shorts, Reels ; `--vertical`) : 1080 × 1920, **61 à 180 s** (`docs/reseaux/RESEAUX.md` §4.1), scènes listées dans `video.json["vertical"]["scenes"]`, outro 3 s. BOT : intro, classement, phases, timeline, points, build, outro. Zone sûre : rien sous y = 1536, à droite de x = 940 ni au-dessus de y = 130 (droite et haut à vérifier au 1er envoi privé) ; titre, bandeau et sources en haut, sous-titres juste au-dessus de la zone du bas. Intro sans son, la voix commence après l'intro.
 
 ## 2. Structure type BOT (≈ 75-90 s)
 | # | Scène (`type`) | Durée | Contenu |
@@ -57,7 +57,7 @@ Modes : `poc`, `bot`, `gb` (HOTM arrêté le 28/11/2026, décision d'Alexis : pl
 | 10 | `points` (limites) | 5-8 s | |
 | 11 | `outro` | 5 s | |
 
-Clip vertical POC et GB : intro, `barres` (scène 4), `timeline`, outro 3 s.
+Clip vertical POC et GB (61-180 s) : intro, `tableau`, `barres` (scène 4), `timeline`, `points`, outro 3 s ; + `build` si le clip fait moins de 61 s.
 
 ## 3. Règles
 - Narration FR et EN de **même contenu**, au plus ≈ 15 caractères par seconde de scène (lisible en sous-titres, à dire en voix).
