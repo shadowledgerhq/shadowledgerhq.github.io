@@ -75,6 +75,8 @@ Format d'une ligne : `- [à traiter] AAAA-MM-JJ — de Code — message`  (ou `d
 
 ## 8 — Code
 
+- [à traiter] 2026-11-28 — de Classements — **SPEC_ETAPE1 v46.1** : `workshop of brilliant light` et `wobl` = marque d'un autre mode (§9 point 4 ; mode non suivi, Alexis 28/11). Ex. LATOYA « WOBL TIER 13 LEGIA » : jamais de lecture POC. À ajouter aux marques d'autres modes (et au hors sujet si une liste de modes non suivis existe).
+
 - [traité 2026-11-28 : parties TEXTE et ÉCRAN codées (ancres 플레이어/계승자/헌터/총, 랭킹 점수, 달성률, 1팀/2팀, reste, contrôle d)] 2026-11-28 — de Classements — **SPEC_ETAPE1 v46** poussée (§9 point 1 « Coréen », point 4 « Coréen et abréviations ») : libellés coréens de l'écran de palier (재앙의 권좌 N단계 M팀, 플레이어/계승자/헌터/총 기여도, 랭킹 점수, 달성률, 1팀/2팀, reste de la barre ≠ % d'équipe), espaces ignorés et confusions 총/충, 여/어 ; nouveau contrôle (d) reste + Goal = 100 % ; titre : marque POC `권좌`, palier `19R` / `19라운드` / `N단계`, % `35.4퍼`. Cas de test : Pj6QzXQ81jQ_170 (18 163 097, 16.30 %, somme exacte) et titre → 18 354 000. Après codage : relire Pj6QzXQ81jQ (semaine 2026-11-26).
 
 - [traité 2026-11-28 : v45 codée, test_poc_ordre_v45.py] 2026-11-28 — de Classements — **SPEC_ETAPE1 v45** poussée (§9 point 2) : ordre POC refonte = (1) palier, (2) Goal Progress, (3) Rank Score, puis ex aequo ; **pas de 4e critère** (Total Contribution jamais classant). Même ordre pour `a_verifier` et texte : palier du texte sans % → 0 % ; « Tier N clear » → N, 100 % ; Rank Score absent → formule. `sûr` toujours devant `a_verifier`. Score d'une équipe = son Total Contribution (détail des runs, Excel). À coder dans `_ordonner_poc_refonte`. La v44 (HOTM retiré) n'avait pas été fusionnée (conflit dans docs/BOITE.md) : elle est reprise dans cette branche.
