@@ -23,7 +23,7 @@ from semaine import id_semaine, maintenant
 GABARIT = Path(RACINE) / "docs" / "reseaux" / "gabarit-x-mode.svg"
 SITE = "shadowledgerhq.github.io"
 MODES = {  # clé -> (sigle, nom complet, critère FR, critère EN)
-    "poc": ("POC", "Power Of Calamity", "Rank Score", "Rank Score"),
+    "poc": ("POC", "Power Of Calamity", "palier puis Goal Progress", "tier then Goal Progress"),
     "bot": ("BOT", "Battlefield Of Time", "chrono le plus court", "fastest time"),
     "gb": ("GB", "Guild Boss", "Rage Count (RC)", "Rage Count (RC)"),
     "hotm": ("HOTM", "Hall Of The Monarchs", "points par porte", "points per gate"),
@@ -47,9 +47,44 @@ def temps(s):
     return f"{ms // 60000}:{ms % 60000 // 1000:02d}.{ms % 1000:03d}"
 
 
+class Brut(str):
+    """Valeur de champ déjà balisée (SVG) : `remplir` ne l'échappe pas."""
+
+
+def pct_txt(g):
+    """Goal Progress : 2 décimales au plus, zéros de fin retirés, virgule (35,4 % ; 16,3 % ; 100 %)."""
+    return (f"{g:.2f}".rstrip("0").rstrip(".")).replace(".", ",")
+
+
+def palier_goal(ligne):
+    """(palier, Goal Progress en %) d'une ligne POC refonte : écran de palier (`runs_detail` : tier, goal_progress) quand il y est ; sinon déduits du
+    Rank Score (palier = ⌊RS / 1e6⌋ + 1, % = reste / 1e4), sauf un multiple exact de 1e6 venu d'un « Tier N 100% » (notes `palier et % du titre`
+    ou `clear`) : palier N, 100 %."""
+    rs = ligne["score"]["total"]
+    details = [r for r in (ligne.get("runs_detail") or []) if isinstance(r.get("tier"), int)]
+    if details:
+        palier = max(r["tier"] for r in details)
+        buts = [r["goal_progress"] for r in details if r["tier"] == palier and isinstance(r.get("goal_progress"), (int, float))]
+        if buts:
+            return palier, max(buts)
+    notes = ligne.get("notes") or ""
+    if rs and rs % 1_000_000 == 0 and ("palier et % du titre" in notes or "clear" in notes):
+        return int(rs // 1_000_000), 100.0
+    return int(rs // 1_000_000) + 1, (rs % 1_000_000) / 10_000
+
+
+def score_poc(ligne):
+    """(« Palier N · X,X % », Rank Score en entier) : ordre du classement du 28/11 (CONTEXTE §3), Rank Score en petit à côté."""
+    palier, but = palier_goal(ligne)
+    return f"Palier {palier} · {pct_txt(but)} %", entier(ligne["score"]["total"])
+
+
 def score_txt(ligne, mode):
     sc = ligne["score"]
     v, unite = sc["total"], sc.get("unit")
+    if mode == "poc" and unite == "rank_score":
+        principal, rs = score_poc(ligne)
+        return f"{principal} (Rank Score {rs})"
     if mode == "bot" or unite == "seconds":
         return temps(v)
     if mode == "gb":
@@ -92,7 +127,7 @@ def remplir(svg, champs):
     if champs.get("critere_fr") == champs.get("critere_en"):  # un seul critère si FR = EN
         svg = svg.replace("{{critere_fr}} / {{critere_en}}", "{{critere_fr}}")
     for k, v in champs.items():
-        svg = svg.replace("{{" + k + "}}", escape(str(v)))
+        svg = svg.replace("{{" + k + "}}", v if isinstance(v, Brut) else escape(str(v)))
     return svg
 
 
@@ -111,7 +146,11 @@ def svg_mode(gabarit, mode, lignes, semaine, meta):
     for i in range(3):
         l = lignes[i] if i < len(lignes) else None
         champs[f"p{i + 1}"] = nom_txt(l) if l else "—"
-        champs[f"s{i + 1}"] = score_txt(l, mode) if l else ""
+        if l and mode == "poc" and l["score"].get("unit") == "rank_score":
+            principal, rs = score_poc(l)
+            champs[f"s{i + 1}"] = Brut(f'{escape(principal)}<tspan dx="20" font-size="30" font-weight="400" fill-opacity=".6">{escape(rs)}</tspan>')
+        else:
+            champs[f"s{i + 1}"] = score_txt(l, mode) if l else ""
         rangs.append(l["rank"] if l else i + 1)
     svg = remplir(gabarit, champs)
     for y, r in zip((450, 580, 710), rangs):  # numéros de rang (ex aequo : 1, 1, 3)

@@ -36,7 +36,7 @@ def test_formats_scores():
     assert post_x.score_txt(_l(1, "x", 19.5, "seconds"), "bot") == "0:19.500"
     assert post_x.score_txt(_l(1, "x", 61.004, "seconds"), "bot") == "1:01.004"
     assert post_x.score_txt(_l(1, "x", 293, "rage_count"), "gb") == "293 RC"
-    assert post_x.score_txt(_l(1, "x", 1234567, "rank_score"), "poc") == "1 234 567"
+    assert post_x.score_txt(_l(1, "x", 1234567, "rank_score"), "poc") == "Palier 2 · 23,46 % (Rank Score 1 234 567)"
     assert post_x.score_txt(_l(1, "x", 987654, "points"), "hotm") == "987 654 pts"
 
 
@@ -47,7 +47,7 @@ def test_generation_complete():
         assert sortie == Path(tmp) / "exports" / w / "x"
         assert len(rendus) == 4                                          # POC, BOT, GB, HOTM (porte 2 a une ligne sûre)
         alt = (sortie / "alt.txt").read_text(encoding="utf-8")
-        assert "POC top 3, semaine du 12 novembre 2026 : 1 Ann & <Bob> 1 234 567" in alt
+        assert "POC top 3, semaine du 12 novembre 2026 : 1 Ann & <Bob> Palier 2 · 23,46 % (Rank Score 1 234 567)" in alt
         assert "Cy" not in alt and "Dee" not in alt                      # a_verifier / sans rang : jamais affichés
         assert "1 Gus 293 RC, 1 Hal 293 RC, 3 Ike 100 RC" in alt         # ex aequo conservés
         assert "porte 1 : aucune ligne sûre ; porte 2 : 1 Jo 987 654 pts" in alt
@@ -92,3 +92,19 @@ def test_classement_sans_ligne_sure_pas_d_image_et_tout_vide():
         assert post_x.generer(w, Donnees(tempfile.mkdtemp())) == (None, [])
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
+
+
+def test_poc_palier_goal_progress():
+    """Réseaux 28/11 : « Palier N · X,X % » + Rank Score en petit ; écran de palier prioritaire, sinon déduit du Rank Score."""
+    ligne = lambda rs, notes="", detail=None: {**_l(1, "Willian", rs, "rank_score"), "notes": notes, "runs_detail": detail or []}
+    assert post_x.score_poc(ligne(18_354_000)) == ("Palier 19 · 35,4 %", "18 354 000")
+    assert post_x.score_poc(ligne(18_163_097, detail=[{"tier": 19, "goal_progress": 16.30}, {"tier": 18, "goal_progress": 99.0}])) == ("Palier 19 · 16,3 %", "18 163 097")
+    assert post_x.score_poc(ligne(17_000_000, "palier et % du titre"))[0] == "Palier 17 · 100 %"
+    assert post_x.score_poc(ligne(17_000_000, "palier du titre : clear"))[0] == "Palier 17 · 100 %"
+    assert post_x.score_poc(ligne(17_000_000))[0] == "Palier 18 · 0 %"                   # multiple exact sans titre « N 100% » : formule
+    import xml.dom.minidom
+    g = post_x.GABARIT.read_text(encoding="utf-8")
+    svg = post_x.svg_mode(g, "poc", [{**ligne(18_354_000), "rank": 1}], "2026-11-26", {})
+    xml.dom.minidom.parseString(svg)
+    assert "Palier 19 · 35,4 %<tspan" in svg and ">18 354 000</tspan>" in svg
+    assert "Palier 19 · 35,4 % (Rank Score 18 354 000)" in post_x.alt_mode("poc", [{**ligne(18_354_000), "rank": 1}], "2026-11-26")
