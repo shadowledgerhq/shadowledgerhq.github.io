@@ -1,5 +1,5 @@
 {
- "_doc": "Vérités terrain des compétences de SJW (SPEC_ETAPE2 v15-v16), jugées à l'œil par la discussion 2 le 29/11/2026 : tuile = zone zones.<mode>.competences.sjw.skills.<slot> de l'image ; icône = data/icons/sjw_skills/<id>.png. Confiance « moyenne » = même glyphe et même élément, sans 2e source. Non classées (ambiguës) : skill_2 (traits : dagger-toss-* ou rune--severing-flash / silent-strike / veiled-strike / quickstrike), skill_1 eau de zFsAGI_xyOQ (anneau en orbite : aucune icône deaths-dance eau dans la banque), QTE à pastille grise.",
+ "_doc": "Vérités terrain des compétences de SJW (SPEC_ETAPE2 v15-v16), jugées à l'œil par la discussion 2 le 29/11/2026 : tuile = zone zones.<mode>.competences.sjw.skills.<slot> de l'image ; icône = data/icons/sjw_skills/<id>.png. Confiance « moyenne » = même glyphe et même élément, sans 2e source. Non classées (ambiguës) : skill_2 (traits : dagger-toss-* ou rune--severing-flash / silent-strike / veiled-strike / quickstrike), skill_1 eau de zFsAGI_xyOQ (anneau en orbite : aucune icône deaths-dance eau dans la banque), QTE à pastille grise. Ajout v19 (29/11) : 16 tuiles skill_1/skill_2 (14 BOT ténèbres, 2 POC eau) ; « recadrage »: true = l'image est déjà la tuile (recadrage du passage builds 2026-11-12, spec 11), à comparer entière. Règle de famille : étoile-shuriken = rune--*-kick (parent piercing-thrust) ; trait long barré = phantom-strike (rune--silent-strike ténèbres, veiled-strike eau, severing-flash feu, quickstrike vent, blitzstrike lumière), distinct de dagger-toss (lame + éclair) ; anneau en orbite eau = rune--torrent-cleave (correction : il existe bien une variante eau de deaths-dance). Recadrages vides de 2AJljDc_nN4 (skill_1/skill_2 = chemise, pas de tuile) : aucune vérité, à revoir après relance.",
  "tuiles": [
   {
    "image": "docs/essais/composition/poc_competences_ja.png",
@@ -112,6 +112,168 @@
    "id": "qte--foulee-de-lombre",
    "confiance": "forte",
    "indice": "flèche-éclair"
+  },
+  {
+   "image": "data/builds/2026-11-12/bot/_crops/bot-2026-11-12-2oendtlUxUE-1_sjw_skills_sjw_skill_1.jpg",
+   "recadrage": true,
+   "mode": "bot",
+   "slot": "skill_1",
+   "id": "rune--silent-strike",
+   "confiance": "moyenne",
+   "indice": "trait long barré d’éclats, pastille ténèbres"
+  },
+  {
+   "image": "data/builds/2026-11-12/bot/_crops/bot-2026-11-12-2oendtlUxUE-1_sjw_skills_sjw_skill_2.jpg",
+   "recadrage": true,
+   "mode": "bot",
+   "slot": "skill_2",
+   "id": "rune--darkness-obliteration-kick",
+   "confiance": "moyenne",
+   "indice": "étoile-shuriken avec orbite, pastille ténèbres"
+  },
+  {
+   "image": "data/builds/2026-11-12/bot/_crops/bot-2026-11-12-5MI-RLj7FSk-1_sjw_skills_sjw_skill_1.jpg",
+   "recadrage": true,
+   "mode": "bot",
+   "slot": "skill_1",
+   "id": "rune--silent-strike",
+   "confiance": "moyenne",
+   "indice": "trait long barré d’éclats, pastille ténèbres"
+  },
+  {
+   "image": "data/builds/2026-11-12/bot/_crops/bot-2026-11-12-5MI-RLj7FSk-1_sjw_skills_sjw_skill_2.jpg",
+   "recadrage": true,
+   "mode": "bot",
+   "slot": "skill_2",
+   "id": "rune--darkness-obliteration-kick",
+   "confiance": "moyenne",
+   "indice": "étoile-shuriken avec orbite, pastille ténèbres"
+  },
+  {
+   "image": "data/builds/2026-11-12/bot/_crops/bot-2026-11-12-Bi5TrN5d1_E-1_sjw_skills_sjw_skill_1.jpg",
+   "recadrage": true,
+   "mode": "bot",
+   "slot": "skill_1",
+   "id": "rune--silent-strike",
+   "confiance": "moyenne",
+   "indice": "trait long barré d’éclats, pastille ténèbres"
+  },
+  {
+   "image": "data/builds/2026-11-12/bot/_crops/bot-2026-11-12-Bi5TrN5d1_E-1_sjw_skills_sjw_skill_2.jpg",
+   "recadrage": true,
+   "mode": "bot",
+   "slot": "skill_2",
+   "id": "rune--darkness-obliteration-kick",
+   "confiance": "moyenne",
+   "indice": "étoile-shuriken avec orbite, pastille ténèbres"
+  },
+  {
+   "image": "data/builds/2026-11-12/bot/_crops/bot-2026-11-12-DuXEITpoJWg-1_sjw_skills_sjw_skill_1.jpg",
+   "recadrage": true,
+   "mode": "bot",
+   "slot": "skill_1",
+   "id": "rune--silent-strike",
+   "confiance": "moyenne",
+   "indice": "trait long barré d’éclats, pastille ténèbres"
+  },
+  {
+   "image": "data/builds/2026-11-12/bot/_crops/bot-2026-11-12-DuXEITpoJWg-1_sjw_skills_sjw_skill_2.jpg",
+   "recadrage": true,
+   "mode": "bot",
+   "slot": "skill_2",
+   "id": "rune--darkness-obliteration-kick",
+   "confiance": "moyenne",
+   "indice": "étoile-shuriken avec orbite, pastille ténèbres"
+  },
+  {
+   "image": "data/builds/2026-11-12/bot/_crops/bot-2026-11-12-Lt84IhMjBvM-1_sjw_skills_sjw_skill_1.jpg",
+   "recadrage": true,
+   "mode": "bot",
+   "slot": "skill_1",
+   "id": "rune--silent-strike",
+   "confiance": "moyenne",
+   "indice": "trait long barré d’éclats, pastille ténèbres"
+  },
+  {
+   "image": "data/builds/2026-11-12/bot/_crops/bot-2026-11-12-Lt84IhMjBvM-1_sjw_skills_sjw_skill_2.jpg",
+   "recadrage": true,
+   "mode": "bot",
+   "slot": "skill_2",
+   "id": "rune--darkness-obliteration-kick",
+   "confiance": "moyenne",
+   "indice": "étoile-shuriken avec orbite, pastille ténèbres"
+  },
+  {
+   "image": "data/builds/2026-11-12/bot/_crops/bot-2026-11-12-a-923ClD9Rc-1_sjw_skills_sjw_skill_1.jpg",
+   "recadrage": true,
+   "mode": "bot",
+   "slot": "skill_1",
+   "id": "rune--darkness-obliteration-kick",
+   "confiance": "moyenne",
+   "indice": "étoile-shuriken avec orbite, pastille ténèbres"
+  },
+  {
+   "image": "data/builds/2026-11-12/bot/_crops/bot-2026-11-12-a-923ClD9Rc-1_sjw_skills_sjw_skill_2.jpg",
+   "recadrage": true,
+   "mode": "bot",
+   "slot": "skill_2",
+   "id": "rune--silent-strike",
+   "confiance": "moyenne",
+   "indice": "trait long barré d’éclats, pastille ténèbres"
+  },
+  {
+   "image": "data/builds/2026-11-12/bot/_crops/bot-2026-11-12-tOzRUlmZ2JI-1_sjw_skills_sjw_skill_1.jpg",
+   "recadrage": true,
+   "mode": "bot",
+   "slot": "skill_1",
+   "id": "rune--darkness-obliteration-kick",
+   "confiance": "moyenne",
+   "indice": "étoile-shuriken avec orbite, pastille ténèbres"
+  },
+  {
+   "image": "data/builds/2026-11-12/bot/_crops/bot-2026-11-12-tOzRUlmZ2JI-1_sjw_skills_sjw_skill_2.jpg",
+   "recadrage": true,
+   "mode": "bot",
+   "slot": "skill_2",
+   "id": "rune--silent-strike",
+   "confiance": "moyenne",
+   "indice": "trait long barré d’éclats, pastille ténèbres"
+  },
+  {
+   "image": "data/builds/2026-11-12/bot/_crops/bot-2026-11-12-znpyCNWml3I-1_sjw_skills_sjw_skill_1.jpg",
+   "recadrage": true,
+   "mode": "bot",
+   "slot": "skill_1",
+   "id": "rune--darkness-obliteration-kick",
+   "confiance": "moyenne",
+   "indice": "étoile-shuriken avec orbite, pastille ténèbres"
+  },
+  {
+   "image": "data/builds/2026-11-12/bot/_crops/bot-2026-11-12-znpyCNWml3I-1_sjw_skills_sjw_skill_2.jpg",
+   "recadrage": true,
+   "mode": "bot",
+   "slot": "skill_2",
+   "id": "rune--silent-strike",
+   "confiance": "moyenne",
+   "indice": "trait long barré d’éclats, pastille ténèbres"
+  },
+  {
+   "image": "data/builds/2026-11-12/poc/_crops/poc-2026-11-12-zFsAGI_xyOQ-1_sjw_skills_sjw_skill_1.jpg",
+   "recadrage": true,
+   "mode": "poc",
+   "slot": "skill_1",
+   "id": "rune--torrent-cleave",
+   "confiance": "moyenne",
+   "indice": "anneau en orbite autour d’un éclat, pastille eau (parent deaths-dance)"
+  },
+  {
+   "image": "data/builds/2026-11-12/poc/_crops/poc-2026-11-12-zFsAGI_xyOQ-1_sjw_skills_sjw_skill_2.jpg",
+   "recadrage": true,
+   "mode": "poc",
+   "slot": "skill_2",
+   "id": "rune--veiled-strike",
+   "confiance": "moyenne",
+   "indice": "trait long barré d’éclats, pastille eau (parent phantom-strike)"
   }
  ]
 }

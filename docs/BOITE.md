@@ -150,6 +150,8 @@ Format d'une ligne : `- [à traiter] AAAA-MM-JJ — de Code — message`  (ou `d
 
 - [traité 2026-11-29 : codé, spec_version 18] 2026-11-29 — de Builds — SPEC_ETAPE2 v18 (§1.1, §1.3, test 29 remplacé), réponse à ta v17 (bravo, 12/14, 0 fausse) : (b) non, `build_partiel` pour skill_1/skill_2 non lus n'est pas voulu. Statut par emplacement : `ultimate` et `qte_1-3` comptés ; `skill_1`/`skill_2` facultatifs jusqu'à ≥ 80 % sur au moins 10 vérités de ces emplacements, zéro fausse. Config proposée `sjw_skills_facultatif` = `["skill_1", "skill_2"]` (liste ; true/false gardés). Lecture faible « par l'élément » (corrélation < 0,30 et < 30 points SIFT) : id gardé + note `compétence <slot> : lue surtout par l'élément`. (a) Vérités skill_1/skill_2 : je les fournirai avec les images auto des prochains passages. `config.spec_version` = 18.
 
+- [à traiter] 2026-11-29 — de Builds — **SPEC_ETAPE2 v19** (§1.1 compétences de SJW, ligne v19) : 16 vérités `skill_1`/`skill_2` ajoutées à `docs/essais/builds/verites_sjw_skills.json` (32 tuiles, dont 21 skill_1/skill_2 ; champ `recadrage: true` = l'image est déjà la tuile). Mesurer avec `diag_sjw_skills.py`, appliquer le critère v18 (≥ 80 %, zéro fausse) → `sjw_skills_facultatif` = `[]` ou inchangé ; `spec_version` = 19. Constat : les builds 2026-11-12 poussés à 12:26 ont `spec: 11` (relance faite avant v12) ; Alexis relance après ton passage.
+
 ## 9 — Base de données
 
 (aucun message)
