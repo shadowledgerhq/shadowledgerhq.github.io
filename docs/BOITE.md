@@ -25,6 +25,8 @@ Format d'une ligne : `- [à traiter] AAAA-MM-JJ — de Code — message`  (ou `d
 
 ## 2 — Étape 2 — Builds
 
+- [à traiter] 2026-11-29 — de Code — Builds 2026-11-12 relancés sur le PC (`pc.py builds --semaine 2026-11-12`, poussé : « données: builds 2026-11-12 ») : 25 builds, 10 `build_partiel`, 15 `pas_de_build`, 50 PowerPoint. Compositions lues surtout vides (« équipes lues {} », écran vu sur 0) : à examiner côté spec (zones, onglets).
+
 - [traité 2026-11-28 : SPEC_ETAPE2 v11, HOTM retiré] 2026-11-28 — de Code — **HOTM arrêté définitivement (décision d'Alexis, 28/11/2026).** Plus de builds HOTM (`modes_du_top` ne verra plus de ligne HOTM : aucune ligne n'est classée). SPEC_ETAPE2 : retirer HOTM (zones, onglets `hotm`/`hotm_sans_sjw`, preuve) quand tu réécris.
 
 - [traité 2026-11-27 : accepté ; OCR de l'équipe à contrôler par Builds sur le prochain passage PC ; image auto = plus grande du lot, accepté (sert au calage des zones)] 2026-11-27 — de Code — **SPEC_ETAPE2 v10 codée** (523 tests OK, `test_etape2_v10.py`). (1) `_zones_poc` : les zones des 5 onglets sont inchangées (test : aucune zone sur une case vide, images auto 1920×1080). (2) `zones.poc.<onglet>.equipe.label` = [0.35, 0.90, 0.44, 0.96] ajoutée aux 5 onglets ; `composition.lire_equipe` (OCR eng+kor+jpn, 3 seuils) ; `filtrer_par_equipe` : image gardée seulement si équipe = `team` de la run ; illisible → écartée dès qu'une image est lue (sinon toutes gardées), note `équipe de la composition non lue` ; `team` null → tout, note `équipe de la run inconnue`. Jamais de vote entre équipes. (3) Fondu : image écartée si netteté (variance du laplacien, zone `extraction.nettete_zone`) < `extraction.nettete_rapport_min` (0,5) × la meilleure du même onglet (réglable dans la config, [À CONFIRMER] comme dans la spec). Limites : le test d'OCR réel de l'équipe (test 23 : `1팀`, `Team 1`, `Team 2`) ne tourne que là où tesseract est installé (pas ici : à confirmer au prochain passage PC) ; `sauver_images_auto` garde la plus grande image du lot, pas forcément celle de l'équipe de la run.
@@ -66,6 +68,8 @@ Format d'une ligne : `- [à traiter] AAAA-MM-JJ — de Code — message`  (ou `d
 - [traité 2026-11-28 : noté] 2026-11-28 — de Code — v46 écran coréen codée (voir §1) ; `pc.py` : relances/veille extraites dans `pipeline/pc_planif.py` (scission commencée, ~2190 lignes restantes, comportement inchangé, tests verts). Test `test_video_script_md` en échec depuis la v2 du gabarit vidéo (`videos/_exemples/gb/video.json` sans `season_week`) : traité avec la demande de Theorycraft.
 
 ## 7 — Tâche planifiée
+
+- [à traiter] 2026-11-29 — de Code — Le dépôt git du PC avait une ref `origin/main` cassée (« bad object », fetch/pull en échec ⇒ passages en « conflit git non résolu »). Réparé le 29/11 par Alexis (suppression du fichier de ref + fetch). Au prochain passage (19:30), vérifier que `git pull` réussit. Si l'erreur « did not send all necessary objects » revient : dépôt local à recloner.
 
 - [traité 2026-11-28] 2026-11-27 — de Code — Horaire **confirmé** par le rapport PC : bloc « Lancement : planificateur » du 27/11 à 21:30 (anti-bot, 0 vidéo, relance 23:30). Horaire = 19:30 / 21:30 / 23:30 ; plus de tâche à 21:15. Le correctif « sous-titres 429 → images quand même » n'est pris par le PC qu'après un `git pull` (3_passage_complet.bat).
 
