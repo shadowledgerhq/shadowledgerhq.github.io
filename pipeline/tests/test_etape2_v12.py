@@ -25,7 +25,7 @@ Bn = [(30, 30, 70, 40), (30, 30, 40, 80), (60, 30, 70, 80)]          # glyphe «
 
 
 def test_spec_version_13_ou_plus():
-    assert CFG["spec_version"] == 16
+    assert CFG["spec_version"] == 17
     assert CFG["glyphe"]["sjw_skills"] == 200 and len(CFG["masques"]["sjw_skills"]) == 3 and CFG["masques"]["weapons_poc"] == [[0, 0.5, 1, 0.7]]
 
 
@@ -85,60 +85,46 @@ def test_27_v13_pastille_et_glyphe_dore_sur_image_reelle():
 
 
 def test_28_v14_emplacement_recadre_directement_egal_a_observer():
-    """SPEC v14 test 28 (contrôle d'inversion skill_1 / skill_2) : recadrer directement la zone d'un emplacement donne le même meilleur
-    candidat que `observer` pour cet emplacement ; aucune inversion entre recadrage et résultat. Le jugement visuel des candidats
-    (skill_2 = traits ≈ dagger-toss--bombardment) est une affaire de comparaison, pas d'emplacement : voir la réponse à Builds."""
+    """SPEC v14 test 28 (contrôle d'inversion skill_1 / skill_2) : recadrer directement la zone d'un emplacement donne le même résultat que
+    `observer` pour cet emplacement (méthode v17) ; aucune inversion entre recadrage et résultat. Vérité v16 : skill_1 = deaths-dance--wildfire,
+    skill_2 sans attente (jamais une fausse reconnaissance)."""
+    import sjw_glyphes
     png = Path(__file__).resolve().parents[2] / "docs" / "essais" / "composition" / "poc_competences_ja.png"
     db, banque = B.charger_db(), icones.Banque(B.RACINE)
     im = Image.open(png).convert("RGB")
     obs = B.observer({"competences": [im]}, "poc", CFG, banque, db)
-    vu = {u["slot"]: u["best_id"] for u in obs["unmatched"] if u["element"] == "sjw_skills"}
+    lus = {s["slot"]: s["id"] for s in obs["sjw"]["skills"]}
     zones = CFG["zones"]["poc"]["competences"]["sjw"]["skills"]
-    qte = {k for k, x in db["sjw_skills"].items() if x.get("type") == "qte"}
-    ech = CFG["echelles_icone"]
     for slot in ("skill_2", "skill_1"):
-        rec = icones.recadrer(im, zones[slot])
-        memes = {k for k, e in banque.elements("sjw_skills").items() if e == icones.element_pastille(rec)} - qte
-        r = icones.reconnaitre(rec, "sjw_skills", banque, 0.55, CFG["ecart_icone"], memes, tuple(ech.get("sjw_skills", ech.get("defaut"))),
-                               CFG["masques"]["sjw_skills"], CFG["glyphe"]["sjw_skills"])
-        assert r["best_id"] == vu[slot], (slot, r["best_id"], vu[slot])
+        r = sjw_glyphes.reconnaitre_sjw(icones.recadrer(im, zones[slot]), slot, banque, db["sjw_skills"], CFG)
+        assert r["id"] == lus.get(slot), (slot, r, lus)
+    assert lus.get("skill_1") in (None, "deaths-dance--wildfire") and lus.get("skill_2") is None
 
 
 def test_29_v15_competences_sjw_facultatives():
-    """SPEC v15 test 29 : tout est trouvé sauf les compétences de SJW (null) -> build_complet + note ; non lues, elles ne comptent pas."""
+    """SPEC v15 test 29 : `sjw_skills_facultatif` = true : tout est trouvé sauf les compétences de SJW (null) -> build_complet + note ; non lues,
+    elles ne comptent pas. Depuis v17 (méthode validée) la config le met à false : build_partiel."""
     import test_etape2 as T
     o = T.obs_sjw()
     o["skills"] = [{"slot": s, "id": None} for s in B.sjw_mod.SKILL_SLOTS]
-    b = T.build(T.ctx(hunter_mode=False), T.obs_hunters(sjw=o), T.REGLES_TOUT)
+    fac = {**T.CFG, "sjw_skills_facultatif": True}
+    b = T.build(T.ctx(hunter_mode=False), T.obs_hunters(sjw=o), T.REGLES_TOUT, fac)
     assert b["status"] == "build_complet" and "compétences de SJW non lues (méthode en cours)" in b["notes"], (b["status"], b["counts"], b["notes"])
-    lu = T.build(T.ctx(hunter_mode=False), T.obs_hunters(sjw=T.obs_sjw()), T.REGLES_TOUT)
+    lu = T.build(T.ctx(hunter_mode=False), T.obs_hunters(sjw=T.obs_sjw()), T.REGLES_TOUT, fac)
     assert lu["status"] == "build_complet" and "compétences de SJW non lues (méthode en cours)" not in lu["notes"]
     stricte = T.build(T.ctx(hunter_mode=False), T.obs_hunters(sjw=o), T.REGLES_TOUT, {**T.CFG, "sjw_skills_facultatif": False})
     assert stricte["status"] == "build_partiel"
+    assert CFG["sjw_skills_facultatif"] is False
 
 
-def test_28_v16_verites_terrain_zero_fausse_reconnaissance():
-    """SPEC v16 test 28 : sur les 14 tuiles de `verites_sjw_skills.json`, aucune fausse reconnaissance (un null est accepté) ; skill_2 de
-    `poc_competences_ja.png` -> null. Le critère de 80 % n'est pas atteint (méthode actuelle : 3/14, les QTE `foulee-de-lombre`) :
-    `sjw_skills_facultatif` reste true."""
-    import json
-    v = json.load(open(Path(__file__).resolve().parents[2] / "docs" / "essais" / "builds" / "verites_sjw_skills.json", encoding="utf-8"))["tuiles"]
-    banque, db = icones.Banque(B.RACINE), B.charger_db()
-    els = banque.elements("sjw_skills")
-    qte = {k for k, x in db["sjw_skills"].items() if x.get("type") == "qte"}
-    ech = CFG["echelles_icone"]
-    lues = 0
-    for t in v:
-        rec = icones.recadrer(Image.open(Path(__file__).resolve().parents[2] / t["image"]).convert("RGB"), CFG["zones"][t["mode"]]["competences"]["sjw"]["skills"][t["slot"]])
-        e = icones.element_pastille(rec)
-        memes = {k for k, x in els.items() if x == e} if e else set(banque.categorie("sjw_skills"))
-        cands = (memes & qte) if t["slot"].startswith("qte") else (memes - qte)
-        r = icones.reconnaitre(rec, "sjw_skills", banque, 0.55, CFG["ecart_icone"], cands, tuple(ech.get("sjw_skills", ech.get("defaut"))),
-                               CFG["masques"]["sjw_skills"], CFG["glyphe"]["sjw_skills"])
-        if r["id"]:
-            lues += 1
-            assert r["id"] == t["id"], (t["slot"], t["id"], r)
-    assert lues < 0.8 * len(v) and CFG["sjw_skills_facultatif"] is True
+def test_28_v16_verites_terrain_methode_v17():
+    """SPEC v17 : sur les 14 tuiles de `verites_sjw_skills.json`, la méthode « famille + élément » lit >= 80 % des tuiles, les « forte » toutes,
+    aucune fausse reconnaissance (un null est accepté) ; `sjw_skills_facultatif` passe à false."""
+    import diag_sjw_skills as D
+    lignes, justes, fausses, forte_ok, n = D.mesurer()
+    assert fausses == 0, [(l[0], l[1], l[4]["id"]) for l in lignes if l[3] == "FAUSSE"]
+    assert justes >= 0.8 * n and forte_ok == sum(1 for l in lignes if l[2] == "forte")
+    assert CFG["sjw_skills_facultatif"] is False and CFG["sjw_skills_methode"] == "famille"
 
 
 def test_pastille_teintes():

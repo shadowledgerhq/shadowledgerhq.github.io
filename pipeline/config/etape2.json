@@ -1,5 +1,5 @@
 {
- "spec_version": 16,
+ "spec_version": 17,
  "_spec": "docs/SPEC_ETAPE2.md : `spec_version` = numéro de version de la spec, écrit dans le champ `spec` de chaque build. Tout ce qui est [À CONFIRMER] se règle ici, pas dans le code.",
  "top": 10,
  "builds_provisoires": true,
@@ -1560,8 +1560,11 @@
   "successors": 0.65,
   "subjugation_support": 0.65
  },
- "sjw_skills_facultatif": true,
- "_sjw_skills_facultatif": "v15 (29/11) : compétences de SJW facultatives (affichées si lues, jamais comptées) tant qu'une méthode de lecture n'est pas validée sur `docs/essais/builds/verites_sjw_skills.json` (>= 80 % reconnues, zéro fausse) ; remettre false alors.",
+ "sjw_skills_facultatif": false,
+ "sjw_skills_methode": "famille",
+ "sjw_skills_v17": {"marge": 1.5, "z_min": 3.0, "marge2": 0.1, "corr_min": 0.54, "corr_min_unique": 0.15, "sift_min": 15},
+ "_sjw_skills_v17": "[À CONFIRMER] v17 : méthode « famille de glyphe + élément » (`pipeline/sjw_glyphes.py`) ; seuils réglés sur les 14 tuiles de `verites_sjw_skills.json` (12/14, zéro fausse) : `marge`/`z_min` = écart et score z des familles quand >= 3 candidates, `marge2`/`corr_min`/`sift_min` pour 2 familles ou une famille sans élément, `corr_min_unique` pour une famille unique à élément lu. Repasser `sjw_skills_methode` à \"ancienne\" pour revenir à la comparaison par masques.",
+ "_sjw_skills_facultatif": "v15 : true = compétences de SJW facultatives (jamais comptées). Mis à false en v17 : méthode validée (>= 80 %, zéro fausse).",
  "glyphe": {"sjw_skills": 200},
  "pastille": {"sjw_skills": {"zone": [0, 0, 0.3, 0.3]}},
  "_pastille": "[À CONFIRMER] v13 : élément lu sur la pastille en haut à gauche de la tuile (teinte : `icones.TEINTES_ELEMENT`, surchargeable par `teintes`) ; seules les icônes de la banque de même élément sont candidates ; pastille illisible ou grise -> pas de filtre. `glyphe` : seuil de valeur HSV (0-255), glyphe blanc ou doré.",

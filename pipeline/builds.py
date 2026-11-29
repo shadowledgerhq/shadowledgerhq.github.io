@@ -521,8 +521,14 @@ def observer(images, mode, cfg, banque, db=None, ctx_note=None):
     zones_mode = (cfg.get("zones") or {}).get(mode) or {}
     lectures = {}          # (propriétaire, élément, emplacement) -> {"cat", "res": [résultats]}
 
-    def reco(img, zone, cat, restreint=None):
+    def reco(img, zone, cat, restreint=None, slot=None):
         rec = recadrer(img, zone)
+        if cat == "sjw_skills" and slot is not None and cfg.get("sjw_skills_methode") == "famille":        # v17 : famille de glyphe + élément
+            import sjw_glyphes
+            r = sjw_glyphes.reconnaitre_sjw(rec, slot, banque, db.get("sjw_skills", {}), cfg)
+            r["second"] = 0.0
+            r["_img"] = rec
+            return r
         masques = (cfg.get("masques") or {}).get(cat)
         if cat == "weapons" and mode == "poc":              # v12 : bandeau `편성 고정` (formation imposée) au milieu de la carte d'arme
             masques = list(masques or []) + list((cfg.get("masques") or {}).get("weapons_poc") or [])
@@ -540,7 +546,7 @@ def observer(images, mode, cfg, banque, db=None, ctx_note=None):
 
     def lire(imgs, zone, cat, element, owner, slot=None, restreint=None):
         L = lectures.setdefault((owner, element, slot), {"cat": cat, "res": []})
-        L["res"] += [reco(im, zone, cat, restreint) for im in imgs]
+        L["res"] += [reco(im, zone, cat, restreint, slot if cat == "sjw_skills" else None) for im in imgs]
 
     noyaux = lambda slot: {k for k, c in db.get("cores", {}).items() if c.get("slot") == slot} or None
     pieces = lambda slot: {k for k in banque.categorie("artifact_pieces") if k.endswith("--" + slot)}
@@ -616,6 +622,8 @@ def observer(images, mode, cfg, banque, db=None, ctx_note=None):
             obs["unmatched"].append({"element": element, "owner": owner, "slot": slot, "best_id": meilleur["best_id"],
                                      "score": meilleur["score"], "crop": None})
             obs.setdefault("_crops", {})[(owner, element, slot)] = meilleur.get("_img")
+            if meilleur.get("note") and f"compétence {slot} : {meilleur['note']}" not in obs["notes"]:        # v17 : famille connue, variante inconnue
+                obs["notes"].append(f"compétence {slot} : {meilleur['note']}")
         elif ident is not None:
             fort = max(r["score"] for r in L["res"] if r["id"] == ident)
             if fort < _par_categorie(cfg, "seuil_sur", L["cat"], _par_categorie(cfg, "seuil_icone", L["cat"], 0.55) + 0.10) and element not in obs["faibles"]:

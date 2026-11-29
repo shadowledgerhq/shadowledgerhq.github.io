@@ -114,15 +114,26 @@ def element_pastille(image, zone=(0, 0, 0.3, 0.3), teintes=None, minimum=0.03):
     h, w = bgr.shape[:2]
     x0, y0, x1, y1 = zone
     reg = bgr[int(y0 * h):max(int(y0 * h) + 1, int(y1 * h)), int(x0 * w):max(int(x0 * w) + 1, int(x1 * w))]
-    hsv = cv2.cvtColor(reg, cv2.COLOR_BGR2HSV).reshape(-1, 3).astype(float)
-    ok = hsv[(hsv[:, 1] > 0.45 * 255) & (hsv[:, 2] > 0.45 * 255)]
-    if len(ok) < max(4, minimum * len(hsv)):
+    hsv = cv2.cvtColor(reg, cv2.COLOR_BGR2HSV)
+    vif = (hsv[..., 1] > 0.45 * 255) & (hsv[..., 2] > 0.45 * 255)
+    if int(vif.sum()) < max(4, minimum * vif.size):
         return None
-    teinte = float(np.median(ok[:, 0])) * 2                # OpenCV : 0-179 -> degrés
+    # v17 : les rayons dorés d'un glyphe (QTE) débordent dans la zone : on garde la composante d'une teinte d'élément la plus proche du coin
+    # haut-gauche (la pastille), pas la teinte médiane de tout ce qui est saturé.
+    teinte = hsv[..., 0].astype(float) * 2                  # OpenCV : 0-179 -> degrés
+    cands = []
     for nom, plages in (teintes or TEINTES_ELEMENT).items():
-        if any(a <= teinte <= b for a, b in plages):
-            return nom
-    return None
+        m = (vif & np.logical_or.reduce([(teinte >= a) & (teinte <= b) for a, b in plages])).astype(np.uint8)
+        if m.sum() < 4:
+            continue
+        n, _, st, cen = cv2.connectedComponentsWithStats(m, connectivity=8)
+        for i in range(1, n):
+            if st[i][4] >= 4:
+                cands.append((st[i][4], float(cen[i][0] + cen[i][1]), nom))
+    if not cands:
+        return None
+    grand = max(a for a, _, _ in cands)
+    return min((d, nom) for a, d, nom in cands if a >= 0.25 * grand)[1]
 
 
 def _glyphe(bgr, masques, seuil_v, sat_max=0.35, teinte_or=(25, 65)):
