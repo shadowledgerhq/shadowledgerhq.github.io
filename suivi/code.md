@@ -21,6 +21,7 @@
 - Relectures posées jamais faites (`3y8yRhcSq4Y`…), gel de 2026-11-26 le 03/12 01:15 (`pc.geler`), relance PC des builds 2026-11-12 (Alexis), vidéos verticales 608x1080 (accord donné, à régler sur une vraie vidéo).
 - `pc.py` (~2110 lignes) : `pc_planif.py` et `pc_rejets.py` (29/11, s.23) extraits ; reste à scinder : rapports du passage (`signaler_*`, `resume_gb`, `entete_etat`), lecture d'images.
 ## Besoin d'Alexis
+- (29/11, s.23) PC : dépôt git local réparé (ref origin/main cassée : `del .git\refs\remotes\origin\main` + fetch) ; builds 2026-11-12 relancés : 25 builds (10 partiels, 15 sans build), poussés.
 - Attendre 1 à 2 h puis relancer `outils-pc\5_test_antibot.bat` (Firefox ouvert sur YouTube, connecté), puis `3_passage_complet.bat`.
 ## Demandes de modif du skill
 (aucune)
