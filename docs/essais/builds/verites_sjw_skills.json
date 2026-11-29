@@ -1,0 +1,117 @@
+{
+ "_doc": "Vérités terrain des compétences de SJW (SPEC_ETAPE2 v15-v16), jugées à l'œil par la discussion 2 le 29/11/2026 : tuile = zone zones.<mode>.competences.sjw.skills.<slot> de l'image ; icône = data/icons/sjw_skills/<id>.png. Confiance « moyenne » = même glyphe et même élément, sans 2e source. Non classées (ambiguës) : skill_2 (traits : dagger-toss-* ou rune--severing-flash / silent-strike / veiled-strike / quickstrike), skill_1 eau de zFsAGI_xyOQ (anneau en orbite : aucune icône deaths-dance eau dans la banque), QTE à pastille grise.",
+ "tuiles": [
+  {
+   "image": "docs/essais/composition/poc_competences_ja.png",
+   "mode": "poc",
+   "slot": "skill_1",
+   "id": "deaths-dance--wildfire",
+   "confiance": "moyenne",
+   "indice": "anneau en orbite autour d’un éclat, pastille feu"
+  },
+  {
+   "image": "docs/essais/composition/poc_competences_ja.png",
+   "mode": "poc",
+   "slot": "ultimate",
+   "id": "rune--heaven-annihilation",
+   "confiance": "moyenne",
+   "indice": "éclat à griffes en anneau, pastille feu"
+  },
+  {
+   "image": "docs/essais/composition/poc_competences_ja.png",
+   "mode": "poc",
+   "slot": "qte_1",
+   "id": "qte--foulee-de-lombre",
+   "confiance": "forte",
+   "indice": "flèche-éclair dorée, même dessin"
+  },
+  {
+   "image": "docs/essais/composition/auto/poc/zFsAGI_xyOQ_competences_240.png",
+   "mode": "poc",
+   "slot": "ultimate",
+   "id": "rune--surging-tide",
+   "confiance": "moyenne",
+   "indice": "éclat à griffes, pastille eau"
+  },
+  {
+   "image": "docs/essais/composition/auto/poc/zFsAGI_xyOQ_competences_240.png",
+   "mode": "poc",
+   "slot": "qte_1",
+   "id": "qte--foulee-de-lombre",
+   "confiance": "forte",
+   "indice": "flèche-éclair"
+  },
+  {
+   "image": "docs/essais/composition/auto/poc/zFsAGI_xyOQ_competences_240.png",
+   "mode": "poc",
+   "slot": "qte_2",
+   "id": "qte--violent-orage",
+   "confiance": "moyenne",
+   "indice": "soleil, pastille vent"
+  },
+  {
+   "image": "docs/essais/composition/auto/poc/zFsAGI_xyOQ_competences_240.png",
+   "mode": "poc",
+   "slot": "qte_3",
+   "id": "qte--frappe-de-glace",
+   "confiance": "moyenne",
+   "indice": "tourbillon en X, pastille eau"
+  },
+  {
+   "image": "docs/essais/composition/auto/poc/2AJljDc_nN4_competences_232.png",
+   "mode": "poc",
+   "slot": "skill_1",
+   "id": "rune--firestorm-kick",
+   "confiance": "moyenne",
+   "indice": "étoile-shuriken, pastille feu (famille *-kick)"
+  },
+  {
+   "image": "docs/essais/composition/auto/poc/2AJljDc_nN4_competences_232.png",
+   "mode": "poc",
+   "slot": "ultimate",
+   "id": "rune--heaven-annihilation",
+   "confiance": "moyenne",
+   "indice": "éclat à griffes, pastille feu"
+  },
+  {
+   "image": "docs/essais/composition/auto/poc/2AJljDc_nN4_competences_232.png",
+   "mode": "poc",
+   "slot": "qte_1",
+   "id": "qte--foulee-de-lombre",
+   "confiance": "forte",
+   "indice": "flèche-éclair"
+  },
+  {
+   "image": "docs/essais/composition/auto/poc/2AJljDc_nN4_competences_232.png",
+   "mode": "poc",
+   "slot": "qte_2",
+   "id": "qte--violent-orage",
+   "confiance": "moyenne",
+   "indice": "soleil, pastille vent"
+  },
+  {
+   "image": "docs/essais/composition/bot_competences_ja.png",
+   "mode": "bot",
+   "slot": "skill_1",
+   "id": "rune--darkness-obliteration-kick",
+   "confiance": "moyenne",
+   "indice": "étoile-shuriken, pastille ténèbres"
+  },
+  {
+   "image": "docs/essais/composition/bot_competences_ja.png",
+   "mode": "bot",
+   "slot": "ultimate",
+   "id": "rune--void",
+   "confiance": "moyenne",
+   "indice": "éclat à griffes, pastille ténèbres"
+  },
+  {
+   "image": "docs/essais/composition/bot_competences_ja.png",
+   "mode": "bot",
+   "slot": "qte_1",
+   "id": "qte--foulee-de-lombre",
+   "confiance": "forte",
+   "indice": "flèche-éclair"
+  }
+ ]
+}

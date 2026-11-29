@@ -1,5 +1,6 @@
 # SUIVI — 2 Builds — 2026-11-29
 ## Fait
+- Vérités terrain compétences SJW (14 tuiles) + SPEC_ETAPE2 v16 (test 28 corrigé : skill_1 JA = deaths-dance--wildfire)
 - v14 : comparaison par masques ne distingue pas les compétences SJW → SPEC_ETAPE2 v15 : sjw_skills facultatif, vérités terrain à fournir
 - Contrôle v13 : zéro fausse reconnaissance, mais candidats skill_1/skill_2 croisés → SPEC_ETAPE2 v14 ; qte_1 = foulée de l'ombre juste
 - Contrôle v12 : 3 reconnaissances de compétences SJW fausses → SPEC_ETAPE2 v13 (pastille d'élément obligatoire, glyphes dorés, inversion skill_1/skill_2)
@@ -8,15 +9,15 @@
 - SPEC_ETAPE2 v10 : zones POC 5 onglets validées (aucune retouche) sur auto/poc 1920×1080 EN+KR ; zone numéro d'équipe ; images d'une seule équipe par build ; image de fondu écartée
 - v9 : ligne classée garde toujours son build ; v8 (top 10 mixte, champ spec) codée par Code
 ## En cours
-- Code : coder v15 (v14 codée), puis relance PC des builds 2026-11-12
+- Code : essayer une méthode sur les vérités (v16) ; v15 codée (sjw_skills facultatif), puis relance PC des builds 2026-11-12
 ## À faire
-- Vérités terrain compétences SJW (≥ 15 tuiles) → docs/essais/builds/verites_sjw_skills.json
+- Compléter les vérités SJW (skill_2 à traits) avec les images auto des prochains passages
 - Prochain passage PC : lire `blancs_max` (noyaux BOT) dans les traces ; vérifier la lecture de l'équipe (1팀 / Team 1 / Team 2, test 23) et les images écartées pour fondu
 - Après v12 : recontrôler les builds 12/11 ; trancher les 6 « composition non filmée » (auto/<mode>/_non_vu/) ; zones GB depuis auto/gb/
 - Builds POC 19/11 (refonte) : 2 builds par ligne, un par équipe, à contrôler au premier passage
 - Zones POC subjugation : dès qu'une image existe
 - Recaler min_corr_remanentes sur des vidéos 1080p
 ## Besoin d'Alexis
-- Relancer les builds sur le PC quand Code aura poussé v15 (py -3 pipeline\pc.py builds --semaine 2026-11-12)
+- Relancer les builds sur le PC (v15 codée : possible dès maintenant) (py -3 pipeline\pc.py builds --semaine 2026-11-12)
 ## Demandes de modif du skill
 - rien
