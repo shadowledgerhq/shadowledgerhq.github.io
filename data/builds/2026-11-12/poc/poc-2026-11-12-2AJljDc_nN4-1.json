@@ -1,5 +1,5 @@
 {
-  "spec": 3,
+  "spec": 11,
   "run_id": "poc-2026-11-12-2AJljDc_nN4",
   "run_index": 1,
   "week": "2026-11-12",
@@ -78,7 +78,7 @@
       },
       {
         "slot": "earrings",
-        "set_id": "set-of-chaotic-desire",
+        "set_id": null,
         "level": null
       }
     ],
@@ -199,7 +199,7 @@
         },
         {
           "slot": "necklace",
-          "set_id": null,
+          "set_id": "set-of-noble-flesh",
           "level": null
         },
         {
@@ -248,12 +248,12 @@
       "artifacts": [
         {
           "slot": "helmet",
-          "set_id": null,
+          "set_id": "set-of-glorious-arrogance",
           "level": null
         },
         {
           "slot": "chestplate",
-          "set_id": null,
+          "set_id": "set-of-glorious-arrogance",
           "level": null
         },
         {
@@ -263,27 +263,27 @@
         },
         {
           "slot": "boots",
-          "set_id": null,
+          "set_id": "set-of-glorious-arrogance",
           "level": null
         },
         {
           "slot": "necklace",
-          "set_id": null,
+          "set_id": "set-of-glorious-arrogance",
           "level": null
         },
         {
           "slot": "bracelet",
-          "set_id": null,
+          "set_id": "set-of-glorious-arrogance",
           "level": null
         },
         {
           "slot": "ring",
-          "set_id": null,
+          "set_id": "set-of-glorious-arrogance",
           "level": null
         },
         {
           "slot": "earrings",
-          "set_id": "set-of-kamishs-obession",
+          "set_id": "set-of-chaotic-desire",
           "level": null
         }
       ],
@@ -317,42 +317,42 @@
       "artifacts": [
         {
           "slot": "helmet",
-          "set_id": null,
+          "set_id": "set-of-kamishs-obession",
           "level": null
         },
         {
           "slot": "chestplate",
-          "set_id": null,
+          "set_id": "set-of-kamishs-obession",
           "level": null
         },
         {
           "slot": "gloves",
-          "set_id": null,
+          "set_id": "set-of-kamishs-obession",
           "level": null
         },
         {
           "slot": "boots",
-          "set_id": null,
+          "set_id": "set-of-kamishs-obession",
           "level": null
         },
         {
           "slot": "necklace",
-          "set_id": "set-of-glorious-arrogance",
+          "set_id": null,
           "level": null
         },
         {
           "slot": "bracelet",
-          "set_id": null,
+          "set_id": "set-of-kamishs-obession",
           "level": null
         },
         {
           "slot": "ring",
-          "set_id": null,
+          "set_id": "set-of-kamishs-obession",
           "level": null
         },
         {
           "slot": "earrings",
-          "set_id": null,
+          "set_id": "set-of-kamishs-obession",
           "level": null
         }
       ],
@@ -384,11 +384,6 @@
         "tiers": []
       },
       {
-        "set_id": "set-of-chaotic-desire",
-        "pieces": 1,
-        "tiers": []
-      },
-      {
         "set_id": "set-of-the-architects-blue-poison",
         "pieces": 6,
         "tiers": [
@@ -399,29 +394,34 @@
     "hunter_1": [
       {
         "set_id": "set-of-noble-flesh",
+        "pieces": 8,
+        "tiers": [
+          4,
+          8
+        ]
+      }
+    ],
+    "hunter_2": [
+      {
+        "set_id": "set-of-chaotic-desire",
+        "pieces": 1,
+        "tiers": []
+      },
+      {
+        "set_id": "set-of-glorious-arrogance",
         "pieces": 7,
         "tiers": [
           4
         ]
       }
     ],
-    "hunter_2": [
-      {
-        "set_id": "set-of-glorious-arrogance",
-        "pieces": 1,
-        "tiers": []
-      },
-      {
-        "set_id": "set-of-kamishs-obession",
-        "pieces": 1,
-        "tiers": []
-      }
-    ],
     "hunter_3": [
       {
-        "set_id": "set-of-glorious-arrogance",
-        "pieces": 1,
-        "tiers": []
+        "set_id": "set-of-kamishs-obession",
+        "pieces": 7,
+        "tiers": [
+          4
+        ]
       }
     ]
   },
@@ -445,13 +445,12 @@
     "stats": {}
   },
   "subjugation_support": null,
-  "proof": null,
   "statues": null,
   "gems": null,
   "found": {
     "sjw": true,
     "sjw_weapons": null,
-    "sjw_artifacts": true,
+    "sjw_artifacts": null,
     "sjw_cores": true,
     "sjw_stats": null,
     "sjw_skills": null,
@@ -464,21 +463,20 @@
     "shadows": true,
     "successor": null,
     "subjugation_support": null,
-    "proof": null,
     "successor_stats": null,
     "statues": null,
     "gems": null
   },
   "counts": {
     "sjw_weapons": "0/2",
-    "sjw_artifacts": "8/8",
+    "sjw_artifacts": "7/8",
     "sjw_cores": "3/3",
     "sjw_stats": "0/15",
     "sjw_skills": "0/6",
     "blessings": "0/8",
     "hunters": "2/3",
     "weapons": "3/3",
-    "artifacts": "10/24",
+    "artifacts": "23/24",
     "cores": "9/9",
     "stats": "0/45",
     "shadows": "3/3"
@@ -490,7 +488,7 @@
       "owner": "sjw",
       "slot": 0,
       "best_id": "radiru-clans-double-edged-spear",
-      "score": 0.637,
+      "score": 0.636,
       "crop": "data/builds/2026-11-12/poc/_crops/poc-2026-11-12-2AJljDc_nN4-1_sjw_weapons_sjw_0.jpg"
     },
     {
@@ -506,7 +504,7 @@
       "owner": "successor",
       "slot": null,
       "best_id": "myro",
-      "score": 0.489,
+      "score": 0.488,
       "crop": "data/builds/2026-11-12/poc/_crops/poc-2026-11-12-2AJljDc_nN4-1_successor_successor.jpg"
     },
     {
@@ -518,27 +516,43 @@
       "crop": "data/builds/2026-11-12/poc/_crops/poc-2026-11-12-2AJljDc_nN4-1_hunters_hunter_3.jpg"
     },
     {
+      "element": "sjw_artifacts",
+      "owner": "sjw",
+      "slot": "earrings",
+      "best_id": "set-of-the-architects-blue-poison--earrings",
+      "score": 0.611,
+      "crop": "data/builds/2026-11-12/poc/_crops/poc-2026-11-12-2AJljDc_nN4-1_sjw_artifacts_sjw_earrings.jpg"
+    },
+    {
+      "element": "artifacts",
+      "owner": "hunter_3",
+      "slot": "necklace",
+      "best_id": "set-of-the-architects-blue-poison--necklace",
+      "score": 0.512,
+      "crop": "data/builds/2026-11-12/poc/_crops/poc-2026-11-12-2AJljDc_nN4-1_artifacts_hunter_3_necklace.jpg"
+    },
+    {
       "element": "sjw_skills",
       "owner": "sjw",
       "slot": "ultimate",
-      "best_id": "sonic-stream--magnifying-slashes",
-      "score": 0.386,
+      "best_id": "rune--blitzstrike",
+      "score": 0.362,
       "crop": "data/builds/2026-11-12/poc/_crops/poc-2026-11-12-2AJljDc_nN4-1_sjw_skills_sjw_ultimate.jpg"
     },
     {
       "element": "sjw_skills",
       "owner": "sjw",
       "slot": "skill_2",
-      "best_id": "vital-strike--hone-in",
-      "score": 0.407,
+      "best_id": "sonic-stream--magnifying-slashes",
+      "score": 0.41,
       "crop": "data/builds/2026-11-12/poc/_crops/poc-2026-11-12-2AJljDc_nN4-1_sjw_skills_sjw_skill_2.jpg"
     },
     {
       "element": "sjw_skills",
       "owner": "sjw",
       "slot": "skill_1",
-      "best_id": "sonic-stream--sonic-explosion",
-      "score": 0.427,
+      "best_id": "sonic-stream--magnifying-slashes",
+      "score": 0.461,
       "crop": "data/builds/2026-11-12/poc/_crops/poc-2026-11-12-2AJljDc_nN4-1_sjw_skills_sjw_skill_1.jpg"
     },
     {
@@ -553,8 +567,8 @@
       "element": "sjw_skills",
       "owner": "sjw",
       "slot": "qte_2",
-      "best_id": "qte--eviction",
-      "score": 0.48,
+      "best_id": "qte--extinction",
+      "score": 0.475,
       "crop": "data/builds/2026-11-12/poc/_crops/poc-2026-11-12-2AJljDc_nN4-1_sjw_skills_sjw_qte_2.jpg"
     },
     {
@@ -562,7 +576,7 @@
       "owner": "sjw",
       "slot": "qte_1",
       "best_id": "qte--foulee-de-lombre",
-      "score": 0.548,
+      "score": 0.542,
       "crop": "data/builds/2026-11-12/poc/_crops/poc-2026-11-12-2AJljDc_nN4-1_sjw_skills_sjw_qte_1.jpg"
     },
     {
@@ -593,7 +607,7 @@
   },
   "plafonds": [],
   "erreurs": [],
-  "notes": "ligne non classée (score provisoire); hunter_1 reconnu par sa carte, icône lue : aucune (118 correspondances); hunter_2 reconnu par sa carte, icône lue : aucune (134 correspondances); shadow_2 reconnu par sa carte, icône lue : kaisel (66 correspondances); shadow_3 reconnu par sa carte, icône lue : brute (87 correspondances); pièce isolée : necklace (sjw); pièce isolée : earrings (sjw); conflit : artifacts; conflit : blessings; arme d'un autre chasseur; reconnaissance faible : shadows; reconnaissance faible : weapons; reconnaissance faible : sjw_artifacts; reconnaissance faible : artifacts",
+  "notes": "ligne non classée (score provisoire); hunter_1 reconnu par sa carte, icône lue : aucune (122 correspondances); hunter_2 reconnu par sa carte, icône lue : aucune (135 correspondances); shadow_1 reconnu par sa carte, icône lue : beru (292 correspondances); shadow_2 reconnu par sa carte, icône lue : kaisel (61 correspondances); shadow_3 reconnu par sa carte, icône lue : brute (90 correspondances); pièce isolée : necklace (sjw); pièce isolée : earrings (hunter_2); équipe de la run inconnue; conflit : blessings; arme d'un autre chasseur; reconnaissance faible : shadows; reconnaissance faible : weapons; reconnaissance faible : sjw_artifacts; reconnaissance faible : artifacts",
   "sources": [
     {
       "type": "video",

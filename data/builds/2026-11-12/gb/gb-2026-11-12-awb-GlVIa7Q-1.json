@@ -1,23 +1,31 @@
 {
-  "spec": 3,
+  "spec": 11,
   "run_id": "gb-2026-11-12-awb-GlVIa7Q",
   "run_index": 1,
   "week": "2026-11-12",
   "mode": "gb",
   "gate": null,
   "hunter_mode": null,
-  "rank": 2,
-  "line_provisional": false,
-  "provisional_rank": null,
+  "rank": null,
+  "line_provisional": true,
+  "provisional_rank": 3,
   "player": "Ahmad1195",
   "channel_id": "UCuKvtm3f62VN1_katl-WtsA",
   "video_id": "awb-GlVIa7Q",
-  "t_result": 240,
+  "t_result": 227,
   "t_composition": null,
   "team": 1,
-  "rules": null,
+  "element": "light",
+  "rules": {
+    "week": "2026-11-12",
+    "sjw": true,
+    "sjw_skills": null,
+    "blessings": null,
+    "shadows": null,
+    "successor": null
+  },
   "status": "pas_de_build",
-  "confidence": "sur",
+  "confidence": "a_verifier",
   "sjw": null,
   "hunters": [
     {
@@ -463,14 +471,13 @@
     "stats": {}
   },
   "subjugation_support": null,
-  "proof": null,
   "statues": null,
   "gems": null,
   "found": {
-    "sjw": null,
-    "sjw_weapons": null,
-    "sjw_artifacts": null,
-    "sjw_cores": null,
+    "sjw": false,
+    "sjw_weapons": false,
+    "sjw_artifacts": false,
+    "sjw_cores": false,
     "sjw_stats": null,
     "sjw_skills": null,
     "blessings": null,
@@ -482,7 +489,6 @@
     "shadows": null,
     "successor": null,
     "subjugation_support": null,
-    "proof": null,
     "successor_stats": null,
     "statues": null,
     "gems": null
@@ -498,10 +504,10 @@
   "found_at": {},
   "unmatched": [],
   "attendus": {
-    "sjw": "fac",
-    "sjw_weapons": "fac",
-    "sjw_artifacts": "fac",
-    "sjw_cores": "fac",
+    "sjw": true,
+    "sjw_weapons": true,
+    "sjw_artifacts": true,
+    "sjw_cores": true,
     "sjw_stats": "fac",
     "sjw_skills": "fac",
     "blessings": "fac",
@@ -513,12 +519,9 @@
     "shadows": "fac",
     "successor": "fac"
   },
-  "plafonds": [
-    "règles gb inconnues",
-    "analyse en cours"
-  ],
+  "plafonds": [],
   "erreurs": [],
-  "notes": "composition GB non décrite; images de composition non disponibles",
+  "notes": "ligne non classée (score provisoire); composition GB non décrite; images de composition non disponibles",
   "sources": [
     {
       "type": "video",
