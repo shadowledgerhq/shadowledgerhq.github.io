@@ -25,7 +25,7 @@ Bn = [(30, 30, 70, 40), (30, 30, 40, 80), (60, 30, 70, 80)]          # glyphe «
 
 
 def test_spec_version_13_ou_plus():
-    assert CFG["spec_version"] == 15
+    assert CFG["spec_version"] == 16
     assert CFG["glyphe"]["sjw_skills"] == 200 and len(CFG["masques"]["sjw_skills"]) == 3 and CFG["masques"]["weapons_poc"] == [[0, 0.5, 1, 0.7]]
 
 
@@ -115,6 +115,30 @@ def test_29_v15_competences_sjw_facultatives():
     assert lu["status"] == "build_complet" and "compétences de SJW non lues (méthode en cours)" not in lu["notes"]
     stricte = T.build(T.ctx(hunter_mode=False), T.obs_hunters(sjw=o), T.REGLES_TOUT, {**T.CFG, "sjw_skills_facultatif": False})
     assert stricte["status"] == "build_partiel"
+
+
+def test_28_v16_verites_terrain_zero_fausse_reconnaissance():
+    """SPEC v16 test 28 : sur les 14 tuiles de `verites_sjw_skills.json`, aucune fausse reconnaissance (un null est accepté) ; skill_2 de
+    `poc_competences_ja.png` -> null. Le critère de 80 % n'est pas atteint (méthode actuelle : 3/14, les QTE `foulee-de-lombre`) :
+    `sjw_skills_facultatif` reste true."""
+    import json
+    v = json.load(open(Path(__file__).resolve().parents[2] / "docs" / "essais" / "builds" / "verites_sjw_skills.json", encoding="utf-8"))["tuiles"]
+    banque, db = icones.Banque(B.RACINE), B.charger_db()
+    els = banque.elements("sjw_skills")
+    qte = {k for k, x in db["sjw_skills"].items() if x.get("type") == "qte"}
+    ech = CFG["echelles_icone"]
+    lues = 0
+    for t in v:
+        rec = icones.recadrer(Image.open(Path(__file__).resolve().parents[2] / t["image"]).convert("RGB"), CFG["zones"][t["mode"]]["competences"]["sjw"]["skills"][t["slot"]])
+        e = icones.element_pastille(rec)
+        memes = {k for k, x in els.items() if x == e} if e else set(banque.categorie("sjw_skills"))
+        cands = (memes & qte) if t["slot"].startswith("qte") else (memes - qte)
+        r = icones.reconnaitre(rec, "sjw_skills", banque, 0.55, CFG["ecart_icone"], cands, tuple(ech.get("sjw_skills", ech.get("defaut"))),
+                               CFG["masques"]["sjw_skills"], CFG["glyphe"]["sjw_skills"])
+        if r["id"]:
+            lues += 1
+            assert r["id"] == t["id"], (t["slot"], t["id"], r)
+    assert lues < 0.8 * len(v) and CFG["sjw_skills_facultatif"] is True
 
 
 def test_pastille_teintes():
