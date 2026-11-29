@@ -21,7 +21,7 @@ def test_relance_de_nuit_ne_bloque_pas_la_relance_du_soir():
     with tempfile.TemporaryDirectory() as tmp:
         f = Path(tmp) / "r.json"
         assert "03:15" in pc.programmer_relance(nuit, JOUR, lambda q, b: None, f)
-        assert "23:15" in pc.programmer_relance(soir, JOUR, lambda q, b: None, f)           # avant : « déjà programmée »
+        assert "22:15" in pc.programmer_relance(soir, JOUR, lambda q, b: None, f)           # avant : « déjà programmée » ; 23:15 serait à 15 min du passage de 23:30 : mi-chemin
         assert "déjà été programmée" in pc.programmer_relance(soir, JOUR, lambda q, b: None, f)
 
 

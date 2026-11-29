@@ -30,9 +30,25 @@ def planifier_windows(quand, commande_bat, nom=NOM_TACHE_RELANCE):
     return None if r.returncode == 0 else (r.stderr or r.stdout).strip()[-300:]
 
 
-def programmer_relance(instant, jour, planifier=None, fichier=None, delai_h=2):
+HORAIRES_PLANIFIES = ((19, 30), (21, 30), (23, 30))     # passages du Planificateur [à vérifier : horaire réel, BOITE 27/11] ; le weekly (01:15) est à part
+PROXIMITE_MIN = 45
+
+
+def passage_planifie_proche(quand, horaires=HORAIRES_PLANIFIES, minutes=PROXIMITE_MIN):
+    """Heure (HH:MM) du passage planifié à moins de `minutes` de `quand` (datetime naïf de Paris), sinon None."""
+    for h, m in horaires:
+        for jour in (-1, 0, 1):
+            p = quand.replace(hour=h, minute=m, second=0, microsecond=0) + timedelta(days=jour)
+            if abs((p - quand).total_seconds()) < minutes * 60:
+                return f"{h:02d}:{m:02d}"
+    return None
+
+
+def programmer_relance(instant, jour, planifier=None, fichier=None, delai_h=2, horaires=HORAIRES_PLANIFIES):
     """Anti-bot : une seule relance par soir (`jour` = date de Paris du passage), 2 h plus tard. Retourne un texte pour le
-    rapport : heure de la relance, ou la raison pour laquelle il n'y en a pas."""
+    rapport : heure de la relance, ou la raison pour laquelle il n'y en a pas.
+    28/11 (Tâche planifiée) : si un passage planifié tombe à moins de 45 min de l'heure de relance (19:30 -> 21:30 = passage de 21:30), la relance
+    est avancée à mi-chemin (20:30) ; si l'heure de mi-chemin est aussi trop proche d'un passage planifié, pas de relance (et la « une par jour » n'est pas consommée)."""
     fichier = Path(fichier or FICHIER_RELANCE)
     try:
         etat = json.loads(fichier.read_text(encoding="utf-8")) if fichier.exists() else {}
@@ -44,13 +60,20 @@ def programmer_relance(instant, jour, planifier=None, fichier=None, delai_h=2):
     soir = instant.astimezone(PARIS).hour >= 18
     if deja == jour:
         return "aucune (une relance anti-bot a déjà été programmée aujourd'hui) : prochain passage normal"
-    quand = (instant.astimezone(PARIS) + timedelta(hours=delai_h)).replace(tzinfo=None, second=0, microsecond=0)
+    depart = instant.astimezone(PARIS).replace(tzinfo=None, second=0, microsecond=0)
+    quand, note = depart + timedelta(hours=delai_h), "2 h après le passage"
+    proche = passage_planifie_proche(quand, horaires)
+    if proche:
+        quand, note = depart + timedelta(hours=delai_h / 2), f"à mi-chemin : un passage planifié a lieu à {proche}"
+        autre = passage_planifie_proche(quand, horaires)
+        if autre:
+            return f"aucune (passage planifié à {autre}, à moins de {PROXIMITE_MIN} min de la relance) : prochain passage normal"
     err = (planifier or planifier_windows)(quand, RACINE / "pipeline" / "pc" / "lancer_pc.bat")
     if err:
         return f"non programmée ({err})"
     fichier.parent.mkdir(parents=True, exist_ok=True)
     fichier.write_text(json.dumps({"jour": jour, "a": quand.isoformat(), "soir": soir}), encoding="utf-8")
-    return f"{quand:%d/%m/%Y %H:%M} (relance anti-bot, 2 h après le passage ; une par jour)"
+    return f"{quand:%d/%m/%Y %H:%M} (relance anti-bot, {note} ; une par jour)"
 
 
 def relance_manquee(instant, fichiers, max_h=2):

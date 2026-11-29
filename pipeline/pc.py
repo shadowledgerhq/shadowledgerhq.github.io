@@ -1579,6 +1579,12 @@ def semaine_vide(d, week):
     return not any(p.get("week") == week and p.get("status") != "rejete" for p in d.processed().values())
 
 
+def a_traiter_par_le_pc(d):
+    """Nombre de vidéos `en_cours` que le PC doit encore traiter (`pc_needed`, tri 4 pas fait), toutes semaines non gelées confondues."""
+    return sum(1 for p in d.processed().values() if p.get("status") == "en_cours" and p.get("pc_needed")
+               and (p.get("pc") or {}).get("tri4") not in ("fait", "inutile"))
+
+
 def passage_reporte(d, week, passage, instant, jour, meta, lancement, git, planifier, fichier_report):
     """v42 (discussion 7) : un passage PC daily planifié ou de relance vérifie que le passage GitHub du jour est fait (`_meta.json`,
     `passages.daily` = date du jour). Sinon : bloc « Passage reporté », aucun traitement, relance 30 min plus tard (2 fois au plus)."""
@@ -1622,8 +1628,9 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
                     "complet": False, "restantes": 0, "a_traiter": 0, "bloquantes": []}
     # v42.1 : la répétition de 01:15 (après minuit) n'attend pas de passage GitHub « du jour » : celui de la veille au soir est déjà fait.
     # 28/11 : idem avant 18:00 (le passage GitHub du jour n'a lieu qu'à partir de 18:00 : une relance de jour, ex. 12:46, ne l'attend pas).
+    # 28/11 (Tâche planifiée) : le garde-fou « GitHub d'abord » ne bloque que s'il n'y a aucune vidéo `en_cours` à traiter par le PC : sinon le passage traite l'existant.
     if (passage == "daily" and lancement != "manuel" and instant.astimezone(PARIS).hour >= 18
-            and meta.get("passages", {}).get("daily") != jour):
+            and meta.get("passages", {}).get("daily") != jour and not a_traiter_par_le_pc(d)):
         return passage_reporte(d, week, passage, instant, jour, meta, lancement, git, planifier, fichier_report)      # v42 : le passage GitHub du jour n'est pas fait
     pc_cfg = config["pc"]
     debut_passage = horloge()

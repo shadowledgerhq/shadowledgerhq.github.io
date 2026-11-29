@@ -13,6 +13,14 @@ from test_pc import INSTANT, SEM, VTT, FauxOutils, config_sans_images, monde
 JOUR = "2026-11-13"
 
 
+def sans_travail_pc(d):
+    """Aucune vidéo `en_cours` à traiter par le PC (28/11 : seul cas où le garde-fou « GitHub d'abord » reporte le passage)."""
+    proc = d.processed()
+    for p in proc.values():
+        p["pc_needed"] = False
+    d.ecrire("processed.json", proc)
+
+
 def bloc_pc(d):
     return rapport_pc.blocs((d.data / "runs" / SEM / "_rapport_pc.md").read_text(encoding="utf-8"))
 
@@ -56,6 +64,7 @@ def test_passage_manuel_ne_compte_pas_et_planifie_compte():
 def test_passage_github_absent_reporte_puis_abandonne_apres_2_relances():
     with tempfile.TemporaryDirectory() as tmp:
         d = monde(tmp)                                       # aucun passage GitHub du jour dans _meta.json
+        sans_travail_pc(d)
         planifiees = []
         for i in range(3):
             r = pc.lancer("daily", INSTANT + timedelta(minutes=30 * i), d, config_sans_images(), FauxOutils({v: VTT for v in "abcd"}),
@@ -90,6 +99,18 @@ def test_relance_de_jour_avant_18h_jamais_reportee():
                       fichier_report=Path(tmp) / "report.json", planifier=lambda quand, bat: None)
         assert not r.get("reporte")
         soir = INSTANT.replace(hour=18, minute=30) + timedelta(days=1)      # 19:30 Paris
+        sans_travail_pc(d)                                   # 28/11 : plus de vidéo PC à traiter -> le garde-fou s'applique
         r = pc.lancer("daily", soir, d, config_sans_images(), FauxOutils({}), planifie=True,
                       fichier_report=Path(tmp) / "report2.json", planifier=lambda quand, bat: None)
         assert r.get("reporte")
+
+
+def test_garde_fou_github_ne_bloque_pas_s_il_reste_des_videos_pc():
+    """28/11 (Tâche planifiée) : à 19:30, GitHub absent mais des vidéos `en_cours` à traiter : le passage traite l'existant."""
+    with tempfile.TemporaryDirectory() as tmp:
+        d = monde(tmp)
+        assert pc.a_traiter_par_le_pc(d) > 0
+        soir = INSTANT.replace(hour=18, minute=30) + timedelta(days=1)      # 19:30 Paris
+        r = pc.lancer("daily", soir, d, config_sans_images(), FauxOutils({v: VTT for v in "abcd"}), planifie=True,
+                      fichier_report=Path(tmp) / "report.json", planifier=lambda quand, bat: None)
+        assert not r.get("reporte") and r["traitees"] > 0

@@ -177,3 +177,19 @@ def test_tester_ytdlp_ecarte_un_reglage_dont_les_sous_titres_font_429():
     opts = pc.tester_ytdlp({"yt_dlp": "yt-dlp"}, "abc", executer=executer, journal=msgs.append)
     assert opts[-2:] == ["--cookies-from-browser", "firefox"]
     assert any("sous-titres refusés" in m for m in msgs[:2])
+
+
+def test_relance_evite_le_passage_planifie():
+    """28/11 (Tâche planifiée) : 19:30 + 2 h = passage de 21:30 : relance à mi-chemin (20:30) ; sans issue (mi-chemin trop proche aussi) : aucune."""
+    from datetime import datetime
+    from semaine import PARIS
+    with tempfile.TemporaryDirectory() as tmp:
+        f = Path(tmp) / "r.json"
+        t = datetime(2026, 11, 28, 19, 30, tzinfo=PARIS)
+        texte = pc.programmer_relance(t, "2026-11-28", lambda q, b: None, f)
+        assert "28/11/2026 20:30" in texte and "mi-chemin" in texte and "21:30" in texte
+        f.unlink()
+        assert "aucune (passage planifié" in pc.programmer_relance(t, "2026-11-28", lambda q, b: None, f, horaires=((21, 30), (20, 30)))
+        assert not f.exists()                                                      # « une par jour » pas consommée
+        t2 = datetime(2026, 11, 28, 15, 51, tzinfo=PARIS)
+        assert "17:51" in pc.programmer_relance(t2, "2026-11-28", lambda q, b: None, f)            # aucun passage planifié proche : 2 h
