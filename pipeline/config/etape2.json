@@ -1,5 +1,5 @@
 {
- "spec_version": 11,
+ "spec_version": 12,
  "_spec": "docs/SPEC_ETAPE2.md : `spec_version` = numéro de version de la spec, écrit dans le champ `spec` de chaque build. Tout ce qui est [À CONFIRMER] se règle ici, pas dans le code.",
  "top": 10,
  "builds_provisoires": true,
@@ -1560,7 +1560,11 @@
   "successors": 0.65,
   "subjugation_support": 0.65
  },
+ "glyphe": {"sjw_skills": 200},
+ "_glyphe": "[À CONFIRMER] v12 : catégories comparées sur le glyphe blanc seul (seuil de luminosité 0-255) ; masques de `masques.<catégorie>` appliqués aux deux masques binaires (tuile et banque). `masques.weapons_poc` : bandeau `편성 고정` des armes POC.",
  "masques": {
+  "sjw_skills": [[0, 0, 0.35, 0.6], [0.75, 0.25, 1, 0.75], [0, 0.8, 1, 1]],
+  "weapons_poc": [[0, 0.5, 1, 0.7]],
   "artifact_pieces": [
    [
     0,

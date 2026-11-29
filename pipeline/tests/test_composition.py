@@ -13,6 +13,7 @@ import icones
 
 RACINE = B.RACINE
 CFG = B.charger_config()
+CFG["extraction"] = {**CFG["extraction"], "sauver_auto": False, "sauver_non_vu": False}          # les tests n'écrivent pas dans docs/essais/
 D = RACINE / "docs" / "essais" / "composition"
 TABS = ("personnages", "artefacts", "competences", "benedictions", "noyaux")
 
@@ -117,7 +118,7 @@ def test_chaine_complete_sur_captures():
         assert r[0] == {} and "429" in r[1]["erreur"]
 
 
-def test_pas_de_telechargement_sans_zones_et_build_essai():
+def test_gb_telecharge_sans_zones_et_build_essai():
     with tempfile.TemporaryDirectory() as tmp:
         t = Path(tmp)
         (t / "data" / "runs" / "2026-11-19").mkdir(parents=True)
@@ -129,7 +130,7 @@ def test_pas_de_telechargement_sans_zones_et_build_essai():
         (t / "data" / "runs" / "2026-11-19" / "gb.json").write_text(json.dumps([ligne]), encoding="utf-8")
         outils = FauxOutils(["noyaux"])
         res = B.calculer("2026-11-19", t, CFG, banque=icones.Banque(t), fournisseur=C.fournisseur_pc(outils, CFG))
-        assert outils.appels == [] and res[0]["status"] == "pas_de_build" and "composition GB non décrite" in res[0]["notes"]
+        assert outils.appels == ["VIDEOGB0001"] and res[0]["status"] == "pas_de_build" and "composition GB non décrite" in res[0]["notes"]
     b = B.build_essai("VID", "bot", fournisseur=C.fournisseur_pc(FauxOutils(["autre", "noyaux"]), CFG))
     assert b["rank"] is None and b["status"] == "build_partiel" and b["counts"]["cores"] == "6/9"
 

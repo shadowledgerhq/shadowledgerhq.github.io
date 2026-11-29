@@ -107,7 +107,7 @@ def test_icones_non_reconnues_gardees_en_recadrage_et_montrees_dans_le_pptx():
     png = Path(__file__).resolve().parents[2] / "docs" / "essais" / "composition" / "poc_competences_ja.png"
     obs = builds.observer({"competences": [Image.open(png).convert("RGB")]}, "poc", cfg, icones.Banque(builds.RACINE), db)
     inconnues = [u for u in obs["unmatched"] if u["element"] == "sjw_skills"]
-    assert len(inconnues) >= 5 and all(("sjw", "sjw_skills", u["slot"]) in {(k[0], k[1], k[2]) for k in obs["_crops"]} for u in inconnues)
+    assert len(inconnues) >= 1 and all(("sjw", "sjw_skills", u["slot"]) in {(k[0], k[1], k[2]) for k in obs["_crops"]} for u in inconnues)
     with tempfile.TemporaryDirectory() as t:
         racine = Path(t)
         chemin = racine / "data" / "builds" / "2026-11-12" / "poc" / "r-1.json"

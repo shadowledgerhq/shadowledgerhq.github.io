@@ -90,18 +90,55 @@ def _score(zone, ref, echelles, masques=None):
     return meilleur
 
 
-def reconnaitre(image, categorie, banque, seuil=0.55, ecart=0.05, restreint=None, echelles=ECHELLES, masques=None):
+def _glyphe(gris, masques, seuil_lum):
+    """v12 : masque binaire du glyphe blanc (pixels > `seuil_lum` sur 255) ; les `masques` (fractions) sont mis à 0 (ignorés)."""
+    cv2, np = _cv()
+    g = (gris > seuil_lum).astype(np.float32)
+    for x0, y0, x1, y1 in masques or ():
+        g[int(y0 * g.shape[0]):int(round(y1 * g.shape[0])), int(x0 * g.shape[1]):int(round(x1 * g.shape[1]))] = 0
+    return g
+
+
+def _score_glyphe(zone, ref, echelles, masques, seuil_lum):
+    """Comparaison sur le glyphe blanc seul (SPEC v12, compétences de SJW) : tuile et icône de la banque sont réduites au masque binaire
+    (luminosité > seuil), puis corrélées ; fond, cadre et gemme n'entrent plus dans la comparaison."""
+    cv2, np = _cv()
+    gz = _glyphe(cv2.cvtColor(zone, cv2.COLOR_BGR2GRAY), masques, seuil_lum)
+    cote = min(zone.shape[:2])
+    h, w = ref.shape[:2]
+    meilleur = -1.0
+    for e in echelles:
+        s = e * cote / max(h, w)
+        r = cv2.resize(ref, (max(8, round(w * s)), max(8, round(h * s))), interpolation=cv2.INTER_AREA)
+        if r.shape[0] > zone.shape[0] or r.shape[1] > zone.shape[1]:
+            continue
+        gr = _glyphe(cv2.cvtColor(np.ascontiguousarray(r[..., :3]), cv2.COLOR_BGR2GRAY), masques, seuil_lum)
+        masque = (r[..., 3] > 128).astype(np.uint8) * 255
+        for x0, y0, x1, y1 in masques or ():
+            masque[int(y0 * r.shape[0]):int(round(y1 * r.shape[0])), int(x0 * r.shape[1]):int(round(x1 * r.shape[1]))] = 0
+        if masque.sum() == 0 or gr.std() == 0:           # aucun glyphe sur l'icône : comparaison impossible
+            continue
+        out = np.nan_to_num(cv2.matchTemplate(gz, gr, cv2.TM_CCOEFF_NORMED, mask=masque), nan=-1.0, posinf=-1.0, neginf=-1.0)
+        meilleur = max(meilleur, float(out.max()))
+    return meilleur
+
+
+def reconnaitre(image, categorie, banque, seuil=0.55, ecart=0.05, restreint=None, echelles=ECHELLES, masques=None, glyphe=None):
     """Cherche dans `image` (PIL, déjà recadrée sur la zone) l'icône de `categorie` qui lui ressemble le plus. Retourne
     {"id", "score", "second", "ok", "best_id"} : `id` = candidat retenu seulement si score ≥ seuil et écart ≥ `ecart`
     avec le 2e candidat ; sinon `id` None et `best_id` garde le meilleur (pour `unmatched`). `restreint` = ids permis ;
-    `masques` = rectangles (fractions de l'icône) ignorés dans la comparaison."""
+    `masques` = rectangles (fractions de l'icône) ignorés dans la comparaison ; `glyphe` = seuil de luminosité (0-255) : comparaison
+    sur le glyphe blanc seul (v12), les `masques` s'appliquent alors aux deux masques binaires."""
     ref = banque.categorie(categorie)
     if restreint is not None:
         ref = {k: v for k, v in ref.items() if k in restreint}
     if not ref:
         return {"id": None, "score": 0.0, "second": 0.0, "ok": False, "best_id": None, "absente": True}
     zone = _bgr(image)
-    notes = sorted(((_score(zone, g, echelles, masques), k) for k, g in ref.items()), reverse=True)
+    if glyphe:
+        notes = sorted(((_score_glyphe(zone, g, echelles, masques, glyphe), k) for k, g in ref.items()), reverse=True)
+    else:
+        notes = sorted(((_score(zone, g, echelles, masques), k) for k, g in ref.items()), reverse=True)
     meilleur, ident = notes[0]
     second = notes[1][0] if len(notes) > 1 else 0.0
     ok = meilleur >= seuil and (meilleur - second) >= ecart

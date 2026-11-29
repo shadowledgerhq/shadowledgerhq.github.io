@@ -46,6 +46,56 @@ def onglet_actif(image, cfg):
     return ONGLETS[ordre[0]]
 
 
+def score_composition(image, cfg):
+    """v12 : note de ressemblance à l'écran de composition, même sous le seuil : part de jaune du bouton + blanc de l'icône d'onglet la plus claire.
+    Sert à garder les images les plus proches quand aucune composition n'est détectée (`_non_vu`)."""
+    np = _np()
+    a = np.asarray(image.convert("RGB")).astype(int)
+    h, w = a.shape[:2]
+    x0, y0, x1, y1 = cfg["extraction"]["bouton"]
+    r = a[int(y0 * h):int(y1 * h), int(x0 * w):int(x1 * w)]
+    bouton = float(((r[..., 0] > 200) & (r[..., 1] > 150) & (r[..., 2] < 110)).mean()) if r.size else 0.0
+    return bouton + max(blancs_onglets(image, cfg))
+
+
+def blancs_onglets(image, cfg):
+    """Part de pixels blancs autour de chaque icône d'onglet (colonne de gauche), dans l'ordre de `ONGLETS`."""
+    np = _np()
+    e = cfg["extraction"]["colonne_onglets"]
+    a = np.asarray(image.convert("RGB")).astype(int)
+    h, w = a.shape[:2]
+    r, x = int(e["rayon"] * h), int(e["x"] * w)
+    sortie = []
+    for fy in e["y"]:
+        y = int(fy * h)
+        reg = a[max(0, y - r):y + r, max(0, x - r):x + r]
+        sortie.append(float((reg.min(axis=2) > 205).mean()) if reg.size else 0.0)
+    return sortie
+
+
+def sauver_non_vu(racine, mode, vid, images_t, cfg, journal=None, nombre=5):
+    """v12 : composition non filmée (aucune image de composition retenue) : enregistre les `nombre` images au meilleur `score_composition`
+    dans `docs/essais/composition/auto/<mode>/_non_vu/<video_id>_<t>.jpg` (960 px de large) pour que la discussion 2 tranche : vraie absence
+    ou détection manquée. Jamais écrasé. Retourne les chemins écrits."""
+    if not images_t or not (cfg.get("extraction") or {}).get("sauver_non_vu", True):
+        return []
+    dossier = Path(racine) / "docs" / "essais" / "composition" / "auto" / (mode or "inconnu") / "_non_vu"
+    ecrits = []
+    for t, im in sorted(images_t, key=lambda x: -score_composition(x[1], cfg))[:nombre]:
+        f = dossier / f"{vid}_{int(t)}.jpg"
+        if f.exists():
+            continue
+        im = im.convert("RGB")
+        if im.size[0] > 960:
+            im = im.resize((960, round(im.size[1] * 960 / im.size[0])))
+        dossier.mkdir(parents=True, exist_ok=True)
+        im.save(f, quality=80)
+        ecrits.append(f)
+    if ecrits and journal:
+        journal(f"  composition {vid} : non filmée, {len(ecrits)} image(s) proches gardées dans docs/essais/composition/auto/{mode}/_non_vu/")
+    return ecrits
+
+
 def analyser_image(image, cfg):
     """Onglet de l'écran de composition vu sur l'image, ou None (autre écran, onglet douteux, image de transition)."""
     return onglet_actif(image, cfg) if bouton_present(image, cfg) else None
@@ -74,7 +124,10 @@ def choisir_images(images_t, cfg):
     n = cfg["extraction"]["max_par_onglet"]
     par = {}
     diag = {"images": len(images_t), "ecran": 0, "onglet_douteux": 0}
+    blancs_max = [0.0] * len(ONGLETS)          # v12 : plus fort blanc vu par onglet, pour diagnostiquer un onglet jamais reconnu (noyaux BOT)
     for t, im in images_t:
+        if bouton_present(im, cfg):
+            blancs_max = [max(a, b) for a, b in zip(blancs_max, blancs_onglets(im, cfg))]
         o = analyser_image(im, cfg)
         if bouton_present(im, cfg):
             diag["ecran"] += 1
@@ -82,6 +135,7 @@ def choisir_images(images_t, cfg):
         if o:
             par.setdefault(o, []).append((t, im))
     sortie, temps = {}, []
+    diag["blancs_max"] = {o: round(b, 3) for o, b in zip(ONGLETS, blancs_max)}
     diag["vues"], diag["retenues"] = {}, {}               # trace : images vues par onglet, instants (s) des images gardées
     ignorer = cfg["extraction"].get("ignorer_debut", 0)
     ecart = cfg["extraction"].get("visite_ecart_s", 3)
@@ -545,7 +599,7 @@ def fournisseur_pc(outils, cfg, journal=None, ocr_debug=None):
                     cache[cle] = (*choisir_images(images_t, cfg), None, ecrans)
                     d = choisir_images.diagnostic
                     _affiner.temps = {}
-                    traces[cle] = {"video": video_info, "fenetre_s": [debut, fin], "images": d["images"], "vues": d["vues"], "retenues": d["retenues"]}
+                    traces[cle] = {"video": video_info, "fenetre_s": [debut, fin], "images": d["images"], "vues": d["vues"], "retenues": d["retenues"], "blancs_max": d["blancs_max"]}
                     if e.get("pas_fin_s") and cache[cle][1]:
                         fin, fenetre = _affiner(outils, cfg, chemin, cache[cle][1], tmp, journal)
                         if fin:                                  # onglet absent à 0,5 s : on garde le choix à pas_s
@@ -557,6 +611,12 @@ def fournisseur_pc(outils, cfg, journal=None, ocr_debug=None):
                             equipes[cle] = {o: [lire_equipe(outils, im, cfg, o) for im in ims] for o, ims in cache[cle][0].items()}
                             journal(f"  composition {vid} : équipes lues {json.dumps(equipes[cle])}")
                     ecrans.extend(_positions_portraits(cache[cle][0], ecrans, ctx, cfg, journal))
+                    if not cache[cle][0]:                # v12 : composition non filmée -> 5 images les plus proches, pour contrôle par la discussion 2
+                        try:
+                            from donnees import RACINE
+                            sauver_non_vu(RACINE, ctx.get("mode"), vid, images_t, cfg, journal)
+                        except OSError:
+                            pass
                     try:         # v5 : images gardées pour que la discussion 2 définisse les zones (échec sans conséquence)
                         from donnees import RACINE
                         mode_auto = ctx.get("mode")

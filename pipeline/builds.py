@@ -517,8 +517,11 @@ def observer(images, mode, cfg, banque, db=None, ctx_note=None):
 
     def reco(img, zone, cat, restreint=None):
         rec = recadrer(img, zone)
+        masques = (cfg.get("masques") or {}).get(cat)
+        if cat == "weapons" and mode == "poc":              # v12 : bandeau `편성 고정` (formation imposée) au milieu de la carte d'arme
+            masques = list(masques or []) + list((cfg.get("masques") or {}).get("weapons_poc") or [])
         r = reconnaitre(rec, cat, banque, _par_categorie(cfg, "seuil_icone", cat, 0.55), ecart, restreint,
-                        echelles_de(cat), (cfg.get("masques") or {}).get(cat))
+                        echelles_de(cat), masques, (cfg.get("glyphe") or {}).get(cat))
         r["_img"] = rec                                          # gardé pour le recadrage des `unmatched` (écrit par `calculer`, jamais dans le JSON)
         return r
 
@@ -756,7 +759,7 @@ def calculer(week, racine=RACINE, cfg=None, banque=None, fournisseur=None, force
                 continue
             images, extra = {}, {}
             cle_cfg = ctx["mode"]
-            if fournisseur and (cfg.get("zones") or {}).get(cle_cfg):       # sans zones définies : rien à chercher, pas de téléchargement
+            if fournisseur and ((cfg.get("zones") or {}).get(cle_cfg) or cle_cfg == "gb"):       # sans zones : pas de téléchargement, sauf GB (v12 : images de composition gardées)
                 res = fournisseur(ctx)
                 images, extra = res if isinstance(res, tuple) else (res, {})
             obs = observer(images, cle_cfg, cfg, banque, db)
