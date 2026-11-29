@@ -292,3 +292,23 @@ Un bloc par passage PC, le plus récent en bas, jamais effacé. Le passage GitHu
 - Résumé GB : 8rDrTUPGn5w · Apm Gaming · Results lu (221-247 s) · 36 RC à vérifier · conflit de lecture : hunter_rank_1
 - Résumé GB : MowlbyeKBJo · Heartful Harry · Results lu (210-269 s) · 203 RC à vérifier · score provisoire (titre) : 203 RC
 - Résumé GB : … et 5 autre(s) vidéo(s)
+
+<!-- passage-pc pc-daily 2026-11-29T18:30:05.059235+00:00 -->
+## Passage pc-daily — 2026-11-29 19:30 (Paris)
+
+- Top 10 couvert : non (6 vidéos candidates au top 10 restantes)
+- **Passage complet : non** (anti-bot YouTube (passage incomplet)
+- Vidéos traitées ce passage : 19 · en_cours restantes : 60 (dont 23 à traiter par le PC)
+- Erreurs bloquantes : anti-bot YouTube (passage incomplet : anti-bot)
+- Lancement : planificateur
+- Durée du passage : 103 min
+- Relance automatique : 29/11/2026 20:30 (relance anti-bot, à mi-chemin : un passage planifié a lieu à 21:30 ; une par jour)
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
+- Sous-titres en attente : 31 avant la règle → 17 après (23 inutiles : hors sujet ou score déjà lu ; 4 rejetée(s) sur le titre)
+- Résumé GB : __50FG5KuZY · LichStream · Results lu (220-290 s) · 196 RC à vérifier · fire · contrôle GB : somme 59304908696006 ≠ Final Score 60348848097258
+- Résumé GB : xyMfaWbZVgs · aucun Results lu · pas classée
+- Résumé GB : kFnJwbsXk8A · aucun Results lu · pas classée
+- Résumé GB : Z4uOdNnJP-g · aucun Results lu · pas classée
+- Résumé GB : j3KrqxqkbKY · LIT · aucun Results lu · 198 RC à vérifier · score provisoire (titre) : 198RC
+- Résumé GB : … et 5 autre(s) vidéo(s)

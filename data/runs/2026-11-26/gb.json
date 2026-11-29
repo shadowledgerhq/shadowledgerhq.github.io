@@ -103,24 +103,25 @@
       ],
       "unit": "rage_count"
     },
-    "score_source": "titre",
+    "score_source": "video-complete",
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "score provisoire (titre) : 203RC; une seule run trouvée; boss non contrôlé",
+    "notes": "lecture fusionnée (4 images); contrôle GB : somme 86286089173854 ≠ Final Score 86282089173854; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score 86282089173854 hors de [Points HUD 83259676055099 ; × 1.02]; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; une seule run trouvée; boss non contrôlé",
     "runs_detail": [
       {
         "video_id": "Xq7n7ex0M0o",
         "published_at": "2026-11-29T16:43:55+01:00",
-        "t": null,
+        "t": 221,
         "stage": null,
         "team": null,
-        "score_source": "titre",
+        "score_source": "video-complete",
         "exact": false,
-        "damage": 86280000000000,
-        "damage_exact": false,
-        "element": null,
-        "element_source": null
+        "damage": 86282089173854,
+        "damage_exact": true,
+        "element": "water",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 173
       }
     ]
   },
@@ -186,24 +187,25 @@
       ],
       "unit": "rage_count"
     },
-    "score_source": "titre",
+    "score_source": "video-complete",
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "score provisoire (titre) : 203RC; une seule run trouvée; boss non contrôlé",
+    "notes": "écart OCR zone/image : final_score; écart OCR zone/image : rage_count; lecture fusionnée (8 images); contrôle GB : somme 74327380159613 ≠ Final Score 84024910465659; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score 84024910465659 hors de [Points HUD 81294978792756 ; × 1.02]; contrôle sans Hunter Rank : Hunter Rank lus non décroissants; une seule run trouvée; boss non contrôlé",
     "runs_detail": [
       {
         "video_id": "QoccAsFyZkw",
         "published_at": "2026-11-29T05:34:47+01:00",
-        "t": null,
+        "t": 220,
         "stage": null,
         "team": null,
-        "score_source": "titre",
+        "score_source": "video-complete",
         "exact": false,
-        "damage": 84500000000000,
-        "damage_exact": false,
-        "element": null,
-        "element_source": null
+        "damage": 84024910465659,
+        "damage_exact": true,
+        "element": "fire",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 175
       }
     ]
   },
@@ -285,7 +287,50 @@
         "damage": null,
         "damage_exact": null,
         "element": null,
-        "element_source": null
+        "element_source": null,
+        "hud_rage_count": 160
+      }
+    ]
+  },
+  {
+    "run_id": "gb-2026-11-26-__50FG5KuZY",
+    "week": "2026-11-26",
+    "mode": "gb",
+    "channel_id": "UCT4oJLgv1SAqGbrkfU00ptA",
+    "player": "LichStream",
+    "channel": "LichStream",
+    "video_id": "__50FG5KuZY",
+    "video_ids": [
+      "__50FG5KuZY"
+    ],
+    "published_at": "2026-11-27T10:12:28+01:00",
+    "lang": "en",
+    "score": {
+      "total": 196,
+      "runs": [
+        196
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "video-complete",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "écart OCR zone/image : player_score; écart OCR zone/image : final_score; écart OCR zone/image : rage_count; lecture fusionnée (5 images); contrôle GB : somme 59304908696006 ≠ Final Score 60348848097258; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Hunter Rank lus non décroissants; une seule run trouvée; boss non contrôlé",
+    "runs_detail": [
+      {
+        "video_id": "__50FG5KuZY",
+        "published_at": "2026-11-27T10:12:28+01:00",
+        "t": 231,
+        "stage": null,
+        "team": null,
+        "score_source": "video-complete",
+        "exact": false,
+        "damage": 60348848097258,
+        "damage_exact": true,
+        "element": "fire",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 170
       }
     ]
   },
