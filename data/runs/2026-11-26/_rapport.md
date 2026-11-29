@@ -1,15 +1,15 @@
-# Rapport — semaine 2026-11-26 — passage pc-daily — 2026-11-29 19:30 (Paris)
+# Rapport — semaine 2026-11-26 — passage pc-daily — 2026-11-29 21:30 (Paris)
 
 - Top 10 couvert : non (6 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (anti-bot YouTube (passage incomplet)
-- Vidéos traitées ce passage : 19 · en_cours restantes : 60 (dont 23 à traiter par le PC)
+- Vidéos traitées ce passage : 0 · en_cours restantes : 60 (dont 23 à traiter par le PC)
 - Erreurs bloquantes : anti-bot YouTube (passage incomplet : anti-bot)
 - Lancement : planificateur
-- Durée du passage : 103 min
-- Relance automatique : 29/11/2026 20:30 (relance anti-bot, à mi-chemin : un passage planifié a lieu à 21:30 ; une par jour)
+- Durée du passage : 0 min
+- Relance automatique : aucune (une relance anti-bot a déjà été programmée aujourd'hui) : prochain passage normal
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
-- Sous-titres en attente : 31 avant la règle → 17 après (23 inutiles : hors sujet ou score déjà lu ; 4 rejetée(s) sur le titre)
+- Sous-titres en attente : 7 avant la règle → 7 après (16 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : __50FG5KuZY · LichStream · Results lu (220-290 s) · 196 RC à vérifier · fire · contrôle GB : somme 59304908696006 ≠ Final Score 60348848097258
 - Résumé GB : xyMfaWbZVgs · aucun Results lu · pas classée
 - Résumé GB : kFnJwbsXk8A · aucun Results lu · pas classée
@@ -52,15 +52,9 @@
 - rien
 
 ## Erreurs et alertes
-- 9 vidéo(s) reportée(s) au prochain passage (limite 8)
-- pHVPuoFBUbs : 429 / anti-bot YouTube, reportée au prochain passage
+- tOOj8LXvgjI : 429 / anti-bot YouTube, reportée au prochain passage
 - 429 / anti-bot YouTube : sous-titres arrêtés pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h) ; les images continuent
-- 15 vidéo(s) reportée(s) pour les images (limite 25)
-- ae8scv_fvrI : images tri 4 partielles (budget 15 min), reprises au prochain passage
-- xyMfaWbZVgs : libellés pt-BR inconnus (aucun écran GB reconnu)
-- kFnJwbsXk8A : libellés es-419 inconnus (aucun écran GB reconnu)
-- Z4uOdNnJP-g : libellés pt-BR inconnus (aucun écran GB reconnu)
-- 5uEyKa2YHIc : libellés es inconnus (aucun écran GB reconnu)
-- budget de temps du passage atteint (100 min) : 7 vidéo(s) d'images reportée(s)
+- ae8scv_fvrI : 429 / anti-bot YouTube (téléchargement), reportée au prochain passage
+- 429 / anti-bot YouTube : images arrêtées pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h)
 - 60 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
-- passage incomplet : anti-bot ; relance : 29/11/2026 20:30 (relance anti-bot, à mi-chemin : un passage planifié a lieu à 21:30 ; une par jour)
+- passage incomplet : anti-bot ; relance : aucune (une relance anti-bot a déjà été programmée aujourd'hui) : prochain passage normal
