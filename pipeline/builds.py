@@ -99,6 +99,8 @@ def elements_attendus(mode, regles, hunter_mode, cfg):
             exp["blessings"] = etat_regle("blessings")
         elif etat == "fac":
             exp["sjw_stats"] = "fac"
+    if cfg.get("sjw_skills_facultatif", True) and exp["sjw_skills"] is True:       # v15 : lecture non validée -> facultatif, jamais comptée dans le statut
+        exp["sjw_skills"] = "fac"
     for k, cle_regle in (("shadows", "shadows"), ("successor", "successor")):
         exp[k] = etat_regle(cle_regle)
     if mode == "poc":
@@ -315,6 +317,10 @@ def construire_build(ctx, obs, regles, cfg, db):
     for k in CLES:                      # facultatif non trouvé : null (jamais `false`, jamais compté)
         if exp.get(k) == "fac" and not found.get(k):
             found[k] = None
+    if cfg.get("sjw_skills_facultatif", True) and exp["sjw_skills"] == "fac" and found.get("sjw") and found.get("sjw_skills") is not True:
+        n = "compétences de SJW non lues (méthode en cours)"          # v15
+        if n not in notes:
+            notes.append(n)
     # --- statut (§2.2)
     attendus = [k for k, v in exp.items() if v is True]
     rien = not any(found.get(k) for k in CLES) and all(c.startswith("0/") for c in counts.values())

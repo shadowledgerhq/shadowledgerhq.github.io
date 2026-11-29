@@ -1,5 +1,5 @@
 {
- "spec_version": 14,
+ "spec_version": 15,
  "_spec": "docs/SPEC_ETAPE2.md : `spec_version` = numéro de version de la spec, écrit dans le champ `spec` de chaque build. Tout ce qui est [À CONFIRMER] se règle ici, pas dans le code.",
  "top": 10,
  "builds_provisoires": true,
@@ -1560,6 +1560,8 @@
   "successors": 0.65,
   "subjugation_support": 0.65
  },
+ "sjw_skills_facultatif": true,
+ "_sjw_skills_facultatif": "v15 (29/11) : compétences de SJW facultatives (affichées si lues, jamais comptées) tant qu'une méthode de lecture n'est pas validée sur `docs/essais/builds/verites_sjw_skills.json` (>= 80 % reconnues, zéro fausse) ; remettre false alors.",
  "glyphe": {"sjw_skills": 200},
  "pastille": {"sjw_skills": {"zone": [0, 0, 0.3, 0.3]}},
  "_pastille": "[À CONFIRMER] v13 : élément lu sur la pastille en haut à gauche de la tuile (teinte : `icones.TEINTES_ELEMENT`, surchargeable par `teintes`) ; seules les icônes de la banque de même élément sont candidates ; pastille illisible ou grise -> pas de filtre. `glyphe` : seuil de valeur HSV (0-255), glyphe blanc ou doré.",

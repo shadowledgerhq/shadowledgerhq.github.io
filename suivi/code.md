@@ -22,7 +22,7 @@
 - `pc.py` (~2020 lignes) : `pc_planif.py`, `pc_rejets.py`, `pc_rapport.py` extraits ; reste à scinder : lecture d'images (`traiter_images`, `lire_*`), `lancer`.
 ## Besoin d'Alexis
 - (29/11, s.23) PC : dépôt git local réparé (ref origin/main cassée : `del .git\refs\remotes\origin\main` + fetch) ; builds 2026-11-12 relancés : 25 builds (10 partiels, 15 sans build), poussés.
-- (29/11, s.23) **SPEC_ETAPE2 v12-v14 (v14 : pas d'inversion, comparaison glyphe non discriminante, attente de vérités terrain de Builds)** (pastille obligatoire, glyphe HSV, SJW, masque armes POC, `_non_vu`, GB téléchargé) ; reste : note `formation imposée` (OCR), noyaux BOT (lire `blancs_max` de la trace), départage par pastille. Relancer les builds 2026-11-12 sur le PC.
+- (29/11, s.23) **SPEC_ETAPE2 v12-v15 (v15 : sjw_skills facultatif ; attente de `verites_sjw_skills.json` de Builds pour essayer contours/ORB, critère 80 % sans fausse)** (pastille obligatoire, glyphe HSV, SJW, masque armes POC, `_non_vu`, GB téléchargé) ; reste : note `formation imposée` (OCR), noyaux BOT (lire `blancs_max` de la trace), départage par pastille. Relancer les builds 2026-11-12 sur le PC.
 - Attendre 1 à 2 h puis relancer `outils-pc\5_test_antibot.bat` (Firefox ouvert sur YouTube, connecté), puis `3_passage_complet.bat`.
 ## Demandes de modif du skill
 (aucune)

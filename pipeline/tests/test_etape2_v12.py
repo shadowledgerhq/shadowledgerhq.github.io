@@ -25,7 +25,7 @@ Bn = [(30, 30, 70, 40), (30, 30, 40, 80), (60, 30, 70, 80)]          # glyphe «
 
 
 def test_spec_version_13_ou_plus():
-    assert CFG["spec_version"] == 14
+    assert CFG["spec_version"] == 15
     assert CFG["glyphe"]["sjw_skills"] == 200 and len(CFG["masques"]["sjw_skills"]) == 3 and CFG["masques"]["weapons_poc"] == [[0, 0.5, 1, 0.7]]
 
 
@@ -102,6 +102,19 @@ def test_28_v14_emplacement_recadre_directement_egal_a_observer():
         r = icones.reconnaitre(rec, "sjw_skills", banque, 0.55, CFG["ecart_icone"], memes, tuple(ech.get("sjw_skills", ech.get("defaut"))),
                                CFG["masques"]["sjw_skills"], CFG["glyphe"]["sjw_skills"])
         assert r["best_id"] == vu[slot], (slot, r["best_id"], vu[slot])
+
+
+def test_29_v15_competences_sjw_facultatives():
+    """SPEC v15 test 29 : tout est trouvé sauf les compétences de SJW (null) -> build_complet + note ; non lues, elles ne comptent pas."""
+    import test_etape2 as T
+    o = T.obs_sjw()
+    o["skills"] = [{"slot": s, "id": None} for s in B.sjw_mod.SKILL_SLOTS]
+    b = T.build(T.ctx(hunter_mode=False), T.obs_hunters(sjw=o), T.REGLES_TOUT)
+    assert b["status"] == "build_complet" and "compétences de SJW non lues (méthode en cours)" in b["notes"], (b["status"], b["counts"], b["notes"])
+    lu = T.build(T.ctx(hunter_mode=False), T.obs_hunters(sjw=T.obs_sjw()), T.REGLES_TOUT)
+    assert lu["status"] == "build_complet" and "compétences de SJW non lues (méthode en cours)" not in lu["notes"]
+    stricte = T.build(T.ctx(hunter_mode=False), T.obs_hunters(sjw=o), T.REGLES_TOUT, {**T.CFG, "sjw_skills_facultatif": False})
+    assert stricte["status"] == "build_partiel"
 
 
 def test_pastille_teintes():
