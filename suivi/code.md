@@ -19,7 +19,7 @@
 - (28/11, s.22) **SPEC_ETAPE2 v11 codée** (HOTM retiré, chasseur commun POC = note, top 10 mixte POC par `cle_poc_v45`) ; Builds prévenu (§2).
 - (28/11, s.22) **Gabarit vidéo v2 codé** (`tableau`, `barres`, `run_index`, `test_video_gabarit_v2.py`) ; Théorycraft prévenu (§3).
 - Relectures posées jamais faites (`3y8yRhcSq4Y`…), gel de 2026-11-26 le 03/12 01:15 (`pc.geler`), relance PC des builds 2026-11-12 (Alexis), vidéos verticales 608x1080 (accord donné, à régler sur une vraie vidéo).
-- `pc.py` (~2110 lignes) : `pc_planif.py` et `pc_rejets.py` (29/11, s.23) extraits ; reste à scinder : rapports du passage (`signaler_*`, `resume_gb`, `entete_etat`), lecture d'images.
+- `pc.py` (~2020 lignes) : `pc_planif.py`, `pc_rejets.py`, `pc_rapport.py` extraits ; reste à scinder : lecture d'images (`traiter_images`, `lire_*`), `lancer`.
 ## Besoin d'Alexis
 - (29/11, s.23) PC : dépôt git local réparé (ref origin/main cassée : `del .git\refs\remotes\origin\main` + fetch) ; builds 2026-11-12 relancés : 25 builds (10 partiels, 15 sans build), poussés.
 - Attendre 1 à 2 h puis relancer `outils-pc\5_test_antibot.bat` (Firefox ouvert sur YouTube, connecté), puis `3_passage_complet.bat`.
