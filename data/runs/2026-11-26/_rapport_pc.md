@@ -272,3 +272,23 @@ Un bloc par passage PC, le plus récent en bas, jamais effacé. Le passage GitHu
 - Résumé GB : 8rDrTUPGn5w · Apm Gaming · Results lu (221-247 s) · 36 RC à vérifier · conflit de lecture : hunter_rank_1
 - Résumé GB : MowlbyeKBJo · Heartful Harry · Results lu (210-269 s) · 203 RC à vérifier · score provisoire (titre) : 203 RC
 - Résumé GB : … et 2 autre(s) vidéo(s)
+
+<!-- passage-pc pc-daily 2026-11-28T22:30:42.590240+00:00 -->
+## Passage pc-daily — 2026-11-28 23:30 (Paris)
+
+- Top 10 couvert : non (8 vidéos candidates au top 10 restantes)
+- **Passage complet : non** (anti-bot YouTube (passage incomplet)
+- Vidéos traitées ce passage : 11 · en_cours restantes : 48 (dont 22 à traiter par le PC)
+- Erreurs bloquantes : anti-bot YouTube (passage incomplet : anti-bot) ; __50FG5KuZY : images : yt-dlp code 1 : ERROR: unable to download video data: HTTP Error 403: Forbidden ; -gaHQJuLSbI : images : Command '['ffmpeg', '-nostdin', '-v', 'error', '-ss', '0', '-t', '1158', '-i', 'C:\\Users\\moniq\\AppData\\Local\\Temp\\tmptzpay5xx\\-gaHQJuLSbI.mp4', '-vf', 'fps=1/10,scale=-2:720', '-q:v', '2', 'C:\\Users\\moniq\\AppData\\Local\\Temp\\tmptzpay5xx/f0_%04d.png']' timed out after 300 seconds
+- Lancement : planificateur
+- Durée du passage : 106 min
+- Relance automatique : aucune (une relance anti-bot a déjà été programmée aujourd'hui) : prochain passage normal
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
+- Sous-titres en attente : 19 avant la règle → 19 après (14 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Résumé GB : 9y17tXt160Q · SlayOnLow · Results lu (244-268 s) · 183 RC à vérifier · water · conflit de lecture : player_score
+- Résumé GB : RqEV5DJVPxM · Eden(이든) · Results lu (200-285 s) · 178 RC à vérifier · fire · contrôle GB : somme 11284203054077 ≠ Final Score 21364972852753
+- Résumé GB : yDUAJ8PQqw8 · aucun Results lu · pas classée
+- Résumé GB : 8rDrTUPGn5w · Apm Gaming · Results lu (221-247 s) · 36 RC à vérifier · conflit de lecture : hunter_rank_1
+- Résumé GB : MowlbyeKBJo · Heartful Harry · Results lu (210-269 s) · 203 RC à vérifier · score provisoire (titre) : 203 RC
+- Résumé GB : … et 5 autre(s) vidéo(s)

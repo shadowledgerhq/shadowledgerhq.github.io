@@ -9517,15 +9517,26 @@
     "published_at": "2026-11-26T20:43:51Z",
     "first_seen": "2026-11-27",
     "updated_at": "2026-11-28",
-    "last_tri": 1,
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "poc"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 19,
     "pc": {
-      "tri2": "fait"
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-11-28",
+      "tri4": "fait"
     }
   },
   "yTbzRDSQa7Q": {
@@ -9533,28 +9544,45 @@
     "channel_id": "UCKlHLdi09ehdO4nJ4WHo6rw",
     "published_at": "2026-11-26T20:44:45Z",
     "first_seen": "2026-11-27",
-    "updated_at": "2026-11-27",
-    "last_tri": 1,
+    "updated_at": "2026-11-28",
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "poc"
     ],
-    "pc_needed": true,
-    "regles": 19
+    "pc_needed": false,
+    "regles": 19,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-11-28",
+      "tri4": "fait"
+    }
   },
   "__50FG5KuZY": {
     "week": "2026-11-26",
     "channel_id": "UCT4oJLgv1SAqGbrkfU00ptA",
     "published_at": "2026-11-27T09:12:28Z",
     "first_seen": "2026-11-27",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-28",
     "last_tri": 1,
     "status": "en_cours",
     "modes": [
       "gb"
     ],
     "pc_needed": true,
-    "regles": 19
+    "regles": 19,
+    "pc": {
+      "tri2": "fait"
+    }
   },
   "ieFMbvQguUw": {
     "week": "2026-11-26",
@@ -9603,15 +9631,30 @@
     "channel_id": "UCx7RYCLtSXpkyvMbioeZgFw",
     "published_at": "2026-11-26T15:49:11Z",
     "first_seen": "2026-11-27",
-    "updated_at": "2026-11-27",
-    "last_tri": 1,
+    "updated_at": "2026-11-28",
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "bot",
       "gb"
     ],
-    "pc_needed": true,
-    "regles": 19
+    "pc_needed": false,
+    "regles": 19,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        608,
+        1080
+      ],
+      "libelles_inconnus": "hi",
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-11-28",
+      "tri4": "fait"
+    }
   },
   "ctkxv64848M": {
     "week": "2026-11-26",
@@ -9831,14 +9874,37 @@
     "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
     "published_at": "2026-11-27T15:00:38Z",
     "first_seen": "2026-11-27",
-    "updated_at": "2026-11-27",
-    "last_tri": 1,
-    "status": "en_cours",
+    "updated_at": "2026-11-28",
+    "last_tri": 4,
+    "status": "termine",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
-    "regles": 19
+    "pc_needed": false,
+    "regles": 19,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "ecran_jeu": true,
+      "hud_suite": [
+        233,
+        230
+      ],
+      "palier_suite": [],
+      "results_lus": [
+        [
+          247,
+          248
+        ]
+      ],
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-11-28",
+      "tri4": "fait"
+    }
   },
   "jfwIDAe-rNs": {
     "week": "2026-11-26",
@@ -9953,15 +10019,30 @@
     "published_at": "2026-11-28T04:32:08Z",
     "first_seen": "2026-11-28",
     "updated_at": "2026-11-28",
-    "last_tri": 1,
-    "status": "en_cours",
+    "last_tri": 4,
+    "status": "termine",
     "modes": [
       "poc"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 19,
     "pc": {
-      "sous_titres": "inutile"
+      "sous_titres": "inutile",
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "ecran_jeu": true,
+      "hud_suite": [],
+      "palier_suite": [
+        150
+      ],
+      "results_lus": [],
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-11-28",
+      "tri4": "fait"
     }
   },
   "tQzZ6v36r2M": {
@@ -9970,13 +10051,27 @@
     "published_at": "2026-11-28T06:30:01Z",
     "first_seen": "2026-11-28",
     "updated_at": "2026-11-28",
-    "last_tri": 1,
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "poc"
     ],
-    "pc_needed": true,
-    "regles": 19
+    "pc_needed": false,
+    "regles": 19,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        608,
+        1080
+      ],
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-11-28",
+      "tri4": "fait"
+    }
   },
   "4Wezgiu-jqA": {
     "week": "2026-11-26",
@@ -9984,13 +10079,27 @@
     "published_at": "2026-11-28T03:30:28Z",
     "first_seen": "2026-11-28",
     "updated_at": "2026-11-28",
-    "last_tri": 1,
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "poc"
     ],
-    "pc_needed": true,
-    "regles": 19
+    "pc_needed": false,
+    "regles": 19,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-11-28",
+      "tri4": "fait"
+    }
   },
   "SC_uILOCj7k": {
     "week": "2026-11-26",
@@ -9998,13 +10107,27 @@
     "published_at": "2026-11-28T00:30:11Z",
     "first_seen": "2026-11-28",
     "updated_at": "2026-11-28",
-    "last_tri": 1,
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "poc"
     ],
-    "pc_needed": true,
-    "regles": 19
+    "pc_needed": false,
+    "regles": 19,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        608,
+        1080
+      ],
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-11-28",
+      "tri4": "fait"
+    }
   },
   "4bxppyNXw90": {
     "week": "2026-11-26",
@@ -10026,13 +10149,42 @@
     "published_at": "2026-11-27T22:00:20Z",
     "first_seen": "2026-11-28",
     "updated_at": "2026-11-28",
-    "last_tri": 1,
-    "status": "en_cours",
+    "last_tri": 4,
+    "status": "termine",
     "modes": [
       "bot"
     ],
-    "pc_needed": true,
-    "regles": 19
+    "pc_needed": false,
+    "regles": 19,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "ecran_jeu": true,
+      "hud_suite": [
+        1237
+      ],
+      "palier_suite": [],
+      "results_lus": [
+        [
+          1248,
+          1259
+        ],
+        [
+          1040,
+          1099
+        ]
+      ],
+      "hud_amont": [
+        1248,
+        1044
+      ],
+      "tri3": "fait",
+      "date": "2026-11-28",
+      "tri4": "fait"
+    }
   },
   "LsR1CTXj9bI": {
     "week": "2026-11-26",
@@ -10040,13 +10192,27 @@
     "published_at": "2026-11-26T13:41:01Z",
     "first_seen": "2026-11-28",
     "updated_at": "2026-11-28",
-    "last_tri": 1,
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "bot"
     ],
-    "pc_needed": true,
-    "regles": 19
+    "pc_needed": false,
+    "regles": 19,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-11-28",
+      "tri4": "fait"
+    }
   },
   "IRM97CdAa_0": {
     "week": "2026-11-26",
@@ -10089,13 +10255,28 @@
     "published_at": "2026-11-27T18:49:49Z",
     "first_seen": "2026-11-28",
     "updated_at": "2026-11-28",
-    "last_tri": 1,
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
-    "regles": 19
+    "pc_needed": false,
+    "regles": 19,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "libelles_inconnus": "ru",
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-11-28",
+      "tri4": "fait"
+    }
   },
   "4AhL-ZmvE_M": {
     "week": "2026-11-26",
@@ -10114,11 +10295,25 @@
     "published_at": "2026-11-28T15:40:08Z",
     "first_seen": "2026-11-28",
     "updated_at": "2026-11-28",
-    "last_tri": 1,
+    "last_tri": 3,
     "status": "en_cours",
     "modes": [],
     "pc_needed": true,
-    "regles": 19
+    "regles": 19,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "libelles_inconnus": [],
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-11-28"
+    }
   },
   "xyMfaWbZVgs": {
     "week": "2026-11-26",

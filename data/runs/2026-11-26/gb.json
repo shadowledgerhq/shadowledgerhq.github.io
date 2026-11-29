@@ -335,6 +335,48 @@
     ]
   },
   {
+    "run_id": "gb-2026-11-26-qm5AzGdKrow",
+    "week": "2026-11-26",
+    "mode": "gb",
+    "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
+    "player": "HS Retro Gaming",
+    "channel": "HS Retro Gaming",
+    "video_id": "qm5AzGdKrow",
+    "video_ids": [
+      "qm5AzGdKrow"
+    ],
+    "published_at": "2026-11-27T16:00:38+01:00",
+    "lang": "en-US",
+    "score": {
+      "total": 92,
+      "runs": [
+        92
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "lecture fusionnée (2 images); conflit de lecture : hunter_rank_6; une seule run trouvée; boss non contrôlé; écart improbable : à confirmer par l'écran",
+    "runs_detail": [
+      {
+        "video_id": "qm5AzGdKrow",
+        "published_at": "2026-11-27T16:00:38+01:00",
+        "t": 247,
+        "stage": null,
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": false,
+        "damage": 6481215820,
+        "damage_exact": true,
+        "element": "fire",
+        "element_source": "ecran",
+        "hud_rage_count": 22
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-11-26-8rDrTUPGn5w",
     "week": "2026-11-26",
     "mode": "gb",
@@ -373,6 +415,47 @@
         "element": null,
         "element_source": null,
         "hud_rage_count": 24
+      }
+    ]
+  },
+  {
+    "run_id": "gb-2026-11-26-jwyT9PK2-ro",
+    "week": "2026-11-26",
+    "mode": "gb",
+    "channel_id": "UCYyuk8KY4i7bEwnHL8sEUCw",
+    "player": "Pixel Hunter",
+    "channel": "Pixel Hunter",
+    "video_id": "jwyT9PK2-ro",
+    "video_ids": [
+      "jwyT9PK2-ro"
+    ],
+    "published_at": "2026-11-27T23:00:20+01:00",
+    "lang": "en-US",
+    "score": {
+      "total": 7,
+      "runs": [
+        7
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "video-complete",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "écart OCR zone/image : play_time; écart OCR zone/image : player_score; lecture fusionnée (4 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 2 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); une seule run trouvée; boss non contrôlé; écart improbable : à confirmer par l'écran",
+    "runs_detail": [
+      {
+        "video_id": "jwyT9PK2-ro",
+        "published_at": "2026-11-27T23:00:20+01:00",
+        "t": 1044,
+        "stage": null,
+        "team": null,
+        "score_source": "video-complete",
+        "exact": false,
+        "damage": null,
+        "damage_exact": null,
+        "element": null,
+        "element_source": null
       }
     ]
   },
