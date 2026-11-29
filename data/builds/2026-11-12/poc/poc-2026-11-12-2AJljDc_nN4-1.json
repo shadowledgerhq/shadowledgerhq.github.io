@@ -32,7 +32,7 @@
   "sjw": {
     "weapons": [
       {
-        "id": null,
+        "id": "radiru-clans-double-edged-spear",
         "level": null
       },
       {
@@ -171,7 +171,7 @@
     {
       "position": 1,
       "team_slot": null,
-      "id": "jung-yerim",
+      "id": "elena-renault",
       "weapon": {
         "id": "prankster",
         "level": null
@@ -240,7 +240,7 @@
     {
       "position": 2,
       "team_slot": null,
-      "id": "christopher-reed",
+      "id": null,
       "weapon": {
         "id": "melody-of-iron-and-blood",
         "level": null
@@ -309,7 +309,7 @@
     {
       "position": 3,
       "team_slot": null,
-      "id": null,
+      "id": "meri-laine",
       "weapon": {
         "id": "prankster",
         "level": null
@@ -428,11 +428,11 @@
   "shadows": [
     {
       "position": 1,
-      "id": "beste"
+      "id": "beru"
     },
     {
       "position": 2,
-      "id": "cerbie"
+      "id": "beste"
     },
     {
       "position": 3,
@@ -468,7 +468,7 @@
     "gems": null
   },
   "counts": {
-    "sjw_weapons": "0/2",
+    "sjw_weapons": "1/2",
     "sjw_artifacts": "7/8",
     "sjw_cores": "3/3",
     "sjw_stats": "0/15",
@@ -486,17 +486,9 @@
     {
       "element": "sjw_weapons",
       "owner": "sjw",
-      "slot": 0,
-      "best_id": "radiru-clans-double-edged-spear",
-      "score": 0.636,
-      "crop": "data/builds/2026-11-12/poc/_crops/poc-2026-11-12-2AJljDc_nN4-1_sjw_weapons_sjw_0.jpg"
-    },
-    {
-      "element": "sjw_weapons",
-      "owner": "sjw",
       "slot": 1,
-      "best_id": "moonshadow",
-      "score": 0.649,
+      "best_id": "lizard-glaive",
+      "score": 0.671,
       "crop": "data/builds/2026-11-12/poc/_crops/poc-2026-11-12-2AJljDc_nN4-1_sjw_weapons_sjw_1.jpg"
     },
     {
@@ -509,11 +501,11 @@
     },
     {
       "element": "hunters",
-      "owner": "hunter_3",
+      "owner": "hunter_2",
       "slot": null,
-      "best_id": "han-song-yi",
-      "score": 0.615,
-      "crop": "data/builds/2026-11-12/poc/_crops/poc-2026-11-12-2AJljDc_nN4-1_hunters_hunter_3.jpg"
+      "best_id": "go-gunhee",
+      "score": 0.64,
+      "crop": "data/builds/2026-11-12/poc/_crops/poc-2026-11-12-2AJljDc_nN4-1_hunters_hunter_2.jpg"
     },
     {
       "element": "sjw_artifacts",
@@ -535,8 +527,8 @@
       "element": "sjw_skills",
       "owner": "sjw",
       "slot": "ultimate",
-      "best_id": "rune--blitzstrike",
-      "score": 0.362,
+      "best_id": "rune--darkness-obliteration",
+      "score": 0.322,
       "crop": "data/builds/2026-11-12/poc/_crops/poc-2026-11-12-2AJljDc_nN4-1_sjw_skills_sjw_ultimate.jpg"
     },
     {
@@ -544,39 +536,39 @@
       "owner": "sjw",
       "slot": "skill_2",
       "best_id": "sonic-stream--magnifying-slashes",
-      "score": 0.41,
+      "score": 0.395,
       "crop": "data/builds/2026-11-12/poc/_crops/poc-2026-11-12-2AJljDc_nN4-1_sjw_skills_sjw_skill_2.jpg"
     },
     {
       "element": "sjw_skills",
       "owner": "sjw",
       "slot": "skill_1",
-      "best_id": "sonic-stream--magnifying-slashes",
-      "score": 0.461,
+      "best_id": "sonic-stream--double-down",
+      "score": 0.441,
       "crop": "data/builds/2026-11-12/poc/_crops/poc-2026-11-12-2AJljDc_nN4-1_sjw_skills_sjw_skill_1.jpg"
     },
     {
       "element": "sjw_skills",
       "owner": "sjw",
       "slot": "qte_3",
-      "best_id": "qte--extinction",
-      "score": 0.454,
+      "best_id": "qte--frappe-de-glace",
+      "score": 0.339,
       "crop": "data/builds/2026-11-12/poc/_crops/poc-2026-11-12-2AJljDc_nN4-1_sjw_skills_sjw_qte_3.jpg"
     },
     {
       "element": "sjw_skills",
       "owner": "sjw",
       "slot": "qte_2",
-      "best_id": "qte--extinction",
-      "score": 0.475,
+      "best_id": "qte--foulee-de-lombre",
+      "score": 0.257,
       "crop": "data/builds/2026-11-12/poc/_crops/poc-2026-11-12-2AJljDc_nN4-1_sjw_skills_sjw_qte_2.jpg"
     },
     {
       "element": "sjw_skills",
       "owner": "sjw",
       "slot": "qte_1",
-      "best_id": "qte--foulee-de-lombre",
-      "score": 0.542,
+      "best_id": "qte--extinction",
+      "score": 0.385,
       "crop": "data/builds/2026-11-12/poc/_crops/poc-2026-11-12-2AJljDc_nN4-1_sjw_skills_sjw_qte_1.jpg"
     },
     {
@@ -607,7 +599,7 @@
   },
   "plafonds": [],
   "erreurs": [],
-  "notes": "ligne non classée (score provisoire); hunter_1 reconnu par sa carte, icône lue : aucune (122 correspondances); hunter_2 reconnu par sa carte, icône lue : aucune (135 correspondances); shadow_1 reconnu par sa carte, icône lue : beru (292 correspondances); shadow_2 reconnu par sa carte, icône lue : kaisel (61 correspondances); shadow_3 reconnu par sa carte, icône lue : brute (90 correspondances); pièce isolée : necklace (sjw); pièce isolée : earrings (hunter_2); équipe de la run inconnue; conflit : blessings; arme d'un autre chasseur; reconnaissance faible : shadows; reconnaissance faible : weapons; reconnaissance faible : sjw_artifacts; reconnaissance faible : artifacts",
+  "notes": "ligne non classée (score provisoire); hunter_1 reconnu par sa carte, icône lue : aucune (83 correspondances); hunter_3 reconnu par sa carte, icône lue : aucune (94 correspondances); shadow_2 reconnu par sa carte, icône lue : kaisel (81 correspondances); shadow_3 reconnu par sa carte, icône lue : brute (95 correspondances); pièce isolée : necklace (sjw); pièce isolée : earrings (hunter_2); équipe de la run inconnue; conflit : blessings; arme d'un autre chasseur; reconnaissance faible : shadows; reconnaissance faible : weapons; reconnaissance faible : sjw_artifacts; reconnaissance faible : artifacts",
   "sources": [
     {
       "type": "video",
