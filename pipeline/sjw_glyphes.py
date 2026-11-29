@@ -243,5 +243,7 @@ def reconnaitre_sjw(rec, slot, banque, db, cfg):
     if sur and e is None and ident is None:
         sortie["note"] = f"famille {f1} sans élément"
     sortie["ok"] = ident is not None
+    if ident is not None and a < p.get("faible_corr", 0.30) and c < p.get("faible_sift", 30):       # v18 : id gardé, dessin faible
+        sortie["note"] = "lue surtout par l'élément"
     sortie["id"] = ident
     return sortie

@@ -99,7 +99,7 @@ def elements_attendus(mode, regles, hunter_mode, cfg):
             exp["blessings"] = etat_regle("blessings")
         elif etat == "fac":
             exp["sjw_stats"] = "fac"
-    if cfg.get("sjw_skills_facultatif", True) and exp["sjw_skills"] is True:       # v15 : lecture non validée -> facultatif, jamais comptée dans le statut
+    if cfg.get("sjw_skills_facultatif", True) is True and exp["sjw_skills"] is True:       # v15 (true = tous facultatifs ; v18 : liste d'emplacements, voir plus bas) : lecture non validée -> facultatif, jamais comptée dans le statut
         exp["sjw_skills"] = "fac"
     for k, cle_regle in (("shadows", "shadows"), ("successor", "successor")):
         exp[k] = etat_regle(cle_regle)
@@ -194,6 +194,10 @@ def construire_build(ctx, obs, regles, cfg, db):
         for k, (n, t) in nb.items():
             counts[k] = _ratio(n, t)
             found[k] = n == t if t else None
+        fac_slots = cfg.get("sjw_skills_facultatif")
+        if isinstance(fac_slots, list):          # v18 : seuls les emplacements hors liste comptent dans le statut
+            lus = {x["slot"] for x in sjw["skills"] if x.get("id") or x.get("empty")}
+            found["sjw_skills"] = all(sl in lus for sl in sjw_mod.SKILL_SLOTS if sl not in fac_slots)
         for k in nb:
             if exp[k] is None:
                 found[k] = None
@@ -317,10 +321,15 @@ def construire_build(ctx, obs, regles, cfg, db):
     for k in CLES:                      # facultatif non trouvé : null (jamais `false`, jamais compté)
         if exp.get(k) == "fac" and not found.get(k):
             found[k] = None
-    if cfg.get("sjw_skills_facultatif", True) and exp["sjw_skills"] == "fac" and found.get("sjw") and found.get("sjw_skills") is not True:
+    fac = cfg.get("sjw_skills_facultatif", True)
+    if fac is True and exp["sjw_skills"] == "fac" and found.get("sjw") and found.get("sjw_skills") is not True:
         n = "compétences de SJW non lues (méthode en cours)"          # v15
         if n not in notes:
             notes.append(n)
+    elif isinstance(fac, list) and found.get("sjw"):                      # v18 : note seulement pour les emplacements facultatifs non lus
+        lus = {x["slot"] for x in ((sjw_vu or {}).get("skills") or []) if x.get("id")}
+        if any(sl not in lus for sl in fac) and "compétences de SJW non lues (méthode en cours)" not in notes:
+            notes.append("compétences de SJW non lues (méthode en cours)")
     # --- statut (§2.2)
     attendus = [k for k, v in exp.items() if v is True]
     rien = not any(found.get(k) for k in CLES) and all(c.startswith("0/") for c in counts.values())
@@ -625,6 +634,9 @@ def observer(images, mode, cfg, banque, db=None, ctx_note=None):
             if meilleur.get("note") and f"compétence {slot} : {meilleur['note']}" not in obs["notes"]:        # v17 : famille connue, variante inconnue
                 obs["notes"].append(f"compétence {slot} : {meilleur['note']}")
         elif ident is not None:
+            for r in L["res"]:
+                if r["id"] == ident and r.get("note") and f"compétence {slot} : {r['note']}" not in obs["notes"]:        # v18 : lecture faible par l'élément
+                    obs["notes"].append(f"compétence {slot} : {r['note']}")
             fort = max(r["score"] for r in L["res"] if r["id"] == ident)
             if fort < _par_categorie(cfg, "seuil_sur", L["cat"], _par_categorie(cfg, "seuil_icone", L["cat"], 0.55) + 0.10) and element not in obs["faibles"]:
                 obs["faibles"].append(element)

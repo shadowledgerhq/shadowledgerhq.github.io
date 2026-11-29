@@ -25,7 +25,7 @@ Bn = [(30, 30, 70, 40), (30, 30, 40, 80), (60, 30, 70, 80)]          # glyphe «
 
 
 def test_spec_version_13_ou_plus():
-    assert CFG["spec_version"] == 17
+    assert CFG["spec_version"] == 18
     assert CFG["glyphe"]["sjw_skills"] == 200 and len(CFG["masques"]["sjw_skills"]) == 3 and CFG["masques"]["weapons_poc"] == [[0, 0.5, 1, 0.7]]
 
 
@@ -101,20 +101,26 @@ def test_28_v14_emplacement_recadre_directement_egal_a_observer():
     assert lus.get("skill_1") in (None, "deaths-dance--wildfire") and lus.get("skill_2") is None
 
 
-def test_29_v15_competences_sjw_facultatives():
-    """SPEC v15 test 29 : `sjw_skills_facultatif` = true : tout est trouvé sauf les compétences de SJW (null) -> build_complet + note ; non lues,
-    elles ne comptent pas. Depuis v17 (méthode validée) la config le met à false : build_partiel."""
+def test_29_v18_competences_sjw_par_emplacement():
+    """SPEC v18 test 29 (remplace v15) : tout trouvé sauf skill_1 et skill_2 (null) -> build_complet + note ; ultimate non lu -> build_partiel ;
+    `true` = tous facultatifs, `false` = tous comptés."""
     import test_etape2 as T
-    o = T.obs_sjw()
-    o["skills"] = [{"slot": s, "id": None} for s in B.sjw_mod.SKILL_SLOTS]
-    fac = {**T.CFG, "sjw_skills_facultatif": True}
-    b = T.build(T.ctx(hunter_mode=False), T.obs_hunters(sjw=o), T.REGLES_TOUT, fac)
-    assert b["status"] == "build_complet" and "compétences de SJW non lues (méthode en cours)" in b["notes"], (b["status"], b["counts"], b["notes"])
-    lu = T.build(T.ctx(hunter_mode=False), T.obs_hunters(sjw=T.obs_sjw()), T.REGLES_TOUT, fac)
-    assert lu["status"] == "build_complet" and "compétences de SJW non lues (méthode en cours)" not in lu["notes"]
-    stricte = T.build(T.ctx(hunter_mode=False), T.obs_hunters(sjw=o), T.REGLES_TOUT, {**T.CFG, "sjw_skills_facultatif": False})
-    assert stricte["status"] == "build_partiel"
-    assert CFG["sjw_skills_facultatif"] is False
+    assert CFG["sjw_skills_facultatif"] == ["skill_1", "skill_2"]
+    note = "compétences de SJW non lues (méthode en cours)"
+    ids = {"skill_1": "deaths-dance--wildfire", "skill_2": "double-slash--flame-slash", "ultimate": "rune--heaven-annihilation",
+           "qte_1": "qte--foulee-de-lombre", "qte_2": "qte--violent-orage", "qte_3": "qte--frappe-de-glace"}
+
+    def avec(nuls, cfg=None):
+        o = T.obs_sjw()
+        o["skills"] = [{"slot": s, "id": None if s in nuls else ids[s]} for s in B.sjw_mod.SKILL_SLOTS]
+        return T.build(T.ctx(hunter_mode=False), T.obs_hunters(sjw=o), T.REGLES_TOUT, {**T.CFG, **(cfg or {})})
+    b = avec({"skill_1", "skill_2"}, {"sjw_skills_facultatif": ["skill_1", "skill_2"]})
+    assert b["status"] == "build_complet" and note in b["notes"], (b["status"], b["counts"], b["notes"])
+    assert avec(set(), {"sjw_skills_facultatif": ["skill_1", "skill_2"]})["status"] == "build_complet"
+    assert avec({"ultimate"}, {"sjw_skills_facultatif": ["skill_1", "skill_2"]})["status"] == "build_partiel"
+    assert avec({"qte_2"}, {"sjw_skills_facultatif": ["skill_1", "skill_2"]})["status"] == "build_partiel"
+    assert avec({"skill_1", "skill_2"}, {"sjw_skills_facultatif": False})["status"] == "build_partiel"
+    assert avec({"skill_1", "skill_2", "ultimate"}, {"sjw_skills_facultatif": True})["status"] == "build_complet"
 
 
 def test_28_v16_verites_terrain_methode_v17():
@@ -124,7 +130,7 @@ def test_28_v16_verites_terrain_methode_v17():
     lignes, justes, fausses, forte_ok, n = D.mesurer()
     assert fausses == 0, [(l[0], l[1], l[4]["id"]) for l in lignes if l[3] == "FAUSSE"]
     assert justes >= 0.8 * n and forte_ok == sum(1 for l in lignes if l[2] == "forte")
-    assert CFG["sjw_skills_facultatif"] is False and CFG["sjw_skills_methode"] == "famille"
+    assert CFG["sjw_skills_methode"] == "famille"
 
 
 def test_pastille_teintes():
