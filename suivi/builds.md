@@ -1,18 +1,19 @@
 # SUIVI — 2 Builds — 2026-11-29
 ## Fait
+- Contrôle v12 : 3 reconnaissances de compétences SJW fausses → SPEC_ETAPE2 v13 (pastille d'élément obligatoire, glyphes dorés, inversion skill_1/skill_2)
 - Contrôle builds 2026-11-12 (25 builds : 0 complet, 10 partiels, 15 sans build) → docs/essais/builds/controle-2026-11-12.md ; SPEC_ETAPE2 v12 (glyphe SJW, bandeau 편성 고정, noyaux BOT, diagnostic non filmé, images GB)
 - SPEC_ETAPE2 v11 : HOTM retiré (décision d'Alexis 28/11) ; POC refonte : chasseur commun = note seulement ; top 10 POC dans l'ordre palier / Goal Progress / Rank Score
 - SPEC_ETAPE2 v10 : zones POC 5 onglets validées (aucune retouche) sur auto/poc 1920×1080 EN+KR ; zone numéro d'équipe ; images d'une seule équipe par build ; image de fondu écartée
 - v9 : ligne classée garde toujours son build ; v8 (top 10 mixte, champ spec) codée par Code
 ## En cours
-- Code : coder v12, puis relance PC des builds 2026-11-12
+- Code : coder v13 (v12 codée), puis relance PC des builds 2026-11-12
 ## À faire
-- Prochain passage PC : vérifier la lecture de l'équipe (1팀 / Team 1 / Team 2, test 23) et les images écartées pour fondu
+- Prochain passage PC : lire `blancs_max` (noyaux BOT) dans les traces ; vérifier la lecture de l'équipe (1팀 / Team 1 / Team 2, test 23) et les images écartées pour fondu
 - Après v12 : recontrôler les builds 12/11 ; trancher les 6 « composition non filmée » (auto/<mode>/_non_vu/) ; zones GB depuis auto/gb/
 - Builds POC 19/11 (refonte) : 2 builds par ligne, un par équipe, à contrôler au premier passage
 - Zones POC subjugation : dès qu'une image existe
 - Recaler min_corr_remanentes sur des vidéos 1080p
 ## Besoin d'Alexis
-- Relancer les builds sur le PC quand Code aura poussé v12 (py -3 pipeline\pc.py builds --semaine 2026-11-12)
+- Relancer les builds sur le PC quand Code aura poussé v13 (py -3 pipeline\pc.py builds --semaine 2026-11-12)
 ## Demandes de modif du skill
 - rien
