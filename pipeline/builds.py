@@ -520,6 +520,13 @@ def observer(images, mode, cfg, banque, db=None, ctx_note=None):
         masques = (cfg.get("masques") or {}).get(cat)
         if cat == "weapons" and mode == "poc":              # v12 : bandeau `편성 고정` (formation imposée) au milieu de la carte d'arme
             masques = list(masques or []) + list((cfg.get("masques") or {}).get("weapons_poc") or [])
+        if cat in (cfg.get("pastille") or {}):               # v13 : l'élément de la pastille est un filtre obligatoire des candidats
+            from icones import element_pastille
+            p = cfg["pastille"][cat]
+            elem = element_pastille(rec, tuple(p.get("zone", (0, 0, 0.3, 0.3))), p.get("teintes"))
+            if elem:
+                memes = {k for k, e in banque.elements(cat, tuple(p.get("zone", (0, 0, 0.3, 0.3))), p.get("teintes")).items() if e == elem}
+                restreint = memes if restreint is None else (set(restreint) & memes)
         r = reconnaitre(rec, cat, banque, _par_categorie(cfg, "seuil_icone", cat, 0.55), ecart, restreint,
                         echelles_de(cat), masques, (cfg.get("glyphe") or {}).get(cat))
         r["_img"] = rec                                          # gardé pour le recadrage des `unmatched` (écrit par `calculer`, jamais dans le JSON)

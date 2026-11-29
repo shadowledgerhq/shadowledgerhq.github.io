@@ -40,7 +40,7 @@ def test_hotm_ignore():
 def test_config_sans_hotm():
     cfg = builds.charger_config()
     assert "hotm" not in cfg["onglets"] and "hotm_sans_sjw" not in cfg["onglets"] and "hotm" not in cfg["zones"] and "hotm_sans_sjw" not in cfg["zones"]
-    assert "proof" not in builds.CLES and "preuve" not in cfg["libelles"] and cfg["spec_version"] == 12
+    assert "proof" not in builds.CLES and "preuve" not in cfg["libelles"] and cfg["spec_version"] == 13
 
 
 if __name__ == "__main__":

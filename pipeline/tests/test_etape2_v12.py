@@ -24,8 +24,8 @@ A = [(30, 30, 70, 40), (45, 30, 55, 80)]          # glyphe « T »
 Bn = [(30, 30, 70, 40), (30, 30, 40, 80), (60, 30, 70, 80)]          # glyphe « Π »
 
 
-def test_spec_version_12():
-    assert CFG["spec_version"] == 12
+def test_spec_version_13_ou_plus():
+    assert CFG["spec_version"] == 13
     assert CFG["glyphe"]["sjw_skills"] == 200 and len(CFG["masques"]["sjw_skills"]) == 3 and CFG["masques"]["weapons_poc"] == [[0, 0.5, 1, 0.7]]
 
 
@@ -68,6 +68,39 @@ def test_gb_appelle_le_fournisseur_sans_zones():
     # la condition d'appel du fournisseur vaut pour gb même sans zones
     src = Path(B.__file__).read_text(encoding="utf-8")
     assert 'or cle_cfg == "gb"' in src
+
+
+def test_27_v13_pastille_et_glyphe_dore_sur_image_reelle():
+    """SPEC v13 test 27 : aucune reconnaissance d'un élément différent de la pastille ; skill_2 ≠ rune--cold-ice, qte_3 ≠ qte--frappe-de-glace."""
+    png = Path(__file__).resolve().parents[2] / "docs" / "essais" / "composition" / "poc_competences_ja.png"
+    db = B.charger_db()
+    obs = B.observer({"competences": [Image.open(png).convert("RGB")]}, "poc", CFG, icones.Banque(B.RACINE), db)
+    ids = {s["slot"]: s["id"] for s in obs["sjw"]["skills"]}
+    assert ids["skill_2"] != "rune--cold-ice" and ids["qte_3"] != "qte--frappe-de-glace" and ids["skill_1"] != "dagger-toss--detonation"
+    banque = icones.Banque(B.RACINE)
+    el = banque.elements("sjw_skills")
+    for slot, i in ids.items():
+        if i and el.get(i):
+            assert el[i] in ("fire", "neutral", None)            # pastilles des tuiles : feu, feu, feu, aucune, orange, aucune
+
+
+def test_pastille_teintes():
+    for couleur, attendu in (((220, 30, 30), "fire"), ((30, 90, 220), "water"), ((40, 200, 60), "wind"), ((230, 200, 40), "light"),
+                             ((110, 50, 200), "dark"), ((128, 128, 128), None)):
+        assert icones.element_pastille(Image.new("RGB", (60, 60), couleur)) == attendu, couleur
+
+
+def test_glyphe_dore_garde():
+    banque = icones.Banque(Path(tempfile.mkdtemp()))
+    ref = Image.new("RGB", (96, 96), (150, 20, 20))
+    tuile = Image.new("RGB", (96, 96), (30, 60, 120))
+    for im in (ref, tuile):
+        d = ImageDraw.Draw(im)
+        d.rectangle([30, 30, 70, 40], fill=(240, 190, 60))          # glyphe doré (V > 200, teinte 40°)
+        d.rectangle([45, 30, 55, 80], fill=(240, 190, 60))
+    banque.ajouter("sjw_skills", "qte--x", ref.convert("RGBA"))
+    r = icones.reconnaitre(tuile, "sjw_skills", banque, 0.55, 0.05, None, (0.8, 0.9, 1.0), CFG["masques"]["sjw_skills"], 200)
+    assert r["id"] == "qte--x", r
 
 
 if __name__ == "__main__":

@@ -64,9 +64,17 @@ class Banque:
             self._cache[nom] = ref
         return self._cache[nom]
 
+    def elements(self, nom, zone=(0, 0, 0.3, 0.3), teintes=None):
+        """{id: élément lu sur la pastille de l'icône} (v13), mis en cache."""
+        cle = ("_elements", nom)
+        if cle not in self._cache:
+            self._cache[cle] = {k: element_pastille(g, zone, teintes) for k, g in self.categorie(nom).items()}
+        return self._cache[cle]
+
     def ajouter(self, nom, identifiant, image):
         """Pour les tests : ajoute une référence en mémoire."""
         self.categorie(nom)[identifiant] = _bgra(image)
+        self._cache.pop(("_elements", nom), None)
 
 
 def _score(zone, ref, echelles, masques=None):
@@ -90,20 +98,50 @@ def _score(zone, ref, echelles, masques=None):
     return meilleur
 
 
-def _glyphe(gris, masques, seuil_lum):
-    """v12 : masque binaire du glyphe blanc (pixels > `seuil_lum` sur 255) ; les `masques` (fractions) sont mis à 0 (ignorés)."""
+TEINTES_ELEMENT = {"fire": [[330, 360], [0, 15]], "neutral": [[15, 40]], "light": [[40, 70]], "wind": [[70, 150]],
+                   "water": [[180, 230]], "dark": [[230, 290]]}          # [À CONFIRMER] v13, teinte en degrés ; mesuré sur les 86 icônes de `sjw_skills` (15 à 20° d'écart)
+
+
+def element_pastille(image, zone=(0, 0, 0.3, 0.3), teintes=None, minimum=0.03):
+    """v13 : élément (fire, water, wind, light, dark, neutral) lu sur la pastille en haut à gauche de la tuile (`image` PIL ou BGRA) :
+    teinte médiane des pixels saturés et clairs de `zone`. None si la pastille est illisible ou grise (QTE, ultimate)."""
     cv2, np = _cv()
-    g = (gris > seuil_lum).astype(np.float32)
+    if hasattr(image, "convert"):
+        image = image.convert("RGB")
+        bgr = cv2.cvtColor(np.asarray(image), cv2.COLOR_RGB2BGR)
+    else:
+        bgr = np.ascontiguousarray(image[..., :3])
+    h, w = bgr.shape[:2]
+    x0, y0, x1, y1 = zone
+    reg = bgr[int(y0 * h):max(int(y0 * h) + 1, int(y1 * h)), int(x0 * w):max(int(x0 * w) + 1, int(x1 * w))]
+    hsv = cv2.cvtColor(reg, cv2.COLOR_BGR2HSV).reshape(-1, 3).astype(float)
+    ok = hsv[(hsv[:, 1] > 0.45 * 255) & (hsv[:, 2] > 0.45 * 255)]
+    if len(ok) < max(4, minimum * len(hsv)):
+        return None
+    teinte = float(np.median(ok[:, 0])) * 2                # OpenCV : 0-179 -> degrés
+    for nom, plages in (teintes or TEINTES_ELEMENT).items():
+        if any(a <= teinte <= b for a, b in plages):
+            return nom
+    return None
+
+
+def _glyphe(bgr, masques, seuil_v, sat_max=0.35, teinte_or=(25, 65)):
+    """v13 : masque binaire du glyphe, en valeur HSV : pixels clairs (V > `seuil_v` sur 255) ET blancs (saturation < `sat_max`) OU dorés
+    (teinte `teinte_or`, en degrés) ; fond saturé (rouge, bleu, violet) exclu. Les `masques` (fractions) sont mis à 0 (ignorés)."""
+    cv2, np = _cv()
+    hsv = cv2.cvtColor(np.ascontiguousarray(bgr[..., :3]), cv2.COLOR_BGR2HSV)
+    h, sat, v = hsv[..., 0].astype(float) * 2, hsv[..., 1] / 255.0, hsv[..., 2]
+    g = ((v > seuil_v) & ((sat < sat_max) | ((h >= teinte_or[0]) & (h <= teinte_or[1])))).astype(np.float32)
     for x0, y0, x1, y1 in masques or ():
         g[int(y0 * g.shape[0]):int(round(y1 * g.shape[0])), int(x0 * g.shape[1]):int(round(x1 * g.shape[1]))] = 0
     return g
 
 
 def _score_glyphe(zone, ref, echelles, masques, seuil_lum):
-    """Comparaison sur le glyphe blanc seul (SPEC v12, compétences de SJW) : tuile et icône de la banque sont réduites au masque binaire
-    (luminosité > seuil), puis corrélées ; fond, cadre et gemme n'entrent plus dans la comparaison."""
+    """Comparaison sur le glyphe seul (SPEC v12-v13, compétences de SJW) : tuile et icône de la banque sont réduites au masque binaire du
+    glyphe (clair et blanc ou doré), puis corrélées ; fond, cadre et gemme n'entrent plus dans la comparaison."""
     cv2, np = _cv()
-    gz = _glyphe(cv2.cvtColor(zone, cv2.COLOR_BGR2GRAY), masques, seuil_lum)
+    gz = _glyphe(zone, masques, seuil_lum)
     cote = min(zone.shape[:2])
     h, w = ref.shape[:2]
     meilleur = -1.0
@@ -112,11 +150,11 @@ def _score_glyphe(zone, ref, echelles, masques, seuil_lum):
         r = cv2.resize(ref, (max(8, round(w * s)), max(8, round(h * s))), interpolation=cv2.INTER_AREA)
         if r.shape[0] > zone.shape[0] or r.shape[1] > zone.shape[1]:
             continue
-        gr = _glyphe(cv2.cvtColor(np.ascontiguousarray(r[..., :3]), cv2.COLOR_BGR2GRAY), masques, seuil_lum)
+        gr = _glyphe(r, masques, seuil_lum)
         masque = (r[..., 3] > 128).astype(np.uint8) * 255
         for x0, y0, x1, y1 in masques or ():
             masque[int(y0 * r.shape[0]):int(round(y1 * r.shape[0])), int(x0 * r.shape[1]):int(round(x1 * r.shape[1]))] = 0
-        if masque.sum() == 0 or gr.std() == 0:           # aucun glyphe sur l'icône : comparaison impossible
+        if masque.sum() == 0 or gr.std() == 0 or gz.std() == 0:           # aucun glyphe d'un côté : comparaison impossible
             continue
         out = np.nan_to_num(cv2.matchTemplate(gz, gr, cv2.TM_CCOEFF_NORMED, mask=masque), nan=-1.0, posinf=-1.0, neginf=-1.0)
         meilleur = max(meilleur, float(out.max()))
