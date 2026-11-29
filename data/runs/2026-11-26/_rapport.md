@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-11-26 — passage midi — 2026-11-29 12:40 (Paris)
+# Rapport — semaine 2026-11-26 — passage daily — 2026-11-29 18:36 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -22,12 +22,13 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : … et 5 autre(s) vidéo(s)
 
 - Quota : 1307 unités
-- Ce passage : 15 vidéo(s) nouvelle(s), 1 rejetée(s), 6 score(s) provisoire(s)
-- Semaine : 63 en cours (dont 37 pour le PC), 16 terminée(s), 17 rejetée(s)
-- Classements : gb 15, poc 3
+- Ce passage : 7 vidéo(s) nouvelle(s), 0 rejetée(s), 2 score(s) provisoire(s)
+- Semaine : 70 en cours (dont 44 pour le PC), 16 terminée(s), 17 rejetée(s)
+- Classements : gb 16, poc 3
 
-## À vérifier (17)
+## À vérifier (18)
 - gb · Willian · 204 · jfwIDAe-rNs · score provisoire (titre) : 204RC; description : 205 RC; une seule run trouvée; boss non contrôlé
+- gb · 설화 길드 SEOLHWA GUILD · 203 · Xq7n7ex0M0o · score provisoire (titre) : 203RC; une seule run trouvée; boss non contrôlé
 - gb · Ahmad1195 · 203 · 80DbcO_om18 · écart OCR zone/image : player_score; lecture fusionnée (2 images); conflit de lecture : player_score; conflit de lecture : hunter_rank_5; une seule run trouvée; boss non contrôlé
 - gb · Mestizo · 203 · QoccAsFyZkw · score provisoire (titre) : 203RC; une seule run trouvée; boss non contrôlé
 - gb · Heartful Harry · 203 · MowlbyeKBJo · score provisoire (titre) : 203 RC; description : 204RC; écran en conflit : RC lu 903; une seule run trouvée; boss non contrôlé
