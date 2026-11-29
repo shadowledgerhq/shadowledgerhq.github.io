@@ -128,10 +128,15 @@ def element_pastille(image, zone=(0, 0, 0.3, 0.3), teintes=None, minimum=0.03):
             continue
         n, _, st, cen = cv2.connectedComponentsWithStats(m, connectivity=8)
         for i in range(1, n):
-            if st[i][4] >= 4:
+            if 4 <= st[i][4] <= 0.6 * vif.size:        # le fond saturé du cadre (grande tache) n'est pas la pastille (losange)
                 cands.append((st[i][4], float(cen[i][0] + cen[i][1]), nom))
-    if not cands:
-        return None
+    if not cands:                                   # tout est une grande tache (tuile unie) : on la prend telle quelle
+        for nom, plages in (teintes or TEINTES_ELEMENT).items():
+            m = (vif & np.logical_or.reduce([(teinte >= a) & (teinte <= b) for a, b in plages])).astype(np.uint8)
+            if m.sum() >= 4:
+                cands.append((int(m.sum()), 0.0, nom))
+        if not cands:
+            return None
     grand = max(a for a, _, _ in cands)
     return min((d, nom) for a, d, nom in cands if a >= 0.25 * grand)[1]
 

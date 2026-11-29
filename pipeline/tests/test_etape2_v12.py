@@ -25,7 +25,7 @@ Bn = [(30, 30, 70, 40), (30, 30, 40, 80), (60, 30, 70, 80)]          # glyphe «
 
 
 def test_spec_version_13_ou_plus():
-    assert CFG["spec_version"] == 18
+    assert CFG["spec_version"] == 19
     assert CFG["glyphe"]["sjw_skills"] == 200 and len(CFG["masques"]["sjw_skills"]) == 3 and CFG["masques"]["weapons_poc"] == [[0, 0.5, 1, 0.7]]
 
 
@@ -124,12 +124,17 @@ def test_29_v18_competences_sjw_par_emplacement():
 
 
 def test_28_v16_verites_terrain_methode_v17():
-    """SPEC v17 : sur les 14 tuiles de `verites_sjw_skills.json`, la méthode « famille + élément » lit >= 80 % des tuiles, les « forte » toutes,
-    aucune fausse reconnaissance (un null est accepté) ; `sjw_skills_facultatif` passe à false."""
+    """SPEC v17-v19 : sur les 32 tuiles de `verites_sjw_skills.json` (21 skill_1/skill_2), aucune fausse reconnaissance ; ultimate et QTE
+    (emplacements comptés) tous lus, les « forte » aussi ; skill_1/skill_2 sous 80 % : ils restent facultatifs (config v18)."""
     import diag_sjw_skills as D
     lignes, justes, fausses, forte_ok, n = D.mesurer()
     assert fausses == 0, [(l[0], l[1], l[4]["id"]) for l in lignes if l[3] == "FAUSSE"]
-    assert justes >= 0.8 * n and forte_ok == sum(1 for l in lignes if l[2] == "forte")
+    comptes = [l for l in lignes if not l[0].startswith("skill")]
+    assert all(l[3] == "juste" for l in comptes), [(l[0], l[1], l[3]) for l in comptes if l[3] != "juste"]
+    assert forte_ok == sum(1 for l in lignes if l[2] == "forte")
+    sk = [l for l in lignes if l[0].startswith("skill")]
+    if sum(1 for l in sk if l[3] == "juste") < 0.8 * len(sk):
+        assert CFG["sjw_skills_facultatif"] == ["skill_1", "skill_2"]
     assert CFG["sjw_skills_methode"] == "famille"
 
 

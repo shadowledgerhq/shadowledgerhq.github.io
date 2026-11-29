@@ -15,7 +15,7 @@ def mesurer(brut=False):
     lignes, justes, fausses, forte_ok = [], 0, 0, 0
     for t in verites:
         im = Image.open(os.path.join(RAC, t["image"])).convert("RGB")
-        rec = icones.recadrer(im, cfg["zones"][t["mode"]]["competences"]["sjw"]["skills"][t["slot"]])
+        rec = im if t.get("recadrage") else icones.recadrer(im, cfg["zones"][t["mode"]]["competences"]["sjw"]["skills"][t["slot"]])   # recadrage: true = l'image est déjà la tuile
         r = sjw_glyphes.reconnaitre_sjw(rec, t["slot"], banque, db, cfg)
         etat = "juste" if r["id"] == t["id"] else ("null" if r["id"] is None else "FAUSSE")
         justes += etat == "juste"; fausses += etat == "FAUSSE"; forte_ok += etat == "juste" and t.get("confiance") == "forte"
