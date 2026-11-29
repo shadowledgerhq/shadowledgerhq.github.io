@@ -25,7 +25,7 @@ Bn = [(30, 30, 70, 40), (30, 30, 40, 80), (60, 30, 70, 80)]          # glyphe «
 
 
 def test_spec_version_13_ou_plus():
-    assert CFG["spec_version"] == 13
+    assert CFG["spec_version"] == 14
     assert CFG["glyphe"]["sjw_skills"] == 200 and len(CFG["masques"]["sjw_skills"]) == 3 and CFG["masques"]["weapons_poc"] == [[0, 0.5, 1, 0.7]]
 
 
@@ -82,6 +82,26 @@ def test_27_v13_pastille_et_glyphe_dore_sur_image_reelle():
     for slot, i in ids.items():
         if i and el.get(i):
             assert el[i] in ("fire", "neutral", None)            # pastilles des tuiles : feu, feu, feu, aucune, orange, aucune
+
+
+def test_28_v14_emplacement_recadre_directement_egal_a_observer():
+    """SPEC v14 test 28 (contrôle d'inversion skill_1 / skill_2) : recadrer directement la zone d'un emplacement donne le même meilleur
+    candidat que `observer` pour cet emplacement ; aucune inversion entre recadrage et résultat. Le jugement visuel des candidats
+    (skill_2 = traits ≈ dagger-toss--bombardment) est une affaire de comparaison, pas d'emplacement : voir la réponse à Builds."""
+    png = Path(__file__).resolve().parents[2] / "docs" / "essais" / "composition" / "poc_competences_ja.png"
+    db, banque = B.charger_db(), icones.Banque(B.RACINE)
+    im = Image.open(png).convert("RGB")
+    obs = B.observer({"competences": [im]}, "poc", CFG, banque, db)
+    vu = {u["slot"]: u["best_id"] for u in obs["unmatched"] if u["element"] == "sjw_skills"}
+    zones = CFG["zones"]["poc"]["competences"]["sjw"]["skills"]
+    qte = {k for k, x in db["sjw_skills"].items() if x.get("type") == "qte"}
+    ech = CFG["echelles_icone"]
+    for slot in ("skill_2", "skill_1"):
+        rec = icones.recadrer(im, zones[slot])
+        memes = {k for k, e in banque.elements("sjw_skills").items() if e == icones.element_pastille(rec)} - qte
+        r = icones.reconnaitre(rec, "sjw_skills", banque, 0.55, CFG["ecart_icone"], memes, tuple(ech.get("sjw_skills", ech.get("defaut"))),
+                               CFG["masques"]["sjw_skills"], CFG["glyphe"]["sjw_skills"])
+        assert r["best_id"] == vu[slot], (slot, r["best_id"], vu[slot])
 
 
 def test_pastille_teintes():
