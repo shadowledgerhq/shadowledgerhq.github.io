@@ -1,4 +1,8 @@
-# Rapport — semaine 2026-11-26 — passage pc-daily — 2026-11-29 23:30 (Paris)
+# Rapport — semaine 2026-11-26 — passage midi — 2026-11-30 12:49 (Paris)
+
+Dernier passage du PC (`_rapport_pc.md`, recopié) :
+
+## Passage pc-daily — 2026-11-29 23:30 (Paris)
 
 - Top 10 couvert : oui (0 vidéo candidate au top 10 restante)
 - **Passage complet : non** (anti-bot YouTube (passage incomplet)
@@ -17,10 +21,12 @@
 - Résumé GB : j3KrqxqkbKY · LIT · aucun Results lu · 198 RC à vérifier · score provisoire (titre) : 198RC
 - Résumé GB : … et 7 autre(s) vidéo(s)
 
-- Semaine : 44 en cours (dont 1 pour le PC), 24 terminée(s), 35 rejetée(s)
-- Classements : gb 17, poc 3
+- Quota : 1307 unités
+- Ce passage : 11 vidéo(s) nouvelle(s), 0 rejetée(s), 1 score(s) provisoire(s)
+- Semaine : 55 en cours (dont 12 pour le PC), 24 terminée(s), 35 rejetée(s)
+- Classements : gb 17, poc 4
 
-## À vérifier (19)
+## À vérifier (20)
 - gb · 설화 길드 SEOLHWA GUILD · 404 · Xq7n7ex0M0o · lecture fusionnée (4 images); contrôle GB : somme 86286089173854 ≠ Final Score 86282089173854; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score 86282089173854 hors de [Points HUD 83259676055099 ; × 1.02]; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; lecture fusionnée (5 images); conflit de lecture : hunter_rank_5; conflit de lecture : hunter_rank_1; élément associé titre + chasseurs; boss non contrôlé
 - gb · Willian · 204 · jfwIDAe-rNs · score provisoire (titre) : 204RC; description : 205 RC; une seule run trouvée; boss non contrôlé
 - gb · Ahmad1195 · 203 · 80DbcO_om18 · écart OCR zone/image : player_score; lecture fusionnée (2 images); conflit de lecture : player_score; conflit de lecture : hunter_rank_5; une seule run trouvée; boss non contrôlé
@@ -38,6 +44,7 @@
 - gb · Pixel Hunter · 7 · jwyT9PK2-ro · écart OCR zone/image : play_time; écart OCR zone/image : player_score; lecture fusionnée (4 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 2 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); une seule run trouvée; boss non contrôlé; écart improbable : à confirmer par l'écran
 - gb · Black Thunder X · 2 · ieFMbvQguUw · format non standard; lecture fusionnée (2 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; une seule run trouvée; boss non contrôlé; écart improbable : à confirmer par l'écran
 - poc · Willian · 18354000 · Pj6QzXQ81jQ · palier et % du titre
+- poc · Nestix  · 17000000 · c_sVfvxF3mk · palier du titre : rang prudent
 - poc · SNG · 16000000 · q_nKTRM6Z7s · palier du titre : rang prudent
 - poc · LOST AJ · 15000000 · ae8scv_fvrI · palier du titre : rang prudent
 
@@ -52,24 +59,4 @@
 - rien
 
 ## Erreurs et alertes
-- jaN7jPnlP2s : 429 / anti-bot YouTube, reportée au prochain passage
-- 429 / anti-bot YouTube : sous-titres arrêtés pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h) ; les images continuent
-- ae8scv_fvrI : images tri 4 abandonnées après 2 essais (budget dépassé)
-- tOOj8LXvgjI : libellés ja inconnus (aucun écran GB reconnu)
-- RYF4NyysCnI : actualités : aucun écran de jeu, vidéo rejetée
-- vxPNCwzhTxI : actualités : aucun écran de jeu, vidéo rejetée
-- nMDWjBw2Rko : actualités : aucun écran de jeu, vidéo rejetée
-- JelxJBF7_hM : actualités : aucun écran de jeu, vidéo rejetée
-- V6V5Ri62eFA : actualités : aucun écran de jeu, vidéo rejetée
-- 626Mq-Ccmxk : actualités : aucun écran de jeu, vidéo rejetée
-- Fqg-y1Jh2Y8 : actualités : aucun écran de jeu, vidéo rejetée
-- zRpyNZBUIUs : actualités : aucun écran de jeu, vidéo rejetée
-- 8TLr-WcOM2Q : actualités : aucun écran de jeu, vidéo rejetée
-- QP1q7i-tzL4 : actualités : aucun écran de jeu, vidéo rejetée
-- mGIN_m2IMS0 : actualités : aucun écran de jeu, vidéo rejetée
-- lEsplX9jI68 : actualités : aucun écran de jeu, vidéo rejetée
-- 4bxppyNXw90 : actualités : aucun écran de jeu, vidéo rejetée
-- sYOurg0DqjQ : actualités : aucun écran de jeu, vidéo rejetée
-- budget de temps du passage atteint (100 min) : 1 vidéo(s) d'images reportée(s)
-- 44 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
-- passage incomplet : anti-bot ; relance : aucune (une relance anti-bot a déjà été programmée aujourd'hui) : prochain passage normal
+- tri 1 relu (règles v19) : 0 vidéo(s) modifiée(s) sur 1
