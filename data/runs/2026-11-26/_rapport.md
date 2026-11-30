@@ -1,19 +1,14 @@
-# Rapport — semaine 2026-11-26 — passage pc-daily — 2026-11-30 21:30 (Paris)
+# Rapport — semaine 2026-11-26 — passage pc-daily — 2026-12-01 00:55 (Paris)
 
 - Top 10 couvert : oui (0 vidéo candidate au top 10 restante)
-- **Passage complet : non** (anti-bot YouTube (passage incomplet)
-- Vidéos traitées ce passage : 18 · en_cours restantes : 52 (dont 0 à traiter par le PC)
-- Erreurs bloquantes : anti-bot YouTube (passage incomplet : anti-bot)
+- **Passage complet : oui**
+- Vidéos traitées ce passage : 0 · en_cours restantes : 52 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : aucune
 - Lancement : planificateur
-- Durée du passage : 70 min
-- Relance automatique : aucune (passage planifié à 23:30, à moins de 45 min de la relance) : prochain passage normal
-- Critère de gel n° 3 : 1/2 passage(s) planifié(s) de suite avec top 10 couvert
-- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : Gs-HT9udzJQ 59.7 min → 456 s ; eeyJNpQMdv0 3.3 min → 32 s ; PcXQ9eKZNuQ 21.7 min → 86 s ; PTxz1wEUcz4 35.9 min → 39 s
-- Sous-titres en attente : 11 avant la règle → 11 après (4 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
-- Résumé GB : mZM-O8IZagc · aucun Results lu · pas classée
-- Résumé GB : rB-RsGd2uz0 · aucun Results lu · pas classée
-- Résumé GB : D1YbVkhrHKk · The Phoenix Domain · Results lu (431-458 s) · 4 RC à vérifier · contrôle sans Hunter Rank : Play Time illisible
-- Résumé GB : M7gCY_BFtXc · LOST AJ · Results lu (872-876 s) · 189 RC sûr · fire
+- Durée du passage : 0 min
+- Critère de gel n° 3 : 2/2 passage(s) planifié(s) de suite avec top 10 couvert — atteint (reste à décider `pc.geler`)
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
+- Sous-titres en attente : 0 avant la règle → 0 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 
 - Semaine : 52 en cours (dont 0 pour le PC), 27 terminée(s), 44 rejetée(s)
 - Classements : gb 19, poc 4
@@ -52,13 +47,4 @@
 - rien
 
 ## Erreurs et alertes
-- 3 vidéo(s) reportée(s) au prochain passage (limite 8)
-- Cws4Hnnlazo : 429 / anti-bot YouTube, reportée au prochain passage
-- 429 / anti-bot YouTube : sous-titres arrêtés pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h) ; les images continuent
-- mZM-O8IZagc : libellés ru inconnus (aucun écran GB reconnu)
-- rB-RsGd2uz0 : libellés en inconnus (aucun écran GB reconnu)
-- Gs-HT9udzJQ : actualités : aucun écran de jeu, vidéo rejetée
-- PcXQ9eKZNuQ : actualités : aucun écran de jeu, vidéo rejetée
-- PTxz1wEUcz4 : actualités : aucun écran de jeu, vidéo rejetée
 - 52 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
-- passage incomplet : anti-bot ; relance : aucune (passage planifié à 23:30, à moins de 45 min de la relance) : prochain passage normal
