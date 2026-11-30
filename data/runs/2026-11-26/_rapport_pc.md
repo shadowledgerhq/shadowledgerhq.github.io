@@ -352,3 +352,11 @@ Un bloc par passage PC, le plus récent en bas, jamais effacé. Le passage GitHu
 - Résumé GB : Z4uOdNnJP-g · aucun Results lu · pas classée
 - Résumé GB : j3KrqxqkbKY · LIT · aucun Results lu · 198 RC à vérifier · score provisoire (titre) : 198RC
 - Résumé GB : … et 7 autre(s) vidéo(s)
+
+<!-- passage-pc pc-daily 2026-11-30T18:30:11.443518+00:00 -->
+## Passage pc-daily — 2026-11-30 19:30 (Paris)
+
+- **Passage complet : non** (crash : ImportError : cannot import name 'reporter_relance_verrou' from 'pc_planif' (C:\Users\moniq\Documents\shadowledgerhq.github.io\pipeline\pc_planif.py))
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : crash : ImportError : cannot import name 'reporter_relance_verrou' from 'pc_planif' (C:\Users\moniq\Documents\shadowledgerhq.github.io\pipeline\pc_planif.py)
+- Lancement : planificateur

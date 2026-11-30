@@ -1,4 +1,9 @@
-# Rapport — semaine 2026-11-26 — passage daily — 2026-11-30 18:56 (Paris)
+# Rapport — semaine 2026-11-26 — passage pc-daily — 2026-11-30 19:30 (Paris)
+
+- **Passage complet : non** (crash : ImportError : cannot import name 'reporter_relance_verrou' from 'pc_planif' (C:\Users\moniq\Documents\shadowledgerhq.github.io\pipeline\pc_planif.py))
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : crash : ImportError : cannot import name 'reporter_relance_verrou' from 'pc_planif' (C:\Users\moniq\Documents\shadowledgerhq.github.io\pipeline\pc_planif.py)
+- Lancement : planificateur
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
