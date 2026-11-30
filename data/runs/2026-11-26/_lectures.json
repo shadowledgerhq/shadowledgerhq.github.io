@@ -5445,82 +5445,6 @@
     ]
   },
   {
-    "video_id": "dvdgnPCb31Q",
-    "channel_id": "UCrQKC1beb8P4R9OQuoEcQyA",
-    "channel_title": "설화 길드 SEOLHWA GUILD",
-    "published_at": "2026-11-29T15:39:35Z",
-    "lang": "ko",
-    "mode": "gb",
-    "regles": 19,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": 78500000000000,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 201,
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "damage_exact": false
-    },
-    "notes": [
-      "score provisoire (titre) : 201RC"
-    ]
-  },
-  {
-    "video_id": "ae8scv_fvrI",
-    "channel_id": "UC0-FmfncaRF6ma6XeHuQIxw",
-    "channel_title": "LOST AJ",
-    "published_at": "2026-11-29T09:56:37Z",
-    "lang": "hi",
-    "mode": "poc",
-    "regles": 19,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 1577,
-    "stage": null,
-    "team": 2,
-    "score": 17000000,
-    "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "ecran": "poc_palier",
-      "tier": 17,
-      "total_contribution": 24466847405037,
-      "goal_progress": 100.0,
-      "team_pct": [
-        24.04,
-        75.96
-      ],
-      "play_time": null,
-      "player": 4,
-      "successor": null,
-      "hunters": [
-        6777386280587,
-        31504,
-        6937228202
-      ],
-      "v40": true,
-      "v40_sur": false,
-      "par_t": [
-        1577,
-        1578
-      ],
-      "sans_score": true
-    },
-    "notes": [
-      "contrôle POC palier : c : contribution illisible"
-    ]
-  },
-  {
     "video_id": "Xq7n7ex0M0o",
     "channel_id": "UCrQKC1beb8P4R9OQuoEcQyA",
     "channel_title": "설화 길드 SEOLHWA GUILD",
@@ -7366,6 +7290,510 @@
     },
     "notes": [
       "HUD : Boss Rage Count x163, chrono 27.2"
+    ]
+  },
+  {
+    "video_id": "ae8scv_fvrI",
+    "channel_id": "UC0-FmfncaRF6ma6XeHuQIxw",
+    "channel_title": "LOST AJ",
+    "published_at": "2026-11-29T09:56:37Z",
+    "lang": "hi",
+    "mode": "poc",
+    "regles": 19,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 1577,
+    "stage": null,
+    "team": 2,
+    "score": 17000000,
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "poc_palier",
+      "tier": 17,
+      "total_contribution": 24466847405037,
+      "goal_progress": 100.0,
+      "team_pct": [
+        24.04,
+        75.96
+      ],
+      "play_time": null,
+      "player": 4,
+      "successor": null,
+      "hunters": [
+        6777386280587,
+        31504,
+        6937228202
+      ],
+      "v40": true,
+      "v40_sur": false,
+      "par_t": [
+        1577,
+        1578
+      ],
+      "sans_score": true
+    },
+    "notes": [
+      "contrôle POC palier : c : contribution illisible"
+    ]
+  },
+  {
+    "video_id": "dvdgnPCb31Q",
+    "channel_id": "UCrQKC1beb8P4R9OQuoEcQyA",
+    "channel_title": "설화 길드 SEOLHWA GUILD",
+    "published_at": "2026-11-29T15:39:35Z",
+    "lang": "ko",
+    "mode": "gb",
+    "regles": 19,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 80,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat_sans_chrono",
+      "hud_points": 18757789618,
+      "hud_rage_count": 148,
+      "separateur_perdu": false,
+      "elements_hud": [
+        "fire",
+        "fire",
+        "fire"
+      ]
+    },
+    "notes": []
+  },
+  {
+    "video_id": "dvdgnPCb31Q",
+    "channel_id": "UCrQKC1beb8P4R9OQuoEcQyA",
+    "channel_title": "설화 길드 SEOLHWA GUILD",
+    "published_at": "2026-11-29T15:39:35Z",
+    "lang": "ko",
+    "mode": "gb",
+    "regles": 19,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 78503502428350,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 228,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat",
+      "hud_points": 78503502428350,
+      "chrono_hud": 0,
+      "separateur_perdu": false,
+      "hud_rage_count": 172,
+      "elements_hud": [
+        "fire",
+        "fire",
+        "fire"
+      ],
+      "t_debut": 40,
+      "t_fin": 228,
+      "elements_hud_par_t": {
+        "40": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "150": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "160": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "210": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "223": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "228": [
+          "fire",
+          "fire",
+          "fire"
+        ]
+      },
+      "points_deduits": {
+        "t": 212,
+        "points": 67658713951009,
+        "separateur_perdu": false
+      },
+      "damage_exact": false,
+      "damage_source": "hud"
+    },
+    "notes": [
+      "HUD : Boss Rage Count x172, chrono 0"
+    ]
+  },
+  {
+    "video_id": "dvdgnPCb31Q",
+    "channel_id": "UCrQKC1beb8P4R9OQuoEcQyA",
+    "channel_title": "설화 길드 SEOLHWA GUILD",
+    "published_at": "2026-11-29T15:39:35Z",
+    "lang": "ko",
+    "mode": "gb",
+    "regles": 19,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 78503502426350,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 230,
+    "stage": null,
+    "team": null,
+    "score": 201,
+    "score_source": "video-complete",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "damage_exact": true,
+      "play_time": "03:00",
+      "new_record": false,
+      "player_score": 39462732345247,
+      "hunter_ranks": [
+        28954639927305,
+        4243560331891,
+        1790866298275,
+        972890752837,
+        5528831,
+        768057120033
+      ],
+      "hunter_ranks_lus": 6,
+      "n_images": 5,
+      "successor_score": null,
+      "successeur_present": false,
+      "rc_texte": [
+        201
+      ],
+      "duree_video_s": 302,
+      "votes": {
+        "player_score": [
+          [
+            35462732345247,
+            2
+          ],
+          [
+            39462732345247,
+            3
+          ]
+        ],
+        "final_score": [
+          [
+            78503502426350,
+            3
+          ],
+          [
+            78903502426350,
+            1
+          ],
+          [
+            78303502426350,
+            1
+          ]
+        ],
+        "rage_count": [
+          [
+            201,
+            5
+          ]
+        ],
+        "play_time": [
+          [
+            "03:00",
+            5
+          ]
+        ],
+        "hunter_rank_2": [
+          [
+            4243560331891,
+            5
+          ]
+        ],
+        "hunter_rank_4": [
+          [
+            972890752837,
+            5
+          ]
+        ],
+        "hunter_rank_5": [
+          [
+            5528831111,
+            1
+          ],
+          [
+            5528831,
+            2
+          ],
+          [
+            5028831111,
+            2
+          ]
+        ],
+        "hunter_rank_6": [
+          [
+            768057120033,
+            5
+          ]
+        ],
+        "hunter_rank_1": [
+          [
+            28954639927305,
+            1
+          ],
+          [
+            26954639927305,
+            1
+          ]
+        ],
+        "hunter_rank_3": [
+          [
+            1790866298275,
+            4
+          ]
+        ]
+      },
+      "rc_images": 5,
+      "final_images": 3,
+      "rc_t": {
+        "201": 230
+      },
+      "sequence": {
+        "rage_count": [
+          [
+            230,
+            201
+          ],
+          [
+            232,
+            201
+          ],
+          [
+            233,
+            201
+          ],
+          [
+            234,
+            201
+          ],
+          [
+            235,
+            201
+          ]
+        ],
+        "final_score": [
+          [
+            230,
+            78503502426350
+          ],
+          [
+            232,
+            78503502426350
+          ],
+          [
+            233,
+            78903502426350
+          ],
+          [
+            234,
+            78303502426350
+          ],
+          [
+            235,
+            78503502426350
+          ]
+        ]
+      },
+      "par_t": [
+        [
+          230,
+          {
+            "player_score": 35462732345247,
+            "final_score": 78503502426350,
+            "rage_count": 201,
+            "play_time": "03:00",
+            "hunter_rank_2": 4243560331891,
+            "hunter_rank_4": 972890752837,
+            "hunter_rank_5": 5528831111,
+            "hunter_rank_6": 768057120033
+          }
+        ],
+        [
+          232,
+          {
+            "player_score": 39462732345247,
+            "final_score": 78503502426350,
+            "rage_count": 201,
+            "play_time": "03:00",
+            "hunter_rank_1": 28954639927305,
+            "hunter_rank_2": 4243560331891,
+            "hunter_rank_3": 1790866298275,
+            "hunter_rank_4": 972890752837,
+            "hunter_rank_5": 5528831,
+            "hunter_rank_6": 768057120033
+          }
+        ],
+        [
+          233,
+          {
+            "player_score": 39462732345247,
+            "final_score": 78903502426350,
+            "rage_count": 201,
+            "play_time": "03:00",
+            "hunter_rank_1": 26954639927305,
+            "hunter_rank_2": 4243560331891,
+            "hunter_rank_3": 1790866298275,
+            "hunter_rank_4": 972890752837,
+            "hunter_rank_5": 5528831,
+            "hunter_rank_6": 768057120033
+          }
+        ],
+        [
+          234,
+          {
+            "player_score": 39462732345247,
+            "final_score": 78303502426350,
+            "rage_count": 201,
+            "play_time": "03:00",
+            "hunter_rank_2": 4243560331891,
+            "hunter_rank_3": 1790866298275,
+            "hunter_rank_4": 972890752837,
+            "hunter_rank_5": 5028831111,
+            "hunter_rank_6": 768057120033
+          }
+        ],
+        [
+          235,
+          {
+            "player_score": 35462732345247,
+            "final_score": 78503502426350,
+            "rage_count": 201,
+            "play_time": "03:00",
+            "hunter_rank_2": 4243560331891,
+            "hunter_rank_3": 1790866298275,
+            "hunter_rank_4": 972890752837,
+            "hunter_rank_5": 5028831111,
+            "hunter_rank_6": 768057120033
+          }
+        ]
+      ],
+      "t_debut": 230,
+      "t_fin": 235,
+      "elements_hud_images": [
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ]
+      ],
+      "elements_hud": [
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire"
+      ],
+      "hud_rage_count": 172
+    },
+    "notes": [
+      "lecture fusionnée (5 images)",
+      "conflit de lecture : hunter_rank_5",
+      "conflit de lecture : hunter_rank_1"
     ]
   }
 ]

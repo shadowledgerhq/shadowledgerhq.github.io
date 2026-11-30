@@ -42,6 +42,64 @@
     ]
   },
   {
+    "run_id": "gb-2026-11-26-Xq7n7ex0M0o",
+    "week": "2026-11-26",
+    "mode": "gb",
+    "channel_id": "UCrQKC1beb8P4R9OQuoEcQyA",
+    "player": "설화 길드 SEOLHWA GUILD",
+    "channel": "설화 길드 SEOLHWA GUILD",
+    "video_id": "Xq7n7ex0M0o",
+    "video_ids": [
+      "Xq7n7ex0M0o",
+      "dvdgnPCb31Q"
+    ],
+    "published_at": "2026-11-29T16:43:55+01:00",
+    "lang": "ko",
+    "score": {
+      "total": 404,
+      "runs": [
+        203,
+        201
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "video-complete",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "lecture fusionnée (4 images); contrôle GB : somme 86286089173854 ≠ Final Score 86282089173854; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score 86282089173854 hors de [Points HUD 83259676055099 ; × 1.02]; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; lecture fusionnée (5 images); conflit de lecture : hunter_rank_5; conflit de lecture : hunter_rank_1; élément associé titre + chasseurs; boss non contrôlé",
+    "runs_detail": [
+      {
+        "video_id": "Xq7n7ex0M0o",
+        "published_at": "2026-11-29T16:43:55+01:00",
+        "t": 221,
+        "stage": null,
+        "team": null,
+        "score_source": "video-complete",
+        "exact": false,
+        "damage": 86282089173854,
+        "damage_exact": true,
+        "element": "water",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 173
+      },
+      {
+        "video_id": "dvdgnPCb31Q",
+        "published_at": "2026-11-29T16:39:35+01:00",
+        "t": 230,
+        "stage": null,
+        "team": null,
+        "score_source": "video-complete",
+        "exact": false,
+        "damage": 78503502426350,
+        "damage_exact": true,
+        "element": "fire",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 172
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-11-26-jfwIDAe-rNs",
     "week": "2026-11-26",
     "mode": "gb",
@@ -80,48 +138,6 @@
         "element": null,
         "element_source": null,
         "hud_rage_count": 164
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-11-26-Xq7n7ex0M0o",
-    "week": "2026-11-26",
-    "mode": "gb",
-    "channel_id": "UCrQKC1beb8P4R9OQuoEcQyA",
-    "player": "설화 길드 SEOLHWA GUILD",
-    "channel": "설화 길드 SEOLHWA GUILD",
-    "video_id": "Xq7n7ex0M0o",
-    "video_ids": [
-      "Xq7n7ex0M0o"
-    ],
-    "published_at": "2026-11-29T16:43:55+01:00",
-    "lang": "ko",
-    "score": {
-      "total": 203,
-      "runs": [
-        203
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "video-complete",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "lecture fusionnée (4 images); contrôle GB : somme 86286089173854 ≠ Final Score 86282089173854; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score 86282089173854 hors de [Points HUD 83259676055099 ; × 1.02]; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; une seule run trouvée; boss non contrôlé",
-    "runs_detail": [
-      {
-        "video_id": "Xq7n7ex0M0o",
-        "published_at": "2026-11-29T16:43:55+01:00",
-        "t": 221,
-        "stage": null,
-        "team": null,
-        "score_source": "video-complete",
-        "exact": false,
-        "damage": 86282089173854,
-        "damage_exact": true,
-        "element": "water",
-        "element_source": "titre+ecran",
-        "hud_rage_count": 173
       }
     ]
   },

@@ -332,3 +332,23 @@ Un bloc par passage PC, le plus récent en bas, jamais effacé. Le passage GitHu
 - Résumé GB : Z4uOdNnJP-g · aucun Results lu · pas classée
 - Résumé GB : j3KrqxqkbKY · LIT · aucun Results lu · 198 RC à vérifier · score provisoire (titre) : 198RC
 - Résumé GB : … et 5 autre(s) vidéo(s)
+
+<!-- passage-pc pc-daily 2026-11-29T22:30:14.113016+00:00 -->
+## Passage pc-daily — 2026-11-29 23:30 (Paris)
+
+- Top 10 couvert : oui (0 vidéo candidate au top 10 restante)
+- **Passage complet : non** (anti-bot YouTube (passage incomplet)
+- Vidéos traitées ce passage : 24 · en_cours restantes : 44 (dont 1 à traiter par le PC)
+- Erreurs bloquantes : anti-bot YouTube (passage incomplet : anti-bot)
+- Lancement : planificateur
+- Durée du passage : 103 min
+- Relance automatique : aucune (une relance anti-bot a déjà été programmée aujourd'hui) : prochain passage normal
+- Critère de gel n° 3 : 1/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : RYF4NyysCnI 1.0 min → 6 s ; vxPNCwzhTxI 72.9 min → 246 s ; nMDWjBw2Rko 2.9 min → 9 s ; JelxJBF7_hM 19.5 min → 50 s ; V6V5Ri62eFA 13.9 min → 30 s ; 626Mq-Ccmxk 15.8 min → 97 s ; Fqg-y1Jh2Y8 10.6 min → 29 s ; zRpyNZBUIUs 20.9 min → 51 s ; 8TLr-WcOM2Q 16.3 min → 26 s ; QP1q7i-tzL4 12.8 min → 28 s ; mGIN_m2IMS0 28.4 min → 56 s ; lEsplX9jI68 7.0 min → 30 s ; 4bxppyNXw90 43.7 min → 146 s ; -gaHQJuLSbI 19.3 min → 80 s ; wLzTcl_mcS0 16.2 min → 80 s ; sYOurg0DqjQ 69.1 min → 201 s
+- Sous-titres en attente : 7 avant la règle → 7 après (16 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Résumé GB : __50FG5KuZY · LichStream · Results lu (220-290 s) · 196 RC à vérifier · fire · contrôle GB : somme 59304908696006 ≠ Final Score 60348848097258
+- Résumé GB : xyMfaWbZVgs · aucun Results lu · pas classée
+- Résumé GB : kFnJwbsXk8A · aucun Results lu · pas classée
+- Résumé GB : Z4uOdNnJP-g · aucun Results lu · pas classée
+- Résumé GB : j3KrqxqkbKY · LIT · aucun Results lu · 198 RC à vérifier · score provisoire (titre) : 198RC
+- Résumé GB : … et 7 autre(s) vidéo(s)
