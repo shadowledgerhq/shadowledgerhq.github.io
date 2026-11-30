@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-11-26 — passage midi — 2026-11-30 12:49 (Paris)
+# Rapport — semaine 2026-11-26 — passage daily — 2026-11-30 18:56 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -22,11 +22,11 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : … et 7 autre(s) vidéo(s)
 
 - Quota : 1307 unités
-- Ce passage : 11 vidéo(s) nouvelle(s), 0 rejetée(s), 1 score(s) provisoire(s)
-- Semaine : 55 en cours (dont 12 pour le PC), 24 terminée(s), 35 rejetée(s)
-- Classements : gb 17, poc 4
+- Ce passage : 8 vidéo(s) nouvelle(s), 1 rejetée(s), 1 score(s) provisoire(s)
+- Semaine : 63 en cours (dont 20 pour le PC), 24 terminée(s), 36 rejetée(s)
+- Classements : gb 18, poc 4
 
-## À vérifier (20)
+## À vérifier (21)
 - gb · 설화 길드 SEOLHWA GUILD · 404 · Xq7n7ex0M0o · lecture fusionnée (4 images); contrôle GB : somme 86286089173854 ≠ Final Score 86282089173854; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score 86282089173854 hors de [Points HUD 83259676055099 ; × 1.02]; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; lecture fusionnée (5 images); conflit de lecture : hunter_rank_5; conflit de lecture : hunter_rank_1; élément associé titre + chasseurs; boss non contrôlé
 - gb · Willian · 204 · jfwIDAe-rNs · score provisoire (titre) : 204RC; description : 205 RC; une seule run trouvée; boss non contrôlé
 - gb · Ahmad1195 · 203 · 80DbcO_om18 · écart OCR zone/image : player_score; lecture fusionnée (2 images); conflit de lecture : player_score; conflit de lecture : hunter_rank_5; une seule run trouvée; boss non contrôlé
@@ -39,6 +39,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - gb · SlayOnLow · 183 · 9y17tXt160Q · écart OCR zone/image : play_time; écart OCR zone/image : player_score; écart OCR zone/image : final_score; écart OCR zone/image : rage_count; lecture fusionnée (6 images); conflit de lecture : player_score; conflit de lecture : hunter_rank_6; conflit de lecture : hunter_rank_2; une seule run trouvée; boss non contrôlé
 - gb · Eden(이든) · 178 · RqEV5DJVPxM · lecture fusionnée (2 images); contrôle GB : somme 11284203054077 ≠ Final Score 21364972852753; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Hunter Rank lus non décroissants; une seule run trouvée; boss non contrôlé
 - gb · RaidenShadow · 173 · 2GHkSqtGLvw · lecture fusionnée (2 images); conflit de lecture : hunter_rank_4; une seule run trouvée; boss non contrôlé
+- gb · The Phoenix Domain · 141 · D1YbVkhrHKk · score provisoire (titre) : 141 RC; autres candidats : 110 RC; une seule run trouvée; boss non contrôlé
 - gb · HS Retro Gaming · 92 · qm5AzGdKrow · lecture fusionnée (2 images); conflit de lecture : hunter_rank_6; une seule run trouvée; boss non contrôlé; écart improbable : à confirmer par l'écran
 - gb · Apm Gaming · 36 · 8rDrTUPGn5w · écart OCR zone/image : rage_count; écart OCR zone/image : player_score; écart OCR zone/image : hunter_rank_3; lecture fusionnée (13 images); conflit de lecture : hunter_rank_1; conflit de lecture : hunter_rank_4; une seule run trouvée; boss non contrôlé; écart improbable : à confirmer par l'écran
 - gb · Pixel Hunter · 7 · jwyT9PK2-ro · écart OCR zone/image : play_time; écart OCR zone/image : player_score; lecture fusionnée (4 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 2 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); une seule run trouvée; boss non contrôlé; écart improbable : à confirmer par l'écran
