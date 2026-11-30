@@ -193,3 +193,31 @@ def test_relance_evite_le_passage_planifie():
         assert not f.exists()                                                      # « une par jour » pas consommée
         t2 = datetime(2026, 11, 28, 15, 51, tzinfo=PARIS)
         assert "17:51" in pc.programmer_relance(t2, "2026-11-28", lambda q, b: None, f)            # aucun passage planifié proche : 2 h
+
+
+def test_relance_depuis_la_fin_du_passage():
+    """29/11 (Tâche planifiée) : passage de 19:30 fini à 21:14 : plus de relance à 20:30 (il tournait encore) ; sans passage planifié proche : fin + 30 min."""
+    from datetime import datetime
+    from semaine import PARIS
+    with tempfile.TemporaryDirectory() as tmp:
+        f = Path(tmp) / "r.json"
+        depart, fin = datetime(2026, 11, 29, 19, 30, tzinfo=PARIS), datetime(2026, 11, 29, 21, 14, tzinfo=PARIS)
+        assert "aucune (passage planifié" in pc.programmer_relance(depart, "2026-11-29", lambda q, b: None, f, fin=fin)
+        assert not f.exists()
+        fin2 = datetime(2026, 11, 29, 20, 5, tzinfo=PARIS)          # passage court : 2 h après le départ reste le plancher
+        assert "29/11/2026 21:30" in pc.programmer_relance(depart, "2026-11-29", lambda q, b: None, f, fin=fin2, horaires=((23, 30),))
+        f.unlink()
+        t = datetime(2026, 11, 29, 14, 0, tzinfo=PARIS)             # passage de 14:00 fini à 16:20 : fin + 30 min = 16:50
+        assert "16:50" in pc.programmer_relance(t, "2026-11-29", lambda q, b: None, f, fin=datetime(2026, 11, 29, 16, 20, tzinfo=PARIS), horaires=())
+
+
+def test_relance_verrou_pris_reportee_de_30_min():
+    from datetime import datetime
+    from semaine import PARIS
+    with tempfile.TemporaryDirectory() as tmp:
+        f = Path(tmp) / "r.json"
+        t = datetime(2026, 11, 29, 21, 30, tzinfo=PARIS)
+        assert "reportée à 22:00" in pc.reporter_relance_verrou(t, lambda q, b: None, f)
+        assert "report 2 sur 3" in pc.reporter_relance_verrou(t, lambda q, b: None, f)
+        pc.reporter_relance_verrou(t, lambda q, b: None, f)
+        assert "abandonnée" in pc.reporter_relance_verrou(t, lambda q, b: None, f)

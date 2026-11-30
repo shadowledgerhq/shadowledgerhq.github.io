@@ -7,12 +7,12 @@
 - (29/11, s.24) **SPEC_ETAPE2 v17 codée** : `pipeline/sjw_glyphes.py` (famille = `parent_skill` + élément ; corrélation + aire normalisée + SIFT en z) ; `element_pastille` corrigée (composante la plus proche du coin, rayons dorés des QTE). Mesure : 12/14, 0 fausse, 4/4 forte ; seul 1 `skill_1` sur 3 lu. `sjw_skills_facultatif` = false, `spec_version` 17, 570 tests OK. Message à Builds (§2).
 - (29/11, s.24) **SPEC_ETAPE2 v18 codée** : `sjw_skills_facultatif` = liste (`["skill_1","skill_2"]`), ultimate et QTE comptés, note « lue surtout par l'élément » (corr < 0,30 et < 30 points SIFT), test 29 remplacé. `spec_version` 18, 570 tests OK.
 - (29/11, s.24) **SPEC_ETAPE2 v19 codée** : 32 vérités, 15 justes, 0 fausse ; skill_1/skill_2 4/21 → facultatifs inchangés. Pastille : taches > 60 % de la zone écartées (fausse sur znpyCNWml3I). `diag_sjw_skills.py` lit `recadrage`. `spec_version` 19.
+- (30/11, s.24) Relance anti-bot depuis la fin du passage + report 30 min si verrou pris (tests). Bilan v39/v40 (POC 2026-11-26 : 0 lecture sûre sur 3, Goal Progress perd le chiffre de tête) et 28 rejets « mecharashi » (justes) : messages posés (§1, §7). Passages du 29/11 : 19:30 (19 vidéos, 103 min), 21:30 (0), 23:30 (24, top 10 couvert) ; gel 1/2.
 ## En cours
 - Builds relancés sur le PC pour prendre v12-v19 : voir « Besoin d'Alexis » ; lever `sjw_skills_facultatif` si besoin.
 - Note `formation imposée` par OCR (armes POC) : à faire côté fournisseur (`composition.py`).
 - Noyaux BOT jamais trouvés : lire `blancs_max` de la trace après la relance des builds.
-- Passage PC du 29/11 19:30 : pas encore remonté (dernier bloc de `_rapport_pc.md` = 28/11 22:30, 106 min, top 10 : 8 candidates restantes, anti-bot). Bilan v39/v40 (BOITE §1) + 28 rejets « mecharashi » de 2026-11-12 quand le top 10 est couvert.
-- Gel de 2026-11-26 le 03/12 après le weekly de 01:15 (`pc.geler` = true).
+- Gel de 2026-11-26 : critère n° 3 à 1/2 (23:30 couvert) ; vérifier le 03/12 après le weekly de 01:15. Attendre la réponse de Classements sur Goal Progress recalculé (BOITE §1).
 - OCR coréen réel de l'écran de palier au 1er passage PC avec une vidéo POC coréenne, puis relire Pj6QzXQ81jQ (tesseract kor).
 ## À faire
 - Poursuivre la scission de `pc.py` ; rendu mp4 complet et vertical à vérifier sur le PC (rsvg-convert, polices CJK).

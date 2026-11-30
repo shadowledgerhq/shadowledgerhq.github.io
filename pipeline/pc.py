@@ -44,7 +44,7 @@ import relectures
 import tri1
 from tri1 import lectures_texte
 from pc_planif import (FICHIER_RELANCE, FICHIER_REPORT, NOM_TACHE_RELANCE, empecher_veille, planifier_windows,  # noqa: F401  (ré-exports)
-                       programmer_relance, programmer_report, relance_manquee)
+                       programmer_relance, programmer_report, relance_manquee, reporter_relance_verrou)
 from pc_rejets import (annoter_non_verifies, regle_sous_titres, rejeter_actualites, rejeter_sans_score, rejeter_titre)  # noqa: F401  (ré-exports)
 from pc_rapport import (bloquante, entete_etat, lignes_exports_deplaces, resume_gb, semaine_du_passage, signaler_crash, signaler_echec)  # noqa: F401  (ré-exports)
 
@@ -1422,6 +1422,7 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
     """`journal(ligne)` : progression (print en production) ; `dormir(s)` : pause entre vidéos (time.sleep en
     production). Les deux sont inertes par défaut (tests). `_lectures.json` et `processed.json` sont écrits après
     chaque vidéo : un arrêt (PC éteint, Ctrl+C) ne perd que la vidéo en cours."""
+    t_debut_passage = horloge()
     d, config = d or Donnees(), config or charger_config()
     outils = outils or Outils(config["pc"])
     journal, dormir = journal or (lambda m: None), dormir or (lambda s: None)
@@ -1674,7 +1675,7 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
         if relance:
             texte_relance = "aucune (c'était déjà la relance) : prochain passage normal"
         else:
-            texte_relance = programmer_relance(instant, jour, planifier, fichier_relance)
+            texte_relance = programmer_relance(instant, jour, planifier, fichier_relance, fin=instant + timedelta(seconds=max(0.0, horloge() - t_debut_passage)))
         alertes.append(f"passage incomplet : anti-bot ; relance : {texte_relance}")
     etats = {}
     for w in semaines:
@@ -1887,6 +1888,11 @@ if __name__ == "__main__":
     if not ok:      # un autre passage tourne : on n'ajoute ni yt-dlp ni OCR en parallèle (anti-bot, délais, git). Code 3 = refus, rien n'est perdu.
         print(f"Passage refusé : un autre passage PC tourne déjà ({detenteur}). Relancer quand il est terminé "
               f"(ou supprimer logs\\pc.lock s'il est resté après un arrêt brutal).", file=sys.stderr)
+        if a.relance and a.passage == "daily":        # 29/11 : la relance n'est pas perdue, elle est décalée de 30 min
+            try:
+                print(reporter_relance_verrou(parse_iso(a.maintenant) if a.maintenant else maintenant()), file=sys.stderr)
+            except Exception:
+                pass
         if a.passage in ("daily", "weekly"):          # v26 : jamais d'échec sans trace
             try:
                 signaler_echec(a.passage, parse_iso(a.maintenant) if a.maintenant else maintenant(),

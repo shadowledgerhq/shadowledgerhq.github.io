@@ -44,11 +44,13 @@ def passage_planifie_proche(quand, horaires=HORAIRES_PLANIFIES, minutes=PROXIMIT
     return None
 
 
-def programmer_relance(instant, jour, planifier=None, fichier=None, delai_h=2, horaires=HORAIRES_PLANIFIES):
+def programmer_relance(instant, jour, planifier=None, fichier=None, delai_h=2, horaires=HORAIRES_PLANIFIES, fin=None):
     """Anti-bot : une seule relance par soir (`jour` = date de Paris du passage), 2 h plus tard. Retourne un texte pour le
     rapport : heure de la relance, ou la raison pour laquelle il n'y en a pas.
     28/11 (Tâche planifiée) : si un passage planifié tombe à moins de 45 min de l'heure de relance (19:30 -> 21:30 = passage de 21:30), la relance
-    est avancée à mi-chemin (20:30) ; si l'heure de mi-chemin est aussi trop proche d'un passage planifié, pas de relance (et la « une par jour » n'est pas consommée)."""
+    est avancée à mi-chemin (20:30) ; si l'heure de mi-chemin est aussi trop proche d'un passage planifié, pas de relance (et la « une par jour » n'est pas consommée).
+    29/11 (Tâche planifiée) : l'heure se calcule aussi à partir de la FIN du passage (`fin`, ≥ 30 min après) : un passage de 103 min qui finit à 21:14 ne
+    laisse plus une relance programmée à 20:30, pendant qu'il tourne encore."""
     fichier = Path(fichier or FICHIER_RELANCE)
     try:
         etat = json.loads(fichier.read_text(encoding="utf-8")) if fichier.exists() else {}
@@ -61,10 +63,13 @@ def programmer_relance(instant, jour, planifier=None, fichier=None, delai_h=2, h
     if deja == jour:
         return "aucune (une relance anti-bot a déjà été programmée aujourd'hui) : prochain passage normal"
     depart = instant.astimezone(PARIS).replace(tzinfo=None, second=0, microsecond=0)
-    quand, note = depart + timedelta(hours=delai_h), "2 h après le passage"
+    plancher = (fin.astimezone(PARIS).replace(tzinfo=None, second=0, microsecond=0) + timedelta(minutes=30)) if fin else depart
+    quand, note = max(depart + timedelta(hours=delai_h), plancher), "2 h après le passage"
+    if fin and quand == plancher:
+        note = "30 min après la fin du passage"
     proche = passage_planifie_proche(quand, horaires)
     if proche:
-        quand, note = depart + timedelta(hours=delai_h / 2), f"à mi-chemin : un passage planifié a lieu à {proche}"
+        quand, note = max(depart + timedelta(hours=delai_h / 2), plancher), f"à mi-chemin : un passage planifié a lieu à {proche}"
         autre = passage_planifie_proche(quand, horaires)
         if autre:
             return f"aucune (passage planifié à {autre}, à moins de {PROXIMITE_MIN} min de la relance) : prochain passage normal"
@@ -130,3 +135,24 @@ def empecher_veille():
         return bool(ctypes.windll.kernel32.SetThreadExecutionState(ES_CONTINUOUS | ES_SYSTEM_REQUIRED))
     except Exception:
         return False
+
+
+def reporter_relance_verrou(maintenant, planifier=None, fichier=None, delai_min=30, maximum=3):
+    """29/11 (Tâche planifiée) : une relance qui trouve le verrou pris (un autre passage tourne) se décale de `delai_min` min au lieu d'être perdue
+    (`maximum` reports). Retourne le texte pour le journal."""
+    fichier = Path(fichier or FICHIER_RELANCE)
+    try:
+        etat = json.loads(fichier.read_text(encoding="utf-8")) if fichier.exists() else {}
+    except (OSError, ValueError):
+        etat = {}
+    n = int(etat.get("reports_verrou") or 0)
+    if n >= maximum:
+        return f"relance abandonnée ({maximum} reports déjà : verrou toujours pris)"
+    quand = maintenant.astimezone(PARIS).replace(tzinfo=None, second=0, microsecond=0) + timedelta(minutes=delai_min)
+    err = (planifier or planifier_windows)(quand, RACINE / "pipeline" / "pc" / "lancer_pc.bat")
+    if err:
+        return f"relance non reportée ({err})"
+    etat.update({"a": quand.isoformat(), "reports_verrou": n + 1})
+    fichier.parent.mkdir(parents=True, exist_ok=True)
+    fichier.write_text(json.dumps(etat), encoding="utf-8")
+    return f"relance reportée à {quand:%H:%M} (verrou pris, report {n + 1} sur {maximum})"
