@@ -7825,6 +7825,56 @@
     ]
   },
   {
+    "video_id": "c_sVfvxF3mk",
+    "channel_id": "UCzNhv7eD2CRdXrA0BJK4bHA",
+    "channel_title": "Nestix ",
+    "published_at": "2026-11-29T16:32:28Z",
+    "lang": "en-US",
+    "mode": "poc",
+    "regles": 19,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 278,
+    "stage": null,
+    "team": 1,
+    "score": 18000000,
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "poc_palier",
+      "tier": 18,
+      "total_contribution": 26657664422216,
+      "goal_progress": 100.0,
+      "team_pct": [
+        31.21,
+        48.79
+      ],
+      "play_time": "01:59",
+      "player": 25967075404592,
+      "successor": 0,
+      "hunters": [
+        1038357403,
+        328423705782,
+        261126953439
+      ],
+      "v40": true,
+      "v40_sur": false,
+      "par_t": [
+        278,
+        279
+      ],
+      "sans_score": true
+    },
+    "notes": [
+      "contrôle POC palier : b : Goal Progress 100.0 % ≠ Team 1 31.21 % + Team 2 48.79 %",
+      "contrôle POC palier : c : somme 26557664421216 ≠ Total Contribution 26657664422216"
+    ]
+  },
+  {
     "video_id": "D1YbVkhrHKk",
     "channel_id": "UCXeHUviylBa-oaWln1cGBXQ",
     "channel_title": "The Phoenix Domain",
@@ -7837,17 +7887,843 @@
     "damage": null,
     "gate": null,
     "hunter_mode": null,
-    "t": null,
+    "t": 10,
     "stage": null,
     "team": null,
-    "score": 141,
-    "score_source": "titre",
+    "score": null,
+    "score_source": null,
     "exact": false,
     "confidence": "a_verifier",
-    "detail": {},
+    "detail": {
+      "ecran": "combat_sans_chrono",
+      "hud_points": 2006185251,
+      "hud_rage_count": null,
+      "separateur_perdu": false,
+      "elements_hud": [
+        null,
+        null,
+        null
+      ]
+    },
+    "notes": []
+  },
+  {
+    "video_id": "D1YbVkhrHKk",
+    "channel_id": "UCXeHUviylBa-oaWln1cGBXQ",
+    "channel_title": "The Phoenix Domain",
+    "published_at": "2026-11-30T14:29:01Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 19,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 2195248104377,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 220,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat",
+      "hud_points": 2195248104377,
+      "chrono_hud": 0.4,
+      "separateur_perdu": true,
+      "hud_rage_count": 90,
+      "elements_hud": [
+        null,
+        null,
+        null
+      ],
+      "t_debut": 220,
+      "t_fin": 443,
+      "elements_hud_par_t": {
+        "220": [
+          null,
+          null,
+          null
+        ],
+        "420": [
+          null,
+          null,
+          null
+        ],
+        "431": [
+          null,
+          null,
+          null
+        ],
+        "433": [
+          null,
+          null,
+          null
+        ],
+        "437": [
+          null,
+          null,
+          "dark"
+        ],
+        "443": [
+          null,
+          null,
+          null
+        ],
+        "432": [
+          null,
+          null,
+          null
+        ]
+      },
+      "damage_exact": false,
+      "damage_source": "hud",
+      "points_deduits": {
+        "t": 433,
+        "points": 726421338955,
+        "separateur_perdu": true
+      }
+    },
     "notes": [
-      "score provisoire (titre) : 141 RC",
-      "autres candidats : 110 RC"
+      "HUD : Boss Rage Count x90, chrono 0.4"
+    ]
+  },
+  {
+    "video_id": "D1YbVkhrHKk",
+    "channel_id": "UCXeHUviylBa-oaWln1cGBXQ",
+    "channel_title": "The Phoenix Domain",
+    "published_at": "2026-11-30T14:29:01Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 19,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 227,
+    "stage": null,
+    "team": null,
+    "score": 4,
+    "score_source": "video-complete",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "damage_exact": true,
+      "play_time": null,
+      "new_record": false,
+      "player_score": null,
+      "hunter_ranks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "hunter_ranks_lus": 0,
+      "n_images": 1,
+      "successor_score": null,
+      "successeur_present": false,
+      "rc_texte": [
+        141
+      ],
+      "duree_video_s": 459,
+      "votes": {
+        "rage_count": [
+          [
+            4,
+            1
+          ]
+        ]
+      },
+      "rc_images": 1,
+      "final_images": 0,
+      "rc_t": {
+        "4": 227
+      },
+      "sequence": {
+        "rage_count": [
+          [
+            227,
+            4
+          ]
+        ],
+        "final_score": []
+      },
+      "par_t": [
+        [
+          227,
+          {
+            "rage_count": 4
+          }
+        ]
+      ],
+      "t_debut": 227,
+      "t_fin": 227,
+      "elements_hud_images": [
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ]
+      ],
+      "elements_hud": [],
+      "hud_rage_count": 90
+    },
+    "notes": [
+      "contrôle sans Hunter Rank : boss illisible",
+      "contrôle sans Hunter Rank : Final Score illisible",
+      "contrôle sans Hunter Rank : Play Time illisible",
+      "contrôle sans Hunter Rank : Rage Count lu sur une seule image",
+      "contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run"
+    ]
+  },
+  {
+    "video_id": "D1YbVkhrHKk",
+    "channel_id": "UCXeHUviylBa-oaWln1cGBXQ",
+    "channel_title": "The Phoenix Domain",
+    "published_at": "2026-11-30T14:29:01Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 19,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 6,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 230,
+    "stage": "Dargo, the Horn of the Azure Sea",
+    "team": null,
+    "score": 4,
+    "score_source": "video-complete",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "damage_exact": true,
+      "play_time": null,
+      "new_record": true,
+      "player_score": null,
+      "hunter_ranks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "hunter_ranks_lus": 0,
+      "n_images": 1,
+      "successor_score": null,
+      "successeur_present": false,
+      "rc_texte": [
+        141
+      ],
+      "duree_video_s": 459,
+      "votes": {
+        "stage": [
+          [
+            "Dargo, the Horn of the Azure Sea",
+            1
+          ]
+        ],
+        "final_score": [
+          [
+            6,
+            1
+          ]
+        ],
+        "rage_count": [
+          [
+            4,
+            1
+          ]
+        ]
+      },
+      "rc_images": 1,
+      "final_images": 1,
+      "rc_t": {
+        "4": 230
+      },
+      "sequence": {
+        "rage_count": [
+          [
+            230,
+            4
+          ]
+        ],
+        "final_score": [
+          [
+            230,
+            6
+          ]
+        ]
+      },
+      "par_t": [
+        [
+          230,
+          {
+            "stage": "Dargo, the Horn of the Azure Sea",
+            "final_score": 6,
+            "rage_count": 4
+          }
+        ]
+      ],
+      "t_debut": 230,
+      "t_fin": 230,
+      "hud_rage_count": 90
+    },
+    "notes": [
+      "écart OCR zone/image : rage_count",
+      "contrôle sans Hunter Rank : Play Time illisible",
+      "contrôle sans Hunter Rank : Rage Count lu sur une seule image",
+      "contrôle sans Hunter Rank : Final Score 6 hors de [Points HUD 2195248104377 ; × 1.02]",
+      "contrôle sans Hunter Rank : Player's Score illisible"
+    ]
+  },
+  {
+    "video_id": "M7gCY_BFtXc",
+    "channel_id": "UC0-FmfncaRF6ma6XeHuQIxw",
+    "channel_title": "LOST AJ",
+    "published_at": "2026-11-30T13:44:16Z",
+    "lang": "hi",
+    "mode": "gb",
+    "regles": 19,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 40268929628353,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 10,
+    "stage": null,
+    "team": 1,
+    "score": 189,
+    "score_source": "record",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": true,
+      "damage_step": null,
+      "total_score": 40268929628353,
+      "total_rage_count": 189,
+      "challenge_count": 1,
+      "time_left": "2d 12h",
+      "damage_source": "record"
+    },
+    "notes": []
+  },
+  {
+    "video_id": "M7gCY_BFtXc",
+    "channel_id": "UC0-FmfncaRF6ma6XeHuQIxw",
+    "channel_title": "LOST AJ",
+    "published_at": "2026-11-30T13:44:16Z",
+    "lang": "hi",
+    "mode": "gb",
+    "regles": 19,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 40268329628353,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 630,
+    "stage": null,
+    "team": 1,
+    "score": 189,
+    "score_source": "record",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": true,
+      "damage_step": null,
+      "total_score": 40268329628353,
+      "total_rage_count": 189,
+      "challenge_count": 1,
+      "time_left": "2d 12h",
+      "damage_source": "record"
+    },
+    "notes": []
+  },
+  {
+    "video_id": "M7gCY_BFtXc",
+    "channel_id": "UC0-FmfncaRF6ma6XeHuQIxw",
+    "channel_title": "LOST AJ",
+    "published_at": "2026-11-30T13:44:16Z",
+    "lang": "hi",
+    "mode": "gb",
+    "regles": 19,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 730,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat_sans_chrono",
+      "hud_points": 10308575212296,
+      "hud_rage_count": 132,
+      "separateur_perdu": true,
+      "elements_hud": [
+        "fire",
+        "fire",
+        "fire"
+      ]
+    },
+    "notes": []
+  },
+  {
+    "video_id": "M7gCY_BFtXc",
+    "channel_id": "UC0-FmfncaRF6ma6XeHuQIxw",
+    "channel_title": "LOST AJ",
+    "published_at": "2026-11-30T13:44:16Z",
+    "lang": "hi",
+    "mode": "gb",
+    "regles": 19,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 40091677996755,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 858,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat",
+      "hud_points": 40091677996755,
+      "chrono_hud": 4.44,
+      "separateur_perdu": false,
+      "hud_rage_count": 162,
+      "elements_hud": [
+        "fire",
+        "fire",
+        "fire"
+      ],
+      "t_debut": 670,
+      "t_fin": 858,
+      "elements_hud_par_t": {
+        "670": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "680": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "710": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "760": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "790": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "810": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "820": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "830": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "840": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "848": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "850": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "852": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "856": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "858": [
+          "fire",
+          "fire",
+          "fire"
+        ]
+      },
+      "damage_exact": false,
+      "damage_source": "hud"
+    },
+    "notes": [
+      "HUD : Boss Rage Count x162, chrono 4.44"
+    ]
+  },
+  {
+    "video_id": "M7gCY_BFtXc",
+    "channel_id": "UC0-FmfncaRF6ma6XeHuQIxw",
+    "channel_title": "LOST AJ",
+    "published_at": "2026-11-30T13:44:16Z",
+    "lang": "hi",
+    "mode": "gb",
+    "regles": 19,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 40268329628353,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 872,
+    "stage": null,
+    "team": null,
+    "score": 189,
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": true,
+      "play_time": "03:00",
+      "new_record": false,
+      "player_score": 19250120781953,
+      "hunter_ranks": [
+        16482560354268,
+        2400118620241,
+        1024023658857,
+        481761956154,
+        461047237074,
+        168697019806
+      ],
+      "hunter_ranks_lus": 6,
+      "n_images": 4,
+      "successor_score": null,
+      "successeur_present": false,
+      "duree_video_s": 878,
+      "votes": {
+        "player_score": [
+          [
+            19250120781953,
+            3
+          ]
+        ],
+        "final_score": [
+          [
+            40268329628353,
+            2
+          ]
+        ],
+        "rage_count": [
+          [
+            189,
+            3
+          ]
+        ],
+        "play_time": [
+          [
+            "03:00",
+            3
+          ]
+        ],
+        "hunter_rank_1": [
+          [
+            16482560354268,
+            3
+          ]
+        ],
+        "hunter_rank_2": [
+          [
+            2400118620241,
+            3
+          ]
+        ],
+        "hunter_rank_3": [
+          [
+            1024023658857,
+            3
+          ]
+        ],
+        "hunter_rank_4": [
+          [
+            481761956154,
+            3
+          ]
+        ],
+        "hunter_rank_5": [
+          [
+            461047237074,
+            3
+          ]
+        ],
+        "hunter_rank_6": [
+          [
+            168697019806,
+            3
+          ]
+        ]
+      },
+      "rc_images": 3,
+      "final_images": 2,
+      "rc_t": {
+        "189": 872
+      },
+      "sequence": {
+        "rage_count": [
+          [
+            874,
+            189
+          ],
+          [
+            875,
+            189
+          ],
+          [
+            876,
+            189
+          ]
+        ],
+        "final_score": [
+          [
+            874,
+            40268329628353
+          ],
+          [
+            875,
+            40268329628353
+          ]
+        ]
+      },
+      "par_t": [
+        [
+          872,
+          {}
+        ],
+        [
+          874,
+          {
+            "player_score": 19250120781953,
+            "final_score": 40268329628353,
+            "rage_count": 189,
+            "play_time": "03:00",
+            "hunter_rank_1": 16482560354268,
+            "hunter_rank_2": 2400118620241,
+            "hunter_rank_3": 1024023658857,
+            "hunter_rank_4": 481761956154,
+            "hunter_rank_5": 461047237074,
+            "hunter_rank_6": 168697019806
+          }
+        ],
+        [
+          875,
+          {
+            "player_score": 19250120781953,
+            "final_score": 40268329628353,
+            "rage_count": 189,
+            "play_time": "03:00",
+            "hunter_rank_1": 16482560354268,
+            "hunter_rank_2": 2400118620241,
+            "hunter_rank_3": 1024023658857,
+            "hunter_rank_4": 481761956154,
+            "hunter_rank_5": 461047237074,
+            "hunter_rank_6": 168697019806
+          }
+        ],
+        [
+          876,
+          {
+            "player_score": 19250120781953,
+            "rage_count": 189,
+            "play_time": "03:00",
+            "hunter_rank_1": 16482560354268,
+            "hunter_rank_2": 2400118620241,
+            "hunter_rank_3": 1024023658857,
+            "hunter_rank_4": 481761956154,
+            "hunter_rank_5": 461047237074,
+            "hunter_rank_6": 168697019806
+          }
+        ]
+      ],
+      "t_debut": 872,
+      "t_fin": 876,
+      "elements_hud_images": [
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ]
+      ],
+      "elements_hud": [
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire"
+      ],
+      "hud_rage_count": 162
+    },
+    "notes": [
+      "écart OCR zone/image : player_score",
+      "écart OCR zone/image : rage_count",
+      "écart OCR zone/image : final_score",
+      "lecture fusionnée (4 images)"
     ]
   }
 ]

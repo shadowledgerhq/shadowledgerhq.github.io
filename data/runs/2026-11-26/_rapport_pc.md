@@ -360,3 +360,21 @@ Un bloc par passage PC, le plus récent en bas, jamais effacé. Le passage GitHu
 - Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
 - Erreurs bloquantes : crash : ImportError : cannot import name 'reporter_relance_verrou' from 'pc_planif' (C:\Users\moniq\Documents\shadowledgerhq.github.io\pipeline\pc_planif.py)
 - Lancement : planificateur
+
+<!-- passage-pc pc-daily 2026-11-30T20:30:03.506386+00:00 -->
+## Passage pc-daily — 2026-11-30 21:30 (Paris)
+
+- Top 10 couvert : oui (0 vidéo candidate au top 10 restante)
+- **Passage complet : non** (anti-bot YouTube (passage incomplet)
+- Vidéos traitées ce passage : 18 · en_cours restantes : 52 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : anti-bot YouTube (passage incomplet : anti-bot)
+- Lancement : planificateur
+- Durée du passage : 70 min
+- Relance automatique : aucune (passage planifié à 23:30, à moins de 45 min de la relance) : prochain passage normal
+- Critère de gel n° 3 : 1/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : Gs-HT9udzJQ 59.7 min → 456 s ; eeyJNpQMdv0 3.3 min → 32 s ; PcXQ9eKZNuQ 21.7 min → 86 s ; PTxz1wEUcz4 35.9 min → 39 s
+- Sous-titres en attente : 11 avant la règle → 11 après (4 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Résumé GB : mZM-O8IZagc · aucun Results lu · pas classée
+- Résumé GB : rB-RsGd2uz0 · aucun Results lu · pas classée
+- Résumé GB : D1YbVkhrHKk · The Phoenix Domain · Results lu (431-458 s) · 4 RC à vérifier · contrôle sans Hunter Rank : Play Time illisible
+- Résumé GB : M7gCY_BFtXc · LOST AJ · Results lu (872-876 s) · 189 RC sûr · fire
