@@ -245,7 +245,7 @@ class Outils:
 
     def sous_titres(self, video_id, dossier):
         """Texte de tous les sous-titres trouvés (ko, ja, en, fr, zh), '' s'il n'y en a pas."""
-        self._lancer([self.cfg["yt_dlp"], *self.cfg.get("yt_dlp_options", []), "--sleep-requests", "1",
+        self._lancer([self.cfg["yt_dlp"], *self.cfg.get("yt_dlp_options", []), "--sleep-requests", "1", "--sleep-subtitles", str(self.cfg.get("pause_sous_titres_s", 3)),
                       "--skip-download", "--write-subs", "--write-auto-subs", "--sub-langs", self.cfg["sous_titres_langues"], "--sub-format", "vtt",
                       "-o", f"{dossier}/{video_id}.%(ext)s", f"https://www.youtube.com/watch?v={video_id}"], 300)
         return "\n".join(vtt_vers_texte(f.read_text(encoding="utf-8", errors="replace"))
