@@ -1,12 +1,12 @@
-# SUIVI — Étape 1 Classements — 2026-11-28
+# SUIVI — Étape 1 Classements — 2026-12-01
 ## Fait
-- SPEC_ETAPE1 v46.1 (dépôt, état actuel) : v43 texte POC, v44 HOTM arrêté, v45 ordre POC (palier → Goal → Rank Score, ex aequo), v46 écran et titre POC coréens, v46.1 WOBL = autre mode
+- SPEC_ETAPE1 v47 (01/12) : GB correction par la somme = sûr si RC stable ; boss illisible sans repli _boss.json ; POC Goal Progress recalculé sur les équipes (vote ≥ 2 images maintenu)
 - v46.1 codée et contrôlée (marque d'autre mode + hors_sujet_mots, pas de rejet sur le titre)
 - POC refonte : Rank Score = 1e6 × (palier − 1 + progression), vérifié EN, FR, KO
 - POC 2026-11-19 (gelé, corrigé v43) : Black Thunder X 17 M, SLA 17 M, SNG 16 M, HS Retro 4 M (non vérifié)
 - BOT 2026-11-12 = semaine d'essai (jamais gelée) ; 2026-11-19 sans BOT
 ## En cours
-- 2026-11-26 (28/11 21:30) : PC bloqué par l'anti-bot à chaque passage depuis le 26/11 (33 vidéos en attente PC) → aucun bilan v46 possible
+- Code : v47 à coder, puis recalcul 2026-11-26 (bilan v40 du 30/11 : 0 écran POC sûr, Goal Progress mal lu)
 - POC 2026-11-26 : Willian 18 354 000 et SNG 16 M, tous deux a_verifier (titre) ; GB : 10 lignes, 1 sûre (Arise Nexus 199), Eden 178 a_verifier (somme ≠ Final Score)
 - BOT S21 : 0 vidéo BOT au 28/11 (3 mode_guess bot = hors sujet) ; Theorycraft prévenu
 ## À faire
