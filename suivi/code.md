@@ -1,7 +1,7 @@
 # SUIVI — 8 Code — 2026-12-01 (fin session 24)
 ## Fait
 - Archives : `suivi/archives/code_*.md`. SPEC_ETAPE1 v46/v46.1 (écran POC coréen, WOBL), SPEC_ETAPE2 v11 (HOTM retiré), gabarit vidéo v2-v3, post_x POC : codés (s.22), 559 tests.
-- (29/11, s.23) `pc.py` scindé : `pc_planif.py`, `pc_rejets.py`, `pc_rapport.py` (2201 → 2018 lignes), comportement inchangé. Reste : lecture d'images (`traiter_images`, `lire_*`), `lancer`.
+- (29/11, s.23) `pc.py` scindé : `pc_planif.py`, `pc_rejets.py`, `pc_rapport.py` (2201 → 2018 lignes), comportement inchangé. (01/12, s.25) lecture d'images extraite dans `pc_lecture.py` (`lire_*`, OCR, palier ; pc.py 1680 lignes, test_v37 patche aussi `pc_lecture.RACINE`). Reste : `traiter_images` (~230 lignes), `lancer`.
 - (29/11) PC d'Alexis : ref git `origin/main` cassée réparée (`del .git\refs\remotes\origin\main` + `git fetch origin`) ; builds 2026-11-12 relancés (25 builds, 10 partiels, 15 sans build), poussés.
 - (29/11) **SPEC_ETAPE2 v12-v16 codées** : glyphe SJW (HSV blanc/doré), pastille d'élément = filtre obligatoire (`icones.element_pastille`, `config.pastille`), masque `weapons_poc`, images `_non_vu`, GB téléchargé sans zones, `blancs_max` dans la trace (diagnostic noyaux BOT), `sjw_skills_facultatif` = true (note « compétences de SJW non lues »). `spec_version` = 16, 570 tests OK. Méthode actuelle : 3/14 tuiles de `verites_sjw_skills.json`, 0 fausse ; script `pipeline/diag_sjw_skills.py`.
 - (29/11, s.24) **SPEC_ETAPE2 v17 codée** : `pipeline/sjw_glyphes.py` (famille = `parent_skill` + élément ; corrélation + aire normalisée + SIFT en z) ; `element_pastille` corrigée (composante la plus proche du coin, rayons dorés des QTE). Mesure : 12/14, 0 fausse, 4/4 forte ; seul 1 `skill_1` sur 3 lu. `sjw_skills_facultatif` = false, `spec_version` 17, 570 tests OK. Message à Builds (§2).
@@ -17,7 +17,7 @@
 - Gel de 2026-11-26 : critère n° 3 à 1/2 (23:30 couvert) ; vérifier le 03/12 après le weekly de 01:15. Attendre la réponse de Classements sur Goal Progress recalculé (BOITE §1).
 - OCR coréen réel de l'écran de palier au 1er passage PC avec une vidéo POC coréenne, puis relire Pj6QzXQ81jQ (tesseract kor).
 ## À faire
-- Poursuivre la scission de `pc.py` ; rendu mp4 complet et vertical à vérifier sur le PC (rsvg-convert, polices CJK).
+- Poursuivre la scission de `pc.py` (`traiter_images`, `lancer`) ; rendu mp4 complet et vertical à vérifier sur le PC (rsvg-convert, polices CJK).
 - Messages en attente de réponse : Classements (v46, v46.1), Prompt (scission), Builds (v12-v19, §2), Théorycraft (gabarit), Réseaux (post_x POC), Tâche planifiée (garde-fou ; git PC réparé, §7).
 ## Besoin d'Alexis
 - Relancer `outils-pc\5_test_antibot.bat` (Firefox ouvert sur YouTube, connecté) puis `outils-pc\3_passage_complet.bat` ; puis relancer les builds 2026-11-12 (`git pull origin main & py -3 pipeline\pc.py builds --semaine 2026-11-12`) pour prendre v12-v19.
