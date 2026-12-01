@@ -940,7 +940,7 @@ def fusionner_results(lectures, config=None):
         notes = []
         for l in groupe:
             for n in l["notes"]:
-                if not n.startswith(("contrôle sans Hunter Rank", "Hunter Rank incohérents", "chrono HUD déduit", "séparateur perdu", "lecture fusionnée", "conflit de lecture", "choisi par la somme", "corrigé par la somme", "contrôle GB", "RC discordant écarté", "compteur animé")) and n not in notes:
+                if not n.startswith(("contrôle sans Hunter Rank", "Hunter Rank incohérents", "chrono HUD déduit", "séparateur perdu", "lecture fusionnée", "conflit de lecture", "choisi par la somme", "corrigé par la somme", "somme corrigée :", "boss non contrôlé", "contrôle GB", "RC discordant écarté", "compteur animé")) and n not in notes:
                     notes.append(n)
         if note_somme:
             notes.append(note_somme)
@@ -960,8 +960,13 @@ def fusionner_results(lectures, config=None):
             if d["hunter_ranks_lus"] == 6 and d["player_score"] is not None:   # somme Player's Score + 6 Hunter Rank = Final Score
                 ok, pb = ecrans.controle_gb_results(d["player_score"], rangs, final, d.get("successor_score"),
                                                     d["successeur_present"])
-                if ok:
+                if ok and note_somme and nombre("rage_count", rc) < 2:        # v47 : une valeur choisie/corrigée par la somme exige un RC stable sur ≥ 2 images
+                    ok = False
+                    lec["notes"].append("somme corrigée : Rage Count lu sur une seule image")
+                elif ok:
                     lec.update(exact=True, confidence="sur")
+                    if retenu.get("stage") is None:
+                        lec["notes"].append("boss non contrôlé")             # v47 : somme exacte, boss illisible : ne bloque pas
             if not ok:
                 # v17 : repli sur le contrôle sans Hunter Rank (somme fausse, Player's Score illisible, < 6 rangs)
                 complet = d["hunter_ranks_lus"] == 6

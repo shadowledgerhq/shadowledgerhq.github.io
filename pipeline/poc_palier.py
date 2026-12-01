@@ -366,6 +366,29 @@ def _choisir(cand, successeur, tier=None):
     return sortie
 
 
+NOTE_GOAL_RECALCULE = "Goal Progress recalculé sur les équipes"
+
+
+def recalculer_goal(e):
+    """v47 : Goal Progress illisible ou ≠ Team 1 % + Team 2 % (l'OCR perd souvent le chiffre de tête : « 57,51 » lu « 7,91 »), les deux
+    pourcentages d'équipe étant lus : Goal Progress = Team 1 % + Team 2 %, à condition que (a) soit juste avec cette valeur (± TOLERANCE_RANK)
+    et que (c) soit juste (et (d) si le reste est lu). Retourne (écran, note) : l'écran est une copie corrigée + `NOTE_GOAL_RECALCULE`,
+    ou (e, None) sans changement. Le vote ≥ 2 images s'applique ensuite comme pour toute lecture."""
+    pct = e.get("team_pct") or [None, None]
+    goal, tier, rank = e.get("goal_progress"), e.get("tier"), e.get("rank_score")
+    if None in pct or tier is None or rank is None:
+        return e, None
+    somme = round(pct[0] + pct[1], 2)
+    if goal is not None and abs(goal - somme) <= TOLERANCE_POURCENT + 1e-9:
+        return e, None
+    if abs(rank - 1_000_000 * (tier - 1 + somme / 100)) > TOLERANCE_RANK:
+        return e, None
+    essai = {**e, "goal_progress": somme}
+    if [n for n in controles(essai)[1] if n.startswith(NOTE_PREFIXE + "c") or n.startswith(NOTE_PREFIXE + "d")]:
+        return e, None
+    return essai, NOTE_GOAL_RECALCULE
+
+
 # --- contrôles (SPEC v40 §3) -----------------------------------------------------------------------
 
 def controles(e):

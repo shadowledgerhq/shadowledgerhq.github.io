@@ -96,6 +96,7 @@ def lecture_poc_palier(meta, ecran, config, source="video-complete"):
     import poc_palier
     if ecran.get("rank_score") is None:
         return None
+    ecran, recalcule = poc_palier.recalculer_goal(ecran)         # v47 : Goal Progress = Team 1 % + Team 2 % si (a) et (c) sont justes
     ok, notes = poc_palier.controles(ecran)
     lec = lecture_vide(meta, "poc")
     lec["notes"] += notes_alerte_reset(meta, config)
@@ -106,6 +107,8 @@ def lecture_poc_palier(meta, ecran, config, source="video-complete"):
     lec.update(score=ecran["rank_score"], score_source=source, exact=False, confidence="a_verifier", stage=None,
                t=ecran.get("t"), team=ecran.get("team"), detail=detail)
     lec["notes"] += notes
+    if recalcule:
+        lec["notes"].append(recalcule)
     if not ok:
         detail["sans_score"] = True
     return lec
