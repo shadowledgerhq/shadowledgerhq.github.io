@@ -1,4 +1,4 @@
-# SUIVI — 8 Code — 2026-11-29 (session 24)
+# SUIVI — 8 Code — 2026-12-01 (fin session 24)
 ## Fait
 - Archives : `suivi/archives/code_*.md`. SPEC_ETAPE1 v46/v46.1 (écran POC coréen, WOBL), SPEC_ETAPE2 v11 (HOTM retiré), gabarit vidéo v2-v3, post_x POC : codés (s.22), 559 tests.
 - (29/11, s.23) `pc.py` scindé : `pc_planif.py`, `pc_rejets.py`, `pc_rapport.py` (2201 → 2018 lignes), comportement inchangé. Reste : lecture d'images (`traiter_images`, `lire_*`), `lancer`.
