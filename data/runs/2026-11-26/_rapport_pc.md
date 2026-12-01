@@ -405,3 +405,18 @@ Un bloc par passage PC, le plus récent en bas, jamais effacé. Le passage GitHu
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
 - Sous-titres en attente : 28 avant la règle → 18 après (6 inutiles : hors sujet ou score déjà lu ; 4 rejetée(s) sur le titre)
+
+<!-- passage-pc pc-daily 2026-12-01T19:34:06.169659+00:00 -->
+## Passage pc-daily — 2026-12-01 20:34 (Paris)
+
+- Top 10 couvert : non (20 vidéos candidates au top 10 restantes)
+- **Passage complet : non** (anti-bot YouTube (passage incomplet)
+- Vidéos traitées ce passage : 0 · en_cours restantes : 76 (dont 24 à traiter par le PC)
+- Erreurs bloquantes : anti-bot YouTube (passage incomplet : anti-bot)
+- Lancement : relance
+- Durée du passage : 0 min
+- Relance automatique : aucune (c'était déjà la relance) : prochain passage normal
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
+- Sous-titres en attente : 18 avant la règle → 18 après (6 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Type : relance automatique (ne compte pas pour le critère de gel n° 3)
