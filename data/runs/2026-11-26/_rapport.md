@@ -1,16 +1,15 @@
-# Rapport — semaine 2026-11-26 — passage pc-daily — 2026-12-01 20:34 (Paris)
+# Rapport — semaine 2026-11-26 — passage pc-daily — 2026-12-01 21:30 (Paris)
 
 - Top 10 couvert : non (20 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (anti-bot YouTube (passage incomplet)
 - Vidéos traitées ce passage : 0 · en_cours restantes : 76 (dont 24 à traiter par le PC)
 - Erreurs bloquantes : anti-bot YouTube (passage incomplet : anti-bot)
-- Lancement : relance
+- Lancement : planificateur
 - Durée du passage : 0 min
-- Relance automatique : aucune (c'était déjà la relance) : prochain passage normal
+- Relance automatique : aucune (une relance anti-bot a déjà été programmée aujourd'hui) : prochain passage normal
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
 - Sous-titres en attente : 18 avant la règle → 18 après (6 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
-- Type : relance automatique (ne compte pas pour le critère de gel n° 3)
 
 - Semaine : 76 en cours (dont 24 pour le PC), 27 terminée(s), 49 rejetée(s)
 - Classements : gb 20, poc 5
@@ -57,4 +56,4 @@
 - EN8K-p3QpGE : 429 / anti-bot YouTube (téléchargement), reportée au prochain passage
 - 429 / anti-bot YouTube : images arrêtées pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h)
 - 76 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
-- passage incomplet : anti-bot ; relance : aucune (c'était déjà la relance) : prochain passage normal
+- passage incomplet : anti-bot ; relance : aucune (une relance anti-bot a déjà été programmée aujourd'hui) : prochain passage normal
