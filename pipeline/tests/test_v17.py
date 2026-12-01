@@ -21,8 +21,10 @@ def _un(zones, ts=(231, 232), hud=None):
 
 def test_repli_somme_fausse():
     # un Hunter Rank mal lu mais toujours décroissant : somme ≠ Final, 2 images identiques -> repli, sûr
-    res = _un({**Z_KO, "rang_3": "302,730,549,500"})
+    res = _un({**Z_KO, "rang_3": "302,730,549,100"})            # plusieurs chiffres faux : la somme ne corrige pas
     assert res["confidence"] == "sur" and "contrôle sans Hunter Rank" in res["notes"] and res["detail"]["hunter_ranks_lus"] == 6
+    corrigee = _un({**Z_KO, "rang_3": "302,730,549,500"})       # v20 : 0↔9 confondus, la somme retrouve la bonne valeur
+    assert corrigee["confidence"] == "sur" and any(n.startswith("corrigé par la somme") for n in corrigee["notes"])
     # rangs non décroissants : le repli échoue aussi, les deux contrôles sont notés
     bad = _un({**Z_KO, "rang_3": "902,730,549,500"})
     assert bad["confidence"] == "a_verifier" and any(n.startswith("contrôle GB") for n in bad["notes"])

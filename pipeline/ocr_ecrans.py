@@ -884,6 +884,22 @@ def fusionner_results(lectures, config=None):
                 departage = [v for v in egalite_final if v != final]
             else:
                 conflits.append("final_score")
+        note_somme = None                            # v20 : lectures contradictoires ou somme fausse -> résolues par l'arithmétique (ecrans.resoudre_par_somme)
+        cs = cfg.get("correction_somme", True)
+        if cs:
+            suc_s, suc_p = (base.get("detail") or {}).get("successor_score"), bool((base.get("detail") or {}).get("successeur_present"))
+            cand = {c: sorted(votes.get(c, {}).items(), key=lambda kv: -kv[1]) for c in ecrans.CHAMPS_SOMME}
+            haut = [cand[c][0][0] if cand[c] else None for c in ecrans.CHAMPS_SOMME]
+            if None not in haut and not (haut[0] + sum(haut[1:7]) + (suc_s or 0) == haut[7] and not any(c in ecrans.CHAMPS_SOMME for c in conflits)
+                                         and not egalite_final):
+                res = ecrans.resoudre_par_somme(cand, suc_s, suc_p, confusions=n_images >= 2 and (cs is True or bool((cs or {}).get("confusions", True))))   # une valeur corrigée exige ≥ 2 images
+                if res:
+                    choix, note_somme = res
+                    retenu.update(choix)
+                    final = choix["final_score"]
+                    rangs = [retenu.get(f"hunter_rank_{k}") for k in range(1, 7)]
+                    conflits = [c for c in conflits if c not in ecrans.CHAMPS_SOMME]
+                    egalite_final = None
         d = {**base["detail"], "player_score": retenu.get("player_score"), "hunter_ranks": rangs,
              "hunter_ranks_lus": sum(r is not None for r in rangs), "play_time": retenu.get("play_time"),
              "new_record": any((l.get("detail") or {}).get("new_record") for l in groupe),
@@ -924,8 +940,10 @@ def fusionner_results(lectures, config=None):
         notes = []
         for l in groupe:
             for n in l["notes"]:
-                if not n.startswith(("contrôle sans Hunter Rank", "Hunter Rank incohérents", "chrono HUD déduit", "séparateur perdu", "lecture fusionnée", "conflit de lecture", "contrôle GB", "RC discordant écarté", "compteur animé")) and n not in notes:
+                if not n.startswith(("contrôle sans Hunter Rank", "Hunter Rank incohérents", "chrono HUD déduit", "séparateur perdu", "lecture fusionnée", "conflit de lecture", "choisi par la somme", "corrigé par la somme", "contrôle GB", "RC discordant écarté", "compteur animé")) and n not in notes:
                     notes.append(n)
+        if note_somme:
+            notes.append(note_somme)
         if n_images >= 2:
             notes.append(f"lecture fusionnée ({n_images} images)")
         if animes:

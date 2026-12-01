@@ -111,6 +111,64 @@ def lecture_poc_palier(meta, ecran, config, source="video-complete"):
     return lec
 
 
+CHAMPS_SOMME = ("player_score",) + tuple(f"hunter_rank_{k}" for k in range(1, 7)) + ("final_score",)
+CONFUSIONS_SOMME = ("08", "06", "09", "38", "56", "58", "68", "17", "49", "27")        # paires de chiffres que l'OCR confond
+
+
+def resoudre_par_somme(candidats, successor=0, successeur_present=False, confusions=True, max_combinaisons=50000):
+    """v20 (levier « somme ») : résout les lectures contradictoires de l'écran GB par l'arithmétique Player's Score + 6 Hunter Rank
+    (+ Successor) = Final Score. `candidats` : {champ de CHAMPS_SOMME: [(valeur, nombre d'images), …]} (la plus votée d'abord).
+    Étape 1 : parmi les valeurs RÉELLEMENT lues, une seule combinaison fait la somme -> choisie (note `choisi par la somme`).
+    Étape 2 (si `confusions`) : la combinaison la plus votée a une somme fausse ; une seule substitution d'UN chiffre par un chiffre
+    confondu par l'OCR (CONFUSIONS_SOMME) dans UN champ la rend exacte -> corrigée (note `corrigé par la somme : champ a→b`).
+    Plusieurs solutions ou aucune : None (rien n'est deviné). Retourne (choix, note) ou None."""
+    if any(not candidats.get(c) for c in CHAMPS_SOMME) or (successeur_present and successor is None):
+        return None
+    suc = successor or 0
+    listes = [[v for v, _ in candidats[c]] for c in CHAMPS_SOMME]
+    total = 1
+    for l in listes:
+        total *= len(l)
+    if total > max_combinaisons:
+        return None
+    exacte = lambda v: v[0] + sum(v[1:7]) + suc == v[7]
+    trouvees = []
+
+    def parcourir(i, acc):
+        if i == len(listes):
+            if exacte(acc):
+                trouvees.append(list(acc))
+            return
+        for v in listes[i]:
+            parcourir(i + 1, acc + [v])
+    parcourir(0, [])
+    if len(trouvees) == 1:
+        return dict(zip(CHAMPS_SOMME, trouvees[0])), "choisi par la somme"
+    if trouvees or not confusions:
+        return None
+    base = [l[0] for l in listes]
+    paires = {}
+    for a, b in CONFUSIONS_SOMME:
+        paires.setdefault(a, set()).add(b)
+        paires.setdefault(b, set()).add(a)
+    solutions = []
+    for i, champ in enumerate(CHAMPS_SOMME):
+        txt = str(base[i])
+        for pos, ch in enumerate(txt):
+            for autre in paires.get(ch, ()):
+                if pos == 0 and autre == "0":
+                    continue
+                nouveau = int(txt[:pos] + autre + txt[pos + 1:])
+                essai = list(base)
+                essai[i] = nouveau
+                if exacte(essai):
+                    solutions.append((champ, base[i], nouveau, essai))
+    if len(solutions) == 1:
+        champ, ancien, nouveau, essai = solutions[0]
+        return dict(zip(CHAMPS_SOMME, essai)), f"corrigé par la somme : {champ} {ancien}→{nouveau}"
+    return None
+
+
 def controle_gb_results(player_score, hunter_ranks, final_score, successor=0, successeur_present=False):
     """v5 : `Player's Score` + les 6 `Hunter Rank` = `Final Score`. Avec la ligne « Successor Score » (v15, vue en
     coréen) elle entre dans la somme. Le RC n'a pas de contrôle arithmétique."""

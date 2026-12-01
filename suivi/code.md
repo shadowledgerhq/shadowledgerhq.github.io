@@ -11,6 +11,7 @@
 - (01/12) Contrôle passages : 30/11 19:30 crash ImportError (pc_planif ancien sur le PC), 21:30 OK (18 vidéos), 23:30 écrit à 00:55 (gel 2/2 atteint puis 0/2 le 01/12 19:34). Message §7.
 - (01/12) `lancer_pc.bat` : vérifie que `pc` s'importe (3 essais, pull entre les essais) avant le passage ; `git status` PC propre (pas de copie locale). Pistes anti-bot proposées à Alexis (cookies connectés, yt-dlp à jour, lots plus courts).
 ## En cours
+- (01/12, s.25) Taux de sûr GB : `ecrans.resoudre_par_somme` (choix par la somme, correction d'un chiffre confondu si ≥ 2 images ; `gb.correction_somme`) : +2 sûr sur 2026-11-26 ; message à Classements (décisions : confusions OK ? boss de `_boss.json` si illisible ?). POC : rien (0/11 sûr, écrans à relire).
 - Builds relancés sur le PC pour prendre v12-v19 : voir « Besoin d'Alexis » ; lever `sjw_skills_facultatif` si besoin.
 - Note `formation imposée` par OCR (armes POC) : à faire côté fournisseur (`composition.py`).
 - Noyaux BOT jamais trouvés : lire `blancs_max` de la trace après la relance des builds.
