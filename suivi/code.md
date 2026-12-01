@@ -9,6 +9,7 @@
 - (29/11, s.24) **SPEC_ETAPE2 v19 codée** : 32 vérités, 15 justes, 0 fausse ; skill_1/skill_2 4/21 → facultatifs inchangés. Pastille : taches > 60 % de la zone écartées (fausse sur znpyCNWml3I). `diag_sjw_skills.py` lit `recadrage`. `spec_version` 19.
 - (30/11, s.24) Relance anti-bot depuis la fin du passage + report 30 min si verrou pris (tests). Bilan v39/v40 (POC 2026-11-26 : 0 lecture sûre sur 3, Goal Progress perd le chiffre de tête) et 28 rejets « mecharashi » (justes) : messages posés (§1, §7). Passages du 29/11 : 19:30 (19 vidéos, 103 min), 21:30 (0), 23:30 (24, top 10 couvert) ; gel 1/2.
 - (01/12) Contrôle passages : 30/11 19:30 crash ImportError (pc_planif ancien sur le PC), 21:30 OK (18 vidéos), 23:30 écrit à 00:55 (gel 2/2 atteint puis 0/2 le 01/12 19:34). Message §7.
+- (01/12) `lancer_pc.bat` : vérifie que `pc` s'importe (3 essais, pull entre les essais) avant le passage ; `git status` PC propre (pas de copie locale). Pistes anti-bot proposées à Alexis (cookies connectés, yt-dlp à jour, lots plus courts).
 ## En cours
 - Builds relancés sur le PC pour prendre v12-v19 : voir « Besoin d'Alexis » ; lever `sjw_skills_facultatif` si besoin.
 - Note `formation imposée` par OCR (armes POC) : à faire côté fournisseur (`composition.py`).

@@ -5,5 +5,17 @@ cd /d "%~dp0\..\.."
 if not exist logs mkdir logs
 set PYTHONIOENCODING=utf-8
 echo ===== %date% %time% passage %1 %2 >> logs\pc.log
+rem 01/12 : crash « ImportError » du 30/11 19:30 (fichiers du pipeline à moitié mis à jour) : on vérifie que le code s'importe, sinon on attend, on refait un pull et on réessaie (3 fois)
+set /a essai=0
+:verif
+py -3 -c "import sys; sys.path.insert(0,'pipeline'); import pc" >> logs\pc.log 2>&1
+if %errorlevel%==0 goto lancer
+set /a essai+=1
+echo ===== code non importable, essai %essai%/3 >> logs\pc.log
+if %essai% GEQ 3 goto lancer
+ping -n 91 127.0.0.1 >nul
+git pull --rebase origin main >> logs\pc.log 2>&1
+goto verif
+:lancer
 py -3 pipeline\pc.py %1 %2 --planifie >> logs\pc.log 2>&1
 exit /b %errorlevel%
