@@ -643,6 +643,47 @@
     ]
   },
   {
+    "run_id": "gb-2026-11-26-OilvpZkPZHQ",
+    "week": "2026-11-26",
+    "mode": "gb",
+    "channel_id": "UCXeHUviylBa-oaWln1cGBXQ",
+    "player": "The Phoenix Domain",
+    "channel": "The Phoenix Domain",
+    "video_id": "OilvpZkPZHQ",
+    "video_ids": [
+      "OilvpZkPZHQ"
+    ],
+    "published_at": "2026-12-01T15:47:32+01:00",
+    "lang": "en",
+    "score": {
+      "total": 141,
+      "runs": [
+        141
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "titre",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "score provisoire (titre) : 141 RC; une seule run trouvée; boss non contrôlé",
+    "runs_detail": [
+      {
+        "video_id": "OilvpZkPZHQ",
+        "published_at": "2026-12-01T15:47:32+01:00",
+        "t": null,
+        "stage": null,
+        "team": null,
+        "score_source": "titre",
+        "exact": false,
+        "damage": null,
+        "damage_exact": null,
+        "element": null,
+        "element_source": null
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-11-26-qm5AzGdKrow",
     "week": "2026-11-26",
     "mode": "gb",
@@ -764,48 +805,6 @@
         "damage_exact": null,
         "element": null,
         "element_source": null
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-11-26-D1YbVkhrHKk",
-    "week": "2026-11-26",
-    "mode": "gb",
-    "channel_id": "UCXeHUviylBa-oaWln1cGBXQ",
-    "player": "The Phoenix Domain",
-    "channel": "The Phoenix Domain",
-    "video_id": "D1YbVkhrHKk",
-    "video_ids": [
-      "D1YbVkhrHKk"
-    ],
-    "published_at": "2026-11-30T15:29:01+01:00",
-    "lang": "en",
-    "score": {
-      "total": 4,
-      "runs": [
-        4
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "video-complete",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "écart OCR zone/image : rage_count; contrôle sans Hunter Rank : Play Time illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score 6 hors de [Points HUD 2195248104377 ; × 1.02]; contrôle sans Hunter Rank : Player's Score illisible; une seule run trouvée; boss non contrôlé; écart improbable : à confirmer par l'écran",
-    "runs_detail": [
-      {
-        "video_id": "D1YbVkhrHKk",
-        "published_at": "2026-11-30T15:29:01+01:00",
-        "t": 230,
-        "stage": "Dargo, the Horn of the Azure Sea",
-        "team": null,
-        "score_source": "video-complete",
-        "exact": false,
-        "damage": 6,
-        "damage_exact": true,
-        "element": null,
-        "element_source": null,
-        "hud_rage_count": 90
       }
     ]
   },
