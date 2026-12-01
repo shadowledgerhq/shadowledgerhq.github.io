@@ -11,6 +11,7 @@
 - (01/12) Contrôle passages : 30/11 19:30 crash ImportError (pc_planif ancien sur le PC), 21:30 OK (18 vidéos), 23:30 écrit à 00:55 (gel 2/2 atteint puis 0/2 le 01/12 19:34). Message §7.
 - (01/12) `lancer_pc.bat` : vérifie que `pc` s'importe (3 essais, pull entre les essais) avant le passage ; `git status` PC propre (pas de copie locale). Pistes anti-bot proposées à Alexis (cookies connectés, yt-dlp à jour, lots plus courts).
 ## En cours
+- (01/12 22:30, s.25) Relance des builds 2026-11-12 sur le PC sans images (anti-bot : « yt-dlp code 1, cookies ») : 25 « pas_de_build » ont écrasé 10 builds partiels (commit 7bf601c). Restaurés depuis 385f3d6 ; garde `builds.calculer` : sans image, un build partiel/complet n'est plus remplacé (test_builds_conserves.py). À refaire quand l'adresse est libre.
 - (01/12, s.25) SPEC v47 codée (Goal POC recalculé `poc_palier.recalculer_goal`, somme GB : RC ≥ 2 images, `boss non contrôlé`) ; 2026-11-26 recalculée : 0 sûr de plus (zl4 = 1 image sur 3). Prochain : mesurer sur la semaine du 03/12.
 - (01/12, s.25) Taux de sûr GB : `ecrans.resoudre_par_somme` (choix par la somme, correction d'un chiffre confondu si ≥ 2 images ; `gb.correction_somme`) : +2 sûr sur 2026-11-26 ; message à Classements (décisions : confusions OK ? boss de `_boss.json` si illisible ?). POC : rien (0/11 sûr, écrans à relire).
 - Builds relancés sur le PC pour prendre v12-v19 : voir « Besoin d'Alexis » ; lever `sjw_skills_facultatif` si besoin.

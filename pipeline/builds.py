@@ -795,6 +795,9 @@ def calculer(week, racine=RACINE, cfg=None, banque=None, fournisseur=None, force
             if fournisseur and ((cfg.get("zones") or {}).get(cle_cfg) or cle_cfg == "gb"):       # sans zones : pas de téléchargement, sauf GB (v12 : images de composition gardées)
                 res = fournisseur(ctx)
                 images, extra = res if isinstance(res, tuple) else (res, {})
+            if not images and not extra.get("ecrans") and ancien and ancien.get("status") in ("build_partiel", "build_complet"):
+                builds.append(ancien)          # v20 : images indisponibles (anti-bot, pas de fournisseur) : un build qui a du contenu n'est jamais remplacé par « pas_de_build »
+                continue
             obs = observer(images, cle_cfg, cfg, banque, db)
             if extra.get("ecrans"):
                 import ecrans_hors_compo
