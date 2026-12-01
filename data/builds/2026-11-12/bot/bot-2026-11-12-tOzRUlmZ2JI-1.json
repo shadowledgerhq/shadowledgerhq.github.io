@@ -1,5 +1,5 @@
 {
-  "spec": 11,
+  "spec": 19,
   "run_id": "bot-2026-11-12-tOzRUlmZ2JI",
   "run_index": 1,
   "week": "2026-11-12",
@@ -13,10 +13,7 @@
   "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
   "video_id": "tOzRUlmZ2JI",
   "t_result": null,
-  "t_composition": [
-    6,
-    56
-  ],
+  "t_composition": null,
   "team": null,
   "element": null,
   "rules": {
@@ -27,146 +24,9 @@
     "shadows": true,
     "successor": true
   },
-  "status": "build_partiel",
+  "status": "pas_de_build",
   "confidence": "a_verifier",
-  "sjw": {
-    "weapons": [
-      {
-        "id": "truth-demon-knights-spear",
-        "level": null
-      },
-      {
-        "id": "moonshadow",
-        "level": null
-      }
-    ],
-    "artifacts": [
-      {
-        "slot": "helmet",
-        "set_id": "set-of-the-architects-blue-poison",
-        "level": null
-      },
-      {
-        "slot": "chestplate",
-        "set_id": "set-of-the-architects-blue-poison",
-        "level": null
-      },
-      {
-        "slot": "gloves",
-        "set_id": "set-of-the-architects-blue-poison",
-        "level": null
-      },
-      {
-        "slot": "boots",
-        "set_id": "set-of-the-architects-blue-poison",
-        "level": null
-      },
-      {
-        "slot": "necklace",
-        "set_id": "set-of-burning-greed",
-        "level": null
-      },
-      {
-        "slot": "bracelet",
-        "set_id": "set-of-the-architects-blue-poison",
-        "level": null
-      },
-      {
-        "slot": "ring",
-        "set_id": "set-of-the-architects-blue-poison",
-        "level": null
-      },
-      {
-        "slot": "earrings",
-        "set_id": "set-of-the-architects-blue-poison",
-        "level": null
-      }
-    ],
-    "cores": [
-      {
-        "slot": "mind",
-        "id": null,
-        "level": null
-      },
-      {
-        "slot": "body",
-        "id": null,
-        "level": null
-      },
-      {
-        "slot": "spirit",
-        "id": null,
-        "level": null
-      }
-    ],
-    "stats": {},
-    "skills": [
-      {
-        "slot": "skill_1",
-        "id": null,
-        "level": null
-      },
-      {
-        "slot": "skill_2",
-        "id": null,
-        "level": null
-      },
-      {
-        "slot": "ultimate",
-        "id": null,
-        "level": null
-      },
-      {
-        "slot": "qte_1",
-        "id": "qte--foulee-de-lombre",
-        "level": null
-      },
-      {
-        "slot": "qte_2",
-        "id": null,
-        "level": null
-      },
-      {
-        "slot": "qte_3",
-        "id": null,
-        "level": null
-      }
-    ],
-    "blessings": [
-      {
-        "id": "reawakening",
-        "level": null
-      },
-      {
-        "id": null,
-        "level": null
-      },
-      {
-        "id": null,
-        "level": null
-      },
-      {
-        "id": null,
-        "level": null
-      },
-      {
-        "id": "do-or-die",
-        "level": null
-      },
-      {
-        "id": "garde-double",
-        "level": null
-      },
-      {
-        "id": "iron-stance",
-        "level": null
-      },
-      {
-        "id": null,
-        "level": null
-      }
-    ]
-  },
+  "sjw": null,
   "hunters": [
     {
       "position": 1,
@@ -179,42 +39,42 @@
       "artifacts": [
         {
           "slot": "helmet",
-          "set_id": "set-of-glorious-arrogance",
+          "set_id": null,
           "level": null
         },
         {
           "slot": "chestplate",
-          "set_id": "set-of-glorious-arrogance",
+          "set_id": null,
           "level": null
         },
         {
           "slot": "gloves",
-          "set_id": "set-of-glorious-arrogance",
+          "set_id": null,
           "level": null
         },
         {
           "slot": "boots",
-          "set_id": "set-of-glorious-arrogance",
+          "set_id": null,
           "level": null
         },
         {
           "slot": "necklace",
-          "set_id": "set-of-glorious-arrogance",
+          "set_id": null,
           "level": null
         },
         {
           "slot": "bracelet",
-          "set_id": "set-of-glorious-arrogance",
+          "set_id": null,
           "level": null
         },
         {
           "slot": "ring",
-          "set_id": "set-of-glorious-arrogance",
+          "set_id": null,
           "level": null
         },
         {
           "slot": "earrings",
-          "set_id": "set-of-glorious-arrogance",
+          "set_id": null,
           "level": null
         }
       ],
@@ -242,7 +102,7 @@
       "team_slot": null,
       "id": null,
       "weapon": {
-        "id": "prankster",
+        "id": null,
         "level": null
       },
       "artifacts": [
@@ -253,17 +113,17 @@
         },
         {
           "slot": "chestplate",
-          "set_id": "set-of-kamishs-obession",
+          "set_id": null,
           "level": null
         },
         {
           "slot": "gloves",
-          "set_id": "set-of-kamishs-obession",
+          "set_id": null,
           "level": null
         },
         {
           "slot": "boots",
-          "set_id": "set-of-kamishs-obession",
+          "set_id": null,
           "level": null
         },
         {
@@ -273,17 +133,17 @@
         },
         {
           "slot": "bracelet",
-          "set_id": "set-of-kamishs-obession",
+          "set_id": null,
           "level": null
         },
         {
           "slot": "ring",
-          "set_id": "set-of-kamishs-obession",
+          "set_id": null,
           "level": null
         },
         {
           "slot": "earrings",
-          "set_id": "set-of-kamishs-obession",
+          "set_id": null,
           "level": null
         }
       ],
@@ -311,7 +171,7 @@
       "team_slot": null,
       "id": null,
       "weapon": {
-        "id": "prankster",
+        "id": null,
         "level": null
       },
       "artifacts": [
@@ -322,32 +182,32 @@
         },
         {
           "slot": "chestplate",
-          "set_id": "set-of-noble-flesh",
+          "set_id": null,
           "level": null
         },
         {
           "slot": "gloves",
-          "set_id": "set-of-noble-flesh",
+          "set_id": null,
           "level": null
         },
         {
           "slot": "boots",
-          "set_id": "set-of-noble-flesh",
+          "set_id": null,
           "level": null
         },
         {
           "slot": "necklace",
-          "set_id": "obsidian-set",
+          "set_id": null,
           "level": null
         },
         {
           "slot": "bracelet",
-          "set_id": "set-of-noble-flesh",
+          "set_id": null,
           "level": null
         },
         {
           "slot": "ring",
-          "set_id": "set-of-noble-flesh",
+          "set_id": null,
           "level": null
         },
         {
@@ -377,81 +237,36 @@
     }
   ],
   "set_bonuses": {
-    "sjw": [
-      {
-        "set_id": "set-of-burning-greed",
-        "pieces": 1,
-        "tiers": []
-      },
-      {
-        "set_id": "set-of-the-architects-blue-poison",
-        "pieces": 7,
-        "tiers": [
-          4
-        ]
-      }
-    ],
-    "hunter_1": [
-      {
-        "set_id": "set-of-glorious-arrogance",
-        "pieces": 8,
-        "tiers": [
-          4,
-          8
-        ]
-      }
-    ],
-    "hunter_2": [
-      {
-        "set_id": "set-of-kamishs-obession",
-        "pieces": 6,
-        "tiers": [
-          4
-        ]
-      }
-    ],
-    "hunter_3": [
-      {
-        "set_id": "obsidian-set",
-        "pieces": 1,
-        "tiers": []
-      },
-      {
-        "set_id": "set-of-noble-flesh",
-        "pieces": 5,
-        "tiers": [
-          4
-        ]
-      }
-    ]
+    "hunter_1": [],
+    "hunter_2": [],
+    "hunter_3": []
   },
   "shadows": [
     {
       "position": 1,
-      "id": "beste"
+      "id": null
     },
     {
       "position": 2,
-      "id": "brute"
+      "id": null
     },
     {
       "position": 3,
-      "id": "greed"
+      "id": null
     }
   ],
   "successor": {
-    "id": "rockpasa",
+    "id": null,
     "level": null,
-    "stats": {},
-    "category": "remnant_powers"
+    "stats": {}
   },
   "subjugation_support": null,
   "statues": null,
   "gems": null,
   "found": {
-    "sjw": true,
-    "sjw_weapons": true,
-    "sjw_artifacts": true,
+    "sjw": false,
+    "sjw_weapons": false,
+    "sjw_artifacts": false,
     "sjw_cores": false,
     "sjw_stats": null,
     "sjw_skills": false,
@@ -461,166 +276,23 @@
     "artifacts": false,
     "cores": false,
     "stats": null,
-    "shadows": true,
-    "successor": true,
+    "shadows": false,
+    "successor": false,
     "subjugation_support": null,
     "successor_stats": null,
     "statues": null,
     "gems": null
   },
   "counts": {
-    "sjw_weapons": "2/2",
-    "sjw_artifacts": "8/8",
-    "sjw_cores": "0/3",
-    "sjw_stats": "0/15",
-    "sjw_skills": "1/6",
-    "blessings": "4/8",
     "hunters": "0/3",
-    "weapons": "2/3",
-    "artifacts": "20/24",
+    "weapons": "0/3",
+    "artifacts": "0/24",
     "cores": "0/9",
     "stats": "0/45",
-    "shadows": "3/3"
+    "shadows": "0/3"
   },
   "found_at": {},
-  "unmatched": [
-    {
-      "element": "hunters",
-      "owner": "hunter_1",
-      "slot": null,
-      "best_id": "han-song-yi",
-      "score": 0.633,
-      "crop": "data/builds/2026-11-12/bot/_crops/bot-2026-11-12-tOzRUlmZ2JI-1_hunters_hunter_1.jpg"
-    },
-    {
-      "element": "weapons",
-      "owner": "hunter_1",
-      "slot": null,
-      "best_id": "prankster",
-      "score": 0.53,
-      "crop": "data/builds/2026-11-12/bot/_crops/bot-2026-11-12-tOzRUlmZ2JI-1_weapons_hunter_1.jpg"
-    },
-    {
-      "element": "hunters",
-      "owner": "hunter_2",
-      "slot": null,
-      "best_id": "cha-hae-in",
-      "score": 0.522,
-      "crop": "data/builds/2026-11-12/bot/_crops/bot-2026-11-12-tOzRUlmZ2JI-1_hunters_hunter_2.jpg"
-    },
-    {
-      "element": "hunters",
-      "owner": "hunter_3",
-      "slot": null,
-      "best_id": "han-song-yi",
-      "score": 0.644,
-      "crop": "data/builds/2026-11-12/bot/_crops/bot-2026-11-12-tOzRUlmZ2JI-1_hunters_hunter_3.jpg"
-    },
-    {
-      "element": "artifacts",
-      "owner": "hunter_2",
-      "slot": "helmet",
-      "best_id": "set-of-glorious-arrogance--helmet",
-      "score": 0.455,
-      "crop": "data/builds/2026-11-12/bot/_crops/bot-2026-11-12-tOzRUlmZ2JI-1_artifacts_hunter_2_helmet.jpg"
-    },
-    {
-      "element": "artifacts",
-      "owner": "hunter_2",
-      "slot": "necklace",
-      "best_id": "behemoth-set--necklace",
-      "score": 0.555,
-      "crop": "data/builds/2026-11-12/bot/_crops/bot-2026-11-12-tOzRUlmZ2JI-1_artifacts_hunter_2_necklace.jpg"
-    },
-    {
-      "element": "artifacts",
-      "owner": "hunter_3",
-      "slot": "helmet",
-      "best_id": "set-of-noble-flesh--helmet",
-      "score": 0.45,
-      "crop": "data/builds/2026-11-12/bot/_crops/bot-2026-11-12-tOzRUlmZ2JI-1_artifacts_hunter_3_helmet.jpg"
-    },
-    {
-      "element": "artifacts",
-      "owner": "hunter_3",
-      "slot": "earrings",
-      "best_id": "set-of-chaotic-desire--earrings",
-      "score": 0.545,
-      "crop": "data/builds/2026-11-12/bot/_crops/bot-2026-11-12-tOzRUlmZ2JI-1_artifacts_hunter_3_earrings.jpg"
-    },
-    {
-      "element": "sjw_skills",
-      "owner": "sjw",
-      "slot": "ultimate",
-      "best_id": "sonic-stream--magnifying-slashes",
-      "score": 0.34,
-      "crop": "data/builds/2026-11-12/bot/_crops/bot-2026-11-12-tOzRUlmZ2JI-1_sjw_skills_sjw_ultimate.jpg"
-    },
-    {
-      "element": "sjw_skills",
-      "owner": "sjw",
-      "slot": "skill_2",
-      "best_id": "rune--severing-flash",
-      "score": 0.384,
-      "crop": "data/builds/2026-11-12/bot/_crops/bot-2026-11-12-tOzRUlmZ2JI-1_sjw_skills_sjw_skill_2.jpg"
-    },
-    {
-      "element": "sjw_skills",
-      "owner": "sjw",
-      "slot": "skill_1",
-      "best_id": "sonic-stream--sonic-explosion",
-      "score": 0.44,
-      "crop": "data/builds/2026-11-12/bot/_crops/bot-2026-11-12-tOzRUlmZ2JI-1_sjw_skills_sjw_skill_1.jpg"
-    },
-    {
-      "element": "sjw_skills",
-      "owner": "sjw",
-      "slot": "qte_3",
-      "best_id": "qte--foulee-de-lombre",
-      "score": 0.488,
-      "crop": "data/builds/2026-11-12/bot/_crops/bot-2026-11-12-tOzRUlmZ2JI-1_sjw_skills_sjw_qte_3.jpg"
-    },
-    {
-      "element": "sjw_skills",
-      "owner": "sjw",
-      "slot": "qte_2",
-      "best_id": "qte--extinction",
-      "score": 0.497,
-      "crop": "data/builds/2026-11-12/bot/_crops/bot-2026-11-12-tOzRUlmZ2JI-1_sjw_skills_sjw_qte_2.jpg"
-    },
-    {
-      "element": "blessings",
-      "owner": "sjw",
-      "slot": 1,
-      "best_id": "kasakas-steel-scales",
-      "score": 0.331,
-      "crop": "data/builds/2026-11-12/bot/_crops/bot-2026-11-12-tOzRUlmZ2JI-1_blessings_sjw_1.jpg"
-    },
-    {
-      "element": "blessings",
-      "owner": "sjw",
-      "slot": 2,
-      "best_id": "double-edged-sword",
-      "score": 0.455,
-      "crop": "data/builds/2026-11-12/bot/_crops/bot-2026-11-12-tOzRUlmZ2JI-1_blessings_sjw_2.jpg"
-    },
-    {
-      "element": "blessings",
-      "owner": "sjw",
-      "slot": 3,
-      "best_id": "bloodlust",
-      "score": 0.385,
-      "crop": "data/builds/2026-11-12/bot/_crops/bot-2026-11-12-tOzRUlmZ2JI-1_blessings_sjw_3.jpg"
-    },
-    {
-      "element": "blessings",
-      "owner": "sjw",
-      "slot": 7,
-      "best_id": "life",
-      "score": 0.529,
-      "crop": "data/builds/2026-11-12/bot/_crops/bot-2026-11-12-tOzRUlmZ2JI-1_blessings_sjw_7.jpg"
-    }
-  ],
+  "unmatched": [],
   "attendus": {
     "sjw": true,
     "sjw_weapons": true,
@@ -641,15 +313,12 @@
     "analyse en cours"
   ],
   "erreurs": [],
-  "notes": "ligne non classée (score provisoire); images bot/noyaux absentes; shadow_2 reconnu par sa carte, icône lue : aucune (66 correspondances); shadow_3 reconnu par sa carte, icône lue : brute (98 correspondances); successor reconnu par sa carte, icône lue : aucune (13 correspondances); pièce isolée : necklace (sjw); pièce isolée : necklace (hunter_3); analyse en cours; reconnaissance faible : weapons; reconnaissance faible : shadows; reconnaissance faible : sjw_artifacts; reconnaissance faible : artifacts; reconnaissance faible : sjw_skills; reconnaissance faible : blessings",
+  "notes": "ligne non classée (score provisoire); images bot/personnages absentes; images bot/artefacts absentes; images bot/competences absentes; images bot/benedictions absentes; images bot/noyaux absentes; composition non filmée; images de composition non disponibles : yt-dlp code 1 : -do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-coo",
   "sources": [
     {
       "type": "video",
       "video_id": "tOzRUlmZ2JI",
-      "t": [
-        6,
-        56
-      ]
+      "t": null
     }
   ],
   "dossier": "bot"
