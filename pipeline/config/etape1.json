@@ -245,7 +245,7 @@
     "max_videos": 8,
   "regle_sous_titres": true,
     "budget_minutes": 100,
-    "pause_s": 20,
+    "pause_s": 20, "pause_antibot_h": [0, 6, 12, 24, 36], "_pause_antibot_h": "v48 : heures de pause (aucun contact avec YouTube) après le 1er, 2e, 3e… échec anti-bot consécutif ; 0 = relance habituelle. Voir pc_pause.py.",
     "yt_dlp_options": [],
     "_yt_dlp_options": "Options ajoutées à chaque appel de yt-dlp, ex. [\"--impersonate\", \"chrome\"] (nécessite yt-dlp[default,curl-cffi]) si YouTube répond 429.",
     "geler": true,

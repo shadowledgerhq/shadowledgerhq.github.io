@@ -50,7 +50,8 @@ def test_antibot_relance_unique_par_soir():
         pc.lancer("daily", INSTANT, d, config, o2, planifier=lambda q, bat: planifiees.append(q), fichier_relance=fichier)
         pc.lancer("daily", INSTANT, d, config, o2, planifier=lambda q, bat: planifiees.append(q), fichier_relance=Path(tmp) / "autre.json", relance=True)
         assert len(planifiees) == 1
-        assert "déjà été programmée" in rapport(d) or "déjà la relance" in rapport(d)
+        # v48 : le 2e échec consécutif déclenche la pause anti-bot (plus de relance) ; la 3e tentative, pendant la pause, n'appelle plus YouTube
+        assert "déjà été programmée" in rapport(d) or "déjà la relance" in rapport(d) or "pause anti-bot" in rapport(d) or "Pause anti-bot" in (d.data / "runs" / SEM / "_rapport_pc.md").read_text(encoding="utf-8")
 
 
 def test_relance_non_programmable_et_nouveau_soir():
