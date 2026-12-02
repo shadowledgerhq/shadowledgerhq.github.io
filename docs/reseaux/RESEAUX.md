@@ -1,6 +1,6 @@
 # Réseaux — kit de lancement (discussion 4)
 
-Version 2 — 2026-11-27 (v1 du 26/11 ; v2 : son de l'intro retiré, emplacements de l'écran de fin, lien Discord ; 27/11 : bannières). **Rien n'est publié ni posé avant le feu vert d'Alexis** (CONTEXTE §2). Ce kit se pose le jour du lancement, dans l'ordre de la section 7.
+Version 3 — 2026-12-02 (v3 : textes publics passés au skill anti-ai-writing, format des clips §4.1 ; v1 du 26/11 ; v2 : son de l'intro retiré, emplacements de l'écran de fin, lien Discord ; 27/11 : bannières). **Rien n'est publié ni posé avant le feu vert d'Alexis** (CONTEXTE §2). Ce kit se pose le jour du lancement, dans l'ordre de la section 7.
 
 Limites de caractères : connues au 26/11/2026, **à revérifier** au moment de poser (les plateformes les changent).
 
@@ -28,23 +28,23 @@ Photos de profil (piste B) prêtes dans `profil/` : `profil-youtube-800.png`, `p
 ## 3. Descriptions des comptes
 
 **YouTube** (≤ 1 000 car. ; 900 au 28/11)
-> FR — Chaque semaine, Shadow Ledger classe les meilleures runs YouTube de Solo Leveling: Arise (Power Of Calamity, Battlefield Of Time, Guild Boss), analyse les builds du top 10 et publie un guide par mode. Pistes audio français et anglais.
+> FR — Chaque semaine, Shadow Ledger classe les meilleures runs YouTube de Solo Leveling: Arise (Power Of Calamity, Battlefield Of Time, Guild Boss) et en tire un guide par mode, builds du top 10 compris. Pistes audio français et anglais.
 > Classements complets et builds : shadowledgerhq.github.io
 > Les runs citées sont créditées et liées à leur auteur ; demande de retrait : shadowledgerhq.github.io/site/retrait.html
 > Projet de fan, non affilié à Netmarble. Voix de synthèse.
 >
-> EN — Every week, Shadow Ledger ranks the best Solo Leveling: Arise runs on YouTube (POC, BOT, GB), breaks down the top 10 builds and publishes a guide per mode. English and French audio tracks.
+> EN — Every week, Shadow Ledger ranks the best Solo Leveling: Arise runs on YouTube (POC, BOT, GB) and turns them into one guide per mode, top 10 builds included. English and French audio tracks.
 > Full rankings and builds: shadowledgerhq.github.io
-> Featured runs are credited and linked to their creators; removal requests: shadowledgerhq.github.io/site/retrait.html
+> Runs shown are credited and linked to their creators; removal requests: shadowledgerhq.github.io/site/retrait.html
 > Fan project, not affiliated with Netmarble. Synthetic voice.
 
-**X** (≤ 160) : `Classements hebdo Solo Leveling: Arise (POC·BOT·GB), builds du top 10 et guides. Weekly rankings, top 10 builds & guides. FR/EN · fan project` (141)
+**X** (≤ 160) : `Classements hebdo Solo Leveling: Arise (POC·BOT·GB) et builds du top 10. Weekly rankings & top 10 builds. FR/EN · fan project` (125)
 
-**Instagram** (≤ 150) : `Weekly Solo Leveling: Arise rankings, top 10 builds & guides 🇬🇧` / `Classements hebdo, builds et guides 🇫🇷` / `Fan project` (114, sur 3 lignes)
+**Instagram** (≤ 150) : `Weekly Solo Leveling: Arise rankings & top 10 builds 🇬🇧` / `Classements hebdo et builds 🇫🇷` / `Fan project` (98, sur 3 lignes)
 
 **TikTok** (≤ 80, voix EN) : `Weekly Solo Leveling: Arise rankings & builds · FR/EN` (53). Nom affiché : Shadow Ledger (CONTEXTE §9).
 
-**Discord** (description du serveur, ≤ 120) : `Weekly Solo Leveling: Arise rankings, builds & guides. Classements hebdo, builds et guides. FR/EN` (97)
+**Discord** (description du serveur, ≤ 120) : `Weekly Solo Leveling: Arise rankings & builds. Classements hebdo et builds. FR/EN` (81)
 
 Lien unique dans chaque profil : le site (il renvoie vers tous les comptes).
 
@@ -93,6 +93,13 @@ Réglage : < 61 s → ajouter `build`, puis `limites` ; > 180 s → retirer `bui
 
 **Langue** : piste `en` (texte à l'écran EN). Sous-titres FR (CONTEXTE §4) : fichier .srt tiré des champs FR de `video.json`, à demander à Code quand la voix EN existera ; d'ici là, légende FR/EN.
 
+**Format (CONTEXTE §4, 02/12)** :
+- 1re seconde : annonce d'une liste numérotée, en gros texte sur l'intro (`Top 5 BOT · 3 points clés` / `Top 5 BOT · 3 key points`) ; le nombre = celui des éléments réellement montrés.
+- Un plan toutes les 2 à 4 s : une scène longue (`timeline` 21 s) change d'image à chaque marqueur ou fin de phase ; aucune image fixe plus de 4 s.
+- Mot-clé de chaque plan en gros sous-titre (1 à 3 mots, ex. `Phase 2`, `Top 1`), au-dessus de la zone du bas.
+- Fin (outro 3 s) : appel à l'action `Suis le classement chaque semaine · Classement complet sur le site` / `Follow for weekly rankings · Full ranking on the website`.
+- « Commente X et je t'envoie… » : **seulement après le lancement**, avec un outil d'envoi automatique de messages privés. Choix par défaut : ManyChat, offre gratuite (Instagram ; TikTok [à vérifier]) ; YouTube n'a pas de messages privés. À poser après 4 semaines de clips.
+
 **Légende** (TikTok ; titre Shorts = ses 100 premiers caractères) :
 `BOT S20-4 · Baruka: top 5 & rotation / top 5 et rotation · Full ranking: link in bio / classement complet : lien en bio #SoloLevelingArise #Shorts`
 Couverture : image de la scène `classement` / `tableau`. Publication : §6 (samedi et lundi 18h00), rien avant le lancement.
@@ -105,7 +112,7 @@ Couverture : image de la scène `classement` / `tableau`. Publication : §6 (sam
 
 **Texte** (216 car. sur 280 ; URL comptée 23) :
 ```
-🏆 Classement de la semaine · Weekly ranking — Solo Leveling: Arise
+🏆 Classement de la semaine · Weekly ranking · Solo Leveling: Arise
 Top 3 POC · BOT · GB 👇
 Quasi définitif, reset jeudi 01h (Paris) · Final at Thursday reset
 Complet / Full: shadowledgerhq.github.io
@@ -127,6 +134,8 @@ Génération des images : `python3 pipeline/post_x.py [semaine]` (Code, 27/11) �
 | Mardi | 18h00 | Vidéo GB | YouTube |
 | Mercredi | 23h45 | Post X top 3 + Discord | X, Discord |
 
+Lancement : semaines 1 à 4, clips sans « Commente X » ; semaine 5, envoi automatique de messages privés (ManyChat gratuit par défaut, §4.1) si les clips reçoivent des commentaires.
+
 Mercredi 23h45 (Tâche planifiée, 27-28/11) : contrôle à 23h30, post à 23h45 avec l'état du classement à 23h30 ; le passage PC de 23h30 continue après le post, avant le reset de 01h. Contrôle en erreur → post retenu, Alexis prévenu. Heures de vidéo = choix par défaut, à ajuster selon les statistiques après 4 semaines.
 
 ## 7. Jour du lancement — ordre de pose
@@ -137,3 +146,4 @@ Mercredi 23h45 (Tâche planifiée, 27-28/11) : contrôle à 23h30, post à 23h45
 4. Discord : salons `annonces`, `classement-de-la-semaine`, `builds`, `discussion-fr`, `discussion-en`, `retrait` (demandes de retrait : preuve = mot « ShadowLedger » dans la description de la chaîne, retrait sous 7 jours, règles de `site/retrait.html`) ; description du serveur.
 5. YouTube : bannière, cocher « contenu modifié ou synthétique » sur chaque vidéo, piste audio FR + EN.
 6. Premier post X le mercredi suivant le lancement.
+7. Semaine 5 : outil d'envoi de messages privés (§4.1), si utile.
