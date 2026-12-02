@@ -114,7 +114,7 @@
     {
      "t": 0.3,
      "fr": "Le top 5 provisoire tient en 0,4 seconde. Aucun de ces chronos n'est encore confirmé sur l'écran Results.",
-     "en": "The provisional top 5 fits within 0.4 seconds. None of these times is confirmed on the Results screen yet."
+     "en": "The provisional top 5 is within 0.4 seconds. None of these times is confirmed on the Results screen yet."
     }
    ],
    "storyboard": "Tableau 5 lignes : rang, joueur, chrono, origine du chrono. Étiquette « à vérifier » sur chaque ligne. Note en bas : seule run sûre.",
@@ -159,8 +159,8 @@
    "narration": [
     {
      "t": 0.3,
-     "fr": "Le combat a 3 phases. Les deux runs lues finissent la phase 1 vers 9,35 s : l'écart se fait en phase 2 (0,3 s).",
-     "en": "The fight has 3 phases. Both runs read end phase 1 around 9.35 s: the gap is made in phase 2 (0.3 s)."
+     "fr": "Le combat a 3 phases. Les deux runs lues finissent la phase 1 vers 9,35 s. L'écart se creuse en phase 2 (0,3 s).",
+     "en": "The fight has 3 phases. The two runs we could read end phase 1 around 9.35 s: the gap opens in phase 2 (0.3 s)."
     }
    ],
    "storyboard": "Barres horizontales empilées (phase 1, 2, 3) pour 2 runs, durées écrites dans chaque bloc. Écart de la phase 2 souligné.",
@@ -229,8 +229,8 @@
     },
     {
      "t": 15.0,
-     "fr": "Le guide ralenti suit un autre ordre : on ne s'en sert qu'en appui.",
-     "en": "The slowed-down guide follows another order: it is only used as support."
+     "fr": "La vidéo ralentie d'aaaaaaaaaaaa (0,5×) suit un autre ordre : elle sert seulement d'appui.",
+     "en": "aaaaaaaaaaaa's 0.5× slowed video uses another order, so we only use it as backup."
     }
    ],
    "storyboard": "Timeline 0-20 s, une ligne par run. Losanges violets = SJW, ronds bleus = chasseur, triangles ambre = changement. Lignes pointillées aux fins de phase 1 et 2. Curseur qui avance au rythme du chrono, les marqueurs apparaissent à son passage.",
@@ -267,8 +267,8 @@
    "narration": [
     {
      "t": 0.3,
-     "fr": "Quatre repères à retenir, tirés des runs réelles. Le dernier est une estimation.",
-     "en": "Four markers to remember, taken from real runs. The last one is an estimate."
+     "fr": "Quatre repères tirés des runs réelles. Le dernier est une estimation.",
+     "en": "Four markers from real runs. The last one is an estimate."
     }
    ],
    "storyboard": "4 cartes numérotées qui apparaissent une à une (2,5 s chacune). La carte estimée porte l'étiquette « estimation ».",
@@ -373,8 +373,8 @@
    "narration": [
     {
      "t": 0.3,
-     "fr": "Prochaine version : chasseurs identifiés, équipe théorique et gain estimé.",
-     "en": "Next version: identified hunters, theoretical team and estimated gain."
+     "fr": "Il manque encore les chasseurs. Sans eux, pas d'équipe théorique ni de gain estimé.",
+     "en": "The hunters are still missing. Without them, no theory team and no estimated gain."
     }
    ],
    "storyboard": "3 lignes avec icône « en attente ».",
