@@ -1,4 +1,8 @@
-# Rapport — semaine 2026-11-26 — passage pc-daily — 2026-12-01 21:30 (Paris)
+# Rapport — semaine 2026-11-26 — passage midi — 2026-12-02 12:59 (Paris)
+
+Dernier passage du PC (`_rapport_pc.md`, recopié) :
+
+## Passage pc-daily — 2026-12-01 21:30 (Paris)
 
 - Top 10 couvert : non (20 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (anti-bot YouTube (passage incomplet)
@@ -11,15 +15,18 @@
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
 - Sous-titres en attente : 18 avant la règle → 18 après (6 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 
-- Semaine : 76 en cours (dont 24 pour le PC), 27 terminée(s), 49 rejetée(s)
-- Classements : gb 20, poc 5
+- Quota : 1308 unités
+- Ce passage : 11 vidéo(s) nouvelle(s), 1 rejetée(s), 3 score(s) provisoire(s)
+- Semaine : 87 en cours (dont 35 pour le PC), 27 terminée(s), 50 rejetée(s)
+- Classements : gb 21, poc 5
 
-## À vérifier (23)
+## À vérifier (24)
 - gb · 설화 길드 SEOLHWA GUILD · 404 · Xq7n7ex0M0o · lecture fusionnée (4 images); contrôle GB : somme 86286089173854 ≠ Final Score 86282089173854; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score 86282089173854 hors de [Points HUD 83259676055099 ; × 1.02]; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; lecture fusionnée (5 images); conflit de lecture : hunter_rank_5; conflit de lecture : hunter_rank_1; élément associé titre + chasseurs; boss non contrôlé
 - gb · Willian · 204 · jfwIDAe-rNs · score provisoire (titre) : 204RC; description : 205 RC; une seule run trouvée; boss non contrôlé
 - gb · Ahmad1195 · 203 · 80DbcO_om18 · écart OCR zone/image : player_score; lecture fusionnée (2 images); conflit de lecture : player_score; conflit de lecture : hunter_rank_5; une seule run trouvée; boss non contrôlé
 - gb · Mestizo · 203 · QoccAsFyZkw · écart OCR zone/image : final_score; écart OCR zone/image : rage_count; lecture fusionnée (8 images); contrôle GB : somme 74327380159613 ≠ Final Score 84024910465659; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score 84024910465659 hors de [Points HUD 81294978792756 ; × 1.02]; contrôle sans Hunter Rank : Hunter Rank lus non décroissants; une seule run trouvée; boss non contrôlé
 - gb · Heartful Harry · 203 · MowlbyeKBJo · score provisoire (titre) : 203 RC; description : 204RC; écran en conflit : RC lu 903; une seule run trouvée; boss non contrôlé
+- gb · Sohoven · 202 · vrIPLZpCK6s · score provisoire (titre) : 202 RC; une seule run trouvée; boss non contrôlé
 - gb · HunterOnHive · 200 · z143E4iAcFs · score provisoire (titre) : 200 RC; une seule run trouvée; boss non contrôlé
 - gb · LIT · 198 · j3KrqxqkbKY · score provisoire (titre) : 198RC; une seule run trouvée; boss non contrôlé
 - gb · LichStream · 196 · __50FG5KuZY · écart OCR zone/image : player_score; écart OCR zone/image : final_score; écart OCR zone/image : rage_count; lecture fusionnée (5 images); contrôle GB : somme 59304908696006 ≠ Final Score 60348848097258; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Hunter Rank lus non décroissants; une seule run trouvée; boss non contrôlé
@@ -50,10 +57,4 @@
 - rien
 
 ## Erreurs et alertes
-- 10 vidéo(s) reportée(s) au prochain passage (limite 8)
-- MLa1Y1aEoIs : 429 / anti-bot YouTube, reportée au prochain passage
-- 429 / anti-bot YouTube : sous-titres arrêtés pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h) ; les images continuent
-- EN8K-p3QpGE : 429 / anti-bot YouTube (téléchargement), reportée au prochain passage
-- 429 / anti-bot YouTube : images arrêtées pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h)
-- 76 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
-- passage incomplet : anti-bot ; relance : aucune (une relance anti-bot a déjà été programmée aujourd'hui) : prochain passage normal
+- tri 1 relu (règles v19) : 0 vidéo(s) modifiée(s) sur 1
