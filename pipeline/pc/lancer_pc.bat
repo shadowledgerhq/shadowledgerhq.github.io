@@ -6,6 +6,8 @@ if not exist logs mkdir logs
 set PYTHONIOENCODING=utf-8
 echo ===== %date% %time% passage %1 %2 >> logs\pc.log
 rem 01/12 : crash « ImportError » du 30/11 19:30 (fichiers du pipeline à moitié mis à jour) : on vérifie que le code s'importe, sinon on attend, on refait un pull et on réessaie (3 fois)
+rem 02/12 : pull AVANT de lancer Python (le code chargé en mémoire était celui de la veille : la pause anti-bot poussée à 20:04 n'a pas été appliquée à la relance de 20:30)
+git pull --rebase origin main >> logs\pc.log 2>&1
 set /a essai=0
 :verif
 py -3 -c "import sys; sys.path.insert(0,'pipeline'); import pc" >> logs\pc.log 2>&1
