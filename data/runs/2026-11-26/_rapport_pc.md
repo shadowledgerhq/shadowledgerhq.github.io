@@ -470,3 +470,10 @@ Un bloc par passage PC, le plus récent en bas, jamais effacé. Le passage GitHu
 - Lancement : planificateur
 - **Pause anti-bot : aucun téléchargement jusqu'au 03/12 12:00 (heure de Paris)**
 - Aucune vidéo traitée (l'adresse du PC est limitée par YouTube : chaque essai prolonge la limite)
+
+<!-- passage-pc pc-daily 2026-12-02T21:38:42.848570+00:00 -->
+## Passage pc-daily — 2026-12-02 22:38 (Paris)
+
+- Lancement : planificateur
+- **Pause anti-bot : aucun téléchargement jusqu'au 03/12 12:00 (heure de Paris)**
+- Aucune vidéo traitée (l'adresse du PC est limitée par YouTube : chaque essai prolonge la limite)
