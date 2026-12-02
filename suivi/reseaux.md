@@ -1,5 +1,6 @@
 # SUIVI — Réseaux — 2026-11-28
 ## Fait
+- 02/12 (message de Prompt) : textes publics passés au skill anti-ai-writing (énumérations à 3 retirées, tiret du post X) ; format des clips (liste annoncée, plan 2-4 s, mot-clé, appel à l'action) et « Commente X » semaine 5 avec ManyChat gratuit [à vérifier] ; demande de rendu à Theorycraft
 - Découpage des clips verticaux (RESEAUX.md §4.1) : 61-180 s, scènes par mode (BOT 67 s), zone sûre, légende ; vertical BOT de l'essai = 26 s → demande à Theorycraft (claude/BOITE.md §3)
 - Image POC de post_x.py contrôlée (données de test 26/11) : « Palier N · X,X % » + Rank Score, conforme
 - POC du post X : « Palier N · X,X % » + Rank Score (RESEAUX.md §5) ; demande à Code (docs/BOITE.md §8)
