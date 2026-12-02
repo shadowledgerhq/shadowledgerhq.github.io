@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-11-26 — passage midi — 2026-12-02 12:59 (Paris)
+# Rapport — semaine 2026-11-26 — passage daily — 2026-12-02 18:43 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -15,12 +15,12 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
 - Sous-titres en attente : 18 avant la règle → 18 après (6 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 
-- Quota : 1308 unités
-- Ce passage : 11 vidéo(s) nouvelle(s), 1 rejetée(s), 3 score(s) provisoire(s)
-- Semaine : 87 en cours (dont 35 pour le PC), 27 terminée(s), 50 rejetée(s)
-- Classements : gb 21, poc 5
+- Quota : 1408 unités
+- Ce passage : 4 vidéo(s) nouvelle(s), 0 rejetée(s), 2 score(s) provisoire(s)
+- Semaine : 91 en cours (dont 39 pour le PC), 27 terminée(s), 50 rejetée(s)
+- Classements : gb 21, poc 6
 
-## À vérifier (24)
+## À vérifier (25)
 - gb · 설화 길드 SEOLHWA GUILD · 404 · Xq7n7ex0M0o · lecture fusionnée (4 images); contrôle GB : somme 86286089173854 ≠ Final Score 86282089173854; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score 86282089173854 hors de [Points HUD 83259676055099 ; × 1.02]; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; lecture fusionnée (5 images); conflit de lecture : hunter_rank_5; conflit de lecture : hunter_rank_1; élément associé titre + chasseurs; boss non contrôlé
 - gb · Willian · 204 · jfwIDAe-rNs · score provisoire (titre) : 204RC; description : 205 RC; une seule run trouvée; boss non contrôlé
 - gb · Ahmad1195 · 203 · 80DbcO_om18 · écart OCR zone/image : player_score; lecture fusionnée (2 images); conflit de lecture : player_score; conflit de lecture : hunter_rank_5; une seule run trouvée; boss non contrôlé
@@ -43,6 +43,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - poc · Willian · 18354000 · Pj6QzXQ81jQ · palier et % du titre
 - poc · Nestix  · 17000000 · c_sVfvxF3mk · palier du titre : rang prudent
 - poc · 설화 길드 SEOLHWA GUILD · 17000000 · EN8K-p3QpGE · palier du titre : rang prudent
+- poc · Arise Nexus · 17000000 · WrJzSsl5e1M · palier et % du titre
 - poc · SNG · 16000000 · q_nKTRM6Z7s · palier du titre : rang prudent
 - poc · LOST AJ · 15000000 · ae8scv_fvrI · palier du titre : rang prudent
 
