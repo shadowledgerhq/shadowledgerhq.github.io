@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Shadow Ledger — Build</title>
+<title>Shadow Ledger · Build</title>
 <style>
 :root{--bg:#0B0D17;--panel:#131628;--line:#252a42;--ink:#EDEBFF;--mute:#9a97b8;--acc:#7C5CFF;--acc2:#4FD1FF;--warn:#f2b84b;
 --light:#f5e27a;--fire:#ff7a59;--water:#5aa8ff;--wind:#5ad69a;--dark:#b07cff}
@@ -111,7 +111,7 @@ function render(){
  document.getElementById("runs").innerHTML=S.builds.length>1?S.builds.map((x,i)=>`<button data-i="${i}" aria-pressed="${i===S.cur}">${t.run} ${i+1}${x.element?` · <span class="el ${esc(x.element)}">${esc(eln(x.element))}</span>`:""}</button>`).join(""):"";
  if(!b){document.getElementById("title").textContent="Build";document.getElementById("sub").textContent="";bn.hidden=true;B.innerHTML=`<div class="empty">${t.none}</div>`;return}
  const mode=t.modes[b.mode]||b.mode;
- document.getElementById("title").textContent=b.player+(b.rank?` — ${t.rank} ${b.rank}`:"");
+ document.getElementById("title").textContent=b.player+(b.rank?` · ${t.rank} ${b.rank}`:"");
  const d=new Date(b.week+"T12:00:00").toLocaleDateString(lang==="fr"?"fr-FR":"en-GB",{day:"numeric",month:"long",year:"numeric"});
  document.getElementById("sub").innerHTML=`${esc(mode)} · ${t.week} ${esc(d)} · <a href="https://www.youtube.com/watch?v=${esc(b.video_id)}${b.t_composition?"&t="+(+b.t_composition[0]||0):""}" target="_blank" rel="noopener">${t.video}</a>`;
  const msg=[];if(b.status!=="build_complet")msg.push(t.partial);if(b.confidence!=="sur")msg.push(t.verify);

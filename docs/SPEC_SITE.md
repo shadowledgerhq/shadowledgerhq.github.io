@@ -1,6 +1,6 @@
 # SPEC_SITE — Site Shadow Ledger (étape 5)
 
-État actuel : **v2.2 — 2026-11-28** (discussion 5 — Site). Historique : `docs/archives/` quand il y aura une v2.
+État actuel : **v2.3 — 2026-12-02** (discussion 5 — Site). Historique : `docs/archives/` quand il y aura une v2.
 
 ## 1. Principe
 
@@ -53,6 +53,27 @@ Un site statique ne peut pas lister un dossier : le pipeline écrit `data/runs/i
 - Langue : FR par défaut, EN si le navigateur est en anglais ; bouton FR/EN ; choix mémorisé.
 - Semaine par défaut : la plus récente.
 
-## 5. Contrôle (checklist du skill, étape 5)
+## 5. Textes
+
+- Tout texte FR et EN du site passe au skill `anti-ai-writing` avant d'être poussé (CONTEXTE §2). Mentions légales : couche 1 seulement (registre juridique). Fait le 02/12/2026 sur les 4 pages (tirets cadratins retirés des titres et du texte).
+
+## 6. Contrôle d'affichage automatique (Playwright, GitHub Actions : à coder par Code)
+
+Script `pipeline/check_site_pw.py` (Chromium sans tête, gratuit), lancé par un workflow à chaque push touchant `site/` ou `data/runs/index.json`, et après chaque calcul de classement. Le site est servi en local (`python -m http.server` à la racine), jamais en ligne avant le lancement. Échec = code de sortie 1 + rapport `site/_controle.md` (non publié).
+
+| Page | Points vérifiés |
+| --- | --- |
+| Toutes (`index.html`, `build.html`, `retrait.html`, `mentions-legales.html`) | chargement sans erreur JavaScript ni ressource 404 ; `<meta name="robots" content="noindex, nofollow">` présent (tant que le site n'est pas lancé) ; pied de page : 4 liens réseaux @shadowledger_hq ; liens « Demande de retrait » et « Mentions légales » qui répondent ; largeur 360 px sans défilement horizontal |
+| `index.html`, semaine la plus récente de `index.json` | un onglet par board présent parmi POC / BOT / GB et aucun autre ; pour chaque onglet : tableau ou message « aucune run vérifiée » ; lignes classées = lignes `sur` avec `rank` du JSON (même nombre, même ordre) ; chaque ligne a un lien chaîne et au moins un lien vidéo YouTube ; bandeau de semaine présent |
+| `build.html` | pour chaque lien « build » du top 10 de la semaine la plus récente : la page s'ouvre et affiche un build ou « pas encore de build », sans erreur |
+| FR = EN | chaque page, ouverte en FR puis en EN : même nombre de lignes, de liens et de sections ; aucun texte vide ; aucun texte FR resté dans la version EN (liste de mots témoins : « Semaine », « Rang », « Joueur ») |
+
+## 7. Au lancement (feu vert d'Alexis)
+
+- Retirer `noindex` et `robots.txt` ; retirer les semaines d'essai du sélecteur ; activer GitHub Pages.
+- Audit SEO (skill `searchfit-seo:seo-audit` ou équivalent gratuit) avant d'annoncer le site.
+- Statistiques de visite seulement avec un bandeau de consentement cookies (CONTEXTE §10) et mise à jour des mentions légales ; sans bandeau, aucune statistique.
+
+## 8. Contrôle (checklist du skill, étape 5)
 
 - Pages FR et EN de même contenu ; liens réseaux et crédits sur chaque page ; lien vers la vidéo source de chaque score ; `noindex` présent.
