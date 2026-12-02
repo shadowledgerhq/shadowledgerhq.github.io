@@ -39,6 +39,7 @@ import elements
 import elements_hud
 import hunters_results
 import ordre_pc
+import pc_pause
 import rapport_pc
 import relectures
 import tri1
@@ -1074,7 +1075,7 @@ def passage_reporte(d, week, passage, instant, jour, meta, lancement, git, plani
 
 def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper=False, maximum=None, images=None,
            journal=None, dormir=None, horloge=time.monotonic, ocr_debug=None, seulement=None, refaire=False,
-           relance=False, planifier=None, fichier_relance=None, planifie=False, fichier_report=None):
+           relance=False, planifier=None, fichier_relance=None, planifie=False, fichier_report=None, ignorer_pause=False, fichier_pause=None):
     """`journal(ligne)` : progression (print en production) ; `dormir(s)` : pause entre vidéos (time.sleep en
     production). Les deux sont inertes par défaut (tests). `_lectures.json` et `processed.json` sont écrits après
     chaque vidéo : un arrêt (PC éteint, Ctrl+C) ne perd que la vidéo en cours."""
@@ -1100,6 +1101,15 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
                 git.pousser(f"données: relance PC {passage} {jour} annulée (heure manquée)")
             return {"week": week, "traitees": 0, "alertes": ["relance annulée : heure manquée"], "reporte": True,
                     "complet": False, "restantes": 0, "a_traiter": 0, "bloquantes": []}
+    # v48 (pause anti-bot) : YouTube limite l'adresse du PC, chaque tentative prolonge la limite -> aucun contact pendant la pause (pc_pause.py)
+    pause_fin = pc_pause.jusqu_a(instant, fichier_pause) if (passage in ("daily", "weekly") and not ignorer_pause) else None
+    if pause_fin and passage == "daily":
+        rapport_pc.ecrire_bloc(d, week, f"pc-{passage}", instant, [f"- Lancement : {lancement}", f"- **Pause anti-bot : aucun téléchargement jusqu'au {pc_pause.texte(pause_fin)}**",
+                                                                  "- Aucune vidéo traitée (l'adresse du PC est limitée par YouTube : chaque essai prolonge la limite)"])
+        if git:
+            git.pousser(f"données: passage PC {passage} {jour} en pause anti-bot")
+        return {"week": week, "traitees": 0, "alertes": [f"pause anti-bot jusqu'au {pc_pause.texte(pause_fin)}"], "reporte": True,
+                "complet": False, "restantes": 0, "a_traiter": 0, "bloquantes": []}
     # v42.1 : la répétition de 01:15 (après minuit) n'attend pas de passage GitHub « du jour » : celui de la veille au soir est déjà fait.
     # 28/11 : idem avant 18:00 (le passage GitHub du jour n'a lieu qu'à partir de 18:00 : une relance de jour, ex. 12:46, ne l'attend pas).
     # 28/11 (Tâche planifiée) : le garde-fou « GitHub d'abord » ne bloque que s'il n'y a aucune vidéo `en_cours` à traiter par le PC : sinon le passage traite l'existant.
@@ -1114,7 +1124,10 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
     journal(f"Passage PC {passage} — semaine {week}")
 
     antibot, bloquantes = False, []
-    st_429 = img_429 = False        # 27/11 : sous-titres refusés (429) n'arrêtent plus les images (autre point d'accès, formats souvent OK)
+    st_429 = img_429 = bool(pause_fin)      # v48 : weekly pendant la pause anti-bot = hors ligne (classement, gel, nouvelle semaine), aucun téléchargement
+    if pause_fin:
+        alertes.append(f"pause anti-bot jusqu'au {pc_pause.texte(pause_fin)} : passage hors ligne, aucun téléchargement")
+    # 27/11 : sous-titres refusés (429) n'arrêtent plus les images (autre point d'accès, formats souvent OK)
     cfg_img = pc_cfg["images"]
     # v39 §1 : un passage daily traite aussi la semaine écoulée non gelée (au plus une) : candidates top 10 de la semaine écoulée, candidates de la
     # semaine en cours, puis les autres (semaine écoulée d'abord) ; budget et limites partagés. Une semaine N-2 non gelée n'est plus traitée.
@@ -1328,7 +1341,10 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
     texte_relance = None
     if antibot:
         bloquantes.insert(0, "anti-bot YouTube (passage incomplet : anti-bot)")
-        if relance:
+        fin_pause = pc_pause.declencher(instant, pc_cfg.get("pause_antibot_h"), fichier_pause)      # v48 : 1er échec = relance habituelle ; ensuite pause qui s'allonge
+        if fin_pause > instant:
+            texte_relance = f"aucune : pause anti-bot jusqu'au {pc_pause.texte(fin_pause)}"
+        elif relance:
             texte_relance = "aucune (c'était déjà la relance) : prochain passage normal"
         else:
             texte_relance = programmer_relance(instant, jour, planifier, fichier_relance, fin=instant + timedelta(seconds=max(0.0, horloge() - t_debut_passage)))
@@ -1341,6 +1357,8 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
         top10_n = ordre_pc.candidates_restantes(d, w, d.processed())      # v29 : après le classement du passage
         etats[w] = dict(complet=not bloquantes and a_traiter == 0, traitees=cpt[w]["st"] + cpt[w]["img"], restantes=restantes, a_traiter=a_traiter,
                         bloquantes=list(bloquantes), relance=texte_relance, top10_n=top10_n)
+    if not antibot and not pause_fin and sum(cpt[w]["st"] + cpt[w]["img"] for w in semaines) > 0 and pc_pause.lever(fichier_pause):
+        alertes.append("pause anti-bot levée (des vidéos ont été téléchargées)")
     etat = {k: v for k, v in etats[week].items() if k != "top10_n"}
 
     def rapport():
@@ -1526,6 +1544,7 @@ if __name__ == "__main__":
     ap.add_argument("--profil", help="avec ytdlp-profil : dossier du profil Chrome du compte secondaire (ex. \"Profile 1\")")
     ap.add_argument("--no-git", action="store_true", help="pas de pull/push (essai local)")
     ap.add_argument("--relance", action="store_true", help="passage de relance (anti-bot) : pas de nouvelle relance programmée")
+    ap.add_argument("--ignorer-pause", action="store_true", help="passe outre la pause anti-bot (pc_pause.py) : à n'utiliser que si l'adresse est libre")
     ap.add_argument("--planifie", action="store_true", help="passage lancé par le Planificateur de tâches (lancer_pc.bat l'ajoute) : compte pour le critère de gel n° 3")
     ap.add_argument("--whisper", action="store_true", help="active Whisper (config pc.whisper_cmd requis)")
     ap.add_argument("--max", type=int, help="limite les vidéos traitées, sous-titres ET images")
@@ -1601,12 +1620,22 @@ if __name__ == "__main__":
         print(f"Essai des réglages yt-dlp sur {vid} (aucun téléchargement)…", flush=True)
         opts = tester_ytdlp(config["pc"], vid, journal=lambda m: print(m, flush=True))
         if opts is None:
+            fin_t = pc_pause.declencher(maintenant(), config["pc"].get("pause_antibot_h"))
+            print(f"Pause anti-bot enregistrée jusqu'au {pc_pause.texte(fin_t)} : ne lancer aucun yt-dlp d'ici là.", file=sys.stderr)
             print("Aucun réglage ne passe. Pistes : ouvrir YouTube dans Firefox (connecté), mettre à jour yt-dlp "
                   "(py -3 -m pip install -U \"yt-dlp[default,curl-cffi]\"), attendre 1 à 2 h (adresse limitée).", file=sys.stderr)
             sys.exit(1)
         ecrire_atomique(CONFIG_PC_LOCALE, json.dumps({"yt_dlp_options": opts}, ensure_ascii=False, indent=1) + "\n")
         print(f"Enregistré dans {CONFIG_PC_LOCALE.name} (local au PC, non publié) : {opts}")
+        if pc_pause.lever():
+            print("Pause anti-bot levée : l'adresse est libre, les passages peuvent reprendre.")
         sys.exit(0)
+    if a.passage == "builds" and not a.ignorer_pause:
+        fin_b = pc_pause.jusqu_a(maintenant())
+        if fin_b:
+            print(f"Pause anti-bot jusqu'au {pc_pause.texte(fin_b)} : les builds ont besoin d'images YouTube, rien n'est lancé "
+                  f"(sinon les builds existants seraient écrasés). Relancer après, ou avec --ignorer-pause si le test anti-bot a réussi.", file=sys.stderr)
+            sys.exit(0)
     if a.passage == "builds" and a.video:          # essai sur une vidéo hors classement : `--video ID [--mode bot]`
         import builds as B
         import composition
@@ -1643,7 +1672,7 @@ if __name__ == "__main__":
         config["pc"]["images"]["format_video"] = f"bv*[height<={a.resolution}]/b[height<={a.resolution}]"
     try:
         r = lancer(a.passage, parse_iso(a.maintenant) if a.maintenant else maintenant(), config=config,
-                   git=None if a.no_git else Git(), whisper=a.whisper, maximum=a.max, seulement=set(a.video or []), refaire=a.refaire, relance=a.relance, planifie=a.planifie,
+                   git=None if a.no_git else Git(), whisper=a.whisper, maximum=a.max, seulement=set(a.video or []), refaire=a.refaire, relance=a.relance, planifie=a.planifie, ignorer_pause=a.ignorer_pause,
                    journal=lambda m: print(m, flush=True), dormir=time.sleep,
                    ocr_debug=(RACINE / "logs" / "ocr") if (a.garder_ocr or a.publier_essai) else None)
     except GitErreur as e:
