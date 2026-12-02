@@ -161,6 +161,7 @@ Une section vide s'écrit `- rien`. Ne pas recopier l'historique : seulement l'�
 - Lire seulement les fichiers et la partie de la base utiles à la tâche ; jamais les archives (`docs/archives/`, `suivi/archives/`) sauf besoin précis.
 - Ce qui se répète se code (Python, GitHub Actions) au lieu d'être fait à la main par Claude.
 - Autonomie : ne jamais demander à Alexis une information trouvable (dépôt, Projet, slagate.com, forum Netmarble, vidéos via le pipeline, web). Introuvable → hypothèse la plus prudente, marquée « à vérifier » avec sa source. Décision → proposer un choix par défaut et avancer ; Alexis peut refuser.
+- Outils (CONTEXTE §2, « Outils Claude ») : aucun plugin ou skill tiers installé sans avoir lu son code ; les promesses d'économie de tokens ne comptent pas sans mesure.
 
 ## 7. Checklists de contrôle
 
@@ -194,6 +195,8 @@ Une section vide s'écrit `- rien`. Ne pas recopier l'historique : seulement l'�
 - [ ] Version du jeu à jour après chaque patch.
 
 ### Vidéos (étape 3b)
+- [ ] Script FR et EN passé au skill `anti-ai-writing` (aucune tournure « écrite par une IA »).
+- [ ] Clip vertical : liste numérotée annoncée d'entrée, un plan toutes les 2 à 4 s, mot-clé en gros sous-titre, appel à l'action en fin.
 - [ ] Chaque choix justifié ; les estimations signalées comme telles.
 - [ ] Script FR et EN de même contenu.
 - [ ] Intro 2 s et outro 5 s exactement (écran de fin) ; clip vertical : outro 3 s.
@@ -201,6 +204,8 @@ Une section vide s'écrit `- rien`. Ne pas recopier l'historique : seulement l'�
 - [ ] Contenu différent des vidéos des semaines précédentes.
 
 ### Site (étape 5)
+- [ ] Textes FR et EN passés au skill `anti-ai-writing`.
+- [ ] Affichage des pages contrôlé par Playwright (quand le contrôle existe).
 - [ ] Classement de la semaine en ligne après chaque passage.
 - [ ] Liens vers les vidéos sources et crédits des joueurs.
 - [ ] Pages FR et EN identiques.
