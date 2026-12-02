@@ -15,6 +15,7 @@ F_INTER = "/usr/share/fonts/opentype/inter/Inter-{}.otf"
 F_CJK = "/usr/share/fonts/opentype/noto/NotoSansCJK-{}.ttc"
 _cache = {}
 _logo = {}
+_HAUT_BAS = 1500  # vertical : y du haut du bloc mot-clé + sous-titres (dernière image dessinée par base()) ; sert au zoom des plans
 
 
 def logo_layers(svg, size):
@@ -105,6 +106,12 @@ def base(video, scene, lang, t):
     elif scene.get("sources"):
         s = ("Sources : " if lang == "fr" else "Sources: ") + " · ".join(scene["sources"])
         d.text((60, H - 205), s, font=font(18), fill=MUTED)
+    _sous_titres(scene, lang, t, d)
+    return im, d
+
+
+def _sous_titres(scene, lang, t, d):
+    global _HAUT_BAS
     # narration (sous-titres, en attendant la voix)
     cur = None
     for seg in scene.get("narration", []):
@@ -122,7 +129,24 @@ def base(video, scene, lang, t):
         for i, ln in enumerate(lines):
             lw = d.textlength(ln, font=f)
             d.text((cx - lw / 2, y0 + 48 * i), ln, font=f, fill=TXT)
-    return im, d
+        if VERT:
+            _HAUT_BAS = y0 - 24
+            if cur.get("kw"):          # gabarit v4 : mot-clé ≈ 96 px, gras, centré, juste au-dessus des sous-titres
+                _HAUT_BAS = _mot_cle(d, L(cur["kw"], lang), y0 - 24 - 16)
+    elif VERT:
+        _HAUT_BAS = int(H * 0.8) - 30
+
+
+def _mot_cle(d, kw, bas):
+    """Dessine le mot-clé (1 à 3 mots) centré, bas à y = bas ; réduit la police si la ligne dépasse la zone sûre (x de 70 à 910). Retourne le y du haut."""
+    taille = 96
+    while taille > 48 and d.textlength(kw, font=tf(kw, taille, "Bold")) > 840:
+        taille -= 6
+    f = tf(kw, taille, "Bold")
+    w = d.textlength(kw, font=f)
+    haut = bas - int(taille * 1.25)
+    d.text(((W - 100 - w) / 2, haut), kw, font=f, fill=TXT)
+    return haut
 
 
 def tag_estime(d, x, y, lang):
@@ -175,7 +199,11 @@ def s_outro(video, sc, lang, t, ctx):
         for layer in (hexa, lettre):
             im.paste(layer, ((W - 380) // 2 - 50, 300), layer)
         y = 720
-        for txt, size, col, wt in (("SHADOW LEDGER", 64, TXT, "Bold"), (L(sc["subtitle"], lang), 34, TXT, "SemiBold"), (L(sc["credits"], lang), 26, MUTED, "Regular")):
+        textes = [("SHADOW LEDGER", 64, TXT, "Bold")]
+        if sc.get("cta"):          # gabarit v4 : appel à l'action avant le site
+            textes.append((L(sc["cta"], lang), 38, OK, "SemiBold"))
+        textes += [(L(sc["subtitle"], lang), 34, TXT, "SemiBold"), (L(sc["credits"], lang), 26, MUTED, "Regular")]
+        for txt, size, col, wt in textes:
             f = tf(txt, size, wt)
             for ln in wrap(d, txt, f, W - 260):
                 d.text(((W - 100 - d.textlength(ln, font=f)) / 2, y), ln, font=f, fill=col)
@@ -192,6 +220,41 @@ def s_outro(video, sc, lang, t, ctx):
     d.text(((W - w) / 2, 730), s, font=f, fill=TXT)
     c = L(sc["credits"], lang); f = tf(c, 26); w = d.textlength(c, font=f)
     d.text(((W - w) / 2, 800), c, font=f, fill=MUTED)
+    return im
+
+
+def s_liste(video, sc, lang, t, ctx):
+    """Ouverture verticale (gabarit v4) : logo petit en haut (y ≥ 130), titre en gros, lignes numérotées révélées une par une (≈ 0,4 s). Ignorée en horizontal."""
+    im = Image.new("RGB", (W, H), BG)
+    d = ImageDraw.Draw(im)
+    hexa, lettre = logo_layers(video["logo"], 110)
+    for layer in (hexa, lettre):
+        im.paste(layer, (60, 150), layer)
+    d.text((190, 180), "SHADOW LEDGER", font=font(32, "Bold"), fill=MUTED)
+    ft = tf(L(sc["title"], lang), 60, "Bold")
+    y = 360
+    for ln in wrap(d, L(sc["title"], lang), ft, 920):
+        d.text((60, y), ln, font=ft, fill=TXT)
+        y += 76
+    y += 40
+    for i, it in enumerate(sc["items"]):
+        a = ease((t - 0.2 - 0.4 * i) / 0.25)
+        if a <= 0:
+            continue
+        xo = 60 * (1 - a)
+        txt = L(it, lang)
+        f = tf(txt, 44, "SemiBold")
+        lines = wrap(d, txt, f, 700)
+        h = 36 + 54 * len(lines)
+        d.rounded_rectangle((60 + xo, y, 930 + xo, y + h), 16, fill=PANEL)
+        d.ellipse((84 + xo, y + h / 2 - 30, 144 + xo, y + h / 2 + 30), fill=SJW)
+        n = str(it.get("n", i + 1)); fn = font(36, "Bold")
+        d.text((114 + xo - d.textlength(n, font=fn) / 2, y + h / 2 - 24), n, font=fn, fill=BG)
+        for k, ln in enumerate(lines):
+            d.text((170 + xo, y + 18 + 54 * k), ln, font=f, fill=TXT)
+        y += h + 20
+    # sous-titres et mot-clé de la ligne de narration (même zone que les autres scènes)
+    _sous_titres(sc, lang, t, d)
     return im
 
 
@@ -847,8 +910,71 @@ def s_team(video, sc, lang, t, ctx):
 
 
 SCENES = {"intro": s_intro, "titre": s_titre, "outro": s_outro, "classement": s_classement, "phases": s_phases,
-          "timeline": s_timeline, "points": s_points, "build": s_build, "tableau": s_tableau, "barres": s_barres, "team": s_team}
-ANIM = {"intro": 2.1, "titre": 0.0, "classement": 3.5, "phases": 5.5, "points": None, "build": 2.0, "outro": 0.0, "timeline": None, "tableau": 3.5, "barres": 6.0, "team": None}
+          "timeline": s_timeline, "points": s_points, "build": s_build, "tableau": s_tableau, "barres": s_barres, "team": s_team, "liste": s_liste}
+ANIM = {"intro": 2.1, "titre": 0.0, "classement": 3.5, "phases": 5.5, "points": None, "build": 2.0, "outro": 0.0, "timeline": None, "tableau": 3.5, "barres": 6.0, "team": None, "liste": 2.6}
+
+
+PLAN_MAX, PLAN_MIN = 4.0, 2.0   # gabarit v4 : plans verticaux de 2 à 4 s
+ZOOM = 1.08                       # zoom des plans impairs (centré sur x = 490 : le contenu reste dans x ≤ 976)
+BANDE_HAUT = 480                  # le zoom ne touche ni le titre ni les sous-titres / mot-clé
+
+
+def decouper_plans(duree, candidats=()):
+    """Instants de coupe d'une scène verticale : liste [0, c1, …, durée], plans de 2 à 4 s. Une scène ≤ 4 s reste d'un seul plan.
+    Les candidats (marqueurs, fins de phase) sont préférés : on coupe au plus loin possible dans [début + 2, début + 4] ; à défaut, plans égaux."""
+    coupes = [0.0]
+    debut = 0.0
+    while duree - debut > PLAN_MAX + 1e-9:
+        lo, hi = debut + PLAN_MIN, min(debut + PLAN_MAX, duree - PLAN_MIN)
+        ok = [c for c in candidats if lo - 1e-9 <= c <= hi + 1e-9]
+        if ok:
+            suivant = max(ok)
+        else:
+            n = -(-(duree - debut) // PLAN_MAX)       # plans restants (plafond)
+            suivant = debut + (duree - debut) / n
+        coupes.append(round(suivant, 3))
+        debut = suivant
+    coupes.append(float(duree))
+    return coupes
+
+
+def _candidats_coupes(sc, ctx):
+    """Instants (s, dans la scène) d'un marqueur ou d'une fin de phase pour `timeline` ; vide pour les autres types."""
+    if sc["type"] != "timeline":
+        return []
+    vmax = float(sc["axis_max"])
+    k = (sc["duration"] - 1.5) / vmax
+    tg = [e["tg"] for evs in ctx.get("events", []) for e in evs] + list(sc.get("phase_marks", []))
+    return sorted({round(0.5 + v * k, 3) for v in tg if 0 <= v <= vmax})
+
+
+def _y_focus(sc, t):
+    """y du centre du zoom : ligne `focus` de la narration en cours (index dans la liste de la scène), sinon centre de la bande."""
+    cur = None
+    for seg in sc.get("narration", []):
+        if t >= seg["t"]:
+            cur = seg
+    liste = next((sc[k] for k in ("rows", "points", "items", "columns") if isinstance(sc.get(k), list) and sc[k]), None)
+    haut, bas = BANDE_HAUT + 40, min(1380, _HAUT_BAS - 40)
+    if cur is not None and cur.get("focus") is not None and liste:
+        i = max(0, min(len(liste) - 1, int(cur["focus"])))
+        return haut + (bas - haut) * (i + 0.5) / len(liste)
+    return (haut + bas) / 2
+
+
+def zoom_plan(im, cy, z=ZOOM):
+    """Coupe franche « punch-in » : agrandit la bande de contenu (de BANDE_HAUT au bloc mot-clé / sous-titres, exclus) autour de (490, cy)."""
+    bas = max(BANDE_HAUT + 200, int(_HAUT_BAS) - 8)
+    bande = im.crop((0, BANDE_HAUT, W, bas))
+    bw, bh = bande.size
+    cw, ch = bw / z, bh / z
+    cx = 490.0
+    cyl = min(max(cy - BANDE_HAUT, ch / 2), bh - ch / 2)
+    x0, y0 = min(max(cx - cw / 2, 0), bw - cw), cyl - ch / 2
+    zoom = bande.resize((bw, bh), Image.LANCZOS, box=(x0, y0, x0 + cw, y0 + ch))
+    out = im.copy()
+    out.paste(zoom, (0, BANDE_HAUT))
+    return out
 
 
 def render(video_path, root, lang, out, images=None, vertical=False):
@@ -862,6 +988,8 @@ def render(video_path, root, lang, out, images=None, vertical=False):
             if s["type"] == "outro":
                 s["duration"] = v.get("outro_duration", 3)
         video["scenes"] = scenes
+    else:         # les scènes `vertical_only` (liste, gabarit v4) n'existent qu'en vertical
+        video["scenes"] = [s for s in video["scenes"] if not s.get("vertical_only")]
     for base_dir in (root, os.getcwd()):
         cand = os.path.join(base_dir, video.get("logo", ""))
         if video.get("logo") and os.path.exists(cand):
@@ -878,8 +1006,18 @@ def render(video_path, root, lang, out, images=None, vertical=False):
         fn = SCENES[sc["type"]]
         dur = sc["duration"]
         nfr = int(round(dur * FPS))
-        if images:  # images de contrôle : moment le plus chargé
-            fn(video, sc, lang, dur - 0.6, ctx).save(os.path.join(images, f"{n:02d}-{sc['id']}-{lang}.jpg"), quality=90)
+        coupes = decouper_plans(dur, _candidats_coupes(sc, ctx)) if VERT else [0.0, float(dur)]
+        if images:  # images de contrôle : moment le plus chargé ; vertical : une image par plan (plan k = fin du plan, zoom aux plans impairs)
+            fr = fn(video, sc, lang, dur - 0.6, ctx)
+            if len(coupes) > 2 and (len(coupes) - 2) % 2 == 1:
+                fr = zoom_plan(fr, _y_focus(sc, dur - 0.6))
+            fr.save(os.path.join(images, f"{n:02d}-{sc['id']}-{lang}.jpg"), quality=90)
+            for k in range(len(coupes) - 2):
+                tk = max(0.0, coupes[k + 1] - 0.1)
+                fk = fn(video, sc, lang, tk, ctx)
+                if k % 2 == 1:
+                    fk = zoom_plan(fk, _y_focus(sc, tk))
+                fk.save(os.path.join(images, f"{n:02d}-{sc['id']}-{lang}-plan{k + 1}.jpg"), quality=90)
             continue
         part = os.path.join(tmp, f"{n:02d}.mp4"); tpart = part + ".tmp.mp4"
         fade = f"fade=t=in:st=0:d=0.3,fade=t=out:st={dur - 0.3}:d=0.3"
@@ -892,12 +1030,16 @@ def render(video_path, root, lang, out, images=None, vertical=False):
             t = k / FPS
             # le texte change à chaque segment de narration : clé = (image animée ?, segment)
             seg = sum(1 for s in sc.get("narration", []) if t >= s["t"])
+            plan = sum(1 for c in coupes[1:-1] if t >= c)      # vertical : numéro du plan (coupe franche à chaque changement)
             limit = ANIM.get(sc["type"])
-            key = None if (limit is None or t < limit) else ("fixe", seg)
+            key = None if (limit is None or t < limit) else ("fixe", seg, plan)
             if key is not None and key == last_key:
                 buf = last
             else:
-                buf = fn(video, sc, lang, t, ctx).tobytes()
+                fr = fn(video, sc, lang, t, ctx)
+                if plan % 2 == 1:
+                    fr = zoom_plan(fr, _y_focus(sc, t))
+                buf = fr.tobytes()
             last, last_key = buf, key
             p.stdin.write(buf)
         p.stdin.close()
