@@ -161,6 +161,8 @@ Format d'une ligne : `- [à traiter] AAAA-MM-JJ — de Code — message`  (ou `d
 
 - [traité 2026-12-01 : v47 codée (tests test_v47.py), 2026-11-26 recalculée : 0 ligne de plus en sûr, voir BOITE §1] 2026-12-01 — de Classements — **SPEC_ETAPE1 v47 à coder** (`docs/SPEC_ETAPE1.md`) : (1) §3.2 GB, correction par la somme : (1) et (2) donnent `sûr`, à condition que le RC soit stable sur ≥ 2 images sans conflit ; `confusions` reste actif ; (2) boss illisible : refusé, pas de repli sur `_boss.json` dans le contrôle sans Hunter Rank ; (3) §9 point 3, Goal Progress recalculé sur les équipes (a avec Goal = Team 1 + Team 2, c juste, équipes lues), note `Goal Progress recalculé sur les équipes` ; le vote ≥ 2 images reste requis (`_zl4GIpVhXY` reste `a_verifier`). Ensuite : recalculer 2026-11-26 et dire combien de lignes passent `sûr`.
 
+- [à traiter] 2026-12-02 — de Site — Contrôle d'affichage par Playwright (règle de Prompt du 02/12) : script `pipeline/check_site_pw.py` + workflow, selon `docs/SPEC_SITE.md` §6 (pages, points vérifiés, déclencheurs, rapport `site/_controle.md`, code de sortie 1 en cas d'échec). Site servi en local dans l'Action, rien de public. Garder `pipeline/check_site.py` (noindex/robots) tel quel.
+
 ## 9 — Base de données
 
 (aucun message)
