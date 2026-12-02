@@ -1,23 +1,17 @@
-# Rapport — semaine 2026-11-26 — passage daily — 2026-12-02 18:43 (Paris)
+# Rapport — semaine 2026-11-26 — passage pc-daily — 2026-12-02 19:30 (Paris)
 
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
-
-## Passage pc-daily — 2026-12-01 21:30 (Paris)
-
-- Top 10 couvert : non (20 vidéos candidates au top 10 restantes)
+- Top 10 couvert : non (28 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (anti-bot YouTube (passage incomplet)
-- Vidéos traitées ce passage : 0 · en_cours restantes : 76 (dont 24 à traiter par le PC)
+- Vidéos traitées ce passage : 0 · en_cours restantes : 90 (dont 38 à traiter par le PC)
 - Erreurs bloquantes : anti-bot YouTube (passage incomplet : anti-bot)
 - Lancement : planificateur
 - Durée du passage : 0 min
-- Relance automatique : aucune (une relance anti-bot a déjà été programmée aujourd'hui) : prochain passage normal
+- Relance automatique : 02/12/2026 20:30 (relance anti-bot, à mi-chemin : un passage planifié a lieu à 21:30 ; une par jour)
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
-- Sous-titres en attente : 18 avant la règle → 18 après (6 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Sous-titres en attente : 33 avant la règle → 22 après (16 inutiles : hors sujet ou score déjà lu ; 1 rejetée(s) sur le titre)
 
-- Quota : 1408 unités
-- Ce passage : 4 vidéo(s) nouvelle(s), 0 rejetée(s), 2 score(s) provisoire(s)
-- Semaine : 91 en cours (dont 39 pour le PC), 27 terminée(s), 50 rejetée(s)
+- Semaine : 90 en cours (dont 38 pour le PC), 27 terminée(s), 51 rejetée(s)
 - Classements : gb 21, poc 6
 
 ## À vérifier (25)
@@ -58,4 +52,11 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- tri 1 relu (règles v19) : 0 vidéo(s) modifiée(s) sur 1
+- 14 vidéo(s) reportée(s) au prochain passage (limite 8)
+- MLa1Y1aEoIs : 429 / anti-bot YouTube, reportée au prochain passage
+- 429 / anti-bot YouTube : sous-titres arrêtés pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h) ; les images continuent
+- 13 vidéo(s) reportée(s) pour les images (limite 25)
+- EN8K-p3QpGE : 429 / anti-bot YouTube (téléchargement), reportée au prochain passage
+- 429 / anti-bot YouTube : images arrêtées pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h)
+- 90 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- passage incomplet : anti-bot ; relance : 02/12/2026 20:30 (relance anti-bot, à mi-chemin : un passage planifié a lieu à 21:30 ; une par jour)
