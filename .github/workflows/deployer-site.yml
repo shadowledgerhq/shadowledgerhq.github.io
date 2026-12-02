@@ -33,6 +33,8 @@ jobs:
       - name: Contrôle site privé (hors lancement)
         if: ${{ !inputs.lancement }}
         run: python3 pipeline/check_site.py
+      - name: Rapport de contrôle non publié
+        run: rm -f site/_controle.md
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

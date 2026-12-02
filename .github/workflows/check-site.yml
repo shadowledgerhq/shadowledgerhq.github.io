@@ -1,0 +1,46 @@
+# Contrôle d'affichage du site (Playwright, docs/SPEC_SITE.md §6) : à chaque push touchant site/ ou data/runs/index.json,
+# et après chaque calcul de classement (daily, midi, weekly). Le site est servi en local dans l'Action, rien n'est publié.
+# Échec = code de sortie 1 ; rapport site/_controle.md (jamais commité, jamais déployé) en résumé de l'exécution et en artefact.
+name: Contrôle du site (Playwright)
+
+on:
+  push:
+    paths:
+      - "site/**"
+      - "data/runs/index.json"
+      - "pipeline/check_site_pw.py"
+      - ".github/workflows/check-site.yml"
+  workflow_run:
+    workflows: ["Passage quotidien", "Passage de midi", "Passage hebdomadaire"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check-site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'workflow_run' && 'main' || github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Installer Playwright et Chromium
+        run: |
+          pip install playwright
+          playwright install --with-deps chromium
+      - name: Contrôle d'affichage (échoue s'il y a un échec)
+        run: python3 pipeline/check_site_pw.py
+      - name: Résumé du rapport
+        if: always()
+        run: |
+          [ -f site/_controle.md ] && cat site/_controle.md >> "$GITHUB_STEP_SUMMARY" || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: controle-site
+          path: site/_controle.md
+          if-no-files-found: ignore
