@@ -463,3 +463,10 @@ Un bloc par passage PC, le plus récent en bas, jamais effacé. Le passage GitHu
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
 - Sous-titres en attente : 22 avant la règle → 22 après (16 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Type : relance automatique (ne compte pas pour le critère de gel n° 3)
+
+<!-- passage-pc pc-daily 2026-12-02T21:36:33.021035+00:00 -->
+## Passage pc-daily — 2026-12-02 22:36 (Paris)
+
+- Lancement : planificateur
+- **Pause anti-bot : aucun téléchargement jusqu'au 03/12 12:00 (heure de Paris)**
+- Aucune vidéo traitée (l'adresse du PC est limitée par YouTube : chaque essai prolonge la limite)
