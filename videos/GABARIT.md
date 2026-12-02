@@ -1,4 +1,4 @@
-# GABARIT — vidéos de guide Shadow Ledger — v3 (2026-11-28 : scène `team`) ; v2 (2026-11-28 : gabarits POC et GB)
+# GABARIT — vidéos de guide Shadow Ledger — v4 (2026-12-02 : format des clips verticaux, `anti-ai-writing`) ; v3 (2026-11-28 : scène `team`) ; v2 (2026-11-28 : gabarits POC et GB)
 
 Demandeur : discussion 3 (Theorycraft & vidéos). Code : discussion 8. Vidéos 100 % schémas (CONTEXTE §4, étape 3b) : aucune image de tiers, tout est dessiné.
 
@@ -60,6 +60,7 @@ Modes : `poc`, `bot`, `gb` (HOTM arrêté le 28/11/2026, décision d'Alexis : pl
 Clip vertical POC et GB (61-180 s) : intro, `tableau`, `barres` (scène 4), `timeline`, `points`, outro 3 s ; + `build` si le clip fait moins de 61 s.
 
 ## 3. Règles
+- Narration FR et EN passée au skill `anti-ai-writing` avant chaque push (règle du 02/12/2026), puis `script.md` régénéré.
 - Narration FR et EN de **même contenu**, au plus ≈ 15 caractères par seconde de scène (lisible en sous-titres, à dire en voix).
 - Sans voix : la narration s'affiche en sous-titres. Avec voix (clone d'Alexis) : une piste audio par langue, les sous-titres restent en option.
 - Toute donnée non observée = estimation, signalée à l'écran (étiquette ESTIMATION, marqueur creux sur la timeline).
@@ -106,4 +107,12 @@ Exemples à données **fictives** (pour tester le rendu, jamais publiés) : `vid
 - `gain` : toujours une **estimation** (étiquette ESTIMATION), affiché en 2 barres (base observée / estimée) ; `calcul` = formule en une ligne avec ses valeurs ; sans calcul sourcé, `gain` = `null` et la barre estimée n'est pas dessinée.
 - Animation : une case après l'autre (≈ 1 s chacune), puis la barre de gain. Horizontal : colonnes côte à côte, `why` sous chaque case (2 lignes max). Vertical : colonnes empilées, `why` replié sur 830 px, zone sûre §1.
 - Exemple à données fictives : `videos/_exemples/bot/team.json`.
+
+## 5. Clips verticaux : format des créateurs (v4, 02/12/2026)
+Règle de Prompt (CONTEXTE §4, étape 4). S'applique au rendu `--vertical` seulement ; le format horizontal ne change pas.
+- **Ouverture `liste`** (0-3 s, remplace l'intro en vertical) : la liste numérotée est annoncée dès la 1re seconde. Champs : `title` (« Top 3 BOT de la semaine »), `items: [{"n": 1, "fr": "", "en": ""}]` (3 à 5 lignes courtes), `vertical_only: true` (scène ignorée en horizontal). Logo petit en haut (y ≥ 130), titre en gros, les lignes apparaissent une par une (≈ 0,4 s chacune).
+- **Rythme** : un changement de plan toutes les **2 à 4 s**. En vertical, une scène de plus de 4 s est découpée par le rendu en plans de 2 à 4 s : révélation d'une ligne, d'une barre ou d'un point par plan, ou zoom sur l'élément commenté (`narration[].focus` = index de la ligne, facultatif). Coupe franche entre deux plans, pas de fondu.
+- **Mot-clé** : `narration[].kw = {"fr": "", "en": ""}` (1 à 3 mots, ex. « 0,3 s », « Phase 2 ») affiché en gros (≈ 96 px, gras, centré, juste au-dessus des sous-titres, sous y = 1536) pendant la ligne de narration. Sans `kw`, rien.
+- **Appel à l'action** : l'outro verticale (3 s) affiche `cta = {"fr": "Abonne-toi pour le top de la semaine prochaine", "en": "Follow for next week's top"}` puis le site. « Commente X et je t'envoie… » : seulement après le lancement (outil d'envoi à choisir).
+- Exemple de test (copie de la vidéo BOT 2026-11-26 avec `liste`, `kw` et `cta`) : `videos/_exemples/bot/vertical_v4.json`. À reporter dans `videos/2026-11-26/bot/video.json` quand le rendu le gère.
 

@@ -22,7 +22,7 @@ Sources : data/runs/2026-11-26/_rapport.md (aucune vidéo BOT)
 
 | t | FR | EN |
 | --- | --- | --- |
-| 0.3 | Le top 5 provisoire tient en 0,4 seconde. Aucun de ces chronos n'est encore confirmé sur l'écran Results. | The provisional top 5 fits within 0.4 seconds. None of these times is confirmed on the Results screen yet. |
+| 0.3 | Le top 5 provisoire tient en 0,4 seconde. Aucun de ces chronos n'est encore confirmé sur l'écran Results. | The provisional top 5 is within 0.4 seconds. None of these times is confirmed on the Results screen yet. |
 
 Sources : data/runs/2026-11-12/bot.json (passage du 26/11/2026)
 
@@ -32,7 +32,7 @@ Sources : data/runs/2026-11-12/bot.json (passage du 26/11/2026)
 
 | t | FR | EN |
 | --- | --- | --- |
-| 0.3 | Le combat a 3 phases. Les deux runs lues finissent la phase 1 vers 9,35 s : l'écart se fait en phase 2 (0,3 s). | The fight has 3 phases. Both runs read end phase 1 around 9.35 s: the gap is made in phase 2 (0.3 s). |
+| 0.3 | Le combat a 3 phases. Les deux runs lues finissent la phase 1 vers 9,35 s. L'écart se creuse en phase 2 (0,3 s). | The fight has 3 phases. The two runs we could read end phase 1 around 9.35 s: the gap opens in phase 2 (0.3 s). |
 
 Sources : data/rotations/2026-11-12/_rapport.md (phases du Results) ; data/runs/2026-11-12/bot.json
 
@@ -44,7 +44,7 @@ Sources : data/rotations/2026-11-12/_rapport.md (phases du Results) ; data/runs/
 | --- | --- | --- |
 | 0.3 | Chaque marqueur est une compétence relevée automatiquement, placée sur le chrono du jeu. | Each marker is a skill detected automatically, placed on the in-game timer. |
 | 7.0 | Chez 홀맨 et 크리스, les changements de chasseur tombent aux mêmes instants : 12,8 s, 15,4 s et 18,3 s, à 0,25 s près. | For 홀맨 and 크리스, hunter swaps land at the same moments: 12.8 s, 15.4 s and 18.3 s, within 0.25 s. |
-| 15.0 | Le guide ralenti suit un autre ordre : on ne s'en sert qu'en appui. | The slowed-down guide follows another order: it is only used as support. |
+| 15.0 | La vidéo ralentie d'aaaaaaaaaaaa (0,5×) suit un autre ordre : elle sert seulement d'appui. | aaaaaaaaaaaa's 0.5× slowed video uses another order, so we only use it as backup. |
 
 Sources : data/rotations/2026-11-12/bot/*.json (SPEC_ROTATION v2.2, passage PC du 19/11/2026)
 
@@ -54,7 +54,7 @@ Sources : data/rotations/2026-11-12/bot/*.json (SPEC_ROTATION v2.2, passage PC d
 
 | t | FR | EN |
 | --- | --- | --- |
-| 0.3 | Quatre repères à retenir, tirés des runs réelles. Le dernier est une estimation. | Four markers to remember, taken from real runs. The last one is an estimate. |
+| 0.3 | Quatre repères tirés des runs réelles. Le dernier est une estimation. | Four markers from real runs. The last one is an estimate. |
 
 Texte à l'écran :
 
@@ -83,7 +83,7 @@ Sources : data/builds/2026-11-12/bot/bot-2026-11-12-Bi5TrN5d1_E-1.json ; noms : 
 
 | t | FR | EN |
 | --- | --- | --- |
-| 0.3 | Prochaine version : chasseurs identifiés, équipe théorique et gain estimé. | Next version: identified hunters, theoretical team and estimated gain. |
+| 0.3 | Il manque encore les chasseurs. Sans eux, pas d'équipe théorique ni de gain estimé. | The hunters are still missing. Without them, no theory team and no estimated gain. |
 
 Texte à l'écran :
 
