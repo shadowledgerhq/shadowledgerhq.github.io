@@ -16,6 +16,59 @@
  "fps": 30,
  "scenes": [
   {
+   "id": "liste",
+   "type": "liste",
+   "vertical_only": true,
+   "duration": 3,
+   "title": {
+    "fr": "Top 5 BOT · 4 points clés",
+    "en": "Top 5 BOT · 4 key points"
+   },
+   "items": [
+    {
+     "n": 1,
+     "fr": "Le top 5 provisoire",
+     "en": "The provisional top 5"
+    },
+    {
+     "n": 2,
+     "fr": "Les 3 phases",
+     "en": "The 3 phases"
+    },
+    {
+     "n": 3,
+     "fr": "La rotation",
+     "en": "The rotation"
+    },
+    {
+     "n": 4,
+     "fr": "4 points clés",
+     "en": "4 key points"
+    },
+    {
+     "n": 5,
+     "fr": "Le build",
+     "en": "The build"
+    }
+   ],
+   "narration": [
+    {
+     "t": 0.2,
+     "fr": "Baruka, S20-4 : le top 5 et ce qu'il faut retenir.",
+     "en": "Baruka, S20-4: the top 5 and what to take from it.",
+     "kw": {
+      "fr": "Top 5",
+      "en": "Top 5"
+     }
+    }
+   ],
+   "storyboard": "Liste numérotée dès la 1re seconde, lignes une par une.",
+   "sources": [
+    "data/runs/2026-11-12/bot.json"
+   ],
+   "estimates": []
+  },
+  {
    "id": "intro",
    "type": "intro",
    "duration": 2,
@@ -114,7 +167,11 @@
     {
      "t": 0.3,
      "fr": "Le top 5 provisoire tient en 0,4 seconde. Aucun de ces chronos n'est encore confirmé sur l'écran Results.",
-     "en": "The provisional top 5 is within 0.4 seconds. None of these times is confirmed on the Results screen yet."
+     "en": "The provisional top 5 is within 0.4 seconds. None of these times is confirmed on the Results screen yet.",
+     "kw": {
+      "fr": "0,4 s",
+      "en": "0.4 s"
+     }
     }
    ],
    "storyboard": "Tableau 5 lignes : rang, joueur, chrono, origine du chrono. Étiquette « à vérifier » sur chaque ligne. Note en bas : seule run sûre.",
@@ -160,7 +217,11 @@
     {
      "t": 0.3,
      "fr": "Le combat a 3 phases. Les deux runs lues finissent la phase 1 vers 9,35 s. L'écart se creuse en phase 2 (0,3 s).",
-     "en": "The fight has 3 phases. The two runs we could read end phase 1 around 9.35 s: the gap opens in phase 2 (0.3 s)."
+     "en": "The fight has 3 phases. The two runs we could read end phase 1 around 9.35 s: the gap opens in phase 2 (0.3 s).",
+     "kw": {
+      "fr": "Phase 2",
+      "en": "Phase 2"
+     }
     }
    ],
    "storyboard": "Barres horizontales empilées (phase 1, 2, 3) pour 2 runs, durées écrites dans chaque bloc. Écart de la phase 2 souligné.",
@@ -268,7 +329,11 @@
     {
      "t": 0.3,
      "fr": "Quatre repères tirés des runs réelles. Le dernier est une estimation.",
-     "en": "Four markers from real runs. The last one is an estimate."
+     "en": "Four markers from real runs. The last one is an estimate.",
+     "kw": {
+      "fr": "4 repères",
+      "en": "4 markers"
+     }
     }
    ],
    "storyboard": "4 cartes numérotées qui apparaissent une à une (2,5 s chacune). La carte estimée porte l'étiquette « estimation ».",
@@ -339,7 +404,11 @@
     {
      "t": 0.3,
      "fr": "Les builds du top 3 ne sont pas encore lus. Voici le seul build relevé, sur une run confirmée plus lente.",
-     "en": "The top 3 builds are not read yet. Here is the only build captured, from a slower confirmed run."
+     "en": "The top 3 builds are not read yet. Here is the only build captured, from a slower confirmed run.",
+     "kw": {
+      "fr": "Build",
+      "en": "Build"
+     }
     }
    ],
    "storyboard": "Deux colonnes (SJW, chasseur 1), une ligne par élément. Les éléments non lus en gris.",
@@ -398,13 +467,17 @@
    },
    "narration": [],
    "storyboard": "Outro 5 s (RESEAUX.md §4) : logo à gauche, 2 emplacements vides à droite pour l'écran de fin YouTube, comptes et site en bas, crédits des joueurs.",
-   "sources": []
+   "sources": [],
+   "cta": {
+    "fr": "Suis le classement chaque semaine",
+    "en": "Follow for weekly rankings"
+   }
   }
  ],
  "logo": "docs/reseaux/logo-b-sceau.svg",
  "vertical": {
   "scenes": [
-   "intro",
+   "liste",
    "classement",
    "phases",
    "timeline",
