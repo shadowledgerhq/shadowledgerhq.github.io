@@ -217,6 +217,7 @@ def lancer(root=RACINE, mode="bot", tirages=None, faisceau=None, sortie=None, ra
         "chrono": total_reel, "pv_calibres": [round(x, 3) for x in pv], "ecarts_phase_s": ecarts, "acceptee": base_ok, "notes": notes},
         "fidelite": {"base_au_plus_tot_s": round(variantes[0]["fin"], 3), "ratio": round(variantes[0]["fin"] / total_reel, 3),
                      "seuil": 0.8, "fidele": variantes[0]["fin"] >= 0.8 * total_reel},
+        "animations_mesurees": {k: round(v, 2) for k, v in donnees.animations_mesurees(root, cfg_mode).items()},
         "validation": validation, "resultats_a_verifier": a_verifier, "tirages": tirages, "graine": rech["graine"],
         "recherche": rech, "journal": journal, "hypotheses": cfg_mode["hypotheses"],
         "leviers": [{k: l[k] for k in ("id", "categorie", "statut", "source") if k in l} for l in cfg_mode["leviers"]],
@@ -245,6 +246,9 @@ def rapport(r):
           f"→ {'acceptée' if b['acceptee'] else 'REJETÉE (écart > 0,05 s)'}. PV calibrés (unités du modèle) : {b['pv_calibres']}."]
     for n in b["notes"]:
         L.append(f"- {n}")
+    am = r.get("animations_mesurees") or {}
+    L.append("- Animations : " + ("mesurées par le relevé de rotation [à vérifier], médiane par bouton : " + ", ".join(f"{k} {v} s" for k, v in sorted(am.items()))
+                                  if am else "non mesurées, hypothèse `anim_defaut` (1,0 s, ultime × 1,6)"))
     L += ["", "## Validation croisée (mêmes PV)"]
     for v in r["validation"]:
         L.append(f"- {v['joueur']} ({v['video_id']}) : " + (f"réel {v['chrono_reel']} s, simulé {v['chrono_simule']} s, erreur {v['erreur_s']:+.3f} s"

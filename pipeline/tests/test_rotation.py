@@ -589,3 +589,79 @@ def test_chrono_fiable_ignore_le_score_a_verifier_debut_fin():
     assert R.chrono_fiable(ok) == 19.5
     assert R.chrono_fiable({**ok, "confidence": "a_verifier", "score_source": "debut-fin", "score": {"total": 14.515}}) is None
     assert R.chrono_fiable({**ok, "confidence": "a_verifier"}) == 19.5       # a_verifier d'une autre source (guide, miniature) : gardé
+
+
+# --- v12 : mesure des animations ----------------------------------------------------------------------------------------
+
+ZA = {k: Z[k] for k in ("skill_1", "skill_2", "ultimate", "sjw_skill_1")}
+
+
+def _frames_animation(appui=2.0, fin_anim=3.2):
+    """skill_1 pressé à `appui` (passe en recharge), les autres boutons prêts s'assombrissent jusqu'à `fin_anim`."""
+    def f(t):
+        autres = 90 if appui + 0.1 <= t < fin_anim else 200
+        return image({"skill_1": 60 if t >= appui else 200, "skill_2": autres, "ultimate": autres, "sjw_skill_1": autres})
+    return serie(f, 6.0)
+
+
+def test_v12_animation_mesuree():
+    ev = [{"t": 2.5, "slot": "skill_1", "hunter": "h1"}]       # instant relevé au pas OCR de 0,5 s
+    n = R.mesurer_animations(_frames_animation(), ZA, ev, CFG)
+    assert n == 1
+    assert ev[0]["t_appui"] == 2.0
+    assert abs(ev[0]["anim_s"] - 1.2) < 0.051 and abs(ev[0]["anim_fin"] - 3.2) < 0.051
+
+
+def test_v12_sans_baisse_pas_de_duree():
+    frames = serie(lambda t: image({"skill_1": 60 if t >= 2.0 else 200, "skill_2": 200, "ultimate": 200}), 6.0)
+    ev = [{"t": 2.0, "slot": "skill_1", "hunter": "h1"}, {"t": 1.0, "slot": "tag", "hunter": "h1"}]
+    assert R.mesurer_animations(frames, ZA, ev, CFG) == 0
+    assert "anim_s" not in ev[0] and ev[0]["t_appui"] == 2.0 and "t_appui" not in ev[1]
+
+
+def test_v12_ecriture_et_version(tmp_path):
+    ctx = {"week": "2026-11-12", "mode": "bot", "video_id": "VID"}
+    ev = [{"t": 2.5, "slot": "skill_1", "hunter": "h1"}]
+    frames = _frames_animation()
+    R.mesurer_animations(frames, ZA, ev, CFG)
+    assert not R.animations_a_jour("2026-11-12", "bot", "VID", CFG, tmp_path)
+    assert R.ecrire_animations(ctx, 1, ev, R.series_fines(frames, ZA), CFG, tmp_path) == 1
+    assert R.animations_a_jour("2026-11-12", "bot", "VID", CFG, tmp_path)
+    doc = json.loads((tmp_path / "data/rotations/2026-11-12/_animations_bot.json").read_text())
+    assert doc["VID"]["confidence"] == "a_verifier" and doc["VID"]["runs"]["1"][0]["anim_s"] == ev[0]["anim_s"]
+    fines = json.loads((tmp_path / "data/rotations/2026-11-12/bot/_crops/VID_fine_run1.json").read_text())
+    assert len(fines["t"]) == 60 and set(fines["luminance"]) == set(ZA)
+    cfg2 = dict(CFG, mesure_animation=dict(CFG["mesure_animation"], version=2))
+    assert not R.animations_a_jour("2026-11-12", "bot", "VID", cfg2, tmp_path)
+
+
+def test_v12_config_refaire_top3_bot():
+    vids = {x["video_id"] for x in R.charger_config()["refaire"]["videos"]}
+    assert vids == {"YSJFLd_OXww", "Lt84IhMjBvM", "wJ9CwjKwyco"}
+
+
+def test_v12_rattrapage_pc(monkeypatch, tmp_path):
+    import pc
+    appels, faits = [], set()
+    cfg = dict(CFG, refaire={"videos": [{"semaine": "2026-11-12", "mode": "bot", "video_id": v} for v in ("A", "B", "C")]})
+    monkeypatch.setattr(pc.rotation, "animations_a_jour", lambda s, m, v, c, r: v in faits or v == "A")
+
+    def passage(vid, sem, outils, chemin, tmp, meta, d, journal):
+        appels.append((vid, sem))
+        faits.add(vid)
+        return "fait"
+    monkeypatch.setattr(pc, "passage_rotation", passage)
+
+    class O:
+        def telecharger(self, vid, tmp):
+            if vid == "C":
+                raise RuntimeError("HTTP Error 429: Too Many Requests")
+            return Path(tmp) / f"{vid}.mp4"
+
+    class D:
+        def videos(self, sem):
+            return {}
+    n, rep = pc.rattrapage_rotation(D(), O(), lambda m: None, cfg=cfg)
+    assert (n, rep) == (1, True) and appels == [("B", "2026-11-12")]
+    n, rep = pc.rattrapage_rotation(D(), O(), lambda m: None, horloge=lambda: 10, fin=5, cfg=cfg)
+    assert (n, rep) == (0, False)        # budget dépassé : rien

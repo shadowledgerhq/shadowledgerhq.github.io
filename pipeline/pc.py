@@ -1073,6 +1073,37 @@ def passage_reporte(d, week, passage, instant, jour, meta, lancement, git, plani
             "complet": False, "restantes": 0, "a_traiter": 0, "bloquantes": []}
 
 
+def rattrapage_rotation(d, outils, journal, horloge=time.monotonic, fin=None, cfg=None):
+    """v49 : relevé de rotation des vidéos listées dans `rotation.json` > `refaire` (semaines déjà gelées, hors sélection normale), une fois par
+    version de `mesure_animation` (rotation.animations_a_jour). Retourne (nombre relevé, reporte : 429 / anti-bot)."""
+    cfg = cfg or rotation.charger_config()
+    faits = 0
+    for x in (cfg.get("refaire") or {}).get("videos", []):
+        sem, mode, vid = x["semaine"], x.get("mode", "bot"), x["video_id"]
+        if rotation.animations_a_jour(sem, mode, vid, cfg, RACINE):
+            continue
+        if fin is not None and horloge() > fin:
+            journal("  rattrapage rotation : budget de temps atteint, suite au prochain passage")
+            break
+        journal(f"Rattrapage rotation {vid} ({sem}, {mode}) : relevé + animations")
+        meta = (d.videos(sem) or {}).get(vid) or {}
+        with tempfile.TemporaryDirectory() as tmp:
+            try:
+                chemin = outils.telecharger(vid, tmp)
+            except OutilAbsent:
+                raise
+            except Exception as e:
+                if est_429(e):
+                    journal(f"  {vid} : 429 / anti-bot YouTube, rattrapage reporté")
+                    return faits, True
+                journal(f"  {vid} : téléchargement impossible ({e})")
+                continue
+            etat = passage_rotation(vid, sem, outils, chemin, tmp, meta, d, journal)
+        if etat == "fait":
+            faits += 1
+    return faits, False
+
+
 def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper=False, maximum=None, images=None,
            journal=None, dormir=None, horloge=time.monotonic, ocr_debug=None, seulement=None, refaire=False,
            relance=False, planifier=None, fichier_relance=None, planifie=False, fichier_report=None, ignorer_pause=False, fichier_pause=None):
@@ -1316,6 +1347,18 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
     plan = [(w, None) for w in ouvertes] if len(ouvertes) < 2 else [(ecoulee, "cand"), (week, "cand"), (ecoulee, "autres"), (week, "autres")]
     for w, genre in plan:
         phase(w, genre)
+    if passage == "daily" and not seulement and Path(d.data).resolve() == (RACINE / "data").resolve() and not antibot and not ctx["arret"] and not img_429 and (cfg_img["actif"] if images is None else images):
+        try:        # v49 : rotations à refaire (semaines gelées, ex. mesure des animations demandée par Theorycraft)
+            n_r, rep = rattrapage_rotation(d, outils, journal, horloge, fin_passage)
+            if n_r:
+                alertes.append(f"rattrapage rotation : {n_r} vidéo(s) relevée(s) de nouveau (animations [à vérifier])")
+            if rep:
+                antibot = True
+                alertes.append("429 / anti-bot YouTube pendant le rattrapage des rotations : reporté au prochain passage")
+        except OutilAbsent as e:
+            alertes.append(str(e))
+        except Exception as e:
+            alertes.append(f"rattrapage rotation : erreur {e}")
     for w in ouvertes:
         restantes_w = sum(1 for p in d.processed().values() if p.get("week") == w and p["status"] == "en_cours")
         if restantes_w:

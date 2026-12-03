@@ -88,3 +88,13 @@ def test_equipe_imposee_et_alerte_de_fidelite(tmp_path):
     assert any(v["genre"] == "equipe_relatif" for v in imp)
     rapport = (tmp_path / "_rapport.md").read_text(encoding="utf-8")
     assert ("MODÈLE NON FIDÈLE" in rapport) == (not r["fidelite"]["fidele"])
+
+
+def test_animations_mesurees_remplacent_le_defaut(tmp_path):
+    cfg = json.load(open(RACINE / "pipeline/config/optim.json", encoding="utf-8"))["bot"]
+    d = tmp_path / "data" / "rotations" / cfg["semaine_donnees"]
+    d.mkdir(parents=True)
+    mesures = [{"slot": "skill_1", "anim_s": x} for x in (0.6, 0.8, 0.7)] + [{"slot": "ultimate", "anim_s": 2.0}]
+    (d / "_animations_bot.json").write_text(json.dumps({cfg["base"]["video_id"]: {"version": 1, "runs": {"1": mesures}}}))
+    assert donnees.animations_mesurees(str(tmp_path), cfg) == {"skill_1": 0.7}     # ultimate : 1 mesure < min_mesures
+    assert donnees.animations_mesurees(str(tmp_path), dict(cfg, animations_mesurees={"actif": False})) == {}
