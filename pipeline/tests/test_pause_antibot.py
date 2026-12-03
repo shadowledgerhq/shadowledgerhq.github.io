@@ -112,3 +112,13 @@ def test_mode_degrade_lit_les_miniatures(monkeypatch):
         vues.clear()
         pc.lancer("daily", INSTANT, d, config, OutilsSonde({}), fichier_relance=Path(tmp) / "r.json", fichier_pause=f)
         assert vues == []
+
+
+def test_v51_sous_titres_desactives_par_le_test():
+    config = config_sans_images()
+    config["pc"]["sous_titres_actifs"] = False
+    with tempfile.TemporaryDirectory() as tmp:
+        d = monde(tmp)
+        o = FauxOutils({v: VTT for v in "abcd"})
+        pc.lancer("daily", INSTANT, d, config, o, fichier_relance=Path(tmp) / "r.json", fichier_pause=Path(tmp) / "p.json")
+        assert o.appels == []

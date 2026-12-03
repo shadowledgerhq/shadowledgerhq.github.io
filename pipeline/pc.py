@@ -161,10 +161,14 @@ def options_js():
     return ["--js-runtimes", "node"] if shutil.which("node") else None
 
 
-def tester_ytdlp(cfg_pc, video_id, executer=subprocess.run, journal=print):
+def tester_ytdlp(cfg_pc, video_id, executer=subprocess.run, journal=print, etat=None):
     """Teste chaque réglage avec `yt-dlp -F` (aucun téléchargement) sur une vidéo ; retourne la liste d'options qui marche
-    (ou None). S'arrête au premier succès."""
+    (ou None). S'arrête au premier succès complet (formats + sous-titres). v51 (03/12) : si aucun réglage n'a les sous-titres
+    mais qu'un réglage lit les formats, ce réglage est retenu quand même (vidéos et images seulement) et `etat["sous_titres"]`
+    vaut False : les passages sautent alors les sous-titres (l'adresse les refuse en 429) au lieu de s'arrêter."""
     avec_node = shutil.which("deno") is None and shutil.which("node") is not None
+    etat = {} if etat is None else etat
+    repli = None
     for nom, opts in strategies_ytdlp(avec_node):
         o = Outils({**cfg_pc, "yt_dlp_options": opts}, executer)
         try:
@@ -183,9 +187,16 @@ def tester_ytdlp(cfg_pc, video_id, executer=subprocess.run, journal=print):
             except (RuntimeError, subprocess.TimeoutExpired, OutilAbsent) as e:
                 if est_429(e) or isinstance(e, subprocess.TimeoutExpired):
                     journal(f"  ÉCHEC  {nom} : formats lus, mais sous-titres refusés ({str(e)[:100]})")
+                    if repli is None:
+                        repli = (nom, opts)
                     continue
         journal(f"  RÉUSSI {nom}")
+        etat["sous_titres"] = True
         return opts
+    if repli:
+        journal(f"  RÉUSSI {repli[0]} (vidéos et images seulement : sous-titres désactivés sur ce PC)")
+        etat["sous_titres"] = False
+        return repli[1]
     return None
 
 
@@ -1268,8 +1279,9 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
         limite = ctx["st"]
         if len(a_faire) > limite:
             alertes.append(f"{len(a_faire) - limite} vidéo(s) reportée(s) au prochain passage (limite {maximum or pc_cfg['max_videos']})")
-        lot = [] if st_429 else a_faire[:max(limite, 0)]
-        journal(f"Sous-titres{etiquette} : " + (f"ignorés (429 plus tôt dans ce passage)" if st_429 else f"{len(lot)} vidéo(s)"))
+        st_off = not pc_cfg.get("sous_titres_actifs", True)       # v51 : réglage du test anti-bot (pc_local.json)
+        lot = [] if (st_429 or st_off) else a_faire[:max(limite, 0)]
+        journal(f"Sous-titres{etiquette} : " + ("désactivés sur ce PC (test anti-bot)" if st_off else "ignorés (429 plus tôt dans ce passage)" if st_429 else f"{len(lot)} vidéo(s)"))
         try:
             for n, vid in enumerate(lot, 1):
                 if horloge() > fin_passage:
@@ -1291,8 +1303,12 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
                     if bloquante(avert):
                         bloquantes.append(avert)
                 if etat == "reporte":  # 429 : on s'arrête, YouTube limite le débit de cette adresse
-                    antibot = st_429 = True
-                    alertes.append("429 / anti-bot YouTube : sous-titres arrêtés pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h) ; les images continuent")
+                    st_429 = True       # v51 : un 429 des sous-titres seuls n'est plus un anti-bot (ni pause ni passage incomplet) quand les images continuent
+                    if not (cfg_img["actif"] if images is None else images):
+                        antibot = True
+                        alertes.append("429 / anti-bot YouTube : sous-titres arrêtés pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h)")
+                    else:
+                        alertes.append("429 YouTube sur les sous-titres : sous-titres arrêtés pour ce passage (les images continuent ; pas de pause)")
                     break
                 processed[vid].setdefault("pc", {}).update(sous_titres=etat, date=jour)
                 processed[vid]["updated_at"] = jour
@@ -1718,15 +1734,20 @@ if __name__ == "__main__":
         from donnees import CONFIG_PC_LOCALE, ecrire_atomique
         vid = (a.video or ["5MI-RLj7FSk"])[0]
         print(f"Essai des réglages yt-dlp sur {vid} (aucun téléchargement)…", flush=True)
-        opts = tester_ytdlp(config["pc"], vid, journal=lambda m: print(m, flush=True))
+        etat_test = {}
+        opts = tester_ytdlp(config["pc"], vid, journal=lambda m: print(m, flush=True), etat=etat_test)
         if opts is None:
             fin_t = pc_pause.declencher(maintenant(), config["pc"].get("pause_antibot_h"))
             print(f"Pause anti-bot enregistrée jusqu'au {pc_pause.texte(fin_t)} : ne lancer aucun yt-dlp d'ici là.", file=sys.stderr)
             print("Aucun réglage ne passe. Pistes : ouvrir YouTube dans Firefox (connecté), mettre à jour yt-dlp "
                   "(py -3 -m pip install -U \"yt-dlp[default,curl-cffi]\"), attendre 1 à 2 h (adresse limitée).", file=sys.stderr)
             sys.exit(1)
-        ecrire_atomique(CONFIG_PC_LOCALE, json.dumps({"yt_dlp_options": opts}, ensure_ascii=False, indent=1) + "\n")
+        ecrire_atomique(CONFIG_PC_LOCALE, json.dumps({"yt_dlp_options": opts, "sous_titres_actifs": etat_test.get("sous_titres", True)},
+                                                     ensure_ascii=False, indent=1) + "\n")
         print(f"Enregistré dans {CONFIG_PC_LOCALE.name} (local au PC, non publié) : {opts}")
+        if etat_test.get("sous_titres") is False:
+            print("Sous-titres désactivés (YouTube les refuse à cette adresse) : les passages liront les images des vidéos. "
+                  "Relancer ce test dans quelques jours pour les réactiver.")
         if pc_pause.lever():
             print("Pause anti-bot levée : l'adresse est libre, les passages peuvent reprendre.")
         sys.exit(0)

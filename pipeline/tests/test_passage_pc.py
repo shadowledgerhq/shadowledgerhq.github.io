@@ -222,3 +222,19 @@ def test_relance_verrou_pris_reportee_de_30_min():
         assert "report 2 sur 3" in pc.reporter_relance_verrou(t, lambda q, b: None, f)
         pc.reporter_relance_verrou(t, lambda q, b: None, f)
         assert "abandonnée" in pc.reporter_relance_verrou(t, lambda q, b: None, f)
+
+
+def test_v51_tester_ytdlp_garde_les_formats_si_tous_les_sous_titres_font_429():
+    """v51 (03/12, test d'Alexis) : Firefox et Chrome lisent les formats mais les sous-titres font 429 partout -> Firefox retenu,
+    sous-titres désactivés."""
+    class R:
+        def __init__(self, rc, out="", err=""):
+            self.returncode, self.stdout, self.stderr = rc, out, err
+
+    def executer(cmd, **k):
+        if "-F" in cmd:
+            return R(0, "137 mp4 1920x1080 30 | video only") if "--cookies-from-browser" in cmd else R(1, "", "Sign in to confirm you're not a bot")
+        return R(1, "", "ERROR: Unable to download video subtitles for 'ko': HTTP Error 429: Too Many Requests")
+    etat = {}
+    opts = pc.tester_ytdlp({"yt_dlp": "yt-dlp"}, "abc", executer=executer, journal=lambda m: None, etat=etat)
+    assert opts[-2:] == ["--cookies-from-browser", "firefox"] and etat["sous_titres"] is False
