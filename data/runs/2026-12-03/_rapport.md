@@ -1,10 +1,17 @@
-# Rapport — semaine 2026-12-03 — passage daily — 2026-12-03 18:50 (Paris)
+# Rapport — semaine 2026-12-03 — passage pc-daily — 2026-12-03 19:30 (Paris)
 
-Aucun passage du PC pour cette semaine (`_rapport_pc.md` absent).
+- Top 10 couvert : non (13 vidéos candidates au top 10 restantes)
+- **Passage complet : non** (anti-bot YouTube (passage incomplet)
+- Vidéos traitées ce passage : 0 · en_cours restantes : 14 (dont 14 à traiter par le PC)
+- Erreurs bloquantes : anti-bot YouTube (passage incomplet : anti-bot)
+- Lancement : planificateur
+- Durée du passage : 0 min
+- Relance automatique : aucune : pause anti-bot jusqu'au 04/12 19:30 (heure de Paris)
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
+- Sous-titres en attente : 15 avant la règle → 11 après (3 inutiles : hors sujet ou score déjà lu ; 1 rejetée(s) sur le titre)
 
-- Quota : 1308 unités
-- Ce passage : 7 vidéo(s) nouvelle(s), 0 rejetée(s), 1 score(s) provisoire(s)
-- Semaine : 15 en cours (dont 15 pour le PC), 0 terminée(s), 2 rejetée(s)
+- Semaine : 14 en cours (dont 14 pour le PC), 0 terminée(s), 3 rejetée(s)
 - Classements : gb 2
 
 ## À vérifier (2)
@@ -21,4 +28,10 @@ Aucun passage du PC pour cette semaine (`_rapport_pc.md` absent).
 - rien
 
 ## Erreurs et alertes
-- semaine 2026-11-26 en attente de gel (passage PC hebdomadaire)
+- 3 vidéo(s) reportée(s) au prochain passage (limite 8)
+- xwvJCnBHrqU : 429 / anti-bot YouTube, reportée au prochain passage
+- 429 / anti-bot YouTube : sous-titres arrêtés pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h) ; les images continuent
+- wJ6zC6RxXow : 429 / anti-bot YouTube (téléchargement), reportée au prochain passage
+- 429 / anti-bot YouTube : images arrêtées pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h)
+- 14 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- passage incomplet : anti-bot ; relance : aucune : pause anti-bot jusqu'au 04/12 19:30 (heure de Paris)
