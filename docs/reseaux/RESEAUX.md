@@ -102,7 +102,7 @@ Réglage : < 61 s → ajouter `build`, puis `limites` ; > 180 s → retirer `bui
 
 **Légende** (TikTok ; titre Shorts = ses 100 premiers caractères) :
 `BOT S20-4 · Baruka: top 5 & rotation / top 5 et rotation · Full ranking: link in bio / classement complet : lien en bio #SoloLevelingArise #Shorts`
-Couverture : image de la scène `classement` / `tableau`. Publication : §6 (samedi et lundi 18h00), rien avant le lancement.
+Couverture : image de la scène `classement` / `tableau`. Publication : §6 (samedi et lundi 18h00), rien avant le lancement. Une fiche par clip dans `publication/` (1re : `publication/2026-11-26-bot-vertical.md`).
 
 ## 5. Post X du mercredi
 
