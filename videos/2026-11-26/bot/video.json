@@ -21,8 +21,8 @@
    "vertical_only": true,
    "duration": 3,
    "title": {
-    "fr": "Top 5 BOT · 4 points clés",
-    "en": "Top 5 BOT · 4 key points"
+    "fr": "Top 5 BOT · 6 points clés",
+    "en": "Top 5 BOT · 6 key points"
    },
    "items": [
     {
@@ -49,6 +49,11 @@
      "n": 5,
      "fr": "Le build",
      "en": "The build"
+    },
+    {
+     "n": 6,
+     "fr": "L'équipe théorique",
+     "en": "The theory team"
     }
    ],
    "narration": [
@@ -418,6 +423,481 @@
    ]
   },
   {
+   "id": "tc_titre",
+   "type": "titre",
+   "duration": 4,
+   "title": {
+    "fr": "Theorycraft",
+    "en": "Theorycraft"
+   },
+   "subtitle": {
+    "fr": "L'équipe de Baruka, élément par élément",
+    "en": "Baruka's team, piece by piece"
+   },
+   "narration": [
+    {
+     "t": 0.3,
+     "fr": "Place au theorycraft : ce que joue le top, et ce qu'on peut faire mieux.",
+     "en": "Theorycraft time: what the top plays, and what could be better.",
+     "kw": {
+      "fr": "Theorycraft",
+      "en": "Theorycraft"
+     }
+    }
+   ],
+   "storyboard": "Carton de section, même style que le titre.",
+   "sources": []
+  },
+  {
+   "id": "tc_convergence",
+   "type": "tableau",
+   "duration": 14,
+   "title": {
+    "fr": "Une seule équipe dans le top",
+    "en": "One team across the top"
+   },
+   "columns": [
+    {
+     "key": "element",
+     "head": {
+      "fr": "Élément",
+      "en": "Element"
+     },
+     "fmt": "texte"
+    },
+    {
+     "key": "lu",
+     "head": {
+      "fr": "Runs",
+      "en": "Runs"
+     },
+     "fmt": "texte",
+     "accent": true
+    }
+   ],
+   "rows": [
+    {
+     "rang": 1,
+     "element": {
+      "fr": "SJW en Poison bleu",
+      "en": "SJW in Blue Poison"
+     },
+     "lu": "4/4",
+     "etat": "a_verifier"
+    },
+    {
+     "rang": 2,
+     "element": {
+      "fr": "Briseur en Arrogance glorieuse",
+      "en": "Breaker in Glorious Arrogance"
+     },
+     "lu": "4/4",
+     "etat": "a_verifier"
+    },
+    {
+     "rang": 3,
+     "element": {
+      "fr": "Accumulateur en Kamish",
+      "en": "Stacker in Kamish"
+     },
+     "lu": "4/4",
+     "etat": "a_verifier"
+    },
+    {
+     "rang": 4,
+     "element": {
+      "fr": "Soutien en Chair noble",
+      "en": "Supporter in Noble Flesh"
+     },
+     "lu": "4/4",
+     "etat": "a_verifier"
+    },
+    {
+     "rang": 5,
+     "element": {
+      "fr": "Ombre 1 : Beste",
+      "en": "Shadow 1: Beste"
+     },
+     "lu": "4/4",
+     "etat": "a_verifier"
+    }
+   ],
+   "footnote": {
+    "fr": "Builds lus : 크리스, aaaaaaaaaaaa, Rui, LATOYA.",
+    "en": "Builds read: 크리스, aaaaaaaaaaaa, Rui, LATOYA."
+   },
+   "narration": [
+    {
+     "t": 0.3,
+     "fr": "Sur les quatre builds lus, tout le monde joue la même équipe. L'écart vient de l'exécution.",
+     "en": "Across the four builds we read, everyone plays the same team. The gap comes from execution.",
+     "kw": {
+      "fr": "Même équipe",
+      "en": "Same team"
+     }
+    }
+   ],
+   "storyboard": "Tableau 7 lignes, colonne « Runs » mise en avant ; badge « à vérifier » (builds partiels).",
+   "sources": [
+    "data/builds/2026-11-12/bot/bot-2026-11-12-znpyCNWml3I-1.json",
+    "data/builds/2026-11-12/bot/bot-2026-11-12-a-923ClD9Rc-1.json",
+    "data/builds/2026-11-12/bot/bot-2026-11-12-Lt84IhMjBvM-1.json",
+    "data/builds/2026-11-12/bot/bot-2026-11-12-Bi5TrN5d1_E-1.json"
+   ]
+  },
+  {
+   "id": "tc_team",
+   "type": "team",
+   "duration": 24,
+   "title": {
+    "fr": "Équipe théorique · compte max",
+    "en": "Theory team · maxed account"
+   },
+   "base_run": "bot-2026-11-12-a-923ClD9Rc",
+   "columns": [
+    {
+     "head": {
+      "fr": "Ténèbres",
+      "en": "Dark"
+     },
+     "element": "dark",
+     "slots": [
+      {
+       "role": "sjw",
+       "id": "sjw",
+       "set": "set-of-the-architects-blue-poison",
+       "etat": "observe",
+       "seen_in": [
+        "bot-2026-11-12-znpyCNWml3I",
+        "bot-2026-11-12-a-923ClD9Rc",
+        "bot-2026-11-12-Lt84IhMjBvM",
+        "bot-2026-11-12-Bi5TrN5d1_E"
+       ],
+       "why": {
+        "fr": "8 pièces sur SJW : dégâts +120 %, pénétration de défense +20 %.",
+        "en": "8 pieces on SJW: +120% damage, +20% defense penetration."
+       },
+       "source": "data/db/artifact_sets.json"
+      },
+      {
+       "role": "hunter",
+       "id": "son-kihoon",
+       "weapon": "iron-resolve",
+       "set": "set-of-glorious-arrogance",
+       "core": "ferocious-protectors-desire",
+       "etat": "observe",
+       "seen_in": [
+        "bot-2026-11-12-znpyCNWml3I",
+        "bot-2026-11-12-a-923ClD9Rc",
+        "bot-2026-11-12-Lt84IhMjBvM",
+        "bot-2026-11-12-Bi5TrN5d1_E"
+       ],
+       "why": {
+        "fr": "Set vu 4/4, chasseur déduit (à vérifier). Zone : Ténèbres subis +30 %, 30 s.",
+        "en": "Set seen 4/4, hunter inferred (to check). Zone: +30% Dark damage taken, 30 s."
+       },
+       "source": "slagate.com/en/builds/son-kihoon ; data/db/hunters.json"
+      },
+      {
+       "role": "hunter",
+       "id": "sian-halat",
+       "weapon": "crimson-shadow",
+       "set": "set-of-kamishs-obession",
+       "core": "ferocious-protectors-desire",
+       "etat": "observe",
+       "seen_in": [
+        "bot-2026-11-12-a-923ClD9Rc"
+       ],
+       "why": {
+        "fr": "Lu chez aaaaaaaaaaaa. Kamish 8 : surcharge +50 %, équipe +30 %.",
+        "en": "Read on aaaaaaaaaaaa. Kamish 8: +50% Overload, +30% for the team."
+       },
+       "source": "slagate.com/en/builds/sian-halat-igris ; data/db/artifact_sets.json"
+      },
+      {
+       "role": "hunter",
+       "id": "thalia-de-rossi",
+       "weapon": "rosa-nera",
+       "set": "set-of-noble-flesh",
+       "core": "ferocious-protectors-desire",
+       "etat": "choix",
+       "seen_in": [],
+       "why": {
+        "fr": "Remplace le soutien (Isla Wright ou Lee Bora). Sortie le 19/11 : équipe 100 % Ténèbres, surcharge de SJW +15 %.",
+        "en": "Replaces the supporter (Isla Wright or Lee Bora). Released 11/19: all-Dark team, SJW Overload +15%."
+       },
+       "source": "data/db/hunters.json ; forum.netmarble.com/slv_en/view/14/110997 ; slagate.com/bdg/62"
+      },
+      {
+       "role": "shadow",
+       "id": "beste",
+       "etat": "observe",
+       "seen_in": [
+        "bot-2026-11-12-znpyCNWml3I",
+        "bot-2026-11-12-a-923ClD9Rc",
+        "bot-2026-11-12-Lt84IhMjBvM",
+        "bot-2026-11-12-Bi5TrN5d1_E"
+       ],
+       "why": {
+        "fr": "1re ombre dans les 4 runs lues.",
+        "en": "First shadow in all 4 runs read."
+       },
+       "source": "data/builds/2026-11-12/bot/"
+      },
+      {
+       "role": "successor",
+       "id": "rockpasa",
+       "etat": "observe",
+       "seen_in": [
+        "bot-2026-11-12-znpyCNWml3I",
+        "bot-2026-11-12-a-923ClD9Rc",
+        "bot-2026-11-12-Lt84IhMjBvM"
+       ],
+       "why": {
+        "fr": "3 runs sur 3 lues. 7000 % d'attaque, Bris tout-puissant.",
+        "en": "3 of 3 runs read. 7000% Attack, almighty Break."
+       },
+       "source": "data/db/remnant_powers.json"
+      }
+     ]
+    }
+   ],
+   "rotation": {
+    "fr": "Soutiens et surcharge dans la phase 1 : tous les buffs durent plus que le combat.",
+    "en": "Supports and first Overload in phase 1: every buff outlasts the fight."
+   },
+   "gain": null,
+   "narration": [
+    {
+     "t": 0.3,
+     "fr": "SJW en Poison bleu, un briseur, un accumulateur et un soutien, tous Ténèbres.",
+     "en": "SJW in Blue Poison, a breaker, a stacker and a supporter, all Dark.",
+     "kw": {
+      "fr": "100 % Ténèbres",
+      "en": "All Dark"
+     }
+    },
+    {
+     "t": 8.0,
+     "fr": "Le briseur et le soutien sont déduits de leur set : à confirmer en jeu.",
+     "en": "The breaker and the supporter are inferred from their set: to be confirmed in game."
+    },
+    {
+     "t": 14.0,
+     "fr": "Notre choix : Thalia De Rossi au soutien. Sortie après cette saison, elle renforce la surcharge de SJW.",
+     "en": "Our pick: Thalia De Rossi as supporter. Released after this season, she boosts SJW's Overload.",
+     "kw": {
+      "fr": "Thalia",
+      "en": "Thalia"
+     }
+    },
+    {
+     "t": 21.0,
+     "fr": "Gain de temps : non calculé.",
+     "en": "Time gained: not calculated."
+    }
+   ],
+   "storyboard": "6 cases (SJW, 3 chasseurs, ombre, rémanent) ; Thalia en violet pointillé THÉORIQUE ; pas de barre de gain (gain null).",
+   "sources": [
+    "data/builds/2026-11-12/bot/bot-2026-11-12-znpyCNWml3I-1.json",
+    "data/builds/2026-11-12/bot/bot-2026-11-12-a-923ClD9Rc-1.json",
+    "data/builds/2026-11-12/bot/bot-2026-11-12-Lt84IhMjBvM-1.json",
+    "data/builds/2026-11-12/bot/bot-2026-11-12-Bi5TrN5d1_E-1.json",
+    "videos/2026-11-26/bot/theorycraft.md"
+   ],
+   "estimates": [
+    "columns[0].slots[1]",
+    "columns[0].slots[3]"
+   ]
+  },
+  {
+   "id": "tc_buffs",
+   "type": "barres",
+   "duration": 14,
+   "title": {
+    "fr": "Chaque buff dure plus que le combat",
+    "en": "Every buff outlasts the fight"
+   },
+   "axis_max": 40,
+   "unit": "s",
+   "rows": [
+    {
+     "label": {
+      "fr": "Combat",
+      "en": "Fight"
+     },
+     "segments": [
+      {
+       "value": 19.5,
+       "label": {
+        "fr": "run",
+        "en": "run"
+       },
+       "color": "warn"
+      }
+     ],
+     "total": {
+      "fr": "19,5 s",
+      "en": "19.5 s"
+     }
+    },
+    {
+     "label": {
+      "fr": "Kamish +40 %",
+      "en": "Kamish +40%"
+     },
+     "segments": [
+      {
+       "value": 20,
+       "label": {
+        "fr": "buff",
+        "en": "buff"
+       },
+       "color": "hun"
+      }
+     ],
+     "total": {
+      "fr": "20 s",
+      "en": "20 s"
+     }
+    },
+    {
+     "label": {
+      "fr": "Chair noble +20 %",
+      "en": "Noble Flesh +20%"
+     },
+     "segments": [
+      {
+       "value": 20,
+       "label": {
+        "fr": "buff",
+        "en": "buff"
+       },
+       "color": "hun"
+      }
+     ],
+     "total": {
+      "fr": "20 s",
+      "en": "20 s"
+     }
+    },
+    {
+     "label": {
+      "fr": "Zone Son Kihoon",
+      "en": "Son Kihoon zone"
+     },
+     "segments": [
+      {
+       "value": 30,
+       "label": {
+        "fr": "buff",
+        "en": "buff"
+       },
+       "color": "tag"
+      }
+     ],
+     "total": {
+      "fr": "30 s",
+      "en": "30 s"
+     }
+    },
+    {
+     "label": {
+      "fr": "Arrogance crit. +35 %",
+      "en": "Arrogance crit +35%"
+     },
+     "segments": [
+      {
+       "value": 40,
+       "label": {
+        "fr": "buff",
+        "en": "buff"
+       },
+       "color": "sjw"
+      }
+     ],
+     "total": {
+      "fr": "40 s",
+      "en": "40 s"
+     }
+    }
+   ],
+   "narration": [
+    {
+     "t": 0.3,
+     "fr": "Le combat dure 19,5 secondes. Chaque buff de l'équipe dure au moins 20 secondes.",
+     "en": "The fight lasts 19.5 seconds. Every team buff lasts at least 20 seconds.",
+     "kw": {
+      "fr": "≥ 20 s",
+      "en": "≥ 20 s"
+     }
+    },
+    {
+     "t": 7.0,
+     "fr": "Une activation suffit, mais tôt : chaque seconde de retard au départ, c'est une seconde sans le buff.",
+     "en": "One activation is enough, but early: every second of delay at the start is a second without it.",
+     "kw": {
+      "fr": "Tôt",
+      "en": "Early"
+     }
+    }
+   ],
+   "storyboard": "5 barres de durée ; la 1re (combat, ambre) sert de repère ; les buffs la dépassent tous. Autres buffs plus longs (45 s, 60 s) : theorycraft.md §4.",
+   "sources": [
+    "data/db/artifact_sets.json",
+    "data/db/hunters.json",
+    "data/runs/2026-11-12/bot.json"
+   ]
+  },
+  {
+   "id": "tc_pistes",
+   "type": "points",
+   "duration": 14,
+   "title": {
+    "fr": "Pistes pour aller plus vite",
+    "en": "Ways to go faster"
+   },
+   "points": [
+    {
+     "fr": "Thalia De Rossi au soutien dès la prochaine saison Ténèbres.",
+     "en": "Thalia De Rossi as supporter from the next Dark season."
+    },
+    {
+     "fr": "Soutiens en phase 1 : leurs buffs couvrent tout le combat.",
+     "en": "Supports in phase 1: their buffs cover the whole fight."
+    },
+    {
+     "fr": "Première surcharge tôt : Kamish (20 s) couvre alors le combat.",
+     "en": "First Overload early: Kamish (20 s) then covers the fight."
+    },
+    {
+     "fr": "Phase 2 : c'est là que Rui perd 0,309 s sur 홀맨.",
+     "en": "Phase 2: that's where Rui loses 0.309 s to 홀맨."
+    }
+   ],
+   "narration": [
+    {
+     "t": 0.3,
+     "fr": "Quatre pistes. Elles sont théoriques : on les vérifiera sur les runs de la prochaine saison.",
+     "en": "Four leads. They are theory: we'll check them against next season's runs.",
+     "kw": {
+      "fr": "4 pistes",
+      "en": "4 leads"
+     }
+    }
+   ],
+   "storyboard": "4 cartes ; étiquette THÉORIQUE sur les 3 premières.",
+   "estimates": [
+    "points[0]",
+    "points[1]",
+    "points[2]"
+   ],
+   "sources": [
+    "videos/2026-11-26/bot/theorycraft.md",
+    "data/rotations/2026-11-12/_rapport.md"
+   ]
+  },
+  {
    "id": "limites",
    "type": "points",
    "duration": 8,
@@ -427,23 +907,23 @@
    },
    "points": [
     {
-     "fr": "Chasseurs non identifiés : la meilleure équipe théorique n'est pas établie.",
-     "en": "Hunters not identified: the best theoretical team is not established."
+     "fr": "Briseur et soutien déduits de leur set, pas lus à l'écran.",
+     "en": "Breaker and supporter inferred from their set, not read on screen."
     },
     {
      "fr": "Aucun chrono du top 5 confirmé sur l'écran Results.",
      "en": "No top 5 time confirmed on the Results screen."
     },
     {
-     "fr": "Gain de temps possible : non calculé.",
-     "en": "Possible time gain: not calculated."
+     "fr": "Gain de temps de l'équipe théorique : non calculé.",
+     "en": "Theory team time gain: not calculated."
     }
    ],
    "narration": [
     {
      "t": 0.3,
-     "fr": "Il manque encore les chasseurs. Sans eux, pas d'équipe théorique ni de gain estimé.",
-     "en": "The hunters are still missing. Without them, no theory team and no estimated gain."
+     "fr": "Deux chasseurs sont encore déduits, et le gain n'est pas chiffré.",
+     "en": "Two hunters are still inferred, and the gain is not quantified."
     }
    ],
    "storyboard": "3 lignes avec icône « en attente ».",
@@ -483,6 +963,8 @@
    "timeline",
    "points",
    "build",
+   "tc_team",
+   "tc_buffs",
    "outro"
   ],
   "outro_duration": 3,

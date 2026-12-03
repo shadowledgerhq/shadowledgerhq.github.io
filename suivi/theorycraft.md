@@ -16,6 +16,7 @@
 - Voix FR/EN quand l'échantillon d'Alexis sera fourni (CONTEXTE §9)
 - 1res vidéos POC et GB sur données réelles après le gel du 03/12
 - Critères « vidéo sûre » : `videos/GABARIT.md` §6 (03/12) ; clip BOT 26/11 : FR et EN contrôlés à 2 i/s (zone sûre OK), non publiable (1-5, 7, 9 non remplis)
+- Partie theorycraft (gabarit §7, 03/12) : BOT 26/11 = équipe Ténèbres (Son Kihoon déduit, Sian Halat lu, soutien Isla/Lee Bora déduit → Thalia théorique), buffs ≥ 20 s > combat 19,5 s ; dossier `videos/2026-11-26/bot/theorycraft.md` ; 5 défauts de rendu → Code (§8, 03/12)
 ## Besoin d'Alexis
 - Avis sur la vidéo d'essai (rythme, lisibilité)
 ## Demandes de modif du skill

@@ -17,6 +17,7 @@ Lignes de la liste :
 3. La rotation / *The rotation*
 4. 4 points clés / *4 key points*
 5. Le build / *The build*
+6. L'équipe théorique / *The theory team*
 
 Sources : data/runs/2026-11-12/bot.json
 
@@ -95,24 +96,101 @@ Sources : data/rotations/2026-11-12/bot/YSJFLd_OXww.json ; data/rotations/2026-1
 
 Sources : data/builds/2026-11-12/bot/bot-2026-11-12-Bi5TrN5d1_E-1.json ; noms : data/db/artifact_sets.json, sjw_skills.json, blessings.json
 
-## 9. limites — 68-76 s (8 s, type `points`)
+## 9. tc_titre — 68-72 s (4 s, type `titre`)
+
+**Storyboard** : Carton de section, même style que le titre.
+
+| t | FR | EN | Mot-clé (FR / EN) |
+| --- | --- | --- | --- |
+| 0.3 | Place au theorycraft : ce que joue le top, et ce qu'on peut faire mieux. | Theorycraft time: what the top plays, and what could be better. | Theorycraft / Theorycraft |
+
+## 10. tc_convergence — 72-86 s (14 s, type `tableau`)
+
+**Storyboard** : Tableau 7 lignes, colonne « Runs » mise en avant ; badge « à vérifier » (builds partiels).
+
+| t | FR | EN | Mot-clé (FR / EN) |
+| --- | --- | --- | --- |
+| 0.3 | Sur les quatre builds lus, tout le monde joue la même équipe. L'écart vient de l'exécution. | Across the four builds we read, everyone plays the same team. The gap comes from execution. | Même équipe / Same team |
+
+Sources : data/builds/2026-11-12/bot/bot-2026-11-12-znpyCNWml3I-1.json ; data/builds/2026-11-12/bot/bot-2026-11-12-a-923ClD9Rc-1.json ; data/builds/2026-11-12/bot/bot-2026-11-12-Lt84IhMjBvM-1.json ; data/builds/2026-11-12/bot/bot-2026-11-12-Bi5TrN5d1_E-1.json
+
+## 11. tc_team — 86-110 s (24 s, type `team`)
+
+**Storyboard** : 6 cases (SJW, 3 chasseurs, ombre, rémanent) ; Thalia en violet pointillé THÉORIQUE ; pas de barre de gain (gain null).
+
+| t | FR | EN | Mot-clé (FR / EN) |
+| --- | --- | --- | --- |
+| 0.3 | SJW en Poison bleu, un briseur, un accumulateur et un soutien, tous Ténèbres. | SJW in Blue Poison, a breaker, a stacker and a supporter, all Dark. | 100 % Ténèbres / All Dark |
+| 8.0 | Le briseur et le soutien sont déduits de leur set : à confirmer en jeu. | The breaker and the supporter are inferred from their set: to be confirmed in game. | |
+| 14.0 | Notre choix : Thalia De Rossi au soutien. Sortie après cette saison, elle renforce la surcharge de SJW. | Our pick: Thalia De Rossi as supporter. Released after this season, she boosts SJW's Overload. | Thalia / Thalia |
+| 21.0 | Gain de temps : non calculé. | Time gained: not calculated. | |
+
+Cases de l'équipe :
+
+- **Ténèbres** (élément dark)
+  - sjw `sjw` — observé : 8 pièces sur SJW : dégâts +120 %, pénétration de défense +20 %. / *8 pieces on SJW: +120% damage, +20% defense penetration.* (source : data/db/artifact_sets.json)
+  - hunter `son-kihoon` — observé : Set vu 4/4, chasseur déduit (à vérifier). Zone : Ténèbres subis +30 %, 30 s. / *Set seen 4/4, hunter inferred (to check). Zone: +30% Dark damage taken, 30 s.* (source : slagate.com/en/builds/son-kihoon ; data/db/hunters.json)
+  - hunter `sian-halat` — observé : Lu chez aaaaaaaaaaaa. Kamish 8 : surcharge +50 %, équipe +30 %. / *Read on aaaaaaaaaaaa. Kamish 8: +50% Overload, +30% for the team.* (source : slagate.com/en/builds/sian-halat-igris ; data/db/artifact_sets.json)
+  - hunter `thalia-de-rossi` — THÉORIQUE : Remplace le soutien (Isla Wright ou Lee Bora). Sortie le 19/11 : équipe 100 % Ténèbres, surcharge de SJW +15 %. / *Replaces the supporter (Isla Wright or Lee Bora). Released 11/19: all-Dark team, SJW Overload +15%.* (source : data/db/hunters.json ; forum.netmarble.com/slv_en/view/14/110997 ; slagate.com/bdg/62)
+  - shadow `beste` — observé : 1re ombre dans les 4 runs lues. / *First shadow in all 4 runs read.* (source : data/builds/2026-11-12/bot/)
+  - successor `rockpasa` — observé : 3 runs sur 3 lues. 7000 % d'attaque, Bris tout-puissant. / *3 of 3 runs read. 7000% Attack, almighty Break.* (source : data/db/remnant_powers.json)
+
+Rotation : Soutiens et surcharge dans la phase 1 : tous les buffs durent plus que le combat. / *Supports and first Overload in phase 1: every buff outlasts the fight.*
+
+Gain : non calculé (aucune barre estimée)
+
+Estimations : columns[0].slots[1], columns[0].slots[3]
+
+Sources : data/builds/2026-11-12/bot/bot-2026-11-12-znpyCNWml3I-1.json ; data/builds/2026-11-12/bot/bot-2026-11-12-a-923ClD9Rc-1.json ; data/builds/2026-11-12/bot/bot-2026-11-12-Lt84IhMjBvM-1.json ; data/builds/2026-11-12/bot/bot-2026-11-12-Bi5TrN5d1_E-1.json ; videos/2026-11-26/bot/theorycraft.md
+
+## 12. tc_buffs — 110-124 s (14 s, type `barres`)
+
+**Storyboard** : 5 barres de durée ; la 1re (combat, ambre) sert de repère ; les buffs la dépassent tous. Autres buffs plus longs (45 s, 60 s) : theorycraft.md §4.
+
+| t | FR | EN | Mot-clé (FR / EN) |
+| --- | --- | --- | --- |
+| 0.3 | Le combat dure 19,5 secondes. Chaque buff de l'équipe dure au moins 20 secondes. | The fight lasts 19.5 seconds. Every team buff lasts at least 20 seconds. | ≥ 20 s / ≥ 20 s |
+| 7.0 | Une activation suffit, mais tôt : chaque seconde de retard au départ, c'est une seconde sans le buff. | One activation is enough, but early: every second of delay at the start is a second without it. | Tôt / Early |
+
+Sources : data/db/artifact_sets.json ; data/db/hunters.json ; data/runs/2026-11-12/bot.json
+
+## 13. tc_pistes — 124-138 s (14 s, type `points`)
+
+**Storyboard** : 4 cartes ; étiquette THÉORIQUE sur les 3 premières.
+
+| t | FR | EN | Mot-clé (FR / EN) |
+| --- | --- | --- | --- |
+| 0.3 | Quatre pistes. Elles sont théoriques : on les vérifiera sur les runs de la prochaine saison. | Four leads. They are theory: we'll check them against next season's runs. | 4 pistes / 4 leads |
+
+Texte à l'écran :
+
+- Thalia De Rossi au soutien dès la prochaine saison Ténèbres. / *Thalia De Rossi as supporter from the next Dark season.*
+- Soutiens en phase 1 : leurs buffs couvrent tout le combat. / *Supports in phase 1: their buffs cover the whole fight.*
+- Première surcharge tôt : Kamish (20 s) couvre alors le combat. / *First Overload early: Kamish (20 s) then covers the fight.*
+- Phase 2 : c'est là que Rui perd 0,309 s sur 홀맨. / *Phase 2: that's where Rui loses 0.309 s to 홀맨.*
+
+Estimations : points[0], points[1], points[2]
+
+Sources : videos/2026-11-26/bot/theorycraft.md ; data/rotations/2026-11-12/_rapport.md
+
+## 14. limites — 138-146 s (8 s, type `points`)
 
 **Storyboard** : 3 lignes avec icône « en attente ».
 
 | t | FR | EN |
 | --- | --- | --- |
-| 0.3 | Il manque encore les chasseurs. Sans eux, pas d'équipe théorique ni de gain estimé. | The hunters are still missing. Without them, no theory team and no estimated gain. |
+| 0.3 | Deux chasseurs sont encore déduits, et le gain n'est pas chiffré. | Two hunters are still inferred, and the gain is not quantified. |
 
 Texte à l'écran :
 
-- Chasseurs non identifiés : la meilleure équipe théorique n'est pas établie. / *Hunters not identified: the best theoretical team is not established.*
+- Briseur et soutien déduits de leur set, pas lus à l'écran. / *Breaker and supporter inferred from their set, not read on screen.*
 - Aucun chrono du top 5 confirmé sur l'écran Results. / *No top 5 time confirmed on the Results screen.*
-- Gain de temps possible : non calculé. / *Possible time gain: not calculated.*
+- Gain de temps de l'équipe théorique : non calculé. / *Theory team time gain: not calculated.*
 
-## 10. outro — 76-81 s (5 s, type `outro`)
+## 15. outro — 146-151 s (5 s, type `outro`)
 
 **Storyboard** : Outro 5 s (RESEAUX.md §4) : logo à gauche, 2 emplacements vides à droite pour l'écran de fin YouTube, comptes et site en bas, crédits des joueurs.
 
 Appel à l'action (outro verticale) : Suis le classement chaque semaine / *Follow for weekly rankings*
 
-Durée totale : 81 s.
+Durée totale : 151 s.

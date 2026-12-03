@@ -131,3 +131,17 @@ Rien n'est publié tant qu'Alexis n'a pas donné son feu vert (CONTEXTE §2). Un
 8. **Rendu** : mp4 FR et EN contrôlés image par image (2 i/s) : zone sûre verticale (y 130-1536, x ≤ 940), aucun texte superposé ou coupé, noms CJK lisibles.
 9. **Voix** FR et EN (échantillon d'Alexis, CONTEXTE §9) et piste son ; sinon sous-titres seuls, à valider par Alexis.
 10. **Relecture** : narration passée à `anti-ai-writing` ; Alexis a vu la vidéo.
+
+## 7. Partie theorycraft (v5, 03/12/2026, demande d'Alexis : « très poussée »)
+
+Chaque vidéo de mode a deux parties : **analyse** (ce que montrent les runs) puis **theorycraft** (pourquoi ça marche et comment faire mieux). La partie theorycraft s'appuie sur un dossier `videos/<semaine>/<mode>/theorycraft.md` (justification complète, sources, observé / déduit / théorique), dont les scènes sont le résumé.
+
+Scènes (ids `tc_*`, après `build`, avant `limites`) :
+1. `tc_titre` (`titre`, 4 s) : carton de section.
+2. `tc_convergence` (`tableau`, ≈ 14 s) : ce que tout le top joue pareil (sets, ombres, rémanent, QTE), avec le compte « n runs / n lues ».
+3. `tc_team` (`team`, ≈ 24 s) : équipe théorique compte max ; chasseur déduit du set = `observe` + « déduit, à vérifier » dans `why` et dans `estimates` ; remplacement = `choix`.
+4. `tc_buffs` (`barres`, `unit: "s"`, ≈ 14 s) : durées des buffs de l'équipe face à la durée du combat (BOT) ; POC/GB : fenêtres de buffs face aux phases ou aux délais de recharge.
+5. `tc_pistes` (`points`, ≈ 14 s) : 3 à 5 pistes concrètes ; toute piste non vérifiée en run = `estimates`.
+Vertical : `tc_team` et `tc_buffs` (+ ligne « L'équipe théorique » dans la `liste`).
+
+Règles : chaque valeur de jeu vient de `data/db/` ou de slagate.com (page et date) ; un chasseur n'est « identifié » que s'il est lu à l'écran, sinon « déduit » ; pas de gain chiffré sans formule sourcée (`gain: null`). Méthode de déduction : le set 8 pièces désigne la classe qui l'active (Briseur, Accumulateur, Soutien…), recoupé avec l'élément et la page slagate du chasseur.
