@@ -15,6 +15,7 @@ F_INTER = "/usr/share/fonts/opentype/inter/Inter-{}.otf"
 F_CJK = "/usr/share/fonts/opentype/noto/NotoSansCJK-{}.ttc"
 _cache = {}
 _logo = {}
+BAS_CONTENU_VERT = 1180  # vertical : bas de la bande de contenu (au-dessus du mot-clé avec 3 lignes de sous-titres)
 _HAUT_BAS = 1500  # vertical : y du haut du bloc mot-clé + sous-titres (dernière image dessinée par base()) ; sert au zoom des plans
 
 
@@ -105,6 +106,8 @@ def base(video, scene, lang, t):
             d.text((60, 420 + 24 * i), ln, font=font(18), fill=MUTED)
     elif scene.get("sources"):
         s = ("Sources : " if lang == "fr" else "Sources: ") + " · ".join(scene["sources"])
+        while d.textlength(s, font=font(18)) > W - 120 and len(s) > 10:        # une seule ligne, jamais hors de l'image
+            s = s[:-2].rstrip(" ·") + "…"
         d.text((60, H - 205), s, font=font(18), fill=MUTED)
     _sous_titres(scene, lang, t, d)
     return im, d
@@ -611,6 +614,10 @@ def formater(v, fmt, lang, exact=True):
     """Valeur d'une cellule de `tableau` ou d'un segment de `barres` ; None -> « — »."""
     if v is None:
         return "—"
+    if isinstance(v, dict):                       # cellule bilingue {"fr", "en"}
+        return str(L(v, lang))
+    if fmt == "sec" and not isinstance(v, str):
+        return (_entier(v, lang) if float(v).is_integer() else _dec(v, 1, lang)) + " s"
     if fmt in ("texte", None) or isinstance(v, str):
         return str(v)
     if fmt in ("entier", "rank_score"):
@@ -700,15 +707,22 @@ def s_barres(video, sc, lang, t, ctx):
     im, d = base(video, sc, lang, t)
     rows, unit = sc["rows"], sc.get("unit")
     vmax = float(sc["axis_max"])
-    fmt = {"%": "pct", "rc": "rc", "degats": "degats"}.get(unit, "entier")
-    if VERT:
-        x0, x1, top, rh, hb = 60, W - 170, 520, 230, 96
-    else:
-        x0, x1, top, rh, hb = 430, 1590, 250, 170, 100
+    fmt = {"%": "pct", "rc": "rc", "degats": "degats", "s": "sec"}.get(unit, "entier")
+    n = max(1, len(rows))
+    avec_est = any(sg.get("est") for r in rows for sg in r["segments"])
+    if VERT:     # bande de contenu commune : sous les sources, au-dessus du mot-clé (BAS_CONTENU_VERT), légende comprise
+        x0, x1, top = 60, W - 170, 520
+        rh = min(230, (BAS_CONTENU_VERT - 50 - top) // n)
+        hb = max(36, min(96, rh - 68 - (38 if avec_est else 0)))
+    else:        # horizontal : tout au-dessus des sources (y = H - 205), légende comprise
+        x0, x1, top = 430, 1590, 250
+        rh = min(170, (H - 205 - 20 - 40 - top) // n)
+        hb = max(40, min(100, rh - 16 - (38 if avec_est else 0)))
     X = lambda v: x0 + (x1 - x0) * v / vmax
+    dy_barre = (56 if rh >= 170 else 50) if VERT else 0       # écart libellé -> barre
     for k in range(5):                                     # graduations
         xv = X(vmax * k / 4)
-        d.line((xv, top - 10, xv, top + rh * len(rows) - 40), fill=LINE, width=1)
+        d.line((xv, top - 10, xv, top + rh * (n - 1) + dy_barre + hb), fill=LINE, width=1)
     vus = {}
     for i, r in enumerate(rows):
         y = top + rh * i
@@ -717,10 +731,13 @@ def s_barres(video, sc, lang, t, ctx):
             d.text((x0, y), lab, font=tf(lab, 34, "Bold"), fill=TXT)
             if r.get("sub"):
                 d.text((x0 + d.textlength(lab, font=tf(lab, 34, "Bold")) + 20, y + 10), L(r["sub"], lang), font=font(22), fill=MUTED)
-            yb = y + 56
+            yb = y + dy_barre
         else:
-            d.text((70, y + 10), lab, font=tf(lab, 36, "Bold"), fill=TXT)
-            if r.get("sub"):
+            fl = tf(lab, 36, "Bold")
+            while d.textlength(lab, font=fl) > x0 - 70 - 24 and fl.size > 22:      # libellé long : jamais coupé par la barre
+                fl = tf(lab, fl.size - 2, "Bold")
+            d.text((70, y + 10), lab, font=fl, fill=TXT)
+            if r.get("sub") and rh >= 110:
                 d.text((70, y + 62), L(r["sub"], lang), font=tf(L(r["sub"], lang), 22), fill=MUTED)
             yb = y
         p = ease((t - 0.5 - 0.9 * i) / 1.2)
@@ -755,7 +772,7 @@ def s_barres(video, sc, lang, t, ctx):
                 d.text((x1 + 24, yb + hb / 2 - 22), tt, font=ft, fill=TXT)
         if est_vu and p >= 1:
             tag_estime(d, x0, yb + hb + 8, lang)
-    lx, ly = 60, top + rh * len(rows) + (0 if VERT else -20)           # légende des couleurs
+    lx, ly = 60, top + rh * len(rows) + (0 if VERT else -10)           # légende des couleurs
     for nom, col in vus.items():
         w = d.textlength(nom, font=tf(nom, 24))
         if lx + w + 50 > (W - 150 if VERT else W - 60):
@@ -767,7 +784,8 @@ def s_barres(video, sc, lang, t, ctx):
 
 
 # ---------- type `team` (gabarit v3, GABARIT.md §4.2) : meilleure équipe théorique ----------
-CATEGORIES_NOMS = {"hunter": "hunters", "weapon": "weapons", "set": "artifact_sets", "core": "cores", "shadow": "shadows", "successor": "successors"}
+CATEGORIES_NOMS = {"hunter": "hunters", "weapon": "weapons", "set": "artifact_sets", "core": "cores", "shadow": "shadows", "successor": "successors",
+                   "remnant_power": "remnant_powers"}
 ROLES_TEAM = {"sjw": {"fr": "SJW", "en": "SJW"}, "hunter": {"fr": "CHASSEUR", "en": "HUNTER"}, "shadow": {"fr": "OMBRE", "en": "SHADOW"},
               "successor": {"fr": "SUCCESSEUR", "en": "SUCCESSOR"}}
 ROLE_CATEGORIE = {"hunter": "hunter", "shadow": "shadow", "successor": "successor"}
@@ -789,8 +807,12 @@ def nom_db(noms, categorie, ident, lang):
     """Nom affiché d'un id de la base ; id inconnu ou nom vide = l'id tel quel (GABARIT §4.2)."""
     if not ident:
         return ""
-    n = ((noms or {}).get(CATEGORIES_NOMS[categorie]) or {}).get(ident, {}).get("name") or {}
-    return n.get(lang) or n.get("en") or str(ident)
+    cats = [categorie] + (["remnant_power"] if categorie == "successor" else [])   # case successeur du BOT = puissance rémanente
+    for c in cats:
+        n = ((noms or {}).get(CATEGORIES_NOMS[c]) or {}).get(ident, {}).get("name") or {}
+        if n.get(lang) or n.get("en") or n.get("fr"):
+            return n.get(lang) or n.get("en") or n.get("fr")       # nom propre : FR si EN manque (ex. Rockpasa)
+    return str(ident)
 
 
 def _cadre_pointille(d, box, couleur, largeur=3, tiret=14):

@@ -1,4 +1,4 @@
-# SUIVI — 8 Code — 2026-12-02 (session 26, message 1)
+# SUIVI — 8 Code — 2026-12-03 (session 27, message 1)
 ## Fait
 - Archives : `suivi/archives/code_*.md`. SPEC_ETAPE1 v46/v46.1, SPEC_ETAPE2 v11-v19 (SJW par glyphe, pastille d'élément), gabarit vidéo v2-v3, post_x POC : codés. 586 tests OK.
 - `pc.py` scindé : `pc_planif.py`, `pc_rejets.py`, `pc_rapport.py`, `pc_lecture.py` (lecture d'images, 01/12 ; pc.py 1680 lignes). Reste : `traiter_images` (~230 lignes), `lancer`.
@@ -6,6 +6,7 @@
 - (01/12 22:21) Relance des builds 2026-11-12 sans images (anti-bot) : 25 « pas_de_build » ont écrasé 10 builds partiels (commit 7bf601c). Restaurés ; garde dans `builds.calculer` (sans image, un build partiel/complet n'est jamais remplacé ; `test_builds_conserves.py`).
 - (02/12) **v48 pause anti-bot** (`pc_pause.py`, `pc.pause_antibot_h` = [0,6,12,24,36], `--ignorer-pause`, état `data/pc_pause_antibot.json`) : 1er échec = relance habituelle, ensuite plus aucun contact avec YouTube ; weekly hors ligne ; builds bloqués ; levée par un passage qui télécharge ou par `5_test_antibot.bat`. Pause posée jusqu'au 03/12 12:00 Paris. Message à Tâche planifiée (§7). `lancer_pc.bat` fait maintenant `git pull --rebase` AVANT Python (la relance de 20:30 du 02/12 tournait avec le code de la veille : la pause n'était pas encore chargée).
 - Passages PC du 30/11 au 02/12 : tous bloqués par l'anti-bot depuis le 30/11 21:30 (0 vidéo) ; 01/12 23:30 sans trace ; en_cours 90 (38 PC), top 10 : 28 candidates ; gel de 2026-11-26 non acquis (0/2).
+- (03/12) Partie theorycraft v5 : 5 défauts de `rendu.py` corrigés (tableau bilingue, secondes, barres dans la zone, successeur = puissance rémanente), `test_video_v5.py` ; réponse à Theorycraft (§3).
 - (03/12) Zone sûre v4 : dézoom ×0,94 (Theorycraft §3) ; PC : bloc « Pause anti-bot » écrit à 22:38 le 02/12 (code à jour).
 - (02/12, s.26) **Boîte §8 traitée** : gabarit v4 clips verticaux codé (`rendu.py` : `liste`, plans 2-4 s par punch-in, `kw`, `cta` ; `script_md.py` ; `test_video_v4.py` ; horizontal identique) ; contrôle Playwright codé (`check_site_pw.py`, `check-site.yml`, `site/_controle.md` ignoré/retiré du déploiement) : 2 échecs réels sur le site, signalés à Site (§5). Messages à Theorycraft (§3) et Site (§5).
 - Passage PC 02/12 : blocs de 19:30 et 20:31 (ancien code, anti-bot, 0 vidéo) ; pas de bloc 21:30 à la lecture.
