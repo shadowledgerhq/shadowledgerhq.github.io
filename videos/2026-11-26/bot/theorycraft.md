@@ -63,3 +63,14 @@ Lecture : **tous les buffs durent plus longtemps que le combat**. Une seule acti
 2. Déclencher les soutiens (zone de Son Kihoon, Chair noble) dans la phase 1 : leur durée couvre tout le combat.
 3. Provoquer la 1re surcharge tôt : le buff de Kamish (20 s) couvre alors tout le combat.
 4. Travailler la phase 2 : c'est là que Rui perd 0,309 s sur 홀맨.
+
+## 7. Premiers résultats du simulateur (SPEC_OPTIM v2, 03/12/2026) : tout « à vérifier »
+Source : `videos/2026-11-26/bot/optim/_rapport.md` (500 tirages, graine 20261203).
+- **Le modèle n'est pas encore fidèle.** Calé exactement sur 홀맨 (3 phases), il se trompe d'1 s sur X SLA et ne peut pas rejouer Rui (pas de temps de jeu relevé). Rejouée « au plus tôt », la run de 홀맨 tomberait à 12,7 s, et les meilleures rotations trouvées à 6-8 s : impossible face à un top à 19,5 s. Le relevé ne compte que 10 actions en 19,5 s ; le reste (animations, déplacements, PM, transitions de phase) n'est pas mesuré, donc le modèle « comprime » le temps. **Aucun Δ contre la run réelle n'est utilisable.**
+- **Ce qui tient en relatif (même modèle, une option change)** :
+  - les sets observés (Arrogance sur le briseur, Chair noble sur le soutien, Kamish sur l'accumulateur) battent les permutations testées de +2 à +4 s : le modèle retrouve le choix du top, bon signe de cohérence ;
+  - le rémanent (Rockpasa) compte : +2,5 s sans lui (médiane) ;
+  - ombre chef : Blades −0,14 s, toutes les autres dans ±0,3 s de Beste, qui reste le choix observé (écart dans le bruit) ;
+  - gemmes de Vitesse 10 % : −0,87 s, **mais** l'effet de la Vitesse (vitesse d'animation ?) n'est sourcé nulle part : hypothèse pure.
+- **Équipe théorique** : l'équipe avec Thalia testée par le simulateur (Lim Tae-gyu + Sian Halat + Thalia) ne fait pas mieux que la base (+0,09 s médian). La combinaison retenue ici (Son Kihoon + Sian Halat + Thalia) n'a pas été évaluée : demandé à Code. Le choix de Thalia reste théorique et non chiffré.
+- **Pour rendre le simulateur fiable** : le relevé complet des actions et de leur animation (SPEC_OPTIM §2) sur les 3 meilleures runs, sur le PC, dès que les téléchargements reprennent. D'ici là, rien du simulateur n'entre dans une vidéo.
