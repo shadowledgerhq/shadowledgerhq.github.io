@@ -116,3 +116,18 @@ Règle de Prompt (CONTEXTE §4, étape 4), détail côté Réseaux : `docs/resea
 - **Appel à l'action** : l'outro verticale (3 s) affiche `cta = {"fr": "Suis le classement chaque semaine", "en": "Follow for weekly rankings"}` (texte de RESEAUX.md ; la 2e moitié, « Classement complet sur le site », est déjà dans la ligne du site de l'outro) puis le site. « Commente X et je t'envoie… » : seulement après le lancement (outil d'envoi à choisir).
 - Exemple de test (copie de la vidéo BOT 2026-11-26 avec `liste`, `kw` et `cta`) : `videos/_exemples/bot/vertical_v4.json`. Reporté dans `videos/2026-11-26/bot/video.json` le 03/12.
 
+
+## 6. Critères « vidéo sûre » (avant toute publication, décision d'Alexis du 03/12/2026)
+
+Rien n'est publié tant qu'Alexis n'a pas donné son feu vert (CONTEXTE §2). Une vidéo n'est proposée à Alexis comme publiable que si **tous** les points sont remplis :
+
+1. **Classement** : chaque chrono / score affiché est `confidence: sur` (confirmé sur l'écran Results ou de palier) ; aucun badge « à vérifier », aucun millième manquant (`19.5xx`), aucune semaine douteuse.
+2. **Semaine en cours** : données de la semaine annoncée (pas une reprise d'une semaine passée, sauf vidéo explicitement « retour sur »).
+3. **Chasseurs identifiés** sur les rotations montrées (aucun « inconnu » / « non identifié »).
+4. **Builds du top 3 relus** (discussion 2) ; aucun champ « non lu » dans la scène `build`.
+5. **Équipe théorique** (scène `team`) présente, chaque choix sourcé (slagate.com d'abord) ; gain affiché seulement avec son calcul.
+6. **Estimations** : chacune signalée à l'écran ET justifiée ; aucune donnée de jeu sans source datée.
+7. **Bandeau** : `status` passe de `essai-interne` à `publiable` (le bandeau « ESSAI INTERNE » disparaît) seulement quand 1 à 6 sont remplis.
+8. **Rendu** : mp4 FR et EN contrôlés image par image (2 i/s) : zone sûre verticale (y 130-1536, x ≤ 940), aucun texte superposé ou coupé, noms CJK lisibles.
+9. **Voix** FR et EN (échantillon d'Alexis, CONTEXTE §9) et piste son ; sinon sous-titres seuls, à valider par Alexis.
+10. **Relecture** : narration passée à `anti-ai-writing` ; Alexis a vu la vidéo.

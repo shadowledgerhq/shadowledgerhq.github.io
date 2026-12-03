@@ -15,6 +15,7 @@
 - Vidéo BOT S21-1 quand Classements signale des runs S21 (contrôle du 03/12)
 - Voix FR/EN quand l'échantillon d'Alexis sera fourni (CONTEXTE §9)
 - 1res vidéos POC et GB sur données réelles après le gel du 03/12
+- Critères « vidéo sûre » : `videos/GABARIT.md` §6 (03/12) ; clip BOT 26/11 : FR et EN contrôlés à 2 i/s (zone sûre OK), non publiable (1-5, 7, 9 non remplis)
 ## Besoin d'Alexis
 - Avis sur la vidéo d'essai (rythme, lisibilité)
 ## Demandes de modif du skill
