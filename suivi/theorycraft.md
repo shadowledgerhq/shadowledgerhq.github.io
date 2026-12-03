@@ -18,7 +18,8 @@
 - Critères « vidéo sûre » : `videos/GABARIT.md` §6 (03/12) ; clip BOT 26/11 : FR et EN contrôlés à 2 i/s (zone sûre OK), non publiable (1-5, 7, 9 non remplis)
 - Partie theorycraft (gabarit §7, 03/12) : BOT 26/11 = équipe Ténèbres (Son Kihoon déduit, Sian Halat lu, soutien Isla/Lee Bora déduit → Thalia théorique), buffs ≥ 20 s > combat 19,5 s ; dossier `videos/2026-11-26/bot/theorycraft.md` ; 5 défauts de rendu → Code (§8, 03/12)
 - mp4 BOT 26/11 avec theorycraft rendus (fichiers du projet) ; reste : `team` vertical sous le mot-clé → Code. SPEC_OPTIM v2 (`videos/_optim/`, inventaire de tous les leviers de la base) envoyée à Code le 03/12
-- Optim v2 lue (03/12) : modèle non fidèle (base au plus tôt 12,7 s), seuls des Δ relatifs tiennent ; rien du simulateur dans une vidéo avant le relevé d'actions (SPEC_OPTIM §2) ; équipe Thalia à évaluer → Code
+- Optim v2 lue (03/12) : modèle non fidèle (12,7 s), seuls des Δ relatifs tiennent ; équipe Thalia : −0,33 s médian, non démontré
+- Theorycraft chiffré (03/12) : theorycraft.md §8 rotation à la seconde (M/S/E), §9 chaque changement chiffré ; scènes `tc_rotation` et `tc_changements` (5 lignes max avec note) ; mp4 horizontal 191 s rendus. Attendu : Lee Bora au simulateur (Code §8), valeur Beste (BDD §9)
 ## Besoin d'Alexis
 - Avis sur la vidéo d'essai (rythme, lisibilité)
 ## Demandes de modif du skill

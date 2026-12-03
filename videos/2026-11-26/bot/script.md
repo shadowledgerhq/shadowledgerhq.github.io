@@ -154,7 +154,31 @@ Sources : data/builds/2026-11-12/bot/bot-2026-11-12-znpyCNWml3I-1.json ; data/bu
 
 Sources : data/db/artifact_sets.json ; data/db/hunters.json ; data/runs/2026-11-12/bot.json
 
-## 13. tc_pistes — 124-138 s (14 s, type `points`)
+## 13. tc_rotation — 124-144 s (20 s, type `tableau`)
+
+**Storyboard** : Tableau 5 lignes (au-delà, la note recouvre la ligne des sources), colonne Instant en avant ; badge « à vérifier » sur les instants théoriques (Rockpasa, soutien Son Kihoon, ultime SJW). Détail : theorycraft.md §8.
+
+| t | FR | EN | Mot-clé (FR / EN) |
+| --- | --- | --- | --- |
+| 0.3 | Voici la rotation à la seconde. Sans badge, c'est mesuré sur la run de 홀맨. Avec badge, c'est notre proposition. | Here is the rotation to the second. No badge means measured on 홀맨's run. A badge means our proposal. | À la seconde / To the second |
+| 7.0 | Rockpasa a 5 secondes de délai. Lancé à zéro, son Bris tombe vers 5 secondes, encore en phase 1. Les phases 2 et 3 durent à peine 5 secondes : il y arriverait trop tard. | Rockpasa has a 5-second delay. Cast at zero, its Break lands near 5 seconds, still in phase 1. Phases 2 and 3 last barely 5 seconds: it would land too late. | Phase 1 / Phase 1 |
+| 14.0 | Le Poison bleu ajoute 2,5 % d'attaque par seconde : l'ultime de SJW gagne à venir tard. | Blue Poison adds 2.5% attack per second: SJW's ultimate gains from coming late. | +2,5 %/s / +2.5%/s |
+
+Sources : data/rotations/2026-11-12/bot/YSJFLd_OXww.json ; data/db/hunters.json ; data/db/artifact_sets.json ; data/db/remnant_powers.json
+
+## 14. tc_changements — 144-164 s (20 s, type `tableau`)
+
+**Storyboard** : Tableau 5 lignes (au-delà, la note recouvre la ligne des sources), colonne Changement en avant ; badge sur tout ce qui vient du modèle ou n'est pas testé ; Brute et rémanents sans badge (texte du jeu). Détail : theorycraft.md §9.
+
+| t | FR | EN | Mot-clé (FR / EN) |
+| --- | --- | --- | --- |
+| 0.3 | Chaque changement, avec les chiffres du jeu. Thalia apporte plus que Lee Bora sur le papier, mais le simulateur ne tranche pas. | Every swap, with the game's numbers. On paper Thalia brings more than Lee Bora, but the simulator can't decide. | Non tranché / Undecided |
+| 8.0 | Les quatre rémanents ont le même texte en BOT : 7000 %, 5 secondes de délai, un Bris. Seule l'animation peut les départager. | The four remnants share the same text in BOT: 7000%, a 5-second delay, one Break. Only the animation can split them. | Identiques / Identical |
+| 14.5 | Retirer le rémanent coûte environ 2,5 secondes dans le modèle. Le reste se joue au dixième. | Dropping the remnant costs about 2.5 seconds in the model. The rest is a matter of tenths. | +2,5 s / +2.5 s |
+
+Sources : data/db/hunters.json ; data/db/shadows.json ; data/db/remnant_powers.json ; videos/2026-11-26/bot/optim/_rapport.md
+
+## 15. tc_pistes — 164-178 s (14 s, type `points`)
 
 **Storyboard** : 4 cartes ; étiquette THÉORIQUE sur les 3 premières.
 
@@ -173,7 +197,7 @@ Estimations : points[0], points[1], points[2]
 
 Sources : videos/2026-11-26/bot/theorycraft.md ; data/rotations/2026-11-12/_rapport.md
 
-## 14. limites — 138-146 s (8 s, type `points`)
+## 16. limites — 178-186 s (8 s, type `points`)
 
 **Storyboard** : 3 lignes avec icône « en attente ».
 
@@ -187,10 +211,10 @@ Texte à l'écran :
 - Aucun chrono du top 5 confirmé sur l'écran Results. / *No top 5 time confirmed on the Results screen.*
 - Gain de temps de l'équipe théorique : non calculé. / *Theory team time gain: not calculated.*
 
-## 15. outro — 146-151 s (5 s, type `outro`)
+## 17. outro — 186-191 s (5 s, type `outro`)
 
 **Storyboard** : Outro 5 s (RESEAUX.md §4) : logo à gauche, 2 emplacements vides à droite pour l'écran de fin YouTube, comptes et site en bas, crédits des joueurs.
 
 Appel à l'action (outro verticale) : Suis le classement chaque semaine / *Follow for weekly rankings*
 
-Durée totale : 151 s.
+Durée totale : 191 s.

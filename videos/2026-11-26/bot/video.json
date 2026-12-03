@@ -850,6 +850,304 @@
    ]
   },
   {
+   "id": "tc_rotation",
+   "type": "tableau",
+   "duration": 20,
+   "title": {
+    "fr": "La rotation, à la seconde",
+    "en": "The rotation, to the second"
+   },
+   "columns": [
+    {
+     "key": "t",
+     "head": {
+      "fr": "Instant",
+      "en": "Time"
+     },
+     "fmt": "texte",
+     "accent": true
+    },
+    {
+     "key": "action",
+     "head": {
+      "fr": "Action",
+      "en": "Action"
+     },
+     "fmt": "texte"
+    },
+    {
+     "key": "chiffre",
+     "head": {
+      "fr": "Chiffre clé",
+      "en": "Key number"
+     },
+     "fmt": "texte"
+    }
+   ],
+   "rows": [
+    {
+     "rang": 1,
+     "t": "0 s",
+     "action": {
+      "fr": "Rockpasa (invocation)",
+      "en": "Rockpasa (summon)"
+     },
+     "chiffre": {
+      "fr": "5 s de délai → Bris vers 5 s",
+      "en": "5 s delay → Break near 5 s"
+     },
+     "etat": "a_verifier"
+    },
+    {
+     "rang": 2,
+     "t": "≤ 2 s",
+     "action": {
+      "fr": "Son Kihoon : soutien",
+      "en": "Son Kihoon: support"
+     },
+     "chiffre": {
+      "fr": "Ténèbres subis +30 %, 30 s",
+      "en": "Dark taken +30%, 30 s"
+     },
+     "etat": "a_verifier"
+    },
+    {
+     "rang": 3,
+     "t": "4,4 s",
+     "action": {
+      "fr": "Relais (Chair noble)",
+      "en": "Tag out (Noble Flesh)"
+     },
+     "chiffre": {
+      "fr": "dégâts +20 % jusqu'à 24,4 s",
+      "en": "damage +20% until 24.4 s"
+     }
+    },
+    {
+     "rang": 4,
+     "t": "≈ 13,7 s",
+     "action": {
+      "fr": "SJW : ultime",
+      "en": "SJW: ultimate"
+     },
+     "chiffre": {
+      "fr": "Poison bleu : ATQ +32,5 %",
+      "en": "Blue Poison: Atk +32.5%"
+     },
+     "etat": "a_verifier"
+    },
+    {
+     "rang": 5,
+     "t": "15,9 s",
+     "action": {
+      "fr": "Ultime du chasseur",
+      "en": "Hunter ultimate"
+     },
+     "chiffre": {
+      "fr": "1 seule fois (recharge 45 s)",
+      "en": "once only (45 s cooldown)"
+     }
+    }
+   ],
+   "footnote": {
+    "fr": "Sans badge : mesuré sur 홀맨. Badge : instant théorique ou estimé.",
+    "en": "No badge: measured on 홀맨. Badge: theoretical or estimated time."
+   },
+   "narration": [
+    {
+     "t": 0.3,
+     "fr": "Voici la rotation à la seconde. Sans badge, c'est mesuré sur la run de 홀맨. Avec badge, c'est notre proposition.",
+     "en": "Here is the rotation to the second. No badge means measured on 홀맨's run. A badge means our proposal.",
+     "kw": {
+      "fr": "À la seconde",
+      "en": "To the second"
+     }
+    },
+    {
+     "t": 7.0,
+     "fr": "Rockpasa a 5 secondes de délai. Lancé à zéro, son Bris tombe vers 5 secondes, encore en phase 1. Les phases 2 et 3 durent à peine 5 secondes : il y arriverait trop tard.",
+     "en": "Rockpasa has a 5-second delay. Cast at zero, its Break lands near 5 seconds, still in phase 1. Phases 2 and 3 last barely 5 seconds: it would land too late.",
+     "kw": {
+      "fr": "Phase 1",
+      "en": "Phase 1"
+     }
+    },
+    {
+     "t": 14.0,
+     "fr": "Le Poison bleu ajoute 2,5 % d'attaque par seconde : l'ultime de SJW gagne à venir tard.",
+     "en": "Blue Poison adds 2.5% attack per second: SJW's ultimate gains from coming late.",
+     "kw": {
+      "fr": "+2,5 %/s",
+      "en": "+2.5%/s"
+     }
+    }
+   ],
+   "storyboard": "Tableau 5 lignes (au-delà, la note recouvre la ligne des sources), colonne Instant en avant ; badge « à vérifier » sur les instants théoriques (Rockpasa, soutien Son Kihoon, ultime SJW). Détail : theorycraft.md §8.",
+   "sources": [
+    "data/rotations/2026-11-12/bot/YSJFLd_OXww.json",
+    "data/db/hunters.json",
+    "data/db/artifact_sets.json",
+    "data/db/remnant_powers.json"
+   ]
+  },
+  {
+   "id": "tc_changements",
+   "type": "tableau",
+   "duration": 20,
+   "title": {
+    "fr": "Chaque changement, chiffré",
+    "en": "Every swap, in numbers"
+   },
+   "columns": [
+    {
+     "key": "t",
+     "head": {
+      "fr": "Changement",
+      "en": "Swap"
+     },
+     "fmt": "texte",
+     "accent": true
+    },
+    {
+     "key": "action",
+     "head": {
+      "fr": "Chiffres (texte du jeu)",
+      "en": "Numbers (game text)"
+     },
+     "fmt": "texte"
+    },
+    {
+     "key": "chiffre",
+     "head": {
+      "fr": "Verdict",
+      "en": "Verdict"
+     },
+     "fmt": "texte"
+    }
+   ],
+   "rows": [
+    {
+     "rang": 1,
+     "t": {
+      "fr": "Isla → Thalia",
+      "en": "Isla → Thalia"
+     },
+     "action": {
+      "fr": "subis +20 %, critique +25 % / +40 %",
+      "en": "taken +20%, crit +25% / +40%"
+     },
+     "chiffre": {
+      "fr": "non démontré",
+      "en": "not proven"
+     },
+     "etat": "a_verifier"
+    },
+    {
+     "rang": 2,
+     "t": {
+      "fr": "Isla → Lee Bora",
+      "en": "Isla → Lee Bora"
+     },
+     "action": {
+      "fr": "subis +15 %, SJW ATQ/crit +12 %",
+      "en": "taken +15%, SJW Atk/crit +12%"
+     },
+     "chiffre": {
+      "fr": "non testé",
+      "en": "not tested"
+     },
+     "etat": "a_verifier"
+    },
+    {
+     "rang": 3,
+     "t": {
+      "fr": "Beste → Lames",
+      "en": "Beste → Blades"
+     },
+     "action": {
+      "fr": "ATQ +7 % au lieu de pén. +8 %",
+      "en": "Atk +7% instead of pen. +8%"
+     },
+     "chiffre": {
+      "fr": "−0,14 s (modèle)",
+      "en": "−0.14 s (model)"
+     },
+     "etat": "a_verifier"
+    },
+    {
+     "rang": 4,
+     "t": {
+      "fr": "Rockpasa → Baran",
+      "en": "Rockpasa → Baran"
+     },
+     "action": {
+      "fr": "même 7000 %, 5 s, Bris",
+      "en": "same 7000%, 5 s, Break"
+     },
+     "chiffre": {
+      "fr": "identiques en BOT",
+      "en": "identical in BOT"
+     }
+    },
+    {
+     "rang": 5,
+     "t": {
+      "fr": "Sans rémanent",
+      "en": "No remnant"
+     },
+     "action": {
+      "fr": "un Bris tout-puissant en moins",
+      "en": "one almighty Break fewer"
+     },
+     "chiffre": {
+      "fr": "+2,5 s (modèle)",
+      "en": "+2.5 s (model)"
+     },
+     "etat": "a_verifier"
+    }
+   ],
+   "footnote": {
+    "fr": "Modèle non fidèle : seuls les écarts entre variantes sont lisibles.",
+    "en": "Model not faithful: only gaps between variants can be read."
+   },
+   "narration": [
+    {
+     "t": 0.3,
+     "fr": "Chaque changement, avec les chiffres du jeu. Thalia apporte plus que Lee Bora sur le papier, mais le simulateur ne tranche pas.",
+     "en": "Every swap, with the game's numbers. On paper Thalia brings more than Lee Bora, but the simulator can't decide.",
+     "kw": {
+      "fr": "Non tranché",
+      "en": "Undecided"
+     }
+    },
+    {
+     "t": 8.0,
+     "fr": "Les quatre rémanents ont le même texte en BOT : 7000 %, 5 secondes de délai, un Bris. Seule l'animation peut les départager.",
+     "en": "The four remnants share the same text in BOT: 7000%, a 5-second delay, one Break. Only the animation can split them.",
+     "kw": {
+      "fr": "Identiques",
+      "en": "Identical"
+     }
+    },
+    {
+     "t": 14.5,
+     "fr": "Retirer le rémanent coûte environ 2,5 secondes dans le modèle. Le reste se joue au dixième.",
+     "en": "Dropping the remnant costs about 2.5 seconds in the model. The rest is a matter of tenths.",
+     "kw": {
+      "fr": "+2,5 s",
+      "en": "+2.5 s"
+     }
+    }
+   ],
+   "storyboard": "Tableau 5 lignes (au-delà, la note recouvre la ligne des sources), colonne Changement en avant ; badge sur tout ce qui vient du modèle ou n'est pas testé ; Brute et rémanents sans badge (texte du jeu). Détail : theorycraft.md §9.",
+   "sources": [
+    "data/db/hunters.json",
+    "data/db/shadows.json",
+    "data/db/remnant_powers.json",
+    "videos/2026-11-26/bot/optim/_rapport.md"
+   ]
+  },
+  {
    "id": "tc_pistes",
    "type": "points",
    "duration": 14,

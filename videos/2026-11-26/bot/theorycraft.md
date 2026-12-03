@@ -72,5 +72,47 @@ Source : `videos/2026-11-26/bot/optim/_rapport.md` (500 tirages, graine 20261203
   - le rémanent (Rockpasa) compte : +2,5 s sans lui (médiane) ;
   - ombre chef : Blades −0,14 s, toutes les autres dans ±0,3 s de Beste, qui reste le choix observé (écart dans le bruit) ;
   - gemmes de Vitesse 10 % : −0,87 s, **mais** l'effet de la Vitesse (vitesse d'animation ?) n'est sourcé nulle part : hypothèse pure.
-- **Équipe théorique** : l'équipe avec Thalia testée par le simulateur (Lim Tae-gyu + Sian Halat + Thalia) ne fait pas mieux que la base (+0,09 s médian). La combinaison retenue ici (Son Kihoon + Sian Halat + Thalia) n'a pas été évaluée : demandé à Code. Le choix de Thalia reste théorique et non chiffré.
+- **Équipe théorique** : l'équipe avec Thalia testée par le simulateur (Lim Tae-gyu + Sian Halat + Thalia) ne fait pas mieux que la base (+0,09 s médian). La combinaison retenue ici (Son Kihoon + Sian Halat + Thalia), évaluée le 03/12 contre la base (Isla Wright) optimisée pareil : Δ médian −0,33 s, 5-95 % −3,25 / +0,18 s, meilleure dans moins de 95 % des tirages → **pas d'écart démontré**. Le choix de Thalia reste théorique.
 - **Pour rendre le simulateur fiable** : le relevé complet des actions et de leur animation (SPEC_OPTIM §2) sur les 3 meilleures runs, sur le PC, dès que les téléchargements reprennent. D'ici là, rien du simulateur n'entre dans une vidéo.
+
+## 8. Rotation à la seconde (mesuré / sourcé / estimé)
+Légende : **M** = mesuré sur 홀맨 (`data/rotations/2026-11-12/bot/YSJFLd_OXww.json`, 3 instants sur 10 interpolés depuis le temps vidéo) ; **S** = chiffre du texte du jeu (`data/db/`, sources fandom/slagate/forum) ; **E** = estimé ou proposé, à vérifier. Phases : fin à 9,373 / 14,515 / 19,517 s (M).
+
+| Instant | Action | Statut | Chiffre et raison |
+|---|---|---|---|
+| 0 s | **Rockpasa** (proposé) | E | Pré-délai 5 s (S) → impact ≈ 5 s, dans la phase 1 (9,37 s). Phases 2 et 3 durent 5,14 et 5,00 s (M) : lancé à l'apparition du boss, l'impact tomberait à la toute fin de la phase. Seule la phase 1 laisse ≈ 4 s de combat après le Bris. Hypothèse : on ne peut pas lancer avant l'apparition du boss suivant. Instant réel du rémanent chez 홀맨 : non relevé. |
+| 0,5 s | SJW compétence 1 | M | Recharge 15 s → de nouveau prête à 15,5 s (phase 3). |
+| ≤ 2 s | **Son Kihoon : soutien** (proposé) | E | Zone 30 s : Ténèbres subis **+30 %**, ATQ du boss −25 % (S). Lancé à 2 s, elle couvre jusqu'à 32 s, donc tout le combat. Même geste = Arrogance glorieuse : taux critique équipe **+15 %**, 60 s (S, soutien ou ultime d'un briseur). Non vu dans les 10 actions relevées. |
+| 2,9 s | Son Kihoon compétence 1 | M (porteur déduit) | Zone 30 s : Ténèbres subis +5 % (+10 % à A3) (S). Couvre jusqu'à 32,9 s. |
+| 4,4 s | Relais vers le soutien | M | Chair noble 8 : relais ou soutien → [Gloire] dégâts équipe **+20 %**, 20 s → jusqu'à 24,4 s, au-delà de la fin (S). Gagner 1 s ici = 1 s de plus sous +20 % ; au plus tôt possible. |
+| 9,9 s | Compétence 2 (porteur à vérifier) | M | Recharge 14 s. |
+| 12,9 s | Relais | M | — |
+| ≈ 13,7 s | SJW ultime | E (instant estimé) | Poison bleu 8 : ATQ et DÉF **+2,5 %/s**, 30 cumuls max (S). À 13,7 s : 13 cumuls = +32,5 % ; à 2 s : +5 % ; à 19 s : +47,5 %. Hypothèse : cumuls depuis le début du combat, conservés aux relais (« permanent »). L'ultime gagne à venir tard, tant qu'il ne retarde pas la fin de phase. |
+| 15,5 s | Relais | M | — |
+| 15,9 s | Ultime du chasseur | M | Recharge 45 s (S) : une seule fois par run. |
+| 18,4 s | Relais, puis SJW compétence 2 | M | — |
+
+**Ce que disent les chiffres** (S, déduction E) :
+- Recharges face à 19,5 s : ultimes 45 s, soutiens 25 s, QTE 20 s, Sian compétence 2 22 s → **une fois chacun** ; Son Kihoon compétences 15 s → deux fois au plus (0 et 15 s). L'ordre compte plus que la répétition.
+- Esprit combatif s'active à 40 s (game_rules) : jamais atteint dans une run de 19,5 s.
+- Son Kihoon (passif, S) : quand l'équipe met le boss en Bris, durée du Bris +3 s, jauges de noyau et de puissance de Kihoon remplies à 100 %, [Posture de combat] Ténèbres +20 %. Le Bris de Rockpasa à ≈ 5 s rend donc l'ultime de Kihoon disponible dès la phase 1 (E ; chez 홀맨 un ultime de chasseur part à 15,9 s).
+- Kamish 8 : 1re surcharge → +40 % compétences de noyau, de base et ultime, 20 s, recharge 20 s (S). Déclenchée à t, couvre jusqu'à t + 20 s ≥ 19,5 s : chaque seconde de retard au départ est perdue (instant de la 1re surcharge non relevé).
+
+## 9. Chaque ajout ou retrait, chiffré
+Le simulateur n'est **pas fidèle** (base rejouée en 12,7 s au lieu de 19,5 s, `optim/_rapport.md`) : ses Δ ne valent qu'entre variantes. Aucune formule de dégâts n'est sourcée : les % ci-dessous ne se convertissent pas en secondes.
+
+| Changement | Ce que dit le texte du jeu (S) | Δ simulateur | Verdict |
+|---|---|---|---|
+| Isla Wright → **Thalia** | Soutien : surcharge Ténèbres de SJW +15 %, [Polline] noyau et compétences de base Ténèbres +15 %, 30 s. A1 : [Fatale] dégâts subis +10 % (A5 **+20 %**, 40 s), [Applauso] SJW + Ténèbres critique +10 % / dégâts critiques +20 % (A5 **+25 % / +40 %**, 40 s), [Fioritura] Ténèbres +20 % (A3 +25 %, 40 s). Coût : Fatale demande son attaque de noyau, Applauso sa compétence 2, Fioritura son ultime → 3 actions de Thalia à caser dans 19,5 s. [Venerata] (ATQ +20 %) vise un « Buster » Ténèbres : Sian est accumulateur, effet peut-être perdu (E). | −0,33 s médian (−3,25 / +0,18) | Non démontré |
+| Isla Wright → **Lee Bora** | Soutien : [Charme] dégâts subis **+15 %**, 30 s ; équipe 100 % Ténèbres → ATQ, taux et dégâts critiques de SJW **+12 %**. Compétence 1 : cercle Ténèbres +10 % (210 s) aux alliés dedans. A3 : ATQ Ténèbres +5 % ×2, 30 s. | non testé (demandé à Code) | À tester. À A0, Lee Bora donne plus que Thalia sur SJW (+12 % ATQ/crit contre surcharge +15 %) ; à A5, Thalia dépasse Lee Bora sur chaque ligne comparable (subis +20 % contre +15 %, crit +25/+40 contre +12/+12) (E) |
+| Ce qu'Isla apporte et qu'on perd | A2 : **Vitesse équipe +10 %**, ATQ Ténèbres +12 % de sa DÉF de base ; A4 : Ténèbres +3 % par chasseur Ténèbres (×3 = +9 %) ; compétence 2 [Tour] Ténèbres +10 %, 16 s (A1) ; [Mort] ultimes Ténèbres +12 %, 16 s. | — | Si la Vitesse accélère les animations (hypothèse du levier « gemmes »), perdre Isla coûte ses +10 %. |
+| Beste → Lames | Pén. déf. +8 % → ATQ +7 % (général). | −0,14 s (≥ 95 % des tirages) | Indicatif seulement : l'ATQ +7 % s'ajoute à Poison bleu (+32,5 % à 13 s), l'écart se dilue. Garder Beste (4/4 observé) tant que le modèle n'est pas fidèle. |
+| Beste → Uros / Kaisel / Igris | Ténèbres +9 % / ultime +9 % / taux critique +8 %. | −0,00 / +0,00 / −0,01 s | Dans le bruit. |
+| Beste → Tusk | Attaque de noyau +40 %. | +0,26 s médian | Moins bien : peu d'attaques de noyau dans la rotation relevée. |
+| Beste → Brute | Eau +9 %. | — | **À écarter** : équipe 100 % Ténèbres, bonus nul. |
+| Rockpasa → Baran / Légia / Yogmund | Texte identique : 7000 % ATQ, pré-délai 5 s, 1 utilisation, Bris tout-puissant ; le +500 % ne vaut que dans un étage précis de l'Atelier de la lumière brillante, pas en BOT. Seule différence : renversement (Baran) ou en l'air (autres). | — | **Identiques sur le papier** ; seule la durée d'animation (non mesurée) peut les départager. |
+| Sans rémanent | Un Bris tout-puissant en moins ; le boss en Bris subit « nettement plus » de dégâts (note Netmarble, sans chiffre). | +2,46 s médian | À garder. |
+| Sets permutés | Chaque bonus 8 pièces exige sa classe : Poison bleu sur SJW (+120 % dégâts), Arrogance sur briseur (dégâts crit +40 %, taux crit équipe +15 %), Kamish sur accumulateur (surcharge +50 %, faiblesse élémentaire équipe +20 %), Chair noble sur soutien. Hors de sa classe, la clause saute. | +2 à +4 s | Garder l'attribution observée. |
+| Gemmes Vitesse 10 % | Effet de la Vitesse non sourcé. | −0,87 s (≥ 95 %) | Hypothèse pure, pas dans la vidéo. |
+
+Limites : valeurs au rang « général » et à A5 supposés (compte max) ; la base marque `null` pour Beste au rang général alors que le texte donne 8 % (signalé à Base de données).
