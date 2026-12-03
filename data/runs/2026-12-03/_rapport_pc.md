@@ -15,3 +15,28 @@ Un bloc par passage PC, le plus récent en bas, jamais effacé. Le passage GitHu
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
 - Sous-titres en attente : 15 avant la règle → 11 après (3 inutiles : hors sujet ou score déjà lu ; 1 rejetée(s) sur le titre)
+
+<!-- passage-pc pc-daily 2026-12-03T19:54:24.968873+00:00 -->
+## Passage pc-daily — 2026-12-03 20:54 (Paris)
+
+- Top 10 couvert : non (5 vidéos candidates au top 10 restantes)
+- **Passage complet : non** (JtqU8nEU1mE : images : Command '['ffmpeg', '-nostdin', '-v', 'error', '-skip_frame', 'nokey', '-ss', '0', '-t', '1285', '-i', 'C:\\Users\\moniq\\AppData\\Local\\Temp\\tmp14f03iva\\JtqU8nEU1mE.webm', '-vf', 'fps=1/10,scale=-2:720', '-q:v', '2', 'C:\\Users\\moniq\\AppData\\Local\\Temp\\tmp14f03iva/f0_%04d.png']' timed out after 300 seconds)
+- Vidéos traitées ce passage : 8 · en_cours restantes : 10 (dont 7 à traiter par le PC)
+- Erreurs bloquantes : JtqU8nEU1mE : images : Command '['ffmpeg', '-nostdin', '-v', 'error', '-skip_frame', 'nokey', '-ss', '0', '-t', '1285', '-i', 'C:\\Users\\moniq\\AppData\\Local\\Temp\\tmp14f03iva\\JtqU8nEU1mE.webm', '-vf', 'fps=1/10,scale=-2:720', '-q:v', '2', 'C:\\Users\\moniq\\AppData\\Local\\Temp\\tmp14f03iva/f0_%04d.png']' timed out after 300 seconds
+- Lancement : manuel
+- Durée du passage : 104 min
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
+- Sous-titres en attente : 12 avant la règle → 9 après (6 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Résumé GB : qXP0zbsJjxw · Ahmad1195 · aucun Results lu · 205 RC à vérifier · score provisoire (titre) : 205 rc
+- Résumé GB : xwvJCnBHrqU · Results lu (230-289 s) · pas classée
+- Résumé GB : pqw3q_sOO9U · RaidenShadow · Results lu (90-120 s) · 175 RC à vérifier · publiée juste après le reset : semaine précédente ?
+- Résumé GB : JypGHz1DBZg · Results lu (260-269 s) · pas classée
+- Résumé GB : wJ6zC6RxXow · Willian · Results lu (230-289 s) · 205 RC à vérifier · contrôle sans Hunter Rank : boss illisible
+
+<!-- passage-pc pc-daily 2026-12-03T20:30:07.863605+00:00 -->
+## Passage pc-daily — 2026-12-03 21:30 (Paris)
+
+- **Passage complet : non** (passage refusé : un autre passage PC tourne déjà (daily (PID 5096, depuis 36 min)))
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : passage refusé : un autre passage PC tourne déjà (daily (PID 5096, depuis 36 min))

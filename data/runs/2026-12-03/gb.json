@@ -19,22 +19,22 @@
       ],
       "unit": "rage_count"
     },
-    "score_source": "titre",
+    "score_source": "video-complete",
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "score provisoire (titre) : 205RC; autres candidats : 202RC; description : 203 RC; une seule run trouvée; boss non contrôlé",
+    "notes": "contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); contrôle sans Hunter Rank : Player's Score illisible; une seule run trouvée; boss non contrôlé",
     "runs_detail": [
       {
         "video_id": "wJ6zC6RxXow",
         "published_at": "2026-12-03T17:44:56+01:00",
-        "t": null,
+        "t": 230,
         "stage": null,
         "team": null,
-        "score_source": "titre",
+        "score_source": "video-complete",
         "exact": false,
-        "damage": 97200000000000,
-        "damage_exact": false,
+        "damage": 97203285808788,
+        "damage_exact": true,
         "element": null,
         "element_source": null
       }
@@ -77,7 +77,8 @@
         "damage": 96300000000000,
         "damage_exact": false,
         "element": null,
-        "element_source": null
+        "element_source": null,
+        "hud_rage_count": 159
       }
     ]
   },
@@ -118,7 +119,8 @@
         "damage": 18000000000000,
         "damage_exact": false,
         "element": null,
-        "element_source": null
+        "element_source": null,
+        "hud_rage_count": 150
       }
     ]
   }
