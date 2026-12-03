@@ -111,7 +111,7 @@ def test_gb_egalite_departagee_par_les_degats():
                 lec("b1", "UCB", "gb", 167, team=1, damage=18 * T), lec("b2", "UCB", "gb", 165, team=2, damage=16 * T, jour=12),
                 lec("c1", "UCC", "gb", 170, team=1, damage=1 * T), lec("c2", "UCC", "gb", 170, team=2, damage=1 * T)]
     d = preparer(lectures)
-    calculer(W, d, CONFIG, HORLOGE)
+    calculer(W, d, {**CONFIG, "gb": {**CONFIG["gb"], "coherence_rc": {"actif": False}}}, HORLOGE)   # v53 : dégâts fictifs, hors courbe RC
     assert [(l["channel_id"], l["score"]["total"], l["rank"]) for l in lire(d, "gb")] == [("UCC", 340, 1), ("UCB", 332, 2), ("UCA", 332, 3)]
     # égalité de RC et de dégâts : published_at le plus récent le plus tôt (§4.2) ; `_degats` n'est jamais écrit
     assert all("_degats" not in l for l in lire(d, "gb"))

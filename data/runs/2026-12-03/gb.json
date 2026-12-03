@@ -23,7 +23,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); contrôle sans Hunter Rank : Player's Score illisible; une seule run trouvée; boss non contrôlé",
+    "notes": "contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); contrôle sans Hunter Rank : Player's Score illisible; RC cohérent avec les dégâts (attendu ≈ 205); une seule run trouvée; boss non contrôlé",
     "runs_detail": [
       {
         "video_id": "wJ6zC6RxXow",
@@ -64,7 +64,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "score provisoire (titre) : 205 rc; une seule run trouvée; boss non contrôlé",
+    "notes": "score provisoire (titre) : 205 rc; RC cohérent avec les dégâts (attendu ≈ 205); une seule run trouvée; boss non contrôlé",
     "runs_detail": [
       {
         "video_id": "qXP0zbsJjxw",
@@ -79,6 +79,49 @@
         "element": null,
         "element_source": null,
         "hud_rage_count": 159
+      }
+    ]
+  },
+  {
+    "run_id": "gb-2026-12-03-JypGHz1DBZg",
+    "week": "2026-12-03",
+    "mode": "gb",
+    "channel_id": "UCyTU8kbUMk8QjPdQjPhMD9w",
+    "player": "not rimuru play",
+    "channel": "not rimuru play",
+    "video_id": "JypGHz1DBZg",
+    "video_ids": [
+      "JypGHz1DBZg"
+    ],
+    "published_at": "2026-12-03T12:00:38+01:00",
+    "lang": "en",
+    "score": {
+      "total": 188,
+      "runs": [
+        188
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "lecture fusionnée (8 images); conflit de lecture : player_score; RC choisi par cohérence avec les dégâts : 188 (attendu ≈ 188); une seule run trouvée; boss non contrôlé",
+    "runs_detail": [
+      {
+        "video_id": "JypGHz1DBZg",
+        "published_at": "2026-12-03T12:00:38+01:00",
+        "t": 260,
+        "stage": "Dargo, he Horn of e Azure Sea - i oe.",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": false,
+        "damage": 36716078012799,
+        "damage_exact": false,
+        "element": "dark",
+        "element_source": "titre",
+        "hud_rage_count": 160,
+        "damage_source": "hud"
       }
     ]
   },
@@ -106,7 +149,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "publiée juste après le reset : semaine précédente ?; score provisoire (titre) : Rage: 175; une seule run trouvée; boss non contrôlé",
+    "notes": "publiée juste après le reset : semaine précédente ?; score provisoire (titre) : Rage: 175; RC cohérent avec les dégâts (attendu ≈ 175); une seule run trouvée; boss non contrôlé",
     "runs_detail": [
       {
         "video_id": "pqw3q_sOO9U",

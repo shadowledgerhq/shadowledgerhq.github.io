@@ -130,6 +130,8 @@
   "rage_count_mots": ["rage"],
   "_rage_count_mots": "Libellés du Rage Count en plus de « RC » et « Rage Count » : « rage » (v22 : `Rage: 159`, `159 Rage`, jamais `Boss Rage`) ; coréen et japonais [À CONFIRMER] sur capture (SPEC §2.2).",
   "gb": {
+    "coherence_rc": {"actif": true, "pente": 40.82, "ordonnee": -365.99, "tolerance": 1.5, "paires_min": 3, "degats_min": 1e11,
+                     "_doc": "v53 (03/12) : relation EMPIRIQUE RC = ordonnee + pente x log10(dégâts), écart max 0,8 RC sur 46 lectures GB du 19/11 au 03/12 [À VÉRIFIER : aucune source officielle]. Ordonnée recalée chaque semaine (médiane, >= paires_min paires concordantes). Sert à départager un RC en conflit de lecture (seul candidat voté compatible) et à signaler un RC hors courbe (une lecture sûre hors courbe passe à vérifier). Voir pipeline/coherence_gb.py."},
     "record_tolerance_minutes": 60,
     "record_tolerance_jours_minutes": 1440,
     "record_tolerance_min_minutes": 1,
