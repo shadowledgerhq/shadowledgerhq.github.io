@@ -844,7 +844,8 @@ def s_team(video, sc, lang, t, ctx):
     cols = sc["columns"]
     n_cases = sum(len(c["slots"]) for c in cols)
     if VERT:
-        x_a, x_b, y_a, y_fin = 40, 930, 480, 1130 if sc.get("gain") else 1300
+        x_a, x_b, y_a = 40, 930, 480
+        y_fin = BAS_CONTENU_VERT - (170 if sc.get("gain") else 0)       # tout au-dessus du mot-clé (bande de contenu commune)
         par_ligne, larg_col = 1, x_b - x_a
     else:
         x_a, x_b, y_a, y_fin = 60, W - 60, 190, 680 if sc.get("gain") else 860
@@ -852,8 +853,8 @@ def s_team(video, sc, lang, t, ctx):
         par_ligne = max(1, int(larg_col // 420))
     # hauteur d'une case : tout doit tenir entre y_a et y_fin
     lignes_tot = sum(-(-len(c["slots"]) // par_ligne) for c in cols) if VERT else max(-(-len(c["slots"]) // par_ligne) for c in cols)
-    dispo = y_fin - y_a - 44 * (len(cols) if VERT else 1) - (50 if sc.get("rotation") else 0)
-    h_case = max(84, min(150, int(dispo / max(1, lignes_tot)) - 10))
+    dispo = y_fin - y_a - 44 * (len(cols) if VERT else 1) - ((80 if VERT else 50) if sc.get("rotation") else 0)   # vertical : rotation sur 2 lignes
+    h_case = max(70 if VERT else 84, min(150, int(dispo / max(1, lignes_tot)) - 10))
     avec_why = h_case >= 112
     k = 0
     y_col = y_a
@@ -883,7 +884,7 @@ def s_team(video, sc, lang, t, ctx):
             fn = tf(nom, 28, "Bold")
             d.text((x + 16, y + 32), nom, font=fn, fill=TXT)
             items = " · ".join(x_ for x_ in (nom_db(noms, "weapon", sl.get("weapon"), lang), nom_db(noms, "set", sl.get("set"), lang), nom_db(noms, "core", sl.get("core"), lang)) if x_)
-            if items:
+            if items and h_case >= 86:
                 li = wrap(d, items, tf(items, 17), cw - 32)
                 d.text((x + 16, y + 66), li[0] + ("…" if len(li) > 1 else ""), font=tf(items, 17), fill=MUTED)
             if avec_why and sl.get("why"):

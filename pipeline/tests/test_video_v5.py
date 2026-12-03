@@ -72,3 +72,18 @@ def test_images_tc_zone_sure_verticale():
         for f in imgs:
             a = np.asarray(Image.open(f).convert("L"))
             assert int((a[130:1536, 940:] > 90).sum()) == 0, f.name
+
+
+def test_team_vertical_au_dessus_du_mot_cle():
+    np = pytest.importorskip("numpy")
+    if not Path(rendu.F_INTER.format("Bold")).exists():
+        pytest.skip("police Inter absente")
+    v, sc = _scene("tc_team")
+    ancien = rendu.VERT
+    try:
+        rendu.VERT, (rendu.W, rendu.H) = True, (1080, 1920)
+        a = np.asarray(rendu.s_team(v, dict(sc, narration=[]), "fr", 60.0, {"db": rendu.charger_noms(str(RACINE))}).convert("L"))
+    finally:
+        rendu.VERT = ancien
+        rendu.W, rendu.H = (1080, 1920) if ancien else (1920, 1080)
+    assert int((a[rendu.BAS_CONTENU_VERT:1536] > 90).sum()) == 0
