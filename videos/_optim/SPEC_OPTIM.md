@@ -1,4 +1,4 @@
-# SPEC_OPTIM v1 — Améliorer la meilleure run (BOT d'abord)
+# SPEC_OPTIM v2 — Améliorer la meilleure run (BOT d'abord)
 
 Rédigée par Theorycraft le 03/12/2026, à coder par Code (`pipeline/optim/`, Python stdlib + numpy si besoin, hors de Claude). Demande d'Alexis du 03/12 : « trouver le meilleur moyen d'améliorer la meilleure run existante : toutes les combinaisons, rotations et timings possibles ».
 
@@ -17,6 +17,53 @@ Chaque valeur porte une étiquette : `source` (lue dans `data/db/`, slagate.com,
 | Durée d'animation de chaque action (pendant laquelle on ne peut rien lancer d'autre) | mesure, sinon hypothèse | nouveau relevé (§2) ; à défaut plage 0,5-2,0 s |
 | PV du boss par phase, défense du boss | calibre | §3 |
 | Formule de dégâts | hypothese | §3 (forme multiplicative standard, documentée comme telle) |
+
+## 1 bis. Inventaire de tous les leviers (v2, 03/12/2026, revue complète de `data/db/`)
+Demande d'Alexis : « tout prendre en compte ». Chaque levier est soit **variable** (le simulateur l'explore), soit **fixe** (pris de la run de base ou du compte max), soit **exclu** (sans effet en BOT, avec la source). Le simulateur lit la liste dans `pipeline/config/optim.json` ; ajouter une entrée de la base = ajouter un levier, sans changer le code.
+
+**A. Règles du mode BOT** (`game_rules.json` « battlefield-of-time-mode » ; note Netmarble du 02/07/2026, forum 14/107225)
+| Levier | Statut | Effet sur le modèle |
+|---|---|---|
+| Boss beaucoup plus vulnérable en état de Bris | **variable, prioritaire** | multiplicateur de Bris (calibré) ; aligner le burst (ultimes, rémanent, Kamish) sur la fenêtre de Bris |
+| Animations comptées dans le chrono | fixe (mesure §2) | chaque action coûte sa durée d'animation |
+| Chrono en pause pendant la cinématique d'arrivée du boss suivant (après un sous-boss) | fixe | soustraire ces durées ; une action lancée juste avant ne « perd » rien |
+| Niveau des alliés et monstres ramené à 150, « système d'équilibrage propre » | hypothèse | quelles stats sont ramenées n'est pas publié : plage dans le Monte Carlo |
+| Dégâts critiques de base des alliés augmentés | hypothèse | valeur non publiée : plage |
+| Statues et potions de guilde sans effet | **exclu** | `statues.json` ignoré en BOT |
+| [Fighting Spirit] actif à 40 s | **exclu** si run < 40 s | sans effet sur un combat de 19,5 s |
+| Puissance recommandée sans effet sur les dégâts (note du 17/09/2026) | exclu | — |
+| Règles de la semaine (SJW, compétences, bénédictions, ombres, successeur autorisés) | fixe | `data/rules/<semaine>.json` |
+| Classement par groupe depuis le 22/10/2026 | sans effet sur le chrono | — |
+
+**B. Équipe**
+| Levier | Base | Statut |
+|---|---|---|
+| 3 chasseurs (élément, classe, multiplicateurs, recharges, coûts en PM, conditions de QTE, passifs) | `hunters.json` (67) | variable |
+| Niveau d'avancement A0-A10 des chasseurs et de leur arme exclusive | `hunters.json` `advancement`, `weapons.json` (61 armes de chasseur) | fixe : A10 (compte max) |
+| 2 armes de SJW (passifs, éléments) | `weapons.json` (57) | variable |
+| Successeur ou pouvoir rémanent (1 utilisation, délai de 5 s avant le coup pour Rockpasa) | `successors.json` (3), `remnant_powers.json` (4) | variable ; placer le coup dans une fenêtre de Bris |
+| Ombres : 3 emplacements ; la **1re donne son effet de chef à toute l'équipe** (Beste : pénétration de défense ; Uros : Ténèbres +5 % ; Kaisel : ultime ; Tusk : attaque principale +20 %…) | `shadows.json` (15, `leader_skill_by_rank`) | variable (chef et compétences) |
+
+**C. Équipement**
+| Levier | Base | Statut |
+|---|---|---|
+| Sets d'artefacts 8 pièces ou 4+4, et stat principale de chaque pièce | `artifact_sets.json` (40, paliers 2/4/8, `main_stat_options`) | variable |
+| Noyaux (esprit, corps, âme : effet unique + stats) | `cores.json` (19) | variable |
+| Gemmes (15 stats bonus, dont **Vitesse %**, réduction du coût en PM, pénétration) | `gems.json` | variable dans la limite des emplacements (`slots_per_color`) ; effet de la Vitesse : hypothèse (vitesse d'animation ?) |
+| Bénédictions de SJW (37 offensives : Vitesse éclair, Barrage d'ouverture, Tueur de boss, Rapidité…, 22 de survie) | `blessings.json` (60) | variable (8 emplacements) |
+| Compétences de SJW et runes (22 compétences, 83 runes ; 2 compétences, ultime, 3 QTE) | `sjw_skills.json` (105) | variable |
+| Stats (taux et dégâts critiques, pénétration, hausse des dégâts, **réduction de recharge**, PM, précision) | `stats.json` (16) ; cibles slagate | fixe (cibles compte max), plage ±10 % |
+
+**D. Mécaniques de combat** (textes des compétences et des sets)
+Bris (jauge, puissance de Bris faible à tout-puissante, durée de l'état), surcharge et accumulation élémentaire (faible à forte), faiblesse élémentaire du boss, QTE (conditions : esquive extrême, attaque principale, ultime, [Stun]/[Blind], compétence d'ombre), jauge d'ultime, gestion des PM, changement de chasseur (déclenche Chair noble [Glory]), zones au sol (Son Kihoon) et position du boss, cumul des buffs (même groupe = addition, groupes différents = multiplication : hypothèse), durées et délais de réactivation (§ theorycraft BOT 26/11 §4). Toutes **variables** via la rotation.
+
+**E. Rotation et timings** : ordre des actions, instant de chaque buff, alignement sur le Bris, phases et cinématiques, sous-boss et monstres (si présents), esquives qui ouvrent un QTE. **Variables** (§4).
+
+**F. Évolution du jeu** : `patches.json` et `balance_history[]` de chaque objet. Toute valeur changée après la semaine de la run est appliquée à la variante (on optimise pour la version actuelle) et signalée.
+
+**G. Hors BOT** (dans la base mais sans effet ici) : `subjugation_support.json` (POC), `proof_modifiers.json` (HOTM), `mode_rewards.json`, `rates.json`. Ils serviront aux modules POC et GB.
+
+Sorties en plus (§6) : pour chaque levier variable, l'**effet isolé** sur le chrono (Δ médian quand seul ce levier change) : la liste des leviers classés du plus au moins utile est la base de la scène `tc_pistes`.
 
 ## 2. Relevé à ajouter (gratuit, sur le PC)
 Étendre le relevé de rotation (SPEC_ROTATION) pour mesurer, sur les runs du top 3 à 30 i/s : début et fin d'animation de chaque action (fin = première image où une autre action devient possible, ou barre de compétence de nouveau active), instants de Bris (jauge de Bris vide), fenêtres d'invulnérabilité du boss (changement de phase, cinématique). Sortie : champs `anim_end`, `break_t`, `invuln` dans le JSON de rotation. Tant que ce n'est pas relevé : `hypothese` avec plage.
