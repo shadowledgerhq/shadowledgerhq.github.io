@@ -2,11 +2,29 @@
 
 Généré depuis `video.json` (source unique ; ne pas modifier ce fichier à la main). Sans voix : la narration s'affiche en sous-titres.
 
-## 1. intro — 0-2 s (2 s, type `intro`)
+## 1. liste — 0-0 s (3 s, type `liste`, vertical seulement)
+
+**Storyboard** : Liste numérotée dès la 1re seconde, lignes une par une.
+
+| t | FR | EN | Mot-clé (FR / EN) |
+| --- | --- | --- | --- |
+| 0.2 | Baruka, S20-4 : le top 5 et ce qu'il faut retenir. | Baruka, S20-4: the top 5 and what to take from it. | Top 5 / Top 5 |
+
+Lignes de la liste :
+
+1. Le top 5 provisoire / *The provisional top 5*
+2. Les 3 phases / *The 3 phases*
+3. La rotation / *The rotation*
+4. 4 points clés / *4 key points*
+5. Le build / *The build*
+
+Sources : data/runs/2026-11-12/bot.json
+
+## 2. intro — 0-2 s (2 s, type `intro`)
 
 **Storyboard** : Intro 2 s (RESEAUX.md §4) : l'hexagone du logo se trace, le « S » apparaît, puis « SHADOW LEDGER » et le bandeau du mode.
 
-## 2. titre — 2-6 s (4 s, type `titre`)
+## 3. titre — 2-6 s (4 s, type `titre`)
 
 **Storyboard** : Titre : mode et boss ; sous-titre : pas de saison BOT cette semaine, données de la semaine du 12/11.
 
@@ -16,27 +34,27 @@ Généré depuis `video.json` (source unique ; ne pas modifier ce fichier à la 
 
 Sources : data/runs/2026-11-26/_rapport.md (aucune vidéo BOT)
 
-## 3. classement — 6-15 s (9 s, type `classement`)
+## 4. classement — 6-15 s (9 s, type `classement`)
 
 **Storyboard** : Tableau 5 lignes : rang, joueur, chrono, origine du chrono. Étiquette « à vérifier » sur chaque ligne. Note en bas : seule run sûre.
 
-| t | FR | EN |
-| --- | --- | --- |
-| 0.3 | Le top 5 provisoire tient en 0,4 seconde. Aucun de ces chronos n'est encore confirmé sur l'écran Results. | The provisional top 5 is within 0.4 seconds. None of these times is confirmed on the Results screen yet. |
+| t | FR | EN | Mot-clé (FR / EN) |
+| --- | --- | --- | --- |
+| 0.3 | Le top 5 provisoire tient en 0,4 seconde. Aucun de ces chronos n'est encore confirmé sur l'écran Results. | The provisional top 5 is within 0.4 seconds. None of these times is confirmed on the Results screen yet. | 0,4 s / 0.4 s |
 
 Sources : data/runs/2026-11-12/bot.json (passage du 26/11/2026)
 
-## 4. phases — 15-25 s (10 s, type `phases`)
+## 5. phases — 15-25 s (10 s, type `phases`)
 
 **Storyboard** : Barres horizontales empilées (phase 1, 2, 3) pour 2 runs, durées écrites dans chaque bloc. Écart de la phase 2 souligné.
 
-| t | FR | EN |
-| --- | --- | --- |
-| 0.3 | Le combat a 3 phases. Les deux runs lues finissent la phase 1 vers 9,35 s. L'écart se creuse en phase 2 (0,3 s). | The fight has 3 phases. The two runs we could read end phase 1 around 9.35 s: the gap opens in phase 2 (0.3 s). |
+| t | FR | EN | Mot-clé (FR / EN) |
+| --- | --- | --- | --- |
+| 0.3 | Le combat a 3 phases. Les deux runs lues finissent la phase 1 vers 9,35 s. L'écart se creuse en phase 2 (0,3 s). | The fight has 3 phases. The two runs we could read end phase 1 around 9.35 s: the gap opens in phase 2 (0.3 s). | Phase 2 / Phase 2 |
 
 Sources : data/rotations/2026-11-12/_rapport.md (phases du Results) ; data/runs/2026-11-12/bot.json
 
-## 5. timeline — 25-46 s (21 s, type `timeline`)
+## 6. timeline — 25-46 s (21 s, type `timeline`)
 
 **Storyboard** : Timeline 0-20 s, une ligne par run. Losanges violets = SJW, ronds bleus = chasseur, triangles ambre = changement. Lignes pointillées aux fins de phase 1 et 2. Curseur qui avance au rythme du chrono, les marqueurs apparaissent à son passage.
 
@@ -48,13 +66,13 @@ Sources : data/rotations/2026-11-12/_rapport.md (phases du Results) ; data/runs/
 
 Sources : data/rotations/2026-11-12/bot/*.json (SPEC_ROTATION v2.2, passage PC du 19/11/2026)
 
-## 6. points — 46-59 s (13 s, type `points`)
+## 7. points — 46-59 s (13 s, type `points`)
 
 **Storyboard** : 4 cartes numérotées qui apparaissent une à une (2,5 s chacune). La carte estimée porte l'étiquette « estimation ».
 
-| t | FR | EN |
-| --- | --- | --- |
-| 0.3 | Quatre repères tirés des runs réelles. Le dernier est une estimation. | Four markers from real runs. The last one is an estimate. |
+| t | FR | EN | Mot-clé (FR / EN) |
+| --- | --- | --- | --- |
+| 0.3 | Quatre repères tirés des runs réelles. Le dernier est une estimation. | Four markers from real runs. The last one is an estimate. | 4 repères / 4 markers |
 
 Texte à l'écran :
 
@@ -67,17 +85,17 @@ Estimations : points[3]
 
 Sources : data/rotations/2026-11-12/bot/YSJFLd_OXww.json ; data/rotations/2026-11-12/bot/znpyCNWml3I.json ; data/rotations/2026-11-12/bot/a-923ClD9Rc.json
 
-## 7. build — 59-68 s (9 s, type `build`)
+## 8. build — 59-68 s (9 s, type `build`)
 
 **Storyboard** : Deux colonnes (SJW, chasseur 1), une ligne par élément. Les éléments non lus en gris.
 
-| t | FR | EN |
-| --- | --- | --- |
-| 0.3 | Les builds du top 3 ne sont pas encore lus. Voici le seul build relevé, sur une run confirmée plus lente. | The top 3 builds are not read yet. Here is the only build captured, from a slower confirmed run. |
+| t | FR | EN | Mot-clé (FR / EN) |
+| --- | --- | --- | --- |
+| 0.3 | Les builds du top 3 ne sont pas encore lus. Voici le seul build relevé, sur une run confirmée plus lente. | The top 3 builds are not read yet. Here is the only build captured, from a slower confirmed run. | Build / Build |
 
 Sources : data/builds/2026-11-12/bot/bot-2026-11-12-Bi5TrN5d1_E-1.json ; noms : data/db/artifact_sets.json, sjw_skills.json, blessings.json
 
-## 8. limites — 68-76 s (8 s, type `points`)
+## 9. limites — 68-76 s (8 s, type `points`)
 
 **Storyboard** : 3 lignes avec icône « en attente ».
 
@@ -91,8 +109,10 @@ Texte à l'écran :
 - Aucun chrono du top 5 confirmé sur l'écran Results. / *No top 5 time confirmed on the Results screen.*
 - Gain de temps possible : non calculé. / *Possible time gain: not calculated.*
 
-## 9. outro — 76-81 s (5 s, type `outro`)
+## 10. outro — 76-81 s (5 s, type `outro`)
 
 **Storyboard** : Outro 5 s (RESEAUX.md §4) : logo à gauche, 2 emplacements vides à droite pour l'écran de fin YouTube, comptes et site en bas, crédits des joueurs.
+
+Appel à l'action (outro verticale) : Suis le classement chaque semaine / *Follow for weekly rankings*
 
 Durée totale : 81 s.
