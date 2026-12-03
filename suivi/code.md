@@ -1,4 +1,4 @@
-# SUIVI — 8 Code — 2026-12-03 (session 27, message 8)
+# SUIVI — 8 Code — 2026-12-03 (session 27, message 10)
 ## Fait
 - (03/12) Mesure des animations (rotation v12 `mesure_animation`, `_animations_bot.json`, séries fines) + `pc.rattrapage_rotation` (liste `refaire` : top 3 BOT 12/11) ; l'optim lit les médianes mesurées. Message à Theorycraft (§3).
 - Archives : `suivi/archives/code_*.md`. SPEC_ETAPE1 v46/v46.1, SPEC_ETAPE2 v11-v19 (SJW par glyphe, pastille d'élément), gabarit vidéo v2-v3, post_x POC : codés. 586 tests OK.
@@ -20,7 +20,7 @@
 - Note `formation imposée` par OCR (armes POC, `composition.py`) ; `blancs_max` pour les noyaux BOT ; OCR coréen réel de l'écran de palier puis relire Pj6QzXQ81jQ (tesseract kor requis).
 ## À faire
 - SPEC_OPTIM §8 (GB, POC) : à coder quand le PC aura relevé une run GB et une run POC avec chasseurs identifiés (aujourd'hui tous « inconnu »).
-- Après le prochain passage daily du PC : lire `data/rotations/2026-11-12/_animations_bot.json`, vérifier la méthode, relancer `optim.py bot`. Poursuivre la scission de `pc.py` ; rendu mp4 complet et vertical à vérifier sur le PC (rsvg-convert, polices CJK).
+- (03/12, décision d'Alexis) Tout repart de la semaine 2026-12-03 : `refaire` vidé. Après le passage PC de 19:30 : lire `data/rotations/2026-12-03/_animations_bot.json`, vérifier la méthode, passer `optim.json > bot` sur 2026-12-03 (base = 1re run BOT relevée, sauf avis de Theorycraft) et relancer. Poursuivre la scission de `pc.py` ; rendu mp4 complet et vertical à vérifier sur le PC (rsvg-convert, polices CJK).
 - Messages en attente de réponse : Theorycraft (§3), Site (§5), Classements (§1 : v47 recalculée), Tâche planifiée (§7 : pause), Builds (§2), Prompt (scission), Réseaux (post_x POC).
 ## Besoin d'Alexis
 - Rien avant le 03/12 12:00 (aucun .bat, aucun yt-dlp). Ensuite : `git pull origin main`, `outils-pc\5_test_antibot.bat` (Firefox ouvert sur YouTube, connecté) ; si OK : `outils-pc\3_passage_complet.bat`, puis les builds 2026-11-12.

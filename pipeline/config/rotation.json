@@ -121,10 +121,6 @@
   "hauteur_ocr": 1080,
   "mesure_animation": {"_doc": "v12 [À VÉRIFIER] durée d'animation après chaque appui (rotation.mesurer_animations) ; hypothèse : les autres boutons prêts s'assombrissent pendant l'animation. Résultat dans <semaine>/_animations_<mode>.json, séries fines dans _crops/. `version` à augmenter pour remesurer sans refaire tout le relevé.",
     "actif": true, "modes": ["bot"], "version": 1, "methode": "baisse des autres boutons", "avant_s": 1.0, "pret_ratio": 0.8, "baisse": 0.85, "retour": 0.92, "max_s": 3.0},
-  "refaire": {"_doc": "Vidéos de semaines gelées à relever de nouveau au passage daily du PC (pc.rattrapage_rotation), une fois par version de mesure_animation. Demande Theorycraft du 03/12 : top 3 BOT de la semaine des données de l'optimisation.",
-    "videos": [
-      {"semaine": "2026-11-12", "mode": "bot", "video_id": "YSJFLd_OXww"},
-      {"semaine": "2026-11-12", "mode": "bot", "video_id": "Lt84IhMjBvM"},
-      {"semaine": "2026-11-12", "mode": "bot", "video_id": "wJ9CwjKwyco"}
-    ]}
+  "refaire": {"_doc": "Vidéos de semaines gelées à relever de nouveau au passage daily du PC (pc.rattrapage_rotation), une fois par version de mesure_animation. Vide depuis le 03/12 : Alexis repart de zéro avec la semaine 2026-12-03, dont le top 3 BOT est relevé (animations comprises) par le passage normal.",
+    "videos": []}
 }
