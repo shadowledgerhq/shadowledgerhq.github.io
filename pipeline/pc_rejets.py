@@ -50,7 +50,8 @@ def regle_sous_titres(d, week, processed, videos, lectures, config, jour, seulem
     for v in attente():
         if config["pc"].get("regle_sous_titres", True) is False:           # interrupteur (tests de l'ancien comportement)
             break
-        if processed[v].get("hors_sujet_probable") or tri1.score_avant_sous_titres(lectures, v):
+        if (processed[v].get("hors_sujet_probable") or tri1.score_avant_sous_titres(lectures, v)
+                or sans_mode(v, videos.get(v), processed[v], lectures, config)):      # v53 : sans mode, les sous-titres ne servent pas
             processed[v].setdefault("pc", {})["sous_titres"] = "inutile"
             inutiles += 1
         elif (processed[v].get("pc") or {}).get("sous_titres") == "inutile":
@@ -91,3 +92,39 @@ def annoter_non_verifies(d, week):
             if l.get("confidence") != "sur" and "non vérifié" not in l.get("notes", ""):
                 l["notes"] = (l["notes"] + "; " if l.get("notes") else "") + "non vérifié"
         d.ecrire(f"runs/{week}/{f.name}", lignes)
+
+
+NOTE_SANS_MODE = "aucun mode dans le titre ni la description, aucun score dans le texte ni la miniature : vidéo non téléchargée"
+
+
+def sans_mode(vid, meta, entree, lectures, config):
+    """v53 (03/12) : filtre AVANT téléchargement. True si la vidéo n'a aucun indice de mode (mode_guess du titre et de la description,
+    plus les mots-clés actuels sur le titre), aucun score lu dans le titre, la description, les sous-titres ou la miniature, n'a encore
+    jamais été téléchargée (tri 3 pas fait, aucun écran de jeu vu) et ne fait l'objet d'aucune relecture demandée.
+    Constat 2026-11-12 -> 2026-12-03 : 188 vidéos sans mode, 3 avec un score lu à l'image (dont 2 rattrapées depuis par les mots pt).
+    Interrupteur : `config.pc.prefiltre.sans_mode` (défaut true) ; exceptions : `config.pc.prefiltre.chaines_toujours` (channel_id)."""
+    from youtube import deviner_modes, filtrer_modes_actifs
+    reg = (config.get("pc") or {}).get("prefiltre") or {}
+    if reg.get("sans_mode", True) is False or not meta:
+        return False
+    pc = entree.get("pc") or {}
+    if (pc.get("tri3") == "fait" or pc.get("ecran_jeu") or pc.get("forcer_tri4") or entree.get("relecture_manuelle")
+            or entree.get("relecture_auto") or entree.get("channel_id") in (reg.get("chaines_toujours") or [])):
+        return False
+    modes = set(meta.get("mode_guess") or []) | deviner_modes(meta.get("title"), config)
+    modes, _ = filtrer_modes_actifs(modes, config)
+    if modes:
+        return False
+    return not (tri1.score_dans_le_texte(lectures, vid) or tri1.score_avant_sous_titres(lectures, vid))
+
+
+def rejeter_sans_mode(d, week, vid, processed, lectures, jour):
+    """Rejet `sans_mode` (v53) : ni sous-titres ni images. Retourne les lectures restantes."""
+    p, rejected, m = processed[vid], d.rejected(week), d.videos(week).get(vid, {})
+    ajouter_rejet(rejected, {"video_id": vid, "channel_id": p["channel_id"], "title": m.get("title", ""),
+                             "published_at": p["published_at"], "mode_guess": None,
+                             "reason": "sans_mode", "detail": NOTE_SANS_MODE, "last_tri": max(p.get("last_tri", 0), 2), "date": jour})
+    p.update(status="rejete", updated_at=jour, pc_needed=False)
+    p.pop("hors_sujet_probable", None)
+    d.ecrire(f"rejected/{week}.json", rejected)
+    return [l for l in lectures if l["video_id"] != vid]

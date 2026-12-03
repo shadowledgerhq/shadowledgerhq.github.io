@@ -39,7 +39,9 @@ import elements
 import elements_hud
 import hunters_results
 import ordre_pc
+import pc_cache
 import pc_pause
+import pc_rejets
 import rapport_pc
 import relectures
 import tri1
@@ -242,6 +244,8 @@ class Outils:
         self.cfg, self.executer = config_pc, executer
         self.horloge = time.monotonic
         self.date_limite = None        # horloge() au-delà de laquelle un 2e essai ffmpeg n'est plus tenté (fin du budget du passage)
+        # v53 : cache local (vidéos + textes OCR) ; jamais avec des outils simulés (tests)
+        self.cache = pc_cache.ouvrir(config_pc, RACINE) if executer is subprocess.run else None
 
     def _lancer(self, cmd, timeout, env=None):
         if shutil.which(cmd[0]) is None and self.executer is subprocess.run:
@@ -278,12 +282,16 @@ class Outils:
     def telecharger(self, video_id, dossier):
         """Télécharge la vidéo (basse résolution, sans audio) dans `dossier` ; retourne le chemin du fichier."""
         cfg = self.cfg["images"]
+        if self.cache:                 # v53 : déjà téléchargée (relecture, rotation, builds) -> aucune requête à YouTube
+            deja = self.cache.video(video_id, cfg["format_video"])
+            if deja:
+                return deja
         self._lancer([self.cfg["yt_dlp"], *self.cfg.get("yt_dlp_options", []), "-f", cfg["format_video"], "-o", f"{dossier}/{video_id}.%(ext)s",
                       f"https://www.youtube.com/watch?v={video_id}"], 1800)
         fichiers = [f for f in Path(dossier).glob(f"{video_id}.*") if f.suffix not in (".vtt", ".part", ".txt", ".mp3")]
         if not fichiers:
             raise RuntimeError("vidéo non téléchargée")
-        return fichiers[0]
+        return self.cache.ranger_video(fichiers[0], video_id, cfg["format_video"]) if self.cache else fichiers[0]
 
     def images(self, chemin, segments, dossier, prefixe="f", hauteur=None):
         """Images PNG des segments (début, durée, pas) en secondes ; retourne [(t, chemin_png)]. `hauteur` : réduit les
@@ -355,11 +363,7 @@ class Outils:
     def boites(self, png, langues="eng", timeout=90):
         """Mots de l'image entière avec leurs boîtes : [(texte, gauche, haut, largeur, hauteur)] (tesseract `tsv`, mode clairsemé)."""
         cfg = self.cfg["images"]
-        try:
-            sortie = self._lancer([cfg["tesseract"], str(png), "stdout", "-l", langues, "--psm", "11", "tsv"], timeout,
-                                  env={**os.environ, "OMP_THREAD_LIMIT": "1"}) or ""
-        except subprocess.TimeoutExpired:
-            raise OcrTropLent(f"tesseract > {timeout} s")
+        sortie = self._tesseract(png, [str(png), "stdout", "-l", langues, "--psm", "11", "tsv"], timeout)
         mots = []
         for ligne in sortie.splitlines()[1:]:
             c = ligne.split("\t")
@@ -385,11 +389,26 @@ class Outils:
         """Texte de l'image entière (tesseract). OMP_THREAD_LIMIT=1 : sous Windows, le multithread d'OpenMP ralentit
         beaucoup tesseract. Les recadrages par zone sont [EN ATTENTE]."""
         cfg = self.cfg["images"]
+        return self._tesseract(png, [str(png), "stdout", "-l", langues or cfg["ocr_langues"], "--psm", str(psm), *(extra or [])], timeout)
+
+    def _tesseract(self, png, args, timeout):
+        """tesseract sur `png` ; v53 : texte repris du cache si cette image exacte (octets) a déjà été lue avec les mêmes options."""
+        cle = None
+        if self.cache:
+            try:
+                cle = self.cache.cle_ocr(png, self.cfg["images"]["tesseract"], *args[1:])
+                deja = self.cache.texte(cle)
+                if deja is not None:
+                    return deja
+            except OSError:
+                cle = None
         try:
-            return self._lancer([cfg["tesseract"], str(png), "stdout", "-l", langues or cfg["ocr_langues"],
-                                 "--psm", str(psm), *(extra or [])], timeout, env={**os.environ, "OMP_THREAD_LIMIT": "1"}) or ""
+            texte = self._lancer([self.cfg["images"]["tesseract"], *args], timeout, env={**os.environ, "OMP_THREAD_LIMIT": "1"}) or ""
         except subprocess.TimeoutExpired:
             raise OcrTropLent(f"tesseract > {timeout} s")
+        if cle:
+            self.cache.ranger_texte(cle, texte)
+        return texte
 
 
 # --- git ------------------------------------------------------------------------------------
@@ -1217,6 +1236,7 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
     journal(f"Passage PC {passage} — semaine {week}")
 
     antibot, bloquantes = False, []
+    alertes_sans_mode = []                  # v53 : vidéos rejetées par le filtre avant téléchargement
     alertes += alertes_sonde
     st_429 = img_429 = bool(pause_fin)      # v48 : weekly pendant la pause anti-bot = hors ligne (classement, gel, nouvelle semaine), aucun téléchargement
     if pause_fin:
@@ -1372,6 +1392,13 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
                     raise
                 except Exception as e:
                     journal(f"  miniature : {e}")
+                if vid not in a_rotation and pc_rejets.sans_mode(vid, videos[vid], {**processed[vid], "pc": etat}, lectures, config):
+                    processed[vid]["pc"] = etat           # v53 : filtre avant téléchargement (miniature lue, toujours aucun indice)
+                    lectures = pc_rejets.rejeter_sans_mode(d, w, vid, processed, lectures, jour)
+                    journal("  → sans mode ni score : non téléchargée (rejet sans_mode)")
+                    alertes_sans_mode.append(vid)
+                    sauver()
+                    continue
                 lectures, avert, reporte = traiter_images(vid, videos[vid], outils, config, lectures, etat, jour,
                                                           journal, ocr_debug, horloge, apres)
                 journal(f"  → {int(horloge() - t0)} s" + (f" — {avert}" if avert else ""))
@@ -1415,6 +1442,11 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
     plan = [(w, None) for w in ouvertes] if len(ouvertes) < 2 else [(ecoulee, "cand"), (week, "cand"), (ecoulee, "autres"), (week, "autres")]
     for w, genre in plan:
         phase(w, genre)
+    if getattr(outils, "cache", None):
+        outils.cache.fermer()
+        journal(outils.cache.resume())
+    if alertes_sans_mode:
+        alertes.append(f"filtre avant téléchargement : {len(alertes_sans_mode)} vidéo(s) sans mode ni score rejetée(s) sans téléchargement ({', '.join(alertes_sans_mode)})")
     if (pause_fin or img_429) and not ctx["arret"] and (cfg_img["actif"] if images is None else images):
         # v50 : mode dégradé. Les miniatures viennent de i.ytimg.com (pas de l'anti-bot de yt-dlp) : le tri 2 continue sur toutes les vidéos.
         for w in ouvertes:

@@ -1,5 +1,6 @@
-# SUIVI — 8 Code — 2026-12-03 (session 28, message 3)
+# SUIVI — 8 Code — 2026-12-04 (thread « Fiabiliser l'analyse vidéo »)
 ## Fait
+- (04/12) **v53 fiabilité vidéo** : `coherence_gb.py` (RC ↔ dégâts, courbe empirique 46 lectures, écart ≤ 0,8 ; conflit RC départagé, hors courbe signalé, sûr hors courbe → à vérifier ; JypGHz1DBZg 188 classé) ; filtre avant téléchargement `pc_rejets.sans_mode` (9/9 hors sujet de la semaine) ; cache local `pc_cache.py` (vidéos 10 j / 15 Go + OCR par empreinte, `.cache_pc/`). 651 tests OK. Message à Classements (§1, décision sûr).
 - (03/12 23h) **v52 vitesse PC** : 1er passage réussi (8 vidéos, 104 min, ~13 min/vidéo). ffmpeg en images clés dès le 1er essai pour un segment > 120 s à pas ≥ 5 s (JtqU8nEU1mE : 2 × 300 s perdus) ; `max_videos` 8 → 25 ; budget 100 → 110 min.
 - (03/12 20h) **v51** : test d'Alexis = formats OK avec cookies Firefox/Chrome, sous-titres 429 partout. `tester_ytdlp` retient alors le réglage formats (pc_local `sous_titres_actifs: false`) ; un 429 de sous-titres n'est plus un anti-bot si les images sont actives (ni pause ni relance).
 - (03/12 soir) **v50 anti-bot** : cause = adresse du PC limitée depuis le 30/11 (429 sous-titres puis images, 0 vidéo du 01/12 au 03/12) et pause v48 qui rendait chaque passage vide. Pendant la pause : sonde `yt-dlp -F` (1 requête), sinon mode dégradé (miniatures i.ytimg.com, titres, classement) ; pause [0,2,6,12] h. GB : mots pt/es, `relire` recalcule les modes, tri1_version 20 (RaidenShadow 172/175). Message à Classements (§1, somme des runs de titre). 620 tests OK.
