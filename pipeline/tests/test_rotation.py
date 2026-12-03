@@ -635,9 +635,10 @@ def test_v12_ecriture_et_version(tmp_path):
     assert not R.animations_a_jour("2026-11-12", "bot", "VID", cfg2, tmp_path)
 
 
-def test_v12_config_refaire_top3_bot():
-    vids = {x["video_id"] for x in R.charger_config()["refaire"]["videos"]}
-    assert vids == {"YSJFLd_OXww", "Lt84IhMjBvM", "wJ9CwjKwyco"}
+def test_v12_config_refaire_vide_et_bot_mesure():
+    cfg = R.charger_config()
+    assert cfg["refaire"]["videos"] == []          # 03/12 : on repart de la semaine 2026-12-03 (passage normal)
+    assert cfg["mesure_animation"]["actif"] and "bot" in cfg["mesure_animation"]["modes"]
 
 
 def test_v12_rattrapage_pc(monkeypatch, tmp_path):
