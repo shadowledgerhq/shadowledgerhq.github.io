@@ -293,13 +293,18 @@ class Outils:
         for k, (debut, duree, pas) in enumerate(segments):
             cmd = [self.cfg["images"]["ffmpeg"], "-nostdin", "-v", "error", "-ss", str(debut), "-t", str(duree), "-i", str(chemin),
                    "-vf", (f"fps=1/{pas}" if float(pas).is_integer() and pas == int(pas) else f"fps={1 / pas:g}") + (f",scale=-2:{int(hauteur)}" if hauteur else ""), "-q:v", "2", f"{dossier}/{prefixe}{k}_%04d.png"]
+            # v52 (03/12, JtqU8nEU1mE : 1285 s décodés en entier, 2 × 300 s perdus) : long segment à pas large = images clés
+            # seulement dès le 1er essai (une image toutes les ≥ 5 s : l'écart à t reste de quelques secondes) [À CONFIRMER]
+            cle = duree > self.cfg["images"].get("ffmpeg_nokey_au_dela_s", 120) and pas >= 5
+            if cle:
+                cmd = [cmd[0], *cmd[1:4], "-skip_frame", "nokey", *cmd[4:]]
             try:
                 self._lancer(cmd, delai)
             except subprocess.TimeoutExpired:      # essai du 14/11 : ffmpeg bloqué 900 s sur une vidéo ; une seule nouvelle tentative
                 for f in Path(dossier).glob(f"{prefixe}{k}_*.png"):
                     f.unlink(missing_ok=True)
-                if self.date_limite is not None and self.horloge() > self.date_limite:
-                    raise                          # 23/11 : budget du passage épuisé, pas de 2e essai (138 min au lieu de 100)
+                if cle or (self.date_limite is not None and self.horloge() > self.date_limite):
+                    raise                          # v52 : déjà en images clés, pas de 2e essai ; 23/11 : budget du passage épuisé, pas de 2e essai (138 min au lieu de 100)
                 # 23/11 (gsMwZUzrekM, TrXpeT16Fwc : 300 s dépassés à chaque passage, 2 × 300 s perdus par vidéo) : le décodage
                 # complet est trop lent ; le 2e essai ne décode que les images clés (`-skip_frame nokey`), t approché à qq s près [À CONFIRMER]
                 self._lancer([cmd[0], *cmd[1:4], "-skip_frame", "nokey", *cmd[4:]], delai)

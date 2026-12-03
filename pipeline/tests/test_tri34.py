@@ -865,3 +865,21 @@ def test_ffmpeg_2e_essai_images_cles_et_pas_de_2e_essai_hors_budget():
             assert False
         except subprocess.TimeoutExpired:
             assert len(appels) == 1
+
+
+def test_v52_long_segment_en_images_cles_des_le_premier_essai():
+    """v52 (JtqU8nEU1mE, 1285 s) : segment long à pas de 10 s -> `-skip_frame nokey` dès le 1er essai, pas de 2e essai."""
+    import subprocess
+    import tempfile
+    appels = []
+
+    def faux(cmd, **kw):
+        appels.append(cmd)
+        return subprocess.CompletedProcess(cmd, 0, stdout="", stderr="")
+    o = pc.Outils(CONFIG["pc"], executer=faux)
+    with tempfile.TemporaryDirectory() as tmp:
+        o.images(Path(tmp) / "v.webm", [(0, 1285, 10)], tmp)
+        assert len(appels) == 1 and appels[0][appels[0].index("-skip_frame") + 1] == "nokey"
+        appels.clear()
+        o.images(Path(tmp) / "v.webm", [(0, 30, 2)], tmp)                       # tri 3 (court, pas fin) : décodage complet
+        assert "-skip_frame" not in appels[0]
