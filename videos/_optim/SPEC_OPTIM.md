@@ -88,3 +88,12 @@ Tirer 500 jeux d'hypothèses dans leurs plages (animations, forme de la formule 
 
 ## 7. Tests
 Run fictive à 3 phases dont on connaît la formule (cas jouet) : le simulateur doit retrouver la meilleure rotation connue et un Δ exact ; calibration qui retrouve les temps de phase ; graine fixe → même `resultats.json`.
+
+## 8. Modes POC et GB (ajout du 03/12/2026, à coder quand les relevés existent)
+Fiches : `videos/2026-12-03/gb/theorycraft.md`, `videos/2026-12-03/poc/theorycraft.md`.
+- **Objectif** : maximiser les dégâts (GB) ou les PV retirés (POC) en temps fixe, au lieu de minimiser un chrono. Paramètre `objectif: "chrono" | "degats_temps_fixe"` et `duree_combat` (hypothèse avec plage tant que non mesurée : GB 150-200 s, POC 90-150 s).
+- **Sortie** : GB → Δ RC via la conversion mesurée sur les Results (≈ +5,5 % de dégâts = +1 RC autour de 190-203 RC, Dargo, 26/11 ; à recalculer chaque semaine depuis `data/runs/<semaine>/gb.json`, champ `damage`). POC → Δ progression (% de palier) ; le Rank Score suit.
+- **GB** : seul SJW est piloté ; les 6 chasseurs sont des IA. Règles (guide p. 138) : pas de QTE ni de soutien des chasseurs (toute entrée `support` exclue en GB), passifs d'équipe limités à l'équipe A ou B, zones pour tous ; cumul « par allié sans plafond » des effets marqués « In Guild Boss mode » dans `hunters.json`. Les actions des IA : hypothèse « lancée dès que prête » avec une plage de retard (0-3 s), à remplacer par le relevé.
+- **POC** : 2 équipes en série sur des PV communs ; tous les éléments en faiblesse (bonus de faiblesse toujours actifs) ; soutien de conquête de la semaine en entrée.
+- **Calibration** : comme §3, mais sur les dégâts lus (GB : `damage` de Results ; POC : Total Contribution) au lieu des temps de phase.
+- **Préalable** : relevé des actions avec chasseurs identifiés (SPEC_ROTATION, PC) et un build lu par mode. Sans eux, ne pas lancer : le rapport dirait seulement les hypothèses.
