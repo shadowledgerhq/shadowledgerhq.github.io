@@ -105,6 +105,34 @@ def options_ombres(root):
     return opts
 
 
+_ANIMS = {}
+
+
+def animations_mesurees(root, cfg_mode):
+    """Durées d'animation mesurées par le relevé de rotation (v12, `data/rotations/<semaine>/_animations_bot.json`) sur les vidéos de base et
+    de validation : médiane par bouton (skill_1, skill_2, ultimate, sjw_…), seulement si au moins `min_mesures` mesures. [À VÉRIFIER] : la
+    méthode de mesure est une hypothèse. Retourne {} si absent ou désactivé."""
+    reglage = cfg_mode.get("animations_mesurees") or {}
+    if not reglage.get("actif", True):
+        return {}
+    sem = cfg_mode["semaine_donnees"]
+    cle = (root, sem)
+    if cle not in _ANIMS:
+        f = os.path.join(root, "data", "rotations", sem, "_animations_bot.json")
+        doc = json.load(open(f, encoding="utf-8")) if os.path.exists(f) else {}
+        vids = [cfg_mode["base"]["video_id"]] + [v["video_id"] for v in cfg_mode.get("validation", [])]
+        par_slot = {}
+        for v in vids:
+            for mesures in ((doc.get(v) or {}).get("runs") or {}).values():
+                for x in mesures:
+                    if x.get("anim_s") is not None:
+                        par_slot.setdefault(x["slot"], []).append(x["anim_s"])
+        mini = reglage.get("min_mesures", 3)
+        _ANIMS[cle] = {sl: sorted(v)[len(v) // 2] if len(v) % 2 else (sorted(v)[len(v) // 2 - 1] + sorted(v)[len(v) // 2]) / 2
+                       for sl, v in par_slot.items() if len(v) >= mini}
+    return _ANIMS[cle]
+
+
 def construire(root, cfg_mode, equipe, choix=None, hyp=None, infos=None, mc=None):
     """Monde de combat pour `equipe` (3 chasseurs) et le choix d'option de chaque levier. `mc` : facteurs de stats tirés au Monte Carlo."""
     choix = dict(choix or {})
@@ -123,19 +151,23 @@ def construire(root, cfg_mode, equipe, choix=None, hyp=None, infos=None, mc=None
         opt[lid] = next((o for o in options if o["id"] == o_id), options[0])
     anim_mult = h.get("anim_facteur", 1.0) * opt.get("vitesse-gemmes", {}).get("anim_mult", 1.0)
     acteurs, actions, buffs = {}, {}, []
+    mesurees = animations_mesurees(root, cfg_mode)
     s = cfg_mode["sjw"]
     acteurs["sjw"] = {"p": 1.0, "normale": s["normale"] / h["chaine_normale"]}
     for a in s["actions"]:
         slot = a["slot"].replace("sjw_", "")
-        actions["sjw:" + slot] = Action("sjw:" + slot, "sjw", slot, a["mult"], a["cd"], a["anim"] * anim_mult,
-                                        UNITES_BRIS.get(a.get("bris"), 0), 0, a["cats"] + (["bris"] if a.get("bris") else []), source="hypothese")
+        m_anim = mesurees.get(a["slot"])
+        actions["sjw:" + slot] = Action("sjw:" + slot, "sjw", slot, a["mult"], a["cd"], (m_anim if m_anim is not None else a["anim"]) * anim_mult,
+                                        UNITES_BRIS.get(a.get("bris"), 0), 0, a["cats"] + (["bris"] if a.get("bris") else []),
+                                        source="hypothese" + (" ; animation mesurée [à vérifier]" if m_anim is not None else ""))
     for c in equipe:
         i = infos[c]
         fs = (mc or {}).get(c, 1.0) * h.get("stats", 1.0)
         conv = {"attack": 1.0, "max_hp": h["stat_max_hp"], "defense": h["stat_defense"]}
         acteurs[c] = {"p": fs, "normale": i["normale"] * conv[i["stat"]] / h["chaine_normale"]}
         for slot, a in i["actions"].items():
-            anim = h.get("anim_defaut", 1.0) * anim_mult * (1.6 if slot == "ultimate" else 1.0)
+            m_anim = mesurees.get(slot)
+            anim = (m_anim if m_anim is not None else h.get("anim_defaut", 1.0) * (1.6 if slot == "ultimate" else 1.0)) * anim_mult
             actions[f"{c}:{slot}"] = Action(f"{c}:{slot}", c, slot, a["mult"] * conv[a["stat"]], a["cd"], anim, a["bris"], a["accum"], a["cats"],
                                             entree=slot in ("support", "qte"), source="data/db/hunters.json")
     if not opt.get("remanent", {}).get("sans_remanent"):

@@ -538,6 +538,98 @@ def temps_sans_hud(presents, t_debut, t_fin, pas):
     return round(sum(pas for t in ts if not presents[t]), 2) if ts else None
 
 
+def mesurer_animations(frames, zones, evenements, cfg):
+    """v12 (mesure_animation) [À VÉRIFIER : hypothèse non confirmée en jeu] : durée d'animation après chaque appui sur une compétence.
+    Instant d'appui affiné à l'image près (`t_appui`) : première image, dans [t − avant_s, t + 1/fps], où le bouton pressé passe sous
+    `pret_ratio` × sa luminance d'avant. Fin d'animation (`anim_fin`) : hypothèse = les AUTRES boutons prêts s'assombrissent pendant
+    l'animation ; fin = première image après l'appui où tous repassent au-dessus de `retour` × leur niveau d'avant, après être descendus sous
+    `baisse` ×. Pas de baisse visible -> `anim_s` = None. Plafond `max_s`. Modifie `evenements` en place ; retourne le nombre de mesures."""
+    m = cfg.get("mesure_animation") or {}
+    if not frames or not m.get("actif", True):
+        return 0
+    boutons = [b for b in BOUTONS_HUNTER + BOUTONS_SJW if zones.get(b)]
+    if not boutons:
+        return 0
+    ts = [t for t, _ in frames]
+    lum = {b: [luminance(im, zones[b]) for _, im in frames] for b in boutons}
+    pas = (ts[-1] - ts[0]) / max(len(ts) - 1, 1) if len(ts) > 1 else 0.1
+    avant_s, max_s = m.get("avant_s", 1.0), m.get("max_s", 3.0)
+    pret, baisse, retour = m.get("pret_ratio", 0.8), m.get("baisse", 0.85), m.get("retour", 0.92)
+    n = 0
+    for e in evenements:
+        b = e.get("slot")
+        if b not in boutons:
+            continue
+        idx = [k for k, t in enumerate(ts) if e["t"] - avant_s - 1e-6 <= t <= e["t"] + pas + 1e-6]
+        if len(idx) < 2:
+            continue
+        ref = max(lum[b][idx[0]], 1e-6)
+        k0 = next((k for k in idx if lum[b][k] < pret * ref), None)
+        if k0 is None:
+            continue
+        e["t_appui"] = round(ts[k0], 2)
+        k_av = [k for k in range(len(ts)) if ts[k0] - avant_s - 1e-6 <= ts[k] < ts[k0]]
+        if not k_av:
+            continue
+        autres = {o: sum(lum[o][k] for k in k_av) / len(k_av) for o in boutons if o != b}
+        seuil_pret = m.get("niveau_pret_min", cfg.get("visible_luminance", 30))
+        autres = {o: v for o, v in autres.items() if v >= seuil_pret}
+        if not autres:
+            continue
+        descendu, fin = False, None
+        for k in range(k0 + 1, len(ts)):
+            if ts[k] - ts[k0] > max_s + 1e-6:
+                break
+            bas = [lum[o][k] < baisse * v for o, v in autres.items()]
+            if all(bas):
+                descendu = True
+            elif descendu and all(lum[o][k] >= retour * v for o, v in autres.items()):
+                fin = ts[k]
+                break
+        if descendu:
+            fin = fin if fin is not None else min(ts[k0] + max_s, ts[-1])
+            e["anim_fin"] = round(fin, 2)
+            e["anim_s"] = round(fin - ts[k0], 2)
+            n += 1
+    return n
+
+
+def series_fines(frames, zones):
+    """Séries de luminance des boutons à chaque image du relevé (fps), pour relire les animations sans retélécharger la vidéo (aucune image)."""
+    boutons = [b for b in BOUTONS_HUNTER + BOUTONS_SJW if zones.get(b)]
+    return {"t": [round(t, 2) for t, _ in frames], "luminance": {b: [round(luminance(im, zones[b]), 1) for _, im in frames] for b in boutons}}
+
+
+def ecrire_animations(ctx, run_index, evenements, fines, cfg, racine=RACINE):
+    """v12 : mesures d'animation d'une run dans `<semaine>/_animations_<mode>.json` (le fichier de la vidéo garde le format de la SPEC §3) et séries
+    fines dans `_crops/<video_id>_fine_run<i>.json`. Retourne le nombre d'animations mesurées."""
+    dossier = Path(racine) / "data" / "rotations" / ctx["week"] / ctx["mode"]
+    (dossier / "_crops").mkdir(parents=True, exist_ok=True)
+    (dossier / "_crops" / f"{ctx['video_id']}_fine_run{run_index}.json").write_text(json.dumps(fines, ensure_ascii=False) + "\n", encoding="utf-8")
+    f = dossier.parent / f"_animations_{ctx['mode']}.json"
+    tous = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+    m = cfg.get("mesure_animation") or {}
+    v = tous.get(ctx["video_id"]) or {}
+    if v.get("version") != m.get("version", 1):
+        v = {"version": m.get("version", 1), "confidence": "a_verifier", "methode": m.get("methode", "baisse des autres boutons"), "runs": {}}
+    mesures = [{k: e.get(k) for k in ("t", "hunter", "slot", "t_appui", "anim_fin", "anim_s")} for e in sorted(evenements, key=lambda e: e["t"])
+               if e.get("slot") in BOUTONS_HUNTER + BOUTONS_SJW and "t_appui" in e]
+    v["runs"][str(run_index)] = mesures
+    tous[ctx["video_id"]] = v
+    f.write_text(json.dumps(tous, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return sum(1 for x in mesures if x.get("anim_s") is not None)
+
+
+def animations_a_jour(semaine, mode, video_id, cfg=None, racine=RACINE):
+    """Vrai si `_animations_<mode>.json` contient déjà la mesure de cette vidéo à la version courante de `mesure_animation`."""
+    cfg = cfg or charger_config()
+    f = Path(racine) / "data" / "rotations" / semaine / f"_animations_{mode}.json"
+    if not f.exists():
+        return False
+    v = (json.loads(f.read_text(encoding="utf-8")) or {}).get(video_id) or {}
+    return v.get("version") == (cfg.get("mesure_animation") or {}).get("version", 1)
+
+
 def construire_run(index, t_debut, t_fin, evenements, limites, sans_hud_s=None):
     """Objet `runs[i]` de la SPEC §3 : `t_run` = t − run_start_t ; trigger seulement pour `tag`. `sans_hud_s` : temps sans HUD (optionnel)."""
     sortie = []
@@ -903,6 +995,14 @@ def passage_video(outils, chemin, ctx, cfg, db, tmp, journal=lambda m: None, ocr
         frames = [(t, Image.open(p).convert("RGB")) for t, p in outils.images(chemin, [(t_debut, max(t_fin - t_debut, pas), pas)], tmp, prefixe="rf", hauteur=cfg.get("hauteur", 720))]
         sjw = spec.get("skills_sjw") or sjw_defaut
         evenements, lim = releves_run(frames, zones, cfg, db, cartes, sjw, ocr, t_debut, lectures)
+        m_anim = cfg.get("mesure_animation") or {}
+        if m_anim.get("actif") and ctx["mode"] in m_anim.get("modes", ["bot"]):        # v12 : animations (avant le recalage v2.1 des événements)
+            try:
+                n_anim = mesurer_animations(frames, zones, evenements, cfg)
+                ecrire_animations(ctx, spec["run_index"], evenements, series_fines(frames, zones), cfg, racine)
+                journal(f"  animations mesurées : {n_anim} [à vérifier]")
+            except Exception as e:                 # la mesure ne doit jamais faire échouer le relevé
+                journal(f"  animations : erreur {e}")
         if zones.get("chrono"):                 # t_game : chrono du combat lu dans le HUD (SPEC §2.4)
             ajouter_t_game(evenements, chrono_crops, ocr_t, cfg.get("t_game_tolerance_s", 0.5))
         elif spec is runs_spec[0]:              # zone à calibrer : grands recadrages du haut de l'image (≤ 960 px, 3 instants)
