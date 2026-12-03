@@ -17,7 +17,6 @@
 - (03/12) Partie theorycraft v5 : 5 défauts de `rendu.py` corrigés (tableau bilingue, secondes, barres dans la zone, successeur = puissance rémanente), `test_video_v5.py` ; réponse à Theorycraft (§3).
 - (03/12) Zone sûre v4 : dézoom ×0,94 (Theorycraft §3) ; PC : bloc « Pause anti-bot » écrit à 22:38 le 02/12 (code à jour).
 - (02/12, s.26) **Boîte §8 traitée** : gabarit v4 clips verticaux codé (`rendu.py` : `liste`, plans 2-4 s par punch-in, `kw`, `cta` ; `script_md.py` ; `test_video_v4.py` ; horizontal identique) ; contrôle Playwright codé (`check_site_pw.py`, `check-site.yml`, `site/_controle.md` ignoré/retiré du déploiement) : 2 échecs réels sur le site, signalés à Site (§5). Messages à Theorycraft (§3) et Site (§5).
-- Passage PC 02/12 : blocs de 19:30 et 20:31 (ancien code, anti-bot, 0 vidéo) ; pas de bloc 21:30 à la lecture.
 ## En cours
 - Vérifier au passage de 21:30 du 02/12 (ou le suivant) que la pause s'applique (bloc « Pause anti-bot » dans `data/runs/2026-11-26/_rapport_pc.md`). Si le PC contacte encore YouTube : le code du PC est ancien, lui faire faire `git pull origin main`.
 - Après le 03/12 12:00 : `5_test_antibot.bat` (Alexis), puis `3_passage_complet.bat`, puis builds 2026-11-12 (`py -3 pipeline\pc.py builds --semaine 2026-11-12`) pour v12-v19 ; mesurer le taux de sûr de la nouvelle semaine (v47).
