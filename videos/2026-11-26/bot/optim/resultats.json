@@ -1,0 +1,1704 @@
+{
+ "spec": "videos/_optim/SPEC_OPTIM.md v2 (03/12/2026)",
+ "mode": "bot",
+ "semaine_donnees": "2026-11-12",
+ "base": {
+  "joueur": "홀맨",
+  "video_id": "YSJFLd_OXww",
+  "phases": [
+   9.373,
+   5.142,
+   5.002
+  ],
+  "chrono": 19.517,
+  "pv_calibres": [
+   718.884,
+   738.314,
+   600.411
+  ],
+  "ecarts_phase_s": [
+   -0.0,
+   0.0,
+   0.0
+  ],
+  "acceptee": true,
+  "notes": [
+   "skill_1 à 2.912 s alors que SJW est actif : relais implicite vers son-kihoon",
+   "3 instant(s) sur 10 interpolé(s) depuis le temps vidéo"
+  ]
+ },
+ "validation": [
+  {
+   "joueur": "Rui",
+   "video_id": "Lt84IhMjBvM",
+   "erreur_s": null,
+   "note": "relevé sans temps de jeu (t_game) : rejeu impossible"
+  },
+  {
+   "joueur": "X SLA",
+   "video_id": "wJ9CwjKwyco",
+   "chrono_reel": 19.926,
+   "chrono_simule": 18.926,
+   "erreur_s": -1.0,
+   "note": ""
+  }
+ ],
+ "resultats_a_verifier": true,
+ "tirages": 500,
+ "graine": 20261203,
+ "recherche": {
+  "equipes_max": 200,
+  "equipes_detaillees": 5,
+  "faisceau": 500,
+  "faisceau_equipes": 30,
+  "profondeur": 24,
+  "recuit_top": 20,
+  "recuit_iterations": 400,
+  "timings_pas": 0.1,
+  "timings_max": 2.0,
+  "graine": 20261203,
+  "tirages": 500,
+  "variantes_mc": 10
+ },
+ "journal": [
+  "200 équipe(s) candidates (1 Briseur requis, tri statique)"
+ ],
+ "hypotheses": {
+  "relais": {
+   "valeur": 0.4,
+   "plage": [
+    0.2,
+    0.8
+   ],
+   "source": "durée d'un relais sans dégâts, non relevée (SPEC §2)"
+  },
+  "anim_facteur": {
+   "valeur": 1.0,
+   "plage": [
+    0.6,
+    1.6
+   ],
+   "source": "animations non relevées : 1,0 s par défaut × facteur (SPEC §1, plage 0,5-2,0 s)"
+  },
+  "anim_defaut": {
+   "valeur": 1.0,
+   "plage": [
+    0.5,
+    2.0
+   ],
+   "source": "SPEC_OPTIM §1"
+  },
+  "chaine_normale": {
+   "valeur": 1.6,
+   "plage": [
+    1.2,
+    2.0
+   ],
+   "source": "durée d'une chaîne d'attaques normales (3 coups), non relevée"
+  },
+  "bris_jauge": {
+   "valeur": 25.0,
+   "plage": [
+    15.0,
+    40.0
+   ],
+   "source": "unités de Bris : faible 1, moyen 3, fort 6, tout-puissant 12 (échelle choisie)"
+  },
+  "bris_duree": {
+   "valeur": 8.0,
+   "plage": [
+    5.0,
+    10.0
+   ],
+   "source": "durée de l'état de Bris, non publiée"
+  },
+  "bris_mult": {
+   "valeur": 1.5,
+   "plage": [
+    1.2,
+    2.5
+   ],
+   "source": "note Netmarble 02/07/2026 : boss « beaucoup plus vulnérable » en Bris, valeur non publiée"
+  },
+  "accum_seuil": {
+   "valeur": 10.0,
+   "plage": [
+    6.0,
+    16.0
+   ],
+   "source": "accumulation élémentaire avant surcharge : faible 1, moyenne 3, forte 6"
+  },
+  "surcharge_mult": {
+   "valeur": 30.0,
+   "plage": [
+    15.0,
+    60.0
+   ],
+   "source": "dégâts d'un coup de surcharge (× attaque de SJW), non publiés"
+  },
+  "ult_t0": {
+   "valeur": 0.0,
+   "plage": [
+    0.0,
+    8.0
+   ],
+   "source": "jauge d'ultime au départ (pleine = 0 s)"
+  },
+  "principale_periode": {
+   "valeur": 6.0,
+   "plage": [
+    4.0,
+    10.0
+   ],
+   "source": "délai entre deux attaques principales (jauge de noyau)"
+  },
+  "crit_taux": {
+   "valeur": 0.6,
+   "plage": [
+    0.45,
+    0.8
+   ],
+   "source": "taux critique compte max (cibles slagate à copier, à vérifier)"
+  },
+  "crit_degats": {
+   "valeur": 1.5,
+   "plage": [
+    1.2,
+    2.0
+   ],
+   "source": "dégâts critiques compte max + bonus BOT non publié"
+  },
+  "stat_max_hp": {
+   "valeur": 0.5,
+   "plage": [
+    0.3,
+    1.0
+   ],
+   "source": "PV max ramenés à l'attaque (même dégâts pour 1 % de stat) : rapport non publié"
+  },
+  "stat_defense": {
+   "valeur": 1.0,
+   "plage": [
+    0.7,
+    1.3
+   ],
+   "source": "défense ramenée à l'attaque"
+  },
+  "stats": {
+   "valeur": 1.0,
+   "plage": [
+    0.9,
+    1.1
+   ],
+   "source": "stats de chaque chasseur ± 10 % (SPEC §5)"
+  },
+  "formule": {
+   "valeur": "multiplicative",
+   "options": [
+    "multiplicative",
+    "additive"
+   ],
+   "source": "forme de la formule de dégâts (SPEC §3)"
+  },
+  "zone_atteinte": {
+   "valeur": true,
+   "options": [
+    true,
+    false
+   ],
+   "source": "zone au sol de Son Kihoon toujours sous le boss (SPEC §3)"
+  }
+ },
+ "leviers": [
+  {
+   "id": "sets-roles",
+   "categorie": "C",
+   "statut": "variable",
+   "source": "artifact_sets.json ; builds 2026-11-12 (4/4)"
+  },
+  {
+   "id": "ombre-chef",
+   "categorie": "B",
+   "statut": "variable",
+   "source": "shadows.json leader_skill_by_rank (valeurs après le patch du 22/10 si présentes)"
+  },
+  {
+   "id": "remanent",
+   "categorie": "B",
+   "statut": "variable",
+   "source": "remnant_powers.json"
+  },
+  {
+   "id": "vitesse-gemmes",
+   "categorie": "C",
+   "statut": "variable",
+   "source": "gems.json (Vitesse %) ; effet sur l'animation : hypothèse"
+  },
+  {
+   "id": "regles-bot",
+   "categorie": "A",
+   "statut": "fixe",
+   "source": "game_rules.json battlefield-of-time-mode ; note Netmarble 02/07/2026"
+  },
+  {
+   "id": "statues-potions",
+   "categorie": "A",
+   "statut": "exclu",
+   "source": "note Netmarble 02/07/2026 : sans effet en BOT"
+  },
+  {
+   "id": "fighting-spirit",
+   "categorie": "A",
+   "statut": "exclu",
+   "source": "actif à 40 s, combat de 19,5 s"
+  },
+  {
+   "id": "puissance-recommandee",
+   "categorie": "A",
+   "statut": "exclu",
+   "source": "note Netmarble 17/09/2026"
+  },
+  {
+   "id": "avancement-a10",
+   "categorie": "B",
+   "statut": "fixe",
+   "source": "hunters.json advancement : compte max A10, multiplicateurs au maximum de leur plage"
+  },
+  {
+   "id": "armes-sjw",
+   "categorie": "B",
+   "statut": "non_modelise",
+   "source": "weapons.json : passifs en texte libre, à structurer"
+  },
+  {
+   "id": "noyaux",
+   "categorie": "C",
+   "statut": "non_modelise",
+   "source": "cores.json : effets en texte libre (taux crit. compris dans l'hypothèse crit_taux)"
+  },
+  {
+   "id": "benedictions",
+   "categorie": "C",
+   "statut": "non_modelise",
+   "source": "blessings.json (60) : effets en texte libre, à structurer"
+  },
+  {
+   "id": "runes-sjw",
+   "categorie": "C",
+   "statut": "non_modelise",
+   "source": "sjw_skills.json : compétences de la base non lues (ids null), hypothèse de rang max"
+  },
+  {
+   "id": "stats",
+   "categorie": "C",
+   "statut": "fixe",
+   "source": "cibles compte max, ± 10 % au Monte Carlo"
+  },
+  {
+   "id": "patchs",
+   "categorie": "F",
+   "statut": "fixe",
+   "source": "patches.json ; valeurs après patch utilisées quand la base les donne (ombres)"
+  },
+  {
+   "id": "hors-bot",
+   "categorie": "G",
+   "statut": "exclu",
+   "source": "subjugation_support, proof_modifiers, mode_rewards, rates : autres modes"
+  }
+ ],
+ "variantes": [
+  {
+   "genre": "base_au_plus_tot",
+   "equipe": [
+    "son-kihoon",
+    "sian-halat",
+    "isla-wright"
+   ],
+   "choix": {},
+   "levier": null,
+   "option": null,
+   "sequence": [
+    {
+     "action": "sjw:skill_1",
+     "attente": 0.0
+    },
+    {
+     "action": "son-kihoon:skill_1",
+     "attente": 0.0
+    },
+    {
+     "action": "relais→sian-halat",
+     "attente": 0.0
+    },
+    {
+     "action": "sian-halat:skill_2",
+     "attente": 0.0
+    },
+    {
+     "action": "relais→isla-wright",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:ultimate",
+     "attente": 0.0
+    },
+    {
+     "action": "relais→son-kihoon",
+     "attente": 0.0
+    },
+    {
+     "action": "son-kihoon:ultimate",
+     "attente": 0.0
+    },
+    {
+     "action": "relais→sian-halat",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:skill_2",
+     "attente": 0.0
+    }
+   ],
+   "chrono_simule": 12.676,
+   "delta_s": -6.841,
+   "reference": "run réelle (19.517 s)",
+   "delta_median": -2.553,
+   "intervalle_5_95": [
+    -6.44,
+    1.518
+   ],
+   "part_meilleure": 0.848,
+   "robuste_mc": false,
+   "robuste": false,
+   "a_verifier": true,
+   "chasseurs_sortis_apres": []
+  },
+  {
+   "genre": "equipe+rotation",
+   "equipe": [
+    "charlotte",
+    "sian-halat",
+    "son-kihoon"
+   ],
+   "choix": {},
+   "levier": null,
+   "option": null,
+   "sequence": [
+    {
+     "action": "son-kihoon:support",
+     "attente": 0.0
+    },
+    {
+     "action": "relais→charlotte",
+     "attente": 0.0
+    },
+    {
+     "action": "charlotte:support",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:ultimate",
+     "attente": 0.0
+    }
+   ],
+   "chrono_simule": 6.434,
+   "delta_s": -13.083,
+   "reference": "run réelle (19.517 s)",
+   "delta_median": -7.523,
+   "intervalle_5_95": [
+    -12.058,
+    -1.623
+   ],
+   "part_meilleure": 0.988,
+   "robuste_mc": true,
+   "robuste": false,
+   "a_verifier": true,
+   "chasseurs_sortis_apres": []
+  },
+  {
+   "genre": "equipe+rotation",
+   "equipe": [
+    "son-kihoon",
+    "sian-halat",
+    "isla-wright"
+   ],
+   "choix": {},
+   "levier": null,
+   "option": null,
+   "sequence": [
+    {
+     "action": "son-kihoon:support",
+     "attente": 0.0
+    },
+    {
+     "action": "relais→isla-wright",
+     "attente": 0.0
+    },
+    {
+     "action": "isla-wright:support",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:ultimate",
+     "attente": 0.0
+    }
+   ],
+   "chrono_simule": 6.617,
+   "delta_s": -12.9,
+   "reference": "run réelle (19.517 s)",
+   "delta_median": -6.454,
+   "intervalle_5_95": [
+    -11.669,
+    -0.344
+   ],
+   "part_meilleure": 0.964,
+   "robuste_mc": true,
+   "robuste": false,
+   "a_verifier": true,
+   "chasseurs_sortis_apres": []
+  },
+  {
+   "genre": "equipe+rotation",
+   "equipe": [
+    "charlotte",
+    "harper",
+    "sian-halat"
+   ],
+   "choix": {},
+   "levier": null,
+   "option": null,
+   "sequence": [
+    {
+     "action": "relais→charlotte",
+     "attente": 0.0
+    },
+    {
+     "action": "harper:support",
+     "attente": 0.0
+    },
+    {
+     "action": "harper:qte",
+     "attente": 0.0
+    },
+    {
+     "action": "harper:skill_2",
+     "attente": 0.0
+    },
+    {
+     "action": "harper:support",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:ultimate",
+     "attente": 0.0
+    },
+    {
+     "action": "remanent",
+     "attente": 0.0
+    },
+    {
+     "action": "sian-halat:support",
+     "attente": 0.0
+    }
+   ],
+   "chrono_simule": 8.13,
+   "delta_s": -11.387,
+   "reference": "run réelle (19.517 s)",
+   "delta_median": -7.758,
+   "intervalle_5_95": [
+    -11.073,
+    -4.062
+   ],
+   "part_meilleure": 1.0,
+   "robuste_mc": true,
+   "robuste": false,
+   "a_verifier": true,
+   "chasseurs_sortis_apres": []
+  },
+  {
+   "genre": "equipe+rotation",
+   "equipe": [
+    "lim-tae-gyu",
+    "sian-halat",
+    "thalia-de-rossi"
+   ],
+   "choix": {},
+   "levier": null,
+   "option": null,
+   "sequence": [
+    {
+     "action": "thalia-de-rossi:support",
+     "attente": 0.0
+    },
+    {
+     "action": "lim-tae-gyu:skill_2",
+     "attente": 0.0
+    },
+    {
+     "action": "lim-tae-gyu:qte",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:ultimate",
+     "attente": 0.0
+    },
+    {
+     "action": "remanent",
+     "attente": 0.0
+    },
+    {
+     "action": "relais→sjw",
+     "attente": 0.0
+    },
+    {
+     "action": "sian-halat:support",
+     "attente": 0.0
+    }
+   ],
+   "chrono_simule": 8.133,
+   "delta_s": -11.384,
+   "reference": "run réelle (19.517 s)",
+   "delta_median": -7.211,
+   "intervalle_5_95": [
+    -10.586,
+    -3.129
+   ],
+   "part_meilleure": 0.994,
+   "robuste_mc": true,
+   "robuste": false,
+   "a_verifier": true,
+   "chasseurs_sortis_apres": [
+    "thalia-de-rossi"
+   ]
+  },
+  {
+   "genre": "equipe+rotation",
+   "equipe": [
+    "charlotte",
+    "lim-tae-gyu",
+    "sian-halat"
+   ],
+   "choix": {},
+   "levier": null,
+   "option": null,
+   "sequence": [
+    {
+     "action": "lim-tae-gyu:support",
+     "attente": 0.0
+    },
+    {
+     "action": "charlotte:ultimate",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:ultimate",
+     "attente": 0.0
+    },
+    {
+     "action": "remanent",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:skill_2",
+     "attente": 0.0
+    },
+    {
+     "action": "sian-halat:ultimate",
+     "attente": 0.0
+    }
+   ],
+   "chrono_simule": 8.207,
+   "delta_s": -11.31,
+   "reference": "run réelle (19.517 s)",
+   "delta_median": -6.649,
+   "intervalle_5_95": [
+    -10.852,
+    -2.02
+   ],
+   "part_meilleure": 0.992,
+   "robuste_mc": true,
+   "robuste": false,
+   "a_verifier": true,
+   "chasseurs_sortis_apres": []
+  },
+  {
+   "genre": "equipe+rotation",
+   "equipe": [
+    "charlotte",
+    "hwang-dongsuk",
+    "sian-halat"
+   ],
+   "choix": {},
+   "levier": null,
+   "option": null,
+   "sequence": [
+    {
+     "action": "charlotte:ultimate",
+     "attente": 0.0
+    },
+    {
+     "action": "charlotte:support",
+     "attente": 0.0
+    },
+    {
+     "action": "charlotte:skill_2",
+     "attente": 0.0
+    },
+    {
+     "action": "relais→sjw",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:ultimate",
+     "attente": 0.0
+    },
+    {
+     "action": "remanent",
+     "attente": 0.0
+    },
+    {
+     "action": "sian-halat:support",
+     "attente": 0.0
+    },
+    {
+     "action": "sian-halat:qte",
+     "attente": 0.0
+    },
+    {
+     "action": "relais→sian-halat",
+     "attente": 0.0
+    }
+   ],
+   "chrono_simule": 8.332,
+   "delta_s": -11.185,
+   "reference": "run réelle (19.517 s)",
+   "delta_median": -5.063,
+   "intervalle_5_95": [
+    -9.688,
+    -0.54
+   ],
+   "part_meilleure": 0.96,
+   "robuste_mc": true,
+   "robuste": false,
+   "a_verifier": true,
+   "chasseurs_sortis_apres": []
+  },
+  {
+   "genre": "levier",
+   "equipe": [
+    "son-kihoon",
+    "sian-halat",
+    "isla-wright"
+   ],
+   "choix": {
+    "sets-roles": "chair-sur-briseur"
+   },
+   "levier": "sets-roles",
+   "option": "chair-sur-briseur",
+   "sequence": [
+    {
+     "action": "son-kihoon:support",
+     "attente": 0.0
+    },
+    {
+     "action": "relais→isla-wright",
+     "attente": 0.0
+    },
+    {
+     "action": "isla-wright:support",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:ultimate",
+     "attente": 0.0
+    }
+   ],
+   "chrono_simule": 8.638,
+   "delta_s": 2.021,
+   "reference": "équipe de base optimisée",
+   "delta_median": 2.277,
+   "intervalle_5_95": [
+    0.555,
+    5.492
+   ],
+   "part_meilleure": 0.0,
+   "robuste_mc": false,
+   "robuste": false,
+   "a_verifier": true,
+   "chasseurs_sortis_apres": []
+  },
+  {
+   "genre": "levier",
+   "equipe": [
+    "son-kihoon",
+    "sian-halat",
+    "isla-wright"
+   ],
+   "choix": {
+    "sets-roles": "arrogance-sur-sjw"
+   },
+   "levier": "sets-roles",
+   "option": "arrogance-sur-sjw",
+   "sequence": [
+    {
+     "action": "son-kihoon:support",
+     "attente": 0.0
+    },
+    {
+     "action": "relais→isla-wright",
+     "attente": 0.0
+    },
+    {
+     "action": "isla-wright:support",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:ultimate",
+     "attente": 0.0
+    }
+   ],
+   "chrono_simule": 13.086,
+   "delta_s": 6.469,
+   "reference": "équipe de base optimisée",
+   "delta_median": 4.048,
+   "intervalle_5_95": [
+    0.264,
+    9.385
+   ],
+   "part_meilleure": 0.012,
+   "robuste_mc": false,
+   "robuste": false,
+   "a_verifier": true,
+   "chasseurs_sortis_apres": []
+  },
+  {
+   "genre": "levier",
+   "equipe": [
+    "son-kihoon",
+    "sian-halat",
+    "isla-wright"
+   ],
+   "choix": {
+    "ombre-chef": "beru"
+   },
+   "levier": "ombre-chef",
+   "option": "beru",
+   "sequence": [
+    {
+     "action": "son-kihoon:support",
+     "attente": 0.0
+    },
+    {
+     "action": "relais→isla-wright",
+     "attente": 0.0
+    },
+    {
+     "action": "isla-wright:support",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:ultimate",
+     "attente": 0.0
+    }
+   ],
+   "chrono_simule": 6.774,
+   "delta_s": 0.157,
+   "reference": "équipe de base optimisée",
+   "delta_median": 0.076,
+   "intervalle_5_95": [
+    -0.027,
+    0.618
+   ],
+   "part_meilleure": 0.208,
+   "robuste_mc": false,
+   "robuste": false,
+   "a_verifier": true,
+   "chasseurs_sortis_apres": []
+  },
+  {
+   "genre": "levier",
+   "equipe": [
+    "son-kihoon",
+    "sian-halat",
+    "isla-wright"
+   ],
+   "choix": {
+    "ombre-chef": "bigrock"
+   },
+   "levier": "ombre-chef",
+   "option": "bigrock",
+   "sequence": [
+    {
+     "action": "son-kihoon:support",
+     "attente": 0.0
+    },
+    {
+     "action": "relais→isla-wright",
+     "attente": 0.0
+    },
+    {
+     "action": "isla-wright:support",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:ultimate",
+     "attente": 0.0
+    }
+   ],
+   "chrono_simule": 7.0,
+   "delta_s": 0.383,
+   "reference": "équipe de base optimisée",
+   "delta_median": 0.179,
+   "intervalle_5_95": [
+    0.001,
+    0.728
+   ],
+   "part_meilleure": 0.034,
+   "robuste_mc": false,
+   "robuste": false,
+   "a_verifier": true,
+   "chasseurs_sortis_apres": []
+  },
+  {
+   "genre": "levier",
+   "equipe": [
+    "son-kihoon",
+    "sian-halat",
+    "isla-wright"
+   ],
+   "choix": {
+    "ombre-chef": "blades"
+   },
+   "levier": "ombre-chef",
+   "option": "blades",
+   "sequence": [
+    {
+     "action": "son-kihoon:support",
+     "attente": 0.0
+    },
+    {
+     "action": "relais→isla-wright",
+     "attente": 0.0
+    },
+    {
+     "action": "isla-wright:support",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:ultimate",
+     "attente": 0.0
+    }
+   ],
+   "chrono_simule": 6.577,
+   "delta_s": -0.04,
+   "reference": "équipe de base optimisée",
+   "delta_median": -0.142,
+   "intervalle_5_95": [
+    -0.678,
+    -0.027
+   ],
+   "part_meilleure": 1.0,
+   "robuste_mc": true,
+   "robuste": false,
+   "a_verifier": true,
+   "chasseurs_sortis_apres": []
+  },
+  {
+   "genre": "levier",
+   "equipe": [
+    "son-kihoon",
+    "sian-halat",
+    "isla-wright"
+   ],
+   "choix": {
+    "ombre-chef": "brute"
+   },
+   "levier": "ombre-chef",
+   "option": "brute",
+   "sequence": [
+    {
+     "action": "son-kihoon:support",
+     "attente": 0.0
+    },
+    {
+     "action": "relais→isla-wright",
+     "attente": 0.0
+    },
+    {
+     "action": "isla-wright:support",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:ultimate",
+     "attente": 0.0
+    }
+   ],
+   "chrono_simule": 7.041,
+   "delta_s": 0.424,
+   "reference": "équipe de base optimisée",
+   "delta_median": 0.262,
+   "intervalle_5_95": [
+    0.006,
+    1.34
+   ],
+   "part_meilleure": 0.0,
+   "robuste_mc": false,
+   "robuste": false,
+   "a_verifier": true,
+   "chasseurs_sortis_apres": []
+  },
+  {
+   "genre": "levier",
+   "equipe": [
+    "son-kihoon",
+    "sian-halat",
+    "isla-wright"
+   ],
+   "choix": {
+    "ombre-chef": "cerbie"
+   },
+   "levier": "ombre-chef",
+   "option": "cerbie",
+   "sequence": [
+    {
+     "action": "son-kihoon:support",
+     "attente": 0.0
+    },
+    {
+     "action": "relais→isla-wright",
+     "attente": 0.0
+    },
+    {
+     "action": "isla-wright:support",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:ultimate",
+     "attente": 0.0
+    }
+   ],
+   "chrono_simule": 6.826,
+   "delta_s": 0.209,
+   "reference": "équipe de base optimisée",
+   "delta_median": 0.114,
+   "intervalle_5_95": [
+    0.002,
+    0.764
+   ],
+   "part_meilleure": 0.0,
+   "robuste_mc": false,
+   "robuste": false,
+   "a_verifier": true,
+   "chasseurs_sortis_apres": []
+  },
+  {
+   "genre": "levier",
+   "equipe": [
+    "son-kihoon",
+    "sian-halat",
+    "isla-wright"
+   ],
+   "choix": {
+    "ombre-chef": "igris"
+   },
+   "levier": "ombre-chef",
+   "option": "igris",
+   "sequence": [
+    {
+     "action": "son-kihoon:support",
+     "attente": 0.0
+    },
+    {
+     "action": "relais→isla-wright",
+     "attente": 0.0
+    },
+    {
+     "action": "isla-wright:support",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:ultimate",
+     "attente": 0.0
+    }
+   ],
+   "chrono_simule": 6.634,
+   "delta_s": 0.017,
+   "reference": "équipe de base optimisée",
+   "delta_median": -0.012,
+   "intervalle_5_95": [
+    -0.403,
+    0.174
+   ],
+   "part_meilleure": 0.598,
+   "robuste_mc": false,
+   "robuste": false,
+   "a_verifier": true,
+   "chasseurs_sortis_apres": []
+  },
+  {
+   "genre": "levier",
+   "equipe": [
+    "son-kihoon",
+    "sian-halat",
+    "isla-wright"
+   ],
+   "choix": {
+    "ombre-chef": "iron"
+   },
+   "levier": "ombre-chef",
+   "option": "iron",
+   "sequence": [
+    {
+     "action": "son-kihoon:support",
+     "attente": 0.0
+    },
+    {
+     "action": "relais→isla-wright",
+     "attente": 0.0
+    },
+    {
+     "action": "isla-wright:support",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:ultimate",
+     "attente": 0.0
+    }
+   ],
+   "chrono_simule": 7.041,
+   "delta_s": 0.424,
+   "reference": "équipe de base optimisée",
+   "delta_median": 0.262,
+   "intervalle_5_95": [
+    0.006,
+    1.34
+   ],
+   "part_meilleure": 0.0,
+   "robuste_mc": false,
+   "robuste": false,
+   "a_verifier": true,
+   "chasseurs_sortis_apres": []
+  },
+  {
+   "genre": "levier",
+   "equipe": [
+    "son-kihoon",
+    "sian-halat",
+    "isla-wright"
+   ],
+   "choix": {
+    "ombre-chef": "jima"
+   },
+   "levier": "ombre-chef",
+   "option": "jima",
+   "sequence": [
+    {
+     "action": "son-kihoon:support",
+     "attente": 0.0
+    },
+    {
+     "action": "relais→isla-wright",
+     "attente": 0.0
+    },
+    {
+     "action": "isla-wright:support",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:ultimate",
+     "attente": 0.0
+    }
+   ],
+   "chrono_simule": 6.644,
+   "delta_s": 0.027,
+   "reference": "équipe de base optimisée",
+   "delta_median": -0.003,
+   "intervalle_5_95": [
+    -0.259,
+    0.101
+   ],
+   "part_meilleure": 0.534,
+   "robuste_mc": false,
+   "robuste": false,
+   "a_verifier": true,
+   "chasseurs_sortis_apres": []
+  },
+  {
+   "genre": "levier",
+   "equipe": [
+    "son-kihoon",
+    "sian-halat",
+    "isla-wright"
+   ],
+   "choix": {
+    "ombre-chef": "kaisel"
+   },
+   "levier": "ombre-chef",
+   "option": "kaisel",
+   "sequence": [
+    {
+     "action": "son-kihoon:support",
+     "attente": 0.0
+    },
+    {
+     "action": "relais→isla-wright",
+     "attente": 0.0
+    },
+    {
+     "action": "isla-wright:support",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:ultimate",
+     "attente": 0.0
+    }
+   ],
+   "chrono_simule": 6.62,
+   "delta_s": 0.003,
+   "reference": "équipe de base optimisée",
+   "delta_median": 0.004,
+   "intervalle_5_95": [
+    -0.094,
+    0.312
+   ],
+   "part_meilleure": 0.39,
+   "robuste_mc": false,
+   "robuste": false,
+   "a_verifier": true,
+   "chasseurs_sortis_apres": []
+  },
+  {
+   "genre": "levier",
+   "equipe": [
+    "son-kihoon",
+    "sian-halat",
+    "isla-wright"
+   ],
+   "choix": {
+    "ombre-chef": "skull"
+   },
+   "levier": "ombre-chef",
+   "option": "skull",
+   "sequence": [
+    {
+     "action": "son-kihoon:support",
+     "attente": 0.0
+    },
+    {
+     "action": "relais→isla-wright",
+     "attente": 0.0
+    },
+    {
+     "action": "isla-wright:support",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:ultimate",
+     "attente": 0.0
+    }
+   ],
+   "chrono_simule": 7.041,
+   "delta_s": 0.424,
+   "reference": "équipe de base optimisée",
+   "delta_median": 0.262,
+   "intervalle_5_95": [
+    0.006,
+    1.34
+   ],
+   "part_meilleure": 0.0,
+   "robuste_mc": false,
+   "robuste": false,
+   "a_verifier": true,
+   "chasseurs_sortis_apres": []
+  },
+  {
+   "genre": "levier",
+   "equipe": [
+    "son-kihoon",
+    "sian-halat",
+    "isla-wright"
+   ],
+   "choix": {
+    "ombre-chef": "tank"
+   },
+   "levier": "ombre-chef",
+   "option": "tank",
+   "sequence": [
+    {
+     "action": "son-kihoon:support",
+     "attente": 0.0
+    },
+    {
+     "action": "relais→isla-wright",
+     "attente": 0.0
+    },
+    {
+     "action": "isla-wright:support",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:ultimate",
+     "attente": 0.0
+    }
+   ],
+   "chrono_simule": 7.041,
+   "delta_s": 0.424,
+   "reference": "équipe de base optimisée",
+   "delta_median": 0.262,
+   "intervalle_5_95": [
+    0.006,
+    1.34
+   ],
+   "part_meilleure": 0.0,
+   "robuste_mc": false,
+   "robuste": false,
+   "a_verifier": true,
+   "chasseurs_sortis_apres": []
+  },
+  {
+   "genre": "levier",
+   "equipe": [
+    "son-kihoon",
+    "sian-halat",
+    "isla-wright"
+   ],
+   "choix": {
+    "ombre-chef": "tusk"
+   },
+   "levier": "ombre-chef",
+   "option": "tusk",
+   "sequence": [
+    {
+     "action": "son-kihoon:support",
+     "attente": 0.0
+    },
+    {
+     "action": "relais→isla-wright",
+     "attente": 0.0
+    },
+    {
+     "action": "isla-wright:support",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:ultimate",
+     "attente": 0.0
+    }
+   ],
+   "chrono_simule": 7.041,
+   "delta_s": 0.424,
+   "reference": "équipe de base optimisée",
+   "delta_median": 0.256,
+   "intervalle_5_95": [
+    0.006,
+    1.33
+   ],
+   "part_meilleure": 0.0,
+   "robuste_mc": false,
+   "robuste": false,
+   "a_verifier": true,
+   "chasseurs_sortis_apres": []
+  },
+  {
+   "genre": "levier",
+   "equipe": [
+    "son-kihoon",
+    "sian-halat",
+    "isla-wright"
+   ],
+   "choix": {
+    "ombre-chef": "uros"
+   },
+   "levier": "ombre-chef",
+   "option": "uros",
+   "sequence": [
+    {
+     "action": "son-kihoon:support",
+     "attente": 0.0
+    },
+    {
+     "action": "relais→isla-wright",
+     "attente": 0.0
+    },
+    {
+     "action": "isla-wright:support",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:ultimate",
+     "attente": 0.0
+    }
+   ],
+   "chrono_simule": 6.7,
+   "delta_s": 0.083,
+   "reference": "équipe de base optimisée",
+   "delta_median": -0.0,
+   "intervalle_5_95": [
+    -0.046,
+    0.372
+   ],
+   "part_meilleure": 0.506,
+   "robuste_mc": false,
+   "robuste": false,
+   "a_verifier": true,
+   "chasseurs_sortis_apres": []
+  },
+  {
+   "genre": "levier",
+   "equipe": [
+    "son-kihoon",
+    "sian-halat",
+    "isla-wright"
+   ],
+   "choix": {
+    "remanent": "sans"
+   },
+   "levier": "remanent",
+   "option": "sans",
+   "sequence": [
+    {
+     "action": "son-kihoon:support",
+     "attente": 0.0
+    },
+    {
+     "action": "relais→isla-wright",
+     "attente": 0.0
+    },
+    {
+     "action": "isla-wright:support",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:ultimate",
+     "attente": 0.0
+    }
+   ],
+   "chrono_simule": 10.342,
+   "delta_s": 3.725,
+   "reference": "équipe de base optimisée",
+   "delta_median": 2.465,
+   "intervalle_5_95": [
+    -0.667,
+    6.55
+   ],
+   "part_meilleure": 0.112,
+   "robuste_mc": false,
+   "robuste": false,
+   "a_verifier": true,
+   "chasseurs_sortis_apres": []
+  },
+  {
+   "genre": "levier",
+   "equipe": [
+    "son-kihoon",
+    "sian-halat",
+    "isla-wright"
+   ],
+   "choix": {
+    "vitesse-gemmes": "10"
+   },
+   "levier": "vitesse-gemmes",
+   "option": "10",
+   "sequence": [
+    {
+     "action": "son-kihoon:support",
+     "attente": 0.0
+    },
+    {
+     "action": "relais→isla-wright",
+     "attente": 0.0
+    },
+    {
+     "action": "isla-wright:support",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:ultimate",
+     "attente": 0.0
+    }
+   ],
+   "chrono_simule": 6.756,
+   "delta_s": 0.139,
+   "reference": "équipe de base optimisée",
+   "delta_median": -0.872,
+   "intervalle_5_95": [
+    -1.525,
+    -0.35
+   ],
+   "part_meilleure": 0.984,
+   "robuste_mc": true,
+   "robuste": false,
+   "a_verifier": true,
+   "chasseurs_sortis_apres": []
+  },
+  {
+   "genre": "equipe_relatif",
+   "equipe": [
+    "charlotte",
+    "sian-halat",
+    "son-kihoon"
+   ],
+   "choix": {},
+   "levier": null,
+   "option": null,
+   "sequence": [
+    {
+     "action": "son-kihoon:support",
+     "attente": 0.0
+    },
+    {
+     "action": "relais→charlotte",
+     "attente": 0.0
+    },
+    {
+     "action": "charlotte:support",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:ultimate",
+     "attente": 0.0
+    }
+   ],
+   "chrono_simule": 6.434,
+   "delta_s": -0.183,
+   "reference": "équipe de base optimisée",
+   "delta_median": -0.514,
+   "intervalle_5_95": [
+    -3.051,
+    0.412
+   ],
+   "part_meilleure": 0.908,
+   "robuste_mc": false,
+   "robuste": false,
+   "a_verifier": true,
+   "chasseurs_sortis_apres": []
+  },
+  {
+   "genre": "equipe_relatif",
+   "equipe": [
+    "charlotte",
+    "harper",
+    "sian-halat"
+   ],
+   "choix": {},
+   "levier": null,
+   "option": null,
+   "sequence": [
+    {
+     "action": "relais→charlotte",
+     "attente": 0.0
+    },
+    {
+     "action": "harper:support",
+     "attente": 0.0
+    },
+    {
+     "action": "harper:qte",
+     "attente": 0.0
+    },
+    {
+     "action": "harper:skill_2",
+     "attente": 0.0
+    },
+    {
+     "action": "harper:support",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:ultimate",
+     "attente": 0.0
+    },
+    {
+     "action": "remanent",
+     "attente": 0.0
+    },
+    {
+     "action": "sian-halat:support",
+     "attente": 0.0
+    }
+   ],
+   "chrono_simule": 8.13,
+   "delta_s": 1.513,
+   "reference": "équipe de base optimisée",
+   "delta_median": -0.818,
+   "intervalle_5_95": [
+    -6.084,
+    3.033
+   ],
+   "part_meilleure": 0.582,
+   "robuste_mc": false,
+   "robuste": false,
+   "a_verifier": true,
+   "chasseurs_sortis_apres": []
+  },
+  {
+   "genre": "equipe_relatif",
+   "equipe": [
+    "lim-tae-gyu",
+    "sian-halat",
+    "thalia-de-rossi"
+   ],
+   "choix": {},
+   "levier": null,
+   "option": null,
+   "sequence": [
+    {
+     "action": "thalia-de-rossi:support",
+     "attente": 0.0
+    },
+    {
+     "action": "lim-tae-gyu:skill_2",
+     "attente": 0.0
+    },
+    {
+     "action": "lim-tae-gyu:qte",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:ultimate",
+     "attente": 0.0
+    },
+    {
+     "action": "remanent",
+     "attente": 0.0
+    },
+    {
+     "action": "relais→sjw",
+     "attente": 0.0
+    },
+    {
+     "action": "sian-halat:support",
+     "attente": 0.0
+    }
+   ],
+   "chrono_simule": 8.133,
+   "delta_s": 1.516,
+   "reference": "équipe de base optimisée",
+   "delta_median": 0.091,
+   "intervalle_5_95": [
+    -5.378,
+    2.833
+   ],
+   "part_meilleure": 0.488,
+   "robuste_mc": false,
+   "robuste": false,
+   "a_verifier": true,
+   "chasseurs_sortis_apres": [
+    "thalia-de-rossi"
+   ]
+  },
+  {
+   "genre": "equipe_relatif",
+   "equipe": [
+    "charlotte",
+    "lim-tae-gyu",
+    "sian-halat"
+   ],
+   "choix": {},
+   "levier": null,
+   "option": null,
+   "sequence": [
+    {
+     "action": "lim-tae-gyu:support",
+     "attente": 0.0
+    },
+    {
+     "action": "charlotte:ultimate",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:ultimate",
+     "attente": 0.0
+    },
+    {
+     "action": "remanent",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:skill_2",
+     "attente": 0.0
+    },
+    {
+     "action": "sian-halat:ultimate",
+     "attente": 0.0
+    }
+   ],
+   "chrono_simule": 8.207,
+   "delta_s": 1.59,
+   "reference": "équipe de base optimisée",
+   "delta_median": 0.027,
+   "intervalle_5_95": [
+    -4.461,
+    3.554
+   ],
+   "part_meilleure": 0.496,
+   "robuste_mc": false,
+   "robuste": false,
+   "a_verifier": true,
+   "chasseurs_sortis_apres": []
+  },
+  {
+   "genre": "equipe_relatif",
+   "equipe": [
+    "charlotte",
+    "hwang-dongsuk",
+    "sian-halat"
+   ],
+   "choix": {},
+   "levier": null,
+   "option": null,
+   "sequence": [
+    {
+     "action": "charlotte:ultimate",
+     "attente": 0.0
+    },
+    {
+     "action": "charlotte:support",
+     "attente": 0.0
+    },
+    {
+     "action": "charlotte:skill_2",
+     "attente": 0.0
+    },
+    {
+     "action": "relais→sjw",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:ultimate",
+     "attente": 0.0
+    },
+    {
+     "action": "remanent",
+     "attente": 0.0
+    },
+    {
+     "action": "sian-halat:support",
+     "attente": 0.0
+    },
+    {
+     "action": "sian-halat:qte",
+     "attente": 0.0
+    },
+    {
+     "action": "relais→sian-halat",
+     "attente": 0.0
+    }
+   ],
+   "chrono_simule": 8.332,
+   "delta_s": 1.715,
+   "reference": "équipe de base optimisée",
+   "delta_median": 1.461,
+   "intervalle_5_95": [
+    -4.057,
+    6.263
+   ],
+   "part_meilleure": 0.362,
+   "robuste_mc": false,
+   "robuste": false,
+   "a_verifier": true,
+   "chasseurs_sortis_apres": []
+  }
+ ]
+}

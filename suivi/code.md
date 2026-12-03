@@ -6,6 +6,7 @@
 - (01/12 22:21) Relance des builds 2026-11-12 sans images (anti-bot) : 25 « pas_de_build » ont écrasé 10 builds partiels (commit 7bf601c). Restaurés ; garde dans `builds.calculer` (sans image, un build partiel/complet n'est jamais remplacé ; `test_builds_conserves.py`).
 - (02/12) **v48 pause anti-bot** (`pc_pause.py`, `pc.pause_antibot_h` = [0,6,12,24,36], `--ignorer-pause`, état `data/pc_pause_antibot.json`) : 1er échec = relance habituelle, ensuite plus aucun contact avec YouTube ; weekly hors ligne ; builds bloqués ; levée par un passage qui télécharge ou par `5_test_antibot.bat`. Pause posée jusqu'au 03/12 12:00 Paris. Message à Tâche planifiée (§7). `lancer_pc.bat` fait maintenant `git pull --rebase` AVANT Python (la relance de 20:30 du 02/12 tournait avec le code de la veille : la pause n'était pas encore chargée).
 - Passages PC du 30/11 au 02/12 : tous bloqués par l'anti-bot depuis le 30/11 21:30 (0 vidéo) ; 01/12 23:30 sans trace ; en_cours 90 (38 PC), top 10 : 28 candidates ; gel de 2026-11-26 non acquis (0/2).
+- (03/12) SPEC_OPTIM v2 codée : `pipeline/optim/` (opt_moteur, opt_calibrage, opt_recherche, opt_donnees, optim.py), `pipeline/config/optim.json`, `test_optim.py` ; résultats `videos/2026-11-26/bot/optim/` (à vérifier : validation X SLA −1,0 s). `team` vertical borné au mot-clé. Réponse à Theorycraft (§3).
 - (03/12) Partie theorycraft v5 : 5 défauts de `rendu.py` corrigés (tableau bilingue, secondes, barres dans la zone, successeur = puissance rémanente), `test_video_v5.py` ; réponse à Theorycraft (§3).
 - (03/12) Zone sûre v4 : dézoom ×0,94 (Theorycraft §3) ; PC : bloc « Pause anti-bot » écrit à 22:38 le 02/12 (code à jour).
 - (02/12, s.26) **Boîte §8 traitée** : gabarit v4 clips verticaux codé (`rendu.py` : `liste`, plans 2-4 s par punch-in, `kw`, `cta` ; `script_md.py` ; `test_video_v4.py` ; horizontal identique) ; contrôle Playwright codé (`check_site_pw.py`, `check-site.yml`, `site/_controle.md` ignoré/retiré du déploiement) : 2 échecs réels sur le site, signalés à Site (§5). Messages à Theorycraft (§3) et Site (§5).
@@ -15,7 +16,7 @@
 - Après le 03/12 12:00 : `5_test_antibot.bat` (Alexis), puis `3_passage_complet.bat`, puis builds 2026-11-12 (`py -3 pipeline\pc.py builds --semaine 2026-11-12`) pour v12-v19 ; mesurer le taux de sûr de la nouvelle semaine (v47).
 - Note `formation imposée` par OCR (armes POC, `composition.py`) ; `blancs_max` pour les noyaux BOT ; OCR coréen réel de l'écran de palier puis relire Pj6QzXQ81jQ (tesseract kor requis).
 ## À faire
-- Poursuivre la scission de `pc.py` ; rendu mp4 complet et vertical à vérifier sur le PC (rsvg-convert, polices CJK).
+- Relevé d'animation et d'actions (SPEC_OPTIM §2) dans le relevé de rotation (PC). Poursuivre la scission de `pc.py` ; rendu mp4 complet et vertical à vérifier sur le PC (rsvg-convert, polices CJK).
 - Messages en attente de réponse : Theorycraft (§3), Site (§5), Classements (§1 : v47 recalculée), Tâche planifiée (§7 : pause), Builds (§2), Prompt (scission), Réseaux (post_x POC).
 ## Besoin d'Alexis
 - Rien avant le 03/12 12:00 (aucun .bat, aucun yt-dlp). Ensuite : `git pull origin main`, `outils-pc\5_test_antibot.bat` (Firefox ouvert sur YouTube, connecté) ; si OK : `outils-pc\3_passage_complet.bat`, puis les builds 2026-11-12.
