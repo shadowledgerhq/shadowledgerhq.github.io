@@ -11,6 +11,7 @@
 - Vidéo BOT 2026-11-26 = reprise des données du 12/11 (décision d'Alexis du 28/11 : pas de BOT cette semaine) : `videos/2026-11-26/bot/` (video.json + script.md), titre adapté ; scène `team` absente tant que les chasseurs sont `inconnu` (rotations 12/11) et que slagate n'est pas consulté
 - Builds du top 3 BOT 12/11 attendus après relance PC (SPEC_ETAPE2 v8) ; YSJFLd_OXww reste 19.517 à vérifier (semaine d'essai, pas de relecture par défaut)
 ## À faire
+- **Nouveau départ (Alexis, 03/12)** : theorycraft BOT, POC, GB sur les runs de la semaine 2026-12-03 dès le passage PC du soir ; anciennes semaines = archives (règles, conversion RC du 26/11)
 - Équipe théorique + gain estimé dès que chasseurs identifiés (discussion 9) et builds du top 3 relus (discussion 2)
 - Vidéo BOT S21-1 quand Classements signale des runs S21 (contrôle du 03/12)
 - Voix FR/EN quand l'échantillon d'Alexis sera fourni (CONTEXTE §9)
