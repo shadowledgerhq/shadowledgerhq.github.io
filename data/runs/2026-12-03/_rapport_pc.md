@@ -40,3 +40,21 @@ Un bloc par passage PC, le plus récent en bas, jamais effacé. Le passage GitHu
 - **Passage complet : non** (passage refusé : un autre passage PC tourne déjà (daily (PID 5096, depuis 36 min)))
 - Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
 - Erreurs bloquantes : passage refusé : un autre passage PC tourne déjà (daily (PID 5096, depuis 36 min))
+
+<!-- passage-pc pc-daily 2026-12-03T22:30:08.476722+00:00 -->
+## Passage pc-daily — 2026-12-03 23:30 (Paris)
+
+- Top 10 couvert : oui (0 vidéo candidate au top 10 restante)
+- **Passage complet : oui**
+- Vidéos traitées ce passage : 7 · en_cours restantes : 10 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : aucune
+- Lancement : planificateur
+- Durée du passage : 35 min
+- Critère de gel n° 3 : 1/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : GnHchCtB2mU 3.0 min → 34 s ; NnCFeUoe-Ng 3.2 min → 35 s
+- Sous-titres en attente : 5 avant la règle → 5 après (2 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Résumé GB : qXP0zbsJjxw · Ahmad1195 · aucun Results lu · 205 RC à vérifier · score provisoire (titre) : 205 rc
+- Résumé GB : xwvJCnBHrqU · Results lu (230-289 s) · pas classée
+- Résumé GB : pqw3q_sOO9U · RaidenShadow · Results lu (90-120 s) · 175 RC à vérifier · publiée juste après le reset : semaine précédente ?
+- Résumé GB : JypGHz1DBZg · Results lu (260-269 s) · pas classée
+- Résumé GB : wJ6zC6RxXow · Willian · Results lu (230-289 s) · 205 RC à vérifier · contrôle sans Hunter Rank : boss illisible
