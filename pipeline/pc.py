@@ -1104,6 +1104,47 @@ def rattrapage_rotation(d, outils, journal, horloge=time.monotonic, fin=None, cf
     return faits, False
 
 
+def sonder_youtube(d, week, outils, cfg_pc, journal=lambda m: None):
+    """v50 : une seule requête `yt-dlp -F` (aucun téléchargement) sur une vidéo de la semaine. True = formats vidéo listés,
+    False = refusée (429, anti-bot, erreur), None = aucune vidéo à sonder. Ne lève jamais."""
+    vids = [v for v, p in d.processed().items() if p.get("week") == week] or list(d.videos(week))
+    if not vids:
+        return None
+    try:
+        sortie = outils._lancer([cfg_pc["yt_dlp"], *cfg_pc.get("yt_dlp_options", []), "-F", f"https://www.youtube.com/watch?v={vids[-1]}"], 120)
+    except Exception as e:
+        journal(f"Sonde anti-bot refusée : {str(e)[:150]}")
+        return False
+    ok = a_format_video(sortie or "")
+    journal("Sonde anti-bot : " + ("réussie" if ok else "aucun format vidéo listé"))
+    return ok
+
+
+def miniatures_seules(d, w, outils, config, seulement=None, jour=None, journal=lambda m: None):
+    """v50, mode dégradé : tri 2 (miniature, i.ytimg.com) des vidéos `en_cours` de la semaine qui ne l'ont pas eu. Retourne le nombre lu."""
+    processed, videos, lectures = d.processed(), d.videos(w), d.lectures(w)
+    n = 0
+    for vid, p in processed.items():
+        if (p.get("week") != w or p.get("status") != "en_cours" or vid not in videos or (seulement and vid not in seulement)
+                or (p.get("pc") or {}).get("tri2") in ("fait", "absent")):
+            continue
+        etat = dict(p.get("pc") or {})
+        try:
+            lectures = traiter_miniature(vid, videos[vid], outils, config, lectures, etat, journal)
+        except OutilAbsent:
+            raise
+        except Exception as e:
+            journal(f"  miniature {vid} : {e}")
+            continue
+        if etat.get("tri2") in ("fait", "absent"):
+            n += 1
+            p["pc"] = etat
+            p["updated_at"] = jour or p.get("updated_at")
+            d.ecrire(f"runs/{w}/_lectures.json", lectures)
+            d.ecrire("processed.json", processed)
+    return n
+
+
 def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper=False, maximum=None, images=None,
            journal=None, dormir=None, horloge=time.monotonic, ocr_debug=None, seulement=None, refaire=False,
            relance=False, planifier=None, fichier_relance=None, planifie=False, fichier_report=None, ignorer_pause=False, fichier_pause=None):
@@ -1134,13 +1175,18 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
                     "complet": False, "restantes": 0, "a_traiter": 0, "bloquantes": []}
     # v48 (pause anti-bot) : YouTube limite l'adresse du PC, chaque tentative prolonge la limite -> aucun contact pendant la pause (pc_pause.py)
     pause_fin = pc_pause.jusqu_a(instant, fichier_pause) if (passage in ("daily", "weekly") and not ignorer_pause) else None
+    alertes_sonde = []
     if pause_fin and passage == "daily":
-        rapport_pc.ecrire_bloc(d, week, f"pc-{passage}", instant, [f"- Lancement : {lancement}", f"- **Pause anti-bot : aucun téléchargement jusqu'au {pc_pause.texte(pause_fin)}**",
-                                                                  "- Aucune vidéo traitée (l'adresse du PC est limitée par YouTube : chaque essai prolonge la limite)"])
-        if git:
-            git.pousser(f"données: passage PC {passage} {jour} en pause anti-bot")
-        return {"week": week, "traitees": 0, "alertes": [f"pause anti-bot jusqu'au {pc_pause.texte(pause_fin)}"], "reporte": True,
-                "complet": False, "restantes": 0, "a_traiter": 0, "bloquantes": []}
+        # v50 (03/12) : plus de passage vide pendant la pause. Une seule requête légère (`yt-dlp -F`) sonde l'adresse : si elle passe,
+        # la pause est levée et le passage est normal ; sinon mode dégradé (miniatures i.ytimg.com, titres, classement), sans yt-dlp.
+        sonde = sonder_youtube(d, week, outils, config["pc"], journal)
+        if sonde:
+            pc_pause.lever(fichier_pause)
+            alertes_sonde.append("sonde anti-bot réussie (1 requête yt-dlp -F) : pause levée, passage normal")
+            pause_fin = None
+        else:
+            alertes_sonde.append(f"sonde anti-bot : {'refusée' if sonde is False else 'aucune vidéo à sonder'} ; mode dégradé "
+                                 f"(miniatures, titres, classement, sans yt-dlp) jusqu'au {pc_pause.texte(pause_fin)}")
     # v42.1 : la répétition de 01:15 (après minuit) n'attend pas de passage GitHub « du jour » : celui de la veille au soir est déjà fait.
     # 28/11 : idem avant 18:00 (le passage GitHub du jour n'a lieu qu'à partir de 18:00 : une relance de jour, ex. 12:46, ne l'attend pas).
     # 28/11 (Tâche planifiée) : le garde-fou « GitHub d'abord » ne bloque que s'il n'y a aucune vidéo `en_cours` à traiter par le PC : sinon le passage traite l'existant.
@@ -1155,6 +1201,7 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
     journal(f"Passage PC {passage} — semaine {week}")
 
     antibot, bloquantes = False, []
+    alertes += alertes_sonde
     st_429 = img_429 = bool(pause_fin)      # v48 : weekly pendant la pause anti-bot = hors ligne (classement, gel, nouvelle semaine), aucun téléchargement
     if pause_fin:
         alertes.append(f"pause anti-bot jusqu'au {pc_pause.texte(pause_fin)} : passage hors ligne, aucun téléchargement")
@@ -1347,6 +1394,16 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
     plan = [(w, None) for w in ouvertes] if len(ouvertes) < 2 else [(ecoulee, "cand"), (week, "cand"), (ecoulee, "autres"), (week, "autres")]
     for w, genre in plan:
         phase(w, genre)
+    if (pause_fin or img_429) and not ctx["arret"] and (cfg_img["actif"] if images is None else images):
+        # v50 : mode dégradé. Les miniatures viennent de i.ytimg.com (pas de l'anti-bot de yt-dlp) : le tri 2 continue sur toutes les vidéos.
+        for w in ouvertes:
+            try:
+                n_m = miniatures_seules(d, w, outils, config, seulement, jour, journal)
+            except OutilAbsent as e:
+                alertes.append(f"mode dégradé : miniatures impossibles ({e})")
+                break
+            if n_m:
+                alertes.append(("" if w == week else f"semaine {w} : ") + f"mode dégradé : {n_m} miniature(s) lue(s) (tri 2, sans yt-dlp)")
     if passage == "daily" and not seulement and Path(d.data).resolve() == (RACINE / "data").resolve() and not antibot and not ctx["arret"] and not img_429 and (cfg_img["actif"] if images is None else images):
         try:        # v49 : rotations à refaire (semaines gelées, ex. mesure des animations demandée par Theorycraft)
             n_r, rep = rattrapage_rotation(d, outils, journal, horloge, fin_passage)

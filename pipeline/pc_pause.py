@@ -1,7 +1,7 @@
 """Pause anti-bot du PC : quand YouTube limite l'adresse (429 / « confirm you're not a bot »), chaque nouvelle tentative prolonge la limite.
 Après un passage bloqué, le PC ne contacte plus YouTube pendant une pause qui s'allonge à chaque échec consécutif (config `pc.pause_antibot_h`,
-0 h puis 6 h, 12 h, 24 h, 36 h…). État dans `data/pc_pause_antibot.json` (poussé avec les données ; effacé dès qu'un passage ou le test réussit).
-Pendant la pause : un passage `daily` n'écrit qu'un bloc de rapport ; un `weekly` travaille hors ligne (classement, gel, nouvelle semaine) ;
+0 h puis 2 h, 6 h, 12 h (v50, plafond). État dans `data/pc_pause_antibot.json` (poussé avec les données ; effacé dès qu'un passage, la sonde ou le test réussit).
+Pendant la pause (v50) : un passage `daily` sonde l'adresse (1 requête `-F`) puis, si elle est refusée, travaille en mode dégradé (miniatures, titres, classement) ; un `weekly` travaille hors ligne (classement, gel, nouvelle semaine) ;
 `builds` ne télécharge rien. `--ignorer-pause` (ou le test `ytdlp-test`) passe outre."""
 import json
 from datetime import datetime, timedelta
@@ -11,7 +11,7 @@ from donnees import RACINE, ecrire_atomique
 from semaine import PARIS, iso_utc, parse_iso
 
 FICHIER_PAUSE = RACINE / "data" / "pc_pause_antibot.json"
-HEURES_DEFAUT = (0, 6, 12, 24, 36)        # 1er échec : 0 h (la relance anti-bot habituelle à +2 h reste), puis la pause s'allonge
+HEURES_DEFAUT = (0, 2, 6, 12)        # v50 : plafond 12 h ; pendant la pause, le daily sonde puis travaille en mode dégradé
 
 
 def lire(fichier=None):

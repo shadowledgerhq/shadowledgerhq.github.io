@@ -23,7 +23,7 @@ from bot_saison import NOTE_CHALLENGE, lire_saison_semaine, titre_challenge
 from hotm_ecran import lire_porte
 import scores
 from tri1 import candidats_en_chapitres, lectures_texte, marquer_hors_sujet, remplacer_lectures
-from youtube import ApiYouTube, recherche, retirer_faux_bot
+from youtube import ApiYouTube, deviner_modes, recherche, retirer_faux_bot
 
 JEUDI = 3
 
@@ -124,7 +124,9 @@ def relire(d, config, week, api=None, ids=None):
         textes = [("titre", videos[vid]["title"])]
         if vid in descriptions:
             textes.append(("description", descriptions[vid]))
-        modes_v = retirer_faux_bot(set(videos[vid].get("mode_guess") or []), " ".join(t for _, t in textes), config)      # v39 §3
+        texte_v = " ".join(t for _, t in textes)
+        # v50 (03/12) : modes recalculés avec les mots-clés actuels (ex. « Chefe da Guilda » = GB), ajoutés à ceux de la recherche
+        modes_v = retirer_faux_bot(set(videos[vid].get("mode_guess") or []) | deviner_modes(texte_v, config), texte_v, config)      # v39 §3
         if modes_v != set(videos[vid].get("mode_guess") or []):
             videos[vid]["mode_guess"] = sorted(modes_v)
             if vid in processed:

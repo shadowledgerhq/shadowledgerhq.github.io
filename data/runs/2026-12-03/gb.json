@@ -23,7 +23,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "score provisoire (titre) : 205RC; autres candidats : 202RC; description : 203 RC; une seule run trouvée; boss non contrôlé",
+    "notes": "score provisoire (titre) : 205RC; autres candidats : 202RC; une seule run trouvée; boss non contrôlé",
     "runs_detail": [
       {
         "video_id": "wJ6zC6RxXow",
@@ -75,6 +75,47 @@
         "score_source": "titre",
         "exact": false,
         "damage": 96300000000000,
+        "damage_exact": false,
+        "element": null,
+        "element_source": null
+      }
+    ]
+  },
+  {
+    "run_id": "gb-2026-12-03-pqw3q_sOO9U",
+    "week": "2026-12-03",
+    "mode": "gb",
+    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
+    "player": "RaidenShadow",
+    "channel": "RaidenShadow",
+    "video_id": "pqw3q_sOO9U",
+    "video_ids": [
+      "pqw3q_sOO9U"
+    ],
+    "published_at": "2026-12-03T03:03:34+01:00",
+    "lang": "pt-BR",
+    "score": {
+      "total": 175,
+      "runs": [
+        175
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "titre",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "publiée juste après le reset : semaine précédente ?; score provisoire (titre) : Rage: 175; une seule run trouvée; boss non contrôlé",
+    "runs_detail": [
+      {
+        "video_id": "pqw3q_sOO9U",
+        "published_at": "2026-12-03T03:03:34+01:00",
+        "t": null,
+        "stage": null,
+        "team": null,
+        "score_source": "titre",
+        "exact": false,
+        "damage": 18000000000000,
         "damage_exact": false,
         "element": null,
         "element_source": null

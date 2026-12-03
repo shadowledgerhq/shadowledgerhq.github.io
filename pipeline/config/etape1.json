@@ -71,7 +71,7 @@
     "_doc": "Indices de mode (mode_guess) dans le titre/description des vidéos des chaînes suivies. Minuscules.",
     "poc": ["power of calamity", "poc", "재앙의 권좌", "재왕의 권좌", "災厄"],
     "bot": ["battlefield of time", "bot", "시간의 전장", "時の戦場"],
-    "gb": ["guild boss", "길드 보스", "ギルドボス", "gb"],
+    "gb": ["guild boss", "길드 보스", "ギルドボス", "gb", "chefe da guilda", "chefe de guilda", "jefe de gremio", "jefe del gremio", "boss de guilde"],
     "hotm": ["hall of the monarchs", "hotm", "군주의 회랑", "君主の回廊"]
   },
   "plausible": {
@@ -216,7 +216,7 @@
     "_doc": "SPEC v37 §3 : marqueurs d'une page web filmée (forum Netmarble, site officiel). Un seul suffit : l'image n'est jamais un écran de jeu (ni compte pour le tri 3, ni collectée dans libelles_inconnus). Comparés sans accents, casse ni espaces.",
     "marqueurs": ["netmarble.com", "OFFICIAL CHANNELS", "Combined Search", "https://", "http://"]
   },
-  "tri1_version": 19,
+  "tri1_version": 20,
   "reset_alerte_heures": 3,
   "_reset_alerte_heures": "Décision de la discussion 1 : 3 h, à réajuster après 3 semaines de données (début décembre 2026).",
   "miniature": {
@@ -245,7 +245,7 @@
     "max_videos": 8,
   "regle_sous_titres": true,
     "budget_minutes": 100,
-    "pause_s": 20, "pause_antibot_h": [0, 6, 12, 24, 36], "_pause_antibot_h": "v48 : heures de pause (aucun contact avec YouTube) après le 1er, 2e, 3e… échec anti-bot consécutif ; 0 = relance habituelle. Voir pc_pause.py.",
+    "pause_s": 20, "pause_antibot_h": [0, 2, 6, 12], "_pause_antibot_h": "v50 (03/12) : heures de pause yt-dlp après le 1er, 2e, 3e… échec anti-bot consécutif (plafond 12 h) ; 0 = relance habituelle. Pendant la pause, chaque passage daily sonde l'adresse (1 requête -F) et, si elle est refusée, travaille en mode dégradé (miniatures, titres, classement). Voir pc_pause.py.",
     "yt_dlp_options": [],
     "_yt_dlp_options": "Options ajoutées à chaque appel de yt-dlp, ex. [\"--impersonate\", \"chrome\"] (nécessite yt-dlp[default,curl-cffi]) si YouTube répond 429.",
     "geler": true,
