@@ -1,0 +1,294 @@
+{
+ "version": 1,
+ "note": "Leviers de l'optimisation (SPEC_OPTIM v2 §1 bis). statut : variable | fixe | exclu ; etiquette : source | mesure | calibre | hypothese. Ajouter une entrée de la base = ajouter un levier, sans changer le code.",
+ "leviers": [
+  {
+   "id": "bris_vulnerabilite",
+   "groupe": "A",
+   "statut": "variable",
+   "etiquette": "calibre",
+   "source": "data/db/game_rules.json (battlefield-of-time-mode) ; note Netmarble 02/07/2026, forum 14/107225",
+   "effet": "multiplicateur de Bris ; aligner le burst sur la fenêtre de Bris"
+  },
+  {
+   "id": "animations_comptees",
+   "groupe": "A",
+   "statut": "fixe",
+   "etiquette": "mesure",
+   "source": "data/db/game_rules.json (battlefield-of-time-mode) ; note Netmarble 02/07/2026, forum 14/107225",
+   "effet": "chaque action coûte sa durée d'animation (relevé §2)"
+  },
+  {
+   "id": "pause_cinematique",
+   "groupe": "A",
+   "statut": "fixe",
+   "etiquette": "mesure",
+   "source": "data/db/game_rules.json (battlefield-of-time-mode) ; note Netmarble 02/07/2026, forum 14/107225",
+   "effet": "chrono en pause pendant la cinématique du boss suivant"
+  },
+  {
+   "id": "niveau_150",
+   "groupe": "A",
+   "statut": "fixe",
+   "etiquette": "hypothese",
+   "source": "data/db/game_rules.json (battlefield-of-time-mode) ; note Netmarble 02/07/2026, forum 14/107225",
+   "effet": "stats ramenées au niveau 150 : plage Monte Carlo"
+  },
+  {
+   "id": "critique_base_allies",
+   "groupe": "A",
+   "statut": "fixe",
+   "etiquette": "hypothese",
+   "source": "data/db/game_rules.json (battlefield-of-time-mode) ; note Netmarble 02/07/2026, forum 14/107225",
+   "effet": "dégâts critiques de base augmentés : valeur non publiée, plage"
+  },
+  {
+   "id": "statues_potions",
+   "groupe": "A",
+   "statut": "exclu",
+   "etiquette": "source",
+   "source": "data/db/game_rules.json (battlefield-of-time-mode) ; note Netmarble 02/07/2026, forum 14/107225",
+   "effet": "sans effet en BOT"
+  },
+  {
+   "id": "fighting_spirit_40s",
+   "groupe": "A",
+   "statut": "exclu",
+   "etiquette": "source",
+   "source": "data/db/game_rules.json (battlefield-of-time-mode) ; note Netmarble 02/07/2026, forum 14/107225",
+   "effet": "actif à 40 s : sans effet sur un combat de 19,5 s"
+  },
+  {
+   "id": "puissance_recommandee",
+   "groupe": "A",
+   "statut": "exclu",
+   "etiquette": "source",
+   "source": "note Netmarble 17/09/2026",
+   "effet": "sans effet sur les dégâts"
+  },
+  {
+   "id": "regles_semaine",
+   "groupe": "A",
+   "statut": "fixe",
+   "etiquette": "source",
+   "source": "data/rules/<semaine>.json",
+   "effet": "SJW, compétences, bénédictions, ombres, successeur autorisés"
+  },
+  {
+   "id": "classement_par_groupe",
+   "groupe": "A",
+   "statut": "exclu",
+   "etiquette": "source",
+   "source": "data/db/game_rules.json (battlefield-of-time-mode) ; note Netmarble 02/07/2026, forum 14/107225",
+   "effet": "sans effet sur le chrono"
+  },
+  {
+   "id": "chasseurs",
+   "groupe": "B",
+   "statut": "variable",
+   "etiquette": "source",
+   "source": "data/db/hunters.json",
+   "effet": ""
+  },
+  {
+   "id": "avancement_A10",
+   "groupe": "B",
+   "statut": "fixe",
+   "etiquette": "source",
+   "source": "data/db/hunters.json ; weapons.json",
+   "effet": ""
+  },
+  {
+   "id": "armes_sjw",
+   "groupe": "B",
+   "statut": "variable",
+   "etiquette": "source",
+   "source": "data/db/weapons.json",
+   "effet": ""
+  },
+  {
+   "id": "successeur_remanent",
+   "groupe": "B",
+   "statut": "variable",
+   "etiquette": "source",
+   "source": "data/db/successors.json ; remnant_powers.json",
+   "effet": ""
+  },
+  {
+   "id": "ombres_chef",
+   "groupe": "B",
+   "statut": "variable",
+   "etiquette": "source",
+   "source": "data/db/shadows.json (leader_skill_by_rank)",
+   "effet": ""
+  },
+  {
+   "id": "sets_artefacts",
+   "groupe": "C",
+   "statut": "variable",
+   "etiquette": "source",
+   "source": "data/db/artifact_sets.json",
+   "effet": ""
+  },
+  {
+   "id": "noyaux",
+   "groupe": "C",
+   "statut": "variable",
+   "etiquette": "source",
+   "source": "data/db/cores.json",
+   "effet": ""
+  },
+  {
+   "id": "gemmes",
+   "groupe": "C",
+   "statut": "variable",
+   "etiquette": "hypothese",
+   "source": "data/db/gems.json (Vitesse % : effet en hypothese)",
+   "effet": ""
+  },
+  {
+   "id": "benedictions_sjw",
+   "groupe": "C",
+   "statut": "variable",
+   "etiquette": "source",
+   "source": "data/db/blessings.json",
+   "effet": ""
+  },
+  {
+   "id": "competences_runes_sjw",
+   "groupe": "C",
+   "statut": "variable",
+   "etiquette": "source",
+   "source": "data/db/sjw_skills.json",
+   "effet": ""
+  },
+  {
+   "id": "stats_compte_max",
+   "groupe": "C",
+   "statut": "fixe",
+   "etiquette": "hypothese",
+   "source": "data/db/stats.json ; slagate.com (plage ±10 %)",
+   "effet": ""
+  },
+  {
+   "id": "bris_jauge_duree",
+   "groupe": "D",
+   "statut": "variable",
+   "etiquette": "hypothese",
+   "source": "textes des compétences et des sets de data/db/",
+   "effet": "mécanique modélisée par la rotation"
+  },
+  {
+   "id": "surcharge_accumulation",
+   "groupe": "D",
+   "statut": "variable",
+   "etiquette": "hypothese",
+   "source": "textes des compétences et des sets de data/db/",
+   "effet": "mécanique modélisée par la rotation"
+  },
+  {
+   "id": "faiblesse_elementaire",
+   "groupe": "D",
+   "statut": "variable",
+   "etiquette": "hypothese",
+   "source": "textes des compétences et des sets de data/db/",
+   "effet": "mécanique modélisée par la rotation"
+  },
+  {
+   "id": "qte_conditions",
+   "groupe": "D",
+   "statut": "variable",
+   "etiquette": "hypothese",
+   "source": "textes des compétences et des sets de data/db/",
+   "effet": "mécanique modélisée par la rotation"
+  },
+  {
+   "id": "jauge_ultime",
+   "groupe": "D",
+   "statut": "variable",
+   "etiquette": "hypothese",
+   "source": "textes des compétences et des sets de data/db/",
+   "effet": "mécanique modélisée par la rotation"
+  },
+  {
+   "id": "gestion_pm",
+   "groupe": "D",
+   "statut": "variable",
+   "etiquette": "hypothese",
+   "source": "textes des compétences et des sets de data/db/",
+   "effet": "mécanique modélisée par la rotation"
+  },
+  {
+   "id": "changement_chasseur",
+   "groupe": "D",
+   "statut": "variable",
+   "etiquette": "hypothese",
+   "source": "textes des compétences et des sets de data/db/",
+   "effet": "mécanique modélisée par la rotation"
+  },
+  {
+   "id": "zones_sol_position_boss",
+   "groupe": "D",
+   "statut": "variable",
+   "etiquette": "hypothese",
+   "source": "textes des compétences et des sets de data/db/",
+   "effet": "mécanique modélisée par la rotation"
+  },
+  {
+   "id": "cumul_buffs",
+   "groupe": "D",
+   "statut": "variable",
+   "etiquette": "hypothese",
+   "source": "textes des compétences et des sets de data/db/",
+   "effet": "mécanique modélisée par la rotation"
+  },
+  {
+   "id": "rotation_ordre_timings",
+   "groupe": "E",
+   "statut": "variable",
+   "etiquette": "mesure",
+   "source": "data/rotations/<semaine>/<mode>/*.json",
+   "effet": "ordre, instants des buffs, alignement sur le Bris, esquives"
+  },
+  {
+   "id": "patches_balance_history",
+   "groupe": "F",
+   "statut": "fixe",
+   "etiquette": "source",
+   "source": "data/db/patches.json ; balance_history[]",
+   "effet": "valeurs changées après la semaine : appliquées à la variante et signalées"
+  },
+  {
+   "id": "subjugation_support",
+   "groupe": "G",
+   "statut": "exclu",
+   "etiquette": "source",
+   "source": "data/db/subjugation_support.json",
+   "effet": "sans effet en BOT (modules POC et GB)"
+  },
+  {
+   "id": "proof_modifiers",
+   "groupe": "G",
+   "statut": "exclu",
+   "etiquette": "source",
+   "source": "data/db/proof_modifiers.json",
+   "effet": "sans effet en BOT (modules POC et GB)"
+  },
+  {
+   "id": "mode_rewards",
+   "groupe": "G",
+   "statut": "exclu",
+   "etiquette": "source",
+   "source": "data/db/mode_rewards.json",
+   "effet": "sans effet en BOT (modules POC et GB)"
+  },
+  {
+   "id": "rates",
+   "groupe": "G",
+   "statut": "exclu",
+   "etiquette": "source",
+   "source": "data/db/rates.json",
+   "effet": "sans effet en BOT (modules POC et GB)"
+  }
+ ]
+}

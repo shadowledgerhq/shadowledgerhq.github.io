@@ -1,0 +1,25 @@
+{
+ "statut": "non_calibre",
+ "raisons": [
+  "Bi5TrN5d1_E : 8/13 événements de chasseur « inconnu », 13 sans `skill_id` : la rotation ne peut pas être rejouée",
+  "Lt84IhMjBvM : 15/23 événements de chasseur « inconnu », 23 sans `skill_id` : la rotation ne peut pas être rejouée",
+  "YSJFLd_OXww : 7/10 événements de chasseur « inconnu », 10 sans `skill_id` : la rotation ne peut pas être rejouée",
+  "a-923ClD9Rc : 7/8 événements de chasseur « inconnu », 8 sans `skill_id` : la rotation ne peut pas être rejouée",
+  "wJ9CwjKwyco : 8/12 événements de chasseur « inconnu », 12 sans `skill_id` : la rotation ne peut pas être rejouée",
+  "znpyCNWml3I : 6/7 événements de chasseur « inconnu », 7 sans `skill_id` : la rotation ne peut pas être rejouée",
+  "temps de phase (écran Results) non versionnés dans un fichier lisible par `optim` : calibration impossible tant qu'ils ne sont pas relevés (rotation `phases`)",
+  "relevé d'animation (`anim_end`, `break_t`, `invuln`, SPEC_OPTIM §2) pas encore fait : durées d'animation en `hypothese` (plage 0,5-2 s)"
+ ],
+ "base": {
+  "video_id": "znpyCNWml3I",
+  "evenements": 7,
+  "chasseur_inconnu": 6,
+  "sans_skill_id": 7
+ },
+ "leviers": {
+  "variable": 20,
+  "fixe": 8,
+  "exclu": 8
+ },
+ "variantes": []
+}
