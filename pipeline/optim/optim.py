@@ -75,6 +75,7 @@ def chercher(root, cfg_mode, infos, pv, rech, rng, journal):
     if base_eq not in detail:
         detail.append(list(base_eq))
     imposees = [list(e["chasseurs"]) for e in cfg_mode.get("equipes_imposees", [])]
+    est_imposee = lambda eq: sorted(eq) in [sorted(i) for i in imposees]
     for eq in imposees:                                   # équipes demandées par Theorycraft : toujours détaillées (faisceau complet)
         if sorted(eq) not in [sorted(d) for d in detail]:
             detail.append(eq)
@@ -82,7 +83,7 @@ def chercher(root, cfg_mode, infos, pv, rech, rng, journal):
     for eq in detail:
         m, _, _ = donnees.construire(root, cfg_mode, eq, infos=infos)
         m.pv = list(pv)
-        larg = rech["faisceau"] if eq == base_eq or eq == detail[0] or eq in imposees else rech["faisceau_equipes"]
+        larg = rech["faisceau"] if eq == base_eq or eq == detail[0] or est_imposee(eq) else rech["faisceau_equipes"]
         res = recherche.faisceau(m, "sjw", larg, rech["profondeur"])[: rech["recuit_top"]]
         res.append((recherche.fin(m, []), []))
         meilleurs = []
@@ -91,7 +92,7 @@ def chercher(root, cfg_mode, infos, pv, rech, rng, journal):
             meilleurs.append((f2, s2))
         meilleurs.sort(key=lambda x: x[0])
         f3, s3 = recherche.timings(m, "sjw", meilleurs[0][1], rech["timings_pas"], rech["timings_max"])
-        variantes.append({"equipe": list(eq), "choix": {}, "seq": s3, "fin": f3, "genre": "equipe+rotation", "imposee": eq in imposees})
+        variantes.append({"equipe": list(eq), "choix": {}, "seq": s3, "fin": f3, "genre": "equipe+rotation", "imposee": est_imposee(eq)})
     variantes.sort(key=lambda v: v["fin"])
     return variantes
 

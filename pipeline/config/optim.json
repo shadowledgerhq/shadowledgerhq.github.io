@@ -292,6 +292,52 @@
           "duree": 30,
           "declencheur": "action:core_attack",
           "source": "hunters.json lee-bora (passif [Charm] : dégâts subis +15 %, 30 s)"
+        },
+        {
+          "id": "lee-bora-charme",
+          "groupe": "subis",
+          "valeur": 0.15,
+          "duree": 30,
+          "declencheur": "action:support",
+          "source": "hunters.json lee-bora (soutien : [Charm] dégâts subis +15 % 30 s ; équipe hors SJW 100 % Ténèbres : attaque, taux crit. et dégâts crit. de SJW +12 %)"
+        },
+        {
+          "id": "lee-bora-sjw-atq",
+          "groupe": "degats",
+          "valeur": 0.12,
+          "duree": 30,
+          "cible": "sjw",
+          "declencheur": "action:support",
+          "condition": "equipe_tout_element",
+          "source": "hunters.json lee-bora (soutien : [Charm] dégâts subis +15 % 30 s ; équipe hors SJW 100 % Ténèbres : attaque, taux crit. et dégâts crit. de SJW +12 %) ; attaque +12 % comptée comme dégâts +12 %, durée 30 s supposée (hypothèse)"
+        },
+        {
+          "id": "lee-bora-sjw-ct",
+          "groupe": "crit_taux",
+          "valeur": 0.12,
+          "duree": 30,
+          "cible": "sjw",
+          "declencheur": "action:support",
+          "condition": "equipe_tout_element",
+          "source": "hunters.json lee-bora (soutien : [Charm] dégâts subis +15 % 30 s ; équipe hors SJW 100 % Ténèbres : attaque, taux crit. et dégâts crit. de SJW +12 %) ; durée 30 s supposée (hypothèse)"
+        },
+        {
+          "id": "lee-bora-sjw-dc",
+          "groupe": "crit_degats",
+          "valeur": 0.12,
+          "duree": 30,
+          "cible": "sjw",
+          "declencheur": "action:support",
+          "condition": "equipe_tout_element",
+          "source": "hunters.json lee-bora (soutien : [Charm] dégâts subis +15 % 30 s ; équipe hors SJW 100 % Ténèbres : attaque, taux crit. et dégâts crit. de SJW +12 %) ; durée 30 s supposée (hypothèse)"
+        },
+        {
+          "id": "zone-lee-bora-cercle",
+          "groupe": "degats",
+          "valeur": 0.1,
+          "duree": 210,
+          "declencheur": "action:skill_1",
+          "source": "hunters.json lee-bora (compétence 1 : [Enhancement Circle] 210 s, dégâts Ténèbres +10 % aux alliés dedans ; équipe toujours dedans = hypothèse, comme la zone de Son Kihoon)"
         }
       ]
     },
@@ -926,6 +972,14 @@
           "thalia-de-rossi"
         ],
         "source": "videos/2026-11-26/bot/video.json tc_team (équipe théorique de la vidéo ; demande de Theorycraft du 03/12)"
+      },
+      {
+        "chasseurs": [
+          "son-kihoon",
+          "sian-halat",
+          "lee-bora"
+        ],
+        "source": "demande de Theorycraft du 03/12 (videos/2026-11-26/bot/theorycraft.md §9) ; Lee Bora A0 : seuls les effets de base (soutien, passif, compétence 1), aucun effet d'avancement"
       }
     ]
   }

@@ -106,6 +106,8 @@ def facteur(monde, e, acteur, cats):
     for b, fin in e.buffs:
         if b.cible == "porteur" and b.porteur not in (None, "*", acteur):
             continue
+        if b.cible not in ("equipe", "porteur") and b.cible != acteur:      # cible nommée (ex. « sjw »)
+            continue
         gr = b.groupe
         if gr.startswith("cat:"):
             if gr[4:] in cats:

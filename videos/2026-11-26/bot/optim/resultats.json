@@ -370,12 +370,12 @@
    "chrono_simule": 12.676,
    "delta_s": -6.841,
    "reference": "run réelle (19.517 s)",
-   "delta_median": -2.553,
+   "delta_median": -2.726,
    "intervalle_5_95": [
-    -6.44,
-    1.518
+    -7.413,
+    1.757
    ],
-   "part_meilleure": 0.848,
+   "part_meilleure": 0.86,
    "robuste_mc": false,
    "robuste": false,
    "a_verifier": true,
@@ -383,9 +383,9 @@
   },
   {
    "genre": "equipe+rotation",
-   "imposee": false,
+   "imposee": true,
    "equipe": [
-    "charlotte",
+    "lee-bora",
     "sian-halat",
     "son-kihoon"
    ],
@@ -398,11 +398,7 @@
      "attente": 0.0
     },
     {
-     "action": "relais→charlotte",
-     "attente": 0.0
-    },
-    {
-     "action": "charlotte:support",
+     "action": "lee-bora:support",
      "attente": 0.0
     },
     {
@@ -410,15 +406,15 @@
      "attente": 0.0
     }
    ],
-   "chrono_simule": 6.434,
-   "delta_s": -13.083,
+   "chrono_simule": 5.744,
+   "delta_s": -13.773,
    "reference": "run réelle (19.517 s)",
-   "delta_median": -7.523,
+   "delta_median": -9.168,
    "intervalle_5_95": [
-    -12.058,
-    -1.623
+    -13.225,
+    -2.02
    ],
-   "part_meilleure": 0.988,
+   "part_meilleure": 0.978,
    "robuste_mc": true,
    "robuste": false,
    "a_verifier": true,
@@ -441,27 +437,23 @@
      "attente": 0.0
     },
     {
-     "action": "relais→isla-wright",
-     "attente": 0.0
-    },
-    {
      "action": "isla-wright:support",
      "attente": 0.0
     },
     {
-     "action": "sjw:ultimate",
+     "action": "relais→sjw",
      "attente": 0.0
     }
    ],
    "chrono_simule": 6.617,
    "delta_s": -12.9,
    "reference": "run réelle (19.517 s)",
-   "delta_median": -6.454,
+   "delta_median": -7.787,
    "intervalle_5_95": [
-    -11.669,
-    -0.344
+    -12.189,
+    -1.937
    ],
-   "part_meilleure": 0.964,
+   "part_meilleure": 0.98,
    "robuste_mc": true,
    "robuste": false,
    "a_verifier": true,
@@ -480,11 +472,11 @@
    "option": null,
    "sequence": [
     {
-     "action": "thalia-de-rossi:support",
+     "action": "relais→thalia-de-rossi",
      "attente": 0.0
     },
     {
-     "action": "relais→thalia-de-rossi",
+     "action": "thalia-de-rossi:support",
      "attente": 0.0
     },
     {
@@ -492,84 +484,29 @@
      "attente": 0.0
     },
     {
-     "action": "relais→sjw",
+     "action": "son-kihoon:qte",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:ultimate",
      "attente": 0.0
     }
    ],
    "chrono_simule": 6.643,
    "delta_s": -12.874,
    "reference": "run réelle (19.517 s)",
-   "delta_median": -7.394,
+   "delta_median": -7.133,
    "intervalle_5_95": [
-    -11.907,
-    -1.458
+    -12.037,
+    -0.02
    ],
-   "part_meilleure": 0.978,
+   "part_meilleure": 0.95,
    "robuste_mc": true,
    "robuste": false,
    "a_verifier": true,
    "chasseurs_sortis_apres": [
     "thalia-de-rossi"
    ]
-  },
-  {
-   "genre": "equipe+rotation",
-   "imposee": false,
-   "equipe": [
-    "charlotte",
-    "harper",
-    "sian-halat"
-   ],
-   "choix": {},
-   "levier": null,
-   "option": null,
-   "sequence": [
-    {
-     "action": "relais→charlotte",
-     "attente": 0.0
-    },
-    {
-     "action": "harper:support",
-     "attente": 0.0
-    },
-    {
-     "action": "harper:qte",
-     "attente": 0.0
-    },
-    {
-     "action": "harper:skill_2",
-     "attente": 0.0
-    },
-    {
-     "action": "harper:support",
-     "attente": 0.0
-    },
-    {
-     "action": "sjw:ultimate",
-     "attente": 0.0
-    },
-    {
-     "action": "remanent",
-     "attente": 0.0
-    },
-    {
-     "action": "sian-halat:support",
-     "attente": 0.0
-    }
-   ],
-   "chrono_simule": 8.13,
-   "delta_s": -11.387,
-   "reference": "run réelle (19.517 s)",
-   "delta_median": -7.758,
-   "intervalle_5_95": [
-    -11.073,
-    -4.062
-   ],
-   "part_meilleure": 1.0,
-   "robuste_mc": true,
-   "robuste": false,
-   "a_verifier": true,
-   "chasseurs_sortis_apres": []
   },
   {
    "genre": "equipe+rotation",
@@ -592,19 +529,11 @@
      "attente": 0.0
     },
     {
-     "action": "lim-tae-gyu:qte",
-     "attente": 0.0
-    },
-    {
      "action": "sjw:ultimate",
      "attente": 0.0
     },
     {
      "action": "remanent",
-     "attente": 0.0
-    },
-    {
-     "action": "relais→sjw",
      "attente": 0.0
     },
     {
@@ -615,12 +544,12 @@
    "chrono_simule": 8.133,
    "delta_s": -11.384,
    "reference": "run réelle (19.517 s)",
-   "delta_median": -7.211,
+   "delta_median": -7.719,
    "intervalle_5_95": [
-    -10.586,
-    -3.129
+    -10.82,
+    -3.079
    ],
-   "part_meilleure": 0.994,
+   "part_meilleure": 0.992,
    "robuste_mc": true,
    "robuste": false,
    "a_verifier": true,
@@ -653,6 +582,65 @@
      "attente": 0.0
     },
     {
+     "action": "relais→sjw",
+     "attente": 0.0
+    },
+    {
+     "action": "remanent",
+     "attente": 0.0
+    },
+    {
+     "action": "relais→sjw",
+     "attente": 0.0
+    }
+   ],
+   "chrono_simule": 8.207,
+   "delta_s": -11.31,
+   "reference": "run réelle (19.517 s)",
+   "delta_median": -6.306,
+   "intervalle_5_95": [
+    -10.759,
+    -0.867
+   ],
+   "part_meilleure": 0.972,
+   "robuste_mc": true,
+   "robuste": false,
+   "a_verifier": true,
+   "chasseurs_sortis_apres": []
+  },
+  {
+   "genre": "equipe+rotation",
+   "imposee": false,
+   "equipe": [
+    "charlotte",
+    "harper",
+    "sian-halat"
+   ],
+   "choix": {},
+   "levier": null,
+   "option": null,
+   "sequence": [
+    {
+     "action": "harper:support",
+     "attente": 0.0
+    },
+    {
+     "action": "charlotte:ultimate",
+     "attente": 0.0
+    },
+    {
+     "action": "charlotte:skill_2",
+     "attente": 0.0
+    },
+    {
+     "action": "relais→sjw",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:ultimate",
+     "attente": 0.0
+    },
+    {
      "action": "remanent",
      "attente": 0.0
     },
@@ -661,19 +649,19 @@
      "attente": 0.0
     },
     {
-     "action": "sian-halat:ultimate",
+     "action": "relais→sian-halat",
      "attente": 0.0
     }
    ],
-   "chrono_simule": 8.207,
-   "delta_s": -11.31,
+   "chrono_simule": 8.313,
+   "delta_s": -11.204,
    "reference": "run réelle (19.517 s)",
-   "delta_median": -6.649,
+   "delta_median": -6.156,
    "intervalle_5_95": [
-    -10.852,
-    -2.02
+    -10.92,
+    -1.708
    ],
-   "part_meilleure": 0.992,
+   "part_meilleure": 0.986,
    "robuste_mc": true,
    "robuste": false,
    "a_verifier": true,
@@ -696,7 +684,7 @@
      "attente": 0.0
     },
     {
-     "action": "charlotte:support",
+     "action": "relais→charlotte",
      "attente": 0.0
     },
     {
@@ -704,11 +692,11 @@
      "attente": 0.0
     },
     {
-     "action": "relais→sjw",
+     "action": "sjw:ultimate",
      "attente": 0.0
     },
     {
-     "action": "sjw:ultimate",
+     "action": "relais→sjw",
      "attente": 0.0
     },
     {
@@ -716,27 +704,23 @@
      "attente": 0.0
     },
     {
-     "action": "sian-halat:support",
-     "attente": 0.0
-    },
-    {
-     "action": "sian-halat:qte",
-     "attente": 0.0
-    },
-    {
      "action": "relais→sian-halat",
+     "attente": 0.0
+    },
+    {
+     "action": "sian-halat:support",
      "attente": 0.0
     }
    ],
    "chrono_simule": 8.332,
    "delta_s": -11.185,
    "reference": "run réelle (19.517 s)",
-   "delta_median": -5.063,
+   "delta_median": -5.318,
    "intervalle_5_95": [
-    -9.688,
-    -0.54
+    -9.849,
+    -0.789
    ],
-   "part_meilleure": 0.96,
+   "part_meilleure": 0.966,
    "robuste_mc": true,
    "robuste": false,
    "a_verifier": true,
@@ -761,25 +745,21 @@
      "attente": 0.0
     },
     {
-     "action": "relais→isla-wright",
-     "attente": 0.0
-    },
-    {
      "action": "isla-wright:support",
      "attente": 0.0
     },
     {
-     "action": "sjw:ultimate",
+     "action": "relais→sjw",
      "attente": 0.0
     }
    ],
    "chrono_simule": 8.638,
    "delta_s": 2.021,
    "reference": "équipe de base optimisée",
-   "delta_median": 2.277,
+   "delta_median": 2.175,
    "intervalle_5_95": [
-    0.555,
-    5.492
+    0.566,
+    5.641
    ],
    "part_meilleure": 0.0,
    "robuste_mc": false,
@@ -806,27 +786,23 @@
      "attente": 0.0
     },
     {
-     "action": "relais→isla-wright",
-     "attente": 0.0
-    },
-    {
      "action": "isla-wright:support",
      "attente": 0.0
     },
     {
-     "action": "sjw:ultimate",
+     "action": "relais→sjw",
      "attente": 0.0
     }
    ],
    "chrono_simule": 13.086,
    "delta_s": 6.469,
    "reference": "équipe de base optimisée",
-   "delta_median": 4.048,
+   "delta_median": 3.984,
    "intervalle_5_95": [
-    0.264,
-    9.385
+    0.339,
+    10.05
    ],
-   "part_meilleure": 0.012,
+   "part_meilleure": 0.014,
    "robuste_mc": false,
    "robuste": false,
    "a_verifier": true,
@@ -851,27 +827,23 @@
      "attente": 0.0
     },
     {
-     "action": "relais→isla-wright",
-     "attente": 0.0
-    },
-    {
      "action": "isla-wright:support",
      "attente": 0.0
     },
     {
-     "action": "sjw:ultimate",
+     "action": "relais→sjw",
      "attente": 0.0
     }
    ],
    "chrono_simule": 6.774,
    "delta_s": 0.157,
    "reference": "équipe de base optimisée",
-   "delta_median": 0.076,
+   "delta_median": 0.098,
    "intervalle_5_95": [
-    -0.027,
-    0.618
+    -0.029,
+    0.546
    ],
-   "part_meilleure": 0.208,
+   "part_meilleure": 0.196,
    "robuste_mc": false,
    "robuste": false,
    "a_verifier": true,
@@ -896,27 +868,23 @@
      "attente": 0.0
     },
     {
-     "action": "relais→isla-wright",
-     "attente": 0.0
-    },
-    {
      "action": "isla-wright:support",
      "attente": 0.0
     },
     {
-     "action": "sjw:ultimate",
+     "action": "relais→sjw",
      "attente": 0.0
     }
    ],
    "chrono_simule": 7.0,
    "delta_s": 0.383,
    "reference": "équipe de base optimisée",
-   "delta_median": 0.179,
+   "delta_median": 0.17,
    "intervalle_5_95": [
     0.001,
-    0.728
+    0.719
    ],
-   "part_meilleure": 0.034,
+   "part_meilleure": 0.03,
    "robuste_mc": false,
    "robuste": false,
    "a_verifier": true,
@@ -941,25 +909,21 @@
      "attente": 0.0
     },
     {
-     "action": "relais→isla-wright",
-     "attente": 0.0
-    },
-    {
      "action": "isla-wright:support",
      "attente": 0.0
     },
     {
-     "action": "sjw:ultimate",
+     "action": "relais→sjw",
      "attente": 0.0
     }
    ],
    "chrono_simule": 6.577,
    "delta_s": -0.04,
    "reference": "équipe de base optimisée",
-   "delta_median": -0.142,
+   "delta_median": -0.14,
    "intervalle_5_95": [
-    -0.678,
-    -0.027
+    -0.826,
+    -0.029
    ],
    "part_meilleure": 1.0,
    "robuste_mc": true,
@@ -986,25 +950,21 @@
      "attente": 0.0
     },
     {
-     "action": "relais→isla-wright",
-     "attente": 0.0
-    },
-    {
      "action": "isla-wright:support",
      "attente": 0.0
     },
     {
-     "action": "sjw:ultimate",
+     "action": "relais→sjw",
      "attente": 0.0
     }
    ],
    "chrono_simule": 7.041,
    "delta_s": 0.424,
    "reference": "équipe de base optimisée",
-   "delta_median": 0.262,
+   "delta_median": 0.271,
    "intervalle_5_95": [
-    0.006,
-    1.34
+    0.029,
+    1.238
    ],
    "part_meilleure": 0.0,
    "robuste_mc": false,
@@ -1031,25 +991,21 @@
      "attente": 0.0
     },
     {
-     "action": "relais→isla-wright",
-     "attente": 0.0
-    },
-    {
      "action": "isla-wright:support",
      "attente": 0.0
     },
     {
-     "action": "sjw:ultimate",
+     "action": "relais→sjw",
      "attente": 0.0
     }
    ],
    "chrono_simule": 6.826,
    "delta_s": 0.209,
    "reference": "équipe de base optimisée",
-   "delta_median": 0.114,
+   "delta_median": 0.139,
    "intervalle_5_95": [
     0.002,
-    0.764
+    0.736
    ],
    "part_meilleure": 0.0,
    "robuste_mc": false,
@@ -1076,27 +1032,23 @@
      "attente": 0.0
     },
     {
-     "action": "relais→isla-wright",
-     "attente": 0.0
-    },
-    {
      "action": "isla-wright:support",
      "attente": 0.0
     },
     {
-     "action": "sjw:ultimate",
+     "action": "relais→sjw",
      "attente": 0.0
     }
    ],
    "chrono_simule": 6.634,
    "delta_s": 0.017,
    "reference": "équipe de base optimisée",
-   "delta_median": -0.012,
+   "delta_median": -0.011,
    "intervalle_5_95": [
-    -0.403,
-    0.174
+    -0.457,
+    0.132
    ],
-   "part_meilleure": 0.598,
+   "part_meilleure": 0.576,
    "robuste_mc": false,
    "robuste": false,
    "a_verifier": true,
@@ -1121,25 +1073,21 @@
      "attente": 0.0
     },
     {
-     "action": "relais→isla-wright",
-     "attente": 0.0
-    },
-    {
      "action": "isla-wright:support",
      "attente": 0.0
     },
     {
-     "action": "sjw:ultimate",
+     "action": "relais→sjw",
      "attente": 0.0
     }
    ],
    "chrono_simule": 7.041,
    "delta_s": 0.424,
    "reference": "équipe de base optimisée",
-   "delta_median": 0.262,
+   "delta_median": 0.271,
    "intervalle_5_95": [
-    0.006,
-    1.34
+    0.029,
+    1.238
    ],
    "part_meilleure": 0.0,
    "robuste_mc": false,
@@ -1166,27 +1114,23 @@
      "attente": 0.0
     },
     {
-     "action": "relais→isla-wright",
-     "attente": 0.0
-    },
-    {
      "action": "isla-wright:support",
      "attente": 0.0
     },
     {
-     "action": "sjw:ultimate",
+     "action": "relais→sjw",
      "attente": 0.0
     }
    ],
    "chrono_simule": 6.644,
    "delta_s": 0.027,
    "reference": "équipe de base optimisée",
-   "delta_median": -0.003,
+   "delta_median": -0.005,
    "intervalle_5_95": [
-    -0.259,
-    0.101
+    -0.365,
+    0.09
    ],
-   "part_meilleure": 0.534,
+   "part_meilleure": 0.544,
    "robuste_mc": false,
    "robuste": false,
    "a_verifier": true,
@@ -1211,27 +1155,23 @@
      "attente": 0.0
     },
     {
-     "action": "relais→isla-wright",
-     "attente": 0.0
-    },
-    {
      "action": "isla-wright:support",
      "attente": 0.0
     },
     {
-     "action": "sjw:ultimate",
+     "action": "relais→sjw",
      "attente": 0.0
     }
    ],
    "chrono_simule": 6.62,
    "delta_s": 0.003,
    "reference": "équipe de base optimisée",
-   "delta_median": 0.004,
+   "delta_median": 0.03,
    "intervalle_5_95": [
-    -0.094,
-    0.312
+    -0.04,
+    0.274
    ],
-   "part_meilleure": 0.39,
+   "part_meilleure": 0.286,
    "robuste_mc": false,
    "robuste": false,
    "a_verifier": true,
@@ -1256,25 +1196,21 @@
      "attente": 0.0
     },
     {
-     "action": "relais→isla-wright",
-     "attente": 0.0
-    },
-    {
      "action": "isla-wright:support",
      "attente": 0.0
     },
     {
-     "action": "sjw:ultimate",
+     "action": "relais→sjw",
      "attente": 0.0
     }
    ],
    "chrono_simule": 7.041,
    "delta_s": 0.424,
    "reference": "équipe de base optimisée",
-   "delta_median": 0.262,
+   "delta_median": 0.271,
    "intervalle_5_95": [
-    0.006,
-    1.34
+    0.029,
+    1.238
    ],
    "part_meilleure": 0.0,
    "robuste_mc": false,
@@ -1301,25 +1237,21 @@
      "attente": 0.0
     },
     {
-     "action": "relais→isla-wright",
-     "attente": 0.0
-    },
-    {
      "action": "isla-wright:support",
      "attente": 0.0
     },
     {
-     "action": "sjw:ultimate",
+     "action": "relais→sjw",
      "attente": 0.0
     }
    ],
    "chrono_simule": 7.041,
    "delta_s": 0.424,
    "reference": "équipe de base optimisée",
-   "delta_median": 0.262,
+   "delta_median": 0.271,
    "intervalle_5_95": [
-    0.006,
-    1.34
+    0.029,
+    1.238
    ],
    "part_meilleure": 0.0,
    "robuste_mc": false,
@@ -1346,25 +1278,21 @@
      "attente": 0.0
     },
     {
-     "action": "relais→isla-wright",
-     "attente": 0.0
-    },
-    {
      "action": "isla-wright:support",
      "attente": 0.0
     },
     {
-     "action": "sjw:ultimate",
+     "action": "relais→sjw",
      "attente": 0.0
     }
    ],
    "chrono_simule": 7.041,
    "delta_s": 0.424,
    "reference": "équipe de base optimisée",
-   "delta_median": 0.256,
+   "delta_median": 0.269,
    "intervalle_5_95": [
-    0.006,
-    1.33
+    0.019,
+    1.205
    ],
    "part_meilleure": 0.0,
    "robuste_mc": false,
@@ -1391,27 +1319,23 @@
      "attente": 0.0
     },
     {
-     "action": "relais→isla-wright",
-     "attente": 0.0
-    },
-    {
      "action": "isla-wright:support",
      "attente": 0.0
     },
     {
-     "action": "sjw:ultimate",
+     "action": "relais→sjw",
      "attente": 0.0
     }
    ],
    "chrono_simule": 6.7,
    "delta_s": 0.083,
    "reference": "équipe de base optimisée",
-   "delta_median": -0.0,
+   "delta_median": 0.052,
    "intervalle_5_95": [
-    -0.046,
-    0.372
+    -0.058,
+    0.346
    ],
-   "part_meilleure": 0.506,
+   "part_meilleure": 0.486,
    "robuste_mc": false,
    "robuste": false,
    "a_verifier": true,
@@ -1436,27 +1360,23 @@
      "attente": 0.0
     },
     {
-     "action": "relais→isla-wright",
-     "attente": 0.0
-    },
-    {
      "action": "isla-wright:support",
      "attente": 0.0
     },
     {
-     "action": "sjw:ultimate",
+     "action": "relais→sjw",
      "attente": 0.0
     }
    ],
    "chrono_simule": 10.342,
    "delta_s": 3.725,
    "reference": "équipe de base optimisée",
-   "delta_median": 2.465,
+   "delta_median": 2.244,
    "intervalle_5_95": [
-    -0.667,
-    6.55
+    -0.735,
+    7.636
    ],
-   "part_meilleure": 0.112,
+   "part_meilleure": 0.13,
    "robuste_mc": false,
    "robuste": false,
    "a_verifier": true,
@@ -1481,27 +1401,23 @@
      "attente": 0.0
     },
     {
-     "action": "relais→isla-wright",
-     "attente": 0.0
-    },
-    {
      "action": "isla-wright:support",
      "attente": 0.0
     },
     {
-     "action": "sjw:ultimate",
+     "action": "relais→sjw",
      "attente": 0.0
     }
    ],
    "chrono_simule": 6.756,
    "delta_s": 0.139,
    "reference": "équipe de base optimisée",
-   "delta_median": -0.872,
+   "delta_median": -0.926,
    "intervalle_5_95": [
-    -1.525,
-    -0.35
+    -1.613,
+    -0.06
    ],
-   "part_meilleure": 0.984,
+   "part_meilleure": 0.962,
    "robuste_mc": true,
    "robuste": false,
    "a_verifier": true,
@@ -1509,9 +1425,9 @@
   },
   {
    "genre": "equipe_relatif",
-   "imposee": false,
+   "imposee": true,
    "equipe": [
-    "charlotte",
+    "lee-bora",
     "sian-halat",
     "son-kihoon"
    ],
@@ -1524,11 +1440,7 @@
      "attente": 0.0
     },
     {
-     "action": "relais→charlotte",
-     "attente": 0.0
-    },
-    {
-     "action": "charlotte:support",
+     "action": "lee-bora:support",
      "attente": 0.0
     },
     {
@@ -1536,15 +1448,15 @@
      "attente": 0.0
     }
    ],
-   "chrono_simule": 6.434,
-   "delta_s": -0.183,
+   "chrono_simule": 5.744,
+   "delta_s": -0.873,
    "reference": "équipe de base optimisée",
-   "delta_median": -0.514,
+   "delta_median": -0.889,
    "intervalle_5_95": [
-    -3.051,
-    0.412
+    -4.487,
+    2.812
    ],
-   "part_meilleure": 0.908,
+   "part_meilleure": 0.754,
    "robuste_mc": false,
    "robuste": false,
    "a_verifier": true,
@@ -1563,11 +1475,11 @@
    "option": null,
    "sequence": [
     {
-     "action": "thalia-de-rossi:support",
+     "action": "relais→thalia-de-rossi",
      "attente": 0.0
     },
     {
-     "action": "relais→thalia-de-rossi",
+     "action": "thalia-de-rossi:support",
      "attente": 0.0
     },
     {
@@ -1575,84 +1487,29 @@
      "attente": 0.0
     },
     {
-     "action": "relais→sjw",
+     "action": "son-kihoon:qte",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:ultimate",
      "attente": 0.0
     }
    ],
    "chrono_simule": 6.643,
    "delta_s": 0.026,
    "reference": "équipe de base optimisée",
-   "delta_median": -0.325,
+   "delta_median": 0.241,
    "intervalle_5_95": [
-    -3.251,
-    0.179
+    -0.351,
+    3.13
    ],
-   "part_meilleure": 0.842,
+   "part_meilleure": 0.334,
    "robuste_mc": false,
    "robuste": false,
    "a_verifier": true,
    "chasseurs_sortis_apres": [
     "thalia-de-rossi"
    ]
-  },
-  {
-   "genre": "equipe_relatif",
-   "imposee": false,
-   "equipe": [
-    "charlotte",
-    "harper",
-    "sian-halat"
-   ],
-   "choix": {},
-   "levier": null,
-   "option": null,
-   "sequence": [
-    {
-     "action": "relais→charlotte",
-     "attente": 0.0
-    },
-    {
-     "action": "harper:support",
-     "attente": 0.0
-    },
-    {
-     "action": "harper:qte",
-     "attente": 0.0
-    },
-    {
-     "action": "harper:skill_2",
-     "attente": 0.0
-    },
-    {
-     "action": "harper:support",
-     "attente": 0.0
-    },
-    {
-     "action": "sjw:ultimate",
-     "attente": 0.0
-    },
-    {
-     "action": "remanent",
-     "attente": 0.0
-    },
-    {
-     "action": "sian-halat:support",
-     "attente": 0.0
-    }
-   ],
-   "chrono_simule": 8.13,
-   "delta_s": 1.513,
-   "reference": "équipe de base optimisée",
-   "delta_median": -0.818,
-   "intervalle_5_95": [
-    -6.084,
-    3.033
-   ],
-   "part_meilleure": 0.582,
-   "robuste_mc": false,
-   "robuste": false,
-   "a_verifier": true,
-   "chasseurs_sortis_apres": []
   },
   {
    "genre": "equipe_relatif",
@@ -1675,19 +1532,11 @@
      "attente": 0.0
     },
     {
-     "action": "lim-tae-gyu:qte",
-     "attente": 0.0
-    },
-    {
      "action": "sjw:ultimate",
      "attente": 0.0
     },
     {
      "action": "remanent",
-     "attente": 0.0
-    },
-    {
-     "action": "relais→sjw",
      "attente": 0.0
     },
     {
@@ -1698,12 +1547,12 @@
    "chrono_simule": 8.133,
    "delta_s": 1.516,
    "reference": "équipe de base optimisée",
-   "delta_median": 0.091,
+   "delta_median": 0.557,
    "intervalle_5_95": [
-    -5.378,
-    2.833
+    -4.797,
+    3.961
    ],
-   "part_meilleure": 0.488,
+   "part_meilleure": 0.416,
    "robuste_mc": false,
    "robuste": false,
    "a_verifier": true,
@@ -1736,6 +1585,65 @@
      "attente": 0.0
     },
     {
+     "action": "relais→sjw",
+     "attente": 0.0
+    },
+    {
+     "action": "remanent",
+     "attente": 0.0
+    },
+    {
+     "action": "relais→sjw",
+     "attente": 0.0
+    }
+   ],
+   "chrono_simule": 8.207,
+   "delta_s": 1.59,
+   "reference": "équipe de base optimisée",
+   "delta_median": 1.175,
+   "intervalle_5_95": [
+    -2.919,
+    5.393
+   ],
+   "part_meilleure": 0.3,
+   "robuste_mc": false,
+   "robuste": false,
+   "a_verifier": true,
+   "chasseurs_sortis_apres": []
+  },
+  {
+   "genre": "equipe_relatif",
+   "imposee": false,
+   "equipe": [
+    "charlotte",
+    "harper",
+    "sian-halat"
+   ],
+   "choix": {},
+   "levier": null,
+   "option": null,
+   "sequence": [
+    {
+     "action": "harper:support",
+     "attente": 0.0
+    },
+    {
+     "action": "charlotte:ultimate",
+     "attente": 0.0
+    },
+    {
+     "action": "charlotte:skill_2",
+     "attente": 0.0
+    },
+    {
+     "action": "relais→sjw",
+     "attente": 0.0
+    },
+    {
+     "action": "sjw:ultimate",
+     "attente": 0.0
+    },
+    {
      "action": "remanent",
      "attente": 0.0
     },
@@ -1744,19 +1652,19 @@
      "attente": 0.0
     },
     {
-     "action": "sian-halat:ultimate",
+     "action": "relais→sian-halat",
      "attente": 0.0
     }
    ],
-   "chrono_simule": 8.207,
-   "delta_s": 1.59,
+   "chrono_simule": 8.313,
+   "delta_s": 1.696,
    "reference": "équipe de base optimisée",
-   "delta_median": 0.027,
+   "delta_median": 1.422,
    "intervalle_5_95": [
-    -4.461,
-    3.554
+    -3.548,
+    6.079
    ],
-   "part_meilleure": 0.496,
+   "part_meilleure": 0.334,
    "robuste_mc": false,
    "robuste": false,
    "a_verifier": true,
@@ -1779,7 +1687,7 @@
      "attente": 0.0
     },
     {
-     "action": "charlotte:support",
+     "action": "relais→charlotte",
      "attente": 0.0
     },
     {
@@ -1787,11 +1695,11 @@
      "attente": 0.0
     },
     {
-     "action": "relais→sjw",
+     "action": "sjw:ultimate",
      "attente": 0.0
     },
     {
-     "action": "sjw:ultimate",
+     "action": "relais→sjw",
      "attente": 0.0
     },
     {
@@ -1799,27 +1707,23 @@
      "attente": 0.0
     },
     {
-     "action": "sian-halat:support",
-     "attente": 0.0
-    },
-    {
-     "action": "sian-halat:qte",
-     "attente": 0.0
-    },
-    {
      "action": "relais→sian-halat",
+     "attente": 0.0
+    },
+    {
+     "action": "sian-halat:support",
      "attente": 0.0
     }
    ],
    "chrono_simule": 8.332,
    "delta_s": 1.715,
    "reference": "équipe de base optimisée",
-   "delta_median": 1.461,
+   "delta_median": 2.3,
    "intervalle_5_95": [
-    -4.057,
-    6.263
+    -3.649,
+    7.506
    ],
-   "part_meilleure": 0.362,
+   "part_meilleure": 0.258,
    "robuste_mc": false,
    "robuste": false,
    "a_verifier": true,
