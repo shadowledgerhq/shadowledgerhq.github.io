@@ -1,18 +1,16 @@
-# Rapport — semaine 2026-11-26 — passage pc-daily — 2026-12-02 20:31 (Paris)
+# Rapport — semaine 2026-11-26 — passage weekly — 2026-12-03 01:46 (Paris)
 
-- Top 10 couvert : non (28 vidéos candidates au top 10 restantes)
-- **Passage complet : non** (anti-bot YouTube (passage incomplet)
-- Vidéos traitées ce passage : 0 · en_cours restantes : 90 (dont 38 à traiter par le PC)
-- Erreurs bloquantes : anti-bot YouTube (passage incomplet : anti-bot)
-- Lancement : relance
-- Durée du passage : 0 min
-- Relance automatique : aucune (c'était déjà la relance) : prochain passage normal
-- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
-- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
-- Sous-titres en attente : 22 avant la règle → 22 après (16 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
-- Type : relance automatique (ne compte pas pour le critère de gel n° 3)
+Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
-- Semaine : 90 en cours (dont 38 pour le PC), 27 terminée(s), 51 rejetée(s)
+## Passage pc-daily — 2026-12-02 22:38 (Paris)
+
+- Lancement : planificateur
+- **Pause anti-bot : aucun téléchargement jusqu'au 03/12 12:00 (heure de Paris)**
+- Aucune vidéo traitée (l'adresse du PC est limitée par YouTube : chaque essai prolonge la limite)
+
+- Quota : 1409 unités
+- Ce passage : 2 vidéo(s) nouvelle(s), 0 rejetée(s), 0 score(s) provisoire(s)
+- Semaine : 92 en cours (dont 40 pour le PC), 27 terminée(s), 51 rejetée(s)
 - Classements : gb 21, poc 6
 
 ## À vérifier (25)
@@ -53,11 +51,4 @@
 - rien
 
 ## Erreurs et alertes
-- 14 vidéo(s) reportée(s) au prochain passage (limite 8)
-- MLa1Y1aEoIs : 429 / anti-bot YouTube, reportée au prochain passage
-- 429 / anti-bot YouTube : sous-titres arrêtés pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h) ; les images continuent
-- 13 vidéo(s) reportée(s) pour les images (limite 25)
-- EN8K-p3QpGE : 429 / anti-bot YouTube (téléchargement), reportée au prochain passage
-- 429 / anti-bot YouTube : images arrêtées pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h)
-- 90 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
-- passage incomplet : anti-bot ; relance : aucune (c'était déjà la relance) : prochain passage normal
+- tri 1 relu (règles v19) : 0 vidéo(s) modifiée(s) sur 1
