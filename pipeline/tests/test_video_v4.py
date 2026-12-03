@@ -53,3 +53,17 @@ def test_rendu_horizontal_ignore_liste_et_vertical_donne_des_plans():
         noms_v = sorted(p.name for p in v.glob("*.jpg"))
         assert any(n.startswith("00-liste") for n in noms_v)
         assert any("plan1" in n for n in noms_v)                            # scènes > 4 s découpées
+
+
+@pytest.mark.skipif(not OUTILS, reason="rsvg-convert, ffmpeg ou police CJK absents")
+def test_zone_sure_images_verticales_et_plans():
+    """Aucun pixel de contenu à droite de x = 940 (y de 130 à 1536), y compris sur les images …-planN.jpg (plans dézoomés)."""
+    from PIL import Image
+    with tempfile.TemporaryDirectory() as tmp:
+        subprocess.run([sys.executable, str(RACINE / "pipeline/video/rendu.py"), str(RACINE / "videos/2026-11-26/bot/video.json"), str(RACINE), "fr",
+                        str(Path(tmp) / "x.mp4"), "--images", tmp, "--vertical"], check=True, cwd=RACINE)
+        images = sorted(Path(tmp).glob("*.jpg"))
+        assert any("plan" in p.name for p in images)
+        for p in images:
+            im = Image.open(p).convert("RGB").crop((941, 130, 1080, 1536))
+            assert max(max(px) for px in im.getdata()) <= 90, p.name

@@ -261,21 +261,21 @@ def s_liste(video, sc, lang, t, ctx):
 def s_classement_vert(video, sc, lang, t, ctx):
     """Classement BOT en vertical (zone sûre x ≤ 940, y de 520 à 1380) : rang, joueur, chrono sur une ligne ; origine et badge sous le joueur."""
     im, d = base(video, sc, lang, t)
-    y0, rh, x1 = 520, 140, 930
+    y0, rh, x1 = 490, 120, 930          # 5 lignes + note finissent avant le mot-clé (y ≈ 1200)
     for i, r in enumerate(sc["rows"]):
         a = ease((t - 0.4 - 0.35 * i) / 0.5)
         if a <= 0:
             continue
         y = y0 + rh * i + 20 * (1 - a)
-        d.rounded_rectangle((40, y, x1 + 10, y + rh - 16), 12, fill=PANEL)
-        d.text((62, y + 14), str(i + 1), font=font(40, "Bold"), fill=TXT)
-        d.text((130, y + 14), r["player"], font=tf(r["player"], 38, "Bold"), fill=TXT)
+        d.rounded_rectangle((40, y, x1 + 10, y + rh - 14), 12, fill=PANEL)
+        d.text((62, y + 10), str(i + 1), font=font(40, "Bold"), fill=TXT)
+        d.text((130, y + 10), r["player"], font=tf(r["player"], 38, "Bold"), fill=TXT)
         tmps = r["time"] + " s"
-        d.text((x1 - d.textlength(tmps, font=font(38, "Bold")), y + 14), tmps, font=font(38, "Bold"), fill=SJW)
+        d.text((x1 - d.textlength(tmps, font=font(38, "Bold")), y + 10), tmps, font=font(38, "Bold"), fill=SJW)
         note = L(r["note"], lang)
         fn = tf(note, 24)
-        d.text((130, y + 82), note, font=fn, fill=MUTED)
-        _etat_badge(d, x1 - 175, y + 76, lang, 22)
+        d.text((130, y + 68), note, font=fn, fill=MUTED)
+        _etat_badge(d, x1 - 175, y + 66, lang, 22)
     if t > 3:
         fn = tf(L(sc["footnote"], lang), 28, "SemiBold")
         for k, ln in enumerate(wrap(d, L(sc["footnote"], lang), fn, 860)[:3]):          # zone sûre : rien à droite de x = 940
@@ -915,7 +915,7 @@ ANIM = {"intro": 2.1, "titre": 0.0, "classement": 3.5, "phases": 5.5, "points": 
 
 
 PLAN_MAX, PLAN_MIN = 4.0, 2.0   # gabarit v4 : plans verticaux de 2 à 4 s
-ZOOM = 1.08                       # zoom des plans impairs (centré sur x = 490 : le contenu reste dans x ≤ 976)
+ZOOM = 0.94                       # plans impairs : léger dézoom (le contenu des cartes touche déjà x = 940, un agrandissement sortirait de la zone sûre)
 BANDE_HAUT = 480                  # le zoom ne touche ni le titre ni les sous-titres / mot-clé
 
 
@@ -962,18 +962,17 @@ def _y_focus(sc, t):
     return (haut + bas) / 2
 
 
-def zoom_plan(im, cy, z=ZOOM):
-    """Coupe franche « punch-in » : agrandit la bande de contenu (de BANDE_HAUT au bloc mot-clé / sous-titres, exclus) autour de (490, cy)."""
+def zoom_plan(im, cy=None, z=ZOOM):
+    """Coupe franche : réduit la bande de contenu (de BANDE_HAUT au bloc mot-clé / sous-titres, exclus) à z, centrée sur x = 490, ancrée en haut.
+    Un dézoom reste dans la zone sûre (x ≤ 940) et libère le bas de la bande (jamais de chevauchement avec le mot-clé). `cy` est ignoré (compatibilité)."""
     bas = max(BANDE_HAUT + 200, int(_HAUT_BAS) - 8)
     bande = im.crop((0, BANDE_HAUT, W, bas))
     bw, bh = bande.size
-    cw, ch = bw / z, bh / z
-    cx = 490.0
-    cyl = min(max(cy - BANDE_HAUT, ch / 2), bh - ch / 2)
-    x0, y0 = min(max(cx - cw / 2, 0), bw - cw), cyl - ch / 2
-    zoom = bande.resize((bw, bh), Image.LANCZOS, box=(x0, y0, x0 + cw, y0 + ch))
+    petit = bande.resize((int(bw * z), int(bh * z)), Image.LANCZOS)
+    fond = Image.new("RGB", (bw, bh), BG)
+    fond.paste(petit, (int(490 - bw * z / 2), 0))
     out = im.copy()
-    out.paste(zoom, (0, BANDE_HAUT))
+    out.paste(fond, (0, BANDE_HAUT))
     return out
 
 
