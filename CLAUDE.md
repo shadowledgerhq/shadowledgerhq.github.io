@@ -52,3 +52,8 @@ Les discussions **8 — Code** et **9 — Base de données** s'ouvrent directeme
 - Rotation BOT (SPEC_ROTATION v2) : `py -3 pipeline\pc.py daily --video <ID>` relève la rotation des vidéos du top 3 BOT (`pipeline/config/rotation.json`, `version` à augmenter pour refaire) → `data/rotations/<semaine>/bot/<ID>.json` + `_rapport.md` ; diagnostic OCR dans `_crops/<ID>_ocr.json`. Tests : `python3 pipeline/tests/test_rotation.py`.
 - Optimisation de la meilleure run (SPEC_OPTIM v2) : `python3 pipeline/optim/optim.py bot [--tirages N] [--rapide]` (leviers et hypothèses : `pipeline/config/optim.json`) → `videos/<semaine>/bot/optim/`. Tests : `python3 pipeline/tests/test_optim.py`.
 - Analyse porte × mode HOTM : `python3 pipeline/analyse_porte_mode.py`.
+
+## Carte du code (graphify)
+
+- Pour une question sur le code, avant grep ou lecture de fichiers : `pip install -q graphifyy` puis `GRAPHIFY_BACKEND=none graphify extract . --code-only` (≈ 1 min, AST local, sans LLM ni clé ; sortie `graphify-out/`, ignorée par git). Ensuite `graphify query "<question>"`, `graphify path "<A>" "<B>"` ou `graphify explain "<concept>"`, et ne lis que les lignes repérées.
+- Skills tiers ajoutés (marketing, grill-me, handoff, graphify) : `.claude/skills/SOURCES.md`.
