@@ -74,11 +74,15 @@ def chercher(root, cfg_mode, infos, pv, rech, rng, journal):
     detail = [eq for _, eq in rapides[:rech["equipes_detaillees"]]]
     if base_eq not in detail:
         detail.append(list(base_eq))
+    imposees = [list(e["chasseurs"]) for e in cfg_mode.get("equipes_imposees", [])]
+    for eq in imposees:                                   # équipes demandées par Theorycraft : toujours détaillées (faisceau complet)
+        if sorted(eq) not in [sorted(d) for d in detail]:
+            detail.append(eq)
     variantes = []
     for eq in detail:
         m, _, _ = donnees.construire(root, cfg_mode, eq, infos=infos)
         m.pv = list(pv)
-        larg = rech["faisceau"] if eq == base_eq or eq == detail[0] else rech["faisceau_equipes"]
+        larg = rech["faisceau"] if eq == base_eq or eq == detail[0] or eq in imposees else rech["faisceau_equipes"]
         res = recherche.faisceau(m, "sjw", larg, rech["profondeur"])[: rech["recuit_top"]]
         res.append((recherche.fin(m, []), []))
         meilleurs = []
@@ -87,7 +91,7 @@ def chercher(root, cfg_mode, infos, pv, rech, rng, journal):
             meilleurs.append((f2, s2))
         meilleurs.sort(key=lambda x: x[0])
         f3, s3 = recherche.timings(m, "sjw", meilleurs[0][1], rech["timings_pas"], rech["timings_max"])
-        variantes.append({"equipe": list(eq), "choix": {}, "seq": s3, "fin": f3, "genre": "equipe+rotation"})
+        variantes.append({"equipe": list(eq), "choix": {}, "seq": s3, "fin": f3, "genre": "equipe+rotation", "imposee": eq in imposees})
     variantes.sort(key=lambda v: v["fin"])
     return variantes
 
@@ -184,9 +188,10 @@ def lancer(root=RACINE, mode="bot", tirages=None, faisceau=None, sortie=None, ra
         v["fin"] = evaluer(root, cfg_mode, infos, v, pv)
         v["reference"] = i_base_opt
     # Monte Carlo : Δ contre la run réelle (variantes) et Δ relatif (leviers, équipes) contre l'équipe de base optimisée
-    a_tester = variantes[: 1 + rech["variantes_mc"]] + lev
+    gardees = variantes[: 1 + rech["variantes_mc"]] + [v for v in variantes[1 + rech["variantes_mc"]:] if v.get("imposee")]
+    a_tester = gardees + lev
     rel = []
-    for v in variantes[1: 1 + rech["variantes_mc"]]:
+    for v in gardees[1:]:
         if "reference_relative" in v:
             rel.append(dict(v, reference=v["reference_relative"], genre="equipe_relatif"))
     a_tester += rel
@@ -194,7 +199,7 @@ def lancer(root=RACINE, mode="bot", tirages=None, faisceau=None, sortie=None, ra
     sortie_v = []
     for v, d in zip(a_tester, deltas):
         ref_fin = variantes[v["reference"]]["fin"] if v.get("reference") is not None else total_reel
-        r = {"genre": v["genre"], "equipe": v["equipe"], "choix": v.get("choix", {}), "levier": v.get("levier"), "option": v.get("option"),
+        r = {"genre": v["genre"], "imposee": bool(v.get("imposee")), "equipe": v["equipe"], "choix": v.get("choix", {}), "levier": v.get("levier"), "option": v.get("option"),
              "sequence": _seq_json(v["seq"]), "chrono_simule": round(v["fin"], 3),
              "delta_s": round(v["fin"] - ref_fin, 3),
              "reference": "équipe de base optimisée" if v.get("reference") is not None else f"run réelle ({total_reel} s)",
@@ -209,6 +214,8 @@ def lancer(root=RACINE, mode="bot", tirages=None, faisceau=None, sortie=None, ra
     res = {"spec": cfg.get("spec"), "mode": mode, "semaine_donnees": cfg_mode["semaine_donnees"], "base": {
         "joueur": cfg_mode["base"]["joueur"], "video_id": cfg_mode["base"]["video_id"], "phases": cfg_mode["base"]["phases"],
         "chrono": total_reel, "pv_calibres": [round(x, 3) for x in pv], "ecarts_phase_s": ecarts, "acceptee": base_ok, "notes": notes},
+        "fidelite": {"base_au_plus_tot_s": round(variantes[0]["fin"], 3), "ratio": round(variantes[0]["fin"] / total_reel, 3),
+                     "seuil": 0.8, "fidele": variantes[0]["fin"] >= 0.8 * total_reel},
         "validation": validation, "resultats_a_verifier": a_verifier, "tirages": tirages, "graine": rech["graine"],
         "recherche": rech, "journal": journal, "hypotheses": cfg_mode["hypotheses"],
         "leviers": [{k: l[k] for k in ("id", "categorie", "statut", "source") if k in l} for l in cfg_mode["leviers"]],
@@ -228,6 +235,10 @@ def _fmt(x):
 
 def rapport(r):
     L = [f"# Optimisation {r['mode'].upper()} — semaine {r['semaine_donnees']} (SPEC_OPTIM v2)", ""]
+    fi = r["fidelite"]
+    if not fi["fidele"]:
+        L += [f"> **MODÈLE NON FIDÈLE** : la base rejouée au plus tôt finit en {fi['base_au_plus_tot_s']} s, soit {fi['ratio']:.0%} du chrono réel "
+              f"({r['base']['chrono']} s, seuil 80 %). Aucun Δ absolu (contre la run réelle) ne doit être repris ; seuls les Δ relatifs sont lisibles.", ""]
     b = r["base"]
     L += [f"**Base** : {b['joueur']} ({b['video_id']}), {b['chrono']} s, phases {b['phases']}. Calibration : écarts par phase {b['ecarts_phase_s']} "
           f"→ {'acceptée' if b['acceptee'] else 'REJETÉE (écart > 0,05 s)'}. PV calibrés (unités du modèle) : {b['pv_calibres']}."]
@@ -245,6 +256,8 @@ def rapport(r):
           "| # | Genre | Équipe / levier | Chrono simulé | Δ | Δ médian | 5-95 % | Δ < 0 dans ≥ 95 % des tirages | Référence |", "|---|---|---|---|---|---|---|---|---|"]
     for i, v in enumerate(r["variantes"]):
         nom = f"{v['levier']} = {v['option']}" if v["levier"] else ", ".join(v["equipe"])
+        if v.get("imposee"):
+            nom += " [équipe demandée]"
         if v["chasseurs_sortis_apres"]:
             nom += f" (sorti après la semaine : {', '.join(v['chasseurs_sortis_apres'])})"
         iv = v["intervalle_5_95"]

@@ -75,3 +75,16 @@ def test_base_bot_calibree_et_graine_fixe(tmp_path):
     b = (tmp_path / "b" / "resultats.json").read_text(encoding="utf-8")
     assert a == b
     assert (tmp_path / "a" / "_rapport.md").exists() and json.loads(a)["variantes"]
+
+
+def test_equipe_imposee_et_alerte_de_fidelite(tmp_path):
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("optim_cli2", RACINE / "pipeline" / "optim" / "optim.py")
+    optim = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(optim)
+    r = optim.lancer(str(RACINE), "bot", tirages=2, sortie=str(tmp_path), rapide=True)
+    imp = [v for v in r["variantes"] if v["imposee"]]
+    assert any(sorted(v["equipe"]) == sorted(["son-kihoon", "sian-halat", "thalia-de-rossi"]) and v["delta_median"] is not None for v in imp)
+    assert any(v["genre"] == "equipe_relatif" for v in imp)
+    rapport = (tmp_path / "_rapport.md").read_text(encoding="utf-8")
+    assert ("MODÈLE NON FIDÈLE" in rapport) == (not r["fidelite"]["fidele"])
