@@ -1,13 +1,14 @@
-# Rapport — semaine 2026-12-03 — passage midi — 2026-12-03 13:05 (Paris)
+# Rapport — semaine 2026-12-03 — passage daily — 2026-12-03 18:50 (Paris)
 
 Aucun passage du PC pour cette semaine (`_rapport_pc.md` absent).
 
 - Quota : 1308 unités
-- Ce passage : 8 vidéo(s) nouvelle(s), 2 rejetée(s), 1 score(s) provisoire(s)
-- Semaine : 8 en cours (dont 8 pour le PC), 0 terminée(s), 2 rejetée(s)
-- Classements : gb 1
+- Ce passage : 7 vidéo(s) nouvelle(s), 0 rejetée(s), 1 score(s) provisoire(s)
+- Semaine : 15 en cours (dont 15 pour le PC), 0 terminée(s), 2 rejetée(s)
+- Classements : gb 2
 
-## À vérifier (1)
+## À vérifier (2)
+- gb · Willian · 205 · wJ6zC6RxXow · score provisoire (titre) : 205RC; autres candidats : 202RC; description : 203 RC; une seule run trouvée; boss non contrôlé
 - gb · Ahmad1195 · 205 · qXP0zbsJjxw · score provisoire (titre) : 205 rc; une seule run trouvée; boss non contrôlé
 
 ## Alertes boss
