@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-03 — passage classement — 2026-12-04 02:05 (Paris)
+# Rapport — semaine 2026-12-03 — passage midi — 2026-12-04 12:49 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -19,11 +19,15 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : JypGHz1DBZg · Results lu (260-269 s) · pas classée
 - Résumé GB : wJ6zC6RxXow · Willian · Results lu (230-289 s) · 205 RC à vérifier · contrôle sans Hunter Rank : boss illisible
 
-- Semaine : 10 en cours (dont 0 pour le PC), 5 terminée(s), 3 rejetée(s)
-- Classements : gb 4
+- Quota : 1310 unités
+- Ce passage : 11 vidéo(s) nouvelle(s), 0 rejetée(s), 3 score(s) provisoire(s)
+- Semaine : 21 en cours (dont 11 pour le PC), 5 terminée(s), 3 rejetée(s)
+- Classements : gb 6
 
-## À vérifier (1)
+## À vérifier (3)
+- gb · SNG · 386 · rKg3N0mbB1s · score provisoire (titre) : RC: 386; une seule run trouvée; boss non contrôlé
 - gb · Ahmad1195 · 205 · qXP0zbsJjxw · score provisoire (titre) : 205 rc; RC cohérent avec les dégâts (attendu ≈ 205); une seule run trouvée; boss non contrôlé
+- gb · Eden(이든) · 178 · JFo8vlAR5ac · score provisoire (description) : Rage 178; une seule run trouvée; boss non contrôlé
 
 ## Alertes boss
 - gb : boss non contrôlé (< 3 vidéos)
@@ -35,4 +39,5 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- tri 1 relu (règles v21) : 0 vidéo(s) modifiée(s) sur 10
+- semaine 2026-11-26 en attente de gel (passage PC hebdomadaire)

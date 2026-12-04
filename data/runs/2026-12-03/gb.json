@@ -126,6 +126,47 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-03-rKg3N0mbB1s",
+    "week": "2026-12-03",
+    "mode": "gb",
+    "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
+    "player": "SNG",
+    "channel": "SNG",
+    "video_id": "rKg3N0mbB1s",
+    "video_ids": [
+      "rKg3N0mbB1s"
+    ],
+    "published_at": "2026-12-04T02:22:35+01:00",
+    "lang": "en",
+    "score": {
+      "total": 386,
+      "runs": [
+        386
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "titre",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "score provisoire (titre) : RC: 386; une seule run trouvée; boss non contrôlé",
+    "runs_detail": [
+      {
+        "video_id": "rKg3N0mbB1s",
+        "published_at": "2026-12-04T02:22:35+01:00",
+        "t": null,
+        "stage": null,
+        "team": null,
+        "score_source": "titre",
+        "exact": false,
+        "damage": null,
+        "damage_exact": null,
+        "element": null,
+        "element_source": null
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-03-qXP0zbsJjxw",
     "week": "2026-12-03",
     "mode": "gb",
@@ -164,6 +205,47 @@
         "element": null,
         "element_source": null,
         "hud_rage_count": 159
+      }
+    ]
+  },
+  {
+    "run_id": "gb-2026-12-03-JFo8vlAR5ac",
+    "week": "2026-12-03",
+    "mode": "gb",
+    "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
+    "player": "Eden(이든)",
+    "channel": "Eden(이든)",
+    "video_id": "JFo8vlAR5ac",
+    "video_ids": [
+      "JFo8vlAR5ac"
+    ],
+    "published_at": "2026-12-04T11:02:55+01:00",
+    "lang": "ko",
+    "score": {
+      "total": 178,
+      "runs": [
+        178
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "description",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "score provisoire (description) : Rage 178; une seule run trouvée; boss non contrôlé",
+    "runs_detail": [
+      {
+        "video_id": "JFo8vlAR5ac",
+        "published_at": "2026-12-04T11:02:55+01:00",
+        "t": null,
+        "stage": null,
+        "team": null,
+        "score_source": "description",
+        "exact": false,
+        "damage": null,
+        "damage_exact": null,
+        "element": null,
+        "element_source": null
       }
     ]
   }
