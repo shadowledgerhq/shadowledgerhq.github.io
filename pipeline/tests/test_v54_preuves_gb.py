@@ -124,3 +124,38 @@ def test_verification_manuelle_datee():
     r = vf.appliquer([l], v)[0]
     assert r["confidence"] == "sur" and r["damage"] == 18_045_346_236_195 and "vérifié par Alexis (captures, 2026-12-04)" in r["notes"][-1]
     assert vf.appliquer([lec("p", 174, 1, "titre")], v)[0]["confidence"] == "a_verifier"      # RC différent : jamais écrasé
+
+
+# Vérité terrain d'Alexis (04/12/2026, captures de l'écran Results) : le pipeline doit retrouver ces valeurs SANS surcharge manuelle.
+TEXTE_EN_RIMURU = """Results Play Time 03:00
+Dargo, the Horn of the Azure Sea
+Player's Score 14,475,948,690,123
+Successor Score 1,084,701,462,484
+Hunter Rank
+19,865,704,256,349
+664,067,430,229
+525,922,621,833
+419,791,386,874
+283,047,890,400
+185,757,579,367
+Final Score Rage Count
+37,505,021,315,659 188"""
+META = {"video_id": "J", "channel_id": "c", "channel_title": "c", "published_at": "2026-12-03T11:00:38Z", "lang": "en",
+        "mode_guess": ["gb"], "title": ""}
+
+
+def test_ecran_en_propre_rimuru_lu_sur_a_la_premiere_image():
+    import ocr_ecrans
+    from donnees import charger_config
+    l = ocr_ecrans.lectures_depuis_texte(TEXTE_EN_RIMURU, META, charger_config(), "video-complete", 262, None)[0]
+    assert (l["score"], l["damage"], l["detail"]["player_score"]) == (188, 37_505_021_315_659, 14_475_948_690_123)
+
+
+def test_ecran_pt_raiden_reconnu_mais_valeurs_seulement_par_zones():
+    """pqw3q_sOO9U : Results portugais reconnu (`gb_results_partiel`) ; sans lecture de zones aucune valeur n'est tirée du texte
+    (175 / 18 045 346 236 195 dépendent donc entièrement de l'OCR par zones sur la vraie image : à rejouer sur le PC)."""
+    import ocr_ecrans
+    from donnees import charger_config
+    t = "Resultado Tempo de Progresso 03:00\nDargo, o Chifre do Mar Azul\nPontuação do Jogador\nRank do Caçador\nNovo Recorde Quebrado!\nPontuação Final Número de Fúrias\nTentar de Novo Sair"
+    assert ocr_ecrans.detecter(t) == "gb_results_partiel"
+    assert ocr_ecrans.lectures_depuis_texte(t, {**META, "lang": "pt"}, charger_config(), "video-complete", 92, None)[0]["score"] is None
