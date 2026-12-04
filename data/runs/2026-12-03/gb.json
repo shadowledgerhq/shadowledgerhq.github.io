@@ -21,9 +21,9 @@
     },
     "score_source": "video-complete",
     "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); contrôle sans Hunter Rank : Player's Score illisible; RC cohérent avec les dégâts (attendu ≈ 205); une seule run trouvée; boss non contrôlé",
+    "confidence": "sur",
+    "rank": 1,
+    "notes": "contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); contrôle sans Hunter Rank : Player's Score illisible; RC cohérent avec les dégâts (attendu ≈ 205); promu sûr (preuves convergentes v54) : RC 205 = titre/description + RC lu à l'écran (1 image(s)) + courbe RC/dégâts (attendu ≈ 205); une seule run; boss non contrôlé",
     "runs_detail": [
       {
         "video_id": "wJ6zC6RxXow",
@@ -34,7 +34,7 @@
         "score_source": "video-complete",
         "exact": false,
         "damage": 97203285808788,
-        "damage_exact": true,
+        "damage_exact": false,
         "element": null,
         "element_source": null
       }
@@ -149,7 +149,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "publiée juste après le reset : semaine précédente ?; score provisoire (titre) : Rage: 175; RC cohérent avec les dégâts (attendu ≈ 175); une seule run trouvée; boss non contrôlé",
+    "notes": "publiée juste après le reset : semaine précédente ?; score provisoire (titre) : Rage: 175; RC cohérent avec les dégâts (attendu ≈ 175); groupes inconnus : 2e run non additionnée (172, xwvJCnBHrqU); une seule run trouvée; boss non contrôlé",
     "runs_detail": [
       {
         "video_id": "pqw3q_sOO9U",

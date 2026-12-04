@@ -1,0 +1,105 @@
+"""v54 : promotion `a_verifier` -> `sur` d'un Results GB par preuves convergentes (pipeline/preuves_gb.py)."""
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+import preuves_gb as pg  # noqa: E402
+
+CONFIG = {"gb": {"coherence_rc": {"actif": True}}}
+
+
+def lec(vid, rc, deg, source="video-complete", chaine=None, notes=None, detail=None, conf="a_verifier"):
+    return {"video_id": vid, "channel_id": chaine or vid, "mode": "gb", "score": rc, "damage": deg, "score_source": source,
+            "confidence": conf, "exact": False, "notes": list(notes or []), "detail": dict(detail or {})}
+
+
+# 3 AUTRES chaînes de la semaine 2026-12-03 : calibrent la courbe sans la vidéo testée
+AUTRES = [lec("a", 205, 96_300_000_000_000, "titre"), lec("b", 175, 18_000_000_000_000, "titre"),
+          lec("d", 172, 15_312_361_051_741)]
+PLAY = {"play_time": "03:00"}
+
+
+def willian(**kw):
+    d = {**PLAY, "rc_images": 1, "final_images": 1, "rc_texte": [205], "votes": {"rage_count": [[205, 1]], "final_score": [[97203285808788, 1]]}}
+    d.update(kw.pop("detail", {}))
+    return lec("w", 205, 97_203_285_808_788, detail=d, notes=kw.pop("notes", ["contrôle sans Hunter Rank : boss illisible"]), **kw)
+
+
+def promu(l, autres=AUTRES):
+    sortie = pg.appliquer(autres + [l], CONFIG)
+    return next(x for x in sortie if x["video_id"] == l["video_id"])
+
+
+def test_titre_ecran_courbe_promeut_sans_exactitude():
+    r = promu(willian())
+    assert r["confidence"] == "sur" and r["exact"] is False and r["detail"]["damage_exact"] is False
+    assert r["notes"][-1].startswith("promu sûr (preuves convergentes v54)") and "titre/description" in r["notes"][-1]
+
+
+def test_sans_titre_une_seule_image_reste_a_verifier():
+    assert promu(willian(detail={"rc_texte": []}))["confidence"] == "a_verifier"
+
+
+def test_titre_different_de_l_ecran_jamais_promu():
+    assert promu(willian(detail={"rc_texte": [204]}))["confidence"] == "a_verifier"
+
+
+def test_rc_hors_courbe_jamais_promu():
+    """RC 7 lu pour 188 (JypGHz1DBZg) : même égal au titre, la courbe le refuse."""
+    l = lec("w", 7, 37_000_000_000_000, detail={**PLAY, "rc_images": 1, "rc_texte": [7], "votes": {"rage_count": [[7, 1]]}})
+    assert promu(l)["confidence"] == "a_verifier"
+
+
+def test_courbe_non_calibree_pas_de_promotion():
+    assert pg.appliquer(AUTRES[:2] + [willian()], CONFIG)[-1]["confidence"] == "a_verifier"
+
+
+def test_la_courbe_ne_se_calibre_pas_sur_la_meme_chaine():
+    memes = [lec(v, rc, deg, "titre", chaine="X") for v, rc, deg in
+             (("a", 205, 96_300_000_000_000), ("b", 175, 18_000_000_000_000), ("d", 172, 15_312_361_051_741))]
+    assert promu(willian(), memes)["confidence"] == "a_verifier"
+
+
+def test_images_nombreuses_malgre_conflit_du_player_score():
+    """xwvJCnBHrqU : RC x5, Final x6, Player's Score en conflit (6 valeurs), pas de titre exploitable."""
+    d = {**PLAY, "rc_images": 5, "final_images": 6, "rc_texte": [],
+         "votes": {"rage_count": [[172, 5], [170, 1]], "final_score": [[15_312_361_051_741, 6]]}}
+    l = lec("x", 172, 15_312_361_051_741, detail=d, notes=["écart OCR zone/image : rage_count", "lecture fusionnée (6 images)", "compteur animé",
+                                                             "conflit de lecture : player_score"])
+    r = promu(l, AUTRES[:2] + [lec("c", 205, 97_203_285_808_788)])
+    assert r["confidence"] == "sur" and "6 images" in r["notes"][-1]
+
+
+def test_valeur_plus_haute_votee_bloque():
+    d = {**PLAY, "rc_images": 5, "final_images": 6, "votes": {"rage_count": [[172, 5], [175, 1]], "final_score": [[15_312_361_051_741, 6]]}}
+    l = lec("x", 172, 15_312_361_051_741, detail=d)
+    assert promu(l)["confidence"] == "a_verifier"
+
+
+def test_somme_fausse_ou_note_inconnue_bloque():
+    for note in ("contrôle GB : somme 1 ≠ Final Score 2", "RC choisi par cohérence avec les dégâts : 205 (attendu ≈ 205)",
+                 "publiée juste après le reset : semaine précédente ?", "écart titre/écran : 204", "note inconnue"):
+        assert promu(willian(notes=[note]))["confidence"] == "a_verifier", note
+
+
+def test_hud_superieur_au_rc_bloque():
+    assert promu(willian(detail={"hud_rage_count": 210}))["confidence"] == "a_verifier"
+
+
+def test_final_score_ou_play_time_absent_bloque():
+    assert promu(willian(detail={"play_time": None}))["confidence"] == "a_verifier"
+    l = willian()
+    l["damage"] = None
+    assert promu(l)["confidence"] == "a_verifier"
+
+
+def test_titre_seul_et_hud_jamais_promus_et_sur_inchange():
+    titre = lec("t", 205, 96_300_000_000_000, "titre")
+    assert promu(titre)["confidence"] == "a_verifier"
+    deja = willian(conf="sur")
+    assert promu(deja) is deja
+
+
+def test_inactif_si_coherence_inactive():
+    assert pg.appliquer(AUTRES + [willian()], {"gb": {}})[-1]["confidence"] == "a_verifier"
