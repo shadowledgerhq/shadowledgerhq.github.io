@@ -1,6 +1,6 @@
 # Theorycraft POC — Ennio / Cthulli, paliers (semaine du 03/12/2026)
 
-Fiche interne, rien de publiable. Rédigée le 03/12/2026 sans le PC. Étiquettes : **M** mesuré, **S** sourcé, **E** estimé (à vérifier).
+Fiche interne, rien de publiable. Rédigée le 03/12/2026 sans le PC ; revue le 04/12/2026 (rien à corriger : le nouveau classement ne touche que le GB). Étiquettes : **M** mesuré, **S** sourcé, **E** estimé (à vérifier).
 
 ## 1. Règles depuis la refonte du 19/11 (S : note Netmarble 14-110997)
 | Règle | Conséquence |
@@ -13,6 +13,7 @@ Fiche interne, rien de publiable. Rédigée le 03/12/2026 sans le PC. Étiquette
 | Même chasseur interdit dans les 2 équipes ; même arme de SJW interdite deux fois (« Normal et Difficile ») | Guide p. 103, écrit avant la refonte : à vérifier sur les paliers. |
 
 ## 2. Ce qu'on a mesuré
+- **03/12 : aucune run POC trouvée** au passage du 04/12 midi (`data/runs/2026-12-03/_rapport.md`) : pas de classement POC de la semaine, la fiche reste théorique.
 - 26/11 : Willian palier 19, Nestix et SEOLHWA 18, Arise Nexus 17 ; 19/11 : trois joueurs au palier 17. **Tout vient des titres** (`a_verifier`, `data/runs/<semaine>/poc.json`) : ni Goal Progress ni Total Contribution lus.
 - Builds : seulement 2 builds partiels du 12/11, **avant la refonte** (SNG, Willian : SJW Poison bleu 6/8 ; Chair noble, Arrogance glorieuse, Kamish ; ombres Beru, Beste, Greed ; Elena Renault, Meri Laine). Non transposables tels quels.
 - Rotations POC du 26/11 : 43-46 événements sur ≈ 130 s, chasseurs inconnus.
@@ -42,6 +43,7 @@ Rien de cela n'est vérifié sur une run POC : le relevé des actions du top 3 (
 ## 6. Pistes (E)
 1. Choisir l'élément de chaque équipe par compte, pas par boss : tous les éléments sont faibles.
 2. Kamish 8 et Chair noble 8 gagnent de la valeur en POC (bonus de faiblesse toujours actif).
-3. Dès le retour du PC : lire les écrans du top 3 du 26/11 et du 03/12 (palier, Goal Progress, Total Contribution) pour avoir un vrai classement, puis relever leurs builds.
+3. Willian est en tête en POC (palier 19, 26/11, titre) et en GB (205 RC sûr, 03/12) : ses builds sont la meilleure référence commune aux deux modes, à relire en premier.
+4. Dès le retour du PC : lire les écrans du top 3 du 26/11 et du 03/12 (palier, Goal Progress, Total Contribution) pour avoir un vrai classement, puis relever leurs builds.
 
 Sources : note Netmarble 14-110997 (19/11/2026) ; guide p. 103 (`game_rules.json` power-of-calamity) ; `data/runs/2026-11-19|26/poc.json` ; `data/builds/2026-11-12/poc/` ; slagate.com/ennio (lu le 03/12/2026) ; `data/db/artifact_sets.json`.
