@@ -239,6 +239,30 @@ def duree_minutes(iso):
     return h * 60 + mi + s / 60
 
 
+def trouver_outil(nom):
+    """Commande réelle d'un outil, ou None. Cherche dans le PATH ; sinon : yt-dlp via `python -m yt_dlp` (pip le met dans un dossier Scripts
+    hors PATH) ; tesseract et ffmpeg aux emplacements habituels de Windows (winget / installateur : le PATH n'est pas toujours mis à jour)."""
+    chemin = shutil.which(nom)
+    if chemin:
+        return [chemin]
+    base = Path(nom).stem.lower()
+    if base in ("yt-dlp", "yt_dlp"):
+        import importlib.util
+        return [sys.executable, "-m", "yt_dlp"] if importlib.util.find_spec("yt_dlp") else None
+    if os.name == "nt":
+        pf = [os.environ.get(k) for k in ("ProgramFiles", "ProgramFiles(x86)")]
+        local = os.environ.get("LOCALAPPDATA")
+        candidats = []
+        if base == "tesseract":
+            candidats = [Path(p) / "Tesseract-OCR" / "tesseract.exe" for p in pf if p] + ([Path(local) / "Programs" / "Tesseract-OCR" / "tesseract.exe"] if local else [])
+        elif base == "ffmpeg" and local:
+            candidats = [Path(local) / "Microsoft" / "WinGet" / "Links" / "ffmpeg.exe", *sorted((Path(local) / "Microsoft" / "WinGet" / "Packages").glob("*FFmpeg*/**/bin/ffmpeg.exe"))]
+        for c in candidats:
+            if c.exists():
+                return [str(c)]
+    return None
+
+
 class Outils:
     """Programmes externes. `executer` est injectable pour les tests."""
 
@@ -250,8 +274,11 @@ class Outils:
         self.cache = pc_cache.ouvrir(config_pc, RACINE) if executer is subprocess.run else None
 
     def _lancer(self, cmd, timeout, env=None):
-        if shutil.which(cmd[0]) is None and self.executer is subprocess.run:
-            raise OutilAbsent(f"{cmd[0]} introuvable (à installer, voir pipeline/pc.py)")
+        if self.executer is subprocess.run:
+            trouve = trouver_outil(cmd[0])
+            if trouve is None:
+                raise OutilAbsent(f"{cmd[0]} introuvable (à installer, voir pipeline/pc.py)")
+            cmd = [*trouve, *cmd[1:]]
         # UTF-8 explicite : sous Windows, text=True seul décode en cp1252 et abîme le coréen lu par tesseract
         r = self.executer(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", stdin=subprocess.DEVNULL,
                           timeout=timeout, **({"env": env} if env else {}))
