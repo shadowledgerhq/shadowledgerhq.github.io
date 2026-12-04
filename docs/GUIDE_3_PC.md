@@ -13,26 +13,21 @@ Ce qui reste **réservé au pc perso** : classement, gel, relectures, builds, Po
 ## Ce qui change dans le code
 - `pipeline/pc_reseau.py` (nouveau) : verrous, battement, rôles, secours. Tests : `pipeline/tests/test_pc_reseau.py`, `test_pc_reseau_passage.py`.
 - `pipeline/pc.py` : un PC avec un nom (`pc_nom`) verrouille chaque vidéo, pousse après chacune, et un renfort saute classement/gel/rapport commun (il écrit seulement `data/pcs/<nom>.json`). `pc.py reseau` teste la liaison. Sans `pc_nom`, **rien ne change** (comportement d'avant).
-- `pipeline/pc/installer_reseau.ps1`, `outils-pc/10_installer_ce_pc.bat`, `11_test_reseau.bat` (nouveaux).
+- `outils-pc/0_demarrer.bat` (point d'entrée unique), `pipeline/pc/installer_reseau.ps1`, `11_test_reseau.bat`, `requirements-pc.txt` (nouveaux).
 
-## Guide d'installation (à faire une fois par PC)
+## Guide d'installation : un seul fichier, `outils-pc\0_demarrer.bat`
+Le même fichier sur les 3 PC. Double-clique dessus : il fait tout et on peut le relancer sans risque (il ne redemande rien).
+Ce qu'il fait : vérifie/installe Git et Python, met le code à jour (`git pull`), installe les modules Python, installe ffmpeg et Tesseract si absents (winget), demande **une seule fois** quel PC c'est (1 perso, 2 lycée, 3 boulot), crée la tâche planifiée si elle manque (renforts seulement ; **le pc perso garde ses tâches**), puis teste GitHub.
 
-### Sur le pc perso (5 minutes)
-1. Double-clique `outils-pc\1_mettre_a_jour.bat` (récupère le nouveau code).
-2. Double-clique `outils-pc\10_installer_ce_pc.bat`, tape **1**, Entrée.
-3. À la fin, tu dois lire « Battement envoyé à GitHub : OUI ». Sinon, copie le texte à Claude.
-Les tâches existantes (19h30, 21h30, 23h30, jeudi 01h15) ne changent pas.
-
-### Sur le pc lycée puis le pc boulot (30 à 45 minutes la première fois)
-*(Vérifie d'abord que tu as le droit d'installer des logiciels sur ce PC.)*
-1. Dans une invite de commandes, installe les programmes (un par un) :
-   `winget install Python.Python.3.12`, `winget install Git.Git`, `winget install Gyan.FFmpeg`, `winget install UB-Mannheim.TesseractOCR` (coche **Korean** et **Japanese** dans « Additional language data »), `winget install DenoLand.Deno`. Ferme puis rouvre l'invite.
-   Les modules Python (dont `tzdata`) sont installés automatiquement par l'étape 5. PATH de Tesseract : `docs/PC_ALEXIS.md`, étape 2.
-2. Récupère le dépôt : `git clone https://github.com/shadowledgerhq/shadowledgerhq.github.io.git` (une fenêtre te demande de te connecter à GitHub : connecte-toi avec ton compte).
-3. **Firefox** : ouvre YouTube et **connecte-toi** (même compte que sur le pc perso ou un compte secondaire). Laisse Firefox installé.
-4. Dans le dossier du dépôt, double-clique `outils-pc\5_test_antibot.bat` (après l'étape 5 si les modules manquent ; il trouve les réglages YouTube qui marchent sur ce PC et les enregistre).
-5. Double-clique `outils-pc\10_installer_ce_pc.bat` et tape **2** (lycée) ou **3** (boulot), Entrée. Il crée une tâche « ShadowLedger PC renfort » : un passage toutes les 2 h dans la journée (lycée dès 08h10, boulot dès 08h40, PC allumé et session ouverte).
-6. Lis « Battement envoyé à GitHub : OUI ». Puis `outils-pc\2_passage_une_video.bat` pour un premier essai.
+### Sur chaque PC
+1. Récupère le dépôt une première fois : dans une invite de commandes, `git clone https://github.com/shadowledgerhq/shadowledgerhq.github.io.git` (connecte-toi à GitHub si on te le demande). *(Sur le lycée/boulot, vérifie que tu as le droit d'installer des logiciels.)*
+2. Ouvre le dossier `shadowledgerhq.github.io\outils-pc` et double-clique `0_demarrer.bat`.
+3. Si le fichier te dit « Ferme cette fenêtre et double-clique de nouveau » (Git ou Python vient d'être installé) : fais-le.
+4. Premier lancement : tape **1**, **2** ou **3** puis Entrée.
+5. Attends « Battement envoyé à GitHub : OUI ». Sinon copie le texte à Claude.
+6. Lycée et boulot seulement : ouvre **Firefox**, connecte-toi à YouTube, puis double-clique `outils-pc\5_test_antibot.bat`.
+Les passages planifiés font eux-mêmes un `git pull` avant de travailler (`lancer_pc.bat`) : plus rien à mettre à jour à la main.
+Tesseract doit avoir le **coréen et le japonais** : si `0_demarrer.bat` affiche « ATTENTION », relance l'installateur Tesseract et coche Korean et Japanese (`docs/PC_ALEXIS.md`, étape 2).
 
 ### Vérifier que tout marche
 - `outils-pc\11_test_reseau.bat` (sur n'importe quel PC) : liste les PC vus par GitHub et depuis combien de minutes.
