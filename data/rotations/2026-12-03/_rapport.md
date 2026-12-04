@@ -3,3 +3,4 @@
 - gb · pqw3q_sOO9U · run 1 : 41 événement(s), 41 à vérifier, durée 200.0 s, limites : bornes-incertaines, chasseurs-inconnus, recharges-entamees : 82
 - gb · qXP0zbsJjxw · run 1 : 0 événement(s), 0 à vérifier, durée 9.0 s, limites : bornes-incertaines, essais-precedents
 - gb · wJ6zC6RxXow · run 1 : 35 événement(s), 35 à vérifier, durée 108.0 s, limites : bornes-incertaines, essais-precedents, chasseurs-inconnus, recharges-entamees : 23
+- poc · DXwhRATQRrM · run 1 : 25 événement(s), 25 à vérifier, durée 122.5 s, limites : bornes-incertaines, chasseurs-inconnus
