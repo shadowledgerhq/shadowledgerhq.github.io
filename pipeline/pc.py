@@ -49,7 +49,7 @@ from tri1 import lectures_texte
 from pc_planif import (FICHIER_RELANCE, FICHIER_REPORT, NOM_TACHE_RELANCE, empecher_veille, planifier_windows,  # noqa: F401  (ré-exports)
                        programmer_relance, programmer_report, relance_manquee, reporter_relance_verrou)
 from pc_rejets import (annoter_non_verifies, regle_sous_titres, rejeter_actualites, rejeter_sans_score, rejeter_titre)  # noqa: F401  (ré-exports)
-from pc_lecture import (OcrTropLent, SOURCES_RESULTATS, MARQUEURS_ECRAN, ZONES_TEXTE, RESULTATS_TYPES, ZONES_TYPES, _elements_hud, _chasseurs_results, _est_results_gb, langues_ocr, ressemble_ecran, _ocr_image, lire_zones_results, zone_armes_bot, _bot_texte_complet, recadrer_bot, lire_zones_bot, _garder, palier_confirme, lire_palier, lire_palier_suite, lire_results_gb)  # noqa: F401  (ré-exports)
+from pc_lecture import (OcrTropLent, SOURCES_RESULTATS, MARQUEURS_ECRAN, ZONES_TEXTE, RESULTATS_TYPES, ZONES_TYPES, _elements_hud, _chasseurs_results, _est_results_gb, langues_ocr, ressemble_ecran, _ocr_image, lire_zones_results, zone_armes_bot, _bot_texte_complet, recadrer_bot, lire_zones_bot, _garder, palier_confirme, lire_palier, lire_palier_suite, lire_results_gb, departs_guides)  # noqa: F401  (ré-exports)
 from pc_rapport import (bloquante, entete_etat, lignes_exports_deplaces, resume_gb, semaine_du_passage, signaler_crash, signaler_echec)  # noqa: F401  (ré-exports)
 
 
@@ -915,6 +915,7 @@ def traiter_images(vid, meta, outils, config, lectures, pc, jour, journal=lambda
                             if h["video_id"] == vid and (h.get("detail") or {}).get("ecran") == "combat"
                             and h["detail"]["chrono_hud"] <= seuil_fin and h["t"] is not None
                             and not any(h["t"] <= r <= h["t"] + 90 for r in res_t)]
+                departs += departs_guides(lectures, vid, res_t, seuil_fin, config)      # v54 : HUD à chrono > 15 s : Results cherché vers t + chrono
                 for t_dep, cherche in sorted(departs):
                     if couvert(t_dep):
                         continue

@@ -363,3 +363,21 @@ def lire_results_gb(vid, meta, outils, config, chemin, tmp, t0, duree_s, langs, 
         pleines = [l for l in lectures if l["score"] is not None and l["score_source"] != "record"]
         journal(f"  écran Results lu de {int(t0)} à {dernier} s : {n} image(s), {len(pleines)} lecture(s) avec Rage Count")
     return lectures, n, trouve, dernier
+
+
+def departs_guides(lectures, vid, res_t, seuil_fin, config):
+    """v54 : départs de recherche de l'écran Results GUIDÉS par le chrono du HUD. Un HUD de combat au chrono `c` (15 s < c <=
+    `gb.chrono_guide_max_s`, 190) sans Results lu dans les `c` + 90 s qui suivent : la run finit vers t + c, on cherche l'écran
+    à partir de t + c − `gb.guide_marge_s` (3 s). Cas qXP0zbsJjxw : seul HUD à chrono 82 à t = 120, jamais cherché (seuil 15 s).
+    Retourne [(t_depart, True)] ; le départ garde la fenêtre `recherche_results_s` et la lecture de toutes les images ensuite."""
+    gb_cfg = config.get("gb") or {}
+    maxi, marge = gb_cfg.get("chrono_guide_max_s", 190), gb_cfg.get("guide_marge_s", 3)
+    sortie = []
+    for h in lectures:
+        d = h.get("detail") or {}
+        c, t = d.get("chrono_hud"), h.get("t")
+        if (h.get("video_id") != vid or d.get("ecran") != "combat" or t is None or not isinstance(c, (int, float))
+                or not seuil_fin < c <= maxi or any(t <= r <= t + c + 90 for r in res_t)):
+            continue
+        sortie.append((max(0, int(t + c - marge)), True))
+    return sortie

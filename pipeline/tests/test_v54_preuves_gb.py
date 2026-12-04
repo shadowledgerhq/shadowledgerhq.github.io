@@ -103,3 +103,15 @@ def test_titre_seul_et_hud_jamais_promus_et_sur_inchange():
 
 def test_inactif_si_coherence_inactive():
     assert pg.appliquer(AUTRES + [willian()], {"gb": {}})[-1]["confidence"] == "a_verifier"
+
+
+def test_depart_guide_par_le_chrono_du_hud():
+    """qXP0zbsJjxw : HUD à chrono 82 s à t = 120, aucun Results : recherche à partir de 120 + 82 − 3 = 199."""
+    import pc_lecture
+    hud = {"video_id": "q", "t": 120, "detail": {"ecran": "combat", "chrono_hud": 82}}
+    assert pc_lecture.departs_guides([hud], "q", [], 15, {}) == [(199, True)]
+    assert pc_lecture.departs_guides([hud], "q", [150], 15, {}) == []                 # Results déjà lu dans la fenêtre
+    assert pc_lecture.departs_guides([hud], "autre", [], 15, {}) == []
+    fin = {"video_id": "q", "t": 120, "detail": {"ecran": "combat", "chrono_hud": 4}}
+    assert pc_lecture.departs_guides([fin], "q", [], 15, {}) == []                    # chrono <= 15 : déjà géré
+    assert pc_lecture.departs_guides([{**hud, "detail": {"ecran": "combat", "chrono_hud": 300}}], "q", [], 15, {}) == []
