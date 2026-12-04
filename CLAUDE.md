@@ -12,7 +12,7 @@ Ce dépôt contient tout le projet Shadow Ledger d'Alexis : classements hebdomad
 ## À lire en premier
 
 - `docs/CONTEXTE.md` : index court de la référence du projet ; sections dans `docs/contexte/` (une seule à lire selon la tâche). Elle fait foi.
-- `.claude/skills/shadow-ledger/SKILL.md` : conventions (glossaire, formats JSON, SUIVI facultatif, économie de crédits, checklists).
+- `.claude/skills/shadow-ledger/SKILL.md` : conventions courtes ; formats JSON et checklists dans `references/` (à lire à la demande).
 - `docs/PROMPTS_DISCUSSIONS.md` : rôle de chaque discussion.
 - `suivi/<discussion>.md` : où en est chaque discussion. Reprendre à « En cours ».
 
