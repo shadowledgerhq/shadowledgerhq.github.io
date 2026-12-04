@@ -327,7 +327,7 @@ def lire_palier_suite(vid, meta, outils, config, chemin, tmp, t0, duree_s, langs
     return lectures, n
 
 
-def lire_results_gb(vid, meta, outils, config, chemin, tmp, t0, duree_s, langs, journal, ocr_debug, source, cherche):
+def lire_results_gb(vid, meta, outils, config, chemin, tmp, t0, duree_s, langs, journal, ocr_debug, source, cherche, pas=1, zones_max=None):
     """v11-v12 : lit les images à 1 image/s à partir de `t0`. `cherche` : `t0` est un HUD de fin de run (chrono ≤ 15 s),
     l'écran Results est cherché dans les `gb.recherche_results_s` (30) secondes ; sinon `t0` est une image déjà
     reconnue comme Results. Une fois l'écran trouvé, TOUTES ses images sont lues jusqu'à la fin de la vidéo
@@ -339,7 +339,7 @@ def lire_results_gb(vid, meta, outils, config, chemin, tmp, t0, duree_s, langs, 
     if fenetre <= 0:
         return [], 0, None, int(t0)
     st, n, trouve, dernier, lectures, zones_lues = {"candidates": 0, "lentes": 0}, 0, None if cherche else t0, int(t0), [], 0
-    for t, png in outils.images(chemin, [(int(t0), fenetre, 1)], tmp, prefixe=f"r{int(t0)}_"):
+    for t, png in outils.images(chemin, [(int(t0), fenetre, pas)], tmp, prefixe=f"r{int(t0)}_"):
         if (trouve is None and t > t0 + cherche_s) or (trouve is not None and t > trouve + cap):
             Path(png).unlink(missing_ok=True)
             break
@@ -351,7 +351,7 @@ def lire_results_gb(vid, meta, outils, config, chemin, tmp, t0, duree_s, langs, 
             trouve = t
             journal(f"  écran Results trouvé à {t} s")
         zones = None
-        if type_ecran in ZONES_TYPES and zones_lues < gb_cfg.get("zones_max_images", 12):   # les zones sont chères (plusieurs OCR par zone)
+        if type_ecran in ZONES_TYPES and zones_lues < (zones_max or gb_cfg.get("zones_max_images", 12)):   # les zones sont chères (plusieurs OCR par zone)
             zones = lire_zones_results(outils, png, config, type_ecran, texte, langs)
             zones_lues += 1
         ls = ocr_ecrans.lectures_depuis_texte(texte, meta, config, source, t, zones)

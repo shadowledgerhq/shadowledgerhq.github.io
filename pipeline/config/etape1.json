@@ -130,7 +130,8 @@
   "rage_count_mots": ["rage"],
   "_rage_count_mots": "Libellés du Rage Count en plus de « RC » et « Rage Count » : « rage » (v22 : `Rage: 159`, `159 Rage`, jamais `Boss Rage`) ; coréen et japonais [À CONFIRMER] sur capture (SPEC §2.2).",
   "gb": {
-    "coherence_rc": {"actif": true, "pente": 40.82, "ordonnee": -365.99, "tolerance": 1.5, "paires_min": 3, "degats_min": 1e11,
+    "fiabilite_fin": {"_doc": "v55 (04/12) : passe dense sur les `fin_dense_s` dernières secondes (pas `fin_dense_pas_s`) des vidéos GB dont la fin n'est pas couverte par un Results lu sur >= `fin_images_min` images (pqw3q_sOO9U 175, JypGHz1DBZg 188 : Results visible ~10 s, lisible sur 1 image sur 8) ; `fin_zones_max` lectures de zones au plus ; `tolerance_rejet` : écart max RC <-> courbe pour garder une lecture d'image. Les seuils de sûreté (preuves_gb) ne changent pas. Voir pipeline/pc_fin.py.", "actif": true, "fin_dense_s": 12, "fin_dense_pas_s": 0.5, "fin_zones_max": 24, "fin_couverture_s": 1.5, "fin_images_min": 3, "tolerance_rejet": 1.5},
+  "coherence_rc": {"actif": true, "pente": 40.82, "ordonnee": -365.99, "tolerance": 1.5, "paires_min": 3, "degats_min": 1e11,
                      "_doc": "v53 (03/12) : relation EMPIRIQUE RC = ordonnee + pente x log10(dégâts), écart max 0,8 RC sur 46 lectures GB du 19/11 au 03/12 [À VÉRIFIER : aucune source officielle]. Ordonnée recalée chaque semaine (médiane, >= paires_min paires concordantes). Sert à départager un RC en conflit de lecture (seul candidat voté compatible) et à signaler un RC hors courbe (une lecture sûre hors courbe passe à vérifier). Voir pipeline/coherence_gb.py."},
     "record_tolerance_minutes": 60,
     "record_tolerance_jours_minutes": 1440,

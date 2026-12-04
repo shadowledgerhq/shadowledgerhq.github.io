@@ -40,6 +40,7 @@ import elements_hud
 import hunters_results
 import ordre_pc
 import pc_cache
+import pc_fin
 import pc_pause
 import pc_rejets
 import rapport_pc
@@ -681,6 +682,7 @@ def fusionner_ecrans(lectures, vid, nouvelles, config=None, duree_s=None):
     v12 : le HUD GB (lectures sans score) ne remplace rien ; ses lectures sont regroupées par run
     (`ocr_ecrans.regrouper_hud`). Les lectures de l'écran Results sont regroupées en écrans, la plus complète est
     gardée et contrôlée (`ocr_ecrans.fusionner_results`)."""
+    nouvelles = pc_fin.rejeter_incoherents(nouvelles, lectures, vid, config)       # v55 : RC incohérent retiré du vote (jamais corrigé)
     modes = {l["mode"] for l in nouvelles if l.get("score") is not None and not chrono_bot.echec_controle_bot(l)
              and not (l.get("detail") or {}).get("borne_basse") and not (l.get("detail") or {}).get("sans_score")}     # v35 : un écran BOT en échec de contrôle ne remplace rien ; v36 : ni une borne basse (phases incomplètes)
     reste = [l for l in lectures if not (l["video_id"] == vid and l["mode"] in modes and est_texte(l))]
@@ -929,6 +931,17 @@ def traiter_images(vid, meta, outils, config, lectures, pc, jour, journal=lambda
                                                                   langs, journal, ocr_debug, source, cherche)
                     lus.append([t_dep, dernier])
                     st["images"] += n_img
+                    lectures = fusionner_ecrans(lectures, vid, trouvees, config, duree_s=minutes * 60)
+                    nouvelles += trouvees
+                # v55 : Results visible seulement dans les dernières secondes (pqw3q_sOO9U, JypGHz1DBZg) : passe dense sur la fin de la vidéo
+                if "gb" in meta.get("mode_guess", []) and minutes and not pc.get("fin_dense") and horloge() <= fin \
+                        and pc_fin.fin_a_lire(lectures, vid, minutes * 60, config):
+                    pc["fin_dense"] = True
+                    t_f, pas_f = pc_fin.fenetre_fin(minutes * 60, config)
+                    trouvees, n_img, _, dernier = lire_results_gb(vid, meta, outils, config, chemin, tmp, t_f, minutes * 60, langs, journal,
+                                                                  ocr_debug, source, True, pas=pas_f, zones_max=pc_fin.reglages(config)["fin_zones_max"])
+                    st["images"] += n_img
+                    journal(f"  fin de vidéo lue de {t_f} s à {dernier} s (pas {pas_f} s) : {n_img} image(s), {len(trouvees)} lecture(s)")
                     lectures = fusionner_ecrans(lectures, vid, trouvees, config, duree_s=minutes * 60)
                     nouvelles += trouvees
                 # v28 : Results GB non `sûr` sans aucun HUD de fin de run dans les `gb.hud_amont_s` s qui précèdent -> on lit ces images

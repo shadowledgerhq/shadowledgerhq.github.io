@@ -103,6 +103,10 @@ def test_segments_et_dedoublonnage():
     assert [l["t"] for l in ocr_ecrans.dedoublonner_lectures(memes)] == [4]   # même écran lu 3 fois : la plus tôt
 
 
+def _n(x):
+    return int(x) if x == int(x) else x
+
+
 class OutilsImages:
     """Faux outils : chaque image `t` donne un texte OCR prédéfini par vidéo."""
     def __init__(self, textes):
@@ -118,7 +122,7 @@ class OutilsImages:
 
     def images(self, chemin, segments, dossier, prefixe="f", hauteur=None):
         self.appels.append(("img", self.cur, tuple(segments)))
-        return [(d + i, f"{self.cur}@{d + i}") for d, n, p in segments for i in range(0, n, p)]
+        return [(_n(d + i), f"{self.cur}@{_n(d + i)}") for d, n, p in segments for i in (range(0, n, p) if p == int(p) else [k * p for k in range(int(n / p))])]
 
     def reduire(self, png, largeur):
         return png
@@ -545,7 +549,7 @@ def test_v13_cas_lGDbzyIJcjY_de_bout_en_bout():
 
             def images(self, chemin, segments, dossier, prefixe="f", hauteur=None):
                 self.appels.append(("img", self.cur, tuple(segments), prefixe))
-                return [(d_ + i, f"{self.cur}@{d_ + i}") for d_, n, p in segments for i in range(0, n, p)]
+                return [(_n(d_ + i), f"{self.cur}@{_n(d_ + i)}") for d_, n, p in segments for i in (range(0, n, p) if p == int(p) else [k * p for k in range(int(n / p))])]
 
             def ocr(self, png, langues=None, psm=6, timeout=120, extra=None):
                 if "#" not in png and self.appels and self.appels[-1][0] == "img" and self.appels[-1][3] != "f":
@@ -615,7 +619,7 @@ def _cas_v28(rc_titre=None):
 
             def images(self, chemin, segments, dossier, prefixe="f", hauteur=None):
                 self.appels.append(("img", self.cur, tuple(segments), prefixe))
-                return [(d_ + i, f"{self.cur}@{d_ + i}") for d_, n, p in segments for i in range(0, n, p)]
+                return [(_n(d_ + i), f"{self.cur}@{_n(d_ + i)}") for d_, n, p in segments for i in (range(0, n, p) if p == int(p) else [k * p for k in range(int(n / p))])]
 
             def ocr(self, png, langues=None, psm=6, timeout=120, extra=None):
                 if png == "a@238" and [a for a in self.appels if a[0] == "img"][-1][3].startswith("a"):
