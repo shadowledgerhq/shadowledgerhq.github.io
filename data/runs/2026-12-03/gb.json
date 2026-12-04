@@ -41,6 +41,49 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-03-JypGHz1DBZg",
+    "week": "2026-12-03",
+    "mode": "gb",
+    "channel_id": "UCyTU8kbUMk8QjPdQjPhMD9w",
+    "player": "not rimuru play",
+    "channel": "not rimuru play",
+    "video_id": "JypGHz1DBZg",
+    "video_ids": [
+      "JypGHz1DBZg"
+    ],
+    "published_at": "2026-12-03T12:00:38+01:00",
+    "lang": "en",
+    "score": {
+      "total": 188,
+      "runs": [
+        188
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "sur",
+    "rank": 2,
+    "notes": "lecture fusionnée (8 images); conflit de lecture : player_score; RC choisi par cohérence avec les dégâts : 188 (attendu ≈ 188); vérifié par Alexis (captures de l'écran Results par Alexis, 2026-12-04); une seule run; boss non contrôlé",
+    "runs_detail": [
+      {
+        "video_id": "JypGHz1DBZg",
+        "published_at": "2026-12-03T12:00:38+01:00",
+        "t": 260,
+        "stage": "Dargo, he Horn of e Azure Sea - i oe.",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": false,
+        "damage": 37505021315659,
+        "damage_exact": true,
+        "element": "dark",
+        "element_source": "titre",
+        "hud_rage_count": 160,
+        "damage_source": "hud"
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-03-pqw3q_sOO9U",
     "week": "2026-12-03",
     "mode": "gb",
@@ -63,7 +106,7 @@
     "score_source": "titre",
     "exact": false,
     "confidence": "sur",
-    "rank": 2,
+    "rank": 3,
     "notes": "publiée juste après le reset : semaine précédente ?; score provisoire (titre) : Rage: 175; RC cohérent avec les dégâts (attendu ≈ 175); vérifié par Alexis (captures de l'écran Results par Alexis, 2026-12-04); groupes inconnus : 2e run non additionnée (172, xwvJCnBHrqU); une seule run; boss non contrôlé",
     "runs_detail": [
       {
@@ -121,49 +164,6 @@
         "element": null,
         "element_source": null,
         "hud_rage_count": 159
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-03-JypGHz1DBZg",
-    "week": "2026-12-03",
-    "mode": "gb",
-    "channel_id": "UCyTU8kbUMk8QjPdQjPhMD9w",
-    "player": "not rimuru play",
-    "channel": "not rimuru play",
-    "video_id": "JypGHz1DBZg",
-    "video_ids": [
-      "JypGHz1DBZg"
-    ],
-    "published_at": "2026-12-03T12:00:38+01:00",
-    "lang": "en",
-    "score": {
-      "total": 188,
-      "runs": [
-        188
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "lecture fusionnée (8 images); conflit de lecture : player_score; RC choisi par cohérence avec les dégâts : 188 (attendu ≈ 188); une seule run trouvée; boss non contrôlé",
-    "runs_detail": [
-      {
-        "video_id": "JypGHz1DBZg",
-        "published_at": "2026-12-03T12:00:38+01:00",
-        "t": 260,
-        "stage": "Dargo, he Horn of e Azure Sea - i oe.",
-        "team": null,
-        "score_source": "debut-fin",
-        "exact": false,
-        "damage": 36716078012799,
-        "damage_exact": false,
-        "element": "dark",
-        "element_source": "titre",
-        "hud_rage_count": 160,
-        "damage_source": "hud"
       }
     ]
   }
