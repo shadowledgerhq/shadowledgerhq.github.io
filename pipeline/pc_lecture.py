@@ -238,10 +238,14 @@ RESULTATS_TYPES = ("gb_results", "gb_results_partiel")
 ZONES_TYPES = RESULTATS_TYPES + ("gb_record", "gb_combat_incertain")
 
 
+GARDER_VIDE = set()      # v54 : vidéos de `pc.diagnostic_auto` : les images dont l'OCR est VIDE sont gardées aussi (cause des écrans manqués)
+
+
 def _garder(ocr_debug, vid, etiquette, t, texte, png):
     """Diagnostic (--garder-ocr) : texte lu + image ; le type d'écran reconnu est ajouté au nom du fichier."""
-    if not (ocr_debug and texte):
+    if not ocr_debug or not (texte or vid in GARDER_VIDE):
         return
+    texte = texte or ""
     type_ecran = ocr_ecrans.detecter(texte)
     base = Path(ocr_debug) / f"{vid}_{etiquette}_{t}{'_' + type_ecran if type_ecran else ''}"
     Path(ocr_debug).mkdir(parents=True, exist_ok=True)

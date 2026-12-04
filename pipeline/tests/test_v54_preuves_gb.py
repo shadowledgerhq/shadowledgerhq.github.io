@@ -159,3 +159,11 @@ def test_ecran_pt_raiden_reconnu_mais_valeurs_seulement_par_zones():
     t = "Resultado Tempo de Progresso 03:00\nDargo, o Chifre do Mar Azul\nPontuação do Jogador\nRank do Caçador\nNovo Recorde Quebrado!\nPontuação Final Número de Fúrias\nTentar de Novo Sair"
     assert ocr_ecrans.detecter(t) == "gb_results_partiel"
     assert ocr_ecrans.lectures_depuis_texte(t, {**META, "lang": "pt"}, charger_config(), "video-complete", 92, None)[0]["score"] is None
+
+
+def test_diagnostic_auto_ids_et_rien_a_publier(tmp_path, monkeypatch):
+    import pc
+    cfg = {"pc": {"diagnostic_auto": {"videos": ["a", "b"]}}}
+    assert pc.diagnostic_auto_ids(cfg) == {"a", "b"} and pc.diagnostic_auto_ids({}) == set()
+    monkeypatch.setattr(pc, "DOSSIER_DIAG", tmp_path)
+    assert pc.publier_diagnostic_auto(cfg, lambda ids: {}, None, journal=lambda m: None) == []

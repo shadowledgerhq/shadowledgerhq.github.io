@@ -238,6 +238,7 @@
     "weekly": {"debut": "01:00", "fin": "04:59"}
   },
   "pc": {
+    "diagnostic_auto": {"_doc": "v54 (04/12) : images (même à OCR vide) et textes de ces vidéos gardés pendant le passage puis publiés dans docs/essais/ocr (_resume_diag.json), une fois ; retirer l'identifiant après analyse. Aucune action manuelle.", "videos": ["pqw3q_sOO9U", "JypGHz1DBZg", "qXP0zbsJjxw"]},
     "_doc": "Script du PC d'Alexis (pipeline/pc.py). geler=false tant que les tris 3-4 (OCR) ne sont pas codés : une semaine ne se gèle pas avec des scores provisoires. whisper_cmd=null : Whisper désactivé.",
     "yt_dlp": "yt-dlp",
     "sous_titres_langues": "ko.*,ja.*,en.*,fr.*,zh.*",

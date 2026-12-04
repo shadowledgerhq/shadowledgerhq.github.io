@@ -49,7 +49,7 @@ from tri1 import lectures_texte
 from pc_planif import (FICHIER_RELANCE, FICHIER_REPORT, NOM_TACHE_RELANCE, empecher_veille, planifier_windows,  # noqa: F401  (ré-exports)
                        programmer_relance, programmer_report, relance_manquee, reporter_relance_verrou)
 from pc_rejets import (annoter_non_verifies, regle_sous_titres, rejeter_actualites, rejeter_sans_score, rejeter_titre)  # noqa: F401  (ré-exports)
-from pc_lecture import (OcrTropLent, SOURCES_RESULTATS, MARQUEURS_ECRAN, ZONES_TEXTE, RESULTATS_TYPES, ZONES_TYPES, _elements_hud, _chasseurs_results, _est_results_gb, langues_ocr, ressemble_ecran, _ocr_image, lire_zones_results, zone_armes_bot, _bot_texte_complet, recadrer_bot, lire_zones_bot, _garder, palier_confirme, lire_palier, lire_palier_suite, lire_results_gb, departs_guides)  # noqa: F401  (ré-exports)
+from pc_lecture import (OcrTropLent, SOURCES_RESULTATS, MARQUEURS_ECRAN, ZONES_TEXTE, RESULTATS_TYPES, ZONES_TYPES, _elements_hud, _chasseurs_results, _est_results_gb, langues_ocr, ressemble_ecran, _ocr_image, lire_zones_results, zone_armes_bot, _bot_texte_complet, recadrer_bot, lire_zones_bot, _garder, palier_confirme, lire_palier, lire_palier_suite, lire_results_gb, departs_guides, GARDER_VIDE)  # noqa: F401  (ré-exports)
 from pc_rapport import (bloquante, entete_etat, lignes_exports_deplaces, resume_gb, semaine_du_passage, signaler_crash, signaler_echec)  # noqa: F401  (ré-exports)
 
 
@@ -771,6 +771,9 @@ def traiter_images(vid, meta, outils, config, lectures, pc, jour, journal=lambda
     suivant (`essais_max` fois, puis considérée faite).
     v33 : `apres(chemin, tmp)` est appelée une fois les tris faits, sur la vidéo DÉJÀ téléchargée (relevé de rotation, SPEC_ROTATION §1)."""
     cfg = config["pc"]["images"]
+    if vid in diagnostic_auto_ids(config) and ocr_debug is None:      # v54 : diagnostic automatique (images + textes publiés après le passage)
+        ocr_debug = DOSSIER_DIAG
+        GARDER_VIDE.add(vid)
     minutes = duree_minutes(meta.get("duration"))
     # v37 §3 : décision sur l'image pour une vidéo marquée hors sujet ou longue, SANS score dans le texte (jamais si un écran de jeu a déjà été vu)
     sans_texte = not tri1.score_dans_le_texte(lectures, vid)
@@ -1580,6 +1583,32 @@ def semaine_ecoulee_ouverte(d, courante, config=None):
     return prec, alerte
 
 
+DOSSIER_DIAG = RACINE / "logs" / "ocr_diag"
+
+
+def diagnostic_auto_ids(config):
+    """v54 : `config.pc.diagnostic_auto.videos` : vidéos dont les images et textes OCR sont gardés puis publiés (docs/essais/ocr) par le passage."""
+    return set(((config.get("pc") or {}).get("diagnostic_auto") or {}).get("videos") or [])
+
+
+def publier_diagnostic_auto(config, resume_fn, git=None, journal=print):
+    """v54 : après un passage, publie (docs/essais/ocr) les pièces des vidéos de `diagnostic_auto` présentes dans logs/ocr_diag, puis vide ce
+    dossier (une seule publication par lecture). Ne lève jamais : un échec est journalisé, le passage reste valide."""
+    ids = sorted(v for v in diagnostic_auto_ids(config) if list(DOSSIER_DIAG.glob(f"{v}_*")))
+    if not ids:
+        return []
+    try:
+        noms = publier_essai(Outils(config["pc"]), DOSSIER_DIAG, RACINE / "docs" / "essais" / "ocr", git, maximum=12,
+                             resume=resume_fn(ids), nom_resume="_resume_diag.json")
+        for f in DOSSIER_DIAG.glob("*"):
+            f.unlink(missing_ok=True)
+        journal(f"Diagnostic automatique publié dans docs/essais/ocr : {len(noms)} fichier(s) ({', '.join(ids)}).")
+        return noms
+    except Exception as e:      # noqa: BLE001
+        journal(f"Diagnostic automatique non publié : {e}")
+        return []
+
+
 def publier_essai(outils, source, destination, git=None, maximum=8, resume=None, nom_resume="_resume.json"):
     """Diagnostic : copie dans `destination` (docs/essais/ocr, versionné) les textes OCR de `source` (logs/ocr) et les
     images de `maximum` fichiers PAR VIDÉO, en JPEG réduit ; puis commit + push si `git`. Passent d'abord les images
@@ -1863,6 +1892,12 @@ if __name__ == "__main__":
             print(f"Essai publié dans docs/essais/ocr : {len(noms)} fichier(s).")
         except (GitErreur, OutilAbsent, OSError, RuntimeError) as e:
             print(f"ERREUR publication de l'essai : {e}", file=sys.stderr)
+    if not a.publier_essai:
+        d_ = Donnees()
+        publier_diagnostic_auto(config, lambda ids: {"semaine": r["week"], "alertes": r["alertes"],
+                                                     "lectures": [l for l in d_.lectures(r["week"]) if l["video_id"] in ids],
+                                                     "processed": {v: p for v, p in d_.processed().items() if v in ids}},
+                                None if a.no_git else Git())
     print(f"Semaine {r['week']} : {r['traitees']} vidéo(s) traitée(s).")
     for x in r["alertes"]:
         print("-", x)
