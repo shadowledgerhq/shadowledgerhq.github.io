@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-03 — passage midi — 2026-12-04 12:49 (Paris)
+# Rapport — semaine 2026-12-03 — passage daily — 2026-12-04 18:52 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -20,17 +20,19 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : wJ6zC6RxXow · Willian · Results lu (230-289 s) · 205 RC à vérifier · contrôle sans Hunter Rank : boss illisible
 
 - Quota : 1310 unités
-- Ce passage : 11 vidéo(s) nouvelle(s), 0 rejetée(s), 3 score(s) provisoire(s)
-- Semaine : 21 en cours (dont 11 pour le PC), 5 terminée(s), 3 rejetée(s)
-- Classements : gb 6
+- Ce passage : 3 vidéo(s) nouvelle(s), 0 rejetée(s), 1 score(s) provisoire(s)
+- Semaine : 24 en cours (dont 14 pour le PC), 5 terminée(s), 3 rejetée(s)
+- Classements : gb 6, poc 1
 
-## À vérifier (3)
+## À vérifier (4)
 - gb · SNG · 386 · rKg3N0mbB1s · score provisoire (titre) : RC: 386; une seule run trouvée; boss non contrôlé
 - gb · Ahmad1195 · 205 · qXP0zbsJjxw · score provisoire (titre) : 205 rc; RC cohérent avec les dégâts (attendu ≈ 205); une seule run trouvée; boss non contrôlé
 - gb · Eden(이든) · 178 · JFo8vlAR5ac · score provisoire (description) : Rage 178; une seule run trouvée; boss non contrôlé
+- poc · The Phoenix Domain · 4000000 · DXwhRATQRrM · palier du titre : clear
 
 ## Alertes boss
 - gb : boss non contrôlé (< 3 vidéos)
+- poc : boss non contrôlé (< 3 vidéos)
 
 ## Personal Record seul (v30)
 - rien
@@ -39,5 +41,4 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- tri 1 relu (règles v21) : 0 vidéo(s) modifiée(s) sur 10
 - semaine 2026-11-26 en attente de gel (passage PC hebdomadaire)
