@@ -1,0 +1,330 @@
+{
+ "gabarit": 2,
+ "week": "2026-12-03",
+ "mode": "poc",
+ "boss": "Ennio / Cthulli",
+ "status": "essai-interne",
+ "badge": {
+  "fr": "ESSAI INTERNE · DONNÉES PROVISOIRES",
+  "en": "INTERNAL TEST · PROVISIONAL DATA"
+ },
+ "logo": "docs/reseaux/logo-b-sceau.svg",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "scenes": [
+  {
+   "id": "intro",
+   "type": "intro",
+   "duration": 2,
+   "subtitle": {
+    "fr": "POC · Semaine du 03/12",
+    "en": "POC · Week of 12/03"
+   },
+   "narration": [],
+   "storyboard": "Intro 2 s, bandeau « POC · Semaine du 03/12 ».",
+   "sources": []
+  },
+  {
+   "id": "titre",
+   "type": "titre",
+   "duration": 4,
+   "title": {
+    "fr": "Power of Calamity · POC",
+    "en": "Power of Calamity · POC"
+   },
+   "subtitle": {
+    "fr": "Paliers : classement de la semaine pas encore lu",
+    "en": "Tiers: this week's ranking not read yet"
+   },
+   "narration": [
+    {
+     "t": 0.3,
+     "fr": "Ennio et Cthulli alternent : deux boss.",
+     "en": "Ennio and Cthulli alternate: two bosses.",
+     "kw": {
+      "fr": "2 boss",
+      "en": "2 bosses"
+     }
+    }
+   ],
+   "storyboard": "Carton titre.",
+   "sources": [
+    "videos/2026-12-03/poc/theorycraft.md §1"
+   ]
+  },
+  {
+   "id": "regles",
+   "type": "points",
+   "duration": 14,
+   "title": {
+    "fr": "Les règles depuis la refonte",
+    "en": "Rules since the overhaul"
+   },
+   "points": [
+    {
+     "fr": "Paliers : vaincre le boss ouvre le suivant",
+     "en": "Tiers: beating the boss opens the next"
+    },
+    {
+     "fr": "Ennio et Cthulli alternent (ordre à relever)",
+     "en": "Ennio and Cthulli alternate (order to record)"
+    },
+    {
+     "fr": "Tous les éléments comptent comme faiblesse",
+     "en": "Every element counts as a weakness"
+    },
+    {
+     "fr": "Équipes 1 et 2 : PV du boss partagés",
+     "en": "Teams 1 and 2: shared boss HP"
+    }
+   ],
+   "estimates": [
+    "points[1]"
+   ],
+   "narration": [
+    {
+     "t": 0.3,
+     "fr": "Depuis le 19/11, tous les éléments sont une faiblesse.",
+     "en": "Since 11/19, every element is a weakness.",
+     "kw": {
+      "fr": "Tout est faible",
+      "en": "All weak"
+     }
+    },
+    {
+     "t": 6.0,
+     "fr": "Les équipes 1 et 2 partagent les PV du boss.",
+     "en": "Teams 1 and 2 share the boss's HP.",
+     "kw": {
+      "fr": "PV partagés",
+      "en": "Shared HP"
+     }
+    }
+   ],
+   "storyboard": "4 cartes de règles, source en pied.",
+   "sources": [
+    "videos/2026-12-03/poc/theorycraft.md §1",
+    "note Netmarble 14-110997 (19/11/2026)"
+   ]
+  },
+  {
+   "id": "tc_titre",
+   "type": "titre",
+   "duration": 4,
+   "title": {
+    "fr": "Theorycraft",
+    "en": "Theorycraft"
+   },
+   "subtitle": {
+    "fr": "Le bonus de faiblesse est toujours actif",
+    "en": "The weakness bonus is always on"
+   },
+   "narration": [
+    {
+     "t": 0.3,
+     "fr": "Theorycraft : la faiblesse universelle.",
+     "en": "Theorycraft: universal weakness.",
+     "kw": {
+      "fr": "Theorycraft",
+      "en": "Theorycraft"
+     }
+    }
+   ],
+   "storyboard": "Carton de section.",
+   "sources": []
+  },
+  {
+   "id": "tc_leviers",
+   "type": "tableau",
+   "duration": 14,
+   "title": {
+    "fr": "Leviers propres au POC",
+    "en": "POC-specific levers"
+   },
+   "columns": [
+    {
+     "key": "l",
+     "head": {
+      "fr": "Levier",
+      "en": "Lever"
+     },
+     "fmt": "texte"
+    },
+    {
+     "key": "e",
+     "head": {
+      "fr": "Effet",
+      "en": "Effect"
+     },
+     "fmt": "texte",
+     "accent": true
+    }
+   ],
+   "rows": [
+    {
+     "rang": 1,
+     "l": "Kamish 8",
+     "e": {
+      "fr": "Faiblesse élémentaire équipe +20 %",
+      "en": "Team elemental weakness +20%"
+     },
+     "etat": "sur"
+    },
+    {
+     "rang": 2,
+     "l": "Chair noble 8 [Iron Body]",
+     "e": {
+      "fr": "Faiblesse élémentaire +25 %, 45 s",
+      "en": "Elemental weakness +25%, 45 s"
+     },
+     "etat": "sur"
+    },
+    {
+     "rang": 3,
+     "l": {
+      "fr": "Élément de chaque équipe",
+      "en": "Each team's element"
+     },
+     "e": {
+      "fr": "Le meilleur du compte, pas imposé",
+      "en": "Best on the account, not imposed"
+     },
+     "etat": "a_verifier"
+    }
+   ],
+   "footnote": {
+    "fr": "Textes du jeu, valeurs A0.",
+    "en": "In-game texts, A0 values."
+   },
+   "narration": [
+    {
+     "t": 0.3,
+     "fr": "Kamish 8 et Chair noble 8 gagnent en valeur : leur bonus de faiblesse tourne en permanence.",
+     "en": "Kamish 8 and Noble Flesh 8 gain value: their weakness bonus is always active.",
+     "kw": {
+      "fr": "+20 % / +25 %",
+      "en": "+20% / +25%"
+     }
+    }
+   ],
+   "storyboard": "Tableau 3 lignes : levier, effet, statut.",
+   "sources": [
+    "videos/2026-12-03/poc/theorycraft.md §3",
+    "data/db/artifact_sets.json"
+   ]
+  },
+  {
+   "id": "tc_pistes",
+   "type": "points",
+   "duration": 14,
+   "title": {
+    "fr": "Pistes",
+    "en": "Leads"
+   },
+   "points": [
+    {
+     "fr": "Choisir l'élément par compte, pas par boss",
+     "en": "Pick the element per account, not per boss"
+    },
+    {
+     "fr": "Donner Kamish 8 et Chair noble 8 aux deux équipes",
+     "en": "Give Kamish 8 and Noble Flesh 8 to both teams"
+    },
+    {
+     "fr": "Lire palier, Goal Progress et builds du top 3",
+     "en": "Read tier, Goal Progress and the top 3 builds"
+    }
+   ],
+   "estimates": [
+    "points[0]",
+    "points[1]"
+   ],
+   "narration": [
+    {
+     "t": 0.3,
+     "fr": "Trois pistes, toutes théoriques. Il manque encore les runs de la semaine.",
+     "en": "Three leads, all theory. This week's runs are still missing.",
+     "kw": {
+      "fr": "3 pistes",
+      "en": "3 leads"
+     }
+    }
+   ],
+   "storyboard": "3 cartes THÉORIQUE.",
+   "sources": [
+    "videos/2026-12-03/poc/theorycraft.md §6"
+   ]
+  },
+  {
+   "id": "limites",
+   "type": "points",
+   "duration": 8,
+   "title": {
+    "fr": "Ce que la vidéo ne dit pas encore",
+    "en": "What this video does not say yet"
+   },
+   "points": [
+    {
+     "fr": "Aucune run POC trouvée (04/12)",
+     "en": "No POC run found (12/04)"
+    },
+    {
+     "fr": "Durée d'un essai inconnue",
+     "en": "Attempt length unknown"
+    },
+    {
+     "fr": "Slagate : équipes d'avant la refonte",
+     "en": "Slagate: pre-overhaul teams"
+    }
+   ],
+   "narration": [
+    {
+     "t": 0.3,
+     "fr": "Aucune run POC lue cette semaine, aucun build depuis la refonte. Non publiable.",
+     "en": "No POC run read this week, no build since the overhaul. Not publishable."
+    }
+   ],
+   "storyboard": "Limites.",
+   "sources": []
+  },
+  {
+   "id": "outro",
+   "type": "outro",
+   "duration": 5,
+   "title": {
+    "fr": "Shadow Ledger",
+    "en": "Shadow Ledger"
+   },
+   "subtitle": {
+    "fr": "@shadowledger_hq · shadowledgerhq.github.io · Classement complet sur le site",
+    "en": "@shadowledger_hq · shadowledgerhq.github.io · Full ranking on the website"
+   },
+   "credits": {
+    "fr": "Crédits : à compléter avec les runs lues.",
+    "en": "Credits: to be filled with the runs read."
+   },
+   "cta": {
+    "fr": "Suis le classement chaque semaine",
+    "en": "Follow for weekly rankings"
+   },
+   "narration": [],
+   "storyboard": "Outro 5 s.",
+   "sources": []
+  }
+ ],
+ "vertical": {
+  "scenes": [
+   "intro",
+   "regles",
+   "tc_leviers",
+   "tc_pistes",
+   "outro"
+  ],
+  "outro_duration": 3,
+  "note": "Durée 61 s : à ajouter classement/barres dès que des runs sont lues."
+ },
+ "note": "Brouillon du 04/12/2026 : aucune run POC lue, classement et timeline omis. Squelette à compléter au retour des relevés PC."
+}

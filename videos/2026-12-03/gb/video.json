@@ -1,0 +1,797 @@
+{
+ "gabarit": 2,
+ "week": "2026-12-03",
+ "mode": "gb",
+ "boss": "Dargo, la Corne de la mer azur",
+ "status": "essai-interne",
+ "badge": {
+  "fr": "ESSAI INTERNE · DONNÉES PROVISOIRES",
+  "en": "INTERNAL TEST · PROVISIONAL DATA"
+ },
+ "logo": "docs/reseaux/logo-b-sceau.svg",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "scenes": [
+  {
+   "id": "liste",
+   "type": "liste",
+   "duration": 3,
+   "vertical_only": true,
+   "title": {
+    "fr": "Top 5 GB · 4 points clés",
+    "en": "Top 5 GB · 4 key points"
+   },
+   "items": [
+    {
+     "n": 1,
+     "fr": "Le classement de la semaine",
+     "en": "This week's ranking"
+    },
+    {
+     "n": 2,
+     "fr": "Pourquoi 17 RC doublent les dégâts",
+     "en": "Why 17 RC more means 2.6× damage"
+    },
+    {
+     "n": 3,
+     "fr": "Le groupe de référence",
+     "en": "The reference group"
+    },
+    {
+     "n": 4,
+     "fr": "Ce que le GB change aux soutiens",
+     "en": "What GB changes for supports"
+    }
+   ],
+   "estimates": [],
+   "narration": [],
+   "storyboard": "Ouverture verticale : liste annoncée dès la 1re seconde.",
+   "sources": []
+  },
+  {
+   "id": "intro",
+   "type": "intro",
+   "duration": 2,
+   "subtitle": {
+    "fr": "GB · Semaine du 03/12",
+    "en": "GB · Week of 12/03"
+   },
+   "narration": [],
+   "storyboard": "Intro 2 s : logo B qui se trace, bandeau « GB · Semaine du 03/12 ».",
+   "sources": []
+  },
+  {
+   "id": "titre",
+   "type": "titre",
+   "duration": 4,
+   "title": {
+    "fr": "Guild Boss · Dargo",
+    "en": "Guild Boss · Dargo"
+   },
+   "subtitle": {
+    "fr": "Éléments de la semaine : Feu + Ténèbres (à vérifier)",
+    "en": "This week's elements: Fire + Dark (to be checked)"
+   },
+   "narration": [
+    {
+     "t": 0.3,
+     "fr": "Dargo : comment monter le Rage Count ?",
+     "en": "Dargo: how to push Rage Count?",
+     "kw": {
+      "fr": "Rage Count",
+      "en": "Rage Count"
+     }
+    }
+   ],
+   "storyboard": "Carton titre : boss, semaine, question du guide. Éléments de la semaine : Feu + Ténèbres, à vérifier en jeu.",
+   "sources": [
+    "videos/2026-12-03/gb/theorycraft.md §1"
+   ]
+  },
+  {
+   "id": "classement",
+   "type": "tableau",
+   "duration": 11,
+   "title": {
+    "fr": "Top 5",
+    "en": "Top 5"
+   },
+   "columns": [
+    {
+     "key": "joueur",
+     "head": {
+      "fr": "Joueur",
+      "en": "Player"
+     },
+     "fmt": "texte"
+    },
+    {
+     "key": "rc",
+     "head": {
+      "fr": "RC",
+      "en": "RC"
+     },
+     "fmt": "rc",
+     "accent": true
+    },
+    {
+     "key": "degats",
+     "head": {
+      "fr": "Dégâts",
+      "en": "Damage"
+     },
+     "fmt": "degats"
+    }
+   ],
+   "rows": [
+    {
+     "rang": 1,
+     "joueur": "Willian",
+     "rc": 205,
+     "degats": 97203285808788,
+     "etat": "sur",
+     "note": {
+      "fr": "Dark · RC lu sur une seule image",
+      "en": "Dark · RC read on a single frame"
+     }
+    },
+    {
+     "rang": 1,
+     "joueur": "Ahmad1195",
+     "rc": 205,
+     "degats": 96300000000000,
+     "etat": "a_verifier",
+     "note": {
+      "fr": "lu dans le titre",
+      "en": "read in the title"
+     }
+    },
+    {
+     "rang": 3,
+     "joueur": "not rimuru play",
+     "rc": 188,
+     "degats": 37505021315659,
+     "etat": "sur",
+     "note": {
+      "fr": "vérifié sur Results",
+      "en": "checked on Results"
+     }
+    },
+    {
+     "rang": 4,
+     "joueur": "Eden(이든)",
+     "rc": 178,
+     "degats": null,
+     "etat": "a_verifier",
+     "note": {
+      "fr": "lu dans la description",
+      "en": "read in the description"
+     }
+    },
+    {
+     "rang": 5,
+     "joueur": "RaidenShadow",
+     "rc": 175,
+     "degats": 18045346236195,
+     "etat": "sur",
+     "note": {
+      "fr": "vérifié sur Results",
+      "en": "checked on Results"
+     }
+    }
+   ],
+   "footnote": {
+    "fr": "Une seule run par joueur ; seules les runs filmées comptent. SNG (386 RC, deux groupes, titre) non affiché : à vérifier.",
+    "en": "One run per player; only filmed runs count. SNG (386 RC, two groups, title) not shown: to be checked."
+   },
+   "narration": [
+    {
+     "t": 0.3,
+     "fr": "Willian et Ahmad1195 sont à 205 RC. Les dégâts départagent.",
+     "en": "Willian and Ahmad1195 are at 205 RC. Damage breaks the tie.",
+     "kw": {
+      "fr": "205 RC",
+      "en": "205 RC"
+     }
+    },
+    {
+     "t": 5.5,
+     "fr": "Seul Willian est lu à l'écran. Ahmad reste à vérifier.",
+     "en": "Only Willian is read on screen. Ahmad still needs checking."
+    }
+   ],
+   "storyboard": "Tableau top 5 : RC (accent), dégâts ; lignes « à vérifier » en rouge, ex aequo au même rang.",
+   "sources": [
+    "data/runs/2026-12-03/gb.json (état du 04/12)"
+   ]
+  },
+  {
+   "id": "ecart",
+   "type": "points",
+   "duration": 10,
+   "title": {
+    "fr": "Ce que valent les RC",
+    "en": "What RC are worth"
+   },
+   "points": [
+    {
+     "fr": "Willian 205 RC : 97,2 T (non exact)",
+     "en": "Willian 205 RC: 97.2 T (not exact)"
+    },
+    {
+     "fr": "not rimuru play 188 RC : 37,5 T",
+     "en": "not rimuru play 188 RC: 37.5 T"
+    },
+    {
+     "fr": "+5,5 % de dégâts ≈ +1 RC (ESTIMATION)",
+     "en": "+5.5% damage ≈ +1 RC (ESTIMATE)"
+    }
+   ],
+   "estimates": [
+    "points[2]"
+   ],
+   "narration": [
+    {
+     "t": 0.3,
+     "fr": "188 RC contre 205 : 17 RC d'écart, soit 2,6 fois plus de dégâts.",
+     "en": "188 RC versus 205: a 17 RC gap, 2.6 times the damage.",
+     "kw": {
+      "fr": "×2,6",
+      "en": "×2.6"
+     }
+    },
+    {
+     "t": 5.5,
+     "fr": "Environ 5,5 % de dégâts de plus font un RC. Estimation.",
+     "en": "About 5.5% more damage buys one RC. Estimate.",
+     "kw": {
+      "fr": "1 RC ≈ 5,5 %",
+      "en": "1 RC ≈ 5.5%"
+     }
+    }
+   ],
+   "storyboard": "3 cartes : 97,2 T → 37,5 T (mesuré) ; écart 17 RC ; règle « 5,5 % ≈ 1 RC » étiquetée ESTIMATION.",
+   "sources": [
+    "videos/2026-12-03/gb/theorycraft.md §2",
+    "data/runs/2026-12-03/gb.json",
+    "data/runs/2026-11-26/gb.json"
+   ]
+  },
+  {
+   "id": "build",
+   "type": "build",
+   "duration": 8,
+   "title": {
+    "fr": "Les deux groupes du top 3",
+    "en": "The top 3 groups"
+   },
+   "subtitle": {
+    "fr": "Non lu : rien n'est complété",
+    "en": "Not read: nothing is filled in"
+   },
+   "columns": [
+    {
+     "head": {
+      "fr": "Groupe 1",
+      "en": "Group 1"
+     },
+     "items": [
+      {
+       "fr": "6 chasseurs + SJW : non lus",
+       "en": "6 hunters + SJW: not read"
+      }
+     ]
+    },
+    {
+     "head": {
+      "fr": "Groupe 2",
+      "en": "Group 2"
+     },
+     "items": [
+      {
+       "fr": "6 chasseurs + SJW : non lus",
+       "en": "6 hunters + SJW: not read"
+      }
+     ]
+    }
+   ],
+   "narration": [
+    {
+     "t": 0.3,
+     "fr": "Aucun build GB lu cette semaine. On ne complète rien.",
+     "en": "No GB build read this week. We fill in nothing.",
+     "kw": {
+      "fr": "Non lu",
+      "en": "Not read"
+     }
+    }
+   ],
+   "storyboard": "2 colonnes grisées : groupe 1, groupe 2, « 6 chasseurs + SJW : non lus ».",
+   "sources": [
+    "data/builds/ (aucun build GB 2026-12-03)"
+   ]
+  },
+  {
+   "id": "tc_titre",
+   "type": "titre",
+   "duration": 4,
+   "title": {
+    "fr": "Theorycraft",
+    "en": "Theorycraft"
+   },
+   "subtitle": {
+    "fr": "Ce que le GB change aux soutiens",
+    "en": "What GB changes for supports"
+   },
+   "narration": [
+    {
+     "t": 0.3,
+     "fr": "Theorycraft : ce que change le GB.",
+     "en": "Theorycraft: what GB changes.",
+     "kw": {
+      "fr": "Theorycraft",
+      "en": "Theorycraft"
+     }
+    }
+   ],
+   "storyboard": "Carton de section.",
+   "sources": []
+  },
+  {
+   "id": "tc_regles",
+   "type": "tableau",
+   "duration": 14,
+   "title": {
+    "fr": "Soutiens : perdu et gardé",
+    "en": "Supports: lost and kept"
+   },
+   "columns": [
+    {
+     "key": "h",
+     "head": {
+      "fr": "Chasseur",
+      "en": "Hunter"
+     },
+     "fmt": "texte"
+    },
+    {
+     "key": "perdu",
+     "head": {
+      "fr": "Perdu en GB",
+      "en": "Lost in GB"
+     },
+     "fmt": "texte"
+    },
+    {
+     "key": "garde",
+     "head": {
+      "fr": "Gardé",
+      "en": "Kept"
+     },
+     "fmt": "texte",
+     "accent": true
+    }
+   ],
+   "rows": [
+    {
+     "rang": 1,
+     "h": "Thalia De Rossi",
+     "perdu": {
+      "fr": "Polline (Ténèbres +15 %)",
+      "en": "Polline (Dark +15%)"
+     },
+     "garde": {
+      "fr": "Fioritura, Applauso, Fatale, Venerata",
+      "en": "Fioritura, Applauso, Fatale, Venerata"
+     },
+     "etat": "sur"
+    },
+    {
+     "rang": 2,
+     "h": "Lee Bora",
+     "perdu": {
+      "fr": "SJW ATQ / crit +12 %",
+      "en": "SJW ATK / crit +12%"
+     },
+     "garde": {
+      "fr": "Charme (passif), cercle Ténèbres +10 %",
+      "en": "Charm (passive), Dark circle +10%"
+     },
+     "etat": "sur"
+    },
+    {
+     "rang": 3,
+     "h": "Esil Radiru",
+     "perdu": {
+      "fr": "Bonus de soutien sur SJW",
+      "en": "Support bonus on SJW"
+     },
+     "garde": {
+      "fr": "+3 % ATQ par allié Feu, sans plafond",
+      "en": "+3% ATK per Fire ally, uncapped"
+     },
+     "etat": "a_verifier"
+    }
+   ],
+   "footnote": {
+    "fr": "Valeurs A0. Esil Radiru : « par allié » contre « passif = équipe » du guide, à vérifier sur vidéo.",
+    "en": "A0 values. Esil Radiru: “per ally” vs the guide's “passive = team”, to verify on video."
+   },
+   "narration": [
+    {
+     "t": 0.3,
+     "fr": "En GB, les chasseurs n'utilisent ni QTE ni compétence de soutien.",
+     "en": "In GB, hunters use neither QTE nor support skills.",
+     "kw": {
+      "fr": "Pas de soutien",
+      "en": "No support skill"
+     }
+    },
+    {
+     "t": 6.0,
+     "fr": "Thalia garde ses buffs d'ultime et de compétence. Lee Bora perd +12 % sur SJW.",
+     "en": "Thalia keeps her ultimate and skill buffs. Lee Bora loses +12% on SJW.",
+     "kw": {
+      "fr": "−12 % SJW",
+      "en": "−12% SJW"
+     }
+    }
+   ],
+   "storyboard": "Tableau 3 lignes : chasseur, perdu, gardé. Perdu en rouge, gardé en vert.",
+   "sources": [
+    "videos/2026-12-03/gb/theorycraft.md §3",
+    "guide Netmarble p. 138 (game_rules.json)",
+    "data/db/hunters.json"
+   ]
+  },
+  {
+   "id": "tc_team",
+   "type": "team",
+   "duration": 24,
+   "title": {
+    "fr": "Groupe de référence · Ténèbres",
+    "en": "Reference group · Dark"
+   },
+   "base_run": null,
+   "columns": [
+    {
+     "head": {
+      "fr": "Équipe A",
+      "en": "Team A"
+     },
+     "element": "dark",
+     "slots": [
+      {
+       "role": "hunter",
+       "id": "Agnes Rivera",
+       "etat": "choix",
+       "why": {
+        "fr": "Buster Ténèbres : cible de Venerata (+20 % ATQ).",
+        "en": "Dark Buster: target of Venerata (+20% ATK)."
+       },
+       "source": "slagate.com/en/bdg/60 (maj 22/11, lu le 03/12)"
+      },
+      {
+       "role": "hunter",
+       "id": "Sian Halat",
+       "etat": "choix",
+       "why": {
+        "fr": "Accumulateur Kamish : Dargo résiste à l'accumulation.",
+        "en": "Kamish accumulator: Dargo resists accumulation."
+       },
+       "source": "slagate.com/en/bdg/60 (maj 22/11, lu le 03/12)"
+      },
+      {
+       "role": "hunter",
+       "id": "Thalia De Rossi",
+       "etat": "choix",
+       "why": {
+        "fr": "Soutien Chair noble : garde ultime, compétence et noyau en GB.",
+        "en": "Noble Flesh support: keeps ultimate, skill and core in GB."
+       },
+       "source": "slagate.com/en/bdg/60 (maj 22/11, lu le 03/12)"
+      }
+     ]
+    },
+    {
+     "head": {
+      "fr": "Équipe B",
+      "en": "Team B"
+     },
+     "element": "dark",
+     "slots": [
+      {
+       "role": "hunter",
+       "id": "Harper",
+       "etat": "choix",
+       "why": {
+        "fr": "Briseur en Arrogance glorieuse.",
+        "en": "Breaker in Glorious Arrogance."
+       },
+       "source": "slagate.com/en/bdg/60 (maj 22/11, lu le 03/12)"
+      },
+      {
+       "role": "hunter",
+       "id": "Kang Taeshik",
+       "etat": "choix",
+       "why": {
+        "fr": "Accumulateur Poison bleu.",
+        "en": "Blue Venom accumulator."
+       },
+       "source": "slagate.com/en/bdg/60 (maj 22/11, lu le 03/12)"
+      },
+      {
+       "role": "hunter",
+       "id": "Lee Bora",
+       "etat": "choix",
+       "why": {
+        "fr": "Soutien : le cercle Ténèbres +10 % dure 210 s (à vérifier).",
+        "en": "Support: the Dark circle +10% lasts 210 s (to verify)."
+       },
+       "source": "slagate.com/en/bdg/60 (maj 22/11, lu le 03/12)"
+      }
+     ]
+    }
+   ],
+   "rotation": {
+    "fr": "SJW Lune d'ombre + Clé de transfiguration, set Poison bleu 8 ; rotation des IA non relevée.",
+    "en": "SJW Shadow Moon + Transfiguration Key, Blue Venom 8 set; AI rotation not recorded."
+   },
+   "gain": null,
+   "estimates": [
+    "columns[*].slots[*] : choix théoriques, aucune run GB lue avec ces chasseurs (chasseurs inconnus dans data/rotations/2026-12-03)"
+   ],
+   "narration": [
+    {
+     "t": 0.3,
+     "fr": "Groupe Ténèbres de slagate : deux équipes de trois, sans chasseur commun.",
+     "en": "Slagate's Dark group: two teams of three, no shared hunter.",
+     "kw": {
+      "fr": "2 × 3",
+      "en": "2 × 3"
+     }
+    },
+    {
+     "t": 9.0,
+     "fr": "Agnes Rivera reste avec Thalia : Venerata donne +20 % d'attaque à un Buster Ténèbres.",
+     "en": "Agnes Rivera stays with Thalia: Venerata gives +20% attack to a Dark Buster.",
+     "kw": {
+      "fr": "+20 % ATQ",
+      "en": "+20% ATK"
+     }
+    },
+    {
+     "t": 17.0,
+     "fr": "Gain non chiffré : aucune formule sourcée, donc aucune barre.",
+     "en": "Gain not quantified: no sourced formula, so no bar."
+    }
+   ],
+   "storyboard": "Deux colonnes (groupe A, groupe B), cases THÉORIQUE (violet pointillé) apparaissant une à une ; pas de barre de gain.",
+   "sources": [
+    "videos/2026-12-03/gb/theorycraft.md §4",
+    "slagate.com/en/bdg/60 (maj 22/11/2026, lu le 03/12)",
+    "data/db/hunters.json"
+   ]
+  },
+  {
+   "id": "tc_buffs",
+   "type": "barres",
+   "duration": 14,
+   "title": {
+    "fr": "Présence maximale des buffs",
+    "en": "Maximum buff uptime"
+   },
+   "axis_max": 100,
+   "unit": "%",
+   "rows": [
+    {
+     "label": "Thalia · Applauso (40 s / 12 s)",
+     "segments": [
+      {
+       "value": 100,
+       "label": {
+        "fr": "≤ 100 %",
+        "en": "≤ 100%"
+       },
+       "color": "hun",
+       "est": true
+      }
+     ],
+     "total": {
+      "fr": "100 %",
+      "en": "100%"
+     }
+    },
+    {
+     "label": "Thalia · Fioritura (40 s / 45 s)",
+     "segments": [
+      {
+       "value": 89,
+       "label": {
+        "fr": "≤ 89 %",
+        "en": "≤ 89%"
+       },
+       "color": "hun",
+       "est": true
+      }
+     ],
+     "total": {
+      "fr": "89 %",
+      "en": "89%"
+     }
+    },
+    {
+     "label": "Lee Bora · cercle (210 s)",
+     "segments": [
+      {
+       "value": 100,
+       "label": {
+        "fr": "si l'IA y reste",
+        "en": "if the AI stays"
+       },
+       "color": "hun",
+       "est": true
+      }
+     ],
+     "total": {
+      "fr": "100 %",
+      "en": "100%"
+     }
+    }
+   ],
+   "estimates": [
+    "durée du combat ≈ 3 min (non sourcée)",
+    "rows[*] : présence maximale, atteinte seulement si l'IA relance dès que possible"
+   ],
+   "narration": [
+    {
+     "t": 0.3,
+     "fr": "En GB le combat dure environ trois minutes. Chaque buff doit revenir.",
+     "en": "In GB the fight lasts about three minutes. Every buff must come back.",
+     "kw": {
+      "fr": "≈ 3 min",
+      "en": "≈ 3 min"
+     }
+    },
+    {
+     "t": 7.0,
+     "fr": "Applauso peut couvrir 100 % du combat, Fioritura 89 % au mieux.",
+     "en": "Applauso can cover 100% of the fight, Fioritura 89% at best.",
+     "kw": {
+      "fr": "100 % / 89 %",
+      "en": "100% / 89%"
+     }
+    }
+   ],
+   "storyboard": "Barres de présence maximale (% du combat) : Applauso, Fioritura, cercle de Lee Bora ; hachurées ESTIMATION.",
+   "sources": [
+    "videos/2026-12-03/gb/theorycraft.md §5",
+    "data/db/hunters.json"
+   ]
+  },
+  {
+   "id": "tc_pistes",
+   "type": "points",
+   "duration": 14,
+   "title": {
+    "fr": "Pistes pour monter le RC",
+    "en": "Ways to push RC"
+   },
+   "points": [
+    {
+     "fr": "Garder Thalia avec Agnes Rivera (Venerata).",
+     "en": "Keep Thalia with Agnes Rivera (Venerata)."
+    },
+    {
+     "fr": "Juger un soutien GB sur ce qu'il garde, pas sur son rôle de soutien.",
+     "en": "Judge a GB support on what it keeps, not on its support role."
+    },
+    {
+     "fr": "Esil Radiru vaut plus en GB : cumul sans plafond (+1,5 à +2 RC, ESTIMATION).",
+     "en": "Esil Radiru is worth more in GB: uncapped stacking (+1.5 to +2 RC, ESTIMATE)."
+    },
+    {
+     "fr": "Mesurer le temps passé en surcharge : Dargo résiste à l'accumulation.",
+     "en": "Measure time spent in Overload: Dargo resists accumulation."
+    }
+   ],
+   "estimates": [
+    "points[0]",
+    "points[1]",
+    "points[2]",
+    "points[3]"
+   ],
+   "narration": [
+    {
+     "t": 0.3,
+     "fr": "Quatre pistes. Elles sont théoriques : les runs de la semaine les confirmeront ou non.",
+     "en": "Four leads. They are theory: this week's runs will confirm them or not.",
+     "kw": {
+      "fr": "4 pistes",
+      "en": "4 leads"
+     }
+    }
+   ],
+   "storyboard": "4 cartes, étiquette THÉORIQUE sur chacune.",
+   "sources": [
+    "videos/2026-12-03/gb/theorycraft.md §8"
+   ]
+  },
+  {
+   "id": "limites",
+   "type": "points",
+   "duration": 8,
+   "title": {
+    "fr": "Ce que la vidéo ne dit pas encore",
+    "en": "What this video does not say yet"
+   },
+   "points": [
+    {
+     "fr": "Aucun build GB lu",
+     "en": "No GB build read"
+    },
+    {
+     "fr": "Chasseurs des rotations inconnus",
+     "en": "Rotation hunters unknown"
+    },
+    {
+     "fr": "Ahmad1195, Eden : scores à vérifier",
+     "en": "Ahmad1195, Eden: scores to check"
+    },
+    {
+     "fr": "Éléments Feu + Ténèbres : déduits du calendrier",
+     "en": "Fire + Dark: inferred from the calendar"
+    }
+   ],
+   "narration": [
+    {
+     "t": 0.3,
+     "fr": "Pas de build lu, pas de chasseur identifié, scores à vérifier. Cette vidéo n'est pas publiable.",
+     "en": "No build read, no hunter identified, scores to check. This video is not publishable."
+    }
+   ],
+   "storyboard": "4 lignes de limites.",
+   "sources": []
+  },
+  {
+   "id": "outro",
+   "type": "outro",
+   "duration": 5,
+   "title": {
+    "fr": "Shadow Ledger",
+    "en": "Shadow Ledger"
+   },
+   "subtitle": {
+    "fr": "@shadowledger_hq · shadowledgerhq.github.io · Classement complet sur le site",
+    "en": "@shadowledger_hq · shadowledgerhq.github.io · Full ranking on the website"
+   },
+   "credits": {
+    "fr": "Runs : Willian, Ahmad1195, not rimuru play, Eden(이든), RaidenShadow (YouTube). Merci à eux.",
+    "en": "Runs: Willian, Ahmad1195, not rimuru play, Eden(이든), RaidenShadow (YouTube). Thanks to them."
+   },
+   "cta": {
+    "fr": "Suis le classement chaque semaine",
+    "en": "Follow for weekly rankings"
+   },
+   "narration": [],
+   "storyboard": "Outro 5 s : logo à gauche, 2 emplacements écran de fin à droite, comptes et site, crédits.",
+   "sources": []
+  }
+ ],
+ "vertical": {
+  "scenes": [
+   "liste",
+   "classement",
+   "ecart",
+   "tc_team",
+   "tc_buffs",
+   "outro"
+  ],
+  "outro_duration": 3,
+  "note": "Clip vertical 1080 × 1920, 61-180 s, zone sûre RESEAUX.md §4.1."
+ },
+ "note": "Brouillon du 04/12/2026 d'après les runs de la semaine 03/12 (état du 04/12) et videos/2026-12-03/gb/theorycraft.md. Aucune publication sans feu vert d'Alexis. Scène timeline omise : chasseurs des rotations inconnus."
+}
