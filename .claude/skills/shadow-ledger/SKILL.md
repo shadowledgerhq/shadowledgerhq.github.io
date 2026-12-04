@@ -5,7 +5,7 @@ description: "Conventions du Projet SLA (Shadow Ledger, Solo Leveling: Arise) : 
 
 # Shadow Ledger — conventions du Projet SLA
 
-Le contexte complet (décisions, étapes, calendrier) est dans le document CONTEXTE.md du projet (copie dans `docs/CONTEXTE.md` du dépôt). Ce skill donne les règles de forme communes à toutes les discussions.
+Le contexte (décisions, étapes, calendrier) : index `docs/CONTEXTE.md` du dépôt, qui renvoie à `docs/contexte/<section>.md` : ne lire que la section utile. Ce skill donne les règles de forme communes à toutes les discussions.
 
 ## 1. Glossaire
 
@@ -26,9 +26,9 @@ Le contexte complet (décisions, étapes, calendrier) est dans le document CONTE
 ## 2. Fichiers et dossiers
 
 - Les documents du dépôt (`docs/`, `data/`, `suivi/`) ne ressortent pas dans la recherche du Projet SLA : dans une discussion claude.ai, les lire en clonant le dépôt public `https://github.com/shadowledgerhq/shadowledgerhq.github.io` (ou via la source GitHub synchronisée du projet).
-- Arborescence décrite dans CONTEXTE.md (section 6). Spécifications détaillées : `docs/SPEC_ETAPE1.md`, `docs/SPEC_ETAPE2.md`, `docs/SPEC_ROTATION.md` du dépôt (seules à faire foi ; plus de copie dans le Projet). Chaque spec = état actuel court ; l'historique des versions est dans `docs/archives/`, à ne lire qu'en cas de besoin.
+- Arborescence : `docs/contexte/07-depot.md` (§6). Spécifications détaillées : `docs/SPEC_ETAPE1.md`, `docs/SPEC_ETAPE2.md`, `docs/SPEC_ROTATION.md` du dépôt (seules à faire foi ; plus de copie dans le Projet). Chaque spec = état actuel court ; l'historique des versions est dans `docs/archives/`, à ne lire qu'en cas de besoin.
 - Toute spécification est poussée dans `docs/` du dépôt **avant** d'être envoyée à la discussion Code. Chaque discussion (1 à 9) pousse elle-même, **seulement dans sa zone** (CONTEXTE §7, « Droit de pousser »), sur une branche `claude/<discussion>-<sujet>` (fusion automatique dans `main`) ; accès par `add_repo` (push) ; hors de sa zone, message au propriétaire.
-- Messages entre discussions : vers 1 à 7 → `claude/BOITE.md` du Projet ; vers 8 et 9 → `docs/BOITE.md` §8 ou §9 du dépôt ; depuis 8 et 9 → `docs/BOITE.md`, section du destinataire. **Chaque** message posé est annoncé à Alexis dans la même réponse, sans exception, mais **jamais recopié** : une seule ligne « Message de <X> pour <Y> dans <boîte> ». Commande « message ? » d'Alexis : relire les deux boîtes, traiter ce qui est adressé à la discussion, puis lister ses messages envoyés (destinataire, date, sujet en quelques mots, « en attente » ou « traité ») ; rien → « Aucun message » (exception : session sans accès au dépôt → message prêt à coller pour 8 ou 9). Message traité : retiré de `claude/BOITE.md` (la décision est dans la SPEC, CONTEXTE ou le SUIVI du destinataire) ; dans `docs/BOITE.md`, archivé par Code dans `docs/archives/`.
+- Demande hors de ta zone : la signaler au chat central (plus de boîtes `BOITE.md`, archivées dans `docs/archives/`).
 - Aucun relevé manuel : scores, builds, éléments autorisés et rotations sont relevés par le pipeline ; ne jamais écrire « à relever à la main ».
 - Noms de fichiers en minuscules, sans accents ni espaces, mots séparés par `-`.
 - Codes de mode dans les fichiers : `poc`, `bot`, `gb`.
@@ -128,31 +128,13 @@ Un champ inconnu reste vide : ne jamais inventer une valeur de jeu.
 
 Champs propres à chaque catégorie : voir `data/db/_schema.md` dans le dépôt, qui complète ce format commun.
 
-## 4. SUIVI.md
+## 4. SUIVI (facultatif depuis le 04/12/2026)
 
-Le suivi de la discussion (30 lignes maximum) est tenu à jour dans `suivi/<discussion>.md` du dépôt et poussé à chaque étape. Il **n'est pas affiché** à Alexis en fin de réponse ; il ne lui est donné qu'au message n = 15, dans le message prêt à coller pour la nouvelle discussion. Au-delà de 30 lignes, déplacer les anciennes lignes « Fait » dans `suivi/archives/<discussion>.md` et ne garder que les plus récentes :
+`suivi/<discussion>.md` (30 lignes max) n'est mis à jour que si l'état change, sans obligation de pousser à chaque étape ni de l'afficher. Format : `# SUIVI — <discussion> — AAAA-MM-JJ`, puis sections `## Fait`, `## En cours`, `## À faire`, `## Besoin d'Alexis` (seulement ce qu'Alexis seul peut faire, `docs/contexte/09-alexis-ordre-points-ouverts.md`), `## Demandes de modif du skill` ; section vide : `- rien`. Anciennes lignes « Fait » dans `suivi/archives/`.
 
-```
-# SUIVI — <discussion> — AAAA-MM-JJ
-## Fait
-- ...
-## En cours
-- ...
-## À faire
-- ...
-## Besoin d'Alexis
-- ...
-## Demandes de modif du skill
-- (vide si rien)
-```
+## 5. Reprise d'un thread
 
-Une section vide s'écrit `- rien`. Ne pas recopier l'historique : seulement l'état actuel. « Besoin d'Alexis » = seulement ce qu'Alexis seul peut faire (CONTEXTE.md §9).
-
-## 5. Reprise d'une discussion
-
-1. Compteur : chaque réponse commence par « Message n/15 » (n = numéro de la réponse précédente + 1). À partir de n = 15 : « ⚠ Discussion longue » et un seul message prêt à coller (ligne de rôle, qui dit d'emblée à la nouvelle discussion qu'elle a le droit de pousser dans sa zone avec `add_repo` (push) ; SUIVI lu dans `suivi/<discussion>.md` ; prochaine action).
-2. Envoyer le prompt de démarrage de la discussion (PROMPTS_DISCUSSIONS.md) + le dernier SUIVI.md.
-3. Reprendre à « En cours », sans refaire « Fait ».
+Relire le rôle (`docs/PROMPTS_DISCUSSIONS.md`) et `suivi/<discussion>.md`, reprendre à « En cours ». Plus de compteur ni de message prêt à coller.
 
 ## 6. Économie de crédits
 
@@ -161,7 +143,7 @@ Une section vide s'écrit `- rien`. Ne pas recopier l'historique : seulement l'�
 - Lire seulement les fichiers et la partie de la base utiles à la tâche ; jamais les archives (`docs/archives/`, `suivi/archives/`) sauf besoin précis.
 - Ce qui se répète se code (Python, GitHub Actions) au lieu d'être fait à la main par Claude.
 - Autonomie : ne jamais demander à Alexis une information trouvable (dépôt, Projet, slagate.com, forum Netmarble, vidéos via le pipeline, web). Introuvable → hypothèse la plus prudente, marquée « à vérifier » avec sa source. Décision → proposer un choix par défaut et avancer ; Alexis peut refuser.
-- Outils (CONTEXTE §2, « Outils Claude ») : aucun plugin ou skill tiers installé sans avoir lu son code ; les promesses d'économie de tokens ne comptent pas sans mesure.
+- Outils (`docs/contexte/01-projet-decisions.md`, « Outils Claude ») : aucun plugin ou skill tiers installé sans avoir lu son code ; les promesses d'économie de tokens ne comptent pas sans mesure.
 
 ## 7. Checklists de contrôle
 

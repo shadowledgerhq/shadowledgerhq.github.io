@@ -1,0 +1,33 @@
+# Contexte SLA — 03 Étape 1, classements (§4)
+
+### Étape 1 — Classements (automatisée)
+
+1. **Recherche** : YouTube Data API v3, vidéos publiées depuis le dernier reset. Quota ≈ 100 recherches/jour : requêtes ciblées.
+2. **Tri 1** : score dans le titre, la description ou les sous-titres (Whisper si commentaire oral). Score du titre = provisoire tant qu'il n'est pas confirmé à l'image.
+3. **Tri 2** : score lisible sur la miniature (OCR).
+4. **Tri 3** : images des 10 premières secondes et des 30 dernières, 1 image / 2 s (OCR).
+5. **Tri 4** : vidéo entière, 1 image / 10 s (OCR).
+6. Vidéo sans score après le tri 4 → liste `rejected` (identifiant + raison), jamais réanalysée.
+
+Règles :
+- **Joueur = chaîne YouTube** (`channel_id`) ; le pseudo en jeu n'est pas la clé (au BOT, il est seulement noté dans `player_ingame`). Une ligne par joueur, toutes vidéos de la semaine confondues.
+- Shorts inclus ; lives et rediffusions de live exclus.
+- POC (avant le 19/11/2026 seulement ; depuis : Rank Score, §3) et GB : somme des 2 meilleures runs distinctes, qui peuvent venir de **2 vidéos différentes** (POC : équipe 1 + équipe 2 ; GB : groupe 1 + groupe 2 ; jamais deux runs de la même équipe ou du même groupe). Une seule run `sur` : le joueur est **classé** (total = cette run, note « une seule run ») ; une 2e run trouvée plus tard dans la semaine, dans la même vidéo ou une autre, complète le total. Une seule run provisoire : `a_verifier`.
+- POC et GB, groupe/équipe inconnu : les runs sont distinguées par leur **élément** (`runs_detail[i].element` : light / fire / water / wind / dark, ou `null`, avec `element_source`), lu sur les chasseurs à l'écran, sinon dans le titre. Deux groupes/équipes n'ont jamais de chasseur commun (un chasseur commun → `a_verifier`). L'Excel affiche l'élément au lieu de « Groupe/Équipe 1/2 ». (L'ancienne règle « le groupe n'est jamais déduit du titre » est levée.)
+- Égalité : la vidéo publiée en premier passe devant (GB : d'abord la somme des dégâts).
+- Score arrondi (« 2.1B ») : provisoire ; on garde la valeur exacte dès qu'elle est lue à l'image.
+- Doublons : même run ré-uploadée ou postée en 2 langues → on garde la vidéo de la chaîne d'origine (la plus ancienne).
+- Boss de la semaine **déduit des données** : libellé le plus fréquent parmi les runs sûres, à partir de 3 vidéos (`_boss.json`). Run avec un autre libellé → `a_verifier` ; libellé de la semaine précédente → `rejected`.
+- Toutes régions et langues (OCR multilingue, formats 1.2B / 억 / 万). Écrans aux libellés inconnus : collectés par le pipeline.
+- Champ `confiance` : `sur` ou `a_verifier`.
+- Compteurs animés (RC, Final Score) : seule la valeur finale compte ; les valeurs croissantes lues avant sont des étapes de l'animation (note « compteur animé »).
+- Seul l'écran RESULT donne un score sûr, **sans exception** (GB : le Personal Record identifie le groupe, il ne donne jamais le score classé).
+- POC : le score retenu est « 이번 기록 » (score de cette run) de l'écran RESULT, **jamais** « 기존 기록 » (ancien record) ni le score de l'écran de composition.
+- BOT : score = chrono de la dernière phase de l'écran `Results` (= chrono du bandeau du bas). Un seul classement (`bot.json`). Titre `S<n>-<w>` de la semaine précédente → `rejected` (`semaine_precedente`) ; vidéo BOT publiée pendant la semaine de calcul → `a_verifier`.
+- Contrôles de cohérence :
+  - POC : total = SJW + successeur + 3 chasseurs (avant le 19/11) ; depuis la refonte : Rank Score = 1e6 × (palier − 1 + progression) et progression = Team 1 % + Team 2 % (SPEC_ETAPE1 §9) ;
+  - BOT : phases cumulées croissantes, dernière phase = chrono du bandeau = `Play Time` tronqué à la seconde ;
+  - GB : `Player's Score` + les 6 `Hunter Rank` = `Final Score` (écran Results).
+- Vidéo publiée moins de 3 h après le reset : note d'alerte « semaine précédente ? », jamais un rejet.
+- Légendes ajoutées par l'auteur de la vidéo (titre, texte incrusté) : au mieux un score provisoire, à confirmer sur l'écran RESULT.
+- *Décisions d'Alexis à partir du 13/11/2026 (discussion 1 — Classements).* Détail complet : `docs/SPEC_ETAPE1.md` du dépôt (état actuel, fait foi ; historique dans `docs/archives/`).
