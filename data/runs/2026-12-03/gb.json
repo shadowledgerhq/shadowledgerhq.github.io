@@ -41,6 +41,48 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-03-pqw3q_sOO9U",
+    "week": "2026-12-03",
+    "mode": "gb",
+    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
+    "player": "RaidenShadow",
+    "channel": "RaidenShadow",
+    "video_id": "pqw3q_sOO9U",
+    "video_ids": [
+      "pqw3q_sOO9U"
+    ],
+    "published_at": "2026-12-03T03:03:34+01:00",
+    "lang": "pt-BR",
+    "score": {
+      "total": 175,
+      "runs": [
+        175
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "titre",
+    "exact": false,
+    "confidence": "sur",
+    "rank": 2,
+    "notes": "publiée juste après le reset : semaine précédente ?; score provisoire (titre) : Rage: 175; RC cohérent avec les dégâts (attendu ≈ 175); vérifié par Alexis (captures de l'écran Results par Alexis, 2026-12-04); groupes inconnus : 2e run non additionnée (172, xwvJCnBHrqU); une seule run; boss non contrôlé",
+    "runs_detail": [
+      {
+        "video_id": "pqw3q_sOO9U",
+        "published_at": "2026-12-03T03:03:34+01:00",
+        "t": null,
+        "stage": null,
+        "team": null,
+        "score_source": "titre",
+        "exact": false,
+        "damage": 18045346236195,
+        "damage_exact": true,
+        "element": null,
+        "element_source": null,
+        "hud_rage_count": 150
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-03-qXP0zbsJjxw",
     "week": "2026-12-03",
     "mode": "gb",
@@ -122,48 +164,6 @@
         "element_source": "titre",
         "hud_rage_count": 160,
         "damage_source": "hud"
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-03-pqw3q_sOO9U",
-    "week": "2026-12-03",
-    "mode": "gb",
-    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
-    "player": "RaidenShadow",
-    "channel": "RaidenShadow",
-    "video_id": "pqw3q_sOO9U",
-    "video_ids": [
-      "pqw3q_sOO9U"
-    ],
-    "published_at": "2026-12-03T03:03:34+01:00",
-    "lang": "pt-BR",
-    "score": {
-      "total": 175,
-      "runs": [
-        175
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "publiée juste après le reset : semaine précédente ?; score provisoire (titre) : Rage: 175; RC cohérent avec les dégâts (attendu ≈ 175); groupes inconnus : 2e run non additionnée (172, xwvJCnBHrqU); une seule run trouvée; boss non contrôlé",
-    "runs_detail": [
-      {
-        "video_id": "pqw3q_sOO9U",
-        "published_at": "2026-12-03T03:03:34+01:00",
-        "t": null,
-        "stage": null,
-        "team": null,
-        "score_source": "titre",
-        "exact": false,
-        "damage": 18000000000000,
-        "damage_exact": false,
-        "element": null,
-        "element_source": null,
-        "hud_rage_count": 150
       }
     ]
   }

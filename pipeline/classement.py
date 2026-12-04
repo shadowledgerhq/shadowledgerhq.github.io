@@ -15,6 +15,7 @@ from datetime import timezone
 import chrono_bot
 import coherence_gb
 import preuves_gb
+import verifications
 import elements
 import gb
 import regles_deduites
@@ -477,6 +478,7 @@ def calculer(week, d=None, config=None, horloge=None):
     chrono_bot.appliquer_phases_incompletes(lectures_semaine, config)     # v36 : phases incomplètes sans Play Time = borne basse, jamais un score
     lectures_semaine = coherence_gb.appliquer(lectures_semaine, config)   # v53 : RC <-> dégâts (conflit résolu, lecture hors courbe signalée)
     lectures_semaine = preuves_gb.appliquer(lectures_semaine, config)     # v54 : Results GB aux preuves convergentes (titre/images + courbe) : `sur`
+    lectures_semaine = verifications.appliquer(lectures_semaine, verifications.charger())      # v54 : relevés manuels d'Alexis (datés)
     for lec in gb.appliquer_hud(lectures_semaine):  # v12 : dégâts provisoires du HUD attachés aux lectures GB
         if lec["video_id"] in rejetes or lec.get("score") is None or lec["mode"] not in modes_classes or (lec.get("detail") or {}).get("sans_score"):
             continue

@@ -115,3 +115,12 @@ def test_depart_guide_par_le_chrono_du_hud():
     fin = {"video_id": "q", "t": 120, "detail": {"ecran": "combat", "chrono_hud": 4}}
     assert pc_lecture.departs_guides([fin], "q", [], 15, {}) == []                    # chrono <= 15 : déjà géré
     assert pc_lecture.departs_guides([{**hud, "detail": {"ecran": "combat", "chrono_hud": 300}}], "q", [], 15, {}) == []
+
+
+def test_verification_manuelle_datee():
+    import verifications as vf
+    l = lec("p", 175, 18_000_000_000_000, "titre")
+    v = [{"video_id": "p", "mode": "gb", "score": 175, "final_score": 18_045_346_236_195, "source": "captures", "date": "2026-12-04"}]
+    r = vf.appliquer([l], v)[0]
+    assert r["confidence"] == "sur" and r["damage"] == 18_045_346_236_195 and "vérifié par Alexis (captures, 2026-12-04)" in r["notes"][-1]
+    assert vf.appliquer([lec("p", 174, 1, "titre")], v)[0]["confidence"] == "a_verifier"      # RC différent : jamais écrasé

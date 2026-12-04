@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-03 — passage classement — 2026-12-04 01:43 (Paris)
+# Rapport — semaine 2026-12-03 — passage classement — 2026-12-04 02:02 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -22,10 +22,9 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Semaine : 10 en cours (dont 0 pour le PC), 5 terminée(s), 3 rejetée(s)
 - Classements : gb 4
 
-## À vérifier (3)
+## À vérifier (2)
 - gb · Ahmad1195 · 205 · qXP0zbsJjxw · score provisoire (titre) : 205 rc; RC cohérent avec les dégâts (attendu ≈ 205); une seule run trouvée; boss non contrôlé
 - gb · not rimuru play · 188 · JypGHz1DBZg · lecture fusionnée (8 images); conflit de lecture : player_score; RC choisi par cohérence avec les dégâts : 188 (attendu ≈ 188); une seule run trouvée; boss non contrôlé
-- gb · RaidenShadow · 175 · pqw3q_sOO9U · publiée juste après le reset : semaine précédente ?; score provisoire (titre) : Rage: 175; RC cohérent avec les dégâts (attendu ≈ 175); groupes inconnus : 2e run non additionnée (172, xwvJCnBHrqU); une seule run trouvée; boss non contrôlé
 
 ## Alertes boss
 - gb : boss non contrôlé (< 3 vidéos)
