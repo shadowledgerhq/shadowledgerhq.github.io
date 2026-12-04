@@ -25,12 +25,12 @@ Les tâches existantes (19h30, 21h30, 23h30, jeudi 01h15) ne changent pas.
 
 ### Sur le pc lycée puis le pc boulot (30 à 45 minutes la première fois)
 *(Vérifie d'abord que tu as le droit d'installer des logiciels sur ce PC.)*
-1. Installe : **Python** (python.org, coche « Add to PATH »), **Git for Windows**, puis dans une invite de commandes :
-   `winget install Gyan.FFmpeg`, `winget install UB-Mannheim.TesseractOCR` (coche **Korean** et **Japanese** dans « Additional language data »), `winget install DenoLand.Deno`, puis `py -3 -m pip install tzdata "yt-dlp[default,curl-cffi]" opencv-python-headless`.
-   Détails (PATH de Tesseract et yt-dlp) : `docs/PC_ALEXIS.md`, « Une seule fois », étapes 1 et 2.
+1. Dans une invite de commandes, installe les programmes (un par un) :
+   `winget install Python.Python.3.12`, `winget install Git.Git`, `winget install Gyan.FFmpeg`, `winget install UB-Mannheim.TesseractOCR` (coche **Korean** et **Japanese** dans « Additional language data »), `winget install DenoLand.Deno`. Ferme puis rouvre l'invite.
+   Les modules Python (dont `tzdata`) sont installés automatiquement par l'étape 5. PATH de Tesseract : `docs/PC_ALEXIS.md`, étape 2.
 2. Récupère le dépôt : `git clone https://github.com/shadowledgerhq/shadowledgerhq.github.io.git` (une fenêtre te demande de te connecter à GitHub : connecte-toi avec ton compte).
 3. **Firefox** : ouvre YouTube et **connecte-toi** (même compte que sur le pc perso ou un compte secondaire). Laisse Firefox installé.
-4. Dans le dossier du dépôt, double-clique `outils-pc\5_test_antibot.bat` (il trouve les réglages YouTube qui marchent sur ce PC et les enregistre).
+4. Dans le dossier du dépôt, double-clique `outils-pc\5_test_antibot.bat` (après l'étape 5 si les modules manquent ; il trouve les réglages YouTube qui marchent sur ce PC et les enregistre).
 5. Double-clique `outils-pc\10_installer_ce_pc.bat` et tape **2** (lycée) ou **3** (boulot), Entrée. Il crée une tâche « ShadowLedger PC renfort » : un passage toutes les 2 h dans la journée (lycée dès 08h10, boulot dès 08h40, PC allumé et session ouverte).
 6. Lis « Battement envoyé à GitHub : OUI ». Puis `outils-pc\2_passage_une_video.bat` pour un premier essai.
 

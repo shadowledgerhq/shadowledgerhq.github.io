@@ -1,0 +1,8 @@
+# Dependances Python des PC (installees par outils-pc\10_installer_ce_pc.bat). tzdata : indispensable sous Windows (fuseau Europe/Paris).
+tzdata
+yt-dlp[default,curl-cffi]
+opencv-python-headless
+numpy
+Pillow
+python-pptx
+openpyxl
