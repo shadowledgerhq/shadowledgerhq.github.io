@@ -43,6 +43,7 @@ import pc_cache
 import pc_fin
 import pc_pause
 import pc_rejets
+import pc_reseau
 import rapport_pc
 import relectures
 import tri1
@@ -1199,7 +1200,8 @@ def miniatures_seules(d, w, outils, config, seulement=None, jour=None, journal=l
 
 def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper=False, maximum=None, images=None,
            journal=None, dormir=None, horloge=time.monotonic, ocr_debug=None, seulement=None, refaire=False,
-           relance=False, planifier=None, fichier_relance=None, planifie=False, fichier_report=None, ignorer_pause=False, fichier_pause=None):
+           relance=False, planifier=None, fichier_relance=None, planifie=False, fichier_report=None, ignorer_pause=False, fichier_pause=None,
+           reseau=None):
     """`journal(ligne)` : progression (print en production) ; `dormir(s)` : pause entre vidéos (time.sleep en
     production). Les deux sont inertes par défaut (tests). `_lectures.json` et `processed.json` sont écrits après
     chaque vidéo : un arrêt (PC éteint, Ctrl+C) ne perd que la vidéo en cours."""
@@ -1210,6 +1212,17 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
     alertes, jour = [], instant.astimezone(PARIS).date().isoformat()
     if git:
         git.tirer()
+    renfort = bool(reseau and reseau.role == "renfort")      # PC de renfort : ne lit que des vidéos (verrou par vidéo) ; classement, gel, relectures : le principal
+    if reseau:
+        reseau.battement()
+        if reseau.lire():
+            journal(reseau.resume())
+            try:
+                reseau.nettoyer()
+            except Exception:
+                pass
+        else:
+            alertes.append("réseau de PC : GitHub injoignable, aucune vidéo ne sera prise (prudence : éviter deux lectures de la même vidéo)")
     courante = id_semaine(instant)
     week = courante if passage == "daily" else semaine_precedente(courante)
     meta = ouvrir_semaine(d, week)
@@ -1243,7 +1256,7 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
     # 28/11 : idem avant 18:00 (le passage GitHub du jour n'a lieu qu'à partir de 18:00 : une relance de jour, ex. 12:46, ne l'attend pas).
     # 28/11 (Tâche planifiée) : le garde-fou « GitHub d'abord » ne bloque que s'il n'y a aucune vidéo `en_cours` à traiter par le PC : sinon le passage traite l'existant.
     if (passage == "daily" and lancement != "manuel" and instant.astimezone(PARIS).hour >= 18
-            and meta.get("passages", {}).get("daily") != jour and not a_traiter_par_le_pc(d)):
+            and meta.get("passages", {}).get("daily") != jour and not a_traiter_par_le_pc(d) and not renfort):
         return passage_reporte(d, week, passage, instant, jour, meta, lancement, git, planifier, fichier_report)      # v42 : le passage GitHub du jour n'est pas fait
     pc_cfg = config["pc"]
     debut_passage = horloge()
@@ -1281,7 +1294,7 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
             alertes.append(f"semaine {w} déjà gelée : rien à traiter")
     for w in ouvertes:
         processed, videos, lectures = d.processed(), d.videos(w), d.lectures(w)
-        if not seulement:           # v34 : relecture automatique du top 10 provisoire (règles plus anciennes, aucun Results lu)
+        if not seulement and not renfort:           # v34 : relecture automatique du top 10 provisoire (règles plus anciennes, aucun Results lu) ; renfort : principal seulement
             posees[w] = relectures.poser(d, w, config, processed, jour) + relectures.poser_manuelles(d, w, config, processed, jour)       # v34 + v39 §4 / v40 §8
             if posees[w]:
                 journal(f"Relectures posées ({w}) : " + ", ".join(f"{v} ({m})" for v, m in posees[w]))
@@ -1292,9 +1305,10 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
                     processed[v].pop("pc", None)
                     processed[v].update(status="en_cours", pc_needed=True)
                     lectures = [l for l in lectures if not (l["video_id"] == v and _est_ecran(l))]
-        lectures, regles_st[w] = regle_sous_titres(d, w, processed, videos, lectures, config, jour, seulement)      # v38 : rejet titre, marquage, sous-titres inutiles
-        d.ecrire(f"runs/{w}/_lectures.json", lectures)
-        d.ecrire("processed.json", processed)
+        if not renfort:
+            lectures, regles_st[w] = regle_sous_titres(d, w, processed, videos, lectures, config, jour, seulement)      # v38 : rejet titre, marquage, sous-titres inutiles
+            d.ecrire(f"runs/{w}/_lectures.json", lectures)
+            d.ecrire("processed.json", processed)
 
     def phase(w, genre):
         """Une semaine, une partie de la file : `genre` None = tout (une seule semaine), "cand" = candidates au top 10, "autres" = le reste."""
@@ -1322,7 +1336,7 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
         if len(a_faire) > limite:
             alertes.append(f"{len(a_faire) - limite} vidéo(s) reportée(s) au prochain passage (limite {maximum or pc_cfg['max_videos']})")
         st_off = not pc_cfg.get("sous_titres_actifs", True)       # v51 : réglage du test anti-bot (pc_local.json)
-        lot = [] if (st_429 or st_off) else a_faire[:max(limite, 0)]
+        lot = [] if (st_429 or st_off or renfort) else a_faire[:max(limite, 0)]
         journal(f"Sous-titres{etiquette} : " + ("désactivés sur ce PC (test anti-bot)" if st_off else "ignorés (429 plus tôt dans ce passage)" if st_429 else f"{len(lot)} vidéo(s)"))
         try:
             for n, vid in enumerate(lot, 1):
@@ -1378,6 +1392,8 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
         tri1.marquer_hors_sujet_semaine(processed, videos, lectures, w, config)       # v37 : les sous-titres peuvent avoir donné un score
         ordre, cand = ordre_pc.ordonner(d, w, a_images, processed, cfg_img["max_minutes"])       # v29 : idem pour les images (anti-bot : on s'arrête quand on peut)
         a_images = garde(ordre, cand)
+        if reseau:                  # plusieurs PC : le renfort prend la file par la fin (secours : dans l'ordre si le principal est muet)
+            a_images = reseau.ordonner(a_images)
         places = [i for i, v in enumerate(a_images) if v in a_rotation]      # v36 : entre elles, les vidéos de rotation passent BOT, POC, GB, HOTM
         for i, v in zip(places, sorted((a_images[i] for i in places), key=ordre_rotation.index)):
             a_images[i] = v
@@ -1386,14 +1402,36 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
             alertes.append(f"{len(a_images) - lim_img} vidéo(s) reportée(s) pour les images (limite {min(maximum, cfg_img['max_videos']) if maximum else cfg_img['max_videos']})")
         lot = a_images[:max(lim_img, 0)]
         journal(f"Images (tris 3-4){etiquette} : {len(lot)} vidéo(s)")
+        echecs = set()
+
+        def clore():
+            """Plusieurs PC : la vidéo qui vient d'être lue passe à `fait` (les autres PC la sautent) ; non lue (429, erreur) : verrou levé.
+            Les données sont poussées tout de suite : un PC qui s'endort ne perd rien."""
+            if not reseau or not reseau.prises:
+                return
+            faites = 0
+            for v in list(reseau.prises):
+                if v in echecs:
+                    reseau.abandonner(v)
+                else:
+                    faites += reseau.terminer(v)
+            if faites and git:
+                try:
+                    git.pousser(f"données: {reseau.nom} lecture vidéo {jour}")
+                except GitErreur as e:
+                    journal(f"  poussée intermédiaire impossible ({e}) : reprise à la fin du passage")
         try:
             for n, vid in enumerate(lot, 1):
+                clore()
                 if horloge() > fin_passage:
                     if not ctx["budget"]:
                         alertes.append(f"budget de temps du passage atteint ({pc_cfg.get('budget_minutes', 180)} min) : "
                                        f"{len(lot) - n + 1} vidéo(s) d'images reportée(s)")
                     ctx["budget"] = True
                     break
+                if reseau and not reseau.prendre(vid):       # prise par un autre PC (ou GitHub injoignable) : on passe à la suivante
+                    journal(f"[{n}/{len(lot)}] {vid} : verrouillée par un autre PC, ignorée")
+                    continue
                 ctx["img"] -= 1
                 journal(f"[{n}/{len(lot)}] {vid} « {titre(vid)} » : images ({', '.join(videos[vid].get('mode_guess', []))})")
                 etat = dict(processed[vid].get("pc") or {})
@@ -1418,6 +1456,8 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
                     continue
                 lectures, avert, reporte = traiter_images(vid, videos[vid], outils, config, lectures, etat, jour,
                                                           journal, ocr_debug, horloge, apres)
+                if reporte:
+                    echecs.add(vid)
                 journal(f"  → {int(horloge() - t0)} s" + (f" — {avert}" if avert else ""))
                 if avert:
                     alertes.append(avert)
@@ -1454,6 +1494,10 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
             alertes.append(str(e))
             bloquantes.append(f"outil absent : {e}")
             ctx["arret"] = True
+            echecs.update(reseau.prises if reseau else ())
+        finally:
+            sauver()
+            clore()
         sauver()
 
     plan = [(w, None) for w in ouvertes] if len(ouvertes) < 2 else [(ecoulee, "cand"), (week, "cand"), (ecoulee, "autres"), (week, "autres")]
@@ -1462,6 +1506,13 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
     if getattr(outils, "cache", None):
         outils.cache.fermer()
         journal(outils.cache.resume())
+    if renfort:         # PC de renfort : pas de classement, de gel ni de rapport commun (le principal s'en charge) ; une note par PC, sans conflit possible
+        note = {"pc": reseau.nom, "role": reseau.role, "passage": iso_utc(instant), "semaine": week, "traitees": sum(c["img"] for c in cpt.values()),
+                "alertes": alertes}
+        d.ecrire(f"pcs/{reseau.nom}.json", note)
+        if git:
+            git.pousser(f"données: renfort {reseau.nom} {jour}")
+        return {"week": week, "traitees": note["traitees"], "alertes": alertes, "complet": not alertes, "restantes": 0, "a_traiter": 0, "bloquantes": []}
     if alertes_sans_mode:
         alertes.append(f"filtre avant téléchargement : {len(alertes_sans_mode)} vidéo(s) sans mode ni score rejetée(s) sans téléchargement ({', '.join(alertes_sans_mode)})")
     if (pause_fin or img_429) and not ctx["arret"] and (cfg_img["actif"] if images is None else images):
@@ -1733,7 +1784,7 @@ if __name__ == "__main__":
     for flux in (sys.stdout, sys.stderr):  # titres coréens / japonais : la console Windows (cp1252) planterait sinon
         flux.reconfigure(encoding="utf-8", errors="replace")
     ap = argparse.ArgumentParser()
-    ap.add_argument("passage", choices=["daily", "weekly", "builds", "ytdlp-test", "ytdlp-profil"],
+    ap.add_argument("passage", choices=["daily", "weekly", "builds", "ytdlp-test", "ytdlp-profil", "reseau"],
                     help="builds : étape 2 (images de composition, builds, PowerPoint) ; ytdlp-test : cherche les réglages yt-dlp qui passent l'anti-bot")
     ap.add_argument("--mode", choices=["poc", "bot", "gb", "hotm"], help="avec builds --video : mode de la vidéo (défaut bot)")
     ap.add_argument("--semaine", help="avec builds : semaine AAAA-MM-JJ (défaut : semaine courante)")
@@ -1754,6 +1805,20 @@ if __name__ == "__main__":
     ap.add_argument("--maintenant", help="instant simulé ISO 8601 (tests)")
     a = ap.parse_args(normaliser_argv(sys.argv[1:]))
     config = charger_config()
+    if a.passage == "reseau":         # test du réseau de PC : battement de cœur + liste des PC vus (outils-pc\11_test_reseau.bat)
+        try:
+            r = pc_reseau.depuis_config(config["pc"], RACINE)
+        except ValueError as e:
+            print(f"ERREUR pc_local.json : {e}")
+            sys.exit(1)
+        if not r:
+            print("Ce PC n'a pas de nom : lancer outils-pc\\10_installer_ce_pc.bat d'abord.")
+            sys.exit(1)
+        ok_b, ok_l = r.battement(), r.lire()
+        print(f"Battement envoyé à GitHub : {'OUI' if ok_b else 'NON (identifiants GitHub ? réseau ?)'}")
+        print(f"Lecture des autres PC : {'OUI' if ok_l else 'NON'}")
+        print(r.resume())
+        sys.exit(0 if (ok_b and ok_l) else 1)
     verrou = Verrou(RACINE / "logs" / "pc.lock")
     ok, detenteur = verrou.prendre(a.passage + (f" --video {a.video[0]}" if a.video else ""))
     if not ok:      # un autre passage tourne : on n'ajoute ni yt-dlp ni OCR en parallèle (anti-bot, délais, git). Code 3 = refus, rien n'est perdu.
@@ -1774,6 +1839,15 @@ if __name__ == "__main__":
     import atexit
     atexit.register(verrou.liberer)
     empecher_veille()
+    reseau = None
+    try:
+        reseau = pc_reseau.depuis_config(config["pc"], RACINE) if not a.no_git else None
+    except ValueError as e:
+        print(f"ERREUR pc_local.json : {e}", file=sys.stderr)
+        sys.exit(1)
+    if reseau and reseau.role == "renfort" and a.passage in ("weekly", "builds"):
+        print(f"Ce PC est un PC de renfort ({reseau.nom}) : il ne fait que « daily » (lecture des vidéos). « {a.passage} » : PC principal seulement.")
+        sys.exit(0)
     if verrou.perime and a.passage in ("daily", "weekly") and (verrou.perime.get("passage") or "").split(" ")[0] in ("daily", "weekly"):
         try:      # v26 : le passage précédent est mort sans rien écrire (PC éteint, fenêtre fermée, arrêt brutal) : on le dit
             debut = verrou.perime.get("debut")
@@ -1873,7 +1947,7 @@ if __name__ == "__main__":
         config["pc"]["images"]["format_video"] = f"bv*[height<={a.resolution}]/b[height<={a.resolution}]"
     try:
         r = lancer(a.passage, parse_iso(a.maintenant) if a.maintenant else maintenant(), config=config,
-                   git=None if a.no_git else Git(), whisper=a.whisper, maximum=a.max, seulement=set(a.video or []), refaire=a.refaire, relance=a.relance, planifie=a.planifie, ignorer_pause=a.ignorer_pause,
+                   git=None if a.no_git else Git(), whisper=a.whisper, maximum=a.max, seulement=set(a.video or []), refaire=a.refaire, relance=a.relance, planifie=a.planifie, ignorer_pause=a.ignorer_pause, reseau=reseau,
                    journal=lambda m: print(m, flush=True), dormir=time.sleep,
                    ocr_debug=(RACINE / "logs" / "ocr") if (a.garder_ocr or a.publier_essai) else None)
     except GitErreur as e:

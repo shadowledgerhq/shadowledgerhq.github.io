@@ -1,5 +1,7 @@
 # Installation du script PC (Windows)
 
+> Plusieurs PC (perso, lycée, boulot) : voir `docs/GUIDE_3_PC.md`.
+
 Le script `pipeline/pc.py` tourne sur le PC d'Alexis : sous-titres (yt-dlp), Whisper (facultatif), tris 3-4 (images : yt-dlp + ffmpeg + tesseract), classement, puis `git push`. Premier essai Windows le 13/11 (Python 3.15.2, Tesseract 5.5.3, ffmpeg 9.0.2) : corrections du 14/11 ci-dessous, **à re-tester**.
 
 ## Une seule fois
