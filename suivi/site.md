@@ -9,7 +9,7 @@
 - v1.2 : site/mentions-legales.html (FR/EN), liens dans les pieds de page
 - docs/SPEC_SITE.md v1.2 ; copies du Projet retirées ; GitHub Pages coupé (404 vérifié le 27/11)
 ## En cours
-- Code : contrôle Playwright (docs/BOITE.md §8, 02/12)
+- Contrôle Playwright : corrigé le 04/12 (onglets = boards présents ; lien retrait dans mentions-légales)
 - POC 2026-11-19 : lignes fausses, en attente de la SPEC v43 (Classements → Code) ; revérifier la page après
 ## À faire
 - Lien d'invitation Discord dans les pieds de page, le jour du lancement (Réseaux, RESEAUX.md §3)

@@ -67,14 +67,14 @@ footer .soc{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:10px}
     <a href="https://www.instagram.com/shadowledger_hq">Instagram</a>
     <span>Discord</span>
   </div>
-  <p><a href="./" id="back">Classements</a></p>
+  <p><a href="./" id="back">Classements</a> · <a href="retrait.html" id="rm">Demande de retrait</a></p>
 </div></footer>
 
 <script>
 {
 let lang=null;try{lang=localStorage.getItem("sl_lang")}catch(e){}
 if(!lang)lang=(navigator.language||"fr").slice(0,2)==="en"?"en":"fr";
-const set=l=>{lang=l;document.documentElement.lang=l;document.getElementById("lang").textContent=l==="fr"?"EN":"FR";document.getElementById("back").textContent=l==="fr"?"Classements":"Rankings";try{localStorage.setItem("sl_lang",l)}catch(e){}};
+const set=l=>{lang=l;document.documentElement.lang=l;document.getElementById("lang").textContent=l==="fr"?"EN":"FR";document.getElementById("back").textContent=l==="fr"?"Classements":"Rankings";document.getElementById("rm").textContent=l==="fr"?"Demande de retrait":"Removal request";try{localStorage.setItem("sl_lang",l)}catch(e){}};
 document.getElementById("lang").addEventListener("click",()=>set(lang==="fr"?"en":"fr"));
 set(lang);
 }

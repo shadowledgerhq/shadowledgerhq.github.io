@@ -136,7 +136,8 @@ function render(){
  document.getElementById("lang").textContent=S.lang==="fr"?"EN":"FR";
  const ws=document.getElementById("week");ws.innerHTML=S.index.weeks.map(w=>`<option value="${w.week}" ${w.week===S.week?"selected":""}>${fmtDate(w.week)}${isTrial(w)?(S.lang==="fr"?" (essai)":" (test)"):""}</option>`).join("");
  const bs=boardsOf(S.week);
- document.getElementById("modes").innerHTML=MODES.map(m=>`<button data-m="${m}" aria-pressed="${m===S.mode}">${m.toUpperCase()}</button>`).join("");
+ if(bs.length&&!bs.includes(S.mode))S.mode=MODES.find(m=>bs.includes(m));
+ document.getElementById("modes").innerHTML=MODES.filter(m=>bs.includes(m)).map(m=>`<button data-m="${m}" aria-pressed="${m===S.mode}">${m.toUpperCase()}</button>`).join("");
  const wk=S.index.weeks.find(w=>w.week===S.week)||{};
  const bn=document.getElementById("banner");bn.hidden=false;const latest=S.week===S.index.weeks[0].week;bn.textContent=isTrial(wk)?t("trial"):wk.frozen?t("frozen")+fmtDate(wk.frozen_at?wk.frozen_at.slice(0,10):S.week):(latest?t("provisional"):t("unfrozen"));
  bn.style.color=wk.frozen?"var(--acc2)":"";
