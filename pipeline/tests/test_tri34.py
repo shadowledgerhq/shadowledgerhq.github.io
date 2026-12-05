@@ -815,7 +815,7 @@ def test_commandes_des_outils():
     o = pc.Outils(CONFIG["pc"], executer=faux)
     with tempfile.TemporaryDirectory() as tmp:
         chemin = o.telecharger("vid1", tmp)
-        assert chemin.name == "vid1.mp4" and cmds[0][:3] == ["yt-dlp", "-f", "bv*[height<=1080]/b[height<=1080]"]
+        assert chemin.name == "vid1.mp4" and cmds[0][0] == "yt-dlp" and cmds[0][-5:-3] == ["-f", "bv*[height<=1080]/b[height<=1080]"] and "--retries" in cmds[0]
         imgs = o.images(chemin, [(0, 10, 2), (270, 30, 2)], tmp)
         assert [t for t, _ in imgs] == [0, 2, 4, 270, 272, 274]
         ff = [c for c in cmds if c[0] == "ffmpeg"]

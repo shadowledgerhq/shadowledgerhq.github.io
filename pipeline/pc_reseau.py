@@ -10,15 +10,28 @@ principal n'a plus donné signe de vie depuis `silence_principal_h` heures : alo
 Sans réglage `pc_nom` dans pc_local.json, rien de tout cela n'est actif : le PC se comporte comme avant (un seul PC).
 
 Réglages (pipeline/config/pc_local.json, propre à chaque PC) : {"pc_nom": "pc-perso", "pc_role": "principal"} ; facultatifs :
-"verrou_min" (durée d'un verrou, défaut 90), "verrou_fait_h" (mémoire d'une vidéo faite non encore poussée, défaut 6), "silence_principal_h" (défaut 3)."""
+"verrou_min" (durée d'un verrou, défaut 90), "verrou_fait_h" (mémoire d'une vidéo faite non encore poussée, défaut 6), "silence_principal_h" (défaut 3).
+
+Jeton YouTube (05/12, anti-bot) : les 3 PC utilisent le même compte YouTube (cookies Firefox d'Alexis), souvent la même adresse. La branche
+`verrou/youtube` est un jeton unique : un seul PC à la fois appelle yt-dlp (téléchargement, -F, sous-titres), puis le jeton reste en « pause »
+`espacement_youtube_s` secondes (défaut 45) pour tous. Après un anti-bot, le PC bloqué pose `etat: antibot` pour `antibot_reseau_min` minutes
+(défaut 90) : les autres PC n'appellent plus YouTube d'ici là (sans attendre que data/pc_pause_antibot.json arrive sur main). Un PC qui attend
+le jeton plus de `attente_youtube_min` minutes (défaut 10) laisse ses vidéos restantes au passage suivant (rien n'est marqué)."""
 import json
 import os
 import subprocess
 import time
+from contextlib import contextmanager
 
 PREFIXE = "verrou/"
 PREFIXE_PC = "verrou/pc-"
 ROLES = ("principal", "renfort")
+JETON = "youtube"                    # verrou/youtube : jeton unique des appels yt-dlp (pas un identifiant de vidéo : 11 caractères)
+
+
+class YoutubeOccupe(RuntimeError):
+    """Le jeton YouTube n'a pas pu être pris (autre PC en cours, ou anti-bot signalé sur le réseau) : vidéo reportée, ni anti-bot ni erreur."""
+
 ENV_GIT = {"GIT_TERMINAL_PROMPT": "0", "GIT_EDITOR": "true", "GIT_AUTHOR_NAME": "pipeline-sla", "GIT_AUTHOR_EMAIL": "pipeline@sla.invalid",
            "GIT_COMMITTER_NAME": "pipeline-sla", "GIT_COMMITTER_EMAIL": "pipeline@sla.invalid"}
 
@@ -33,12 +46,17 @@ def depuis_config(pc_cfg, racine, **kw):
         raise ValueError(f"pc_role « {role} » inconnu (principal ou renfort)")
     return Reseau(racine, str(nom).strip().lower().replace(" ", "-"), role,
                   verrou_min=pc_cfg.get("verrou_min", 90), fait_h=pc_cfg.get("verrou_fait_h", 6),
-                  silence_h=pc_cfg.get("silence_principal_h", 3), lecture=pc_cfg.get("pc_lecture", "toujours"), **kw)
+                  silence_h=pc_cfg.get("silence_principal_h", 3), lecture=pc_cfg.get("pc_lecture", "toujours"),
+                  espacement_s=pc_cfg.get("espacement_youtube_s", 45), attente_s=pc_cfg.get("attente_youtube_min", 10) * 60,
+                  antibot_s=pc_cfg.get("antibot_reseau_min", 90) * 60, **kw)
 
 
 class Reseau:
-    def __init__(self, racine, nom, role="principal", verrou_min=90, fait_h=6, silence_h=3, horloge=time.time, delai_s=60, lecture="toujours"):
+    def __init__(self, racine, nom, role="principal", verrou_min=90, fait_h=6, silence_h=3, horloge=time.time, delai_s=60, lecture="toujours",
+                 espacement_s=45, attente_s=600, antibot_s=5400, dormir=time.sleep):
         self.racine, self.nom, self.role = racine, nom, role
+        self.espacement_s, self.attente_s, self.antibot_s, self.dormir = espacement_s, attente_s, antibot_s, dormir
+        self.jeton_tenu = 0          # profondeur d'imbrication du jeton YouTube (un appel yt-dlp dans un autre : un seul jeton)
         self.ttl, self.ttl_fait, self.silence = verrou_min * 60, fait_h * 3600, silence_h * 3600
         self.horloge, self.delai_s, self.lecture = horloge, delai_s, lecture
         self.verrous = {}            # id_video -> {"sha", "pc", "etat", "expire"} lus au dernier `lire()`
@@ -128,6 +146,80 @@ class Reseau:
         self.prises.discard(vid)
         code, _, _ = self._git("push", "--quiet", "origin", f":refs/heads/{PREFIXE}{vid}")
         return code == 0
+
+    # --- jeton YouTube (un seul PC appelle yt-dlp à la fois) ---------------------------------
+    def _poser_jeton(self, etat, duree_s, ancien=None):
+        """Écrit verrou/youtube. `ancien` (sha) : comparer-et-remplacer ; None : création (refusée si un autre PC vient de le créer) ;
+        "force" : écrase (ce PC tient déjà le jeton)."""
+        sha = self._commit({"pc": self.nom, "etat": etat, "expire": int(self.horloge() + duree_s)})
+        if not sha:
+            return False
+        ref = f"refs/heads/{PREFIXE}{JETON}"
+        opt = ["--force"] if ancien == "force" else [f"--force-with-lease={ref}:{ancien}"] if ancien else []
+        code, _, _ = self._git("push", "--quiet", *opt, "origin", f"{sha}:{ref}")
+        return code == 0
+
+    def etat_youtube(self):
+        """(etat, pc, secondes restantes) du jeton, ou None s'il est libre (absent ou expiré). Réseau injoignable : None (prudence inverse :
+        un PC seul ne doit pas s'arrêter faute de GitHub ; ses données ne partiront de toute façon qu'au retour du réseau)."""
+        if not self.lire():
+            return None
+        v = self.verrous.get(JETON)
+        if not v or self._expire(v):
+            return None
+        return v["etat"], v["pc"], int(v["expire"] - self.horloge())
+
+    def prendre_youtube(self, journal=lambda m: None):
+        """Prend le jeton (attend au plus `attente_s` si un autre PC le tient ou si la pause d'espacement court). Lève YoutubeOccupe
+        si un anti-bot est signalé ou si l'attente est dépassée. Retourne True si le jeton est pris, False si le réseau est injoignable."""
+        limite = self.horloge() + self.attente_s
+        while True:
+            if not self.lire():
+                return False
+            v = self.verrous.get(JETON)
+            libre = not v or self._expire(v) or (v["pc"] == self.nom and v["etat"] != "antibot")
+            if libre:
+                if self._poser_jeton("en_cours", 2400, ("force" if v and v["pc"] == self.nom else v["sha"]) if v else None):
+                    return True
+            elif v["etat"] == "antibot":
+                raise YoutubeOccupe(f"YouTube en pause sur le réseau (anti-bot signalé par {v['pc']}, encore {int((v['expire'] - self.horloge()) / 60) + 1} min)")
+            if self.horloge() >= limite:
+                raise YoutubeOccupe(f"YouTube occupé par {v['pc'] if v else '?'} depuis plus de {int(self.attente_s / 60)} min")
+            attente = 30 if not v or v["etat"] == "en_cours" else min(max(v["expire"] - self.horloge(), 1) + 1, 30)
+            journal(f"  YouTube : jeton tenu par {v['pc'] if v else '?'} ({v['etat'] if v else '?'}), attente {int(attente)} s")
+            self.dormir(attente)
+
+    def rendre_youtube(self):
+        """Fin de l'appel yt-dlp : le jeton passe en « pause » `espacement_s` secondes (aucun PC n'appelle YouTube d'ici là)."""
+        return self._poser_jeton("pause", self.espacement_s, "force")
+
+    def signaler_antibot(self):
+        """Anti-bot reçu ici : tous les PC arrêtent d'appeler YouTube pendant `antibot_s` secondes."""
+        return self._poser_jeton("antibot", self.antibot_s, "force")
+
+    @contextmanager
+    def jeton_youtube(self, journal=lambda m: None, signaler=True):
+        """`with reseau.jeton_youtube():` autour de chaque appel yt-dlp. Imbriqué : un seul jeton. Anti-bot dans le bloc : signalé au réseau."""
+        if self.jeton_tenu:
+            self.jeton_tenu += 1
+            try:
+                yield
+            finally:
+                self.jeton_tenu -= 1
+            return
+        pris = self.prendre_youtube(journal)
+        self.jeton_tenu = 1
+        antibot = False
+        try:
+            yield
+        except Exception as e:
+            t = str(e).lower()
+            antibot = any(m in t for m in ("429", "too many requests", "not a bot", "pass-cookies", "sign in to confirm"))
+            raise
+        finally:
+            self.jeton_tenu = 0
+            if pris:
+                (self.signaler_antibot if antibot and signaler else self.rendre_youtube)()
 
     # --- battement de cœur et secours -----------------------------------------------------
     def battement(self):

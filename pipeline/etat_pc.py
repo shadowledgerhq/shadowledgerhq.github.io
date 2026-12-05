@@ -83,6 +83,13 @@ def construire(maintenant, battements, verrous, reseau_ok=True):
         else:
             lignes.append("- Aucun passage terminé et poussé pour l'instant.")
         blocs.append("\n".join(lignes))
+    jeton = verrous.get("youtube")           # 05/12 : jeton YouTube (pc_reseau.jeton_youtube), pas une vidéo
+    verrous = {v: x for v, x in verrous.items() if v != "youtube"}
+    if jeton and jeton["expire"] > maintenant:
+        jeton_txt = (f"- Jeton YouTube : anti-bot signalé par {jeton.get('pc')}, aucun PC n'appelle YouTube avant {heure(jeton['expire'])}\n"
+                     if jeton.get("etat") == "antibot" else f"- Jeton YouTube : {jeton.get('pc')} ({jeton.get('etat')})\n")
+    else:
+        jeton_txt = "- Jeton YouTube : libre\n"
     bloques = [v for v, x in verrous.items() if x.get("etat") == "en_cours" and maintenant - x["expire"] > 1800]
     verrou_txt = f"- Verrous bloqués (PC éteint en route) : {len(bloques)}" + (f" ({', '.join(bloques[:5])}) : ils se libèrent seuls." if bloques else "")
     actifs = sum(1 for x in verrous.values() if x.get("etat") == "en_cours" and x["expire"] > maintenant)
@@ -90,7 +97,7 @@ def construire(maintenant, battements, verrous, reseau_ok=True):
         problemes.append("GitHub injoignable pour lire les battements : état partiel")
     verdict = "**Tout va bien.**" if not problemes else "**À corriger :** " + " ; ".join(problemes)
     return (f"# État des 3 PC (interne)\n\n{verdict}\n\n_Mis à jour le {heure(maintenant)} (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._\n\n"
-            + "\n\n".join(blocs) + f"\n\n## Verrous\n- Vidéos en cours de lecture maintenant : {actifs}\n{verrou_txt}\n")
+            + "\n\n".join(blocs) + f"\n\n## Verrous\n- Vidéos en cours de lecture maintenant : {actifs}\n{verrou_txt}\n{jeton_txt}")
 
 
 def main(argv):

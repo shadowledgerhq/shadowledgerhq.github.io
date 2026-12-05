@@ -139,6 +139,23 @@ def est_429(e):
     return "429" in t or "too many requests" in t or "not a bot" in t or "pass-cookies" in t or "sign in to confirm" in t
 
 
+def nature_blocage(e):
+    """05/12 : nature précise du refus, pour le rapport (diagnostic : volume de requêtes ou vérification du compte/cookies)."""
+    t = str(e).lower()
+    if "not a bot" in t or "sign in to confirm" in t or "pass-cookies" in t:
+        return "vérification « not a bot » (cookies refusés ou expirés ?)"
+    if "429" in t or "too many requests" in t:
+        return "HTTP 429 (trop de requêtes)"
+    return "refus YouTube"
+
+
+# 05/12 : options « polies » ajoutées aux appels yt-dlp qui téléchargent ou lisent une page (pas aux tests ni à la sonde) :
+# 1 s entre requêtes de page/API et peu de nouvelles tentatives, espacées (yt-dlp réessaie 10 fois par défaut : sur un 429, chaque essai
+# prolonge la limite). Recommandation yt-dlp (wiki Extractors, « rate limit ») : 5-10 s entre téléchargements (pc.pause_s = 20 s ici).
+POLITESSE_DEFAUT = ["--sleep-requests", "1", "--retries", "3", "--fragment-retries", "3", "--extractor-retries", "1",
+                    "--retry-sleep", "http:exp=10:60", "--retry-sleep", "fragment:exp=10:60", "--retry-sleep", "extractor:30"]
+
+
 # --- essai des réglages yt-dlp (anti-bot) ----------------------------------------------------
 
 def strategies_ytdlp(avec_node=False, profils_ff=None):
@@ -293,6 +310,16 @@ class Outils:
         self.date_limite = None        # horloge() au-delà de laquelle un 2e essai ffmpeg n'est plus tenté (fin du budget du passage)
         # v53 : cache local (vidéos + textes OCR) ; jamais avec des outils simulés (tests)
         self.cache = pc_cache.ouvrir(config_pc, RACINE) if executer is subprocess.run else None
+        self.jeton = None              # 05/12 : plusieurs PC -> pc_reseau.Reseau.jeton_youtube (un seul PC appelle yt-dlp à la fois)
+        self.journal = lambda m: None
+
+    def _yt(self, args, timeout, signaler=True):
+        """Appel yt-dlp « poli » (options du PC + `ytdlp_politesse`), sous le jeton YouTube du réseau s'il y en a un."""
+        cmd = [self.cfg["yt_dlp"], *self.cfg.get("yt_dlp_options", []), *self.cfg.get("ytdlp_politesse", POLITESSE_DEFAUT), *args]
+        if self.jeton is None:
+            return self._lancer(cmd, timeout)
+        with self.jeton(self.journal, signaler):
+            return self._lancer(cmd, timeout)
 
     def _lancer(self, cmd, timeout, env=None):
         if self.executer is subprocess.run:
@@ -311,9 +338,9 @@ class Outils:
 
     def sous_titres(self, video_id, dossier):
         """Texte de tous les sous-titres trouvés (ko, ja, en, fr, zh), '' s'il n'y en a pas."""
-        self._lancer([self.cfg["yt_dlp"], *self.cfg.get("yt_dlp_options", []), "--sleep-requests", "1", "--sleep-subtitles", str(self.cfg.get("pause_sous_titres_s", 3)),
-                      "--skip-download", "--write-subs", "--write-auto-subs", "--sub-langs", self.cfg["sous_titres_langues"], "--sub-format", "vtt",
-                      "-o", f"{dossier}/{video_id}.%(ext)s", f"https://www.youtube.com/watch?v={video_id}"], 300)
+        self._yt(["--sleep-subtitles", str(self.cfg.get("pause_sous_titres_s", 3)),
+                  "--skip-download", "--write-subs", "--write-auto-subs", "--sub-langs", self.cfg["sous_titres_langues"], "--sub-format", "vtt",
+                  "-o", f"{dossier}/{video_id}.%(ext)s", f"https://www.youtube.com/watch?v={video_id}"], 300, signaler=False)
         return "\n".join(vtt_vers_texte(f.read_text(encoding="utf-8", errors="replace"))
                          for f in sorted(Path(dossier).glob(f"{video_id}.*.vtt")))
 
@@ -322,8 +349,7 @@ class Outils:
         if not self.cfg.get("whisper_cmd"):
             return None
         audio = f"{dossier}/{video_id}.mp3"
-        self._lancer([self.cfg["yt_dlp"], *self.cfg.get("yt_dlp_options", []), "-x", "--audio-format", "mp3", "-o", f"{dossier}/{video_id}.%(ext)s",
-                      f"https://www.youtube.com/watch?v={video_id}"], 900)
+        self._yt(["-x", "--audio-format", "mp3", "-o", f"{dossier}/{video_id}.%(ext)s", f"https://www.youtube.com/watch?v={video_id}"], 900)
         self._lancer([self.cfg["whisper_cmd"], audio, "--model", self.cfg.get("whisper_model", "small"),
                       "--output_format", "txt", "--output_dir", str(dossier)], 3600)
         txt = Path(dossier) / f"{video_id}.txt"
@@ -338,8 +364,7 @@ class Outils:
             deja = self.cache.video(video_id, cfg["format_video"])
             if deja:
                 return deja
-        self._lancer([self.cfg["yt_dlp"], *self.cfg.get("yt_dlp_options", []), "-f", cfg["format_video"], "-o", f"{dossier}/{video_id}.%(ext)s",
-                      f"https://www.youtube.com/watch?v={video_id}"], 1800)
+        self._yt(["-f", cfg["format_video"], "-o", f"{dossier}/{video_id}.%(ext)s", f"https://www.youtube.com/watch?v={video_id}"], 1800)
         fichiers = [f for f in Path(dossier).glob(f"{video_id}.*") if f.suffix not in (".vtt", ".part", ".txt", ".mp3")]
         if not fichiers:
             raise RuntimeError("vidéo non téléchargée")
@@ -373,8 +398,7 @@ class Outils:
 
     def hauteurs(self, video_id):
         """Hauteurs (en pixels) des formats vidéo proposés par YouTube (`yt-dlp -F`), triées ; [] si illisible."""
-        sortie = self._lancer([self.cfg["yt_dlp"], *self.cfg.get("yt_dlp_options", []), "-F",
-                               f"https://www.youtube.com/watch?v={video_id}"], 120)
+        sortie = self._yt(["-F", f"https://www.youtube.com/watch?v={video_id}"], 120)
         return sorted({int(h) for _, h in re.findall(r"\b(\d{3,4})x(\d{3,4})\b", sortie)}, key=int)
 
     def reduire(self, png, largeur):
@@ -690,9 +714,11 @@ def traiter_video(vid, meta, outils, config, lectures, whisper_actif, jour):
                     etat = "fait" if texte.strip() else "absent"
         except OutilAbsent:
             raise
+        except pc_reseau.YoutubeOccupe as e:      # 05/12 : un autre PC tient le jeton YouTube (ou anti-bot signalé) : rien n'est marqué
+            return lectures, "occupe", f"{vid} : {e} ; sous-titres reportés au prochain passage"
         except Exception as e:  # une vidéo en erreur ne bloque pas les autres
             if est_429(e):  # YouTube limite le débit : vidéo reportée au prochain passage (rien n'est marqué)
-                return lectures, "reporte", f"{vid} : 429 / anti-bot YouTube, reportée au prochain passage"
+                return lectures, "reporte", f"{vid} : 429 / anti-bot YouTube ({nature_blocage(e)}), reportée au prochain passage"
             return lectures, "erreur", f"{vid} : {e}"
     if texte.strip():
         nouvelles, _ = lectures_texte(meta, [("sous-titres", texte)], config)
@@ -1040,9 +1066,11 @@ def traiter_images(vid, meta, outils, config, lectures, pc, jour, journal=lambda
                 apres(chemin, tmp)
         except OutilAbsent:
             raise
+        except pc_reseau.YoutubeOccupe as e:          # 05/12 : jeton YouTube pris par un autre PC ou anti-bot signalé : reportée, sans anti-bot
+            return lectures, f"{vid} : {e} ; reportée au prochain passage", "occupe"
         except Exception as e:
             if est_429(e):
-                return lectures, f"{vid} : 429 / anti-bot YouTube (téléchargement), reportée au prochain passage", True
+                return lectures, f"{vid} : 429 / anti-bot YouTube (téléchargement : {nature_blocage(e)}), reportée au prochain passage", True
             return lectures, f"{vid} : images : {e}", False
     # v15 : GB sans aucun écran reconnu après le tri 4 : libellés de la langue inconnus, la vidéo reste `en_cours`
     if "gb" in meta.get("mode_guess", []) and pc.get("tri4") in ("fait", "inutile") and not any(
@@ -1195,9 +1223,12 @@ def rattrapage_rotation(d, outils, journal, horloge=time.monotonic, fin=None, cf
                 chemin = outils.telecharger(vid, tmp)
             except OutilAbsent:
                 raise
+            except pc_reseau.YoutubeOccupe as e:
+                journal(f"  {vid} : {e} ; rattrapage reporté")
+                return faits, False
             except Exception as e:
                 if est_429(e):
-                    journal(f"  {vid} : 429 / anti-bot YouTube, rattrapage reporté")
+                    journal(f"  {vid} : 429 / anti-bot YouTube ({nature_blocage(e)}), rattrapage reporté")
                     return faits, True
                 journal(f"  {vid} : téléchargement impossible ({e})")
                 continue
@@ -1277,6 +1308,9 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
     t_debut_passage = horloge()
     d, config = d or Donnees(), config or charger_config()
     outils = outils or Outils(config["pc"])
+    if reseau is not None and hasattr(reseau, "jeton_youtube") and getattr(outils, "jeton", "absent") is None:
+        outils.jeton = reseau.jeton_youtube          # 05/12 : un seul PC du réseau appelle yt-dlp à la fois (même compte YouTube)
+        outils.journal = journal or (lambda m: None)
     journal, dormir = journal or (lambda m: None), dormir or (lambda s: None)
     alertes, jour = [], instant.astimezone(PARIS).date().isoformat()
     if git:
@@ -1429,6 +1463,9 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
                     alertes.append(avert)
                     if bloquante(avert):
                         bloquantes.append(avert)
+                if etat == "occupe":   # 05/12 : jeton YouTube pris par un autre PC ou anti-bot signalé : on s'arrête, sans pause ni anti-bot
+                    st_429 = True
+                    break
                 if etat == "reporte":  # 429 : on s'arrête, YouTube limite le débit de cette adresse
                     st_429 = True       # v51 : un 429 des sous-titres seuls n'est plus un anti-bot (ni pause ni passage incomplet) quand les images continuent
                     if not (cfg_img["actif"] if images is None else images):
@@ -1559,6 +1596,8 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
                     if any(l["video_id"] == vid and l.get("score") is not None for l in lectures) and not etat.get("libelles_inconnus"):
                         processed[vid]["status"] = "termine"
                 sauver()
+                if reporte == "occupe":         # 05/12 : un autre PC télécharge depuis trop longtemps ou anti-bot signalé : on rend la main
+                    break
                 if reporte:
                     antibot = img_429 = True
                     alertes.append("429 / anti-bot YouTube : images arrêtées pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h)")
