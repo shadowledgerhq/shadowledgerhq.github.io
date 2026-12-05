@@ -19,7 +19,7 @@ RACINE = Path(__file__).resolve().parent.parent
 MOTS_AUTRE_SEMAINE = re.compile(r"semaine pr[ée]c[ée]dente|autre semaine|peut dater d|dater? du \d|date du \d", re.I)
 MOTS_ELEMENT = r"(?:Eau|Ténèbres|Tenebres|Feu|Lumière|Lumiere|Vent|Water|Dark|Fire|Light|Wind)"
 ELEMENT_IMAGE = re.compile(rf"{MOTS_ELEMENT}[^.;|]{{0,25}}(?:au HUD|à l'écran|sur l'image)|(?:au HUD|HUD)\s*:?\s*{MOTS_ELEMENT}", re.I)
-EXCUSES_ELEMENT = re.compile(r"suppos|non confirm|calibr", re.I)
+EXCUSES_ELEMENT = re.compile(r"suppos|non confirm|calibr|était une erreur|erreur de lecture", re.I)
 PREUVE = re.compile(r"preuve\s*:", re.I)
 
 

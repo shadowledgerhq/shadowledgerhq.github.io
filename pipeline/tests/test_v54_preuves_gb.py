@@ -193,3 +193,34 @@ def test_raiden_results_pt_sur_apres_reconnaissance_du_boss():
     assert ecrans.controle_results_sans_hunter_rank(lec, None, charger_config())[0] is True
     assert ecrans.controle_results_sans_hunter_rank({**lec, "stage": None}, None, charger_config())[0] is False
     assert 6_526_317_053_761 + sum(x for x in d["hunter_ranks"] if x) + 452_214_872_812 == 18_045_346_236_195
+
+
+def test_element_hors_faiblesses_du_boss_jamais_sur():
+    import elements
+    cfg = {"gb": {"faiblesses_boss": {"2026-12-03": {"elements": ["dark", "fire"]}}}, "elements_hud": {"non_fiables_avant_relecture": ["water"]}}
+    def run(el, src="ecran", mode="gb"):
+        return {"mode": mode, "element": el, "element_source": src, "notes": [], "detail": {"hunter_ids": ["h"]}}
+    eau, feu, titre, inconnu = run("water"), run("fire"), run("water", "titre"), run(None, None)
+    elements.controler_faiblesses([eau, feu, titre, inconnu], "2026-12-03", cfg)
+    assert eau["_contradiction"] and "autre semaine probable" in eau["notes"][0]
+    assert not any(r.get("_contradiction") for r in (feu, titre, inconnu))
+    autre = run("water")
+    elements.controler_faiblesses([autre], "2026-11-26", cfg)          # semaine non configurée : aucun effet
+    assert not autre.get("_contradiction")
+
+
+def test_etiquette_hud_water_non_fiable_ne_demote_pas():
+    import elements
+    cfg = {"gb": {"faiblesses_boss": {"2026-12-03": {"elements": ["dark", "fire"]}}}, "elements_hud": {"non_fiables_avant_relecture": ["water"]}}
+    r = {"mode": "gb", "element": "water", "element_source": "ecran", "notes": [], "detail": {}}
+    elements.controler_faiblesses([r], "2026-12-03", cfg)
+    assert not r.get("_contradiction")
+
+
+def test_teinte_des_tenebres_d_ahmad_n_est_plus_de_l_eau():
+    """HUD qXP0zbsJjxw (Ténèbres confirmé par Alexis) : teintes mesurées 247-252°."""
+    import elements_hud
+    from donnees import charger_config
+    t = charger_config()["elements_hud"]["teintes"]
+    assert {elements_hud.classer_teinte(h, t) for h in (247, 248, 249, 252)} == {"dark"}
+    assert elements_hud.classer_teinte(50, t) == "light" and elements_hud.classer_teinte(4, t) == "fire"

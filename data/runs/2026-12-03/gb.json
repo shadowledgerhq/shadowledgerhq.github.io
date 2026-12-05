@@ -1,5 +1,62 @@
 [
   {
+    "run_id": "gb-2026-12-03-pqw3q_sOO9U",
+    "week": "2026-12-03",
+    "mode": "gb",
+    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
+    "player": "RaidenShadow",
+    "channel": "RaidenShadow",
+    "video_id": "pqw3q_sOO9U",
+    "video_ids": [
+      "pqw3q_sOO9U",
+      "xwvJCnBHrqU"
+    ],
+    "published_at": "2026-12-03T03:03:34+01:00",
+    "lang": "pt-BR",
+    "score": {
+      "total": 347,
+      "runs": [
+        175,
+        172
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "video-complete",
+    "exact": false,
+    "confidence": "sur",
+    "rank": 1,
+    "notes": "publiée juste après le reset : semaine précédente ?; RC de la zone amputé du 1er chiffre : texte entier retenu; écart OCR zone/image : rage_count; RC rejeté du vote (inférieur au RC du HUD 153) : 115; lecture fusionnée (5 images); contrôle sans Hunter Rank : boss illisible; RC cohérent avec les dégâts (attendu ≈ 175); vérifié par Alexis (captures de l'écran Results par Alexis, 2026-12-04); lecture fusionnée (6 images); compteur animé; conflit de lecture : player_score; RC cohérent avec les dégâts (attendu ≈ 172); promu sûr (preuves convergentes v54) : RC 172 = titre/description + RC lu à l'écran (5 image(s)) + courbe RC/dégâts (attendu ≈ 172); élément associé titre + chasseurs; boss non contrôlé",
+    "runs_detail": [
+      {
+        "video_id": "pqw3q_sOO9U",
+        "published_at": "2026-12-03T03:03:34+01:00",
+        "t": 212,
+        "stage": null,
+        "team": null,
+        "score_source": "video-complete",
+        "exact": false,
+        "damage": 18045346236195,
+        "damage_exact": true,
+        "element": "fire",
+        "element_source": "titre+ecran"
+      },
+      {
+        "video_id": "xwvJCnBHrqU",
+        "published_at": "2026-12-03T12:57:30+01:00",
+        "t": 232,
+        "stage": null,
+        "team": null,
+        "score_source": "video-complete",
+        "exact": false,
+        "damage": 15312361051741,
+        "damage_exact": false,
+        "element": "dark",
+        "element_source": "titre",
+        "hud_rage_count": null
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-03-wJ6zC6RxXow",
     "week": "2026-12-03",
     "mode": "gb",
@@ -22,7 +79,7 @@
     "score_source": "video-complete",
     "exact": false,
     "confidence": "sur",
-    "rank": 1,
+    "rank": 2,
     "notes": "contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); contrôle sans Hunter Rank : Player's Score illisible; RC cohérent avec les dégâts (attendu ≈ 205); promu sûr (preuves convergentes v54) : RC 205 = titre/description + RC lu à l'écran (1 image(s)) + courbe RC/dégâts (attendu ≈ 205); une seule run; boss non contrôlé",
     "runs_detail": [
       {
@@ -63,7 +120,7 @@
     "score_source": "debut-fin",
     "exact": false,
     "confidence": "sur",
-    "rank": 2,
+    "rank": 3,
     "notes": "lecture fusionnée (8 images); conflit de lecture : player_score; RC choisi par cohérence avec les dégâts : 188 (attendu ≈ 188); vérifié par Alexis (captures de l'écran Results par Alexis, 2026-12-04); une seule run; boss non contrôlé",
     "runs_detail": [
       {
@@ -80,47 +137,6 @@
         "element_source": "titre",
         "hud_rage_count": 160,
         "damage_source": "hud"
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-03-pqw3q_sOO9U",
-    "week": "2026-12-03",
-    "mode": "gb",
-    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
-    "player": "RaidenShadow",
-    "channel": "RaidenShadow",
-    "video_id": "pqw3q_sOO9U",
-    "video_ids": [
-      "pqw3q_sOO9U"
-    ],
-    "published_at": "2026-12-03T03:03:34+01:00",
-    "lang": "pt-BR",
-    "score": {
-      "total": 175,
-      "runs": [
-        175
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "sur",
-    "rank": 3,
-    "notes": "publiée juste après le reset : semaine précédente ?; score provisoire (titre) : Rage: 175; RC cohérent avec les dégâts (attendu ≈ 175); vérifié par Alexis (captures de l'écran Results par Alexis, 2026-12-04); groupes inconnus : 2e run non additionnée (172, xwvJCnBHrqU); une seule run; boss non contrôlé",
-    "runs_detail": [
-      {
-        "video_id": "pqw3q_sOO9U",
-        "published_at": "2026-12-03T03:03:34+01:00",
-        "t": null,
-        "stage": null,
-        "team": null,
-        "score_source": "titre",
-        "exact": false,
-        "damage": 18045346236195,
-        "damage_exact": true,
-        "element": null,
-        "element_source": null
       }
     ]
   },
@@ -149,7 +165,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "lecture fusionnée (5 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score 90696962246 hors de [Points HUD 52453301289950 ; × 1.02]; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; élément du titre contredit par l'écran; écart OCR zone/image : rage_count; lecture fusionnée (10 images); conflit de lecture : hunter_rank_6; RC cohérent avec les dégâts (attendu ≈ 191); promu sûr (preuves convergentes v54) : RC 191 sur 10 images + Final Score sur 10 images + courbe RC/dégâts (attendu ≈ 191); élément associé titre + chasseurs; boss non contrôlé",
+    "notes": "lecture fusionnée (5 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score 90696962246 hors de [Points HUD 52453301289950 ; × 1.02]; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; écart OCR zone/image : rage_count; lecture fusionnée (10 images); conflit de lecture : hunter_rank_6; RC cohérent avec les dégâts (attendu ≈ 191); promu sûr (preuves convergentes v54) : RC 191 sur 10 images + Final Score sur 10 images + courbe RC/dégâts (attendu ≈ 191); élément associé titre + chasseurs; boss non contrôlé",
     "runs_detail": [
       {
         "video_id": "rKg3N0mbB1s",
@@ -161,8 +177,8 @@
         "exact": false,
         "damage": 90696962246,
         "damage_exact": true,
-        "element": "water",
-        "element_source": "ecran",
+        "element": "dark",
+        "element_source": "titre+ecran",
         "hud_rage_count": 167
       },
       {

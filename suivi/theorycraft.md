@@ -21,7 +21,7 @@
 - mp4 BOT 26/11 avec theorycraft rendus (fichiers du projet) ; reste : `team` vertical sous le mot-clé → Code. SPEC_OPTIM v2 (`videos/_optim/`, inventaire de tous les leviers de la base) envoyée à Code le 03/12
 - Optim v2 lue (03/12) : modèle non fidèle (12,7 s), seuls des Δ relatifs tiennent ; équipe Thalia : −0,33 s médian, non démontré
 - Theorycraft chiffré (03/12) : theorycraft.md §8 rotation à la seconde (M/S/E), §9 chaque changement chiffré ; scènes `tc_rotation` et `tc_changements` (5 lignes max avec note) ; mp4 horizontal 191 s rendus. Attendu : Lee Bora au simulateur (Code §8), valeur Beste (BDD §9)
-- GB/POC 03/12 relus le 05/12 contre gb.json/poc.json : SNG 386 (Eau 195 + Feu 191) et Eden 178 ajoutés (à vérifier), Ahmad1195 non classé à tort (« Eau » = violet Ténèbres mal classé ; corrigé le 05/12 : Ténèbres 205, ex aequo provisoire du rang 1, à vérifier), conversion +5,8 % = +1 RC sur 9 points (5 écrans), Jerim Yung = Jung Yerim dans la base ; POC : 1 vidéo palier 4 (à vérifier) ; video.json + script.md régénérés
+- GB/POC 03/12 relus le 05/12 contre gb.json/poc.json : SNG 386 (Eau 195 + Feu 191) et Eden 178 ajoutés (à vérifier), Ahmad1195 205 Ténèbres vérifié sur captures d'Alexis (96,36 T, groupe = celui de slagate, identification à l'œil), éléments Ténèbres + Feu vus à l'écran, successeur présent en GB, conversion +5,8 % = +1 RC sur 9 points (5 écrans), Jerim Yung = Jung Yerim dans la base ; POC : 1 vidéo palier 4 (à vérifier) ; video.json + script.md régénérés
 - SPEC_OPTIM §8 (POC/GB, dégâts en temps fixe) → Code, à coder après relevés PC ; BOT §9 : Lee Bora −0,89 s non robuste
 ## Besoin d'Alexis
 - Avis sur la vidéo d'essai (rythme, lisibilité)
