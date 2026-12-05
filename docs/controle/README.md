@@ -14,7 +14,7 @@ Tâche planifiée Claude « Contrôle SLA quotidien », chaque jour à 08:21 (Pa
 4. Critère de gel n° 3 : seuls les passages planifiés sur semaine non vide comptent ; état avant le jeudi.
 5. Classements publiés (`poc.json`, `bot.json`, `gb.json` ; HOTM arrêté le 28/11) : checklist Classements du skill (tri, une ligne par chaîne, `rank` seulement sur `sur`, écarts improbables) ; POC : ordre palier, Goal Progress, Rank Score (CONTEXTE §3).
 6. Erreurs bloquantes, JSON abîmés, conflits git notés dans les rapports.
-7. Pause anti-bot : `data/pc_pause_antibot.json` (absent = pas de pause) ; une pause affichée alors qu'un passage a téléchargé = incohérence à signaler.
+7. Pause anti-bot : `data/pc_pause_antibot.json` (absent, ou `jusqu_a` dans le passé = pas de pause ; un fichier périmé n'est pas une alerte) ; une pause affichée alors qu'un passage a téléchargé = incohérence à signaler.
 8. Santé du dépôt : dernières exécutions des workflows (`git log` des commits `données:` et fusions ; échec de `Contrôle de la base` ou `Contrôle du site` = alerte), `python3 pipeline/check_db.py` (0 erreur), cohérence `_rapport.md` ↔ lignes des classements (même nombre de lignes).
 
 9. Réseau des 3 PC (perso, lycée, boulot) : lancer `python3 pipeline/controle_reseau.py` (lit `docs/etat_pc.md`, `data/pcs/*.json`, `processed.json` ; sans réseau). Il donne le verdict, la dernière activité et le dernier passage poussé par PC, les erreurs (yt-dlp/ffmpeg/tesseract/anti-bot/git), les verrous bloqués, les classements POC/BOT/GB présents et les vidéos `en_cours`. Compléter à la main seulement si `docs/etat_pc.md` date de plus de 5 h (workflow « État des PC » en panne) ou si un PC principal est muet.
