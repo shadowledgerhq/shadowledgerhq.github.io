@@ -1,6 +1,6 @@
 # Theorycraft GB — Dargo, la Corne de la mer azur (semaine du 03/12/2026)
 
-Fiche interne, rien de publiable (règle d'Alexis du 03/12). Même démarche que BOT S20-4 (`videos/2026-11-26/bot/theorycraft.md` §8-9). Rédigée le 03/12/2026 sans le PC ; révisée le 04/12 ; **relue le 05/12/2026** contre `data/runs/2026-12-03/gb.json` et `_lectures.json` (passage PC du 05/12 00:31) : SNG et Eden ajoutés, Ahmad1195 relu sur les captures d'Alexis (run de cette semaine, groupe Ténèbres), conversion RC refaite sur 9 points, Jerim Yung retrouvée dans la base. Toujours aucun build GB lu, aucun BOT classé cette semaine.
+Fiche interne, rien de publiable (règle d'Alexis du 03/12). Même démarche que BOT S20-4 (`videos/2026-11-26/bot/theorycraft.md` §8-9). Rédigée le 03/12/2026 sans le PC ; révisée le 04/12 ; **relue le 05/12/2026** (alignée sur `gb.json` de 19 h Paris : seuls RaidenShadow 347 et not rimuru play 188 sont « sûrs » ; Willian est « à vérifier », sans rang) contre `data/runs/2026-12-03/gb.json` et `_lectures.json` (passage PC du 05/12 00:31) : SNG et Eden ajoutés, Ahmad1195 relu sur les captures d'Alexis (run de cette semaine, groupe Ténèbres), conversion RC refaite sur 9 points, Jerim Yung retrouvée dans la base. Toujours aucun build GB lu, aucun BOT classé cette semaine.
 Étiquettes : **M** = mesuré (écran Results, `data/runs/`) ; **S** = sourcé (texte du jeu dans `data/db/`, note Netmarble, page slagate datée) ; **E** = estimé ou déduit, à vérifier.
 
 ## 1. Règles qui changent tout par rapport au BOT
@@ -16,27 +16,30 @@ Fiche interne, rien de publiable (règle d'Alexis du 03/12). Même démarche que
 
 ## 2. Convertir un % de dégâts en RC (M + E, refait le 05/12)
 Points du 03/12 (Final Score du groupe, `data/runs/2026-12-03/gb.json`, `_lectures.json`) :
-- **lus à l'écran** (6, Results ou sélection du groupe) : 175 RC = 18,0 T (RaidenShadow) ; 178 = 21,3 T (Eden, à vérifier : somme des scores ≠ Final Score d'un chiffre) ; 188 = 37,5 T (not rimuru play) ; 191 = 45,0 T (SNG, Feu, à vérifier) ; 205 = 97,2 T (Willian) ; 205 = 96,36 T (Ahmad1195, écran de sélection du groupe, captures d'Alexis du 05/12, `Capture d'écran 2026-12-05 0730-0735`) ;
-- **titres ou HUD** (3, plus faibles) : 172 = 15,3 T (titre) ; 195 ≈ 52,5 T (SNG, Ténèbres d'après le titre « Fire Dark » ; HUD violet, supposé Ténèbres ; HUD à 0,9 s de la fin ; le Final Score lu, 90,7 G, est très probablement une erreur d'OCR (E : 500 fois sous le HUD)) ; 202 = 83,4 T (titre).
+- **lus à l'écran** (7, Results ou sélection du groupe ; exact = chiffre complet, ≈ = non exact) : 175 RC = 18,0 T (RaidenShadow) ; 178 = 21,3 T (Eden, à vérifier : somme des scores ≠ Final Score d'un chiffre) ; 188 = 37,5 T (not rimuru play) ; 191 = 45,0 T (SNG, Feu, à vérifier) ; 205 = ≈ 97,2 T (Willian, Ténèbres ; dégâts non exacts, 1 image) ; 205 = 96,36 T (Ahmad1195, écran de sélection du groupe, captures d'Alexis du 05/12, `Capture d'écran 2026-12-05 0730-0735`) ;
+- **titres ou HUD** (2, plus faibles) : 172 = ≈ 15,3 T (RaidenShadow, Ténèbres ; lu sur 6 images, non exact) ; 195 ≈ 52,5 T (SNG, Ténèbres d'après le titre « Fire Dark » ; HUD violet, supposé Ténèbres ; HUD à 0,9 s de la fin ; le Final Score lu, 90,7 G, est très probablement une erreur d'OCR (E : 500 fois sous le HUD)) ; 202 = 83,39 T exact (Willian, Feu, lu sur 2 images : `gb.json` 05/12 ; le titre le donnait déjà).
 Ajustement exponentiel : **+5,8 % de dégâts ≈ +1 RC** entre 172 et 205 RC, que l'on prenne les points d'écran seuls ou les 9 (5,76 %) ; écart ≤ 2,1 % sur chaque point, sauf le HUD de SNG (−5 %, normal : ce n'est pas le score final). Formule : **RC ≈ 172 + ln(dégâts / 15,3 T) / 0,056**.
 Les 7 points du 26/11 (189 à 203 RC, Eau et Feu) tombent sur la même courbe à ≤ 3,5 % près : la conversion ne dépend ni de la semaine ni de l'élément (M, Dargo seulement). L'ancienne pente (+5,5 %, 26/11 seul) est remplacée.
 Règle de lecture (E) : un levier qui donne +x % de dégâts au groupe vaut ≈ ln(1 + x) / 0,056 RC. +5 % ≈ +0,9 RC ; +10 % ≈ +1,7 RC ; +20 % ≈ +3,2 RC.
 Limites : un buff qui touche une partie des dégâts (ex. : seulement SJW) vaut moins que son % ; hors de 172-205 RC, extrapolation.
 
-## 2 bis. Ce que dit le classement du 03/12 (relu le 05/12 ; aucun score « sûr » n’est figé, la semaine n’est pas gelée)
-| Joueur | Groupe(s) | Dégâts | Statut (`gb.json`, 05/12) |
-|---|---|---|---|
-| Willian (rang 1) | Ténèbres 205 RC (élément du titre) ; Feu 202 RC (même titre) | 97,2 T ; 83,4 T | 205 sûr (Results lu, RC sur une seule image) ; 202 lu dans le titre, non additionné |
-| not rimuru play (rang 2) | Ténèbres 188 RC | 37,5 T | sûr (captures d'Alexis, 04/12) |
-| RaidenShadow (rang 3) | Feu 175 RC ; Ténèbres 172 RC (autre vidéo) | 18,0 T ; 15,3 T | 175 sûr (captures d'Alexis ; publiée 2 h après le reset) ; 172 lu dans le titre |
-| SNG (non classé) | Ténèbres 195 RC (titre ; HUD violet, supposé Ténèbres) + Feu 191 RC = **386** (même vidéo) | ≈ 52,5 T (HUD) ; 45,0 T | **à vérifier** : Final Score de la run Ténèbres mal lu ; l'ancienne « contradiction titre/écran » (« Eau ») était une erreur de lecture de couleur (05/12) |
-| Ahmad1195 (ex aequo 205) | **Ténèbres** 205 RC (Groupe 1) ; 2e groupe non vu | **96,36 T** (96 364 870 583 862) | **vérifié** sur les captures d'Alexis du 05/12, `Capture d'écran 2026-12-05 0730-0735` ; run de cette semaine (confirmé par Alexis). `gb.json` le garde encore « à vérifier » (Classements). L'« Eau » lue au HUD par le PC était une erreur : les icônes sont Ténèbres. |
-| Eden(이든) (non classé) | Feu 178 RC | 21,3 T | à vérifier (Results lu, contrôle de somme en échec) |
+## 2 bis. Ce que dit le classement du 03/12 (aligné le 05/12 sur `gb.json` de ~19 h Paris ; la semaine n'est pas gelée)
+Colonnes run 1 / run 2 = RC de chaque groupe ; dégâts « exact » = chiffre complet lu, « ≈ » = non exact. **Seuls RaidenShadow et not rimuru play sont « sûrs » et classés** ; tous les autres sont « à vérifier », sans rang, même s'ils dépassent 347.
+| Joueur | Rang | Run 1 | Run 2 | Total RC | Dégâts (run 1 ; run 2) | Statut (`gb.json`) |
+|---|---|---|---|---|---|---|
+| RaidenShadow | **1** | Feu 175 | Ténèbres 172 | **347** | 18,05 T exact ; ≈ 15,31 T | **sûr** (captures d'Alexis du 04/12 ; run 2 promue sûre par preuves convergentes) |
+| not rimuru play | **2** | Ténèbres 188 | (une seule run) | **188** | 37,51 T exact | **sûr** (captures d'Alexis du 04/12) |
+| Willian | — | Ténèbres 205 | Feu 202 | 407 | ≈ 97,20 T ; **83,39 T exact** | **à vérifier** : run 1 (205) promue par preuves convergentes mais l'autre run non confirmée ; Final Score Feu hors de la fourchette du HUD ; RC lu sur une seule image ; boss non contrôlé |
+| SNG | — | Ténèbres 195 | Feu 191 | 386 | non lu (Final Score Ténèbres mal lu ; HUD ≈ 52,5 T, E) ; ≈ 44,96 T | **à vérifier** |
+| Ahmad1195 | — | Ténèbres 205 | (2e groupe non vu) | 205 | ≈ 96,3 T dans `gb.json` ; 96,36 T lu sur les captures d'Alexis du 05/12 | **à vérifier** dans `gb.json` ; run de cette semaine (confirmé par Alexis) ; l'« Eau » du HUD était une erreur de lecture de couleur |
+| Black Thunder X | — | Feu 189 | — | 189 | non lu | **à vérifier** |
+| Eden(이든) | — | Feu 178 | — | 178 | ≈ 21,28 T | **à vérifier** (contrôle de somme en échec) |
+Éléments de la semaine : Ténèbres + Feu (Netmarble 14-110997 du 19/11 : Feu fixe, Ténèbres = 3e semaine de la séquence ; mêmes éléments que les titres). Pas de groupe Eau ici.
 Ce que ça change (E sauf mention) :
-1. **Ténèbres > Feu au sommet** : chez Willian, le groupe Ténèbres fait +16,5 % de dégâts (= +3 RC) de plus que le groupe Feu (titre, 202 non lu à l’écran). Cohérent avec slagate (Ténèbres « 205+ », Feu « 200+ »). Chez RaidenShadow c'est l'inverse (Feu +3 RC) : l'élément fort dépend du compte. Conseil par défaut : le meilleur groupe sur l'élément où le compte a son Buster et ses armes de SJW les plus montés.
-2. **L'écart vient du compte, pas de la composition** : 205 contre 188 RC = ×2,6 de dégâts ; 205 contre 175 = ×5,4. Les leviers du §8 valent chacun +1 à +3 RC (E) : ils départagent le haut du classement, ils ne comblent pas 17 RC.
-3. Total d'un joueur = somme de ses 2 groupes : Willian 407 possibles (202 lu dans le titre seulement), **SNG 386** (deux écrans Results lus dans la même vidéo, à vérifier), RaidenShadow 347 (172 du titre). Si SNG est confirmé, il est le seul total « 2 groupes » lu à l'écran ; Willian ne passe devant que si son 202 est lu à l'écran.
-4. Priorité de lecture des builds : Willian (205 sûr), puis SNG (rKg3N0mbB1s : 2 groupes dans une vidéo, Ténèbres + Feu), puis not rimuru play et RaidenShadow (sûrs, mais 17 à 30 RC plus bas). Ahmad1195 : composition déjà visible sur la capture (§4 bis).
+1. **Ténèbres > Feu chez Willian** : ≈ 97,20 T contre 83,39 T (exact), soit ≈ +16,6 % de dégâts (≈ +3 RC). Cohérent avec slagate (Ténèbres « 205+ », Feu « 200+ »). Chez RaidenShadow c'est l'inverse (Feu 175 > Ténèbres 172) : l'élément fort dépend du compte. Conseil par défaut : le meilleur groupe sur l'élément où le compte a son Buster et ses armes de SJW les plus montés.
+2. **L'écart vient du compte, pas de la composition** : 205 contre 188 RC = ≈ ×2,6 de dégâts ; 205 contre 175 = ×5,4. Les leviers du §8 valent chacun +1 à +3 RC (estimation) : ils départagent le haut du classement, ils ne comblent pas 17 RC.
+3. **Totaux de deux groupes** : RaidenShadow 347 est le seul total « 2 groupes » sûr. Willian (407) et SNG (386) sont plus hauts mais **à vérifier** : tant qu'ils ne sont pas confirmés, ils n'ont pas de rang et ne détrônent pas RaidenShadow.
+4. Priorité de lecture des builds : Willian (205 + 202, vidéo wJ6zC6RxXow), puis SNG (rKg3N0mbB1s), puis Ahmad1195 (composition déjà visible, §4 bis), puis RaidenShadow et not rimuru play (sûrs, mais plus bas ou un seul groupe).
 
 ## 3. Ce que chaque soutien garde ou perd en GB (S, valeurs A0 sauf mention)
 | Chasseur (équipe slagate) | Perdu (porté par le soutien) | Gardé |
@@ -95,8 +98,8 @@ Conséquence (E) : en GB, les set 8 pièces déclenchés par le **soutien** (Cha
 1. Groupe Ténèbres : garder Thalia en équipe A **avec Agnes Rivera** : Venerata (+20 % ATQ permanent sur Agnes, S) n'existe qu'avec un Buster Ténèbres. Sur les seuls dégâts d'Agnes (part inconnue), +20 % ATQ < +20 % dégâts.
 2. Ne pas juger un soutien GB sur son soutien : Lee Bora perd +12 % ATQ/crit sur SJW. Si SJW fait l'essentiel des dégâts du groupe (« SJW DPS » chez slagate), c'est ≈ −1 à −2 RC face à un soutien dont le bonus passe par l'ultime (estimation grossière via §2, part de SJW non mesurée).
 3. Groupe Feu : Esil Radiru vaut plus en GB qu'ailleurs (cumul sans plafond). Si les 6 alliés comptent : +9 % ATQ et +12 % pénétration de plus que le plafond normal pour son équipe (≈ +1,5 à +2 RC, E). Le groupe Feu étant 3 RC sous le Ténèbres chez Willian, c'est le groupe où un levier compte le plus pour le total.
-4. Accumulateur : Dargo résiste à l'accumulation ; mesurer le temps passé en surcharge sur la meilleure vidéo GB (PC) : c'est le multiplicateur que Sian A2 (+20 %) et Christopher Reed (Touchdown +15 %, 90 s) attendent. Vidéo à utiliser : wJ6zC6RxXow (Willian, Ténèbres 205).
-5. Égalité Willian / Ahmad1195 à 205 RC, tous deux en Ténèbres : 97,20 T contre 96,36 T (0,9 %, ≈ 0,15 RC). Règle de départage GB en cas d'égalité : non sourcée (à vérifier, Classements).
+4. Accumulateur : Dargo résiste à l'accumulation ; mesurer le temps passé en surcharge sur la meilleure vidéo GB (PC) : c'est le multiplicateur que Sian A2 (+20 %) et Christopher Reed (Touchdown +15 %, 90 s) attendent. Vidéo à utiliser : wJ6zC6RxXow (Willian, Ténèbres 205 ; statut à vérifier, sert à l'analyse, pas au classement).
+5. Willian et Ahmad1195 sont à 205 RC en Ténèbres (tous deux à vérifier) : ≈ 97,20 T contre 96,36 T (≈ 0,9 %, ≈ 0,15 RC, sous l'incertitude des lectures). Règle de départage GB en cas d'égalité : non sourcée (à vérifier, Classements).
 6. Chez SNG, le groupe Ténèbres (195, à vérifier) dépasse le groupe Feu (191), comme chez Willian. (L'ancienne lecture « groupe Eau hors recommandation » était une erreur de lecture de couleur, 05/12.)
 
 Sources : guide Netmarble p. 138 (`game_rules.json`, vu 16/11) ; notes 14-110997 (19/11/2026) ; slagate.com/en/bdg/60, 61, 62 (lus 03/12/2026) ; `data/db/hunters.json` ; `data/runs/2026-11-26/gb.json` ; `data/runs/2026-12-03/gb.json`, `_lectures.json`, `data/rotations/2026-12-03/_rapport.md` et titres YouTube (relus 05/12) ; slagate.com/en/bdg/60 (maj toujours 22/11, revérifié 04/12).
