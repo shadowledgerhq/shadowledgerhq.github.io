@@ -477,3 +477,10 @@ Un bloc par passage PC, le plus récent en bas, jamais effacé. Le passage GitHu
 - Lancement : planificateur
 - **Pause anti-bot : aucun téléchargement jusqu'au 03/12 12:00 (heure de Paris)**
 - Aucune vidéo traitée (l'adresse du PC est limitée par YouTube : chaque essai prolonge la limite)
+
+<!-- passage-pc pc-weekly 2026-12-05T01:12:14.994841+00:00 -->
+## Passage pc-weekly — 2026-12-05 02:12 (Paris)
+
+- **Passage complet : non** (passage interrompu (PC éteint, fenêtre fermée ou processus tué : aucune erreur enregistrée))
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : passage interrompu (PC éteint, fenêtre fermée ou processus tué : aucune erreur enregistrée)

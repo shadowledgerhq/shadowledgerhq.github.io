@@ -1,4 +1,8 @@
-# Rapport — semaine 2026-11-26 — passage weekly — 2026-12-03 01:46 (Paris)
+# Rapport — semaine 2026-11-26 — passage pc-weekly — 2026-12-05 02:12 (Paris)
+
+- **Passage complet : non** (passage interrompu (PC éteint, fenêtre fermée ou processus tué : aucune erreur enregistrée))
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : passage interrompu (PC éteint, fenêtre fermée ou processus tué : aucune erreur enregistrée)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
