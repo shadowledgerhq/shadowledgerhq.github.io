@@ -1,6 +1,6 @@
 # Contrôle automatique des passages (discussion 7)
 
-Tâche planifiée Claude « Contrôle quotidien Shadow Ledger », chaque jour à 08:00 (Paris), après les passages de la veille. Un rapport par jour : `docs/controle/AAAA-MM-JJ.md` (date du contrôle). Zone de la tâche : elle n'écrit que `docs/controle/` et `suivi/tache-planifiee.md`, sans modifier de code ni de données. Pas de rapport = la tâche n'a pas tourné (à signaler).
+Tâche planifiée Claude « Contrôle quotidien Shadow Ledger », chaque jour à 08:30 (Paris), après les passages de la veille et le passage PC de 08:00. Un rapport par jour : `docs/controle/AAAA-MM-JJ.md` (date du contrôle). Zone de la tâche : elle n'écrit que `docs/controle/` et `suivi/tache-planifiee.md`, sans modifier de code ni de données. Pas de rapport = la tâche n'a pas tourné (à signaler).
 
 ## Horaires contrôlés (05/12/2026, heure de Paris)
 - GitHub Actions (départ possible avec ~45 min de retard) : midi 12:00 ; daily 18:00 ; weekly jeudi 01:00 ; veille Netmarble + slagate 11:45 et 23:45 ; état des PC 06:45 et 18:45 (hiver ; 07:45 et 19:45 en été) + à chaque note de PC poussée.
@@ -20,9 +20,27 @@ Tâche planifiée Claude « Contrôle quotidien Shadow Ledger », chaque jour à
 
 9. Réseau des 3 PC (perso, lycée, boulot) : lancer `python3 pipeline/controle_reseau.py` (lit `docs/etat_pc.md`, `data/pcs/*.json`, `processed.json` ; sans réseau). Il donne le verdict, la dernière activité et le dernier passage poussé par PC, les erreurs (yt-dlp/ffmpeg/tesseract/anti-bot/git), les verrous bloqués, les classements POC/BOT/GB présents et les vidéos `en_cours`. Compléter à la main seulement si `docs/etat_pc.md` date de plus de 5 h (workflow « État des PC » en panne) ou si un PC principal est muet.
 
+10. Veille Netmarble/slagate : dernier passage de `veille-netmarble.yml` (11:45 / 23:45, `git log` + fichiers `data/veille/`), nouveautés (lire seulement `a_traiter.md` et le diff depuis la veille), erreurs du workflow ou dates « None ».
+11. Changements du dépôt depuis la veille : `git log --since=yesterday --oneline` (résumé en 2-3 lignes par auteur/branche), nouvelles branches `claude/*` et `verrou/*`, PR ouvertes ou fusions auto échouées. Lecture ciblée, pas de relecture du code.
+12. Tâches des 3 PC vs calendrier (`docs/contexte/06-calendrier.md`) : à partir de `controle_reseau.py` et `docs/etat_pc.md`, vérifier que chaque PC a tourné aux horaires attendus (perso 08/16/00 h, mercredi 22 h ; boulot 2 h de 08 à 22 h ; lycée 2 h de 09 à 23 h) et signaler tout écart ou horaire non conforme au calendrier.
+
+## Jeudi : audit complet
+Appliqué en plus des points 1 à 12 quand la date du jour est un **jeudi** (Paris). Modèle : check-up du 05/12/2026 (`/mnt/project-files/checkup/` du Projet, ou rapport précédent du jeudi). Rapport jusqu'à **60 lignes** (verdict en tête, puis [V] vérifié / [H] supposé). Lecture ciblée : seulement ce qui a changé depuis le dernier audit (`git diff --stat` depuis la date du dernier audit), sauf pour les contrôles automatiques ci-dessous.
+- Tests : `pip install opencv-python-headless` puis `python3 -m pytest -q pipeline/tests` ; relancer seulement les échecs. `python3 pipeline/check_db.py` (0 erreur).
+- Validité : tous les `*.json` se chargent ; tous les workflows `.github/workflows/*.yml` sont du YAML valide ; dernières exécutions sans échec durable.
+- Secrets : aucune clé API, jeton, clé privée, cookie ou `.env` dans le code (recherche par motifs) ; clé YouTube seulement en secret GitHub.
+- Site : pages présentes, `noindex` + `robots.txt`, liens internes valides, rien de public sans feu vert d'Alexis.
+- Liens : les renvois de fichiers de `docs/CONTEXTE.md`, `CLAUDE.md`, `docs/contexte/*` et guides pointent vers des fichiers existants (hors mentions historiques).
+- Branches : nombre de branches distantes, taille de `.git`, branches `claude/*` anciennes, verrous `verrou/*` expirés ; proposer le nettoyage sans supprimer.
+- Vie privée : noms d'utilisateur Windows, chemins personnels, e-mails ou données personnelles dans les fichiers suivis (dépôt public).
+- Cohérence : instructions de `docs/CONTEXTE.md`, `CLAUDE.md`, `docs/contexte/06-calendrier.md` et du skill ne se contredisent pas (horaires, zones, règles) ; `suivi/*.md` ≤ 30 lignes et à jour.
+- Docs périmées : documents citant un état révolu (HOTM, boîtes, ancien calendrier, vieilles semaines) ; fichiers lourds suivis par git (> 3 Mo).
+- Rapport : `docs/controle/AAAA-MM-JJ.md` avec sections « Vérifié OK », « Corrigé » (seulement `docs/controle/`), « Restant / à décider » (numéroté, hors zone → chat central). Aucune correction de code ou de données.
+
 ## Sortie
-- Le rapport commence par **une ligne de verdict** (« OK » ou « ALERTE : … »), puis une section « À faire par Alexis » qui ne liste que ce que lui seul peut faire (rien = « Rien »). Détail par point après, 20 lignes max.
+- Branche `claude/controle-AAAA-MM-JJ` ; la tâche ne modifie ni code ni données et ne publie rien.
+- Le rapport commence par **une ligne de verdict** (« OK » ou « ALERTE : … »), puis une section « À faire par Alexis » qui ne liste que ce que lui seul peut faire (rien = « Rien »). Détail par point après (20 lignes max, 60 le jeudi).
 - Tout OK : poster « OK » en une ligne dans le chat projet, rien d'autre. Alerte : seulement l'alerte et l'action.
-- Rapport court (20 lignes max) : OK / alerte par point, avec fichier et ligne.
+- Rapport court (20 lignes max ; 60 le jeudi) : OK / alerte par point, avec fichier et ligne.
 - Section finale « À signaler au chat central » : une ligne par problème (domaine, preuve, action proposée). Plus de boîtes.
 - `suivi/tache-planifiee.md` mis à jour seulement si l'état change.
