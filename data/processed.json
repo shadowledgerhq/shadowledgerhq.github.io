@@ -13244,20 +13244,32 @@
     "published_at": "2026-12-04T10:42:58Z",
     "first_seen": "2026-12-04",
     "updated_at": "2026-12-05",
-    "last_tri": 1,
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "poc"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
-    "hors_sujet_probable": true,
-    "notes": [
-      "actualités probables (titre)"
-    ],
     "pc": {
       "sous_titres": "inutile",
-      "tri2": "fait"
+      "tri2": "fait",
+      "decision_tri3": {
+        "video_min": 0.8,
+        "telechargement_s": 5
+      },
+      "image_taille": [
+        1080,
+        1080
+      ],
+      "ecran_jeu": true,
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-05",
+      "tri4": "fait"
     }
   },
   "_JP0lW7CchU": {
