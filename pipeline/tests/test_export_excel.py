@@ -32,6 +32,19 @@ def test_formats():
     assert ex.joueur(run("bot", "B", 19.9, "seconds", player_ingame="Pseudo")) == "B (Pseudo)" and ex.joueur(run("poc", "B", 1, "damage", player_ingame="x")) == "B"
 
 
+def test_colonnes_gb_runs_et_totaux():
+    r = run("gb", "H", 332, "rage_count", runs=[167, 165], runs_detail=[
+        {"team": 1, "element": "fire", "damage": 17280000000001, "damage_exact": True},
+        {"team": 2, "element": "dark", "element_source": "titre", "damage": 15.55e12, "damage_exact": False}])
+    d = ex.ligne(r, "gb", 1)
+    assert d["Run 1"] == "Feu" and d["Run 1 RC"] == 167 and d["Run 1 dégâts"] == 17280000000001
+    assert d["Run 2"] == "Ténèbres (titre)" and d["Run 2 dégâts"] == "≈ 15,55 T (arrondi)"
+    assert d["Total RC"] == 332 and d["Total dégâts"] == "≈ 32,83 T (arrondi)"
+    ex2 = run("gb", "G", 100, "rage_count", runs=[100], runs_detail=[{"damage": 5000000000001, "damage_exact": True}])
+    d2 = ex.ligne(ex2, "gb", 1)
+    assert d2["Total dégâts"] == 5000000000001 and d2["Run 2 RC"] is None
+
+
 def test_ordre_et_lignes():
     bot = [run("bot", n, t, "seconds", "a_verifier") for n, t in (("A", 29.0), ("B", 19.9), ("C", 23.2))]
     assert [l["Joueur"] for l in ex.lignes_mode(bot, "bot")] == ["B", "C", "A"]
@@ -39,7 +52,7 @@ def test_ordre_et_lignes():
     mixte = bot + [run("bot", "Z", 99.0, "seconds", rang=1)]
     assert ex.lignes_mode(mixte, "bot")[0]["Joueur"] == "Z" and [l["Joueur"] for l in ex.lignes_mode(gb, "gb")] == ["B", "A"]
     deux = [run("gb", "A", 10, "rage_count", "a_verifier", video_ids=["x", "y"])]
-    assert ex.colonnes_mode("gb", 2) == ["Rang", "Joueur", "Score", "Détail des runs", "Dégâts", "Statut", "Publiée (Paris)", "Vidéo", "Vidéo 2", "Notes"]
+    assert ex.colonnes_mode("gb", 2) == ["Rang", "Joueur", "Run 1", "Run 1 RC", "Run 1 dégâts", "Run 2", "Run 2 RC", "Run 2 dégâts", "Total RC", "Total dégâts", "Statut", "Publiée (Paris)", "Vidéo", "Vidéo 2", "Notes"]
     assert ex.lignes_mode(deux, "gb")[0]["Vidéo 2"].endswith("/watch?v=y") and ex.lignes_mode(deux, "gb", gele=True)[0]["Statut"] == "Non vérifié"
 
 
