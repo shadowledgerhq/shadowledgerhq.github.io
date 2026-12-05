@@ -120,8 +120,7 @@
         "damage": 18045346236195,
         "damage_exact": true,
         "element": null,
-        "element_source": null,
-        "hud_rage_count": 150
+        "element_source": null
       }
     ]
   },
@@ -141,28 +140,44 @@
     "score": {
       "total": 386,
       "runs": [
-        386
+        195,
+        191
       ],
       "unit": "rage_count"
     },
-    "score_source": "titre",
+    "score_source": "video-complete",
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "score provisoire (titre) : RC: 386; une seule run trouvée; boss non contrôlé",
+    "notes": "lecture fusionnée (5 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score 90696962246 hors de [Points HUD 52453301289950 ; × 1.02]; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; élément du titre contredit par l'écran; écart OCR zone/image : rage_count; lecture fusionnée (10 images); conflit de lecture : hunter_rank_6; RC cohérent avec les dégâts (attendu ≈ 191); promu sûr (preuves convergentes v54) : RC 191 sur 10 images + Final Score sur 10 images + courbe RC/dégâts (attendu ≈ 191); élément associé titre + chasseurs; boss non contrôlé",
     "runs_detail": [
       {
         "video_id": "rKg3N0mbB1s",
         "published_at": "2026-12-04T02:22:35+01:00",
-        "t": null,
+        "t": 496,
         "stage": null,
         "team": null,
-        "score_source": "titre",
+        "score_source": "video-complete",
         "exact": false,
-        "damage": null,
-        "damage_exact": null,
-        "element": null,
-        "element_source": null
+        "damage": 90696962246,
+        "damage_exact": true,
+        "element": "water",
+        "element_source": "ecran",
+        "hud_rage_count": 167
+      },
+      {
+        "video_id": "rKg3N0mbB1s",
+        "published_at": "2026-12-04T02:22:35+01:00",
+        "t": 220,
+        "stage": "C he Horn of the Azure Sea , Fi",
+        "team": null,
+        "score_source": "video-complete",
+        "exact": false,
+        "damage": 44962347304953,
+        "damage_exact": false,
+        "element": "fire",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 162
       }
     ]
   },
@@ -204,7 +219,7 @@
         "damage_exact": false,
         "element": null,
         "element_source": null,
-        "hud_rage_count": 159
+        "hud_rage_count": 166
       }
     ]
   },
@@ -228,24 +243,25 @@
       ],
       "unit": "rage_count"
     },
-    "score_source": "description",
+    "score_source": "video-complete",
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "score provisoire (description) : Rage 178; une seule run trouvée; boss non contrôlé",
+    "notes": "lecture fusionnée (3 images); contrôle GB : somme 21176041262288 ≠ Final Score 21276041261888; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Hunter Rank lus non décroissants; RC cohérent avec les dégâts (attendu ≈ 178); une seule run trouvée; boss non contrôlé",
     "runs_detail": [
       {
         "video_id": "JFo8vlAR5ac",
         "published_at": "2026-12-04T11:02:55+01:00",
-        "t": null,
+        "t": 219,
         "stage": null,
         "team": null,
-        "score_source": "description",
+        "score_source": "video-complete",
         "exact": false,
-        "damage": null,
-        "damage_exact": null,
-        "element": null,
-        "element_source": null
+        "damage": 21276041261888,
+        "damage_exact": true,
+        "element": "fire",
+        "element_source": "ecran",
+        "hud_rage_count": 94
       }
     ]
   }

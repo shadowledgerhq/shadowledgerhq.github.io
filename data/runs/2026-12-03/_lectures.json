@@ -299,114 +299,6 @@
     ]
   },
   {
-    "video_id": "pqw3q_sOO9U",
-    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
-    "channel_title": "RaidenShadow",
-    "published_at": "2026-12-03T02:03:34Z",
-    "lang": "pt-BR",
-    "mode": "gb",
-    "regles": 20,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 60,
-    "stage": null,
-    "team": null,
-    "score": null,
-    "score_source": null,
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "ecran": "combat_sans_chrono",
-      "hud_points": 4141705572072,
-      "hud_rage_count": 108,
-      "separateur_perdu": false,
-      "elements_hud": [
-        "fire",
-        "fire",
-        "fire"
-      ]
-    },
-    "notes": []
-  },
-  {
-    "video_id": "pqw3q_sOO9U",
-    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
-    "channel_title": "RaidenShadow",
-    "published_at": "2026-12-03T02:03:34Z",
-    "lang": "pt-BR",
-    "mode": "gb",
-    "regles": 20,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 90,
-    "stage": null,
-    "team": null,
-    "score": null,
-    "score_source": null,
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "ecran": "combat",
-      "hud_points": null,
-      "chrono_hud": 1.35,
-      "separateur_perdu": false,
-      "hud_rage_count": 150,
-      "elements_hud": [
-        "fire",
-        null,
-        "fire"
-      ],
-      "t_debut": 30,
-      "t_fin": 170,
-      "elements_hud_par_t": {
-        "30": [
-          "fire",
-          "fire",
-          "fire"
-        ],
-        "40": [
-          "fire",
-          "fire",
-          "fire"
-        ],
-        "70": [
-          "fire",
-          "fire",
-          "fire"
-        ],
-        "90": [
-          "fire",
-          null,
-          "fire"
-        ],
-        "160": [
-          "fire",
-          "fire",
-          "fire"
-        ],
-        "170": [
-          "fire",
-          "fire",
-          "fire"
-        ]
-      },
-      "points_deduits": {
-        "t": 91,
-        "points": 7061077900,
-        "separateur_perdu": false
-      }
-    },
-    "notes": [
-      "HUD : Boss Rage Count x150, chrono 1.35"
-    ]
-  },
-  {
     "video_id": "xwvJCnBHrqU",
     "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
     "channel_title": "RaidenShadow",
@@ -2536,6 +2428,164 @@
     },
     "notes": [
       "HUD : Boss Rage Count xNone, chrono 14.79"
+    ]
+  },
+  {
+    "video_id": "pqw3q_sOO9U",
+    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
+    "channel_title": "RaidenShadow",
+    "published_at": "2026-12-03T02:03:34Z",
+    "lang": "pt-BR",
+    "mode": "gb",
+    "regles": 20,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 60,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat_sans_chrono",
+      "hud_points": 4141705572072,
+      "hud_rage_count": 108,
+      "separateur_perdu": false,
+      "elements_hud": [
+        "fire",
+        "fire",
+        "fire"
+      ]
+    },
+    "notes": []
+  },
+  {
+    "video_id": "pqw3q_sOO9U",
+    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
+    "channel_title": "RaidenShadow",
+    "published_at": "2026-12-03T02:03:34Z",
+    "lang": "pt-BR",
+    "mode": "gb",
+    "regles": 20,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 90,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat",
+      "hud_points": null,
+      "chrono_hud": 1.35,
+      "separateur_perdu": false,
+      "hud_rage_count": 150,
+      "elements_hud": [
+        "fire",
+        null,
+        "fire"
+      ],
+      "t_debut": 30,
+      "t_fin": 170,
+      "elements_hud_par_t": {
+        "30": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "40": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "70": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "90": [
+          "fire",
+          null,
+          "fire"
+        ],
+        "160": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "170": [
+          "fire",
+          "fire",
+          "fire"
+        ]
+      },
+      "points_deduits": {
+        "t": 91,
+        "points": 7061077900,
+        "separateur_perdu": false
+      }
+    },
+    "notes": [
+      "HUD : Boss Rage Count x150, chrono 1.35"
+    ]
+  },
+  {
+    "video_id": "pqw3q_sOO9U",
+    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
+    "channel_title": "RaidenShadow",
+    "published_at": "2026-12-03T02:03:34Z",
+    "lang": "pt-BR",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 170,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat",
+      "hud_points": 15113462723463,
+      "chrono_hud": 19.9,
+      "separateur_perdu": false,
+      "hud_rage_count": 150,
+      "elements_hud": [
+        "fire",
+        "fire",
+        "fire"
+      ],
+      "t_debut": 160,
+      "t_fin": 170,
+      "elements_hud_par_t": {
+        "160": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "170": [
+          "fire",
+          "fire",
+          "fire"
+        ]
+      }
+    },
+    "notes": [
+      "HUD : Boss Rage Count x150, chrono 19.9"
     ]
   }
 ]
