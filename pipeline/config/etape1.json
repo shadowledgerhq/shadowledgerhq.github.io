@@ -11,7 +11,7 @@
   "elements_hud": {
     "_doc": "SPEC v31 §3.1 : élément de chaque chasseur lu sur la COULEUR du losange en haut à gauche de chaque portrait du panneau d'équipe du HUD de combat (colonne de droite, A팀/B팀). Zones en fractions (x, y, largeur, hauteur) d'une image 16:9, centrées sur (1725 ; 356 / 452 / 548) en 1920x1080 (capture MJ2iz5TFmvM_recherche_202). `teintes` : plages de teinte HSV en degrés ; `sat_min`/`val_min` : pixels vifs seulement ; `pixels_min` : en dessous, losange illisible (null). Teintes mesurées sur les HUD de docs/essais/ocr : fire ~0 (MJ2iz5TFmvM, T5dR6iJAn-Y), light ~44-52 (nh2D7xZ7dOQ, awb-GlVIa7Q, Oj_-5x6700s), wind ~87-120 (lGDbzyIJcjY) ; water (bleu) et dark (violet) NON VUS : plages théoriques. [À CALIBRER]",
     "zones": [[0.8953, 0.3241, 0.0063, 0.0111], [0.8953, 0.4130, 0.0063, 0.0111], [0.8953, 0.5019, 0.0063, 0.0111]],
-    "teintes": {"fire": [[345, 360], [0, 12]], "light": [[32, 62]], "wind": [[78, 140]], "water": [[190, 250]], "dark": [[255, 310]]},
+    "teintes": {"fire": [[345, 360], [0, 12]], "light": [[32, 62]], "wind": [[78, 140]], "water": [[190, 235]], "dark": [[245, 310]]}, "non_fiables_avant_relecture": ["water", "dark"], "_recalage_05_12": "05/12/2026 : le violet des Ténèbres mesuré à 247-252° (HUD d'Ahmad1195 qXP0zbsJjxw, Ténèbres confirmé par Alexis) tombait dans la plage Eau [190, 250] : Ténèbres lu « Eau ». Eau [190, 235] et Ténèbres [245, 310] (235-245 = ambigu, None) ; l'eau n'a toujours aucun échantillon [À CALIBRER]. Les étiquettes water/dark déjà stockées (ancienne plage) ne servent pas de preuve (non_fiables_avant_relecture) tant que la vidéo n'est pas relue.",
     "sat_min": 0.45, "val_min": 0.5, "pixels_min": 8
   },
   "ecrans_exclus": {
@@ -131,7 +131,8 @@
   "_rage_count_mots": "Libellés du Rage Count en plus de « RC » et « Rage Count » : « rage » (v22 : `Rage: 159`, `159 Rage`, jamais `Boss Rage`) ; coréen et japonais [À CONFIRMER] sur capture (SPEC §2.2).",
   "gb": {
     "fiabilite_fin": {"_doc": "v55 (04/12) : passe dense sur les `fin_dense_s` dernières secondes (pas `fin_dense_pas_s`) des vidéos GB dont la fin n'est pas couverte par un Results lu sur >= `fin_images_min` images (pqw3q_sOO9U 175, JypGHz1DBZg 188 : Results visible ~10 s, lisible sur 1 image sur 8) ; `fin_zones_max` lectures de zones au plus ; `tolerance_rejet` : écart max RC <-> courbe pour garder une lecture d'image. Les seuils de sûreté (preuves_gb) ne changent pas. Voir pipeline/pc_fin.py.", "actif": true, "fin_dense_s": 12, "fin_dense_pas_s": 0.5, "fin_zones_max": 24, "fin_couverture_s": 1.5, "fin_images_min": 3, "tolerance_rejet": 1.5},
-  "coherence_rc": {"actif": true, "pente": 40.82, "ordonnee": -365.99, "tolerance": 1.5, "paires_min": 3, "degats_min": 1e11,
+  "faiblesses_boss": {"_doc": "v54 : 2 éléments de faiblesse du boss par semaine (écran GB « Recommended Element », captures d'Alexis du 05/12/2026). Une run filmée d'un autre élément n'est jamais sûre.", "2026-12-03": {"elements": ["dark", "fire"], "source": "captures Alexis 05/12 : Ténèbres confirmé, Feu (icône flamme) à vérifier"}},
+    "coherence_rc": {"actif": true, "pente": 40.82, "ordonnee": -365.99, "tolerance": 1.5, "paires_min": 3, "degats_min": 1e11,
                      "_doc": "v53 (03/12) : relation EMPIRIQUE RC = ordonnee + pente x log10(dégâts), écart max 0,8 RC sur 46 lectures GB du 19/11 au 03/12 [À VÉRIFIER : aucune source officielle]. Ordonnée recalée chaque semaine (médiane, >= paires_min paires concordantes). Sert à départager un RC en conflit de lecture (seul candidat voté compatible) et à signaler un RC hors courbe (une lecture sûre hors courbe passe à vérifier). Voir pipeline/coherence_gb.py."},
     "record_tolerance_minutes": 60,
     "record_tolerance_jours_minutes": 1440,

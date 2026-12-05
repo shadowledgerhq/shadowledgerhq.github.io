@@ -111,7 +111,10 @@ def annoter(runs, titres, config, hunters, builds=None):
             el = element_majoritaire(ids, hunters) or elements_hud.element_de_la_run((r.get("detail") or {}).get("elements_hud_images") or [])
             if el:
                 r["element"], r["element_source"] = el, "ecran"
-                if tit and el not in tit:
+                douteux = el in ((config.get("elements_hud") or {}).get("non_fiables_avant_relecture") or []) and not ids      # v54 : teinte water/dark de l'ancienne plage
+                if tit and el not in tit and douteux:
+                    r["element"], r["element_source"] = None, None       # ni preuve ni contradiction : la vidéo sera relue
+                elif tit and el not in tit:
                     r["_contradiction"] = True
                     if NOTE_CONTRADICTION not in r["notes"]:
                         r["notes"].append(NOTE_CONTRADICTION)
@@ -127,6 +130,29 @@ def annoter(runs, titres, config, hunters, builds=None):
             if connu in tit:
                 libres[0]["element"] = next(e for e in tit if e != connu)
                 libres[0]["element_source"] = "titre+ecran"
+
+
+NOTE_FAIBLESSE = "autre semaine probable : élément {el} hors des faiblesses du boss ({faibles})"
+
+
+def controler_faiblesses(runs, week, config):
+    """v54 : GB. Le boss a 2 éléments de faiblesse par semaine (écran « Recommended Element », relevé d'Alexis ; `config.gb.faiblesses_boss[semaine]`) et
+    les joueurs alignent une équipe de chaque. Une run FILMÉE dont l'élément, lu sur les persos à l'écran, n'en fait pas partie est probablement
+    d'une autre semaine : `_contradiction` (jamais `sûr`) + note. Élément du titre seul, inconnu, ou semaine non configurée : aucun effet."""
+    faibles = (((config or {}).get("gb") or {}).get("faiblesses_boss") or {}).get(week)
+    if not faibles or not faibles.get("elements"):
+        return
+    liste = faibles["elements"]
+    for r in runs:
+        el = r.get("element")
+        if r.get("mode") != "gb" or not el or "ecran" not in (r.get("element_source") or "") or el in liste:
+            continue
+        if el in ((config.get("elements_hud") or {}).get("non_fiables_avant_relecture") or []) and not (r.get("detail") or {}).get("hunter_ids"):
+            continue            # étiquette water/dark du HUD lue avec l'ancienne plage de teinte (Ténèbres lu « Eau ») : pas une preuve
+        r["_contradiction"] = True
+        note = NOTE_FAIBLESSE.format(el=el, faibles=" / ".join(liste))
+        if note not in r["notes"]:
+            r["notes"].append(note)
 
 
 def refonte_poc(week, config):
