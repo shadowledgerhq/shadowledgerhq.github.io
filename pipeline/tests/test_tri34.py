@@ -178,7 +178,7 @@ def test_passage_images_suffisant_puis_gel():
         assert [a for a in o2.appels if a[0] == "dl"] == []   # aucune vidéo n'est retraitée (tri3/tri4 déjà faits)
         # gel : b (sans score) -> rejected pas_de_score ; lignes provisoires annotées « non vérifié »
         from test_classement import lec as _lec         # v30 : une run GB sûre filmée (Results) pour que la semaine ne soit pas « toute provisoire »
-        d.ecrire(f"runs/{SEM}/_lectures.json", d.lectures(SEM) + [_lec("a", videos["a"]["channel_id"], "gb", 150, jour=13)])
+        d.ecrire(f"runs/{SEM}/_lectures.json", d.lectures(SEM) + [_lec("a", videos["a"]["channel_id"], "gb", 150, jour=13, element="dark", element_source="titre")])
         config["pc"]["geler"] = True
         r = pc.lancer("weekly", JEUDI, d, config, OutilsImages({}))
         assert d.meta(SEM)["frozen"] is True
@@ -584,7 +584,8 @@ def test_v13_cas_lGDbzyIJcjY_de_bout_en_bout():
         huds = [x for x in d.lectures(SEM) if (x.get("detail") or {}).get("ecran") == "combat"]
         assert huds and all(x["score_source"] is None and x["score"] is None for x in huds)            # HUD : jamais une source de score
         ligne = lire_gb(d)
-        assert ligne["confidence"] == "sur" and ligne["rank"] == 1 and "une seule run" in ligne["notes"]       # v16 : classée 19
+        # v56 : aucun élément lu (ni titre ni écran dans ce montage) = jamais « sûr » ; la run reste classée, à vérifier
+        assert ligne["confidence"] == "a_verifier" and "à vérifier : élément de la run non identifié" in ligne["notes"] and "une seule run" in ligne["notes"]
         rd = ligne["runs_detail"][0]
         assert rd["damage"] == 1601097999 and rd["damage_exact"] is True and rd["hud_rage_count"] == 12 and "points_hud" not in rd
         assert ligne["score"]["runs"] == [19]
