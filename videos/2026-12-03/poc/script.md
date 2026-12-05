@@ -12,7 +12,7 @@ Généré depuis `video.json` (source unique ; ne pas modifier ce fichier à la 
 
 | t | FR | EN | Mot-clé (FR / EN) |
 | --- | --- | --- | --- |
-| 0.3 | Ennio et Cthulli alternent : deux boss. | Ennio and Cthulli alternate: two bosses. | 2 boss / 2 bosses |
+| 0.3 | Ennio et Cthulli alternent. Cette semaine, la seule run lue est sur Ennio. | Ennio and Cthulli alternate. This week's only run read is on Ennio. | 2 boss / 2 bosses |
 
 Sources : videos/2026-12-03/poc/theorycraft.md §1
 
@@ -28,7 +28,7 @@ Sources : videos/2026-12-03/poc/theorycraft.md §1
 Texte à l'écran :
 
 - Paliers : vaincre le boss ouvre le suivant / *Tiers: beating the boss opens the next*
-- Ennio et Cthulli alternent (ordre à relever) / *Ennio and Cthulli alternate (order to record)*
+- Ennio et Cthulli alternent (ordre non relevé) / *Ennio and Cthulli alternate (order not recorded)*
 - Tous les éléments comptent comme faiblesse / *Every element counts as a weakness*
 - Équipes 1 et 2 : PV du boss partagés / *Teams 1 and 2: shared boss HP*
 
@@ -50,9 +50,9 @@ Sources : videos/2026-12-03/poc/theorycraft.md §1 ; note Netmarble 14-110997 (1
 
 | t | FR | EN | Mot-clé (FR / EN) |
 | --- | --- | --- | --- |
-| 0.3 | Kamish 8 et Chair noble 8 gagnent en valeur : leur bonus de faiblesse tourne en permanence. | Kamish 8 and Noble Flesh 8 gain value: their weakness bonus is always active. | +20 % / +25 % / +20% / +25% |
+| 0.3 | Kamish 8 et Chair noble 8 : leur bonus de faiblesse s'applique à tout élément. Valeurs à revérifier. | Kamish 8 and Noble Flesh 8: their weakness bonus applies to every element. Values to recheck. | +20 % / +25 % / +20% / +25% |
 
-Sources : videos/2026-12-03/poc/theorycraft.md §3 ; data/db/artifact_sets.json
+Sources : videos/2026-12-03/poc/theorycraft.md §3 ; data/db/artifact_sets.json (forum Netmarble 32/103975, 09/04/2026) ; note Netmarble 14-110997 (19/11/2026)
 
 ## 6. tc_pistes — 38-52 s (14 s, type `points`)
 
@@ -60,17 +60,17 @@ Sources : videos/2026-12-03/poc/theorycraft.md §3 ; data/db/artifact_sets.json
 
 | t | FR | EN | Mot-clé (FR / EN) |
 | --- | --- | --- | --- |
-| 0.3 | Trois pistes, toutes théoriques. Il manque encore les runs de la semaine. | Three leads, all theory. This week's runs are still missing. | 3 pistes / 3 leads |
+| 0.3 | Trois pistes, toutes théoriques : une seule run POC, lue sur son titre. | Three leads, all theory: one POC run, read from its title. | 3 pistes / 3 leads |
 
 Texte à l'écran :
 
-- Choisir l'élément par compte, pas par boss / *Pick the element per account, not per boss*
-- Donner Kamish 8 et Chair noble 8 aux deux équipes / *Give Kamish 8 and Noble Flesh 8 to both teams*
-- Lire palier, Goal Progress et builds du top 3 / *Read tier, Goal Progress and the top 3 builds*
+- Ennio : partir de Feu + Eau (un seul joueur lu) / *Ennio: start from Fire + Water (one player read)*
+- Kamish 8 et Chair noble 8 : à confirmer sur les builds / *Kamish 8 and Noble Flesh 8: to confirm on builds*
+- Relever l'écran Results et les builds de SNG / *Read SNG's Results screen and builds*
 
 Estimations : points[0], points[1]
 
-Sources : videos/2026-12-03/poc/theorycraft.md §6
+Sources : videos/2026-12-03/poc/theorycraft.md §6 ; slagate.com/ennio (lu le 05/12/2026)
 
 ## 7. limites — 52-60 s (8 s, type `points`)
 
@@ -78,13 +78,13 @@ Sources : videos/2026-12-03/poc/theorycraft.md §6
 
 | t | FR | EN |
 | --- | --- | --- |
-| 0.3 | Une seule vidéo POC cette semaine, palier non vérifié, aucun build depuis la refonte. Non publiable. | Only one POC video this week, tier unverified, no build since the overhaul. Not publishable. |
+| 0.3 | Une run POC lue sur son titre, aucun build depuis la refonte. Non publiable. | One POC run read from its title, no build since the overhaul. Not publishable. |
 
 Texte à l'écran :
 
-- Une vidéo POC, palier 4 non vérifié (05/12) / *One POC video, tier 4 unverified (12/05)*
+- Une run POC (SNG), lue sur le titre seulement / *One POC run (SNG), read from the title only*
 - Durée d'un essai inconnue / *Attempt length unknown*
-- Slagate : équipes d'avant la refonte / *Slagate: pre-overhaul teams*
+- Aucun build depuis la refonte / *No build since the overhaul*
 
 ## 8. outro — 60-65 s (5 s, type `outro`)
 

@@ -36,14 +36,14 @@
     "en": "Power of Calamity · POC"
    },
    "subtitle": {
-    "fr": "Paliers : une seule vidéo cette semaine (palier 4, à vérifier)",
-    "en": "Tiers: one video this week (tier 4, to check)"
+    "fr": "Ennio · une run lue : SNG, palier 17 (titre, à vérifier)",
+    "en": "Ennio · one run read: SNG, tier 17 (title, to check)"
    },
    "narration": [
     {
      "t": 0.3,
-     "fr": "Ennio et Cthulli alternent : deux boss.",
-     "en": "Ennio and Cthulli alternate: two bosses.",
+     "fr": "Ennio et Cthulli alternent. Cette semaine, la seule run lue est sur Ennio.",
+     "en": "Ennio and Cthulli alternate. This week's only run read is on Ennio.",
      "kw": {
       "fr": "2 boss",
       "en": "2 bosses"
@@ -69,8 +69,8 @@
      "en": "Tiers: beating the boss opens the next"
     },
     {
-     "fr": "Ennio et Cthulli alternent (ordre à relever)",
-     "en": "Ennio and Cthulli alternate (order to record)"
+     "fr": "Ennio et Cthulli alternent (ordre non relevé)",
+     "en": "Ennio and Cthulli alternate (order not recorded)"
     },
     {
      "fr": "Tous les éléments comptent comme faiblesse",
@@ -168,10 +168,10 @@
      "rang": 1,
      "l": "Kamish 8",
      "e": {
-      "fr": "Faiblesse élémentaire équipe +20 %",
-      "en": "Team elemental weakness +20%"
+      "fr": "Faiblesse élémentaire équipe +20 % (porteur SJW ou accumulateur)",
+      "en": "Team elemental weakness +20% (SJW or Elemental Stacker wearer)"
      },
-     "etat": "sur"
+     "etat": "a_verifier"
     },
     {
      "rang": 2,
@@ -180,7 +180,7 @@
       "fr": "Faiblesse élémentaire +25 %, 45 s",
       "en": "Elemental weakness +25%, 45 s"
      },
-     "etat": "sur"
+     "etat": "a_verifier"
     },
     {
      "rang": 3,
@@ -189,21 +189,21 @@
       "en": "Each team's element"
      },
      "e": {
-      "fr": "Le meilleur du compte, pas imposé",
-      "en": "Best on the account, not imposed"
+      "fr": "Tous faibles ; SNG : Feu + Eau (titre)",
+      "en": "All weak; SNG: Fire + Water (title)"
      },
      "etat": "a_verifier"
     }
    ],
    "footnote": {
-    "fr": "Textes du jeu, valeurs A0.",
-    "en": "In-game texts, A0 values."
+    "fr": "Textes officiels du 09/04/2026 ; rééquilibrages suivants non chiffrés.",
+    "en": "Official texts of 04/09/2026; later rebalances not quantified."
    },
    "narration": [
     {
      "t": 0.3,
-     "fr": "Kamish 8 et Chair noble 8 gagnent en valeur : leur bonus de faiblesse tourne en permanence.",
-     "en": "Kamish 8 and Noble Flesh 8 gain value: their weakness bonus is always active.",
+     "fr": "Kamish 8 et Chair noble 8 : leur bonus de faiblesse s'applique à tout élément. Valeurs à revérifier.",
+     "en": "Kamish 8 and Noble Flesh 8: their weakness bonus applies to every element. Values to recheck.",
      "kw": {
       "fr": "+20 % / +25 %",
       "en": "+20% / +25%"
@@ -213,7 +213,8 @@
    "storyboard": "Tableau 3 lignes : levier, effet, statut.",
    "sources": [
     "videos/2026-12-03/poc/theorycraft.md §3",
-    "data/db/artifact_sets.json"
+    "data/db/artifact_sets.json (forum Netmarble 32/103975, 09/04/2026)",
+    "note Netmarble 14-110997 (19/11/2026)"
    ]
   },
   {
@@ -226,16 +227,16 @@
    },
    "points": [
     {
-     "fr": "Choisir l'élément par compte, pas par boss",
-     "en": "Pick the element per account, not per boss"
+     "fr": "Ennio : partir de Feu + Eau (un seul joueur lu)",
+     "en": "Ennio: start from Fire + Water (one player read)"
     },
     {
-     "fr": "Donner Kamish 8 et Chair noble 8 aux deux équipes",
-     "en": "Give Kamish 8 and Noble Flesh 8 to both teams"
+     "fr": "Kamish 8 et Chair noble 8 : à confirmer sur les builds",
+     "en": "Kamish 8 and Noble Flesh 8: to confirm on builds"
     },
     {
-     "fr": "Lire palier, Goal Progress et builds du top 3",
-     "en": "Read tier, Goal Progress and the top 3 builds"
+     "fr": "Relever l'écran Results et les builds de SNG",
+     "en": "Read SNG's Results screen and builds"
     }
    ],
    "estimates": [
@@ -245,8 +246,8 @@
    "narration": [
     {
      "t": 0.3,
-     "fr": "Trois pistes, toutes théoriques. Il manque encore les runs de la semaine.",
-     "en": "Three leads, all theory. This week's runs are still missing.",
+     "fr": "Trois pistes, toutes théoriques : une seule run POC, lue sur son titre.",
+     "en": "Three leads, all theory: one POC run, read from its title.",
      "kw": {
       "fr": "3 pistes",
       "en": "3 leads"
@@ -255,7 +256,8 @@
    ],
    "storyboard": "3 cartes THÉORIQUE.",
    "sources": [
-    "videos/2026-12-03/poc/theorycraft.md §6"
+    "videos/2026-12-03/poc/theorycraft.md §6",
+    "slagate.com/ennio (lu le 05/12/2026)"
    ]
   },
   {
@@ -268,23 +270,23 @@
    },
    "points": [
     {
-     "fr": "Une vidéo POC, palier 4 non vérifié (05/12)",
-     "en": "One POC video, tier 4 unverified (12/05)"
+     "fr": "Une run POC (SNG), lue sur le titre seulement",
+     "en": "One POC run (SNG), read from the title only"
     },
     {
      "fr": "Durée d'un essai inconnue",
      "en": "Attempt length unknown"
     },
     {
-     "fr": "Slagate : équipes d'avant la refonte",
-     "en": "Slagate: pre-overhaul teams"
+     "fr": "Aucun build depuis la refonte",
+     "en": "No build since the overhaul"
     }
    ],
    "narration": [
     {
      "t": 0.3,
-     "fr": "Une seule vidéo POC cette semaine, palier non vérifié, aucun build depuis la refonte. Non publiable.",
-     "en": "Only one POC video this week, tier unverified, no build since the overhaul. Not publishable."
+     "fr": "Une run POC lue sur son titre, aucun build depuis la refonte. Non publiable.",
+     "en": "One POC run read from its title, no build since the overhaul. Not publishable."
     }
    ],
    "storyboard": "Limites.",
@@ -303,8 +305,8 @@
     "en": "@shadowledger_hq · shadowledgerhq.github.io · Full ranking on the website"
    },
    "credits": {
-    "fr": "Run : The Phoenix Domain (YouTube, palier à vérifier).",
-    "en": "Run: The Phoenix Domain (YouTube, tier to check)."
+    "fr": "Run : SNG (YouTube, palier 17 lu sur le titre, à vérifier).",
+    "en": "Run: SNG (YouTube, tier 17 read from the title, to check)."
    },
    "cta": {
     "fr": "Suis le classement chaque semaine",
@@ -326,5 +328,5 @@
   "outro_duration": 3,
   "note": "Durée 61 s : à ajouter classement/barres dès que des runs sont lues."
  },
- "note": "Brouillon du 04/12/2026 : aucune run POC lue, classement et timeline omis. Squelette à compléter au retour des relevés PC."
+ "note": "Brouillon revu le 05/12/2026 : une run POC (SNG, titre seul) ; DXwhRATQRrM probablement Deep Containment Zone, pas POC. Classement et timeline omis jusqu'aux relevés PC (Results, builds)."
 }
