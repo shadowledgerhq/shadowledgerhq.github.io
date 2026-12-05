@@ -190,7 +190,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "lecture fusionnée (5 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score 90696962246 hors de [Points HUD 52453301289950 ; × 1.02]; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; Final Score implausible écarté : 90696962246; dégâts run 1 inconnus : Final Score lu tronqué (…90 696 962 246, 11 chiffres), HUD à 0,94 s = 52 453 301 289 950 donc Final Score ≥ 52,45 T ; ne pas additionner; écart OCR zone/image : rage_count; lecture fusionnée (10 images); conflit de lecture : hunter_rank_6; RC cohérent avec les dégâts (attendu ≈ 191); run 2/2 (RC 191) : promu sûr (preuves convergentes v54) : RC 191 sur 10 images + Final Score sur 10 images + courbe RC/dégâts (attendu ≈ 191) ; ligne à vérifier car l'autre run n'est pas confirmée; élément associé titre + chasseurs; boss non contrôlé",
+    "notes": "Final Score implausible écarté : 90696962246; dégâts run 1 inconnus : Final Score lu tronqué (…90 696 962 246, 11 chiffres), HUD à 0,94 s = 52 453 301 289 950 donc Final Score ≥ 52,45 T ; ne pas additionner; lecture fusionnée (5 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score illisible; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; écart OCR zone/image : rage_count; lecture fusionnée (10 images); conflit de lecture : hunter_rank_6; RC cohérent avec les dégâts (attendu ≈ 191); run 2/2 (RC 191) : promu sûr (preuves convergentes v54) : RC 191 sur 10 images + Final Score sur 10 images + courbe RC/dégâts (attendu ≈ 191) ; ligne à vérifier car l'autre run n'est pas confirmée; élément associé titre + chasseurs; boss non contrôlé",
     "runs_detail": [
       {
         "video_id": "rKg3N0mbB1s",
@@ -245,26 +245,27 @@
       ],
       "unit": "rage_count"
     },
-    "score_source": "titre",
+    "score_source": "debut-fin",
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "score provisoire (titre) : 205 rc; RC cohérent avec les dégâts (attendu ≈ 205); une seule run trouvée; boss non contrôlé",
+    "notes": "écart OCR zone/image : player_score; écart OCR zone/image : final_score; écart OCR zone/image : rage_count; lecture fusionnée (14 images); contrôle GB : somme 124592754657777 ≠ Final Score 96364870583862; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; RC cohérent avec les dégâts (attendu ≈ 205); une seule run trouvée; boss non contrôlé",
     "runs_detail": [
       {
         "video_id": "qXP0zbsJjxw",
         "published_at": "2026-12-03T07:38:59+01:00",
-        "t": null,
-        "stage": null,
+        "t": 236,
+        "stage": "Dargo the Horn of the Azure Sea",
         "team": null,
-        "score_source": "titre",
+        "score_source": "debut-fin",
         "exact": false,
-        "damage": 96300000000000,
+        "damage": 96364870583862,
         "damage_exact": false,
-        "damage_lu": false,
-        "element": null,
-        "element_source": null,
-        "hud_rage_count": 166
+        "damage_lu": true,
+        "damage_images": 4,
+        "element": "dark",
+        "element_source": "titre",
+        "hud_rage_count": 176
       }
     ]
   },
@@ -352,6 +353,50 @@
         "element": "fire",
         "element_source": "ecran",
         "hud_rage_count": 94
+      }
+    ]
+  },
+  {
+    "run_id": "gb-2026-12-03-ElBavHJE_zE",
+    "week": "2026-12-03",
+    "mode": "gb",
+    "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
+    "player": "HS Retro Gaming",
+    "channel": "HS Retro Gaming",
+    "video_id": "ElBavHJE_zE",
+    "video_ids": [
+      "ElBavHJE_zE"
+    ],
+    "published_at": "2026-12-05T14:00:03+01:00",
+    "lang": "en-US",
+    "score": {
+      "total": 30,
+      "runs": [
+        30
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "écart OCR zone/image : player_score; lecture fusionnée (6 images); conflit de lecture : hunter_rank_6; une seule run trouvée; boss non contrôlé; écart improbable : à confirmer par l'écran",
+    "runs_detail": [
+      {
+        "video_id": "ElBavHJE_zE",
+        "published_at": "2026-12-05T14:00:03+01:00",
+        "t": 257.5,
+        "stage": "Dargo the Horn of the Azure Sea",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": false,
+        "damage": 4794011081,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 3,
+        "element": "fire",
+        "element_source": "ecran",
+        "hud_rage_count": 20
       }
     ]
   }
