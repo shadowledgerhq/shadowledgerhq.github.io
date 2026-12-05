@@ -46,10 +46,7 @@ if errorlevel 1 if not exist "%ProgramFiles%\Tesseract-OCR\tesseract.exe" (
   echo Tesseract manque : installation automatique...
   winget install -e --id UB-Mannheim.TesseractOCR --accept-package-agreements --accept-source-agreements
 )
-set "TESS=tesseract"
-if exist "%ProgramFiles%\Tesseract-OCR\tesseract.exe" set "TESS=%ProgramFiles%\Tesseract-OCR\tesseract.exe"
-"%TESS%" --list-langs 2>nul | findstr /i "kor" >nul
-if errorlevel 1 echo ATTENTION : Tesseract n'a pas le coreen ni le japonais. Relance son installateur et coche Korean et Japanese (voir docs\GUIDE_3_PC.md).
+powershell -NoProfile -ExecutionPolicy Bypass -File "pipeline\pc\installer_tessdata.ps1"
 echo.
 echo [5/6] Nom et tache planifiee de ce PC...
 powershell -NoProfile -ExecutionPolicy Bypass -File "pipeline\pc\installer_reseau.ps1"

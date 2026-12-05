@@ -27,7 +27,7 @@ Ce qu'il fait : vérifie/installe Git et Python, met le code à jour (`git pull`
 5. Attends « Battement envoyé à GitHub : OUI ». Sinon copie le texte à Claude.
 6. Lycée et boulot seulement : ouvre **Firefox**, connecte-toi à YouTube, puis double-clique `outils-pc\5_test_antibot.bat`.
 Les passages planifiés font eux-mêmes un `git pull` avant de travailler (`lancer_pc.bat`) : plus rien à mettre à jour à la main.
-Tesseract doit avoir le **coréen et le japonais** : si `0_demarrer.bat` affiche « ATTENTION », relance l'installateur Tesseract et coche Korean et Japanese (`docs/PC_ALEXIS.md`, étape 2).
+Le coréen et le japonais de Tesseract sont téléchargés automatiquement (dossier utilisateur `%LOCALAPPDATA%\ShadowLedger\tessdata`, sans droits admin). Si « ATTENTION » s'affiche, copie le texte à Claude : les vidéos BOT et GB (anglais) marchent quand même.
 
 ### Vérifier que tout marche
 - `outils-pc\11_test_reseau.bat` (sur n'importe quel PC) : liste les PC vus par GitHub et depuis combien de minutes.

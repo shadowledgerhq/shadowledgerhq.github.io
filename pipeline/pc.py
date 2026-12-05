@@ -263,6 +263,16 @@ def trouver_outil(nom):
     return None
 
 
+def dossier_tessdata():
+    """{TESSDATA_PREFIX: dossier utilisateur} si `0_demarrer.bat` y a installé les langues (kor, jpn) sans droits admin ; sinon {}."""
+    base = os.environ.get("LOCALAPPDATA")
+    if base:
+        d = Path(base) / "ShadowLedger" / "tessdata"
+        if (d / "eng.traineddata").exists() and (d / "kor.traineddata").exists():
+            return {"TESSDATA_PREFIX": str(d)}
+    return {}
+
+
 class Outils:
     """Programmes externes. `executer` est injectable pour les tests."""
 
@@ -432,7 +442,7 @@ class Outils:
             except OSError:
                 cle = None
         try:
-            texte = self._lancer([self.cfg["images"]["tesseract"], *args], timeout, env={**os.environ, "OMP_THREAD_LIMIT": "1"}) or ""
+            texte = self._lancer([self.cfg["images"]["tesseract"], *args], timeout, env={**os.environ, "OMP_THREAD_LIMIT": "1", **dossier_tessdata()}) or ""
         except subprocess.TimeoutExpired:
             raise OcrTropLent(f"tesseract > {timeout} s")
         if cle:
