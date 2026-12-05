@@ -53,34 +53,6 @@
     ]
   },
   {
-    "video_id": "jfwIDAe-rNs",
-    "channel_id": "UCkLBHBaIjBkSPu2M45s0LsA",
-    "channel_title": "Willian",
-    "published_at": "2026-11-27T14:56:04Z",
-    "lang": "ko",
-    "mode": "gb",
-    "regles": 19,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": 92800000000000,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 204,
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "damage_exact": false
-    },
-    "notes": [
-      "score provisoire (titre) : 204RC",
-      "description : 205 RC"
-    ]
-  },
-  {
     "video_id": "q_nKTRM6Z7s",
     "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
     "channel_title": "SNG",
@@ -485,71 +457,6 @@
       "contrôle sans Hunter Rank : Rage Count lu sur une seule image",
       "contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run",
       "contrôle sans Hunter Rank : Hunter Rank lus non décroissants"
-    ]
-  },
-  {
-    "video_id": "jfwIDAe-rNs",
-    "channel_id": "UCkLBHBaIjBkSPu2M45s0LsA",
-    "channel_title": "Willian",
-    "published_at": "2026-11-27T14:56:04Z",
-    "lang": "ko",
-    "mode": "gb",
-    "regles": 19,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 190,
-    "stage": null,
-    "team": null,
-    "score": null,
-    "score_source": null,
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "ecran": "combat",
-      "hud_points": 78538847851808,
-      "chrono_hud": 21.86,
-      "separateur_perdu": true,
-      "hud_rage_count": 164,
-      "elements_hud": [
-        null,
-        "water",
-        "water"
-      ],
-      "t_debut": 50,
-      "t_fin": 190,
-      "elements_hud_par_t": {
-        "50": [
-          null,
-          "water",
-          null
-        ],
-        "60": [
-          "dark",
-          "water",
-          null
-        ],
-        "120": [
-          null,
-          "water",
-          "water"
-        ],
-        "140": [
-          null,
-          "water",
-          "water"
-        ],
-        "190": [
-          null,
-          "water",
-          "water"
-        ]
-      }
-    },
-    "notes": [
-      "HUD : Boss Rage Count x164, chrono 21.86"
     ]
   },
   {
@@ -8959,6 +8866,360 @@
     "notes": [
       "score provisoire (description) : 141 RC",
       "autres candidats : 110 RC"
+    ]
+  },
+  {
+    "video_id": "jfwIDAe-rNs",
+    "channel_id": "UCkLBHBaIjBkSPu2M45s0LsA",
+    "channel_title": "Willian",
+    "published_at": "2026-11-27T14:56:04Z",
+    "lang": "ko",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 210,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat",
+      "hud_points": 85098600176692,
+      "chrono_hud": 9.27,
+      "separateur_perdu": false,
+      "hud_rage_count": 173,
+      "elements_hud": [
+        null,
+        "water",
+        "water"
+      ],
+      "t_debut": 50,
+      "t_fin": 210,
+      "elements_hud_par_t": {
+        "60": [
+          "dark",
+          "water",
+          null
+        ],
+        "90": [
+          "dark",
+          "water",
+          "water"
+        ],
+        "140": [
+          null,
+          "water",
+          "water"
+        ],
+        "50": [
+          null,
+          "water",
+          null
+        ],
+        "120": [
+          null,
+          "water",
+          "water"
+        ],
+        "190": [
+          null,
+          "water",
+          "water"
+        ],
+        "210": [
+          null,
+          "water",
+          "water"
+        ]
+      }
+    },
+    "notes": [
+      "HUD : Boss Rage Count x173, chrono 9.27"
+    ]
+  },
+  {
+    "video_id": "jfwIDAe-rNs",
+    "channel_id": "UCkLBHBaIjBkSPu2M45s0LsA",
+    "channel_title": "Willian",
+    "published_at": "2026-11-27T14:56:04Z",
+    "lang": "ko",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 215,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat_sans_chrono",
+      "hud_points": 85918053139183,
+      "hud_rage_count": 173,
+      "separateur_perdu": false,
+      "elements_hud": [
+        null,
+        "water",
+        "water"
+      ]
+    },
+    "notes": []
+  },
+  {
+    "video_id": "jfwIDAe-rNs",
+    "channel_id": "UCkLBHBaIjBkSPu2M45s0LsA",
+    "channel_title": "Willian",
+    "published_at": "2026-11-27T14:56:04Z",
+    "lang": "ko",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 97827928700497,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 225,
+    "stage": null,
+    "team": null,
+    "score": 204,
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "damage_exact": true,
+      "play_time": "03:00",
+      "new_record": false,
+      "player_score": 64225922972966,
+      "hunter_ranks": [
+        25251503215484,
+        1586943959461,
+        1247996989224,
+        null,
+        40014319000,
+        null
+      ],
+      "hunter_ranks_lus": 4,
+      "n_images": 4,
+      "successor_score": null,
+      "successeur_present": false,
+      "rc_texte": [
+        204
+      ],
+      "duree_video_s": 286,
+      "votes": {
+        "player_score": [
+          [
+            64225922972966,
+            3
+          ]
+        ],
+        "final_score": [
+          [
+            97827928700497,
+            2
+          ]
+        ],
+        "rage_count": [
+          [
+            204,
+            3
+          ]
+        ],
+        "play_time": [
+          [
+            "03:00",
+            3
+          ]
+        ],
+        "hunter_rank_1": [
+          [
+            25251503215484,
+            1
+          ],
+          [
+            25251503215984,
+            1
+          ]
+        ],
+        "hunter_rank_2": [
+          [
+            1586943959461,
+            1
+          ],
+          [
+            1586949953461,
+            1
+          ]
+        ],
+        "hunter_rank_3": [
+          [
+            1247996989224,
+            2
+          ]
+        ],
+        "hunter_rank_5": [
+          [
+            40014319000,
+            2
+          ]
+        ]
+      },
+      "rc_images": 3,
+      "final_images": 2,
+      "rc_t": {
+        "204": 225
+      },
+      "sequence": {
+        "rage_count": [
+          [
+            225,
+            204
+          ],
+          [
+            226,
+            204
+          ],
+          [
+            227,
+            204
+          ]
+        ],
+        "final_score": [
+          [
+            225,
+            92827928700497
+          ],
+          [
+            226,
+            97827928700497
+          ],
+          [
+            227,
+            97827928700497
+          ]
+        ]
+      },
+      "par_t": [
+        [
+          225,
+          {
+            "player_score": 64225922972966,
+            "final_score": 92827928700497,
+            "rage_count": 204,
+            "play_time": "03:00"
+          }
+        ],
+        [
+          226,
+          {
+            "player_score": 64225922972966,
+            "final_score": 97827928700497,
+            "rage_count": 204,
+            "play_time": "03:00",
+            "hunter_rank_1": 25251503215484,
+            "hunter_rank_2": 1586943959461,
+            "hunter_rank_3": 1247996989224,
+            "hunter_rank_5": 40014319000
+          }
+        ],
+        [
+          227,
+          {
+            "player_score": 64225922972966,
+            "final_score": 97827928700497,
+            "rage_count": 204,
+            "play_time": "03:00",
+            "hunter_rank_1": 25251503215984,
+            "hunter_rank_2": 1586949953461,
+            "hunter_rank_3": 1247996989224,
+            "hunter_rank_5": 40014319000
+          }
+        ],
+        [
+          230,
+          {}
+        ]
+      ],
+      "t_debut": 225,
+      "t_fin": 230,
+      "elements_hud_images": [
+        [
+          null,
+          "water",
+          null
+        ],
+        [
+          "dark",
+          "water",
+          null
+        ],
+        [
+          "dark",
+          "water",
+          "water"
+        ],
+        [
+          null,
+          "water",
+          "water"
+        ],
+        [
+          null,
+          "water",
+          "water"
+        ],
+        [
+          null,
+          "water",
+          "water"
+        ],
+        [
+          null,
+          "water",
+          "water"
+        ],
+        [
+          null,
+          "water",
+          "water"
+        ]
+      ],
+      "elements_hud": [
+        "water",
+        "dark",
+        "water",
+        "dark",
+        "water",
+        "water",
+        "water",
+        "water",
+        "water",
+        "water",
+        "water",
+        "water",
+        "water",
+        "water",
+        "water",
+        "water"
+      ],
+      "hud_rage_count": 173
+    },
+    "notes": [
+      "lecture fusionnée (4 images)",
+      "compteur animé",
+      "conflit de lecture : hunter_rank_1",
+      "conflit de lecture : hunter_rank_2"
     ]
   }
 ]

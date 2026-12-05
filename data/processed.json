@@ -10051,7 +10051,7 @@
     "channel_id": "UCkLBHBaIjBkSPu2M45s0LsA",
     "published_at": "2026-11-27T14:56:04Z",
     "first_seen": "2026-11-27",
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-12-05",
     "last_tri": 4,
     "status": "termine",
     "modes": [
@@ -10070,14 +10070,22 @@
       "ecran_jeu": true,
       "hud_suite": [],
       "palier_suite": [],
-      "results_lus": [],
+      "results_lus": [
+        [
+          208,
+          284
+        ]
+      ],
       "hud_amont": [],
       "tri3": "fait",
-      "date": "2026-11-27",
+      "date": "2026-12-05",
       "tri4": "fait",
       "rotation": "fait",
-      "rotation_version": 11
-    }
+      "rotation_version": 11,
+      "fin_dense": true
+    },
+    "relecture": "2026-12-05",
+    "relecture_auto": 21
   },
   "N5XruMWN1KY": {
     "week": "2026-11-26",
@@ -10929,13 +10937,13 @@
     "channel_id": "UCWOEmw563xHM0ZUlzZlG30A",
     "published_at": "2026-11-29T07:46:40Z",
     "first_seen": "2026-11-29",
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-05",
     "last_tri": 4,
-    "status": "termine",
+    "status": "en_cours",
     "modes": [
       "gb"
     ],
-    "pc_needed": false,
+    "pc_needed": true,
     "regles": 19,
     "pc": {
       "sous_titres": "inutile",
@@ -10949,10 +10957,12 @@
       "palier_suite": [],
       "results_lus": [],
       "hud_amont": [],
-      "tri3": "fait",
+      "tri3": "a_faire",
       "date": "2026-11-29",
-      "tri4": "fait"
-    }
+      "tri4": "a_faire"
+    },
+    "relecture": "2026-12-05",
+    "relecture_auto": 21
   },
   "QoccAsFyZkw": {
     "week": "2026-11-26",
@@ -11841,7 +11851,10 @@
     "status": "en_cours",
     "modes": [],
     "pc_needed": true,
-    "regles": 19
+    "regles": 19,
+    "pc": {
+      "sous_titres": "inutile"
+    }
   },
   "Bcdm0Gd7vFo": {
     "week": "2026-11-26",
@@ -11853,7 +11866,10 @@
     "status": "en_cours",
     "modes": [],
     "pc_needed": true,
-    "regles": 19
+    "regles": 19,
+    "pc": {
+      "sous_titres": "inutile"
+    }
   },
   "Fs3qemXjmDU": {
     "week": "2026-11-26",
@@ -11877,7 +11893,10 @@
     "status": "en_cours",
     "modes": [],
     "pc_needed": true,
-    "regles": 19
+    "regles": 19,
+    "pc": {
+      "sous_titres": "inutile"
+    }
   },
   "zKg1PozYvI4": {
     "week": "2026-11-26",
@@ -11908,7 +11927,10 @@
     "status": "en_cours",
     "modes": [],
     "pc_needed": true,
-    "regles": 19
+    "regles": 19,
+    "pc": {
+      "sous_titres": "inutile"
+    }
   },
   "IAQDBsFD32k": {
     "week": "2026-11-26",
@@ -11956,7 +11978,10 @@
     "status": "en_cours",
     "modes": [],
     "pc_needed": true,
-    "regles": 19
+    "regles": 19,
+    "pc": {
+      "sous_titres": "inutile"
+    }
   },
   "AMPFyQH3mJ8": {
     "week": "2026-11-26",
@@ -11982,7 +12007,10 @@
     "status": "en_cours",
     "modes": [],
     "pc_needed": true,
-    "regles": 19
+    "regles": 19,
+    "pc": {
+      "sous_titres": "inutile"
+    }
   },
   "8m_XFvR7GZk": {
     "week": "2026-11-26",
@@ -12103,7 +12131,10 @@
     "status": "en_cours",
     "modes": [],
     "pc_needed": true,
-    "regles": 19
+    "regles": 19,
+    "pc": {
+      "sous_titres": "inutile"
+    }
   },
   "Wxv0qXlcJZ0": {
     "week": "2026-11-26",
@@ -12115,7 +12146,10 @@
     "status": "en_cours",
     "modes": [],
     "pc_needed": true,
-    "regles": 19
+    "regles": 19,
+    "pc": {
+      "sous_titres": "inutile"
+    }
   },
   "EN8K-p3QpGE": {
     "week": "2026-11-26",
@@ -12245,7 +12279,10 @@
     "status": "en_cours",
     "modes": [],
     "pc_needed": true,
-    "regles": 19
+    "regles": 19,
+    "pc": {
+      "sous_titres": "inutile"
+    }
   },
   "CHP-H3uqNYQ": {
     "week": "2026-11-26",
@@ -12326,7 +12363,10 @@
     "status": "en_cours",
     "modes": [],
     "pc_needed": true,
-    "regles": 19
+    "regles": 19,
+    "pc": {
+      "sous_titres": "inutile"
+    }
   },
   "wlb-8tdmqGY": {
     "week": "2026-11-26",
@@ -12425,7 +12465,10 @@
     "status": "en_cours",
     "modes": [],
     "pc_needed": true,
-    "regles": 19
+    "regles": 19,
+    "pc": {
+      "sous_titres": "inutile"
+    }
   },
   "WrJzSsl5e1M": {
     "week": "2026-11-26",
@@ -12492,7 +12535,10 @@
     "status": "en_cours",
     "modes": [],
     "pc_needed": true,
-    "regles": 19
+    "regles": 19,
+    "pc": {
+      "sous_titres": "inutile"
+    }
   },
   "F5kEnv4NRRY": {
     "week": "2026-11-26",
@@ -12504,7 +12550,10 @@
     "status": "en_cours",
     "modes": [],
     "pc_needed": true,
-    "regles": 19
+    "regles": 19,
+    "pc": {
+      "sous_titres": "inutile"
+    }
   },
   "TSR4-cqT1RI": {
     "week": "2026-12-03",
