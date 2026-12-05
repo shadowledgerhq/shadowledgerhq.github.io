@@ -1,4 +1,8 @@
-# Rapport — semaine 2026-12-03 — passage pc-daily — 2026-12-05 08:00 (Paris)
+# Rapport — semaine 2026-12-03 — passage midi — 2026-12-05 12:41 (Paris)
+
+Dernier passage du PC (`_rapport_pc.md`, recopié) :
+
+## Passage pc-daily — 2026-12-05 08:00 (Paris)
 
 - Top 10 couvert : non (1 vidéo candidate au top 10 restante)
 - **Passage complet : non** (vidéos restantes à traiter)
@@ -17,13 +21,17 @@
 - Résumé GB : rKg3N0mbB1s · SNG · Results lu (220-279 s) · 386 RC à vérifier · dark · contrôle sans Hunter Rank : boss illisible
 - Résumé GB : … et 1 autre(s) vidéo(s)
 
-- Semaine : 18 en cours (dont 6 pour le PC), 6 terminée(s), 8 rejetée(s)
-- Classements : gb 6, poc 1
+- Quota : 1310 unités
+- Ce passage : 11 vidéo(s) nouvelle(s), 3 rejetée(s), 2 score(s) provisoire(s)
+- Semaine : 24 en cours (dont 11 pour le PC), 9 terminée(s), 13 rejetée(s)
+- Classements : gb 6, poc 2
 
-## À vérifier (4)
+## À vérifier (6)
 - gb · SNG · 386 · rKg3N0mbB1s · lecture fusionnée (5 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score 90696962246 hors de [Points HUD 52453301289950 ; × 1.02]; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; écart OCR zone/image : rage_count; lecture fusionnée (10 images); conflit de lecture : hunter_rank_6; RC cohérent avec les dégâts (attendu ≈ 191); promu sûr (preuves convergentes v54) : RC 191 sur 10 images + Final Score sur 10 images + courbe RC/dégâts (attendu ≈ 191); élément associé titre + chasseurs; boss non contrôlé
 - gb · Ahmad1195 · 205 · qXP0zbsJjxw · score provisoire (titre) : 205 rc; RC cohérent avec les dégâts (attendu ≈ 205); une seule run trouvée; boss non contrôlé
+- gb · Black Thunder X · 189 · CKnyudAGR8w · score provisoire (titre) : 189 RC; une seule run trouvée; boss non contrôlé
 - gb · Eden(이든) · 178 · JFo8vlAR5ac · lecture fusionnée (3 images); contrôle GB : somme 21176041262288 ≠ Final Score 21276041261888; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Hunter Rank lus non décroissants; RC cohérent avec les dégâts (attendu ≈ 178); une seule run trouvée; boss non contrôlé
+- poc · SNG · 16800000 · w-tQkCqCdhg · palier et % du titre
 - poc · The Phoenix Domain · 4000000 · DXwhRATQRrM · palier du titre : clear
 
 ## Alertes boss
@@ -37,5 +45,4 @@
 - rien
 
 ## Erreurs et alertes
-- 7 vidéo(s) laissée(s) aux PC de renfort (ce PC ne lit qu'en secours)
-- 18 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- semaine 2026-11-26 en attente de gel (passage PC hebdomadaire)
