@@ -8,6 +8,16 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import etat_pc
 
 
+def test_ecartees_sans_mode_affichees():
+    n = time.time()
+    with tempfile.TemporaryDirectory() as tmp:
+        (Path(tmp) / "data/pcs").mkdir(parents=True)
+        (Path(tmp) / "data/pcs/pc-boulot.json").write_text(json.dumps({"passage": "2026-12-05T13:00:03+00:00", "traitees": 5, "ecartees_sans_mode": 6, "alertes": []}))
+        etat_pc.RACINE = Path(tmp)
+        t = etat_pc.construire(n, {"pc-perso": {"role": "principal", "vu": n - 60}}, {})
+    assert "vidéos lues : 5 (+ 6 écartée(s) sans téléchargement)" in t
+
+
 def test_verdict_et_erreurs():
     n = time.time()
     with tempfile.TemporaryDirectory() as tmp:

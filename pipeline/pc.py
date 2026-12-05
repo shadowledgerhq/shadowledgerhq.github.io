@@ -1652,7 +1652,8 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
         journal(outils.cache.resume())
     if renfort:         # PC de renfort : pas de classement, de gel ni de rapport commun (le principal s'en charge) ; une note par PC, sans conflit possible
         note = {"pc": reseau.nom, "role": reseau.role, "passage": iso_utc(instant), "semaine": week, "traitees": sum(c["img"] for c in cpt.values()),
-                "alertes": alertes}
+                "ecartees_sans_mode": len(alertes_sans_mode),      # 05/12 : vidéos soldées sans téléchargement (verrou « fait » mais non comptées dans `traitees`)
+                "fin": iso_utc(maintenant()), "alertes": alertes}
         d.ecrire(f"pcs/{reseau.nom}.json", note)
         if git:
             git.pousser(f"données: renfort {reseau.nom} {jour}")

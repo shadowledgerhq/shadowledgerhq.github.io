@@ -69,7 +69,9 @@ def construire(maintenant, battements, verrous, reseau_ok=True):
                 lignes.append("- " + ("**Muet** : en veille ou éteint ?" if role == "principal" else "Silencieux (normal s'il est éteint)."))
         if note:
             t = datetime.fromisoformat(note["passage"].replace("Z", "+00:00")).timestamp()
-            lignes.append(f"- Dernier passage terminé : {heure(t)} ; vidéos lues : {note.get('traitees', 0)} ; poussé sur GitHub : oui")
+            n_ec = note.get('ecartees_sans_mode', 0)
+            ecart = f" (+ {n_ec} écartée(s) sans téléchargement)" if n_ec else ""
+            lignes.append(f"- Dernier passage terminé : {heure(t)} ; vidéos lues : {note.get('traitees', 0)}{ecart} ; poussé sur GitHub : oui")
             if b and b["vu"] - t > 3.5 * 3600:
                 lignes.append("- **Un passage a commencé après, sans rien pousser** (arrêté en route ?).")
                 problemes.append(f"{libelle} : un passage a démarré mais n'a rien poussé")
