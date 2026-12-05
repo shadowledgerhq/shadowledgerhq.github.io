@@ -61,49 +61,6 @@
     ]
   },
   {
-    "run_id": "gb-2026-12-03-wJ6zC6RxXow",
-    "week": "2026-12-03",
-    "mode": "gb",
-    "channel_id": "UCkLBHBaIjBkSPu2M45s0LsA",
-    "player": "Willian",
-    "channel": "Willian",
-    "video_id": "wJ6zC6RxXow",
-    "video_ids": [
-      "wJ6zC6RxXow"
-    ],
-    "published_at": "2026-12-03T17:44:56+01:00",
-    "lang": "en",
-    "score": {
-      "total": 205,
-      "runs": [
-        205
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "video-complete",
-    "exact": false,
-    "confidence": "sur",
-    "rank": 2,
-    "notes": "contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); contrôle sans Hunter Rank : Player's Score illisible; RC cohérent avec les dégâts (attendu ≈ 205); promu sûr (preuves convergentes v54) : RC 205 = titre/description + RC lu à l'écran (1 image(s)) + courbe RC/dégâts (attendu ≈ 205); une seule run; boss non contrôlé",
-    "runs_detail": [
-      {
-        "video_id": "wJ6zC6RxXow",
-        "published_at": "2026-12-03T17:44:56+01:00",
-        "t": 230,
-        "stage": null,
-        "team": null,
-        "score_source": "video-complete",
-        "exact": false,
-        "damage": 97203285808788,
-        "damage_exact": false,
-        "damage_lu": true,
-        "damage_images": 1,
-        "element": "dark",
-        "element_source": "titre"
-      }
-    ]
-  },
-  {
     "run_id": "gb-2026-12-03-JypGHz1DBZg",
     "week": "2026-12-03",
     "mode": "gb",
@@ -126,7 +83,7 @@
     "score_source": "debut-fin",
     "exact": false,
     "confidence": "sur",
-    "rank": 3,
+    "rank": 2,
     "notes": "RC rejeté du vote (inférieur au RC du HUD 160) : 5; lecture fusionnée (17 images); conflit de lecture : final_score; Final Score implausible écarté : 6, 767; vérifié par Alexis (captures de l'écran Results par Alexis, 2026-12-04); une seule run; boss non contrôlé",
     "runs_detail": [
       {
@@ -144,6 +101,67 @@
         "element": "dark",
         "element_source": "titre",
         "hud_rage_count": 160
+      }
+    ]
+  },
+  {
+    "run_id": "gb-2026-12-03-wJ6zC6RxXow",
+    "week": "2026-12-03",
+    "mode": "gb",
+    "channel_id": "UCkLBHBaIjBkSPu2M45s0LsA",
+    "player": "Willian",
+    "channel": "Willian",
+    "video_id": "wJ6zC6RxXow",
+    "video_ids": [
+      "wJ6zC6RxXow"
+    ],
+    "published_at": "2026-12-03T17:44:56+01:00",
+    "lang": "en",
+    "score": {
+      "total": 407,
+      "runs": [
+        205,
+        202
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "video-complete",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); contrôle sans Hunter Rank : Player's Score illisible; RC cohérent avec les dégâts (attendu ≈ 205); run 1/2 (RC 205) : promu sûr (preuves convergentes v54) : RC 205 = titre/description + RC lu à l'écran (1 image(s)) + courbe RC/dégâts (attendu ≈ 205) ; ligne à vérifier car l'autre run n'est pas confirmée; écart OCR zone/image : rage_count; lecture fusionnée (2 images); contrôle sans Hunter Rank : Final Score 83390098061180 hors de [Points HUD 78971027846451 ; × 1.02]; RC cohérent avec les dégâts (attendu ≈ 202); élément associé titre + chasseurs; boss non contrôlé",
+    "runs_detail": [
+      {
+        "video_id": "wJ6zC6RxXow",
+        "published_at": "2026-12-03T17:44:56+01:00",
+        "t": 230,
+        "stage": null,
+        "team": null,
+        "score_source": "video-complete",
+        "exact": false,
+        "damage": 97203285808788,
+        "damage_exact": false,
+        "damage_lu": true,
+        "damage_images": 1,
+        "element": "dark",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 173
+      },
+      {
+        "video_id": "wJ6zC6RxXow",
+        "published_at": "2026-12-03T17:44:56+01:00",
+        "t": 534,
+        "stage": null,
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": false,
+        "damage": 83390098061180,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 2,
+        "element": "fire",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 175
       }
     ]
   },
