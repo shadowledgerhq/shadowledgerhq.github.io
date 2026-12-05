@@ -17,7 +17,11 @@ Tâche planifiée Claude « Contrôle SLA quotidien », chaque jour à 08:21 (Pa
 7. Pause anti-bot : `data/pc_pause_antibot.json` (absent = pas de pause) ; une pause affichée alors qu'un passage a téléchargé = incohérence à signaler.
 8. Santé du dépôt : dernières exécutions des workflows (`git log` des commits `données:` et fusions ; échec de `Contrôle de la base` ou `Contrôle du site` = alerte), `python3 pipeline/check_db.py` (0 erreur), cohérence `_rapport.md` ↔ lignes des classements (même nombre de lignes).
 
+9. Réseau des 3 PC (perso, lycée, boulot) : lancer `python3 pipeline/controle_reseau.py` (lit `docs/etat_pc.md`, `data/pcs/*.json`, `processed.json` ; sans réseau). Il donne le verdict, la dernière activité et le dernier passage poussé par PC, les erreurs (yt-dlp/ffmpeg/tesseract/anti-bot/git), les verrous bloqués, les classements POC/BOT/GB présents et les vidéos `en_cours`. Compléter à la main seulement si `docs/etat_pc.md` date de plus de 5 h (workflow « État des PC » en panne) ou si un PC principal est muet.
+
 ## Sortie
+- Le rapport commence par **une ligne de verdict** (« OK » ou « ALERTE : … »), puis une section « À faire par Alexis » qui ne liste que ce que lui seul peut faire (rien = « Rien »). Détail par point après, 20 lignes max.
+- Tout OK : poster « OK » en une ligne dans le chat projet, rien d'autre. Alerte : seulement l'alerte et l'action.
 - Rapport court (20 lignes max) : OK / alerte par point, avec fichier et ligne.
 - Section finale « À signaler au chat central » : une ligne par problème (domaine, preuve, action proposée). Plus de boîtes.
 - `suivi/tache-planifiee.md` mis à jour seulement si l'état change.
