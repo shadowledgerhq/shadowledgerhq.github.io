@@ -33,10 +33,10 @@ Sources : videos/2026-12-03/gb/theorycraft.md §1
 
 | t | FR | EN | Mot-clé (FR / EN) |
 | --- | --- | --- | --- |
-| 0.3 | Willian est premier avec 205 RC, lu à l'écran. | Willian is first with 205 RC, read on screen. | 205 RC / 205 RC |
-| 5.5 | SNG, 386 sur deux groupes, et Ahmad1195 restent à vérifier. | SNG, 386 over two groups, and Ahmad1195 still need checking. | |
+| 0.3 | Willian et Ahmad1195 sont à 205 RC, tous deux en Ténèbres. | Willian and Ahmad1195 are at 205 RC, both on Dark. | 205 RC / 205 RC |
+| 5.5 | Départage non sourcé. SNG, 386 sur deux groupes, reste à vérifier. | Tie-break not sourced. SNG, 386 over two groups, still needs checking. | |
 
-Sources : data/runs/2026-12-03/gb.json (état du 05/12) ; data/runs/2026-12-03/_lectures.json
+Sources : data/runs/2026-12-03/gb.json (état du 05/12) ; captures d'Alexis du 05/12 (Ahmad1195)
 
 ## 5. ecart — 17-27 s (10 s, type `points`)
 
@@ -159,8 +159,8 @@ Texte à l'écran :
 
 - Aucun build GB lu / *No GB build read*
 - Chasseurs des rotations inconnus / *Rotation hunters unknown*
-- SNG, Ahmad1195, Eden : scores à vérifier / *SNG, Ahmad1195, Eden: scores to check*
-- Feu + Ténèbres : lus dans des titres, pas en jeu / *Fire + Dark: read in titles, not in game*
+- SNG, Eden : scores à vérifier / *SNG, Eden: scores to check*
+- Chasseurs d'Ahmad1195 : identifiés à l'œil / *Ahmad1195's hunters: identified by eye*
 
 ## 13. outro — 113-118 s (5 s, type `outro`)
 
