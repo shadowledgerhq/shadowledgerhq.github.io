@@ -1,117 +1,24 @@
 {
  "semaine": "2026-12-03",
  "alertes": [
-  "dBlrS78-zmA : libellés ru inconnus (aucun écran GB reconnu)",
-  "pqw3q_sOO9U : 429 / anti-bot YouTube (téléchargement), reportée au prochain passage",
-  "429 / anti-bot YouTube : images arrêtées pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h)",
-  "filtre avant téléchargement : 2 vidéo(s) sans mode ni score rejetée(s) sans téléchargement (Zsw1-J78XRw, kvy5Er7EP8Y)",
-  "mode dégradé : 3 miniature(s) lue(s) (tri 2, sans yt-dlp)",
-  "17 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])",
-  "passage incomplet : anti-bot ; relance : 05/12/2026 02:31 (relance anti-bot, 2 h après le passage ; une par jour)"
+  "7 vidéo(s) laissée(s) aux PC de renfort (ce PC ne lit qu'en secours)",
+  "18 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])"
  ],
  "lectures": [
   {
-   "video_id": "qXP0zbsJjxw",
-   "channel_id": "UCuKvtm3f62VN1_katl-WtsA",
-   "channel_title": "Ahmad1195",
-   "published_at": "2026-12-03T06:38:59Z",
+   "video_id": "JypGHz1DBZg",
+   "channel_id": "UCyTU8kbUMk8QjPdQjPhMD9w",
+   "channel_title": "not rimuru play",
+   "published_at": "2026-12-03T11:00:38Z",
    "lang": "en",
    "mode": "gb",
    "regles": 20,
    "bot_season_week": null,
    "player_ingame": null,
-   "damage": 96300000000000,
+   "damage": 36716078012799,
    "gate": null,
    "hunter_mode": null,
-   "t": null,
-   "stage": null,
-   "team": null,
-   "score": 205,
-   "score_source": "titre",
-   "exact": false,
-   "confidence": "a_verifier",
-   "detail": {
-    "damage_exact": false
-   },
-   "notes": [
-    "score provisoire (titre) : 205 rc"
-   ]
-  },
-  {
-   "video_id": "pqw3q_sOO9U",
-   "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
-   "channel_title": "RaidenShadow",
-   "published_at": "2026-12-03T02:03:34Z",
-   "lang": "pt-BR",
-   "mode": "gb",
-   "regles": 20,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": 18000000000000,
-   "gate": null,
-   "hunter_mode": null,
-   "t": null,
-   "stage": null,
-   "team": null,
-   "score": 175,
-   "score_source": "titre",
-   "exact": false,
-   "confidence": "a_verifier",
-   "detail": {
-    "damage_exact": false
-   },
-   "notes": [
-    "publiée juste après le reset : semaine précédente ?",
-    "score provisoire (titre) : Rage: 175"
-   ]
-  },
-  {
-   "video_id": "qXP0zbsJjxw",
-   "channel_id": "UCuKvtm3f62VN1_katl-WtsA",
-   "channel_title": "Ahmad1195",
-   "published_at": "2026-12-03T06:38:59Z",
-   "lang": "en",
-   "mode": "gb",
-   "regles": 20,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": null,
-   "gate": null,
-   "hunter_mode": null,
-   "t": 30,
-   "stage": null,
-   "team": null,
-   "score": null,
-   "score_source": null,
-   "exact": false,
-   "confidence": "a_verifier",
-   "detail": {
-    "ecran": "combat_sans_chrono",
-    "hud_points": 2475051576932,
-    "hud_rage_count": 8,
-    "separateur_perdu": false,
-    "elements_hud": [
-     "water",
-     "water",
-     "water"
-    ]
-   },
-   "notes": []
-  },
-  {
-   "video_id": "qXP0zbsJjxw",
-   "channel_id": "UCuKvtm3f62VN1_katl-WtsA",
-   "channel_title": "Ahmad1195",
-   "published_at": "2026-12-03T06:38:59Z",
-   "lang": "en",
-   "mode": "gb",
-   "regles": 21,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": null,
-   "gate": null,
-   "hunter_mode": null,
-   "t": 170,
+   "t": 254,
    "stage": null,
    "team": null,
    "score": null,
@@ -120,62 +27,242 @@
    "confidence": "a_verifier",
    "detail": {
     "ecran": "combat",
-    "hud_points": null,
-    "chrono_hud": 41,
-    "separateur_perdu": false,
-    "hud_rage_count": 166,
+    "hud_points": 36716078012799,
+    "chrono_hud": 1.17,
+    "separateur_perdu": true,
+    "hud_rage_count": 160,
     "elements_hud": [
-     "water",
-     "water",
-     "water"
+     null,
+     null,
+     null
     ],
-    "t_debut": 20,
-    "t_fin": 170,
+    "t_debut": 50,
+    "t_fin": 254,
     "elements_hud_par_t": {
-     "20": [
-      "water",
-      "water",
-      "water"
-     ],
-     "70": [
-      "water",
+     "50": [
+      null,
       null,
       null
      ],
-     "40": [
+     "248": [
       null,
-      "water",
+      null,
       null
      ],
-     "80": [
-      "water",
-      "water",
-      "water"
-     ],
-     "110": [
-      "water",
-      "water",
+     "252": [
+      null,
+      null,
       null
      ],
-     "120": [
-      "water",
-      "water",
-      "water"
-     ],
-     "140": [
-      "water",
+     "254": [
       null,
-      "water"
-     ],
-     "170": [
-      "water",
-      "water",
-      "water"
+      null,
+      null
      ]
-    }
+    },
+    "damage_exact": false,
+    "damage_source": "hud"
    },
    "notes": [
-    "HUD : Boss Rage Count x166, chrono 41"
+    "HUD : Boss Rage Count x160, chrono 1.17"
+   ]
+  },
+  {
+   "video_id": "JypGHz1DBZg",
+   "channel_id": "UCyTU8kbUMk8QjPdQjPhMD9w",
+   "channel_title": "not rimuru play",
+   "published_at": "2026-12-03T11:00:38Z",
+   "lang": "en",
+   "mode": "gb",
+   "regles": 20,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": 37505,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 260,
+   "stage": "Dargo, he Horn of e Azure Sea - i oe.",
+   "team": null,
+   "score": 188,
+   "score_source": "debut-fin",
+   "exact": false,
+   "confidence": "a_verifier",
+   "detail": {
+    "damage_exact": true,
+    "play_time": "03:00",
+    "new_record": false,
+    "player_score": 475948698123,
+    "hunter_ranks": [
+     null,
+     null,
+     null,
+     null,
+     185757957,
+     null
+    ],
+    "hunter_ranks_lus": 1,
+    "n_images": 8,
+    "successor_score": null,
+    "successeur_present": false,
+    "duree_video_s": 270,
+    "votes": {
+     "player_score": [
+      [
+       475948698123,
+       1
+      ],
+      [
+       5,
+       1
+      ]
+     ],
+     "final_score": [
+      [
+       37505,
+       1
+      ]
+     ],
+     "rage_count": [
+      [
+       188,
+       1
+      ],
+      [
+       7,
+       1
+      ]
+     ],
+     "play_time": [
+      [
+       "03:00",
+       6
+      ]
+     ],
+     "stage": [
+      [
+       "Dargo, he Horn of e Azure Sea - i oe.",
+       1
+      ]
+     ],
+     "hunter_rank_5": [
+      [
+       185757957,
+       2
+      ]
+     ]
+    },
+    "rc_images": 1,
+    "final_images": 1,
+    "rc_t": {
+     "188": 260,
+     "7": 261
+    },
+    "sequence": {
+     "rage_count": [
+      [
+       260,
+       188
+      ],
+      [
+       261,
+       7
+      ]
+     ],
+     "final_score": [
+      [
+       260,
+       37505
+      ]
+     ]
+    },
+    "par_t": [
+     [
+      260,
+      {
+       "player_score": 475948698123,
+       "final_score": 37505,
+       "rage_count": 188,
+       "play_time": "03:00"
+      }
+     ],
+     [
+      261,
+      {
+       "rage_count": 7,
+       "play_time": "03:00"
+      }
+     ],
+     [
+      262,
+      {
+       "stage": "Dargo, he Horn of e Azure Sea - i oe.",
+       "play_time": "03:00"
+      }
+     ],
+     [
+      263,
+      {
+       "play_time": "03:00"
+      }
+     ],
+     [
+      264,
+      {
+       "play_time": "03:00"
+      }
+     ],
+     [
+      266,
+      {
+       "player_score": 5,
+       "hunter_rank_5": 185757957
+      }
+     ],
+     [
+      267,
+      {
+       "hunter_rank_5": 185757957
+      }
+     ],
+     [
+      269,
+      {
+       "play_time": "03:00"
+      }
+     ]
+    ],
+    "t_debut": 260,
+    "t_fin": 269,
+    "elements_hud_images": [
+     [
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null
+     ]
+    ],
+    "elements_hud": [],
+    "hud_rage_count": 160,
+    "sans_score": true
+   },
+   "notes": [
+    "lecture fusionnée (8 images)",
+    "conflit de lecture : player_score",
+    "conflit de lecture : rage_count"
    ]
   },
   {
@@ -296,99 +383,299 @@
    "regles": 21,
    "bot_season_week": null,
    "player_ingame": null,
-   "damage": null,
+   "damage": 18045346236195,
    "gate": null,
    "hunter_mode": null,
-   "t": 170,
+   "t": 212,
    "stage": null,
    "team": null,
-   "score": null,
-   "score_source": null,
+   "score": 175,
+   "score_source": "video-complete",
    "exact": false,
    "confidence": "a_verifier",
    "detail": {
-    "ecran": "combat",
-    "hud_points": 15113462723463,
-    "chrono_hud": 19.9,
-    "separateur_perdu": false,
-    "hud_rage_count": 150,
-    "elements_hud": [
-     "fire",
-     "fire",
-     "fire"
+    "damage_exact": true,
+    "play_time": "03:00",
+    "new_record": false,
+    "player_score": 6526317053761,
+    "hunter_ranks": [
+     8980527081632,
+     1329931409872,
+     null,
+     384250681140,
+     280520143202,
+     91584993776
     ],
-    "t_debut": 160,
-    "t_fin": 170,
-    "elements_hud_par_t": {
-     "160": [
+    "hunter_ranks_lus": 5,
+    "n_images": 5,
+    "successor_score": null,
+    "successeur_present": false,
+    "rc_texte": [
+     175
+    ],
+    "duree_video_s": 276,
+    "votes": {
+     "player_score": [
+      [
+       6526317053761,
+       5
+      ]
+     ],
+     "final_score": [
+      [
+       18045346236195,
+       5
+      ]
+     ],
+     "rage_count": [
+      [
+       175,
+       4
+      ]
+     ],
+     "play_time": [
+      [
+       "03:00",
+       5
+      ]
+     ],
+     "hunter_rank_1": [
+      [
+       8980527081692,
+       1
+      ],
+      [
+       8980527081632,
+       4
+      ]
+     ],
+     "hunter_rank_4": [
+      [
+       384250681140,
+       4
+      ],
+      [
+       384298681140,
+       1
+      ]
+     ],
+     "hunter_rank_5": [
+      [
+       280520143202,
+       5
+      ]
+     ],
+     "hunter_rank_6": [
+      [
+       91584993776,
+       5
+      ]
+     ],
+     "hunter_rank_2": [
+      [
+       1329931409872,
+       4
+      ]
+     ]
+    },
+    "rc_images": 4,
+    "final_images": 5,
+    "rc_t": {
+     "175": 212
+    },
+    "sequence": {
+     "rage_count": [
+      [
+       212,
+       175
+      ],
+      [
+       213,
+       175
+      ],
+      [
+       215,
+       175
+      ],
+      [
+       217,
+       175
+      ]
+     ],
+     "final_score": [
+      [
+       212,
+       18045346236195
+      ],
+      [
+       213,
+       18045346236195
+      ],
+      [
+       214,
+       18045346236195
+      ],
+      [
+       215,
+       18045346236195
+      ],
+      [
+       217,
+       18045346236195
+      ]
+     ]
+    },
+    "par_t": [
+     [
+      212,
+      {
+       "player_score": 6526317053761,
+       "final_score": 18045346236195,
+       "rage_count": 175,
+       "play_time": "03:00",
+       "hunter_rank_1": 8980527081692,
+       "hunter_rank_4": 384250681140,
+       "hunter_rank_5": 280520143202,
+       "hunter_rank_6": 91584993776
+      }
+     ],
+     [
+      213,
+      {
+       "player_score": 6526317053761,
+       "final_score": 18045346236195,
+       "rage_count": 175,
+       "play_time": "03:00",
+       "hunter_rank_1": 8980527081632,
+       "hunter_rank_2": 1329931409872,
+       "hunter_rank_4": 384250681140,
+       "hunter_rank_5": 280520143202,
+       "hunter_rank_6": 91584993776
+      }
+     ],
+     [
+      214,
+      {
+       "player_score": 6526317053761,
+       "final_score": 18045346236195,
+       "play_time": "03:00",
+       "hunter_rank_1": 8980527081632,
+       "hunter_rank_2": 1329931409872,
+       "hunter_rank_4": 384298681140,
+       "hunter_rank_5": 280520143202,
+       "hunter_rank_6": 91584993776
+      }
+     ],
+     [
+      215,
+      {
+       "player_score": 6526317053761,
+       "final_score": 18045346236195,
+       "rage_count": 175,
+       "play_time": "03:00",
+       "hunter_rank_1": 8980527081632,
+       "hunter_rank_2": 1329931409872,
+       "hunter_rank_4": 384250681140,
+       "hunter_rank_5": 280520143202,
+       "hunter_rank_6": 91584993776
+      }
+     ],
+     [
+      217,
+      {
+       "player_score": 6526317053761,
+       "final_score": 18045346236195,
+       "rage_count": 175,
+       "play_time": "03:00",
+       "hunter_rank_1": 8980527081632,
+       "hunter_rank_2": 1329931409872,
+       "hunter_rank_4": 384250681140,
+       "hunter_rank_5": 280520143202,
+       "hunter_rank_6": 91584993776
+      }
+     ]
+    ],
+    "t_debut": 212,
+    "t_fin": 217,
+    "elements_hud_images": [
+     [
       "fire",
       "fire",
       "fire"
      ],
-     "170": [
+     [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     [
+      "fire",
+      null,
+      "fire"
+     ],
+     [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     [
       "fire",
       "fire",
       "fire"
      ]
-    }
+    ],
+    "elements_hud": [
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire"
+    ]
    },
    "notes": [
-    "HUD : Boss Rage Count x150, chrono 19.9"
+    "publiée juste après le reset : semaine précédente ?",
+    "RC de la zone amputé du 1er chiffre : texte entier retenu",
+    "écart OCR zone/image : rage_count",
+    "RC rejeté du vote (inférieur au RC du HUD 153) : 115",
+    "lecture fusionnée (5 images)",
+    "contrôle sans Hunter Rank : boss illisible"
    ]
   }
  ],
  "processed": {
-  "qXP0zbsJjxw": {
-   "week": "2026-12-03",
-   "channel_id": "UCuKvtm3f62VN1_katl-WtsA",
-   "published_at": "2026-12-03T06:38:59Z",
-   "first_seen": "2026-12-03",
-   "updated_at": "2026-12-05",
-   "last_tri": 4,
-   "status": "termine",
-   "modes": [
-    "gb"
-   ],
-   "pc_needed": false,
-   "regles": 20,
-   "pc": {
-    "sous_titres": "inutile",
-    "tri2": "fait",
-    "image_taille": [
-     1920,
-     1080
-    ],
-    "hud_suite": [],
-    "palier_suite": [],
-    "results_lus": [
-     [
-      199,
-      229
-     ]
-    ],
-    "hud_amont": [],
-    "tri3": "fait",
-    "date": "2026-12-05",
-    "ecran_jeu": true,
-    "tri4": "fait",
-    "rotation": "fait",
-    "rotation_version": 11,
-    "hauteurs": [
-     144,
-     180,
-     240,
-     360,
-     480,
-     720,
-     1080,
-     1440
-    ],
-    "fin_dense": true
-   },
-   "relecture": "2026-12-05",
-   "relecture_auto": 21,
-   "relecture_manuelle": 2
-  },
   "pqw3q_sOO9U": {
    "week": "2026-12-03",
    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
@@ -403,7 +690,6 @@
    "pc_needed": true,
    "regles": 20,
    "pc": {
-    "sous_titres": "inutile",
     "tri2": "fait",
     "image_taille": [
      1920,
@@ -414,14 +700,11 @@
      90
     ],
     "palier_suite": [],
-    "results_lus": [
-     [
-      90,
-      120
-     ]
+    "results_lus": [],
+    "hud_amont": [
+     212
     ],
-    "hud_amont": [],
-    "tri3": "fait",
+    "tri3": "a_faire",
     "date": "2026-12-05",
     "tri4": "a_faire",
     "rotation": "fait",
@@ -436,35 +719,104 @@
      1080,
      1440
     ],
-    "libelles_inconnus": [],
     "fin_dense": true
    },
    "relecture": "2026-12-05",
-   "relecture_manuelle": 2
+   "relecture_manuelle": 3
+  },
+  "JypGHz1DBZg": {
+   "week": "2026-12-03",
+   "channel_id": "UCyTU8kbUMk8QjPdQjPhMD9w",
+   "published_at": "2026-12-03T11:00:38Z",
+   "first_seen": "2026-12-03",
+   "updated_at": "2026-12-05",
+   "last_tri": 4,
+   "status": "en_cours",
+   "modes": [
+    "gb"
+   ],
+   "pc_needed": true,
+   "regles": 20,
+   "pc": {
+    "tri2": "fait",
+    "image_taille": [
+     1920,
+     1080
+    ],
+    "ecran_jeu": true,
+    "hud_suite": [
+     254
+    ],
+    "palier_suite": [],
+    "results_lus": [],
+    "hud_amont": [],
+    "tri3": "a_faire",
+    "date": "2026-12-03",
+    "tri4": "a_faire"
+   },
+   "relecture": "2026-12-05",
+   "relecture_manuelle": 3
   }
  },
  "fichiers_logs_ocr": [
-  "pqw3q_sOO9U_recherche_100_gb_combat_incertain.txt",
-  "pqw3q_sOO9U_recherche_101_gb_combat.txt",
-  "pqw3q_sOO9U_recherche_102_gb_combat_incertain.txt",
-  "pqw3q_sOO9U_recherche_103_gb_combat.txt",
-  "pqw3q_sOO9U_recherche_104_gb_combat.txt",
-  "pqw3q_sOO9U_recherche_105_gb_combat.txt",
-  "pqw3q_sOO9U_recherche_106.txt",
-  "pqw3q_sOO9U_recherche_107_gb_combat_incertain.txt",
-  "pqw3q_sOO9U_recherche_108_gb_combat.txt",
-  "pqw3q_sOO9U_recherche_109.txt",
-  "pqw3q_sOO9U_recherche_110_gb_combat_incertain.txt",
-  "pqw3q_sOO9U_recherche_111_gb_combat_incertain.txt",
-  "pqw3q_sOO9U_recherche_112.txt",
-  "pqw3q_sOO9U_recherche_113_gb_combat_incertain.txt",
-  "pqw3q_sOO9U_recherche_114.txt",
-  "pqw3q_sOO9U_recherche_115.txt",
-  "pqw3q_sOO9U_recherche_116.txt",
-  "pqw3q_sOO9U_recherche_117.txt",
-  "pqw3q_sOO9U_recherche_118.txt",
-  "pqw3q_sOO9U_recherche_119.txt",
-  "pqw3q_sOO9U_recherche_120.txt",
+  "JypGHz1DBZg_recherche_260.txt",
+  "JypGHz1DBZg_recherche_261_gb_results_partiel.txt",
+  "JypGHz1DBZg_recherche_262_gb_results_partiel.txt",
+  "JypGHz1DBZg_recherche_263_gb_results_partiel.txt",
+  "JypGHz1DBZg_recherche_264_gb_results_partiel.txt",
+  "JypGHz1DBZg_recherche_265.txt",
+  "JypGHz1DBZg_recherche_266_gb_results_partiel.txt",
+  "JypGHz1DBZg_recherche_267_gb_results_partiel.txt",
+  "JypGHz1DBZg_tri3_0.txt",
+  "JypGHz1DBZg_tri3_2.txt",
+  "JypGHz1DBZg_tri3_240.txt",
+  "JypGHz1DBZg_tri3_242.txt",
+  "JypGHz1DBZg_tri3_244.txt",
+  "JypGHz1DBZg_tri3_246.txt",
+  "JypGHz1DBZg_tri3_248_gb_combat.txt",
+  "JypGHz1DBZg_tri3_250_gb_combat_incertain.txt",
+  "JypGHz1DBZg_tri3_252_gb_combat.txt",
+  "JypGHz1DBZg_tri3_254_gb_combat.txt",
+  "JypGHz1DBZg_tri3_256.txt",
+  "JypGHz1DBZg_tri3_258.txt",
+  "JypGHz1DBZg_tri3_260_gb_results.txt",
+  "JypGHz1DBZg_tri3_262_gb_results_partiel.txt",
+  "JypGHz1DBZg_tri3_264.txt",
+  "JypGHz1DBZg_tri3_266.txt",
+  "JypGHz1DBZg_tri3_268.txt",
+  "JypGHz1DBZg_tri3_4.txt",
+  "JypGHz1DBZg_tri3_6.txt",
+  "JypGHz1DBZg_tri3_8.txt",
+  "pqw3q_sOO9U_hud_amont_182.txt",
+  "pqw3q_sOO9U_hud_amont_183.txt",
+  "pqw3q_sOO9U_hud_amont_184.txt",
+  "pqw3q_sOO9U_hud_amont_185.txt",
+  "pqw3q_sOO9U_hud_amont_186.txt",
+  "pqw3q_sOO9U_hud_amont_187.txt",
+  "pqw3q_sOO9U_hud_amont_188.txt",
+  "pqw3q_sOO9U_hud_amont_189.txt",
+  "pqw3q_sOO9U_hud_amont_190_gb_combat.txt",
+  "pqw3q_sOO9U_hud_amont_191_gb_combat_incertain.txt",
+  "pqw3q_sOO9U_hud_amont_192_gb_combat_incertain.txt",
+  "pqw3q_sOO9U_hud_amont_193_gb_combat_incertain.txt",
+  "pqw3q_sOO9U_hud_amont_194_gb_combat_incertain.txt",
+  "pqw3q_sOO9U_hud_amont_195_gb_combat_incertain.txt",
+  "pqw3q_sOO9U_hud_amont_196_gb_combat_incertain.txt",
+  "pqw3q_sOO9U_hud_amont_197_gb_combat.txt",
+  "pqw3q_sOO9U_hud_amont_198.txt",
+  "pqw3q_sOO9U_hud_amont_199.txt",
+  "pqw3q_sOO9U_hud_amont_200.txt",
+  "pqw3q_sOO9U_hud_amont_201_gb_combat_incertain.txt",
+  "pqw3q_sOO9U_hud_amont_202.txt",
+  "pqw3q_sOO9U_hud_amont_203.txt",
+  "pqw3q_sOO9U_hud_amont_204.txt",
+  "pqw3q_sOO9U_hud_amont_205.txt",
+  "pqw3q_sOO9U_hud_amont_206.txt",
+  "pqw3q_sOO9U_hud_amont_207.txt",
+  "pqw3q_sOO9U_hud_amont_208.txt",
+  "pqw3q_sOO9U_hud_amont_209.txt",
+  "pqw3q_sOO9U_hud_amont_210.txt",
+  "pqw3q_sOO9U_hud_amont_211.txt",
   "pqw3q_sOO9U_recherche_186.txt",
   "pqw3q_sOO9U_recherche_187.txt",
   "pqw3q_sOO9U_recherche_188.txt",
@@ -552,38 +904,6 @@
   "pqw3q_sOO9U_recherche_270.txt",
   "pqw3q_sOO9U_recherche_271.txt",
   "pqw3q_sOO9U_recherche_272.txt",
-  "pqw3q_sOO9U_recherche_273.txt",
-  "pqw3q_sOO9U_recherche_274.txt",
-  "pqw3q_sOO9U_recherche_90_gb_combat.txt",
-  "pqw3q_sOO9U_recherche_91_gb_combat_incertain.txt",
-  "pqw3q_sOO9U_recherche_92_gb_combat.txt",
-  "pqw3q_sOO9U_recherche_93_gb_combat_incertain.txt",
-  "pqw3q_sOO9U_recherche_94_gb_combat_incertain.txt",
-  "pqw3q_sOO9U_recherche_95_gb_combat.txt",
-  "pqw3q_sOO9U_recherche_96_gb_combat.txt",
-  "pqw3q_sOO9U_recherche_97_gb_combat.txt",
-  "pqw3q_sOO9U_recherche_98_gb_combat.txt",
-  "pqw3q_sOO9U_recherche_99_gb_combat_incertain.txt",
-  "pqw3q_sOO9U_tri3_0.txt",
-  "pqw3q_sOO9U_tri3_246.txt",
-  "pqw3q_sOO9U_tri3_248.txt",
-  "pqw3q_sOO9U_tri3_250.txt",
-  "pqw3q_sOO9U_tri3_252.txt",
-  "pqw3q_sOO9U_tri3_254.txt",
-  "pqw3q_sOO9U_tri3_256.txt",
-  "pqw3q_sOO9U_tri3_258.txt",
-  "pqw3q_sOO9U_tri3_260.txt",
-  "pqw3q_sOO9U_tri3_262.txt",
-  "pqw3q_sOO9U_tri3_264.txt",
-  "pqw3q_sOO9U_tri3_266.txt",
-  "pqw3q_sOO9U_tri3_268.txt",
-  "pqw3q_sOO9U_tri3_270.txt",
-  "pqw3q_sOO9U_tri3_272.txt",
-  "pqw3q_sOO9U_tri3_274.txt",
-  "pqw3q_sOO9U_tri3_2_gb_combat.txt",
-  "pqw3q_sOO9U_tri3_4_gb_combat.txt",
-  "pqw3q_sOO9U_tri3_6.txt",
-  "pqw3q_sOO9U_tri3_8.txt",
   "pqw3q_sOO9U_tri4_0.txt",
   "pqw3q_sOO9U_tri4_100.txt",
   "pqw3q_sOO9U_tri4_10_gb_combat.txt",
@@ -611,125 +931,17 @@
   "pqw3q_sOO9U_tri4_60_gb_combat_incertain.txt",
   "pqw3q_sOO9U_tri4_70_gb_combat.txt",
   "pqw3q_sOO9U_tri4_80.txt",
-  "pqw3q_sOO9U_tri4_90_gb_combat_incertain.txt",
-  "qXP0zbsJjxw_recherche_199_gb_combat_incertain.txt",
-  "qXP0zbsJjxw_recherche_200.txt",
-  "qXP0zbsJjxw_recherche_201_gb_combat_incertain.txt",
-  "qXP0zbsJjxw_recherche_202_gb_combat_incertain.txt",
-  "qXP0zbsJjxw_recherche_203_gb_combat_incertain.txt",
-  "qXP0zbsJjxw_recherche_204_gb_combat_incertain.txt",
-  "qXP0zbsJjxw_recherche_205_gb_combat_incertain.txt",
-  "qXP0zbsJjxw_recherche_206.txt",
-  "qXP0zbsJjxw_recherche_207_gb_combat_incertain.txt",
-  "qXP0zbsJjxw_recherche_208_gb_combat_incertain.txt",
-  "qXP0zbsJjxw_recherche_209_gb_combat_incertain.txt",
-  "qXP0zbsJjxw_recherche_210_gb_combat_incertain.txt",
-  "qXP0zbsJjxw_recherche_211_gb_combat.txt",
-  "qXP0zbsJjxw_recherche_212_gb_combat.txt",
-  "qXP0zbsJjxw_recherche_213_gb_combat_incertain.txt",
-  "qXP0zbsJjxw_recherche_214_gb_combat_incertain.txt",
-  "qXP0zbsJjxw_recherche_215_gb_combat.txt",
-  "qXP0zbsJjxw_recherche_216_gb_combat.txt",
-  "qXP0zbsJjxw_recherche_217_gb_combat_incertain.txt",
-  "qXP0zbsJjxw_recherche_218.txt",
-  "qXP0zbsJjxw_recherche_219_gb_combat_incertain.txt",
-  "qXP0zbsJjxw_recherche_220.txt",
-  "qXP0zbsJjxw_recherche_221.txt",
-  "qXP0zbsJjxw_recherche_222.txt",
-  "qXP0zbsJjxw_recherche_223.txt",
-  "qXP0zbsJjxw_recherche_224.txt",
-  "qXP0zbsJjxw_recherche_225.txt",
-  "qXP0zbsJjxw_recherche_226.txt",
-  "qXP0zbsJjxw_recherche_227_gb_combat.txt",
-  "qXP0zbsJjxw_recherche_228_gb_combat.txt",
-  "qXP0zbsJjxw_recherche_229_gb_combat_incertain.txt",
-  "qXP0zbsJjxw_recherche_321.txt",
-  "qXP0zbsJjxw_recherche_322.txt",
-  "qXP0zbsJjxw_recherche_323.txt",
-  "qXP0zbsJjxw_recherche_324.txt",
-  "qXP0zbsJjxw_recherche_325.txt",
-  "qXP0zbsJjxw_recherche_326.txt",
-  "qXP0zbsJjxw_recherche_327.txt",
-  "qXP0zbsJjxw_recherche_328.txt",
-  "qXP0zbsJjxw_recherche_329.txt",
-  "qXP0zbsJjxw_recherche_330.txt",
-  "qXP0zbsJjxw_recherche_331.txt",
-  "qXP0zbsJjxw_tri3_0.txt",
-  "qXP0zbsJjxw_tri3_2.txt",
-  "qXP0zbsJjxw_tri3_303.txt",
-  "qXP0zbsJjxw_tri3_305.txt",
-  "qXP0zbsJjxw_tri3_307.txt",
-  "qXP0zbsJjxw_tri3_309.txt",
-  "qXP0zbsJjxw_tri3_311.txt",
-  "qXP0zbsJjxw_tri3_313.txt",
-  "qXP0zbsJjxw_tri3_315.txt",
-  "qXP0zbsJjxw_tri3_317.txt",
-  "qXP0zbsJjxw_tri3_319.txt",
-  "qXP0zbsJjxw_tri3_321.txt",
-  "qXP0zbsJjxw_tri3_323.txt",
-  "qXP0zbsJjxw_tri3_325.txt",
-  "qXP0zbsJjxw_tri3_327.txt",
-  "qXP0zbsJjxw_tri3_329.txt",
-  "qXP0zbsJjxw_tri3_331.txt",
-  "qXP0zbsJjxw_tri3_4.txt",
-  "qXP0zbsJjxw_tri3_6.txt",
-  "qXP0zbsJjxw_tri3_8.txt",
-  "qXP0zbsJjxw_tri4_0.txt",
-  "qXP0zbsJjxw_tri4_10.txt",
-  "qXP0zbsJjxw_tri4_100.txt",
-  "qXP0zbsJjxw_tri4_110_gb_combat_incertain.txt",
-  "qXP0zbsJjxw_tri4_120_gb_combat_incertain.txt",
-  "qXP0zbsJjxw_tri4_130.txt",
-  "qXP0zbsJjxw_tri4_140_gb_combat.txt",
-  "qXP0zbsJjxw_tri4_150.txt",
-  "qXP0zbsJjxw_tri4_160_gb_combat.txt",
-  "qXP0zbsJjxw_tri4_170_gb_combat.txt",
-  "qXP0zbsJjxw_tri4_180_gb_combat_incertain.txt",
-  "qXP0zbsJjxw_tri4_190.txt",
-  "qXP0zbsJjxw_tri4_200_gb_combat_incertain.txt",
-  "qXP0zbsJjxw_tri4_20_gb_combat.txt",
-  "qXP0zbsJjxw_tri4_210_gb_combat.txt",
-  "qXP0zbsJjxw_tri4_220.txt",
-  "qXP0zbsJjxw_tri4_230.txt",
-  "qXP0zbsJjxw_tri4_240.txt",
-  "qXP0zbsJjxw_tri4_250.txt",
-  "qXP0zbsJjxw_tri4_260.txt",
-  "qXP0zbsJjxw_tri4_270.txt",
-  "qXP0zbsJjxw_tri4_280.txt",
-  "qXP0zbsJjxw_tri4_290.txt",
-  "qXP0zbsJjxw_tri4_300.txt",
-  "qXP0zbsJjxw_tri4_30_gb_combat.txt",
-  "qXP0zbsJjxw_tri4_310.txt",
-  "qXP0zbsJjxw_tri4_320.txt",
-  "qXP0zbsJjxw_tri4_40_gb_combat.txt",
-  "qXP0zbsJjxw_tri4_50.txt",
-  "qXP0zbsJjxw_tri4_60_gb_combat_incertain.txt",
-  "qXP0zbsJjxw_tri4_70_gb_combat.txt",
-  "qXP0zbsJjxw_tri4_80_gb_combat_incertain.txt",
-  "qXP0zbsJjxw_tri4_90.txt"
+  "pqw3q_sOO9U_tri4_90_gb_combat_incertain.txt"
  ],
  "textes_recherche": {
-  "pqw3q_sOO9U_recherche_100_gb_combat_incertain.txt": "a 60127 1\n_., Pontos 7/577.267.353,854 : ; Wisc wep cee Oe a( eile\na pareraae Farias do 130 ij F ; Le ww 7 9 y =a\nad ag om ‘ \\ 9 . “Equipe A_ ‘Equipe B_\n7 “y= “Be TS Sei\n; Ny os: 3 | raf i iG 8 KA Uy S*\n3 14 sites . t =f ge Piles y } : of —\n™ ' TF : 4 2\n3 , af aa v Pd ~ ; ; Oo] 5 KZ dj\n\" re ji y —— =\nPN Done?\nTs . \" oa i , | Wer rnfontias Ses\noO. _ $ . so b p's \\ aeonneee\nLd > a“ . 4 : . ps\n- . % Ke,\nSerer ee OLE 2\n“ \"pth Sie IE)\nOO TT ca) ] \\ <<) mK\n—S——_—— EE MN » v Ye\n. a 72577526 , Q E \"space\n",
-  "pqw3q_sOO9U_recherche_101_gb_combat.txt": "’ b | .\nedhe > See AS ACS a © 01:27 W\nPontos 7,810,136,952,825 se U5 EO tev Tap & a0 iG\naga de Furias do 130 € 8 ' : . /\n| 4 F\na :\n’\n» 7 \\ gj f} “Equipe A_ ‘Equipe B_\n2G uITs ~ 2 “ ‘a PA” ‘27\na = ABsorca > mae ss\nST 7 |\nx oed\na“ « —— = ——T\n, J pect\nMmessascos BIO MY\n®x awe Pied i “aS G\nTAYE) pe\n« - LQ) E} e SPACE\n",
-  "pqw3q_sOO9U_recherche_102_gb_combat_incertain.txt": ". ai chan ie 5\nPontos 7/627180,098 817 OSes a) e2e5an Qa\nNamero de Farias do 131 as\nFF =- O monstro chefao se recusa a morrer e torna-s' recido!\n= - T — re = Equipe A Equipe B\n| > : 2 es\nZG ITs oy . = iif\n7 Re Al — Bog y\n- ; j Y J\nBw\n4 : ~— = SS —\nofaesonie/ @ 8a 7\ng OSes Ea ©) % 7 cama IG\ng j Tae r 90609/330609 Cy ¢& >\na eo\nSe eS\n",
-  "pqw3q_sOO9U_recherche_103_gb_combat.txt": "pam wanual — 9X malivat ua ty —=a8 87.12% a x24410 © 01:24\nPontos yeccl6ster7 877 ' ~ ye tS5 Be Taripasbacl aN & Fo, ie] 3\nNumero de Furias do) 13] ‘ ‘ * t\nChefao J _ wi\n, % rf — 5 Eggi a Se\n, Oimonstro chefao se recusa a morrer e torna-se enfurecido! _\n< } re AAG s - ‘Equipe A Equipe B\n7 y’ 2 ss |\n< : . - Wi 1) <a>\new [Ais ’ - (“ A i . 4 a NA — dy\ns f ie ke oF\n— 4 Fo > W435 $25 Ka\n= ADs One ac =\nOGanto —\n- <\n- ” © Grae etre = TAB\n——— ws Zh Bemewie Femme - PP israree\n, - - > Pg Formacio\n, & ‘ Pa TeonnelNobre} 4 = =\n8 Grae Maire\n| a x]\n4 ecesenosds Co ar\n&. - AL Lg A. BA bul Be Year R OLEFTSHIFT. FC\nAL ~__SRUIRTRV/EUTSTE) n] i$ 1) (x\n————== o VB oo eS\n. a - F DRYNESS . Q E 6 SPACE\ni Ly . @irmn\n",
-  "pqw3q_sOO9U_recherche_104_gb_combat.txt": "NV, 150 Dargo] faba ‘ io Mar Azul P=.\neT Se I © 01:23\ni TGs, al ha See ae,\n@j Pontos 7,862,638,280,645 te UO heb MS eos Salalll «\n\" NGmero de Farias do 131 ; ‘ 4 2 = pes * '\n| » oe \" o-oo Soll\nO monstro chefao se recusa a morrer.e torna-se enfurecido!\n: % — \"Rasy = a 4 VY “Equipe A_ “Equipe B_\n5] ar a . Ys ip ) i) : xe\nag HITS ae aes <3 kot 98h {Ugh 7 : =— =—\na ———f astm — pe as { Y 4 Ls ih\n= = ay Pur — ee e “| Le >) at f@ i =\n& £ So, as pat 4 a ee . - Ts eee\nSS =¥¢ ae. . . ey + ee.\nLF =I a = | ere\n- Pe. “Se pe?\n, rs? a, 2 CE aR =a HO) ©) Y\nj cS = Tek Wt & xO % oa TH SRP ULEFTSHIFT) F c\n‘ f - d ae ‘a 1 —-990809/930609 3 °0) a a) (<\ny —_ —— = . >\n, al ———S=—ESESSST “\n",
-  "pqw3q_sOO9U_recherche_105_gb_combat.txt": "NV. 150 Dargososchifre doje satu -\nPa MANUAL 4 MANUAL $s MANUAL 70.36% x19714 © 01:22 II\n> Pontos 7,878,317,238,981 WS: ’ Wat’ gn re)\nA Namero de Farias do x a\n| Chere een 4 131 x >. pt i UY Be\n7 O monstro chefao se recusa a morrer e torna-se enfurecido!\nio “i = a “a = wt Equipe ry Equipe B\n“ = am Se i\n= P es\n* * ~N - ~ f j\n: Sue) = % ae)\n~ E} hg! h\n‘ —— ———\nda rormagho\n_ 1 Ogun © ~ ny b\n' ye 2 &\n4 ' J My <=\nSe he =o 2) 2 De,\nwy RK * p os he iw) A Ma] T R  LEFTSHIFT =F c\nNV.170 927303/330609 $4) ic i) Ca\na I = US\n————kKk———— » » aY\n‘ 7478/7638 : Q E (a) SPACE\n",
-  "pqw3q_sOO9U_recherche_106.txt": "ae - ™: 8 oe | ~ V3 00a ret ge = Azul a. Fy 01:21 tl\nBape: aaa % 262i: Ly 1% aes oe * 7\n. ameto de Furias do 131 ” > a 4 Ba\n(Rts ees | YO ;\nWe rs ~ I i. oe ‘Equipe A. ‘Equipe B_\nee? oe ee” we\n. e oy NT emt w ih\nSGuits 1g “bie a — oe —\nee aren\n17 me escuse) ; TAB\n‘ ~infe! ra sr Escarlate Ver Informacées\n%S . f ~~ fobsessao) eee da Formacao\nGG - a % + 4 A '\n—_ — A * \\ ( s\nie m i | as 4\nwa —f ?\niraGiim eae = a toh Som) We\nSere Le LORD 1) (RD LEFTSHIFT) [F c\nNV.170 330609/330609 g 8 Ox ‘ | ({\n. ___ 7838/7638 : _ Q E ra sue\n",
-  "pqw3q_sOO9U_recherche_107_gb_combat_incertain.txt": "7 < NV. 150 Dargi bifregie Azul ‘4 ™\nae 2 Ce te 8 © og\nap ME GIR “~ Pw )\n| Pontos 7.779,508,008 494\" oS Cy RS CACELES Cot a on 7\"\nNa ari Ee a \\ .\n| theffo 131 agg SRE cat go a yp\naE WSS vt Manitesticke Esai Corpo | y\n——— : 2 Sag) Seon « “Equipe A. ‘Equipe B_\n, : Wwe\n= ‘ T,\n| GG xis = Bi 4\n— '; > “Nay | [2\n: . . a ; . , = =\n—— yy x , 3) “4 }\n5 . = - linfetng ° —-\né a y 4\na 4 ea EW (ica a rah Z\nYA 9 Go 6 OA Ms K ‘OB ‘w) &\ne w & 6 a®& & Le eo T R LEFTSHIFT —F C\nNV. 330609/330603 Pn, TX), ha\n“Gi Cell on}: ~ KS\n: 7451/7838 , a E = al\n",
-  "pqw3q_sOO9U_recherche_108_gb_combat.txt": "pen vanuar SSeRmmanua, OEE AE | CTT OES 1) © 01:20 II\nAl Rm Fz — Ss\n\" — Pe: ) Da “a\nPontos 7,890/088, 988993) a 43} =) ick Oe OD ES fo]: ry) Cc\nGmero dejRunesioae 2\nata — lo’ ue al E ;\n7 . Sw . he ? ‘ «\n/ ~~) 350 monstro chefao se recusa a morrer e torna-se enfurecido! »\n. —\" a :\noe - - — Equipe iy Equipe BI\n> ©.9 ~ i ey D >\n94 i . as ‘Wy\n~ Oe = 2) Tage nO 3) a . lS\n4 re ae “i ES\nA ; . = =\n. ‘\\ ~ >, y\nne a Ye I 7\n4 . ‘4 — . ‘ ‘ —\nee \" eee a Fa A - t N =\nwa 0 a ir karan — | \\ Ver informagoes\n‘ € ' da Formacao\nj 1 \\\n\"A OD ma © CH (—) 07 F Ree) 7 C\nHeo | mie «re ) %\n\" Woolas & | mle F Ao ROSBLEFTSHIFT c\n~2 ESE a Be oe\nie ‘ B j 726477638) \\ C} E [a} SPACE\n",
-  "pqw3q_sOO9U_recherche_109.txt": "ll / A SS SS aS a if Ya ©OLI8 WW\n= f, WN foe a\nf f Po 78 .\nLIS Offonstte chefao se recusa a morrer e torna-se enfurecido! P 7\n4 ee . = ae ae MopequipeA Equipe B.\nhe a b o-phefeecs s ys 4 ide, ee\ni y . # . N ou ay as\n: 4 ]/ Bie , A , . —— aa, me\nSs Daunte > =\nf ae ~—, s\nBy T 4 a y, Oe. 2 ~ Se\nff DOgEReanon TE) Bhole a\nVA fazl @ | és] O2nc P.) Eb T RY LEFT SHIET F © 7\nfo S nuaizo SW) snc09/aan60s| ae Cae\nHO] Se ee\n",
-  "pqw3q_sOO9U_recherche_110_gb_combat_incertain.txt": "— 4. 8 Barge, © Chile oe =\n= MANUAL > 4 aantial $s MANDAL EEUELS xIGBI9 _ i ll\n. ™ a es Tt\nPontos 8.107,230,648.946 Fs *ovSe5ne e AIO} &, ‘ cl 7. e. }\nNumero de Furias do 133 _ - ——, = S )\nChefao « a=\nO monstro chefao se recusa a morrer e torna-se enfurecido!\n_s =e . Equipe A_ “Equipe B\nwees QZ HITS\" = : rf gh AS My\nz 6 * OR: ei SO\n_ en ee\na ne a _— S wey,\nTY == 4 Mee 7\n-— » —— =\n- : y TAB\n; te, rete\n: =\n/\nOgee G2one oO =) Y\n6 ga, 21a; o A RJ LEFTSHIFT FF @\nNVATZO} 330609/330600 Ne _— v Oe) Fe (jp\n— T 702277638 = Q E (a) SPACE\n",
-  "pqw3q_sOO9U_recherche_111_gb_combat_incertain.txt": "Seen’. Se Dev gm, » calls ea = =\nae, ey we 010557 ~ OW ou\n| Pontos 8,283,195 125.87 a yo FS ROQw es ‘ o ée > 10) =\n| Raariero ae Furias do 134 \\ a _ - © 7 ad J ‘@s f\n\nO monstro chefao se recusa a morrer e torna-se enfurecido!\n. P - om af. eure ry Equipe B\n“a - as Va 4)\na \"wa > i 2a SS —_—\n—_ 4 = pa i 3 > Qi! y\n- as ie — eee 2\n) aS — ss ” -_ TAB\n_ b)\n2 i .\n- ; =\n, eras Te Fl ga se) ua ». RLEFTSHIFT)  F c\nv, ai B_ 327a03/330809, Y 9 : i\n- ; \"6835/7638 : 4 ; “5 Ge\n",
-  "pqw3q_sOO9U_recherche_112.txt": "i el —[— ——* oe ©ons t\ni \\ ea atwy A op le tuolae \" —\nro = 8446.821923:07 a) Sted ag A) EMO “@ c \\ 4 LS\nmero de Farias do Ui s \\\\ =\n_ chefao 135 Ae ee \\ / “~*~ oo\nO monstro chefao se recusa a morrer e torna-se enfurecido! i\n— : n r » Fx] ~ te 7 ‘Equipe A Equipe B\nP « S a at 4 a a \" i“ ~ sj ;\n: » y 1) % \"8\n14] nits Dy z * ; = ae Ss\n> AO iA ny PS ©\n~ ese —-\n: ——— iKsoai Mis\n‘ —— Lees bh > 8A B OUE ee R eee a. Oe\n> NVK7ineaP 3799977330609 aemee a o>) i,\nd 6836/7638 om 3 3. ae\ny Y\n",
-  "pqw3q_sOO9U_recherche_113_gb_combat_incertain.txt": "a ae\n] \\Oa a A ears au } ot I\n| Pontos 8572.84 415682 cosy me Nove OO ‘ Om ; G\nNumero de Furias do | f { ; \\\\\n|_ chefao 135 a - F: TIS} Ca\nO monstro chefao se recusa a morrer e torma-se enfurecido!- if\n= 53 _ ee a ” f “Equipe A Equipe B\n\\ ——— ee Es 5 a — lee ais the ear\n’ v ‘ioe Ee i. « p Y 1 t,\na4 , : a aw > “1% os Fae): ow\n{ \"si ’ / > ¥-an é}, Me < a\n— 2 Wa | a E c ay, ex . =\ney ee ee =\n; oa en \" og:\nal oe Ooo DOK She pan) a\nen A&\n. : 6887/7638 , ¥ 5 qos\n",
-  "pqw3q_sOO9U_recherche_114.txt": "_ \\ 150 Dasge, © Chifre de Mar Aru 5\n= + tll ~ 2S ED 1108 ©0139 WN\nY Panter B SUG 459017704 hS AOSORS le 1a Ts) ra\n| Numero de Farias do 137 > ai j @ j — a i 4\n>_> 1 monstro chefao se recusa a morrer e torna-se enfurecido! 2\n\n. — P\\ | a ea * j _ “Equipe A ‘Equipe B_\n\n~ -> . Pt, 2 > a |\n\n155 ITs Sg? ee. <=. hz\n\nee ~s : ; TE Sa 55 2 oe\n\n- x oat) \\ : N23\n\na<. —— , Foe ' © #. Ochs ©, .\n\n‘ — —\na $ TAB\nj Gentrat Meee\na\nY\n\nor) Jeli aa hk OBO\n\na e eo Pal AL we eo & R RS F ¢c =\nNVIT7O 927303/930609 y v y )\n\n4 yy 588877638 : a a 5 SS\n",
-  "pqw3q_sOO9U_recherche_115.txt": "Se ce ce ce\nO monstro chefao se recusa a morrer e torna-se enfurecido!\n—_\na:\n; )\n",
-  "pqw3q_sOO9U_recherche_116.txt": "O monstro chefao se recusa a morrer e torna-se enfurecido!\n2\n70;\nU\nan\n",
-  "pqw3q_sOO9U_recherche_117.txt": "ee ry i\n)monstro chefao se recusa a morrer e torna-se enfurecido!\n“ —— -\n: . Se\n\\ ,\nfa\npy\n>\n<=\n, walt _\n",
-  "pqw3q_sOO9U_recherche_118.txt": ". a er Fie\n",
-  "pqw3q_sOO9U_recherche_119.txt": "/9B\nD\nf f : _ Desaparegam)perante mim! :\n",
-  "pqw3q_sOO9U_recherche_120.txt": "‘ o Bistro chefao se recusa a morrer e torna-se enfureceen\n\n—- Wi278 7B\n— @¢ \\\" .\n\n“ : a\n\n— 7 <i >)\n",
+  "JypGHz1DBZg_recherche_260.txt": "5 @ Play Time 03:00\nthe Azure Sea ar\nPlayer's Score _ 1\nSuccessor Score ; b 1\nr NE aa ,\na\nunter Rank “ iF Ls »\nVe ef\ni 4 \\\nOo S 684067490,223\nLAS. Se ees\n\\\nFF 019.791386,074 :\n® *@p//223.047 280400 Final Score Rage Count ®\nOy 757,573, E 7\nNien nn 37,505,021315,659 188\n",
+  "JypGHz1DBZg_recherche_261_gb_results_partiel.txt": "© Play Time 03:00\nn ‘e Sea a ' $\nPlayer's Score :\noo ce - As\n\\:\n= ee\nSuccessor Score io ® \" :\nSN NRG: ] ‘ 4 = ;\nHunter Rank 7 > 7 =. | a\nOr won)\nOe ey Les\nBS ey gee )\n> (Gp) 2820e7200400 a Final Scor rae Ne Rage Count P @ 7\nRetry Exit\n",
+  "JypGHz1DBZg_recherche_262_gb_results_partiel.txt": "Results =_ : , © Play Time 03:00\nDargo, he Horn of e Azure Sea - i oe.\nPlayer's Score a :\nSuccessor Score : é i} &\nHunter Rank ' — a X 2 i | Ls y\nSQ @iis07c000 GUS ~, bal ee\nRetry Exit\n",
+  "JypGHz1DBZg_recherche_263_gb_results_partiel.txt": "i > @ Play Time 03:00\ne Azure Sea - ’\nPlayer's Score\nSuccessor Score y Ps\n> Shae 1\nHunter Rank i” le YY) lH zs\nge | ‘ E le\nps 19,865,784, 296% _~ i// :\nOr a f \\ 6640 ' oa\na \"\\\nCE\nFFP 9,791306.874 1s nN a)\net ty es,\n® QPannm saree eos 6s i ee\nRetry Exit\n",
+  "JypGHz1DBZg_recherche_264_gb_results_partiel.txt": "@ Play Time 03:00\n\n) e Azure Sea z i\nPlayer's Score '\nSuccessor Score * _ \\ i »\nHunter Rank = & > = =. : F Le\n\ney — re)\n“Pouacm 7\n<> |G @flreanerse0s00 ae ( vals\n\n7 _ “ Retry Exit\n",
+  "JypGHz1DBZg_recherche_265.txt": "Pa Sl | 4 S : © Play Time 03:00\nDargo, ne Horn of the Azure Sea 7 1 ‘\nPlayer's Score\nSuccessor Score » * \\\n_ 4 ) Se:\nunter Rank Z x . y yj ~ RN ‘\nOra 5 ae a\ney = \\\nCog es OG > 1?\n®S QA) 202.007 000.00 ss is a Rage Count -\n© Punnn ag psoaes ie ee sill\n~ ~ Retry Exit\n",
+  "JypGHz1DBZg_recherche_266_gb_results_partiel.txt": "} ‘e Sea f\n\nPlayer's Score 5\n'\nwe PS J *\nSuccessor Score a 3s\nHunter Rank = s i‘ . ) yy) Sea E\\ 7\na er 4\nree? <<\nak ee QA a)\n\n68 Qiao mon wali\n\nBp 05757579367 97,505,021, B59. 188 F a> A\n\n- ~ Retry Exit\n",
+  "JypGHz1DBZg_recherche_267_gb_results_partiel.txt": "Dargo, the Horn c ‘the Azure Sea 5 : :\n\nPlayer's Score\n\nSuccessor Score S\n\nHunter Rank zm re \\ yp } } = — AY\n\nZA We ae A “4s _\n\noa ae ae\n— OPK asr3060% ON 1)\n\n<& GGA re06r09000 con c (& seal Court =\n\nRp 105 757573.367 ‘ 9750 021, 659 188 = @~ G |\n\n= Retry Exit\n",
   "pqw3q_sOO9U_recherche_186.txt": ". |\nee\n— waders a\n- TS a\n",
   "pqw3q_sOO9U_recherche_187.txt": "NV. 150 Dargo, o Chifre do Mar Azul\n; : 117618\nsanceagose ; ik\n",
   "pqw3q_sOO9U_recherche_188.txt": "Me ; } O4V. 1(@RpaINpS, © Chifre do Mar Aru ’\n1 voll xe . SERA : alll - “ - xIUSBV a) jm i Il\nfoe Ae 2 O9G09S | 6 or ,\n\n|. chetao “ 152 . 4 R \\ i a\n~ ey } LsJbogo . al ,\n| { — ~ i> Pasty 4 / “Equipe A ae 4\n2 its af ei me f ia Ra ¥ i” 4 | ‘Ay I\n; nen ; % . “ 7 Migeo Aa 4\n‘>< Ee — Sa Tae i |\n‘ rs 4 “ — it)\nSimi 4g / ig es » a; armacao\nCee a > , Lf “o,\" +\n| a Y “” = ee ‘ eA\n‘ ~_ eo: ee\na 9 xe te gaeq, P| ed ca R  LeeTSHIFT. |_*\nNvo 8 azne91/330609 0 9 oS\n. = 6182/7638 : . . ‘2 Sy\n",
@@ -810,66 +1022,12 @@
   "pqw3q_sOO9U_recherche_263.txt": "Informag6es da Gema ~K\n. 3\ne+ Gemas Equipadas -«\n\ne- Detalhes do Atributo -«\n‘\\ Ataque (%) 40% @ PV (%) 40%\nWU Defesa (%) 40% Y Penetragao de Defesa 7720\n© Mana Adicional 840 @ Redugo do Consumo de Mana 220\n\n=__S SE  —————— See SSE\n",
   "pqw3q_sOO9U_recherche_264.txt": "Informagoes da Gema ~K\n—e KP\ne+ Gemas Equipadas -«\ne+ Detalhes do Atributo -«\n‘\\ Ataque (%) 40% 9 PV (%) 40%\n9 Defesa (%) 40% © Preciséo 14400\n© Mana Adicional 840 @ Redugo do Consumo de Mana 220\nSS SSS Ess\n",
   "pqw3q_sOO9U_recherche_265.txt": "intra bc Ay\ne+ Gemas Equipadas -«\ne- Detalhes do Atributo -«\n\n‘\\ Ataque (%) 40% 9 PV (%) 40%\n\nU Defesa (%) 40% © Precisdo 14400\n\n© Mana Adicional 840 @ Redugo do Consumo de Mana 220\n",
-  "pqw3q_sOO9U_recherche_266.txt": "re\na yw\n",
+  "pqw3q_sOO9U_recherche_266.txt": "= Wee\nes . 7 < VSN .\n“= Se Ae) Sex (Qe\nBP ==8 (ay a\n“ an Oak Hie 7 a rm |\noe} Wen! — ~ ‘a wp\nae, A}: { !\noe \" e- Informs aGema -* % } rn\n",
   "pqw3q_sOO9U_recherche_267.txt": "_ Like and Subscribe ‘\n“ae more pieces\n",
   "pqw3q_sOO9U_recherche_268.txt": "_ Like and Subscribe ‘\n“ae more eos\n",
   "pqw3q_sOO9U_recherche_269.txt": "_ Like and Subscribe ‘\n“ae more eos\n",
-  "pqw3q_sOO9U_recherche_270.txt": "nN\n_ Like and Subscribe ‘\ni> more peo\n",
+  "pqw3q_sOO9U_recherche_270.txt": "nN\n_ Like and Subscribe ;\ni> more eos\n",
   "pqw3q_sOO9U_recherche_271.txt": "nN\n_ Like and Subscribe ‘\ni> more peo\n",
-  "pqw3q_sOO9U_recherche_272.txt": "nM\n_ Like and Subscribe ‘\na> more ceo\n",
-  "pqw3q_sOO9U_recherche_273.txt": "nM\n_ Like and Subscribe ‘\na> more ceo\n",
-  "pqw3q_sOO9U_recherche_274.txt": "nM\n_ Like and Subscribe ‘\na> more ceo\n",
-  "pqw3q_sOO9U_recherche_90_gb_combat.txt": "e:\n= MaNuat a GS wanuar ' = mes 0328 (9) 01:37 ll\nPontos 6.905, 018.579,042 OOS Oe Prarirhr. ye 0 =\n| Namero de Frias do a 127 - aa ¢ yt - Z \"7 j i\nO monstro chefao se recusa a morrer e torna-se enfurecido!-\nT r* L ‘Equipe A Equipe B\nki d aa a\nWo te\nI44G HITS oll ; ee EB) fh\n1 Corpo Reussaredorar Ay YS wal al = > ag 3 “S\n4 yatta M b id\n. ~ Sige Hem te * =—— i\na , a 5) = £ eS fl OUR is % J\n> f 9 oma A 2 TAB\nhuumiime * COmpolRetiogragod Ver Informagées\n[ TAssimetrialdojespaco-Tempo} al os da Formagao\n[x [eorporRetrogrado .\n* —_ O Escudo s\n: ZA Sl 64, PSY & e\n+ Be KS A Ors)»\n' <li e a OPES ALS oS , T R LEFTSHIFT F et\n: aus 327303/330609 =. 1] is) (4) (s (‘a\nEO ee\n; a | i 6677/7638 , o : 5 apace\n",
-  "pqw3q_sOO9U_recherche_91_gb_combat_incertain.txt": "Dargo. o Chitra &\nwy, Daepe © BO * 4\n=.) MANUAL b 4 MENUS er MADE = errea 27285 4 ) i i : rT] k\nPontos 7)061827/900078) . mE; 3 ES 0) | iG eo f —_ .\n‘Sai de Furiasido 128 i =\n: is a ‘ —\n§ O monstro chefao se recusa a morrer e torna-se enfurecido!)\n\n; — (WAL at — Equipe A Equipe BI\n\n5A? i = 4 5 Be e zs VA 47\n\nx Oat) » a q\n\nx... Wass’ 67) ORES\n\nPi ficiorna) . / SLi abe % J\n\n\\ - oa = +] CarnejNobre | s eerie\ni —_— 2 . uf ~~ 4\n\n, - i. . = ¥ 4 = ety) .\n\n‘ a, » 238\" 6 wa! HK ee Ese) Sp iB\nez) o” RY; ed; TI We ate T R  LEFTSHIFT) oF o™{\n; B/N toy, ty 8 iy\n\nNV.170 330609/330609 : y\n\n«| ~~ a ana . a a 5 aE\n",
-  "pqw3q_sOO9U_recherche_92_gb_combat.txt": "~ * - “¥ -\nTt 4 2 i y NY J50\\Dargo sygiice dofMarAzul Bi A\npam anual 3K manvat °° of of Ss TD an >xi96ig) i 4 © 01:35 II\nPontos 7073703140240) nin es MS Re wk eo sac —\n; — » a? er\nsaa de Furias do 128), = Me \\ ‘ an '\n| re. pis Ss Sa :\nt . A\n/ -Omonstro.chefao se recusa a morrer e torna-se enfurecidal a\n» = Equipe A’ 9 ‘Equipe B_\nSe = re \" as VFA\niO HIF —- Ls s i= 5\n’ se - —sw : \\ hy > i SB\nee eae8 ae eS Su oo\n‘ = . ii - BSS 3) O ae)\nie Sh a ee\n. - | — —\n, TAB\n7 . ” Ver tnformagées\nfae on“ é ag\nnen ; = ar eee Se 4 2)\nbe RS Shae we el He\nAS 7S \"es 3k: Aor or 1 R  LEFTSHIFTF c\nNv.170 930609/330809 “ Fe Ce) 4) lg\na\nF a 6819/7838 : OY = m=\n",
-  "pqw3q_sOO9U_recherche_93_gb_combat_incertain.txt": "’ 4 2 —- ae ef A =\npans et Wa: sca ae 25505 ©0134 u\n= aa if Te ae TA r\nI Pontos 7,230,794738,088 4q yt !5 Plo ests hs G + eH nol\nNG de Farias di BS e A ns x hh hte\njamero de Farias do 129) ' 1\n|_chefgo wih Seren pals\n\\ ; x ~ enon a oem -\n— = oO fonstro chéfao Se/retusa a morrer e torna-se enfurécido!\n—— fi . > . a 17 =» \\ “Equipe A_ ‘Equipe B-\n. if Signe ae ETS al\n—\" yy 19145) une NG 1) % nf\nIES - ra ~ P\\ 1 Ss\nee > eH Poa\n~ pS J , SA,\n+ i i 4 Vins ‘y,\n’ : TAB\n34\nA 7 ’\n= Soe Mie Kae Orr) > &\nSk /S O qa Bs 5h, ga Ea T R LEFTSHIFT FF e\nSe y ee Yes\ndi NV. 170 ©330609/330608 : 4.) (#) ( 4) lig.\n———__—_—_—_S SS wees \\ le\n’ a“ 6820/7638 . Q 5 © space\n",
-  "pqw3q_sOO9U_recherche_94_gb_combat_incertain.txt": "Mc pe - srt wi2925 ©0133 =o\nI Pontos 7524 30907104 - Os aR Ge) OS ie Pind <\nNamero de Furias'do 130 : My My “y 3 + ~\nPecorers ore ‘dose rec sept orrere torna-se enfurecido!\n> = - 7 Z =. - ee) = Equipe A Equipe B\n. : ~ ; » 2 ie |\n~\nJ50 xiTs 4 — ; (- ———_— =\n. } Oe A ES,\na i es B,\n. q \\ SRIeariinceo\na See\nSa ; = 2): ¥. a\nOo slo Bixee hee ey 10 3 (0s\nAd * XI i} it 5 be ES oa Pal T R LEFTSHIFT/ Ff C\n‘wig SUVARI 8) j 8 ( 2) /, a\n: : 6867/7638 , 4 ee\n",
-  "pqw3q_sOO9U_recherche_95_gb_combat.txt": "Tad TS hg = = 48.14% amp 115153 © 01:32 Il\nPontos 7/529,513.596,068 eS Ee fe wt) ee Go & % ut c\nparen de Farias do 130 A 7 8\ni <— a ee. - Cae\n2 7 —\nO monstro chefao se recusa a morrer e torna-se enfurecido!\n= Waren ert os Equipe Al Equipe B,\nAN ‘ Fated 4 a —} —\nTea fre AS uo i\n95Q nits S — —\n= = oe SS\n——\" oe ee See\n. —~ 7 ‘ _ wa eas © Ge)\n- - i vu ~ ite ay vw.\na: j ] TAB\nP¢ - Ner Informacées\nnt ~ . a\neae Ee ty, 2 js, *' ay Ke (fe\noo eo Me Kae ee a\nEAN Ve 2h,\nNVLT70 330609/330609 ee Bee i4) (s)\nes onts )\n‘ 7 ; 6937/7638 , a oe OV sence,”\n",
-  "pqw3q_sOO9U_recherche_96_gb_combat.txt": "pa wana \"4 MANUAL $s MANUAL 1% E go — 241 © 01:31 Il\nPontos 7541,734,10,908 mo Be 40} Pees c\nNumero de Farias do 130 ’ - pre | il » IN .\nO monstro chefao se recusa a morrer etorha-se enfurecido!\nae Petia 7 — Equipe A_ ‘Equipe B_\n« \\ AST ROE Sg 2 1S ae\n350 nits tz Poe) _ lie 4's oa — ——\n“7 3 Ca | ‘a SF,\n- eee . “2a “7 ° i 9 y\ni — “efInsigh 3 ‘ {\n) ’ Bo i _ wn\n\\ . j j ni sheey TAB\n’ 7 ‘ed o> : Ver Informagées\n: ba , = rcatig nea\n° = — ~\nt. ; = » - , 4\nnod — - = . ‘ - ~~\n‘ t a - -\n-AGIEn ea Ofer war “)) r : ‘\noo oe Oe ket Bin) Se wy\n. Kk /N TG Ak Se T R LEFTSHIFT) F) c\nNV.170 {/% sanang/sa009 eo) v of ep lig\n: i wae i ‘i Q E z SPACE\n",
-  "pqw3q_sOO9U_recherche_97_gb_combat.txt": ", NV.150 Da fe an ah,\nreves XK en 9 7 nan A a 6 01:30 1\nr F i ~~ oe.“\nPontos 7,558,086 183,515e | | y PEST PO Twp otc a) A) & Es] ‘s\nNamero de Farias do 130 4 K Teal shee\" Nia hi:\nO‘mons ro chefdo se recusa a morrer e torna-se enfureci oa\n| Ne We\n= Si ae ¥ ie , “Equipe A. ules B\n~ i ~S => iy SS is eI\n3 Cees aA —Y ‘ 5 ae | : ee\ngaits i _ Whe es __ nh —_\n- = ae hy tea.% r ca rat\n= = = = S r iS Wy,\nee at : =< — | fs . ak > * “Alby 3% Bi\n+ a ae . a ; - eon Wi _ A a. 49\na : :  . rds > Py = ———\nJ : J >> 4 : & i es ; Es daroreieeko\n: a © ee =\n« —— F, ~~ \\ SN SS\n| 7\" eae =e FS) Ss Q er\nNY ; FO see Per P| Y & he T R LEFTSHIFT  F Cc\nZV BS 75 o ty, SY : : =\nc i : ed 0) ic a ) lig\n. : 7205/7638 : a 3 Ba\n",
-  "pqw3q_sOO9U_recherche_98_gb_combat.txt": "= bene « Sonar $s MANUAL i oi ae x7602 (3) 01:25 ll\nPontos 7,586,948,149,275 eSe ‘O (Es OO x: in\nNamero de Farias do 130 “ ‘ fe “OW “as } BB\nSt SS Ww ig \\ “Equipe A. Arequipe B\nSN, I ;\ni =}. 4 ‘ 1 vy, >\n+ (8 Cera ||> oy\n> oe = nee. Alone 2\ntoe 2 eee if . =a a\ni J \\ «, Y “2 Vitoriprotetieaday ef j bt ca\n7 mh = 4 s, Y F~ \" soem\nae a » ¢ Z\n6 -[%Retue “Sele Ye\nae ¥, % AB t, Pals ¥, T R LEFTSHIFT F c\nN70 330809/330603 By &D il\n= ‘f Es\n: \" alah) . Q E (a) SPACE\n",
-  "pqw3q_sOO9U_recherche_99_gb_combat_incertain.txt": "** /\npew anual — 9K wanuar 9 van Sees err 1h © 0 Il\nFA F2 F3 — aT 1 ~~ 73\nj PAYS CER Fey en bie al & f\nPontos 7,572,396,806,835 | “de> irs ay GOS Ss “ rs c\nNamero de Farias do 130 \\ Bid M%\nY ; / : . “Equipe A ‘Equipe B\n\\ aia Pe a Oe\nSpeer ese, 2 Aa?\naN 13 oe\n: U fu by gt AA iy ba i SS,\n; ‘ i s* oa ; &. — FS :\nWl “See Aiage 7\nVa . mw TAB\ns my %&/Arremesso de/LancalAprimorado] | Ver Informagdes\no ¥ - la Formagao:\n? # i >\nys\n= eee oN FES 9 ; g 7\nede AN Shee Ov)» ¢\nHK t, *, AS, (5 f, aly t, T 2 aa G ae\nNv.170 ¥ 327303/330609 o) a (a)\na “¢ \\\n: —== —F TZ X\n5 7456/7638 . Q E (a) SPACE\n",
-  "qXP0zbsJjxw_recherche_199_gb_combat_incertain.txt": "oe asi7083 (®) | il\nPoints Fis Be3 ies wae Nelo GPa + (Y) =\nBoss Rage COUnE| I NDUGSamy gfe a WARNING-s : me\n\\ be : he boss monster refuses to/di¢é and becomes enraged!\nual 4 =\nka 5 a \\ \\, z = Team A _\n* \\ f ; } 4 Lal, 24\nNea (I Sh.\nSS _, —-\na a _ 2 ee Ca, bay\n” Cy AO) eg\nba | \" 0) t)\n— : > a\n<< e Ee = ae 2 = ~ —_\n—<—~m- , 7 WT we Sh sa 2p a Gh\nO55 GRReOR Z\nmy SALAS Re LAO EE 2: |\nView Formation Info i SEE ——— | p SS\n~ x 3560/3560 i (©) ee\n",
-  "qXP0zbsJjxw_recherche_200.txt": "€ “o ws CLE 2573891 © (D. dif tl\nPay570/0 707635 ZQUDVIVB2a0e0 80 )) _\noar ’\n} oso dam = xa 4 oe ARNING a aus rs |\nThe boss monster refuses tojdiéiand becomes enraged! \\\nre a4 2 Team A\ni, » de 2\nSUED Eo we\na ear a bea) Ge 7 et. Id ao\neis a ASA) . 7 1\ny =\na S\nooceeeere Bb)\n? xe werwxe f PZ 0.13\n* -322370/922370,. \\ rs s A te,\n— 338473560 Cm iy Nay)\n",
-  "qXP0zbsJjxw_recherche_201_gb_combat_incertain.txt": "= -\nOM mg GE wn SSS 1080473 (9) | B iT\nPoints 74098,839.61,15 Beye a fel} BS ror © —\nBoss Rage Count xi71 Ve WARNING 189s P\n, re >\nThe boss monster refuses to‘diéjand becomes enrol bh 7\n._ . a P\n25 HITS Zz Le)\nét a Se, «<\ni ee) YF eS A YT &\noverheat . \\ Vin | BF sees a d Ww i\n— =e — i Lad C) Ye a\n; @Ee AEE cree Y WF, > —, 24 f\nRECO LAS AS WAV Gas “9 5)\ncP hanto. ee) PON\na = » 2 SS\n348673560 J 5 ee a1) Ray\n",
-  "qXP0zbsJjxw_recherche_202_gb_combat_incertain.txt": "as E LV. 150 Dargo, the Horn of the Azuress cNea-J = = ‘ =\nPoints 74,844,385.075.255 Dy We ee Vt } Say ©) SI be\n|_ Boss Rage Count xi71 oe j Wie N —e ee , - ;\nThe boss monster refuses to die and becomes enraged! “ay\n. 7 Se = Freama\n% i? ”. a\n«4G as e I k ; (fam 4 .\"\nf Se MS, a \\ oz. 7\n& ) NS _ ; 7. ae\nea” =a Vv . 7 ‘\n* 3 y\n6 ce . —_ YF |\n(oa O58 BR 2 ~. BA\nLe f S@£AGA® LAS AGe. &\nay pe 7 Viel :\nView Formation Info SN aim \\ PB} a @\nXe 9560/3560 yi ie)\n, 4 es\n",
-  "qXP0zbsJjxw_recherche_203_gb_combat_incertain.txt": "> V. 150 Dargo, th f the Azure S. ‘ ; : = 7\n> 4 wa ss MANUAL - = -—_ oan ora — a (®) . ll\nPoints 75,454,545.116,442 od a Bg oqo io a ?P ee ~ y\nBoss Rage Count xi @e LZ ints ] wr Wy\n| 7 .\nThe boss monster refuses to die and becomes enraged! | 4\n\nN y | i Tea 1\n\n- Dee k\\iars\n% ©\n\n4S@uits S 2-> Le\n\nS€ — -_———\n| , Aor, s\nE\n\nga) Ga Ge OO : NY\nOgee WEeQee I Y a>)\no% ASO RASH EB = YY °,\n° x 922370/922370, \\¢ 7 eae ‘\na ; w= a ee | 40 (8)\nView Formation Info SSN oe ee &\n= ® 60/3560 x ‘>\n",
-  "qXP0zbsJjxw_recherche_204_gb_combat_incertain.txt": "wan thom} a ——mmemn= §=8§ © 2717\nPoints 75719,329,483400 x \\ RUD ws @ Bg tle\nie \"2 ae SP &\nBoss Rage Count x1 lg N a 3).2) 15.8s\nWy, (i J * > 5\no eo Ny. ssow Ser sant\n‘ *? \\ ¥ 6 wat A _\n| , 0 \\ ly S\n——_ ® ~a-4 |\nt 4 AS!\nAb Ow % RoMOa me ts a, eZ\n~ 44 ISIBLSTSTE \" 6 £05) mw\n< jiew Formation Info F a, oe <> Fe - ce\n",
-  "qXP0zbsJjxw_recherche_205_gb_combat_incertain.txt": "LV. 150 Dargo, the Homgig@the Azure Sea ' =\n\"4 rae $s MANUAL ; —_ Asiisk - 804137 (¥) 71.16 ll\nPoints 76,162.015.71,.083 Deore we 4 che 2 0 % (e) j\nBoss Rage Count x7] fet} & K< ass\nShadow Step’ i;\n{ . 2 t _Team AL\ney ae | f 0) N = oy By\nARTs 4 - y q a Sen : 7 ~ —_—\n\\ < 4 J eB \\,/ =\n| \\) See TIERD: @& -\n¢ partes. 2 Ob: —\nwae ‘ >» \\ BSF =)\n/\\ - % a 7\n= WR. - Autes =~ aa\n-_> % _— cy\nyy SB hy BEALL) o¢ ory\n- + SSO tye Lene Non oS\n~ Lv.170 492601/497576 a) ~~\nView Formation Info . . = . _ “A nae wy\n",
-  "qXP0zbsJjxw_recherche_206.txt": "° 8. 2h in eS : C ‘4 sta a\nez... 8p \\ we. ‘\\ in S ‘\nBoss Rage Go! X ie ws ee\na . Ear 1 on ‘ Team A aa\n‘ i | \\ \\ . p y aT /Z . i os\n\\ S Be a ie Bir D> 9 oy ae\neae ax Lge = =X» x ee 262) .\n>» r * c. be ay 3 , S & > “~\n: N a UF ~ , w\n‘ A oa ai b\ni Me oo a ay\na ceiteay\nx [VNI7 0 497601/497516) eacuallece acl sn)\n7 EENIVASVE: bir] Qo —\n",
-  "qXP0zbsJjxw_recherche_207_gb_combat_incertain.txt": "v2 .\nPoints 77,578,513,769,395 (= ee ») © we é a < 4 ‘2 S CO : = 4 %\nBoss Rage Count x172. = me me pr TR . r)\nThe boss monster refuses to die and becomes enraged!’ \\ , £\n. z eS ¥ , ir\naz = _G& 1\n70 urs = a =e L Sor)\n. bye 2) 74 ——— pa\na ne > ; amg | ao Boy\n= c A F x)\n=: == — Ae ne\n' = ~~ >» _ S\n' » shadows trika pe\n« /< z. .\n= a ~ , :\naw Dm eAwaA he ?\n1 Nee eee ee)\n+ AFSL LEH Soy a\nLs w.170 487626/497576 @) gil) &\n) | ail =\nView Formation Inf , — 5882/8175 = yy ey\n",
-  "qXP0zbsJjxw_recherche_208_gb_combat_incertain.txt": "2G mae Ch rium — a — 718398 © 18 18 u\nPoints 77,855.931.459,228 xe a ) uv ‘ ole\nBoss Rage Count x72 WB) 2) ae : 118s\nThe boss monster refuses to die and becomes enraged!\na Tze : _Team A_\n| oS 7 -,\nSS —— oF AL\n\" \"255 + a\" 2G <i\na we\nS “ @\n—— le\n— a en, oe ee\nel GE PAS2OA ca ory\n+ ALELXes ane eS\n& ~~ Ww.170 482651/497576 Tl 4S 0)\nView Formation Info Y : _——— : a KS)\n: 5651/6175 3 ry SS\nee\n",
-  "qXP0zbsJjxw_recherche_209_gb_combat_incertain.txt": "LV. 150 Dargo, the Horn of fe e Sea =\nSK manvat $s MANUAL pens . 339406 © 7 18 ll\n. - ae wl 1\nPoints 7027519403637 Dye B eaNch BUI ;\nBoss Rage Count x72 A 2 ss mae = Stes a Oe)\nhe boss monster refuses to die’and becomes ee\nwa, > | ee “Team A _\n1] os i —-y Ss <A ‘ &\n- pa te, 2 — 257 @o\nas » -_ = C3 “eal\n— . 2 >i Gg oi\nie ete. * ; - _ es\nor ere. ca. SOE\n- = \"AGA L f xe 1 om Pen SN\na J - W.170 4876277497576 ~ @ “)) ~\nView Formation Info 7 ; \\ aE — = ; > 4 y SZ\n\\ ——— a\n",
-  "qXP0zbsJjxw_recherche_210_gb_combat_incertain.txt": "Ae FP. '\n#7 wae, the Horn of the Azure Sea =\n\"4 seas $s MANUAL z EDEL x1S00685 © 16 ll\nj TY 10} aa an i) : y A\nPoints 78,760,396.132.673 (3 a) (Cake, UES oe\nBoss Rage Count x72 * ae pet <a e ne =.\nSe 1) of, ae =\niN 4 ibs a 4 —— “Team A_\n5 - = . ar =\n— hate are oe 2\n102 111s “fis Cs ee ae —-\nata, hm a ae es\nok\nA . — OP\n* e £3 . « .\nfia = 5 5 _\n. = ? ~~ 2\nv2 4 . ase ‘Ga\nSe) it eo a Cus\nee Cee got y\nSS = SS | t S, S\nee ae a NAAT RAST AH VW) 105\n= : & iv.i70 482652/497576 \\ ne % B)\nView Formation Info me 4 ——————<$<$<_<«<_£ SPS AS KS)\n~ wa , : 5852/6175 : ris) SS,\n—— ees x\n",
-  "qXP0zbsJjxw_recherche_211_gb_combat.txt": "\\ , thi f th =\n, x naga $s Be . LV. 150 = t TE the Azure Sea zimasi ) 15.18 ll\nPoints 79,903783194.528 1 esa aq e@s) tie ©\nBoss Rage Count = x172 & bel) 8.55)\nTV ane\n— x Js ‘ Team A_\n; \" | 2 xg\n- - al m4, IG Shield\n? c 4\n. 4 - es *\n, ab\n~\nY = > “a on &\n)-iceeasne aa ee\nop PLALe ce gm 7) 6\nJs LV.170 471871/497576, | “) EN\n3 = _ et 4 | Can\nView Formation Info : =, BUCS 7 . BY Wy,\ny Ve\n",
-  "qXP0zbsJjxw_recherche_212_gb_combat.txt": "May (oot, the Horn of the Azure Sea —\nx og GE manuar . ; ° ARISE 1517552 © 14 18 ll\n= rs DOUPAZ Ge os =\nPoints 78184176184703 byt RSS) eas rn\n172 AEE ) fio)\n| Boss Rage Count x J Ve 57) x f 7.55\n> Yd fill. Cai\n\n= 35 t— a ee ; 2 “Team A\nWs > iy TO < @ «\n\nbaa 4): & \" ee\n_ A fF © &. d p= © 97 a\n\n= . 7 ve 4 — ag — /~. ‘\n\na Lie hol ee ; — ~\n/\\we me By A “se 2\ny Pets < e\n' het CA ees . ane a\n+ Ste Layee te eee\nJ) W.170 472702/497516 4 <6)\n~ 8002/6175 ’ Ts)\ni .\n",
-  "qXP0zbsJjxw_recherche_213_gb_combat_incertain.txt": "MK mana, GY wanuat 1270784 13 18 ll\n. nat ‘ ee = a ae J 4\nPoints 79,457,146,115.678 Sy Ay ERS Fg A C 4 ,\nBoss Rage Count x72 3 a Fi Gs a\nL >?\nExtreme east A, A\na ae _Team A _\n1) \\ eae ¢ a\n103 u11s Fee De =—\nx (. <——SSeaiie ¢ Maa)\n: IBF /\n2 Fs nf\n-. (i ‘ ea\na I; RT\n~ a) eo\n~~ Gy a Ok eB ec Tx ie c\ncS weF AALS TS O\n: Wv.170 487721/497576 me\nView Formation Info SE ae r KS\n’ 5869/6175 : yy; Tis ~~\n",
-  "qXP0zbsJjxw_recherche_214_gb_combat_incertain.txt": "Mipegpo. the brn oftemereeca——— ye\nmanual @$§ manuat - —£ oy - ~ j U\nPoints 73.768,740,583482 By ete ey GAs | | ee ee\nBoss Rage Count x172 a > ssl! COB =\nExtreme Evasion _\n/ iy 4 SF team\n= ’Wig\n104 nits ~_\niF) &) SIT a) a y\nrte ert C Ug ; ; = as\nCte way\nOn\n9 Oe we a Gk) wig 4 cs Ss\na5I pga tert WO Edie) 8G & Ae O|=3\ncs ASL e AIL oo oon\n= LV.170 412703/497576 © &\nView Formation Info OO ————— a, « \\ p ~~ &\ny - = F 6175/6175 * pL a —\n~~ a fF ~ te\n",
-  "qXP0zbsJjxw_recherche_215_gb_combat.txt": "\\W Dry he IV. 150,@argo, the Horn of the Azure Sea =\nx pau Ap ali ny \\, Nc : 2 is —= 784069 © 11.17 Il\nPoints as Saiz Ay el aS as) HIZBaQea eye eo ©\n_ Boss Rage Count 2 ‘xq72~ wie), 485\nP ae shadow StEP ——\n= = ip “Team -\n45 et ae a? ef) >\na z\n5\nwee Be eoRe <5) of)\nGAALSLAe te om 6\ns Wv.170 487728/497578 A <a) KR\nee ————. s Noy\nView Formation Info , _nes BIS /8175 ;\n",
-  "qXP0zbsJjxw_recherche_216_gb_combat.txt": "A fi ise Dargo,4 e Hor * Ry Azure Sey - =\n. aoe OS wanvar \\ muse, x320636 © 10.18 iT\nPoints gns0e.074i00s9 ) SINE Ve (ol@\nBoss Rage Count x172 e MA. J vy 3.9:\n| Nehe CY y s\n' ha dow Step FA ‘\n\\ \\ Com 2 “Team A_\n\n; _ =—a8 GS t “7 >\n‘WB sts tee ey eth 2 ; =~.\nye ‘r= ey 7 | rcs\n\nni a i i V5 Pe ed 2 r+ yr\na ey oe A tie \"2 at =—7\n\n< A ~: — * a\n\nee ee &\n\n, - “Gyo Be 44 *e 1ZQ\\o-01H\nve : Beare gerss As\n\n* a wm 462753/497576 ) ‘ ®&\nView Formation Info + 7 =a ‘ : Ney,\n",
-  "qXP0zbsJjxw_recherche_217_gb_combat_incertain.txt": "pl a fo he 3 a ; =\nMK mama 9g aN ERS 35814 A) \\y 19 ll\nPoints 8113486930175) pe) B32) Gi 2808 a ‘oe : i\nBoss Rage Count x73) SUS WARINIIN Ge ong\n5 The boss monster refuses to die and becomes enraged! my\n— ai j ' _TeamA |\n>» \\ =\n——> eo =\n= . _— = = 4 QK a 4 o— — 6.\n=v a > ” CF, 1 &\n> » » <\n+ > a GA) 1, & AS ta ¥ a ws B\n= vaio) 487729 /497576 Kaan)\nView Formation Info SSS a S&S\n",
-  "qXP0zbsJjxw_recherche_218.txt": "MK maar 9 manu a rcs © 8 18 iu\nj ‘ Gh agtOn(ay: KY Ja =\nn 81572.625.591,694 YB} Wea ole ws 9\nze Wi i i\nBoss Rage Count xI73 ) I[AARNIN . } tm\nq - i= _ aes iff -\nThe boss monster refuses to die and becomes enraged! ,\nr 7. 7, 7 ee ig Team a\n= BP 6 LEDS > cee ee ee\n+ Tr Za ee Mean. EF Dy, 9\n= * . = eee PaO >. —_ eee\nd = by y* 4 SOnp, aa dF; ’ p <= - x\nm/ ge)? ¥ s°? > 2\naA. t ry \\ cS\n} Ss \\ he . ; a ass\n= ea oe\nos) 4T A Aes y TDM PAS < a Dy}\n. wid \\ 45276MESTSTE 4 ea? <0.9 |- : =\n5 5 ee —\nView Formation Info : = a : SS\nE i ; is pe ~\n~ - “\n",
-  "qXP0zbsJjxw_recherche_219_gb_combat_incertain.txt": "LV. 150 Darga aE ei oeeee eens pt ; a7 \\ = = | —\n= ds GS wanunn : E70 = (2261672, (a fe “alu\n| points 82.084272.99120 pes ‘s Wee =e \\\n\n@® Wahine: =e VS 29\n| Boss Rage Count xI73 &) J NING oS Te, —\n\nThe boss monster refuses to Hie and becomes enraged! <a ;\n, —T. \\ ~~ “Team A_ \\.\nAe ) i a ,\n(27 nI7s ia a A \\ C Oye ad es oy\n= KN a \\ gro , i\nLanden Drift ‘ . hos) ry i tae oS Ye.\n), Cry\nE - Qi ALL AL) o ae: wo O° =\n——___ 0 ar ®+ 0) ir\n+ fOOt x eee oe @a PO!\n& Lv.170 4S7TIS/497516 ha Ss)\nView Formation Info ae y\n; ys ssinverr wet i\n",
-  "qXP0zbsJjxw_recherche_220.txt": "De .\ne boss monster refuses to die and becomes enraged!\na ag\n)\n\\ ; »\nSN MX\nA 8) AS)\n”\n",
-  "qXP0zbsJjxw_recherche_221.txt": "< \\ SS » \\\n= = > ial a |\nThe boss monster refuses to die and becomes enraged! ~~. a\n- if\nul —_—\nVy ; =\n— z\n7\n7 = A\nro\"\n",
-  "qXP0zbsJjxw_recherche_222.txt": "The boss monster refuses to die and becomes enraged!\nV4 X\ny, x\ng fA .\n7 f . ’\n} zt 4g,\ni) € We /\n\\ F “\nie ROR\n",
-  "qXP0zbsJjxw_recherche_223.txt": "Eee S———E ne\ni CZ,\nThe boss monster refuses to die and becomes enraged! = pes: vie :\n—_ . TRS ——+, 7 ( emer vs BS =\n1 5 = wie\n\\ HF | e\n\\\n\\\n\\\\ =\n",
-  "qXP0zbsJjxw_recherche_224.txt": "r i\ni a\n\na _\n\nThe boss monster refuses to die and becomes enraged!\nJf 4.\n|\n) | ay uw\n\n} |\n1 |\n",
-  "qXP0zbsJjxw_recherche_225.txt": "| A J ' ’ fA\n— «4 | -\n: . ¢ » aie =F D a j —\n—— -_ ee =\n. = =~ sy\ni aes ‘\n",
-  "qXP0zbsJjxw_recherche_226.txt": "| i De, m4 i\nre f\n= | |\n| Jaa |\n\"\n> xp | - 6\n6 a\n",
-  "qXP0zbsJjxw_recherche_227_gb_combat.txt": "LV. 150 Dargo, the Horn of the Azure Sea = =\n3K mana he maziuat ‘ 569 ——— > rnnsnaas © 5.59 ll\nPoints as.gn1094701.013 BEDS VBA De e(ole\nBoss Rage Count x14 Qs) = WARNING rae .\n| 00:5.59 PP\n| can ae yer eamA =\nl\\| A CN Qe seu ae\nVet” (Ge > wuts =a,\n| (is 5 7 ONT) ’ Ah\n\\ |. Shadowstrike | ‘ | abt: . a) 3\n— = a) ais, |.\n¢ _ 4 ~ : 7 04 bf ,\nets oR AS Ae = PAPGe a.\n+ MOS Ls £85 ae SOAP id\nx2 .170 _4s7713/487578 Tam 1 xZ ||\nView Formation Info P , . sas : { SS a Way\nJ : FF ice ae aT\n",
-  "qXP0zbsJjxw_recherche_228_gb_combat.txt": "a |\")\nLV. 150 Dargo, the Wr Shy 5 ue Sea =\nSK manvat $s MANUAL = B5:39% ee x2310792 4 57 ll\nPoint: 85.999,196,783,801 woes 23g onG te © :\n‘oints 999,196. 783, 28 oped es 03 roth s «]\nBoss Rage Count x174 ey ow IARNING , Nh 3.35\n00:4.57 >\na — S “Team A _\nP AS a PMS 4) ox N 4 oy 24\nz 2/uirs ~ \\We y é =\n’ , 3 : a @ — : my F500 = =. \\ Kg 9\naa é  @ ~— 95: et) eae — ls\na“ * he PRR. crtoetrice x . \" a\nWd x Bie — a ‘s erg\n; ~ .> A -\n—_ a 4 PP _ w5 : = S 7 yy\n— = i ae = ~ ar’ ‘~\nictwGewnreec | + eS\na2 SMLNSetenas wx, oes\na WV.170 457155/.37s16) i) en, ~\nView Formation Info : —_— SS a RS SS LS]\n“Wile\n",
-  "qXP0zbsJjxw_recherche_229_gb_combat_incertain.txt": "LV. 150 Dargo, the Horn of the Azure Sea =\nBg me pin SSS @ x2766837 i\ni ©  . By Fp Wh Gp Gm Gn) fap pe ; © J.06\n| Points 86,047,815.836.472 Bg Be ™, Bie) ear eg 5 le\nBoss Rage Count x14\" 6 Oye) ARI I] a 8\n< ‘ Ey *f ips\nG5uTs SA ao =\n— “se = ~~ ~ ey\nj = HOO OV BLES ON ay ye\n+ page Mak CEO CONTE Qa\na 7 170 700 ST, “aay aA ES\nView Formation Info - , La ~ = : Se ae KS\n— - ol\n",
-  "qXP0zbsJjxw_recherche_321.txt": "< Figures ? 3388 + @ 850,199,353 as BE\n|\nOwned Figures 5/5 Figure of Steel Figure Stats (Hunters Exclusive)\n— a) _\nNE | é Additional Attack and Defense\nS i € Ss 8,000 Fa |\ndb LF y b\nPOS Allvaws\n(ree Se } | Attack and Defense (%)\nweds @|<B Y i/ | € A 40% |\nES , F i \\\ni Za Bi ‘ B 9 ut\nBs G e B ao |. a ( Additional Attack and Defense |\nMS | oS 8,000\ni | a — SS A Yds Lf | SS\nWaves BYNE he \\ Unique Effects\nSSA” ; | al Apcaaed Wa _| Hunters' Overload damage increases by 30%\n2 7 ; oo — = il \\ ab\nwy * No Eee |) ee rn\n~ i Ss | | ~ © xo 4 27300 oN\n= 2 >\n",
-  "qXP0zbsJjxw_recherche_322.txt": "(gaa Ta aw C) @\\ Bing Fury St Caf! <\nee w| © 722.7 &\nor orsen Og Figure of Steel f r Lv. 170 , * Pie : \"\nx tose igs CS) te Guild i L.143 —<——_—_—_, o\n> — am) | |) Game Modes: < ag? a oe\na A ie a |e Shee, . 00\ne? or a y Yi wan di side chapter 221 reat 8 2 sal\na UY) Pam Me) Be\nry, Z NY Uniqu | Sung Jinwoo Hunters Legacy\n! |\n‘| ¥= \\\\ ad i =) ft Weapons Core\n\\ Lea | 5 |\n(7) 44> Draw\ni Ss ¥\nG = = ll «\n—— ie i ie\n",
-  "qXP0zbsJjxw_recherche_323.txt": "| \"Ss Gum\nae C) € $ Star-devourinS @agm < 8)\nLad) of t a Kee N 1 j ae @\n-Da Garden Iie Figure of Steel Guild bre inv Wu » ‘ue ; =\nrs ty) Ss Gull :\nCF ee ; 2% =] Ag Ol |® _@\nog) ell | k y || fv) | meeerch | | Missions | |achievements| | Codex &\nRKS/ Availabl t Y J)\nBS| (ae |[@][ +] 2\ni § A | + =\n4 y 2 f 4 Battle Tier, Workshop, | Fusion ae Be\nA A _ Hun Gems Armory manna\n> 4 =\net ee |\\ ~ t mo © 4 &\n) N —% @ | | cards || S24\" | \\coltection| | Bonds\n(‘) — 44 8 i\n= f Strat\n— Training | |Rankings| |Guidebook rG)\n",
-  "qXP0zbsJjxw_recherche_324.txt": "eS PGR C) | yo $ Star-devourin $ @- B)\nTa ros, | ( j ‘Ahmad1195 -\n- Dark ardén, R is Figure of Steel Guild _ 4 a v.13 lv. 170 Noe . -\nro SS Ay 7\nA)\noe a | & 6 F wl\nve Special {} | a, ie || Monarch — = &\n{Special summons | NY 1 Monarch. | Missions | Achevemens| | Codex Be\nAvailable * ; OG. 2\nBST te\n| |Z jo Yt + 2 7)\n‘ A\" 4 | \\Battle Tier) |Workshop | Fusion ae &\n| Me / ’ ’ ’\nWa | a aml\ni Z unin PM &\nch ¢ \\ Hun | Gems Armory || Tang\na. > Ss $ mY\nye) \\\\{)\\ ot Se Re le ne\n\\ 1 a @ | Cards shadow | ‘collection| | Bonds\n@ Ss\nW, = é Suratedy, Guidebook 1\n— 7 ~ Training &\n",
-  "qXP0zbsJjxw_recherche_325.txt": "a” BN\n< Gems ? Se gS } eS\ngO S 43 Bole\nrk Sa SS\n",
-  "qXP0zbsJjxw_recherche_326.txt": "_\n= — = yo & : EB)\nf_ 1 / Zi . A , -\ncm? @ € g\n7 : Os ,\n, Ga 4 7 ae\n/ Fn. )\n~~ ~ : .\ny 6\noe PAu — a Ge) |\nss E —— x |\n\\ (‘3 = a\n, x 4%\nBx) ah Cy: rm TAS ore) ed). es\n$ (ay 3 aN a F - , .\n* . Fs wy a G > f \\\n. -S i Vey }\nOF 4y 7 a ; eS\nory _ : = 4 .\ni > Cr ee Caer\n",
-  "qXP0zbsJjxw_recherche_327.txt": "a\nOS\no e- EquippedGems -«\ne- StatDetails -«—\n\\ Attack (%) 120% © HP (%) 120%\nU Defense (%) 120% © Precision 27,000\n@ MP Consumption Reduction 440 © Additional MP 2,560\nY Defense Penetration 8,685\nee\n",
-  "qXP0zbsJjxw_recherche_328.txt": "nee =—6hlL es\nOS\ne- EquippedGems -«\ne- StatDetails -«\n~\\ Attack (%) 120% © HP (%) 120%\nU Defense (%) 120% © Precision 27,000\n@ MP Consumption Reduction 440 © Additional MP 2,560\n&\nY Defense Penetration 8,685\nEEE —— Sa\n",
-  "qXP0zbsJjxw_recherche_329.txt": "RR\nNX\ne- EquippedGems -«\ne- StatDetails -+ —\nA recur vey eu 70 woe ey uu\nY Defense (%) 120% © Precision 27,000\n@ MP Consumption Reduction AD © Additional MP 2,560\n& Defense Penetration &>\n88S SSS SS SSS SSS SSS\n",
-  "qXP0zbsJjxw_recherche_330.txt": "BR\nSN\ne- EquippedGems -«\ne- StatDetails -«—\n\\ Attack (%) 120% @ HP (%) 120%\n@ Defense (%) 120% © Precision 27,000\n“\\CemetanRetetan i Additional MP 2.560\n® Defense Penetration 8,685\nSE = — —\n",
-  "qXP0zbsJjxw_recherche_331.txt": "< Gems ? a “fi r & He 8)\nQ € G —— =:\n' G yg Os .\nNID J iil a i ee r] a >) ] ;\neS on _ = a -\n\n> Sn a” EN sy St $e)\n\n* Sit Aa, -\nan ‘ hii \\ NS _ oa Weis .\nce) Zy he | . oe / VA\n\naa > AL a ME <8 2 ey\na Ea CU%) is) — 4 :\n\nb are Bey &\nLOKY = 4 a XQ 4\n\n_  « EX == ~ . SP)\n\n(>) 0% ¥ Or — 0) A Oo f e\nx =) (ot 6 Gaps ono\n"
+  "pqw3q_sOO9U_recherche_272.txt": "nM\n_ Like and Subscribe ‘\na> more ceo\n"
  }
 }
