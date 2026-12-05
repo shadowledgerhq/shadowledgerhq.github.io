@@ -36,16 +36,7 @@ if errorlevel 1 goto erreur
 echo OK
 echo.
 echo [4/6] ffmpeg et Tesseract...
-where ffmpeg >nul 2>nul
-if errorlevel 1 if not exist "%LOCALAPPDATA%\Microsoft\WinGet\Links\ffmpeg.exe" (
-  echo ffmpeg manque : installation automatique...
-  winget install -e --id Gyan.FFmpeg --accept-package-agreements --accept-source-agreements
-)
-where tesseract >nul 2>nul
-if errorlevel 1 if not exist "%ProgramFiles%\Tesseract-OCR\tesseract.exe" (
-  echo Tesseract manque : installation automatique...
-  winget install -e --id UB-Mannheim.TesseractOCR --accept-package-agreements --accept-source-agreements
-)
+powershell -NoProfile -ExecutionPolicy Bypass -File "pipeline\pc\outils_externes.ps1"
 powershell -NoProfile -ExecutionPolicy Bypass -File "pipeline\pc\installer_tessdata.ps1"
 echo.
 echo [5/6] Nom et tache planifiee de ce PC...
