@@ -12,7 +12,7 @@
 | Après un anti-bot | Relance ponctuelle 2 h plus tard ; manquée de plus de 2 h = annulée | PC d'Alexis |
 | Jeudi 01h00 (GitHub et pc perso ; le PC attend le passage GitHub, 60 min au plus, avant de geler) | Passage final : classement de la semaine figé et archivé, nouvelle semaine ouverte | GitHub Actions + pc perso |
 | 2 fois par jour (06h45 et 18h45 en hiver) + à chaque note de PC | Page d'état des PC `docs/etat_pc.md` (`etat-pc.yml`) | GitHub Actions |
-| Tous les jours 08h00 | Contrôle des résultats : rapport `docs/controle/AAAA-MM-JJ.md` (points : `docs/controle/README.md`) | Tâche planifiée Claude |
+| Tous les jours 08h30 | Contrôle des résultats : rapport `docs/controle/AAAA-MM-JJ.md` (points : `docs/controle/README.md`) | Tâche planifiée Claude |
 | Mercredi (après lancement) | Contrôle 23h30, posts du classement (X, Discord) 23h45 ; vidéos de la semaine | Tâche planifiée Claude / Alexis |
 
 Note technique : les horaires GitHub Actions sont en UTC ; gérer le passage heure d'été / heure d'hiver. Garde-fou : un passage PC planifié après 18h sans passage GitHub du jour est reporté de 30 min, 2 fois au plus (ne concerne plus que le mercredi 22h00). Calendrier changé par Alexis le 05/12/2026.
