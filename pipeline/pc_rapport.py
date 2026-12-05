@@ -100,3 +100,21 @@ def entete_etat(complet, traitees, restantes, a_traiter, bloquantes, relance=Non
         l.append("- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : "
                  + (" ; ".join(f"{v} {x['video_min']} min → {x['telechargement_s']} s" for v, x in decisions) or "aucun"))
     return l
+
+
+def raison_zero(suivi, lues, ecartees, antibot, ctx=None):
+    """05/12 : pourquoi un passage de renfort n'a rien lu, pour la note du PC et la page d'état (None si des vidéos ont été lues ou écartées).
+    `suivi` : {file, verrouillees, laissees, anti_bot}. Distingue « rien à lire » (normal) de « du travail était là mais bloqué »."""
+    if lues or ecartees:
+        return None
+    if suivi.get("laissees"):
+        return "laissées aux renforts (ce PC ne lit qu'en secours)"
+    if not suivi.get("file"):
+        return "file vide (aucune vidéo à lire)"
+    if suivi.get("anti_bot") or antibot:
+        return "YouTube en pause ou occupé (anti-bot / jeton)"
+    if suivi.get("verrouillees"):
+        return f"{suivi['verrouillees']} vidéo(s) déjà prises par un autre PC"
+    if ctx and ctx.get("budget"):
+        return "budget de temps atteint"
+    return "aucune vidéo lue (voir les alertes)"

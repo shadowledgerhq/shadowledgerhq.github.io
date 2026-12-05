@@ -1,10 +1,17 @@
 @echo off
 rem POINT D'ENTREE UNIQUE, identique sur les 3 PC. Double-clique dessus : il fait tout (et on peut le relancer sans risque).
-rem Il se place tout seul dans le dossier du depot (aucun chemin a regler).
+rem Il se place tout seul dans le dossier du depot (aucun chemin a regler, aucun "cd" a taper : double-clic suffit,
+rem y compris depuis un raccourci ou un autre dossier).
 cd /d "%~dp0.."
 echo ============================================================
 echo   Shadow Ledger : demarrage de ce PC
 echo ============================================================
+echo Dossier du depot utilise : %CD%
+if not exist ".git" (
+  echo.
+  echo PROBLEME : ce dossier n'est pas le depot Git ^(pas de dossier .git^). Ne deplace pas outils-pc : garde-le dans shadowledgerhq.github.io.
+  goto erreur
+)
 echo.
 echo [1/6] Programmes necessaires...
 where git >nul 2>nul
@@ -26,8 +33,8 @@ if errorlevel 1 (
 echo Git et Python : OK
 echo.
 echo [2/6] Mise a jour du code depuis GitHub...
-git checkout -- data
-git pull origin main
+rem Fichiers modifies localement (donnees d'un passage interrompu...) : mis de cote puis remis automatiquement, rien n'est jete.
+call "pipeline\pc\mettre_a_jour_code.bat"
 if errorlevel 1 goto erreur
 echo.
 echo [3/6] Modules Python (long la premiere fois, ensuite rapide)...

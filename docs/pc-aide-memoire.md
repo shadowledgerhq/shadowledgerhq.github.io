@@ -12,7 +12,7 @@ Heures de Paris. Détail : `docs/contexte/06-calendrier.md` (horaires), `docs/GU
 | GitHub | midi 12h, daily 18h, veille 11h45 et 23h45, final jeudi 01h | passages dans le cloud |
 | Claude | contrôle 08h30 chaque jour (audit complet le jeudi) | rapport `docs/controle/AAAA-MM-JJ.md` |
 
-Les PC prennent les horaires seuls au passage suivant. Si le pc perso est muet depuis 3 h, les renforts prennent le relais.
+Les PC prennent les horaires seuls au passage suivant. Répartition de la lecture (05/12) : le boulot prend la file par le début (candidates au top 10), le lycée par la fin ; le perso ne lit qu'en secours (aucun renfort vu depuis 3 h). Si le boulot est muet depuis 3 h, le lycée reprend aussi par le début.
 
 ## 2. Où lancer les commandes
 
@@ -41,14 +41,15 @@ Autres : `6_horaires_ce_pc.bat` (réapplique les horaires), `5_test_antibot.bat`
 
 ## 3. Pannes du 05/12
 
-1. **Le pull est bloqué par des fichiers locaux modifiés** : `git stash`, puis relancer `0_demarrer.bat`. (`0_demarrer.bat` fait déjà `git checkout -- data` avant le pull.)
+1. **Le pull est bloqué par des fichiers locaux modifiés** : plus rien à faire à la main. `0_demarrer.bat`, `lancer_pc.bat` et `1_mettre_a_jour.bat` mettent les fichiers locaux de côté (`git stash`), font le pull, puis les remettent ; si la remise est impossible, ils restent dans `git stash` (rien n'est jeté). Double-clic suffit : le script se place seul dans le bon dossier et l'affiche (« Dossier du depot utilise »).
 2. **Identité git manquante** (« Please tell me who you are », PC lycée) : corrigé dans `pc.py` (la commande `pc.py identite` pose l'identité si absente ; fusionné dans main). Le PC la prend au pull suivant ; `8_verifier_taches.bat` la contrôle aussi.
 3. **PC muet** : lancer `0_demarrer.bat`, puis `4_journal.bat` et `8_verifier_taches.bat`. Vérifier aussi qu'il n'est pas en veille ni éteint.
 
 ## 4. Lire `docs/etat_pc.md`
 
 Page automatique (ne pas modifier), mise à jour 2 fois par jour et à chaque note de PC. En tête : une ligne **À corriger** si un PC est muet. Puis, par PC :
-- **Dernière activité** : le PC est vivant si < 2-3 h. **Muet** = en veille, éteint ou tâche cassée.
+- **Dernière activité** (heure de Paris) : un battement part au début de chaque passage ; il est normal que le perso se taise 8 h entre deux passages. **Muet** = un passage attendu (voir « Prochain passage attendu ») n'a donné aucun signe : en veille, éteint ou tâche cassée. La page donne alors l'heure du dernier signe et la commande à lancer sur ce PC. Un renfort n'est signalé qu'après 2 passages manqués.
+- **Vidéos** : « file vue au départ » (à lire) → « lues » (téléchargées et lues) ; « écartées sans téléchargement », « prises par un autre PC », « laissées (PC en secours) » ; si rien n'est lu, la raison est écrite (file vide, YouTube en pause, vidéos prises, etc.).
 - **Dernier passage terminé / vidéos lues / poussé sur GitHub** : « poussé : non » = rien n'est arrivé.
 - **Erreurs du dernier passage** : « aucune » attendu.
 - **Verrous** : vidéos en cours de lecture ; un verrou bloqué (PC éteint en route) se libère seul après 90 min.

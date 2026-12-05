@@ -136,3 +136,36 @@ def test_principal_faible_lit_seulement_en_secours():
     perso.lecture = "toujours"
     lycee.battement(); perso.lire()
     assert perso.peut_lire()                                     # sans réglage : comportement d'avant
+
+
+def monde3():
+    tmp = Path(tempfile.mkdtemp())
+    g(tmp, "init", "--bare", "-b", "main", "origin.git")
+    h = Horloge()
+    pcs = {}
+    for n, role, lecture in (("pc-perso", "principal", "secours"), ("pc-boulot", "renfort", "toujours"), ("pc-lycee", "renfort", "toujours")):
+        g(tmp, "clone", "-q", "origin.git", n)
+        pcs[n] = pc_reseau.Reseau(tmp / n, n, role, horloge=h, lecture=lecture)
+    return pcs, h
+
+
+def test_repartition_boulot_en_tete_lycee_en_queue():
+    """05/12 : le boulot (16 Go) prend la tête de la file (candidates top 10), le lycée la fin ; le perso en secours ne pousse pas les renforts à la fin."""
+    pcs, h = monde3()
+    f = ["a", "b", "c"]
+    pcs["pc-perso"].battement(); pcs["pc-boulot"].battement(); pcs["pc-lycee"].battement()
+    for r in pcs.values():
+        r.lire()
+    assert pcs["pc-boulot"].ordonner(f) == ["a", "b", "c"]         # perso en secours : pas devant le boulot
+    assert pcs["pc-lycee"].ordonner(f) == ["c", "b", "a"]          # boulot vivant : le lycée prend la fin
+    h.t += 4 * 3600                                                # boulot éteint depuis 4 h
+    pcs["pc-lycee"].battement(); pcs["pc-lycee"].lire()
+    assert pcs["pc-lycee"].ordonner(f) == ["a", "b", "c"]          # secours : le lycée reprend la tête
+
+
+def test_perso_actif_normal_devant_les_renforts():
+    pcs, _ = monde3()
+    pcs["pc-perso"].lecture = "toujours"                           # perso qui lit (réglage normal d'un PC puissant)
+    pcs["pc-perso"].battement(); pcs["pc-boulot"].battement()
+    pcs["pc-boulot"].lire()
+    assert pcs["pc-boulot"].ordonner(["a", "b"]) == ["b", "a"]

@@ -42,7 +42,7 @@ def declencher(instant, heures=None, fichier=None, raison="anti-bot YouTube"):
         return actuelle
     n = int(etat.get("echecs") or 0) + 1
     fin = instant + timedelta(hours=heures[min(n, len(heures)) - 1])
-    ecrire_atomique(Path(fichier or FICHIER_PAUSE), json.dumps({"jusqu_a": iso_utc(fin), "echecs": n, "declenchee": iso_utc(instant), "raison": raison},
+    ecrire_atomique(Path(fichier or FICHIER_PAUSE), json.dumps({"jusqu_a": iso_utc(fin), "jusqu_a_paris": fin.astimezone(PARIS).strftime("%Y-%m-%d %H:%M"), "echecs": n, "declenchee": iso_utc(instant), "raison": raison},
                                                                   ensure_ascii=False, indent=1) + "\n")
     return fin
 

@@ -8,13 +8,14 @@ from datetime import datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import pc_horaires
 import pc_reseau
 from semaine import PARIS
 
 RACINE = Path(__file__).resolve().parents[1]
 SORTIE = RACINE / "docs" / "etat_pc.md"
 PCS = [("pc-perso", "pc perso", "principal"), ("pc-lycee", "pc lycée", "renfort"), ("pc-boulot", "pc boulot", "renfort")]
-SILENCE_H = 3            # un PC principal muet plus longtemps = à corriger
+COMMANDE = "sur ce PC (allumé, hors veille) : double-clic sur outils-pc\\0_demarrer.bat, puis outils-pc\\8_verifier_taches.bat et outils-pc\\4_journal.bat"
 CATEGORIES = (("yt-dlp", "yt-dlp"), ("ffmpeg", "ffmpeg"), ("tesseract", "tesseract"), ("anti-bot", "YouTube bloque (anti-bot)"),
               ("429", "YouTube bloque (anti-bot)"), ("introuvable", "outil introuvable"), ("git", "GitHub (git)"), ("réseau", "réseau"))
 
@@ -47,13 +48,34 @@ def lire_note(nom):
         return None
 
 
-def construire(maintenant, battements, verrous, reseau_ok=True):
+def comptes(note):
+    """Une seule ligne de comptes, mêmes mots partout : file vue (vidéos à lire au départ) -> lues (téléchargées et lues), écartées (soldées sans
+    téléchargement), prises par un autre PC, laissées (PC en secours). `traitees` de la note = lues. Notes anciennes : seulement les champs présents."""
+    morceaux = []
+    if note.get("file_vue") is not None:
+        morceaux.append(f"file vue au départ {note['file_vue']}")
+    morceaux.append(f"lues {note.get('traitees', 0)}")
+    for cle, texte in (("ecartees_sans_mode", "écartées sans téléchargement"), ("verrouillees", "prises par un autre PC"), ("laissees", "laissées (PC en secours)")):
+        if note.get(cle):
+            morceaux.append(f"{texte} {note[cle]}")
+    ligne = "Vidéos : " + " ; ".join(morceaux)
+    if note.get("raison_zero"):
+        ligne += f" — rien lu : {note['raison_zero']}"
+    return ligne
+
+
+def construire(maintenant, battements, verrous, reseau_ok=True, horaires=None, muets=True):
     """Texte de la page. `battements` {nom: {role, vu}}, `verrous` {vid: {pc, etat, expire}}, `maintenant` = timestamp."""
+    horaires = pc_horaires.charger() if horaires is None else horaires
     problemes, blocs = [], []
     for nom, libelle, role_defaut in PCS:
         b, note = battements.get(nom), lire_note(nom)
         role = (b or {}).get("role") or (note or {}).get("role") or role_defaut
         lignes = [f"## {libelle} ({'principal' if role == 'principal' else 'renfort'})"]
+        if not b and not note and not muets:
+            lignes.append("- Battements non lus (mode sans réseau).")
+            blocs.append("\n".join(lignes))
+            continue
         if not b and not note:
             lignes.append("- Jamais vu : lancer `outils-pc\\0_demarrer.bat` sur ce PC.")
             if role == "principal":
@@ -63,16 +85,23 @@ def construire(maintenant, battements, verrous, reseau_ok=True):
         if b:
             silence = maintenant - b["vu"]
             lignes.append(f"- Dernière activité : {heure(b['vu'])} (il y a {duree(silence)})")
-            if silence > SILENCE_H * 3600:
-                if role == "principal":
-                    problemes.append(f"{libelle} muet depuis {duree(silence)} (en veille ou éteint ?) : les renforts prennent le relais")
-                lignes.append("- " + ("**Muet** : en veille ou éteint ?" if role == "principal" else "Silencieux (normal s'il est éteint)."))
+        regle = horaires.get(nom)
+        sign = datetime.fromtimestamp(b["vu"], PARIS) if b else None
+        if regle and reseau_ok and muets:       # sans lecture des battements (--sans-reseau, GitHub injoignable) : pas de détection de PC muet
+            ratees = pc_horaires.manques(regle, sign, datetime.fromtimestamp(maintenant, PARIS), horaires.get("tolerance_min", 60))
+            suivant = pc_horaires.prochain(regle, datetime.fromtimestamp(maintenant, PARIS))
+            if suivant:
+                lignes.append(f"- Prochain passage attendu : {suivant:%d/%m %H:%M} (Paris)")
+            if len(ratees) >= regle.get("creneaux_manques_alerte", 1):
+                dern = f"dernier signe {heure(b['vu'])} (Paris)" if b else "aucun signe"
+                lignes.append(f"- **Muet** : {len(ratees)} passage(s) attendu(s) sans signe (dernier attendu {ratees[-1]:%d/%m %H:%M}) ; {dern}.")
+                lignes.append(f"- À faire {COMMANDE}.")
+                problemes.append(f"{libelle} muet : passage de {ratees[-1]:%H:%M} manqué ({dern}) ; {COMMANDE}")
         if note:
             t = datetime.fromisoformat(note["passage"].replace("Z", "+00:00")).timestamp()
-            n_ec = note.get('ecartees_sans_mode', 0)
-            ecart = f" (+ {n_ec} écartée(s) sans téléchargement)" if n_ec else ""
-            lignes.append(f"- Dernier passage terminé : {heure(t)} ; vidéos lues : {note.get('traitees', 0)}{ecart} ; poussé sur GitHub : oui")
-            if b and b["vu"] - t > 3.5 * 3600:
+            lignes.append(f"- Dernier passage : début {heure(t)}" + (f", fin {heure(datetime.fromisoformat(note['fin'].replace('Z', '+00:00')).timestamp())}" if note.get("fin") else "") + " (Paris) ; poussé sur GitHub : oui")
+            lignes.append("- " + comptes(note))
+            if b and b["vu"] > t + 1800 and maintenant - b["vu"] > 3.5 * 3600:      # un passage a commencé après la note et ne s'est toujours pas terminé 3 h 30 plus tard
                 lignes.append("- **Un passage a commencé après, sans rien pousser** (arrêté en route ?).")
                 problemes.append(f"{libelle} : un passage a démarré mais n'a rien poussé")
             errs = erreurs(note.get("alertes"))
@@ -108,7 +137,7 @@ def main(argv):
         r = pc_reseau.Reseau(RACINE, "etat")
         ok = r.lire()
         battements, verrous = r.pcs, r.verrous
-    texte = construire(time.time(), battements, verrous, ok)
+    texte = construire(time.time(), battements, verrous, ok, muets="--sans-reseau" not in argv)
     SORTIE.write_text(texte, encoding="utf-8")
     print(texte.split("\n")[2])
 

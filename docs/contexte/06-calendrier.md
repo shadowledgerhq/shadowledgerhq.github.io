@@ -16,3 +16,5 @@
 | Mercredi (après lancement) | Contrôle 23h30, posts du classement (X, Discord) 23h45 ; vidéos de la semaine | Tâche planifiée Claude / Alexis |
 
 Note technique : les horaires GitHub Actions sont en UTC ; gérer le passage heure d'été / heure d'hiver. Garde-fou : un passage PC planifié après 18h sans passage GitHub du jour est reporté de 30 min, 2 fois au plus (ne concerne plus que le mercredi 22h00). Calendrier changé par Alexis le 05/12/2026.
+
+Détection d'un PC muet (05/12) : `pipeline/config/pc_horaires.json` reprend les horaires ci-dessus (test de cohérence avec les scripts Windows) ; `docs/etat_pc.md` signale « Muet » quand un passage attendu (+ 60 min de tolérance) n'a donné aucun signe (renfort : après 2 passages manqués), avec l'heure du dernier signe (Paris) et la commande à lancer. Toute modification d'horaire = changer `installer_taches.ps1` / `installer_reseau.ps1` ET ce JSON.

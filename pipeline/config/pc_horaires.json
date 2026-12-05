@@ -1,0 +1,12 @@
+{
+  "_doc": "Horaires attendus des passages de chaque PC (heure de Paris), pour détecter un PC muet (pipeline/etat_pc.py). Miroir de pipeline/pc/installer_taches.ps1 (perso) et installer_reseau.ps1 (renforts) : un test vérifie la cohérence. Calendrier : docs/contexte/06-calendrier.md.",
+  "tolerance_min": 60,
+  "pc-perso": {
+    "quotidien": ["08:00", "16:00", "00:00"],
+    "retraits": {"jeu": ["00:00"]},
+    "ajouts": {"mer": ["22:00"], "jeu": ["01:00"]},
+    "creneaux_manques_alerte": 1
+  },
+  "pc-boulot": {"de": "08:00", "a": "22:00", "pas_h": 2, "creneaux_manques_alerte": 2},
+  "pc-lycee": {"de": "09:00", "a": "23:00", "pas_h": 2, "creneaux_manques_alerte": 2}
+}
