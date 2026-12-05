@@ -86,3 +86,10 @@ Un bloc par passage PC, le plus récent en bas, jamais effacé. Le passage GitHu
 - **Passage complet : non** (passage refusé : un autre passage PC tourne déjà (daily (PID 10412, depuis 57 min)))
 - Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
 - Erreurs bloquantes : passage refusé : un autre passage PC tourne déjà (daily (PID 10412, depuis 57 min))
+
+<!-- passage-pc pc-daily 2026-12-05T01:32:55.718858+00:00 -->
+## Passage pc-daily — 2026-12-05 02:32 (Paris)
+
+- **Passage complet : non** (passage interrompu (PC éteint, fenêtre fermée ou processus tué : aucune erreur enregistrée))
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : passage interrompu (PC éteint, fenêtre fermée ou processus tué : aucune erreur enregistrée)
