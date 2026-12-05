@@ -19,7 +19,7 @@ Lignes de la liste :
 
 ## 3. titre — 2-6 s (4 s, type `titre`)
 
-**Storyboard** : Carton titre : boss, semaine, question du guide. Éléments de la semaine : Feu + Ténèbres, à vérifier en jeu.
+**Storyboard** : Carton titre : boss, semaine, question du guide. Éléments de la semaine : Feu + Ténèbres (notice Netmarble 19/11, capture Alexis 05/12).
 
 | t | FR | EN | Mot-clé (FR / EN) |
 | --- | --- | --- | --- |
