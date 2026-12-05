@@ -12586,11 +12586,11 @@
     "first_seen": "2026-12-03",
     "updated_at": "2026-12-05",
     "last_tri": 4,
-    "status": "termine",
+    "status": "en_cours",
     "modes": [
       "gb"
     ],
-    "pc_needed": false,
+    "pc_needed": true,
     "regles": 20,
     "pc": {
       "sous_titres": "inutile",
@@ -12601,17 +12601,12 @@
       ],
       "hud_suite": [],
       "palier_suite": [],
-      "results_lus": [
-        [
-          199,
-          229
-        ]
-      ],
+      "results_lus": [],
       "hud_amont": [],
-      "tri3": "fait",
+      "tri3": "a_faire",
       "date": "2026-12-05",
       "ecran_jeu": true,
-      "tri4": "fait",
+      "tri4": "a_faire",
       "rotation": "fait",
       "rotation_version": 11,
       "hauteurs": [
@@ -12628,7 +12623,7 @@
     },
     "relecture": "2026-12-05",
     "relecture_auto": 21,
-    "relecture_manuelle": 2
+    "relecture_manuelle": 3
   },
   "xwvJCnBHrqU": {
     "week": "2026-12-03",
@@ -12674,14 +12669,13 @@
     "first_seen": "2026-12-03",
     "updated_at": "2026-12-05",
     "last_tri": 4,
-    "status": "termine",
+    "status": "en_cours",
     "modes": [
       "gb"
     ],
-    "pc_needed": false,
+    "pc_needed": true,
     "regles": 20,
     "pc": {
-      "sous_titres": "inutile",
       "tri2": "fait",
       "image_taille": [
         1920,
@@ -12692,22 +12686,13 @@
         90
       ],
       "palier_suite": [],
-      "results_lus": [
-        [
-          90,
-          120
-        ],
-        [
-          186,
-          272
-        ]
-      ],
+      "results_lus": [],
       "hud_amont": [
         212
       ],
-      "tri3": "fait",
+      "tri3": "a_faire",
       "date": "2026-12-05",
-      "tri4": "fait",
+      "tri4": "a_faire",
       "rotation": "fait",
       "rotation_version": 11,
       "hauteurs": [
@@ -12723,7 +12708,7 @@
       "fin_dense": true
     },
     "relecture": "2026-12-05",
-    "relecture_manuelle": 2
+    "relecture_manuelle": 3
   },
   "8SJ2bpFaNCI": {
     "week": "2026-12-03",
@@ -12863,7 +12848,7 @@
       "tri4": "a_faire"
     },
     "relecture": "2026-12-05",
-    "relecture_manuelle": 2
+    "relecture_manuelle": 3
   },
   "JVxZNakNAaE": {
     "week": "2026-12-03",
