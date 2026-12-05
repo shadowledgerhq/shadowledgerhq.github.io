@@ -21,7 +21,8 @@ def appliquer(lectures, verifs):
         if not v or l.get("score") is None or l["score"] != v["score"] or l.get("confidence") == "sur" and "vérifié par Alexis" in "; ".join(l.get("notes") or []):
             sortie.append(l)
             continue
-        d = {**(l.get("detail") or {}), "verifie_alexis": v["date"]}
+        d = {k: x for k, x in (l.get("detail") or {}).items() if k != "sans_score"}      # le relevé manuel lève un conflit de lecture (ex. Final Score) : sinon la run « sûre » disparaît du classement
+        d["verifie_alexis"] = v["date"]
         l2 = {**l, "confidence": "sur", "exact": False, "detail": d,
               "notes": list(l.get("notes") or []) + [f"vérifié par Alexis ({v['source']}, {v['date']})"]}
         if v.get("final_score") is not None:

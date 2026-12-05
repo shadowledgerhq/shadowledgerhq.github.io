@@ -117,3 +117,11 @@ def test_passe_dense_declenchee_en_fin_de_video_gb():
         pc.lancer("daily", T.INSTANT, d, config, o)
         denses = [a for a in o.appels if a[0] == "img" and a[1] == "a" and any(len(s) == 3 and s[2] == 0.5 for s in a[2])]
         assert len(denses) == 1 and denses[0][2][0][:2] == (48, 12)
+
+
+def test_verification_alexis_leve_sans_score():
+    """Régression 05/12 : relevé manuel + lecture `sans_score` (conflit Final Score) -> run `sûr` classable, plus perdue."""
+    l = {"video_id": "X", "mode": "gb", "score": 188, "confidence": "a_verifier", "notes": [], "detail": {"sans_score": True}}
+    v = [{"video_id": "X", "mode": "gb", "score": 188, "final_score": 5, "source": "s", "date": "2026-12-04"}]
+    out = verifications.appliquer([l], v)[0]
+    assert out["confidence"] == "sur" and not out["detail"].get("sans_score")
