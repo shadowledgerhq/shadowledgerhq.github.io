@@ -13329,11 +13329,11 @@
     "first_seen": "2026-12-04",
     "updated_at": "2026-12-05",
     "last_tri": 4,
-    "status": "en_cours",
+    "status": "termine",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "pc": {
       "tri2": "fait",
@@ -13342,16 +13342,24 @@
         1080
       ],
       "ecran_jeu": true,
-      "hud_suite": [],
+      "hud_suite": [
+        474
+      ],
       "palier_suite": [],
-      "results_lus": [],
+      "results_lus": [
+        [
+          220,
+          279
+        ]
+      ],
       "fin_dense": true,
       "hud_amont": [
-        496
+        496,
+        220
       ],
-      "tri3": "a_faire",
+      "tri3": "fait",
       "date": "2026-12-05",
-      "tri4": "a_faire",
+      "tri4": "fait",
       "rotation": "fait",
       "rotation_version": 11
     },
