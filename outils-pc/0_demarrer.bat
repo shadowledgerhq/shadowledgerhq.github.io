@@ -46,6 +46,9 @@ echo.
 echo [6/6] Test de la liaison avec GitHub...
 py -3 pipeline\pc.py reseau
 echo.
+echo --- Diagnostic YouTube (cookies) de ce PC ---
+py -3 pipeline\pc.py cookies
+echo.
 echo Si tu vois "Battement envoye a GitHub : OUI" : tout est pret, tu peux fermer.
 echo Sinon : copie tout le texte de cette fenetre et envoie-le a Claude.
 goto fin

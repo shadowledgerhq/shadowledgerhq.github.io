@@ -1824,7 +1824,7 @@ if __name__ == "__main__":
     for flux in (sys.stdout, sys.stderr):  # titres coréens / japonais : la console Windows (cp1252) planterait sinon
         flux.reconfigure(encoding="utf-8", errors="replace")
     ap = argparse.ArgumentParser()
-    ap.add_argument("passage", choices=["daily", "weekly", "builds", "ytdlp-test", "ytdlp-profil", "reseau"],
+    ap.add_argument("passage", choices=["daily", "weekly", "builds", "ytdlp-test", "ytdlp-profil", "reseau", "cookies"],
                     help="builds : étape 2 (images de composition, builds, PowerPoint) ; ytdlp-test : cherche les réglages yt-dlp qui passent l'anti-bot")
     ap.add_argument("--mode", choices=["poc", "bot", "gb", "hotm"], help="avec builds --video : mode de la vidéo (défaut bot)")
     ap.add_argument("--semaine", help="avec builds : semaine AAAA-MM-JJ (défaut : semaine courante)")
@@ -1845,6 +1845,12 @@ if __name__ == "__main__":
     ap.add_argument("--maintenant", help="instant simulé ISO 8601 (tests)")
     a = ap.parse_args(normaliser_argv(sys.argv[1:]))
     config = charger_config()
+    if a.passage == "cookies":        # diagnostic des cookies YouTube de ce PC (affiché par 0_demarrer.bat)
+        import pc_cookies
+        lignes, tout_ok = pc_cookies.diagnostic(config["pc"])
+        print("\n".join(lignes))
+        print("=> YouTube : tout est en place." if tout_ok else "=> YouTube : il manque quelque chose (voir les lignes NON ci-dessus). Sans ça, YouTube bloque (429).")
+        sys.exit(0)
     if a.passage == "reseau":         # test du réseau de PC : battement de cœur + liste des PC vus (outils-pc\11_test_reseau.bat)
         try:
             r = pc_reseau.depuis_config(config["pc"], RACINE)
