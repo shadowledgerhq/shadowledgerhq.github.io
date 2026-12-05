@@ -50,7 +50,7 @@ def test_ordre_et_lignes():
     assert [l["Joueur"] for l in ex.lignes_mode(bot, "bot")] == ["B", "C", "A"]
     gb = [run("gb", n, t, "rage_count", "a_verifier") for n, t in (("A", 165), ("B", 189))]
     mixte = bot + [run("bot", "Z", 99.0, "seconds", rang=1)]
-    assert ex.lignes_mode(mixte, "bot")[0]["Joueur"] == "Z" and [l["Joueur"] for l in ex.lignes_mode(gb, "gb")] == ["B", "A"]
+    assert [l["Joueur"] for l in ex.lignes_mode(mixte, "bot")] == ["B", "C", "A", "Z"] and [l["Joueur"] for l in ex.lignes_mode(gb, "gb")] == ["B", "A"]
     deux = [run("gb", "A", 10, "rage_count", "a_verifier", video_ids=["x", "y"])]
     assert ex.colonnes_mode("gb", 2) == ["Rang", "Joueur", "Run 1", "Run 1 RC", "Run 1 dégâts", "Run 2", "Run 2 RC", "Run 2 dégâts", "Total RC", "Total dégâts", "Statut", "Publiée (Paris)", "Vidéo", "Vidéo 2", "Notes"]
     assert ex.lignes_mode(deux, "gb")[0]["Vidéo 2"].endswith("/watch?v=y") and ex.lignes_mode(deux, "gb", gele=True)[0]["Statut"] == "Non vérifié"
@@ -77,10 +77,11 @@ def test_fichier():
         poc_ws = wb["POC"]
         assert poc_ws["D6"].value == 20 * 10**12 and poc_ws["D6"].number_format == "#,##0" and poc_ws["E6"].value.startswith("? :")      # entier complet
         valeurs = [poc_ws.cell(k, 2).value for k in range(6, 22)]
-        assert "À vérifier" in valeurs and valeurs.index("À vérifier") == 12                    # séparation après les 12 classés
+        assert "À vérifier" not in valeurs                                                      # classement unique : plus de ligne de séparation
+        assert "Prov" in [str(c.value) for row in poc_ws.iter_rows(min_row=6) for c in row if c.value]
         assert poc_ws["B6"].fill.fgColor.rgb.endswith(ex.TOP10) and not poc_ws["B16"].fill.fgColor.rgb.endswith(ex.TOP10)   # Top 10 marqué (10 lignes)
         bot_ws = wb["BOT"]
-        assert bot_ws["C7"].value == "B (Pseudo)" and bot_ws["D7"].number_format == "mm:ss.000" and "boss non contrôlé" not in bot_ws["I7"].value
+        assert bot_ws["C6"].value == "B (Pseudo)" and bot_ws["D6"].number_format == "mm:ss.000" and "boss non contrôlé" not in bot_ws["I6"].value
         assert "HOTM" not in wb.sheetnames and wb["Rejetées"]["B6"].value == "Titre" and wb["Rejetées"]["B6"].hyperlink.target.endswith("abc")
         garde = [str(c.value) for row in wb["Shadow Ledger"].iter_rows() for c in row if c.value]
         assert any("ESSAI — non publié" in t for t in garde) and any("Provisoire" in t for t in garde) and any(ex.CREDIT == t for t in garde)
@@ -92,3 +93,15 @@ if __name__ == "__main__":
     test_ordre_et_lignes()
     test_fichier()
     print("ok")
+
+
+def test_degats_lus_a_l_ecran_affiches_en_entier():
+    """05/12 : un Final Score lu en entier mais non recoupé s'affiche complet (`lu`), jamais arrondi ; un titre/HUD reste `≈ … (arrondi)`."""
+    r = run("gb", "W", 205, "rage_count", "sur")
+    r["runs_detail"] = [{"damage": 97203285808788, "damage_exact": False, "damage_lu": True, "damage_images": 1}]
+    l = ex.ligne(r, "gb", 1)
+    assert l["Run 1 dégâts"] == "97 203 285 808 788 (lu, 1 image, non recoupé)" and l["Total dégâts"].startswith("97 203 285 808 788")
+    r["runs_detail"] = [{"damage": 96300000000000, "damage_exact": False, "damage_lu": False}]
+    assert ex.ligne(r, "gb", 1)["Run 1 dégâts"].startswith("≈ 96,30 T")
+    r["runs_detail"] = [{"damage": None}]
+    assert ex.ligne(r, "gb", 1)["Run 1 dégâts"] == "—"

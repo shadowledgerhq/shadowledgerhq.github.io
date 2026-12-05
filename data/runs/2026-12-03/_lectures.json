@@ -1347,7 +1347,7 @@
     "regles": 21,
     "bot_season_week": null,
     "player_ingame": null,
-    "damage": 90696962246,
+    "damage": null,
     "gate": null,
     "hunter_mode": null,
     "t": 496,
@@ -1358,7 +1358,6 @@
     "exact": false,
     "confidence": "a_verifier",
     "detail": {
-      "damage_exact": true,
       "play_time": "03:00",
       "new_record": true,
       "player_score": 15016081316225,
@@ -1650,7 +1649,9 @@
       "lecture fusionnée (5 images)",
       "contrôle sans Hunter Rank : boss illisible",
       "contrôle sans Hunter Rank : Final Score 90696962246 hors de [Points HUD 52453301289950 ; × 1.02]",
-      "contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score"
+      "contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score",
+      "Final Score implausible écarté : 90696962246",
+      "dégâts run 1 inconnus : Final Score lu tronqué (…90 696 962 246, 11 chiffres), HUD à 0,94 s = 52 453 301 289 950 donc Final Score ≥ 52,45 T ; ne pas additionner"
     ]
   },
   {
@@ -2666,7 +2667,7 @@
     "regles": 20,
     "bot_season_week": null,
     "player_ingame": null,
-    "damage": 6,
+    "damage": null,
     "gate": null,
     "hunter_mode": null,
     "t": 260,
@@ -2677,7 +2678,6 @@
     "exact": false,
     "confidence": "a_verifier",
     "detail": {
-      "damage_exact": true,
       "play_time": "03:00",
       "new_record": false,
       "player_score": 940890,
@@ -2926,7 +2926,8 @@
     "notes": [
       "RC rejeté du vote (inférieur au RC du HUD 160) : 5",
       "lecture fusionnée (17 images)",
-      "conflit de lecture : final_score"
+      "conflit de lecture : final_score",
+      "Final Score implausible écarté : 6, 767"
     ]
   },
   {
@@ -3359,7 +3360,8 @@
       "contrôle sans Hunter Rank : Play Time illisible",
       "contrôle sans Hunter Rank : Rage Count lu sur une seule image",
       "contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run",
-      "contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run)"
+      "contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run)",
+      "dégâts inconnus : Final Score illisible ; HUD déduit à t=195 (chrono 0,33) = 40 047 997 691 312, donc ≥ 40,05 T (non exact)"
     ]
   }
 ]

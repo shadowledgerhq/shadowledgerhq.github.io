@@ -286,6 +286,14 @@ def construire_ligne(choix, sur, notes_ligne, cle, week):
             d["damage"] = r.get("damage")
             d["damage_exact"] = (None if r.get("damage") is None  # v7 : pas de dégâts lus -> pas d'exactitude
                                  else (r.get("detail") or {}).get("damage_exact", r.get("score_source") != "record"))
+            dd = r.get("detail") or {}
+            if d["damage_exact"] and any(str(n).startswith("contrôle GB : somme") for n in r.get("notes") or []):
+                d["damage_exact"] = False      # 05/12 : la somme Player's Score + Hunter Rank ≠ Final Score (Eden) : lu, mais pas « exact »
+            # 05/12 : Final Score LU en entier sur l'écran Results (pas le titre, pas le HUD) mais non recoupé par la somme : `damage_lu`
+            d["damage_lu"] = bool(r.get("damage") is not None and r.get("score_source") in ("video-complete", "debut-fin")
+                                  and dd.get("damage_source") != "hud" and (dd.get("final_images") or 0) >= 1)
+            if d["damage_lu"]:
+                d["damage_images"] = dd.get("final_images")
         if mode in ("poc", "gb"):        # v30 : élément de la run (`light|fire|water|wind|dark` | null) et sa source
             d["element"], d["element_source"] = r.get("element"), r.get("element_source")
         for k in CLES_DETAIL.get(mode, ()):

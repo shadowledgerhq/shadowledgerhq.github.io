@@ -37,6 +37,8 @@
         "exact": false,
         "damage": 18045346236195,
         "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 5,
         "element": "fire",
         "element_source": "titre+ecran"
       },
@@ -50,6 +52,8 @@
         "exact": false,
         "damage": 15312361051741,
         "damage_exact": false,
+        "damage_lu": true,
+        "damage_images": 6,
         "element": "dark",
         "element_source": "titre",
         "hud_rage_count": null
@@ -92,6 +96,8 @@
         "exact": false,
         "damage": 97203285808788,
         "damage_exact": false,
+        "damage_lu": true,
+        "damage_images": 1,
         "element": "dark",
         "element_source": "titre"
       }
@@ -121,7 +127,7 @@
     "exact": false,
     "confidence": "sur",
     "rank": 3,
-    "notes": "RC rejeté du vote (inférieur au RC du HUD 160) : 5; lecture fusionnée (17 images); conflit de lecture : final_score; vérifié par Alexis (captures de l'écran Results par Alexis, 2026-12-04); une seule run; boss non contrôlé",
+    "notes": "RC rejeté du vote (inférieur au RC du HUD 160) : 5; lecture fusionnée (17 images); conflit de lecture : final_score; Final Score implausible écarté : 6, 767; vérifié par Alexis (captures de l'écran Results par Alexis, 2026-12-04); une seule run; boss non contrôlé",
     "runs_detail": [
       {
         "video_id": "JypGHz1DBZg",
@@ -133,6 +139,8 @@
         "exact": false,
         "damage": 37505021315659,
         "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 1,
         "element": "dark",
         "element_source": "titre",
         "hud_rage_count": 160
@@ -164,7 +172,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "lecture fusionnée (5 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score 90696962246 hors de [Points HUD 52453301289950 ; × 1.02]; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; écart OCR zone/image : rage_count; lecture fusionnée (10 images); conflit de lecture : hunter_rank_6; RC cohérent avec les dégâts (attendu ≈ 191); promu sûr (preuves convergentes v54) : RC 191 sur 10 images + Final Score sur 10 images + courbe RC/dégâts (attendu ≈ 191); élément associé titre + chasseurs; boss non contrôlé",
+    "notes": "lecture fusionnée (5 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score 90696962246 hors de [Points HUD 52453301289950 ; × 1.02]; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; Final Score implausible écarté : 90696962246; dégâts run 1 inconnus : Final Score lu tronqué (…90 696 962 246, 11 chiffres), HUD à 0,94 s = 52 453 301 289 950 donc Final Score ≥ 52,45 T ; ne pas additionner; écart OCR zone/image : rage_count; lecture fusionnée (10 images); conflit de lecture : hunter_rank_6; RC cohérent avec les dégâts (attendu ≈ 191); promu sûr (preuves convergentes v54) : RC 191 sur 10 images + Final Score sur 10 images + courbe RC/dégâts (attendu ≈ 191); élément associé titre + chasseurs; boss non contrôlé",
     "runs_detail": [
       {
         "video_id": "rKg3N0mbB1s",
@@ -174,8 +182,9 @@
         "team": null,
         "score_source": "video-complete",
         "exact": false,
-        "damage": 90696962246,
-        "damage_exact": true,
+        "damage": null,
+        "damage_exact": null,
+        "damage_lu": false,
         "element": "dark",
         "element_source": "titre+ecran",
         "hud_rage_count": 167
@@ -190,6 +199,8 @@
         "exact": false,
         "damage": 44962347304953,
         "damage_exact": false,
+        "damage_lu": true,
+        "damage_images": 10,
         "element": "fire",
         "element_source": "titre+ecran",
         "hud_rage_count": 162
@@ -232,6 +243,7 @@
         "exact": false,
         "damage": 96300000000000,
         "damage_exact": false,
+        "damage_lu": false,
         "element": null,
         "element_source": null,
         "hud_rage_count": 166
@@ -262,7 +274,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "format non standard; lecture fusionnée (3 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score illisible; contrôle sans Hunter Rank : Play Time illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); une seule run trouvée; boss non contrôlé",
+    "notes": "format non standard; lecture fusionnée (3 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score illisible; contrôle sans Hunter Rank : Play Time illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); dégâts inconnus : Final Score illisible ; HUD déduit à t=195 (chrono 0,33) = 40 047 997 691 312, donc ≥ 40,05 T (non exact); une seule run trouvée; boss non contrôlé",
     "runs_detail": [
       {
         "video_id": "CKnyudAGR8w",
@@ -274,6 +286,7 @@
         "exact": false,
         "damage": null,
         "damage_exact": null,
+        "damage_lu": false,
         "element": "fire",
         "element_source": "titre",
         "hud_rage_count": 164
@@ -315,7 +328,9 @@
         "score_source": "video-complete",
         "exact": false,
         "damage": 21276041261888,
-        "damage_exact": true,
+        "damage_exact": false,
+        "damage_lu": true,
+        "damage_images": 2,
         "element": "fire",
         "element_source": "ecran",
         "hud_rage_count": 94

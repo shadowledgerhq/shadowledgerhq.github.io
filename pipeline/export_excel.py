@@ -93,6 +93,18 @@ def degats_gb(r):
     return sum(dmg), all(d.get("damage_exact") for d in details)
 
 
+def degats_lus(r):
+    """05/12 : somme entière si chaque run a ses dégâts exacts OU lus en entier à l'écran (non recoupés) ; sinon None."""
+    details = r.get("runs_detail") or []
+    if not details or any(d.get("damage") is None or not (d.get("damage_exact") or d.get("damage_lu")) for d in details):
+        return None
+    return sum(d["damage"] for d in details)
+
+
+def entier_espaces(v):
+    return f"{v:,}".replace(",", " ")
+
+
 def notes_propres(texte):
     """Notes de la ligne sans `boss non contrôlé` (déjà sur la page de garde si besoin)."""
     return "; ".join(n for n in (texte or "").split("; ") if n.strip() and n.strip() != "boss non contrôlé")
@@ -107,11 +119,16 @@ def joueur(r):
 COLS_GB = ["Run 1", "Run 1 RC", "Run 1 dégâts", "Run 2", "Run 2 RC", "Run 2 dégâts", "Total RC", "Total dégâts"]
 
 
-def degats_txt(v, exact):
-    """Dégâts exacts : entier complet ; sinon `≈ 15,31 T (arrondi)` ; inconnu `—`."""
+def degats_txt(v, exact, lu=False, images=None):
+    """Dégâts exacts : entier complet ; lus en entier à l'écran mais non recoupés : `97 203 285 808 788 (lu, 1 image)` ; sinon
+    `≈ 15,31 T (arrondi)` (titre, HUD) ; inconnu `—`."""
     if v is None:
         return "—"
-    return v if exact else f"≈ {arrondi(v)} (arrondi)"
+    if exact:
+        return v
+    if lu:
+        return f"{entier_espaces(v)} (lu" + (f", {images} image{'s' if images and images > 1 else ''}" if images else "") + ", non recoupé)"
+    return f"≈ {arrondi(v)} (arrondi)"
 
 
 def colonnes_mode(mode, nb_videos):
@@ -131,7 +148,8 @@ def ligne(r, mode, nb_videos, gele=False):
          "Notes": notes_propres(r.get("notes")), "_unite": sc.get("unit"), "_sur": sur}
     if mode == "gb":
         v, exact = degats_gb(r)
-        d["Total dégâts"] = degats_txt(v, exact)
+        lus = degats_lus(r)
+        d["Total dégâts"] = degats_txt(v, exact) if exact or lus is None else f"{entier_espaces(lus)} (lu, non recoupé)"
         d["_degats_exact"] = exact
         d["Total RC"] = total
         rcs = sc.get("runs") or []
@@ -141,7 +159,7 @@ def ligne(r, mode, nb_videos, gele=False):
             d[f"Run {i}"] = etiquette_run(x, "gb") if i <= len(rcs) else None
             d[f"Run {i} RC"] = rcs[i - 1] if i <= len(rcs) else None
             dm = x.get("damage")
-            d[f"Run {i} dégâts"] = degats_txt(dm, bool(x.get("damage_exact"))) if i <= len(rcs) else None
+            d[f"Run {i} dégâts"] = degats_txt(dm, bool(x.get("damage_exact")), bool(x.get("damage_lu")), x.get("damage_images")) if i <= len(rcs) else None
     ids = list(r.get("video_ids") or ([r["video_id"]] if r.get("video_id") else []))
     for i in range(nb_videos):
         d["Vidéo" if i == 0 else f"Vidéo {i + 1}"] = f"https://www.youtube.com/watch?v={ids[i]}" if i < len(ids) else None

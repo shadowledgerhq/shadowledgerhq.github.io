@@ -844,6 +844,17 @@ def fusionner_results(lectures, config=None):
                     votes[champ] = {}
                     for v in vals:
                         votes[champ][v] = votes[champ].get(v, 0) + 1
+        # 05/12 : un Final Score plus petit que l'une des lignes qu'il additionne (Player's Score, Hunter Rank lus sur ≥ 1 image) est
+        # impossible : chiffres perdus (« 6 » pour 37,5 T, « 90 696 962 246 » pour ≈ 45 T). Écarté, jamais retenu ; les dégâts restent inconnus.
+        ecartes_final = []
+        autres_lignes = [max(votes[c].items(), key=lambda kv: kv[1])[0] for c in ecrans.CHAMPS_SOMME if c != "final_score" and votes.get(c)]
+        if votes.get("final_score") and autres_lignes:
+            plancher = max(autres_lignes)
+            ecartes_final = sorted(v for v in votes["final_score"] if v < plancher)
+            for v in ecartes_final:
+                del votes["final_score"][v]
+            if not votes["final_score"]:
+                del votes["final_score"]
         retenu, conflits, egalite_final, departage = {}, [], None, None
         for champ, cumul in votes.items():
             classes = sorted(cumul.items(), key=lambda kv: -kv[1])
@@ -948,6 +959,8 @@ def fusionner_results(lectures, config=None):
             notes.append(f"lecture fusionnée ({n_images} images)")
         if animes:
             notes.append("compteur animé")
+        if ecartes_final:
+            notes.append("Final Score implausible écarté : " + ", ".join(str(v) for v in ecartes_final))
         if departage:
             notes.append(f"conflit final_score départagé par le HUD ({', '.join(str(v) for v in departage)})")
         notes += [f"conflit de lecture : {c}" for c in conflits]
