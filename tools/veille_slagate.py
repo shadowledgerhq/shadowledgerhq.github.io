@@ -2,7 +2,7 @@
 État : data/veille/slagate.json ; nouveautés ajoutées à data/veille/a_traiter.md (« à vérifier »). Gratuit (Playwright)."""
 import json, os, sys, datetime
 from playwright.sync_api import sync_playwright
-URL, ETAT, RAPPORT = "https://slagate.com/", "data/veille/slagate.json", "data/veille/a_traiter.md"
+URL, HOTE, ETAT, RAPPORT = "https://www.slagate.com/", "https://www.slagate.com/", "data/veille/slagate.json", "data/veille/a_traiter.md"
 def main():
     kw = {"executable_path": os.environ["CHROMIUM_PATH"]} if os.environ.get("CHROMIUM_PATH") else {}
     with sync_playwright() as p:
@@ -11,7 +11,10 @@ def main():
         liens = {}
         for a in page.query_selector_all("a[href]"):
             h = a.evaluate("e => e.href"); t = " ".join(a.inner_text().split())
-            if h.startswith(URL) and t and len(t) > 3: liens[h] = t[:140]
+            im = a.query_selector("img[alt]")
+            if not t and im: t = (im.get_attribute("alt") or "").strip()
+            if not t: t = h.rsplit("/", 1)[-1]
+            if h.startswith(HOTE) and h.rstrip("/") != HOTE.rstrip("/"): liens[h] = t[:140]
         br.close()
     if not liens: print("ERREUR : aucun lien lu (site changé ?)"); sys.exit(1)
     connus = json.load(open(ETAT, encoding="utf-8")) if os.path.exists(ETAT) else {"liens": {}}

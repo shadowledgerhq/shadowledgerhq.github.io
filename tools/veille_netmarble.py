@@ -13,9 +13,14 @@ def lire(page, b):
     for li in page.query_selector_all("li"):
         a = li.query_selector(f'a[href*="/slv_en/view/{b}/"]')
         if not a: continue
-        txt = " ".join(li.inner_text().split())
-        m = re.search(r"([A-Z][a-z]{2} \d{1,2}, \d{4})", txt)
-        date = datetime.datetime.strptime(m.group(1), "%b %d, %Y").date().isoformat() if m else None
+        txt = " ".join((li.text_content() or "").split())
+        m = re.search(r"([A-Z][a-z]{2,8}\.? \d{1,2}, \d{4})", txt)
+        date = None
+        if m:
+            d = m.group(1).replace(".", "")
+            for f in ("%b %d, %Y", "%B %d, %Y"):
+                try: date = datetime.datetime.strptime(d, f).date().isoformat(); break
+                except ValueError: pass
         out.append({"id": a.get_attribute("href").rstrip("/").split("/")[-1], "board": b, "url": "https://forum.netmarble.com" + a.get_attribute("href"),
                     "titre": " ".join(a.inner_text().split()), "date": date})
     seen, res = set(), []
@@ -32,7 +37,9 @@ def main():
     premiere = not connus["notes"]
     nouvelles = [x for x in lus if x["id"] not in connus["notes"]]
     now = datetime.date.today().isoformat()
-    for x in lus: connus["notes"].setdefault(x["id"], {**x, "vu_le": now})
+    for x in lus:
+        connus["notes"].setdefault(x["id"], {**x, "vu_le": now})
+        if x["date"] and not connus["notes"][x["id"]].get("date"): connus["notes"][x["id"]]["date"] = x["date"]
     connus["derniere_verification"] = now
     json.dump(connus, open(ETAT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     if nouvelles and not premiere:
