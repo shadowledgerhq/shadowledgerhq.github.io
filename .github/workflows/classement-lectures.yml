@@ -1,0 +1,43 @@
+# Recalcul du classement après chaque poussée de lectures sur main (05/12) : les PC de renfort lisent les vidéos
+# mais ne recalculent pas le classement ; sans ce workflow, une lecture de 20h n'arrivait dans gb.json qu'à 00:00 (pc perso).
+# Pas d'appel YouTube. Les poussées du bot (GITHUB_TOKEN) ne relancent pas ce workflow : pas de boucle.
+# Groupe distinct de etape1-donnees : une nouvelle exécution en attente annulerait sinon le passage quotidien en attente.
+name: Classement après lectures
+on:
+  push:
+    branches: [main]
+    paths: ["data/runs/**/_lectures.json", "data/processed.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: classement-lectures
+  cancel-in-progress: false
+jobs:
+  classement:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Recalcul
+        env:
+          AVANT: ${{ github.event.before }}
+        run: |
+          if [ -n "$AVANT" ] && git cat-file -e "$AVANT" 2>/dev/null; then
+            FICHIERS=$(git diff --name-only "$AVANT" HEAD -- data/runs data/processed.json)
+          else FICHIERS=""; fi
+          python3 pipeline/classement_lectures.py $FICHIERS
+      - name: Commit et push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "Rien à enregistrer."; exit 0; fi
+          git commit -m "données: classement après lectures $(date -u +%Y-%m-%d)"
+          python3 pipeline/pousser_github.py
