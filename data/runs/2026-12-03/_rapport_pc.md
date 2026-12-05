@@ -20,9 +20,9 @@ Un bloc par passage PC, le plus récent en bas, jamais effacé. Le passage GitHu
 ## Passage pc-daily — 2026-12-03 20:54 (Paris)
 
 - Top 10 couvert : non (5 vidéos candidates au top 10 restantes)
-- **Passage complet : non** (JtqU8nEU1mE : images : Command '['ffmpeg', '-nostdin', '-v', 'error', '-skip_frame', 'nokey', '-ss', '0', '-t', '1285', '-i', 'C:\\Users\\moniq\\AppData\\Local\\Temp\\tmp14f03iva\\JtqU8nEU1mE.webm', '-vf', 'fps=1/10,scale=-2:720', '-q:v', '2', 'C:\\Users\\moniq\\AppData\\Local\\Temp\\tmp14f03iva/f0_%04d.png']' timed out after 300 seconds)
+- **Passage complet : non** (JtqU8nEU1mE : images : Command '['ffmpeg', '-nostdin', '-v', 'error', '-skip_frame', 'nokey', '-ss', '0', '-t', '1285', '-i', 'C:\\Users\\<utilisateur>\\AppData\\Local\\Temp\\tmp14f03iva\\JtqU8nEU1mE.webm', '-vf', 'fps=1/10,scale=-2:720', '-q:v', '2', 'C:\\Users\\<utilisateur>\\AppData\\Local\\Temp\\tmp14f03iva/f0_%04d.png']' timed out after 300 seconds)
 - Vidéos traitées ce passage : 8 · en_cours restantes : 10 (dont 7 à traiter par le PC)
-- Erreurs bloquantes : JtqU8nEU1mE : images : Command '['ffmpeg', '-nostdin', '-v', 'error', '-skip_frame', 'nokey', '-ss', '0', '-t', '1285', '-i', 'C:\\Users\\moniq\\AppData\\Local\\Temp\\tmp14f03iva\\JtqU8nEU1mE.webm', '-vf', 'fps=1/10,scale=-2:720', '-q:v', '2', 'C:\\Users\\moniq\\AppData\\Local\\Temp\\tmp14f03iva/f0_%04d.png']' timed out after 300 seconds
+- Erreurs bloquantes : JtqU8nEU1mE : images : Command '['ffmpeg', '-nostdin', '-v', 'error', '-skip_frame', 'nokey', '-ss', '0', '-t', '1285', '-i', 'C:\\Users\\<utilisateur>\\AppData\\Local\\Temp\\tmp14f03iva\\JtqU8nEU1mE.webm', '-vf', 'fps=1/10,scale=-2:720', '-q:v', '2', 'C:\\Users\\<utilisateur>\\AppData\\Local\\Temp\\tmp14f03iva/f0_%04d.png']' timed out after 300 seconds
 - Lancement : manuel
 - Durée du passage : 104 min
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert

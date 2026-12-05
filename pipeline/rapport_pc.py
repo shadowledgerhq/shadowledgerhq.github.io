@@ -14,6 +14,15 @@ ENTETE = ("# Rapport du PC — semaine {week}\n\nUn bloc par passage PC, le plus
           "ne modifie pas ce fichier : il recopie le dernier bloc en tête de `_rapport.md`.\n")
 
 
+# Nom d'utilisateur de session (Windows, macOS, Linux) : jamais publié (dépôt public).
+_PROFIL = re.compile(r"(?i)((?:[A-Z]:)?(?:\\{1,2}|/)(?:Users|home)(?:\\{1,2}|/))[^\\/\s'\"<>|:]+")
+
+
+def masquer_profil(texte):
+    """Remplace le nom d'utilisateur des chemins (`C:\\Users\\<nom>\\…`, `/home/<nom>/…`) par `<utilisateur>`."""
+    return _PROFIL.sub(lambda m: m.group(1) + "<utilisateur>", texte)
+
+
 def chemin(week):
     return f"runs/{week}/_rapport_pc.md"
 
@@ -58,7 +67,7 @@ def ecrire_bloc(d, week, passage, instant, lignes):
     p = d.data / chemin(week)
     existant = p.read_text(encoding="utf-8") if p.exists() else ENTETE.format(week=week)
     m = marqueur(passage, instant)
-    bloc = "\n".join([m, titre(passage, instant), ""] + list(lignes)).rstrip() + "\n"
+    bloc = masquer_profil("\n".join([m, titre(passage, instant), ""] + list(lignes))).rstrip() + "\n"
     morceaux = [x for x in _morceaux(existant) if marqueur(x[0], x[1]) != m and not x[2].startswith(m)]
     morceaux.append((passage, instant, bloc))
     entete = existant.split(DEBUT_MARQUEUR, 1)[0].rstrip("\n") if DEBUT_MARQUEUR in existant else existant.rstrip("\n")

@@ -279,7 +279,7 @@ Un bloc par passage PC, le plus récent en bas, jamais effacé. Le passage GitHu
 - Top 10 couvert : non (8 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (anti-bot YouTube (passage incomplet)
 - Vidéos traitées ce passage : 11 · en_cours restantes : 48 (dont 22 à traiter par le PC)
-- Erreurs bloquantes : anti-bot YouTube (passage incomplet : anti-bot) ; __50FG5KuZY : images : yt-dlp code 1 : ERROR: unable to download video data: HTTP Error 403: Forbidden ; -gaHQJuLSbI : images : Command '['ffmpeg', '-nostdin', '-v', 'error', '-ss', '0', '-t', '1158', '-i', 'C:\\Users\\moniq\\AppData\\Local\\Temp\\tmptzpay5xx\\-gaHQJuLSbI.mp4', '-vf', 'fps=1/10,scale=-2:720', '-q:v', '2', 'C:\\Users\\moniq\\AppData\\Local\\Temp\\tmptzpay5xx/f0_%04d.png']' timed out after 300 seconds
+- Erreurs bloquantes : anti-bot YouTube (passage incomplet : anti-bot) ; __50FG5KuZY : images : yt-dlp code 1 : ERROR: unable to download video data: HTTP Error 403: Forbidden ; -gaHQJuLSbI : images : Command '['ffmpeg', '-nostdin', '-v', 'error', '-ss', '0', '-t', '1158', '-i', 'C:\\Users\\<utilisateur>\\AppData\\Local\\Temp\\tmptzpay5xx\\-gaHQJuLSbI.mp4', '-vf', 'fps=1/10,scale=-2:720', '-q:v', '2', 'C:\\Users\\<utilisateur>\\AppData\\Local\\Temp\\tmptzpay5xx/f0_%04d.png']' timed out after 300 seconds
 - Lancement : planificateur
 - Durée du passage : 106 min
 - Relance automatique : aucune (une relance anti-bot a déjà été programmée aujourd'hui) : prochain passage normal
@@ -356,9 +356,9 @@ Un bloc par passage PC, le plus récent en bas, jamais effacé. Le passage GitHu
 <!-- passage-pc pc-daily 2026-11-30T18:30:11.443518+00:00 -->
 ## Passage pc-daily — 2026-11-30 19:30 (Paris)
 
-- **Passage complet : non** (crash : ImportError : cannot import name 'reporter_relance_verrou' from 'pc_planif' (C:\Users\moniq\Documents\shadowledgerhq.github.io\pipeline\pc_planif.py))
+- **Passage complet : non** (crash : ImportError : cannot import name 'reporter_relance_verrou' from 'pc_planif' (C:\Users\<utilisateur>\Documents\shadowledgerhq.github.io\pipeline\pc_planif.py))
 - Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
-- Erreurs bloquantes : crash : ImportError : cannot import name 'reporter_relance_verrou' from 'pc_planif' (C:\Users\moniq\Documents\shadowledgerhq.github.io\pipeline\pc_planif.py)
+- Erreurs bloquantes : crash : ImportError : cannot import name 'reporter_relance_verrou' from 'pc_planif' (C:\Users\<utilisateur>\Documents\shadowledgerhq.github.io\pipeline\pc_planif.py)
 - Lancement : planificateur
 
 <!-- passage-pc pc-daily 2026-11-30T20:30:03.506386+00:00 -->

@@ -38,7 +38,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/veille/slagate.json data/veille/netmarble.json data/veille/a_traiter.md
+          git add -A data/veille   # slagate.json peut manquer si l'étape slagate échoue
           if git diff --cached --quiet; then echo "Rien à enregistrer."; exit 0; fi
           git commit -m "veille: notes Netmarble $(date -u +%Y-%m-%d)"
           git pull --rebase origin main
