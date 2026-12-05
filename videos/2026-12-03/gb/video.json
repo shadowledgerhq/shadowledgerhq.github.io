@@ -72,8 +72,8 @@
     "en": "Guild Boss · Dargo"
    },
    "subtitle": {
-    "fr": "Éléments de la semaine : Feu + Ténèbres (titres des joueurs, à vérifier en jeu)",
-    "en": "This week's elements: Fire + Dark (from players' titles, to be checked in game)"
+    "fr": "Éléments recommandés : Ténèbres + Feu (écran de jeu)",
+    "en": "Recommended elements: Dark + Fire (in-game screen)"
    },
    "narration": [
     {
@@ -96,8 +96,8 @@
    "type": "tableau",
    "duration": 11,
    "title": {
-    "fr": "Top 3 sûr + à vérifier",
-    "en": "Confirmed top 3 + to check"
+    "fr": "Top 4 sûr + à vérifier",
+    "en": "Confirmed top 4 + to check"
    },
    "columns": [
     {
@@ -139,7 +139,18 @@
      }
     },
     {
-     "rang": 2,
+     "rang": 1,
+     "joueur": "Ahmad1195",
+     "rc": 205,
+     "degats": 96364870583862,
+     "etat": "sur",
+     "note": {
+      "fr": "Ténèbres · captures d'Alexis",
+      "en": "Dark · Alexis's screenshots"
+     }
+    },
+    {
+     "rang": 3,
      "joueur": "not rimuru play",
      "rc": 188,
      "degats": 37505021315659,
@@ -150,7 +161,7 @@
      }
     },
     {
-     "rang": 3,
+     "rang": 4,
      "joueur": "RaidenShadow",
      "rc": 175,
      "degats": 18045346236195,
@@ -170,28 +181,17 @@
       "fr": "2 groupes : Eau 195 + Feu 191",
       "en": "2 groups: Water 195 + Fire 191"
      }
-    },
-    {
-     "rang": "–",
-     "joueur": "Ahmad1195",
-     "rc": 205,
-     "degats": 96300000000000,
-     "etat": "a_verifier",
-     "note": {
-      "fr": "titre seulement · équipe Eau au HUD",
-      "en": "title only · Water team on HUD"
-     }
     }
    ],
    "footnote": {
-    "fr": "Seules les runs sûres ont un rang. Willian Feu 202 (titre) non additionné. Eden(이든) 178 RC : à vérifier. Départage des égalités : non sourcé.",
-    "en": "Only confirmed runs are ranked. Willian Fire 202 (title) not added. Eden(이든) 178 RC: to check. Tie-break rule: not sourced."
+    "fr": "Seules les runs sûres ont un rang ; égalité à 205, départage non sourcé. Willian Feu 202 (titre) non additionné. Eden(이든) 178 RC : à vérifier.",
+    "en": "Only confirmed runs are ranked; tie at 205, tie-break not sourced. Willian Fire 202 (title) not added. Eden(이든) 178 RC: to check."
    },
    "narration": [
     {
      "t": 0.3,
-     "fr": "Willian est premier avec 205 RC, lu à l'écran.",
-     "en": "Willian is first with 205 RC, read on screen.",
+     "fr": "Willian et Ahmad1195 sont à 205 RC, tous deux en Ténèbres.",
+     "en": "Willian and Ahmad1195 are at 205 RC, both on Dark.",
      "kw": {
       "fr": "205 RC",
       "en": "205 RC"
@@ -199,14 +199,14 @@
     },
     {
      "t": 5.5,
-     "fr": "SNG, 386 sur deux groupes, et Ahmad1195 restent à vérifier.",
-     "en": "SNG, 386 over two groups, and Ahmad1195 still need checking."
+     "fr": "Départage non sourcé. SNG, 386 sur deux groupes, reste à vérifier.",
+     "en": "Tie-break not sourced. SNG, 386 over two groups, still needs checking."
     }
    ],
    "storyboard": "Tableau top 5 : RC (accent), dégâts ; lignes « à vérifier » en rouge, ex aequo au même rang.",
    "sources": [
     "data/runs/2026-12-03/gb.json (état du 05/12)",
-    "data/runs/2026-12-03/_lectures.json"
+    "captures d'Alexis du 05/12 (Ahmad1195)"
    ]
   },
   {
@@ -752,12 +752,12 @@
      "en": "Rotation hunters unknown"
     },
     {
-     "fr": "SNG, Ahmad1195, Eden : scores à vérifier",
-     "en": "SNG, Ahmad1195, Eden: scores to check"
+     "fr": "SNG, Eden : scores à vérifier",
+     "en": "SNG, Eden: scores to check"
     },
     {
-     "fr": "Feu + Ténèbres : lus dans des titres, pas en jeu",
-     "en": "Fire + Dark: read in titles, not in game"
+     "fr": "Chasseurs d'Ahmad1195 : identifiés à l'œil",
+     "en": "Ahmad1195's hunters: identified by eye"
     }
    ],
    "narration": [
