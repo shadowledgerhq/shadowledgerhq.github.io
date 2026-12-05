@@ -26,8 +26,10 @@ Tâche planifiée Claude « Contrôle quotidien Shadow Ledger », chaque jour à
 11. Changements du dépôt depuis la veille : `git log --since=yesterday --oneline` (résumé en 2-3 lignes par auteur/branche), nouvelles branches `claude/*` et `verrou/*`, PR ouvertes ou fusions auto échouées. Lecture ciblée, pas de relecture du code.
 12. Tâches des 3 PC vs calendrier (`docs/contexte/06-calendrier.md`) : à partir de `controle_reseau.py` et `docs/etat_pc.md`, vérifier que chaque PC a tourné aux horaires attendus (perso 08/16/00 h, mercredi 22 h ; boulot 2 h de 08 à 22 h ; lycée 2 h de 09 à 23 h) et signaler tout écart ou horaire non conforme au calendrier.
 
+13. **Excel du classement (chaque matin, demande d'Alexis du 05/12)** : `pip install -q openpyxl` ; `python3 pipeline/export_excel.py [semaine en cours AAAA-MM-JJ] --sortie /tmp/excel-matin` (sans semaine = dernière de `data/runs/`) ; copier `classements.xlsx` vers `/mnt/project-files/classements/classements-<semaine>-<AAAA-MM-JJ>-<HHMM>UTC.xlsx` (ne jamais écraser ni supprimer les anciens ; ne pas committer l'Excel). Échec du script = le dire dans le rapport, jamais d'Excel ancien présenté comme à jour. Dans le rapport : semaine, onglets remplis (GB tableau unique sûr + à vérifier, POC, BOT), date des dernières données.
+
 ## Jeudi : audit complet
-Appliqué en plus des points 1 à 12 quand la date du jour est un **jeudi** (Paris). Modèle : check-up du 05/12/2026 (`/mnt/project-files/checkup/` du Projet, ou rapport précédent du jeudi). Rapport jusqu'à **60 lignes** (verdict en tête, puis [V] vérifié / [H] supposé). Lecture ciblée : seulement ce qui a changé depuis le dernier audit (`git diff --stat` depuis la date du dernier audit), sauf pour les contrôles automatiques ci-dessous.
+Appliqué en plus des points 1 à 13 quand la date du jour est un **jeudi** (Paris). Modèle : check-up du 05/12/2026 (`/mnt/project-files/checkup/` du Projet, ou rapport précédent du jeudi). Rapport jusqu'à **60 lignes** (verdict en tête, puis [V] vérifié / [H] supposé). Lecture ciblée : seulement ce qui a changé depuis le dernier audit (`git diff --stat` depuis la date du dernier audit), sauf pour les contrôles automatiques ci-dessous.
 - Tests : `pip install opencv-python-headless` puis `python3 -m pytest -q pipeline/tests` ; relancer seulement les échecs. `python3 pipeline/check_db.py` (0 erreur).
 - Validité : tous les `*.json` se chargent ; tous les workflows `.github/workflows/*.yml` sont du YAML valide ; dernières exécutions sans échec durable.
 - Secrets : aucune clé API, jeton, clé privée, cookie ou `.env` dans le code (recherche par motifs) ; clé YouTube seulement en secret GitHub.
@@ -42,7 +44,7 @@ Appliqué en plus des points 1 à 12 quand la date du jour est un **jeudi** (Par
 ## Sortie
 - Branche `claude/controle-AAAA-MM-JJ` ; la tâche ne modifie ni code ni données et ne publie rien.
 - Le rapport commence par **une ligne de verdict** (« OK » ou « ALERTE : … »), puis une section « À faire par Alexis » qui ne liste que ce que lui seul peut faire (rien = « Rien »). Détail par point après (20 lignes max, 60 le jeudi).
-- Tout OK : poster « OK » en une ligne dans le chat projet, rien d'autre. Alerte : seulement l'alerte et l'action.
+- Tout OK : poster « OK » en une ligne dans le chat projet, rien d'autre. Alerte : seulement l'alerte et l'action. **Dans tous les cas, joindre l'Excel du point 13 au message** (`attached_outputs`, kind file, chemin absolu du .xlsx copié dans `/mnt/project-files/classements/`).
 - Rapport court (20 lignes max ; 60 le jeudi) : OK / alerte par point, avec fichier et ligne.
 - Section finale « À signaler au chat central » : une ligne par problème (domaine, preuve, action proposée). Plus de boîtes.
 - `suivi/tache-planifiee.md` mis à jour seulement si l'état change.
