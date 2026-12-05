@@ -223,6 +223,19 @@ class Reseau:
                 (self.signaler_antibot if antibot and signaler else self.rendre_youtube)()
 
     # --- battement de cœur et secours -----------------------------------------------------
+    def liberer_fait(self, vid):
+        """05/12 : relecture posée par le principal : le verrou `fait` d'une lecture précédente (mémoire de `fait_h` heures) ne doit pas bloquer
+        la nouvelle lecture. Supprimé seulement s'il est `fait` et inchangé (comparer-et-supprimer) ; un verrou `en_cours` (lecture en cours ailleurs)
+        est laissé. Retourne True si un verrou a été levé."""
+        if not self.lire():
+            return False
+        v = self.verrous.get(vid)
+        if not v or v["etat"] != "fait":
+            return False
+        ref = f"refs/heads/{PREFIXE}{vid}"
+        code, _, _ = self._git("push", "--quiet", f"--force-with-lease={ref}:{v['sha']}", "origin", f":{ref}")
+        return code == 0
+
     def battement(self):
         sha = self._commit({"pc": self.nom, "role": self.role, "vu": int(self.horloge()), "lecture": self.lecture})
         if not sha:

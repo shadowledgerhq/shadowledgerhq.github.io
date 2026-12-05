@@ -1434,6 +1434,13 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
             posees[w] = relectures.poser(d, w, config, processed, jour) + relectures.poser_manuelles(d, w, config, processed, jour)       # v34 + v39 §4 / v40 §8
             if posees[w]:
                 journal(f"Relectures posées ({w}) : " + ", ".join(f"{v} ({m})" for v, m in posees[w]))
+                if reseau and hasattr(reseau, "liberer_fait"):      # 05/12 : un verrou « fait » de la lecture précédente bloquait la relecture jusqu'à 6 h
+                    for v in dict.fromkeys(v for v, _ in posees[w]):
+                        try:
+                            if reseau.liberer_fait(v):
+                                journal(f"  verrou « fait » levé pour la relecture : {v}")
+                        except Exception:
+                            pass
                 d.ecrire("processed.json", processed)
         if refaire and w == week:  # diagnostic : la vidéo choisie est retraitée comme si rien n'avait été fait
             for v in (seulement or ()):

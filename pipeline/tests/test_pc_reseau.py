@@ -169,3 +169,16 @@ def test_perso_actif_normal_devant_les_renforts():
     pcs["pc-perso"].battement(); pcs["pc-boulot"].battement()
     pcs["pc-boulot"].lire()
     assert pcs["pc-boulot"].ordonner(["a", "b"]) == ["b", "a"]
+
+
+def test_relecture_leve_le_verrou_fait():
+    """05/12 : CKnyudAGR8w lue à 14h12 (verrou « fait » 6 h), relecture posée à 16h00 : les renforts ne pouvaient pas la reprendre avant 20h12."""
+    perso, lycee, h = monde()
+    assert lycee.prendre("vid1") and lycee.terminer("vid1")
+    h.t += 3600
+    assert lycee.prendre("vid1") is False          # bloquée par le verrou « fait »
+    assert perso.liberer_fait("vid1") is True      # le principal pose la relecture : verrou levé
+    assert lycee.prendre("vid1") is True           # relue tout de suite
+    assert perso.liberer_fait("vid1") is False     # verrou « en_cours » (lecture en cours ailleurs) : laissé
+    assert perso.prendre("vid1") is False
+    assert perso.liberer_fait("absente") is False
