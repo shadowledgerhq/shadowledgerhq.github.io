@@ -32,8 +32,8 @@
     },
     {
      "n": 2,
-     "fr": "Pourquoi 17 RC font ×2,6 de dégâts",
-     "en": "Why 17 RC means 2.6× damage"
+     "fr": "Pourquoi 17 RC font ×2,6 de dégâts (à vérifier)",
+     "en": "Why 17 RC means 2.6× damage (to be checked)"
     },
     {
      "n": 3,
@@ -96,8 +96,8 @@
    "type": "tableau",
    "duration": 11,
    "title": {
-    "fr": "Top 5",
-    "en": "Top 5"
+    "fr": "Classement GB",
+    "en": "GB ranking"
    },
    "columns": [
     {
@@ -109,100 +109,133 @@
      "fmt": "texte"
     },
     {
+     "key": "run1",
+     "head": {
+      "fr": "Run 1",
+      "en": "Run 1"
+     },
+     "fmt": "texte"
+    },
+    {
+     "key": "run2",
+     "head": {
+      "fr": "Run 2",
+      "en": "Run 2"
+     },
+     "fmt": "texte"
+    },
+    {
      "key": "rc",
      "head": {
-      "fr": "RC",
-      "en": "RC"
+      "fr": "Total RC",
+      "en": "Total RC"
      },
      "fmt": "rc",
      "accent": true
-    },
-    {
-     "key": "degats",
-     "head": {
-      "fr": "Dégâts",
-      "en": "Damage"
-     },
-     "fmt": "degats"
     }
    ],
    "rows": [
     {
      "rang": 1,
      "joueur": "RaidenShadow",
+     "run1": "175 · Feu · 18,05 T",
+     "run2": "172 · Ténèbres · ≈ 15,31 T",
      "rc": 347,
      "degats": null,
      "etat": "sur",
      "note": {
-      "fr": "175 Feu + 172 Ténèbres (le 172 vient du titre)",
-      "en": "175 Fire + 172 Dark (172 is from the title)"
+      "fr": "Dégâts run 1 exacts ; run 2 non exacts",
+      "en": "Run 1 damage exact; run 2 not exact"
      }
     },
     {
      "rang": 2,
-     "joueur": "Willian",
-     "rc": 205,
-     "degats": 97203285808788,
+     "joueur": "not rimuru play",
+     "run1": "188 · Ténèbres · 37,51 T",
+     "run2": "—",
+     "rc": 188,
+     "degats": null,
      "etat": "sur",
      "note": {
-      "fr": "Ténèbres ; 2e groupe (202, titre) non additionné",
-      "en": "Dark; 2nd group (202, title) not added"
+      "fr": "Une seule run ; dégâts exacts",
+      "en": "One run only; damage exact"
      }
     },
     {
-     "rang": 3,
-     "joueur": "not rimuru play",
-     "rc": 188,
-     "degats": 37505021315659,
-     "etat": "sur",
+     "rang": null,
+     "joueur": "Willian",
+     "run1": "205 · Ténèbres · ≈ 97,20 T",
+     "run2": "202 · Feu · 83,39 T",
+     "rc": 407,
+     "degats": null,
+     "etat": "a_verifier",
      "note": {
-      "fr": "Ténèbres ; captures d'Alexis",
-      "en": "Dark; Alexis's captures"
+      "fr": "Run 1 non exacte ; run 2 exacte ; Hunter Rank non lu",
+      "en": "Run 1 not exact; run 2 exact; Hunter Rank not read"
      }
     },
     {
      "rang": null,
      "joueur": "SNG",
+     "run1": "195 · Ténèbres · dégâts non lus",
+     "run2": "191 · Feu · ≈ 44,96 T",
      "rc": 386,
      "degats": null,
      "etat": "a_verifier",
      "note": {
-      "fr": "195 + 191 ; Final Score Ténèbres mal lu",
-      "en": "195 + 191; Dark Final Score misread"
+      "fr": "Deux groupes dans une vidéo",
+      "en": "Two groups in one video"
      }
     },
     {
      "rang": null,
      "joueur": "Ahmad1195",
+     "run1": "205 · Ténèbres · ≈ 96,3 T",
+     "run2": "—",
      "rc": 205,
-     "degats": 96364870583862,
+     "degats": null,
      "etat": "a_verifier",
      "note": {
-      "fr": "Ténèbres ; 1 seul groupe vu",
-      "en": "Dark; one group seen"
+      "fr": "Un seul groupe vu",
+      "en": "One group seen"
+     }
+    },
+    {
+     "rang": null,
+     "joueur": "Black Thunder X",
+     "run1": "189 · Feu · dégâts non lus",
+     "run2": "—",
+     "rc": 189,
+     "degats": null,
+     "etat": "a_verifier",
+     "note": {
+      "fr": "Un seul groupe vu",
+      "en": "One group seen"
      }
     },
     {
      "rang": null,
      "joueur": "Eden(이든)",
+     "run1": "178 · Feu · ≈ 21,28 T",
+     "run2": "—",
      "rc": 178,
-     "degats": 21276041261888,
+     "degats": null,
      "etat": "a_verifier",
      "note": {
-      "fr": "Feu ; somme des scores ≠ Final Score",
-      "en": "Fire; score sum ≠ Final Score"
+      "fr": "Dégâts non exacts",
+      "en": "Damage not exact"
      }
     }
    ],
    "footnote": {
-    "fr": "Seules les runs filmées comptent. Lignes sans rang : à vérifier, non classées. Départage à égalité : règle non sourcée.",
-    "en": "One run per player; only filmed runs count. SNG (386 RC, two groups, title) not shown: to be checked."
+    "fr": "Total = run 1 + run 2. « ≈ » : dégâts non exacts. Lignes sans rang : à vérifier, non classées. Départage à égalité : règle non sourcée.",
+    "en": "Total = run 1 + run 2. “≈”: damage not exact. Unranked rows: to be checked, not ranked. Tie-break rule: unsourced."
    },
    "narration": [
     {
      "t": 0.3,
-     "fr": "RaidenShadow mène avec 347 RC sur deux groupes.",
-     "en": "RaidenShadow leads with 347 RC over two groups.",
+     "fr": "RaidenShadow mène, sûr, avec 347 RC sur deux groupes.",
+     "en": "RaidenShadow leads, confirmed, with 347 RC over two groups.",
      "kw": {
       "fr": "347 RC",
       "en": "347 RC"
@@ -210,11 +243,11 @@
     },
     {
      "t": 5.5,
-     "fr": "SNG (386), Ahmad1195 et Eden restent à vérifier.",
-     "en": "SNG (386), Ahmad1195 and Eden still need checking."
+     "fr": "Willian (407), SNG (386), Ahmad1195, Black Thunder X et Eden restent à vérifier.",
+     "en": "Willian (407), SNG (386), Ahmad1195, Black Thunder X and Eden still need checking."
     }
    ],
-   "storyboard": "Tableau top 5 : RC (accent), dégâts ; lignes « à vérifier » en rouge, ex aequo au même rang.",
+   "storyboard": "Tableau : joueur, run 1, run 2, total RC (accent) ; dégâts dans chaque run (≈ = non exact) ; lignes « à vérifier » en rouge et sans rang. Relu dans gb.json le 05/12 vers 19 h Paris.",
    "sources": [
     "data/runs/2026-12-03/gb.json (relu le 05/12)"
    ]
@@ -229,8 +262,8 @@
    },
    "points": [
     {
-     "fr": "Willian 205 RC : 97,2 T",
-     "en": "Willian 205 RC: 97.2 T"
+     "fr": "Willian 205 RC (à vérifier) : ≈ 97,2 T",
+     "en": "Willian 205 RC (to be checked): ≈ 97.2 T"
     },
     {
      "fr": "not rimuru play 188 RC : 37,5 T",
@@ -247,8 +280,8 @@
    "narration": [
     {
      "t": 0.3,
-     "fr": "188 RC contre 205 : 17 RC d'écart, soit 2,6 fois plus de dégâts.",
-     "en": "188 RC versus 205: a 17 RC gap, 2.6 times the damage.",
+     "fr": "188 RC contre 205 (à vérifier) : 17 RC d'écart, environ 2,6 fois plus de dégâts.",
+     "en": "188 RC versus 205 (to be checked): a 17 RC gap, about 2.6 times the damage.",
      "kw": {
       "fr": "×2,6",
       "en": "×2.6"
@@ -264,7 +297,7 @@
      }
     }
    ],
-   "storyboard": "3 cartes : 97,2 T → 37,5 T (mesuré) ; écart 17 RC ; règle « 5,8 % ≈ 1 RC » : ajustement sur 9 points, Dargo seulement, extrapolation hors 172-205 RC.",
+   "storyboard": "3 cartes : ≈ 97,2 T (Willian, à vérifier) → 37,5 T (mesuré) ; écart 17 RC ; règle « 5,8 % ≈ 1 RC » : ajustement sur 9 points, Dargo seulement, extrapolation hors 172-205 RC.",
    "sources": [
     "videos/2026-12-03/gb/theorycraft.md §2",
     "data/runs/2026-12-03/gb.json",
@@ -789,8 +822,8 @@
      "en": "Rotation hunters unknown"
     },
     {
-     "fr": "SNG, Ahmad1195, Eden : scores à vérifier",
-     "en": "SNG, Ahmad1195, Eden: scores to check"
+     "fr": "Willian, SNG, Ahmad1195, Black Thunder X, Eden : scores à vérifier",
+     "en": "Willian, SNG, Ahmad1195, Black Thunder X, Eden: scores to check"
     },
     {
      "fr": "172 RC de Raiden : lu dans un titre",
@@ -804,8 +837,8 @@
    "narration": [
     {
      "t": 0.3,
-     "fr": "Pas de build lu, chasseurs des rotations inconnus, trois scores à vérifier. Non publiable.",
-     "en": "No build read, rotation hunters unknown, three scores to check. Not publishable."
+     "fr": "Pas de build lu, chasseurs des rotations inconnus, cinq scores à vérifier. Non publiable.",
+     "en": "No build read, rotation hunters unknown, five scores to check. Not publishable."
     }
    ],
    "storyboard": "5 lignes de limites.",

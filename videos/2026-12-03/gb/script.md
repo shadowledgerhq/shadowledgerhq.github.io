@@ -9,7 +9,7 @@ Généré depuis `video.json` (source unique ; ne pas modifier ce fichier à la 
 Lignes de la liste :
 
 1. Le classement de la semaine / *This week's ranking*
-2. Pourquoi 17 RC font ×2,6 de dégâts / *Why 17 RC means 2.6× damage*
+2. Pourquoi 17 RC font ×2,6 de dégâts (à vérifier) / *Why 17 RC means 2.6× damage (to be checked)*
 3. Le groupe de référence / *The reference group*
 4. Ce que le GB change aux soutiens (théorie) / *What GB changes for supports (theory)*
 
@@ -29,27 +29,27 @@ Sources : videos/2026-12-03/gb/theorycraft.md §1
 
 ## 4. classement — 6-17 s (11 s, type `tableau`)
 
-**Storyboard** : Tableau top 5 : RC (accent), dégâts ; lignes « à vérifier » en rouge, ex aequo au même rang.
+**Storyboard** : Tableau : joueur, run 1, run 2, total RC (accent) ; dégâts dans chaque run (≈ = non exact) ; lignes « à vérifier » en rouge et sans rang. Relu dans gb.json le 05/12 vers 19 h Paris.
 
 | t | FR | EN | Mot-clé (FR / EN) |
 | --- | --- | --- | --- |
-| 0.3 | RaidenShadow mène avec 347 RC sur deux groupes. | RaidenShadow leads with 347 RC over two groups. | 347 RC / 347 RC |
-| 5.5 | SNG (386), Ahmad1195 et Eden restent à vérifier. | SNG (386), Ahmad1195 and Eden still need checking. | |
+| 0.3 | RaidenShadow mène, sûr, avec 347 RC sur deux groupes. | RaidenShadow leads, confirmed, with 347 RC over two groups. | 347 RC / 347 RC |
+| 5.5 | Willian (407), SNG (386), Ahmad1195, Black Thunder X et Eden restent à vérifier. | Willian (407), SNG (386), Ahmad1195, Black Thunder X and Eden still need checking. | |
 
 Sources : data/runs/2026-12-03/gb.json (relu le 05/12)
 
 ## 5. ecart — 17-27 s (10 s, type `points`)
 
-**Storyboard** : 3 cartes : 97,2 T → 37,5 T (mesuré) ; écart 17 RC ; règle « 5,8 % ≈ 1 RC » : ajustement sur 9 points, Dargo seulement, extrapolation hors 172-205 RC.
+**Storyboard** : 3 cartes : ≈ 97,2 T (Willian, à vérifier) → 37,5 T (mesuré) ; écart 17 RC ; règle « 5,8 % ≈ 1 RC » : ajustement sur 9 points, Dargo seulement, extrapolation hors 172-205 RC.
 
 | t | FR | EN | Mot-clé (FR / EN) |
 | --- | --- | --- | --- |
-| 0.3 | 188 RC contre 205 : 17 RC d'écart, soit 2,6 fois plus de dégâts. | 188 RC versus 205: a 17 RC gap, 2.6 times the damage. | ×2,6 / ×2.6 |
+| 0.3 | 188 RC contre 205 (à vérifier) : 17 RC d'écart, environ 2,6 fois plus de dégâts. | 188 RC versus 205 (to be checked): a 17 RC gap, about 2.6 times the damage. | ×2,6 / ×2.6 |
 | 5.5 | Environ 5,8 % de dégâts de plus font un RC (mesuré sur 172-205 RC). | About 5.8% more damage buys one RC (measured over 172-205 RC). | 1 RC ≈ 5,8 % / 1 RC ≈ 5.8% |
 
 Texte à l'écran :
 
-- Willian 205 RC : 97,2 T / *Willian 205 RC: 97.2 T*
+- Willian 205 RC (à vérifier) : ≈ 97,2 T / *Willian 205 RC (to be checked): ≈ 97.2 T*
 - not rimuru play 188 RC : 37,5 T / *not rimuru play 188 RC: 37.5 T*
 - +5,8 % de dégâts ≈ +1 RC (ajustement, Dargo seul) / *+5.8% damage ≈ +1 RC (fit, Dargo only)*
 
@@ -153,13 +153,13 @@ Sources : videos/2026-12-03/gb/theorycraft.md §8
 
 | t | FR | EN |
 | --- | --- | --- |
-| 0.3 | Pas de build lu, chasseurs des rotations inconnus, trois scores à vérifier. Non publiable. | No build read, rotation hunters unknown, three scores to check. Not publishable. |
+| 0.3 | Pas de build lu, chasseurs des rotations inconnus, cinq scores à vérifier. Non publiable. | No build read, rotation hunters unknown, five scores to check. Not publishable. |
 
 Texte à l'écran :
 
 - Aucun build GB lu / *No GB build read*
 - Chasseurs des rotations inconnus / *Rotation hunters unknown*
-- SNG, Ahmad1195, Eden : scores à vérifier / *SNG, Ahmad1195, Eden: scores to check*
+- Willian, SNG, Ahmad1195, Black Thunder X, Eden : scores à vérifier / *Willian, SNG, Ahmad1195, Black Thunder X, Eden: scores to check*
 - 172 RC de Raiden : lu dans un titre / *Raiden's 172 RC: read in a title*
 - Durée du combat et départage : non sourcés / *Fight length and tie-break: unsourced*
 
