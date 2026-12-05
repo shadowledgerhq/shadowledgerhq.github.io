@@ -299,109 +299,6 @@
     ]
   },
   {
-    "video_id": "qXP0zbsJjxw",
-    "channel_id": "UCuKvtm3f62VN1_katl-WtsA",
-    "channel_title": "Ahmad1195",
-    "published_at": "2026-12-03T06:38:59Z",
-    "lang": "en",
-    "mode": "gb",
-    "regles": 20,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 30,
-    "stage": null,
-    "team": null,
-    "score": null,
-    "score_source": null,
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "ecran": "combat_sans_chrono",
-      "hud_points": 2475051576932,
-      "hud_rage_count": 8,
-      "separateur_perdu": false,
-      "elements_hud": [
-        "water",
-        "water",
-        "water"
-      ]
-    },
-    "notes": []
-  },
-  {
-    "video_id": "qXP0zbsJjxw",
-    "channel_id": "UCuKvtm3f62VN1_katl-WtsA",
-    "channel_title": "Ahmad1195",
-    "published_at": "2026-12-03T06:38:59Z",
-    "lang": "en",
-    "mode": "gb",
-    "regles": 20,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 120,
-    "stage": null,
-    "team": null,
-    "score": null,
-    "score_source": null,
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "ecran": "combat",
-      "hud_points": null,
-      "chrono_hud": 82,
-      "separateur_perdu": false,
-      "hud_rage_count": 159,
-      "elements_hud": [
-        null,
-        null,
-        null
-      ],
-      "t_debut": 20,
-      "t_fin": 120,
-      "elements_hud_par_t": {
-        "20": [
-          "water",
-          "water",
-          "water"
-        ],
-        "40": [
-          null,
-          "water",
-          null
-        ],
-        "70": [
-          "water",
-          null,
-          null
-        ],
-        "80": [
-          "water",
-          "water",
-          "water"
-        ],
-        "110": [
-          "water",
-          "water",
-          null
-        ],
-        "120": [
-          null,
-          null,
-          null
-        ]
-      }
-    },
-    "notes": [
-      "HUD : Boss Rage Count x159, chrono 82"
-    ]
-  },
-  {
     "video_id": "pqw3q_sOO9U",
     "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
     "channel_title": "RaidenShadow",
@@ -2175,6 +2072,119 @@
       "contrôle sans Hunter Rank : boss illisible",
       "contrôle sans Hunter Rank : Final Score 90696962246 hors de [Points HUD 52453301289950 ; × 1.02]",
       "contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score"
+    ]
+  },
+  {
+    "video_id": "qXP0zbsJjxw",
+    "channel_id": "UCuKvtm3f62VN1_katl-WtsA",
+    "channel_title": "Ahmad1195",
+    "published_at": "2026-12-03T06:38:59Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 20,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 30,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat_sans_chrono",
+      "hud_points": 2475051576932,
+      "hud_rage_count": 8,
+      "separateur_perdu": false,
+      "elements_hud": [
+        "water",
+        "water",
+        "water"
+      ]
+    },
+    "notes": []
+  },
+  {
+    "video_id": "qXP0zbsJjxw",
+    "channel_id": "UCuKvtm3f62VN1_katl-WtsA",
+    "channel_title": "Ahmad1195",
+    "published_at": "2026-12-03T06:38:59Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 170,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat",
+      "hud_points": null,
+      "chrono_hud": 41,
+      "separateur_perdu": false,
+      "hud_rage_count": 166,
+      "elements_hud": [
+        "water",
+        "water",
+        "water"
+      ],
+      "t_debut": 20,
+      "t_fin": 170,
+      "elements_hud_par_t": {
+        "20": [
+          "water",
+          "water",
+          "water"
+        ],
+        "70": [
+          "water",
+          null,
+          null
+        ],
+        "40": [
+          null,
+          "water",
+          null
+        ],
+        "80": [
+          "water",
+          "water",
+          "water"
+        ],
+        "110": [
+          "water",
+          "water",
+          null
+        ],
+        "120": [
+          "water",
+          "water",
+          "water"
+        ],
+        "140": [
+          "water",
+          null,
+          "water"
+        ],
+        "170": [
+          "water",
+          "water",
+          "water"
+        ]
+      }
+    },
+    "notes": [
+      "HUD : Boss Rage Count x166, chrono 41"
     ]
   }
 ]
