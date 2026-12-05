@@ -125,3 +125,11 @@ error: failed to push some refs to )
  ! [remote rejected] HEAD -> main (cannot lock ref 'refs/heads/main': is at 85cfa5cf8de0e785b9e5d8bfea9dcab53e887d5f but expected b7cbc8205ff8a63340b7242d2a6abea7566bb79d)
 error: failed to push some refs to 
 - Lancement : planificateur
+
+<!-- passage-pc pc-daily 2026-12-05T17:00:15.925858+00:00 -->
+## Passage pc-daily — 2026-12-05 18:00 (Paris)
+
+- **Passage complet : non** (crash : ImportError : cannot import name 'raison_zero' from 'pc_rapport' (C:\Users\<utilisateur>\shadowledgerhq.github.io\pipeline\pc_rapport.py))
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : crash : ImportError : cannot import name 'raison_zero' from 'pc_rapport' (C:\Users\<utilisateur>\shadowledgerhq.github.io\pipeline\pc_rapport.py)
+- Lancement : planificateur

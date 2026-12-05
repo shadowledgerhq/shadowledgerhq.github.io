@@ -1,4 +1,9 @@
-# Rapport — semaine 2026-12-03 — passage pc-daily — 2026-12-05 16:00 (Paris)
+# Rapport — semaine 2026-12-03 — passage pc-daily — 2026-12-05 18:00 (Paris)
+
+- **Passage complet : non** (crash : ImportError : cannot import name 'raison_zero' from 'pc_rapport' (C:\Users\alexisweber\shadowledgerhq.github.io\pipeline\pc_rapport.py))
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : crash : ImportError : cannot import name 'raison_zero' from 'pc_rapport' (C:\Users\alexisweber\shadowledgerhq.github.io\pipeline\pc_rapport.py)
+- Lancement : planificateur
 
 - Top 10 couvert : non (4 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
