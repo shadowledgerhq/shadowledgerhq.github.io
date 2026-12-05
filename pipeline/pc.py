@@ -1646,6 +1646,9 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
             lignes += resume_gb(d, w, jour)
             rapport_pc.ecrire_bloc(d, w, f"pc-{passage}", instant, lignes)      # v26 : bloc daté, jamais effacé, propre au PC
             ecrire_rapport(d, w, f"pc-{passage}", instant, None, resultats[w], alertes, lignes)
+    if reseau:          # note de ce PC (page d'état docs/etat_pc.md) : un fichier par PC, jamais de conflit
+        d.ecrire(f"pcs/{reseau.nom}.json", {"pc": reseau.nom, "role": reseau.role, "passage": iso_utc(instant), "semaine": week,
+                                             "traitees": sum(c["img"] + c["st"] for c in cpt.values()), "alertes": alertes})
     rapport()
     if git:
         conflit_avant = git.conflit_resolu
