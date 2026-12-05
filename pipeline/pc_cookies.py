@@ -32,8 +32,9 @@ def connecte_youtube(cookies_sqlite):
                 _sh.copy(w, Path(str(tmp) + ext))
         con = sqlite3.connect(str(tmp))
         try:
-            n = con.execute("select count(*) from moz_cookies where (host like '%youtube.com' or host like '%google.com') and name in (%s)"
-                            % ",".join("?" * len(MARQUES)), MARQUES).fetchone()[0]
+            marques = ",".join("?" * len(MARQUES))
+            requete = "select count(*) from moz_cookies where (host like '%youtube.com' or host like '%google.com') and name in (" + marques + ")"
+            n = con.execute(requete, MARQUES).fetchone()[0]
         finally:
             con.close()
         return n > 0
