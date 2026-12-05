@@ -13864,15 +13864,36 @@
     "published_at": "2026-12-05T16:26:39Z",
     "first_seen": "2026-12-05",
     "updated_at": "2026-12-05",
-    "last_tri": 1,
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "notes": [
       "ajout manuel 05/12 : titre sans « solo leveling » ni « guild boss », absent des recherches ; handle @WERAD-kor"
-    ]
+    ],
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "ecran_jeu": true,
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [
+        [
+          183,
+          213
+        ]
+      ],
+      "fin_dense": true,
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-05",
+      "tri4": "fait"
+    }
   }
 }
