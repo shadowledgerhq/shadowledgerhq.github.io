@@ -656,266 +656,6 @@
     ]
   },
   {
-    "video_id": "JypGHz1DBZg",
-    "channel_id": "UCyTU8kbUMk8QjPdQjPhMD9w",
-    "channel_title": "not rimuru play",
-    "published_at": "2026-12-03T11:00:38Z",
-    "lang": "en",
-    "mode": "gb",
-    "regles": 20,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": 36716078012799,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 254,
-    "stage": null,
-    "team": null,
-    "score": null,
-    "score_source": null,
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "ecran": "combat",
-      "hud_points": 36716078012799,
-      "chrono_hud": 1.17,
-      "separateur_perdu": true,
-      "hud_rage_count": 160,
-      "elements_hud": [
-        null,
-        null,
-        null
-      ],
-      "t_debut": 50,
-      "t_fin": 254,
-      "elements_hud_par_t": {
-        "50": [
-          null,
-          null,
-          null
-        ],
-        "248": [
-          null,
-          null,
-          null
-        ],
-        "252": [
-          null,
-          null,
-          null
-        ],
-        "254": [
-          null,
-          null,
-          null
-        ]
-      },
-      "damage_exact": false,
-      "damage_source": "hud"
-    },
-    "notes": [
-      "HUD : Boss Rage Count x160, chrono 1.17"
-    ]
-  },
-  {
-    "video_id": "JypGHz1DBZg",
-    "channel_id": "UCyTU8kbUMk8QjPdQjPhMD9w",
-    "channel_title": "not rimuru play",
-    "published_at": "2026-12-03T11:00:38Z",
-    "lang": "en",
-    "mode": "gb",
-    "regles": 20,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": 37505,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 260,
-    "stage": "Dargo, he Horn of e Azure Sea - i oe.",
-    "team": null,
-    "score": 188,
-    "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "damage_exact": true,
-      "play_time": "03:00",
-      "new_record": false,
-      "player_score": 475948698123,
-      "hunter_ranks": [
-        null,
-        null,
-        null,
-        null,
-        185757957,
-        null
-      ],
-      "hunter_ranks_lus": 1,
-      "n_images": 8,
-      "successor_score": null,
-      "successeur_present": false,
-      "duree_video_s": 270,
-      "votes": {
-        "player_score": [
-          [
-            475948698123,
-            1
-          ],
-          [
-            5,
-            1
-          ]
-        ],
-        "final_score": [
-          [
-            37505,
-            1
-          ]
-        ],
-        "rage_count": [
-          [
-            188,
-            1
-          ],
-          [
-            7,
-            1
-          ]
-        ],
-        "play_time": [
-          [
-            "03:00",
-            6
-          ]
-        ],
-        "stage": [
-          [
-            "Dargo, he Horn of e Azure Sea - i oe.",
-            1
-          ]
-        ],
-        "hunter_rank_5": [
-          [
-            185757957,
-            2
-          ]
-        ]
-      },
-      "rc_images": 1,
-      "final_images": 1,
-      "rc_t": {
-        "188": 260,
-        "7": 261
-      },
-      "sequence": {
-        "rage_count": [
-          [
-            260,
-            188
-          ],
-          [
-            261,
-            7
-          ]
-        ],
-        "final_score": [
-          [
-            260,
-            37505
-          ]
-        ]
-      },
-      "par_t": [
-        [
-          260,
-          {
-            "player_score": 475948698123,
-            "final_score": 37505,
-            "rage_count": 188,
-            "play_time": "03:00"
-          }
-        ],
-        [
-          261,
-          {
-            "rage_count": 7,
-            "play_time": "03:00"
-          }
-        ],
-        [
-          262,
-          {
-            "stage": "Dargo, he Horn of e Azure Sea - i oe.",
-            "play_time": "03:00"
-          }
-        ],
-        [
-          263,
-          {
-            "play_time": "03:00"
-          }
-        ],
-        [
-          264,
-          {
-            "play_time": "03:00"
-          }
-        ],
-        [
-          266,
-          {
-            "player_score": 5,
-            "hunter_rank_5": 185757957
-          }
-        ],
-        [
-          267,
-          {
-            "hunter_rank_5": 185757957
-          }
-        ],
-        [
-          269,
-          {
-            "play_time": "03:00"
-          }
-        ]
-      ],
-      "t_debut": 260,
-      "t_fin": 269,
-      "elements_hud_images": [
-        [
-          null,
-          null,
-          null
-        ],
-        [
-          null,
-          null,
-          null
-        ],
-        [
-          null,
-          null,
-          null
-        ],
-        [
-          null,
-          null,
-          null
-        ]
-      ],
-      "elements_hud": [],
-      "hud_rage_count": 160,
-      "sans_score": true
-    },
-    "notes": [
-      "lecture fusionnée (8 images)",
-      "conflit de lecture : player_score",
-      "conflit de lecture : rage_count"
-    ]
-  },
-  {
     "video_id": "qQnBHDN5Rts",
     "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
     "channel_title": "Eden(이든)",
@@ -2809,6 +2549,384 @@
       "RC rejeté du vote (inférieur au RC du HUD 153) : 115",
       "lecture fusionnée (5 images)",
       "contrôle sans Hunter Rank : boss illisible"
+    ]
+  },
+  {
+    "video_id": "JypGHz1DBZg",
+    "channel_id": "UCyTU8kbUMk8QjPdQjPhMD9w",
+    "channel_title": "not rimuru play",
+    "published_at": "2026-12-03T11:00:38Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 90,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat_sans_chrono",
+      "hud_points": 7486090582710,
+      "hud_rage_count": 13,
+      "separateur_perdu": true,
+      "elements_hud": [
+        null,
+        null,
+        null
+      ]
+    },
+    "notes": []
+  },
+  {
+    "video_id": "JypGHz1DBZg",
+    "channel_id": "UCyTU8kbUMk8QjPdQjPhMD9w",
+    "channel_title": "not rimuru play",
+    "published_at": "2026-12-03T11:00:38Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 20,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 36716078012799,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 254,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat",
+      "hud_points": 36716078012799,
+      "chrono_hud": 1.17,
+      "separateur_perdu": true,
+      "hud_rage_count": 160,
+      "elements_hud": [
+        null,
+        null,
+        null
+      ],
+      "t_debut": 50,
+      "t_fin": 254,
+      "elements_hud_par_t": {
+        "60": [
+          null,
+          null,
+          null
+        ],
+        "246": [
+          null,
+          null,
+          null
+        ],
+        "248": [
+          null,
+          null,
+          null
+        ],
+        "50": [
+          null,
+          null,
+          null
+        ],
+        "252": [
+          null,
+          null,
+          null
+        ],
+        "254": [
+          null,
+          null,
+          null
+        ]
+      },
+      "damage_exact": false,
+      "damage_source": "hud"
+    },
+    "notes": [
+      "HUD : Boss Rage Count x160, chrono 1.17"
+    ]
+  },
+  {
+    "video_id": "JypGHz1DBZg",
+    "channel_id": "UCyTU8kbUMk8QjPdQjPhMD9w",
+    "channel_title": "not rimuru play",
+    "published_at": "2026-12-03T11:00:38Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 20,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 6,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 260,
+    "stage": "Dargo, the Horn of the Azure Sea 7 a:",
+    "team": null,
+    "score": 188,
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "damage_exact": true,
+      "play_time": "03:00",
+      "new_record": false,
+      "player_score": 940890,
+      "hunter_ranks": [
+        null,
+        null,
+        null,
+        null,
+        185757957,
+        null
+      ],
+      "hunter_ranks_lus": 1,
+      "n_images": 17,
+      "successor_score": null,
+      "successeur_present": false,
+      "duree_video_s": 270,
+      "votes": {
+        "player_score": [
+          [
+            940890,
+            1
+          ]
+        ],
+        "final_score": [
+          [
+            6,
+            1
+          ],
+          [
+            767,
+            1
+          ]
+        ],
+        "play_time": [
+          [
+            "03:00",
+            15
+          ]
+        ],
+        "rage_count": [
+          [
+            188,
+            3
+          ]
+        ],
+        "stage": [
+          [
+            "Dargo, the Horn of the Azure Sea 7 a:",
+            1
+          ]
+        ],
+        "hunter_rank_5": [
+          [
+            185757957,
+            4
+          ]
+        ]
+      },
+      "rc_images": 3,
+      "final_images": 1,
+      "rc_t": {
+        "188": 260,
+        "7": 261
+      },
+      "sequence": {
+        "rage_count": [
+          [
+            260.5,
+            188
+          ],
+          [
+            264,
+            188
+          ],
+          [
+            267,
+            188
+          ]
+        ],
+        "final_score": [
+          [
+            260,
+            6
+          ],
+          [
+            260.5,
+            767
+          ]
+        ]
+      },
+      "par_t": [
+        [
+          260,
+          {
+            "player_score": 940890,
+            "final_score": 6,
+            "play_time": "03:00"
+          }
+        ],
+        [
+          260.5,
+          {
+            "final_score": 767,
+            "rage_count": 188,
+            "play_time": "03:00"
+          }
+        ],
+        [
+          261,
+          {
+            "play_time": "03:00"
+          }
+        ],
+        [
+          261.5,
+          {
+            "play_time": "03:00"
+          }
+        ],
+        [
+          262,
+          {
+            "play_time": "03:00"
+          }
+        ],
+        [
+          262.5,
+          {
+            "stage": "Dargo, the Horn of the Azure Sea 7 a:"
+          }
+        ],
+        [
+          263,
+          {
+            "play_time": "03:00"
+          }
+        ],
+        [
+          263.5,
+          {
+            "play_time": "03:00"
+          }
+        ],
+        [
+          264,
+          {
+            "rage_count": 188,
+            "play_time": "03:00"
+          }
+        ],
+        [
+          266,
+          {
+            "play_time": "03:00",
+            "hunter_rank_5": 185757957
+          }
+        ],
+        [
+          266.5,
+          {
+            "play_time": "03:00",
+            "hunter_rank_5": 185757957
+          }
+        ],
+        [
+          267,
+          {
+            "rage_count": 188,
+            "play_time": "03:00",
+            "hunter_rank_5": 185757957
+          }
+        ],
+        [
+          267.5,
+          {
+            "play_time": "03:00",
+            "hunter_rank_5": 185757957
+          }
+        ],
+        [
+          268,
+          {
+            "play_time": "03:00"
+          }
+        ],
+        [
+          268.5,
+          {}
+        ],
+        [
+          269,
+          {
+            "play_time": "03:00"
+          }
+        ],
+        [
+          269.5,
+          {
+            "play_time": "03:00"
+          }
+        ]
+      ],
+      "t_debut": 260,
+      "t_fin": 269.5,
+      "elements_hud_images": [
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ]
+      ],
+      "elements_hud": [],
+      "hud_rage_count": 160,
+      "sans_score": true
+    },
+    "notes": [
+      "RC rejeté du vote (inférieur au RC du HUD 160) : 5",
+      "lecture fusionnée (17 images)",
+      "conflit de lecture : final_score"
     ]
   }
 ]
