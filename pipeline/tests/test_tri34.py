@@ -198,6 +198,7 @@ def test_langues_et_marqueurs():
 def test_ocr_rapide_filtre_et_max_images():
     config = charger_config()
     config["pc"]["images"]["tri3_ocr_complet"] = False      # le tri 3 est complet par défaut (v11) ; ici on teste le filtre
+    config["gb"].setdefault("fiabilite_fin", {})["balayage"] = False      # v56 : le balayage de rattrapage (OCR complet partout) est testé à part
     with __import__("tempfile").TemporaryDirectory() as tmp:
         d = monde(tmp)
         videos = d.videos(SEM)

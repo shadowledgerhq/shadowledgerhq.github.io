@@ -29,8 +29,21 @@ GB 2 sûres sur 8, POC 0 sur 2, BOT 0 ligne. Les 2 « sûres » dépendaient de 
 
 **Effet rejoué sur la semaine 2026-12-03 (vérifié, recalcul local)** : GB 4 sûres sur 8 (Willian 407, RaidenShadow 347, Ahmad1195 205, not rimuru play 188) au lieu de 2. Eden (178 RC) est promue sur la run mais la ligne reste à vérifier à cause de sa 2e vidéo non lue. Aucun élément nouveau n'est « lu » : les règles d'élément ne changent pas.
 
-## 4. Pistes restantes, par gain (non implémentées, besoin d'images)
-1. Lire les 5 vidéos GB sans ligne (+ Black Thunder X) avec images gardées : écran Results hors des fenêtres cherchées (gain probable : 3 à 5 lignes).
-2. Balayage de rattrapage à 3 s sur toute la vidéo quand aucun Results n'est trouvé et que la vidéo dure plus que les fenêtres cherchées (≈ 30 images, gratuit) ; ne plus marquer « lu » une fenêtre sans Results.
-3. Final Score tronqué (SNG run 195) : relire des images plus tardives de l'animation.
-4. POC refonte : exiger l'écran de palier lu, hors périmètre de ce thread.
+## 4. Deuxième lot (v56 bis, même jour)
+Mesure sur la semaine 2026-12-03 (recalcul local) : GB sûres **2/8 → 4/8 (lot 1) → 5/8 (lot 2)**.
+1. **Total du titre** (`preuves_gb.preuves_total_titre`) : vidéo de 2 runs dont une run a le Final Score illisible : RC lu sur ≥ 3 images + RC de l'autre run (stable, cohérent avec ses dégâts) = RC total du titre (« RC: 386 » = 195 + 191), plus borne basse des dégâts du HUD de fin compatible avec la courbe. SNG passe sûre (386). Sans HUD de fin, avec un total différent ou un RC vu sur < 3 images : reste à vérifier (tests).
+2. **Balayage de rattrapage** (`pc_fin.balayage_requis`, `pc_lecture.balayer_results`) : si aucun Results GB avec RC n'a été lu après les fenêtres du HUD et la passe de fin, toute la vidéo est balayée à 1 image / 3 s (≈ 95 images pour WERAD) ; l'écran trouvé est lu comme d'habitude (1 image/s voisines, vote existant). Une seule fois par vidéo. Une fenêtre HUD sans Results n'est plus notée « lue » (`results_vides`, et le résumé du rapport ne dit plus « Results lu »). Non testable sur de vraies images ici : tests avec faux outils.
+3. **Run dominée** (`classement._dominee`) : run provisoire du même groupe (élément connu) qu'une sûre, RC ≤ : n'invalide plus la ligne (cas des Shorts re-publiés). Élément inconnu : jamais écartée.
+4. **Relectures en file** (`relectures_manuelles` v5, `diagnostic_auto`) : G800ZYLetno, dBlrS78-zmA, lGiP2VegAQo, qQnBHDN5Rts, CKnyudAGR8w, w-tQkCqCdhg, DXwhRATQRrM, traitées en dernier, images et textes publiés dans `docs/essais/ocr` (7 téléchargements étalés par le jeton YouTube).
+
+## 5. Plan vers 100 % et ce qui restera irréductible
+| Reste (semaine 03/12) | Ce qui manque | Action | Issue |
+|---|---|---|---|
+| Eden 178 (ligne à vérifier) | 2e vidéo qQnBHDN5Rts (173 RC, titre seul) jamais lue | relecture en file ; balayage | probable |
+| Black Thunder X 189 | 1 seule image de Results, Final Score et Play Time illisibles (format non standard) | relecture avec images gardées | incertain ; **« sûr impossible » si l'écran n'est jamais lisible** |
+| HS Retro 30 | RC très bas : la courbe RC/dégâts n'existe pas sous 1e11 de dégâts, aucun recoupement indépendant | aucune règle sûre sans calibrer la courbe sur des runs faibles | **irréductible en l'état** (sans effet sur le classement : 30 RC) |
+| WERAD, G800ZYLetno, dBlrS78-zmA | écran Results jamais trouvé | balayage + images gardées | à confirmer au prochain passage |
+| q_wlEAQCaBA | Short re-publié (probable) | run dominée ; sinon lue | résolu si doublon confirmé |
+| POC SNG (16,8 M) et The Phoenix Domain (4 M) | écran de palier jamais lu (titre seul) | images gardées pour régler `poc_palier` | à étudier sur images (non faisable sans elles) |
+
+Règle : une vidéo sans écran de fin lisible n'est jamais forcée ; elle est marquée **« sûr impossible : <raison> »** une fois la relecture avec images gardées faite.

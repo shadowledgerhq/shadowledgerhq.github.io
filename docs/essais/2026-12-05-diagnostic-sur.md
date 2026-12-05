@@ -5,10 +5,10 @@
 | mode | joueur | total | confiance | causes (la 1re est la principale) |
 |---|---|---|---|---|
 | gb | Willian | 407 | sur | — |
+| gb | SNG | 386 | sur | — |
 | gb | RaidenShadow | 347 | sur | — |
 | gb | Ahmad1195 | 205 | sur | — |
 | gb | not rimuru play | 188 | sur | — |
-| gb | SNG | 386 | a_verifier | autre_run ; final_illisible ; conflit_lecture |
 | gb | Black Thunder X | 189 | a_verifier | final_illisible ; rc_une_image ; format |
 | gb | Eden(이든) | 178 | a_verifier | somme_gb |
 | gb | HS Retro Gaming | 30 | a_verifier | conflit_lecture |
@@ -19,18 +19,17 @@
 
 | mode | cause | lignes | explication |
 |---|---|---|---|
-| gb | final_illisible | 2 | Final Score illisible, tronqué ou lu une seule fois |
-| gb | conflit_lecture | 2 | conflit de lecture OCR (Final Score, Player's Score ou Hunter Rank) |
-| gb | autre_run | 1 | l'autre run du joueur n'est pas confirmée (ou run provisoire d'une autre vidéo non lue) |
+| gb | final_illisible | 1 | Final Score illisible, tronqué ou lu une seule fois |
 | gb | rc_une_image | 1 | Rage Count lu sur une seule image / sans écran Results stable |
 | gb | format | 1 | format de vidéo non standard (écran Results non lisible) |
 | gb | somme_gb | 1 | somme Player's Score + Hunter Rank ≠ Final Score (un champ mal lu) |
+| gb | conflit_lecture | 1 | conflit de lecture OCR (Final Score, Player's Score ou Hunter Rank) |
 | poc | titre_seul | 2 | score du titre seulement, écran Results jamais lu |
 | poc | autre_mode | 1 | mode douteux (titre d'un autre mode) |
 
 ## Sûr / à vérifier par mode
 
-- gb : 4 sûre(s), 4 à vérifier
+- gb : 5 sûre(s), 3 à vérifier
 - poc : 0 sûre(s), 2 à vérifier
 - bot : 0 sûre(s), 0 à vérifier
 

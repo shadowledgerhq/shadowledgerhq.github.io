@@ -59,7 +59,7 @@ from tri1 import lectures_texte
 from pc_planif import (FICHIER_RELANCE, FICHIER_REPORT, NOM_TACHE_RELANCE, empecher_veille, planifier_windows,  # noqa: F401  (ré-exports)
                        programmer_relance, programmer_report, relance_manquee, reporter_relance_verrou)
 from pc_rejets import (annoter_non_verifies, regle_sous_titres, rejeter_actualites, rejeter_sans_score, rejeter_titre)  # noqa: F401  (ré-exports)
-from pc_lecture import (OcrTropLent, SOURCES_RESULTATS, MARQUEURS_ECRAN, ZONES_TEXTE, RESULTATS_TYPES, ZONES_TYPES, _elements_hud, _chasseurs_results, _est_results_gb, langues_ocr, ressemble_ecran, _ocr_image, lire_zones_results, zone_armes_bot, _bot_texte_complet, recadrer_bot, lire_zones_bot, _garder, palier_confirme, lire_palier, lire_palier_suite, lire_results_gb, departs_guides, GARDER_VIDE)  # noqa: F401  (ré-exports)
+from pc_lecture import (OcrTropLent, SOURCES_RESULTATS, MARQUEURS_ECRAN, ZONES_TEXTE, RESULTATS_TYPES, ZONES_TYPES, _elements_hud, _chasseurs_results, _est_results_gb, langues_ocr, ressemble_ecran, _ocr_image, lire_zones_results, zone_armes_bot, _bot_texte_complet, recadrer_bot, lire_zones_bot, _garder, palier_confirme, lire_palier, lire_palier_suite, lire_results_gb, departs_guides, balayer_results, GARDER_VIDE)  # noqa: F401  (ré-exports)
 from pc_rapport import (raison_zero, bloquante, entete_etat, lignes_exports_deplaces, resume_gb, semaine_du_passage, signaler_crash, signaler_echec)  # noqa: F401  (ré-exports)
 
 
@@ -1045,7 +1045,7 @@ def traiter_images(vid, meta, outils, config, lectures, pc, jour, journal=lambda
                     lectures = fusionner_ecrans(lectures, vid, suite, config, duree_s=minutes * 60)
                 # v12 : écran Results lu jusqu'à la fin de la vidéo ; chrono HUD ≤ 15 s -> on cherche l'écran qui suit
                 lus = pc.setdefault("results_lus", [])            # [[début, fin]] déjà lus (aucune relecture au tri 4)
-                couvert = lambda t: any(a <= t <= b for a, b in lus)
+                couvert = lambda t: any(a <= t <= b for a, b in lus + pc.get("results_vides", []))
                 res_t = detectes + [l["t"] for l in lectures if l["video_id"] == vid and _est_results_gb(l) and l["t"] is not None]
                 departs = [(t, False) for t in sorted(set(detectes))]
                 departs += [(h["t"], True) for h in lectures
@@ -1059,9 +1059,9 @@ def traiter_images(vid, meta, outils, config, lectures, pc, jour, journal=lambda
                     if horloge() > fin:
                         complet = False
                         break
-                    trouvees, n_img, _, dernier = lire_results_gb(vid, meta, outils, config, chemin, tmp, t_dep, minutes * 60,
-                                                                  langs, journal, ocr_debug, source, cherche)
-                    lus.append([t_dep, dernier])
+                    trouvees, n_img, trouve_t, dernier = lire_results_gb(vid, meta, outils, config, chemin, tmp, t_dep, minutes * 60,
+                                                                         langs, journal, ocr_debug, source, cherche)
+                    (lus if trouve_t is not None else pc.setdefault("results_vides", [])).append([t_dep, dernier])      # v56 : fenêtre sans Results ≠ « lue »
                     st["images"] += n_img
                     lectures = fusionner_ecrans(lectures, vid, trouvees, config, duree_s=minutes * 60)
                     nouvelles += trouvees
@@ -1074,6 +1074,15 @@ def traiter_images(vid, meta, outils, config, lectures, pc, jour, journal=lambda
                                                                   ocr_debug, source, True, pas=pas_f, zones_max=pc_fin.reglages(config)["fin_zones_max"])
                     st["images"] += n_img
                     journal(f"  fin de vidéo lue de {t_f} s à {dernier} s (pas {pas_f} s) : {n_img} image(s), {len(trouvees)} lecture(s)")
+                    lectures = fusionner_ecrans(lectures, vid, trouvees, config, duree_s=minutes * 60)
+                    nouvelles += trouvees
+                # v56 : aucun écran Results GB trouvé nulle part : balayage de toute la vidéo (une fois), au lieu de se limiter aux fenêtres du HUD
+                if "gb" in meta.get("mode_guess", []) and minutes and not pc.get("balayage") and horloge() <= fin \
+                        and pc_fin.balayage_requis(lectures + nouvelles, vid, config):
+                    pc["balayage"] = True
+                    trouvees, n_img, _ = balayer_results(vid, meta, outils, config, chemin, tmp, minutes * 60, langs, journal, ocr_debug, source,
+                                                         pas=pc_fin.reglages(config)["balayage_pas_s"])
+                    st["images"] += n_img
                     lectures = fusionner_ecrans(lectures, vid, trouvees, config, duree_s=minutes * 60)
                     nouvelles += trouvees
                 # v28 : Results GB non `sûr` sans aucun HUD de fin de run dans les `gb.hud_amont_s` s qui précèdent -> on lit ces images

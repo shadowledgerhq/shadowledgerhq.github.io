@@ -207,6 +207,14 @@ def choisir_runs(runs, mode):
     return _choisir_poc(runs, mode)  # POC : une run par équipe ; GB (v5) : une run par groupe
 
 
+def _dominee(r, choix):
+    """v56 : run GB provisoire du MÊME groupe (même élément connu) qu'une run `sûre` retenue, avec un RC inférieur ou égal : doublon / Short
+    re-publié ou run plus faible. Elle ne peut ni s'additionner (même groupe) ni remplacer la sûre (RC <=) : elle n'invalide plus la ligne.
+    Élément inconnu : jamais écartée."""
+    return (r.get("mode") == "gb" and bool(r.get("element")) and isinstance(r.get("score"), (int, float))
+            and any(c.get("element") == r["element"] and c["score"] >= r["score"] for c in choix))
+
+
 def ligne_joueur(runs_j, cle, config):
     mode = runs_j[0]["mode"]
     exactes = [r for r in runs_j if r["exact"]]
@@ -219,7 +227,8 @@ def ligne_joueur(runs_j, cle, config):
         # v16 (décision d'Alexis du 14/11) : une seule run `sur` est classée, total = cette run ; une 2e run (autre équipe /
         # autre groupe) trouvée plus tard s'y ajoutera. Si une run provisoire d'une autre équipe existe déjà, le total est
         # incertain : ligne `a_verifier` comme avant.
-        concurrentes = [r for r in utiles if r not in sures and (r["team"] is None or r["team"] != choix[0]["team"])]
+        concurrentes = [r for r in utiles if r not in sures and (r["team"] is None or r["team"] != choix[0]["team"])
+                        and not _dominee(r, choix)]
         une_seule = not concurrentes
         ok = une_seule
     if not (ok and (len(choix) == nb_requis or une_seule)):

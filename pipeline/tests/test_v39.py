@@ -158,6 +158,9 @@ def test_relectures_manuelles_une_fois_par_version():
         processed = {"3y8yRhcSq4Y": json.loads(json.dumps(base)), "TjnPwCk_VSc": json.loads(json.dumps(base)),
                      "THxs2Y7QFI0": {**json.loads(json.dumps(base)), "status": "rejete", "pc": {"tri3": "fait", "tri4": "inutile", "rejet": "actualites"}}}
         d.ecrire(f"rejected/{sem}.json", [{"video_id": "THxs2Y7QFI0", "reason": "actualites"}, {"video_id": "autre", "reason": "live"}])
+        CONFIG = {"relectures_manuelles": {"version": 1, "videos": [      # liste figée de ce test (la vraie liste change à chaque version)
+            {"id": "3y8yRhcSq4Y", "semaine": sem, "tris": [4]}, {"id": "TjnPwCk_VSc", "semaine": sem, "tris": [3, 4], "dernier": True},
+            {"id": "THxs2Y7QFI0", "semaine": sem, "tris": [4], "forcer_tri4": True, "leve_rejet": True}]}}
         posees = relectures.poser_manuelles(d, sem, CONFIG, processed, "2026-11-25")
         assert {v for v, _ in posees} == {"3y8yRhcSq4Y", "TjnPwCk_VSc", "THxs2Y7QFI0"}
         a = processed["3y8yRhcSq4Y"]

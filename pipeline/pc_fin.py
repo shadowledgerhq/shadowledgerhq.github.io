@@ -11,7 +11,7 @@ n'apparaît que ~10 s avant la fin et n'est lisible que sur 1 image sur 8 (anima
 import coherence_gb
 
 DEFAUT = {"actif": True, "fin_dense_s": 12, "fin_dense_pas_s": 0.5, "fin_zones_max": 24, "fin_couverture_s": 1.5, "fin_images_min": 3,
-          "tolerance_rejet": 1.5}
+          "tolerance_rejet": 1.5, "balayage": True, "balayage_pas_s": 3}
 NOTE_REJET = "RC rejeté du vote ({raison}) : {rc}"
 
 
@@ -45,6 +45,16 @@ def fin_a_lire(lectures, vid, duree_s, config):
                 and (d.get("rc_images") or 0) >= r["fin_images_min"]):
             return False
     return True
+
+
+def balayage_requis(lectures, vid, config):
+    """v56 : vrai si AUCUN écran Results GB avec Rage Count n'a été lu pour `vid` (ni par les tris, ni par les fenêtres guidées par le HUD,
+    ni par la passe dense de fin) : la vidéo entière est alors balayée à `balayage_pas_s` pour trouver l'écran (WERAD lGiP2VegAQo,
+    05/12 : fenêtres 183-213 s et 269-280 s sans résultat, 213-269 s jamais regardé). Lecture seule : la barre de `preuves_gb` ne change pas."""
+    r = reglages(config)
+    if not r["actif"] or not r["balayage"]:
+        return False
+    return not any(l.get("video_id") == vid and _est_results(l) and l.get("score") is not None for l in lectures)
 
 
 def _tronque(rc, titres):

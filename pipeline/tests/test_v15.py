@@ -270,6 +270,7 @@ def test_resolution_1080p_tri3_et_720p_tri4():
                 hauteurs.append((segments[0][2], hauteur))
                 return super().images(chemin, segments, dossier, prefixe, hauteur)
         pc.lancer("daily", INSTANT, d, config, O({}), maximum=1)
+        hauteurs = [h for h in hauteurs if h[0] != 3]                                # v56 : le balayage de rattrapage (pas 3 s) n'est pas un tri
         assert hauteurs[0] == (2, None) and hauteurs[1] == (10, 720)                 # tri 3 : résolution d'origine ; tri 4 : 720p
 
 

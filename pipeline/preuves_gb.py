@@ -136,6 +136,38 @@ def enrichir_titres(lectures, videos, config):
     return sortie
 
 
+NOTES_SANS_FINAL = ("Final Score implausible écarté", "dégâts run ", "dégâts inconnus")      # Final Score illisible : cette route ne s'en sert pas
+
+
+def preuves_total_titre(l, lectures, ordonnee, config):
+    """v56 : 2e run d'une vidéo de 2 runs dont le Final Score est illisible (SNG rKg3N0mbB1s run 195 : Final tronqué) : le RC lu (stable
+    sur >= `images_rc` images, jamais dépassé par une autre valeur) + le RC de l'AUTRE run de la même vidéo (lui aussi stable et cohérent
+    avec ses dégâts) = un RC total du titre/description (« RC: 386 » = 195 + 191). Garde-fous : Play Time lu ; borne basse des dégâts du HUD
+    de fin (Final Score >= Points) cohérente avec la courbe ; aucune autre contradiction. Retourne la liste des preuves ou []."""
+    r, d = reglages(config), l.get("detail") or {}
+    rc = l.get("score")
+    if (not _est_results(l) or l.get("confidence") == "sur" or not isinstance(rc, int) or ordonnee is None or not d.get("play_time")
+            or isinstance(l.get("damage"), (int, float)) or not _rc_stable(l, r["images_rc"])):
+        return []
+    if any(not n.startswith(NOTES_ADMISES + NOTES_SANS_FINAL) for n in l.get("notes") or []):
+        return []
+    hud = coherence_gb._hud_points(lectures, l["video_id"])
+    if not hud or hud < coherence_gb.reglages(config)["degats_min"] or coherence_gb.attendu(hud, ordonnee, config) > rc + r["tolerance"]:
+        return []
+    for p in lectures:
+        dp, rp = p.get("detail") or {}, p.get("score")
+        if (p is l or p.get("video_id") != l["video_id"] or not _est_results(p) or not isinstance(rp, int)
+                or not _rc_stable(p, r["images_rc"]) or rc + rp not in (d.get("rc_texte") or [])):
+            continue
+        if p.get("confidence") != "sur" and any(not n.startswith(NOTES_ADMISES) for n in p.get("notes") or []):
+            continue
+        if isinstance(p.get("damage"), (int, float)) and abs(rp - coherence_gb.attendu(p["damage"], ordonnee, config)) > r["tolerance"]:
+            continue
+        return [f"RC {rc} sur {d.get('rc_images')} images", f"RC {rc} + RC {rp} de l'autre run = {rc + rp} du titre/description",
+                f"dégâts du HUD de fin ≥ {round(hud / 1e12, 2)} T compatibles avec la courbe RC/dégâts"]
+    return []
+
+
 def appliquer(lectures, config):
     """Nouvelle liste de lectures : les Results GB `a_verifier` aux preuves convergentes passent `sur` (note), les autres inchangées."""
     r = reglages(config)
@@ -146,7 +178,8 @@ def appliquer(lectures, config):
         if not _est_results(l) or l.get("confidence") == "sur":
             sortie.append(l)
             continue
-        p = preuves(l, _courbe_autres(lectures, l["video_id"], config, r["chaines_min"]), config)
+        ordonnee = _courbe_autres(lectures, l["video_id"], config, r["chaines_min"])
+        p = preuves(l, ordonnee, config) or preuves_total_titre(l, lectures, ordonnee, config)
         if not p:
             sortie.append(l)
             continue

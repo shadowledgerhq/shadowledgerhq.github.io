@@ -369,6 +369,26 @@ def lire_results_gb(vid, meta, outils, config, chemin, tmp, t0, duree_s, langs, 
     return lectures, n, trouve, dernier
 
 
+def balayer_results(vid, meta, outils, config, chemin, tmp, duree_s, langs, journal, ocr_debug, source, pas=3):
+    """v56 : balayage de rattrapage de TOUTE la vidéo à 1 image / `pas` s quand aucun écran Results n'a été trouvé (`pc_fin.balayage_requis`).
+    Dès qu'une image est reconnue comme Results, `lire_results_gb` lit toutes ses images voisines (1 image/s, comme d'habitude) ; le vote
+    et les contrôles sont ceux de la fusion existante. Retourne (lectures, nombre d'images, t de la 1re image Results | None)."""
+    cfg, st, n = config["pc"]["images"], {"candidates": 0, "lentes": 0}, 0
+    for t, png in outils.images(chemin, [(0, int(duree_s), pas)], tmp, prefixe="b_"):
+        n += 1
+        texte = _ocr_image(outils, png, langs, cfg, st, complet=True)
+        _garder(ocr_debug, vid, "balayage", t, texte, png)
+        type_ecran = ocr_ecrans.detecter(texte)
+        Path(png).unlink(missing_ok=True)
+        if type_ecran in RESULTATS_TYPES:
+            lectures, n2, _, dernier = lire_results_gb(vid, meta, outils, config, chemin, tmp, max(0, int(t - pas)), duree_s, langs, journal,
+                                                      ocr_debug, source, False)
+            journal(f"  balayage : écran Results trouvé à {t} s, lu jusqu'à {dernier} s")
+            return lectures, n + n2, t
+    journal(f"  balayage de toute la vidéo (1 image / {pas} s) : {n} image(s), aucun écran Results")
+    return [], n, None
+
+
 def departs_guides(lectures, vid, res_t, seuil_fin, config):
     """v54 : départs de recherche de l'écran Results GUIDÉS par le chrono du HUD. Un HUD de combat au chrono `c` (15 s < c <=
     `gb.chrono_guide_max_s`, 190) sans Results lu dans les `c` + 90 s qui suivent : la run finit vers t + c, on cherche l'écran
