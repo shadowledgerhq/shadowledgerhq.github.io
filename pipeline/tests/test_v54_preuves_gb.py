@@ -224,3 +224,14 @@ def test_teinte_des_tenebres_d_ahmad_n_est_plus_de_l_eau():
     t = charger_config()["elements_hud"]["teintes"]
     assert {elements_hud.classer_teinte(h, t) for h in (247, 248, 249, 252)} == {"dark"}
     assert elements_hud.classer_teinte(50, t) == "light" and elements_hud.classer_teinte(4, t) == "fire"
+
+
+def test_poc_titre_autre_mode_note_sans_rejet():
+    import elements
+    cfg = {"poc": {"autres_modes_titre": ["deep containment zone"]}}
+    a = {"mode": "poc", "video_id": "A", "notes": []}
+    b = {"mode": "poc", "video_id": "B", "notes": []}
+    g = {"mode": "gb", "video_id": "A", "notes": []}
+    elements.controler_mode_titre([a, b, g], {"A": "Tier 4 Igris | Deep Containment Zone", "B": "POC tier 17"}, cfg)
+    assert a["_contradiction"] and "Deep Containment Zone".lower() in a["notes"][0].lower()
+    assert "_contradiction" not in b and not b["notes"] and "_contradiction" not in g
