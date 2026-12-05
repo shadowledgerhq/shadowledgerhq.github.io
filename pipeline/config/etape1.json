@@ -44,7 +44,8 @@
     "gb": [
       "solo leveling arise guild boss",
       "나혼렙 길드 보스",
-      "俺アラ ギルドボス"
+      "俺アラ ギルドボス",
+      "sololeveling dargo"
     ],
     "hotm": [
       "solo leveling arise hall of the monarchs",
@@ -65,7 +66,7 @@
     "_doc": "Indices de mode (mode_guess) dans le titre/description des vidéos des chaînes suivies. Minuscules.",
     "poc": ["power of calamity", "poc", "재앙의 권좌", "재왕의 권좌", "災厄"],
     "bot": ["battlefield of time", "bot", "시간의 전장", "時の戦場"],
-    "gb": ["guild boss", "길드 보스", "ギルドボス", "gb", "chefe da guilda", "chefe de guilda", "jefe de gremio", "jefe del gremio", "boss de guilde"],
+    "gb": ["guild boss", "길드 보스", "ギルドボス", "gb", "chefe da guilda", "chefe de guilda", "jefe de gremio", "jefe del gremio", "boss de guilde", "dargo"],
     "hotm": ["hall of the monarchs", "hotm", "군주의 회랑", "君主の回廊"]
   },
   "plausible": {
@@ -209,7 +210,7 @@
     "_doc": "SPEC v38 §2.3 : seul rejet sur le titre (raison hors_sujet_titre, sans sous-titres ni images) : un de ces mots ET aucun mot de sla_mots dans le titre.",
     "mots": ["mecharashi"]
   },
-  "sla_mots": ["solo leveling", "arise", "나혼렙", "나 혼자만 레벨업", "俺だけレベルアップ", "我獨自升級"],
+  "sla_mots": ["solo leveling", "sololeveling", "arise", "나혼렙", "나 혼자만 레벨업", "俺だけレベルアップ", "我獨自升級"],
   "pages_web": {
     "_doc": "SPEC v37 §3 : marqueurs d'une page web filmée (forum Netmarble, site officiel). Un seul suffit : l'image n'est jamais un écran de jeu (ni compte pour le tri 3, ni collectée dans libelles_inconnus). Comparés sans accents, casse ni espaces.",
     "marqueurs": ["netmarble.com", "OFFICIAL CHANNELS", "Combined Search", "https://", "http://"]
