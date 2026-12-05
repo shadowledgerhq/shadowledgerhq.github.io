@@ -224,3 +224,28 @@ def test_teinte_des_tenebres_d_ahmad_n_est_plus_de_l_eau():
     t = charger_config()["elements_hud"]["teintes"]
     assert {elements_hud.classer_teinte(h, t) for h in (247, 248, 249, 252)} == {"dark"}
     assert elements_hud.classer_teinte(50, t) == "light" and elements_hud.classer_teinte(4, t) == "fire"
+
+
+def test_poc_titre_autre_mode_note_sans_rejet():
+    import elements
+    cfg = {"poc": {"autres_modes_titre": ["deep containment zone"]}}
+    a = {"mode": "poc", "video_id": "A", "notes": []}
+    b = {"mode": "poc", "video_id": "B", "notes": []}
+    g = {"mode": "gb", "video_id": "A", "notes": []}
+    elements.controler_mode_titre([a, b, g], {"A": "Tier 4 Igris | Deep Containment Zone", "B": "POC tier 17"}, cfg)
+    assert a["_contradiction"] and "Deep Containment Zone".lower() in a["notes"][0].lower()
+    assert "_contradiction" not in b and not b["notes"] and "_contradiction" not in g
+
+
+def test_note_promue_etiquetee_par_run_sur_ligne_a_verifier():
+    """05/12 : la note « promu sûr » d'une run ne doit pas se lire comme la ligne promue (cas SNG rKg3N0mbB1s)."""
+    import classement as cl
+
+    def run(vid, rc, notes, conf):
+        return {"video_id": vid, "channel_id": "c", "channel_title": "SNG", "published_at": "2026-12-04T01:22:35+00:00", "lang": "en",
+                "mode": "gb", "score": rc, "damage": None, "score_source": "video-complete", "exact": False, "confidence": conf,
+                "notes": notes, "t": rc, "stage": None, "team": None, "detail": {}}
+    choix = [run("v", 195, ["dégâts run 1 inconnus"], "a_verifier"), run("v", 191, ["promu sûr (preuves convergentes v54) : x"], "sur")]
+    l = cl.construire_ligne(choix, False, [], "gb", "2026-12-03")
+    assert l["confidence"] == "a_verifier"
+    assert "run 2/2 (RC 191) : promu sûr" in l["notes"] and "ligne à vérifier" in l["notes"]

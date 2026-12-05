@@ -26,6 +26,7 @@ from contextlib import contextmanager
 PREFIXE = "verrou/"
 PREFIXE_PC = "verrou/pc-"
 ROLES = ("principal", "renfort")
+PRIORITE = {"pc-perso": 0, "pc-boulot": 1, "pc-lycee": 2}     # 05/12 : rang de lecture (0 = en premier) : perso (RAM 4 Go) en secours passe derrière ; boulot (16 Go) devant lycée (2 cœurs, 4 Go)
 JETON = "youtube"                    # verrou/youtube : jeton unique des appels yt-dlp (pas un identifiant de vidéo : 11 caractères)
 
 
@@ -95,7 +96,7 @@ class Reseau:
             except ValueError:
                 d = {}
             if nom.startswith("pc-"):
-                self.pcs[nom[3:]] = {"role": d.get("role"), "vu": d.get("vu", 0)}
+                self.pcs[nom[3:]] = {"role": d.get("role"), "vu": d.get("vu", 0), "lecture": d.get("lecture", "toujours")}
             else:
                 self.verrous[nom] = {"sha": sha, "pc": d.get("pc"), "etat": d.get("etat", "en_cours"), "expire": d.get("expire", 0)}
         return True
@@ -222,8 +223,21 @@ class Reseau:
                 (self.signaler_antibot if antibot and signaler else self.rendre_youtube)()
 
     # --- battement de cœur et secours -----------------------------------------------------
+    def liberer_fait(self, vid):
+        """05/12 : relecture posée par le principal : le verrou `fait` d'une lecture précédente (mémoire de `fait_h` heures) ne doit pas bloquer
+        la nouvelle lecture. Supprimé seulement s'il est `fait` et inchangé (comparer-et-supprimer) ; un verrou `en_cours` (lecture en cours ailleurs)
+        est laissé. Retourne True si un verrou a été levé."""
+        if not self.lire():
+            return False
+        v = self.verrous.get(vid)
+        if not v or v["etat"] != "fait":
+            return False
+        ref = f"refs/heads/{PREFIXE}{vid}"
+        code, _, _ = self._git("push", "--quiet", f"--force-with-lease={ref}:{v['sha']}", "origin", f":{ref}")
+        return code == 0
+
     def battement(self):
-        sha = self._commit({"pc": self.nom, "role": self.role, "vu": int(self.horloge())})
+        sha = self._commit({"pc": self.nom, "role": self.role, "vu": int(self.horloge()), "lecture": self.lecture})
         if not sha:
             return False
         code, _, _ = self._git("push", "--quiet", "--force", "origin", f"{sha}:refs/heads/{PREFIXE_PC}{self.nom}")
@@ -243,11 +257,21 @@ class Reseau:
         et ne lit qu'en secours, quand aucun renfort n'a donné signe de vie depuis `silence_h`). Un renfort lit toujours."""
         return self.role == "renfort" or self.lecture != "secours" or not self.renfort_actif()
 
+    def _rang(self, nom, lecture):
+        """Rang de lecture d'un PC : (PC en secours ?, priorité) ; plus petit = lit en premier la file."""
+        return (lecture == "secours", PRIORITE.get(nom if nom.startswith("pc-") else f"pc-{nom}", 9))
+
+    def meilleur_vivant(self):
+        """True si un autre PC qui lit AVANT ce PC a donné signe de vie depuis moins de `silence_h` (il prend la tête de la file)."""
+        moi = self._rang(self.nom, self.lecture)
+        return any(self.horloge() - p.get("vu", 0) <= self.silence and self._rang(n, p.get("lecture", "toujours")) < moi
+                   for n, p in self.pcs.items() if n != self.nom and n != self.nom.removeprefix("pc-"))
+
     def ordonner(self, videos):
-        """Ordre de travail de ce PC. Principal : l'ordre normal (candidates top 10 d'abord). Renfort : par la fin, pour ne pas lire en même
-        temps que le principal ; si le principal est muet, l'ordre normal (secours)."""
+        """Ordre de travail de ce PC. Principal : l'ordre normal (candidates top 10 d'abord). Renfort : par la fin si un PC qui lit avant lui est vivant
+        (05/12 : boulot devant lycée ; le perso en secours ne compte pas : il ne lit pas tant qu'un renfort vit), sinon l'ordre normal (secours)."""
         videos = list(videos)
-        if self.role == "renfort" and not self.principal_silencieux():
+        if self.role == "renfort" and self.meilleur_vivant():
             return videos[::-1]
         return videos
 

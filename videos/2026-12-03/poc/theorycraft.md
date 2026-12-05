@@ -1,49 +1,65 @@
 # Theorycraft POC — Ennio / Cthulli, paliers (semaine du 03/12/2026)
 
-Fiche interne, rien de publiable. Rédigée le 03/12/2026 sans le PC ; revue le 04/12 ; **relue le 05/12/2026** contre `data/runs/2026-12-03/poc.json` (passage PC du 05/12 00:31) : une vidéo POC trouvée (§2), rien d'autre ne change. Étiquettes : **M** mesuré, **S** sourcé, **E** estimé (à vérifier).
+Fiche interne, rien de publiable. Rédigée le 03/12, revue le 04/12, **refaite le 05/12/2026 à 16 h (Paris)** contre `data/runs/2026-12-03/poc.json` et `_videos.json` (passages PC jusqu'au 05/12), slagate.com/ennio (relu le 05/12) et `data/db/artifact_sets.json`. Étiquettes strictes :
+- **V vérifié** : source officielle ou mesure sûre, citée et datée ;
+- **S supposé** : lu sur un titre, une description ou une image, ou texte officiel possiblement périmé ; non confirmé ;
+- **E estimation** : raisonnement de notre part, aucune source. **Aucun gain n'est chiffré** faute de source.
 
-## 1. Règles depuis la refonte du 19/11 (S : note Netmarble 14-110997)
-| Règle | Conséquence |
-|---|---|
-| Paliers : vaincre le boss (PV à 0) ouvre le palier suivant ; **Ennio et Cthulli alternent** d'un palier à l'autre | Deux boss à préparer, pas un. Lequel tombe sur un palier donné : à relever (E : alternance pair / impair). |
-| **Tous les éléments comptent comme faiblesse** | Plus d'élément imposé : chaque équipe prend son meilleur élément. Le bonus de faiblesse élémentaire (Kamish 8 : +20 % équipe ; Chair noble [Iron Body] +25 %) est **toujours actif** en POC. |
-| **Équipes 1 et 2 partagent les PV du boss** (l'équipe 2 reprend où l'équipe 1 s'arrête) | Le score = PV retirés par les deux. L'ordre compte : l'équipe la plus forte en 1er ou en 2e ne change rien à la somme, sauf si le boss **change de phase** à un seuil de PV (non sourcé). |
-| Rank Score = 1 000 000 × (palier − 1 + progression) | CONTEXTE §3. Classement : palier, puis Goal Progress, puis Rank Score. |
-| Soutien de conquête (difficile) : effets choisis, cumulables sur les équipes 1 et 2 ; maîtrise de conquête calculée sur l'arme de SJW et l'avancement des chasseurs | `subjugation_support.json` = choix de la semaine du 12/11 (avant refonte) : effets actuels **à relire**. |
-| Même chasseur interdit dans les 2 équipes ; même arme de SJW interdite deux fois (« Normal et Difficile ») | Guide p. 103, écrit avant la refonte : à vérifier sur les paliers. |
+## 0. Ce qui manque (bloquant pour une vraie fiche)
+1. **Aucune run POC lue à l'écran** cette semaine : palier, Goal Progress, Total Contribution et éléments viennent des **titres** (S). Il faut l'écran Results de SNG (w-tQkCqCdhg) et d'autres joueurs.
+2. **Une seule vidéo POC réelle** (SNG). La 2e vidéo classée POC n'en est probablement pas une (§2). Pas de top 3 possible.
+3. **Aucun build POC depuis la refonte du 19/11** : `data/builds/` ne contient que le 12/11. Builds SNG à relever (pipeline PC, étape 2).
+4. **Chasseurs inconnus** dans les 2 rotations relevées ; durée d'un essai non publiée.
+5. **Valeurs des sets d'artefacts** : dernier texte officiel le 09/04/2026, rééquilibrages annoncés ensuite sans valeurs (§3).
+6. **Ordre Ennio / Cthulli** d'un palier à l'autre : non relevé.
 
-## 2. Ce qu'on a mesuré
-- **03/12 : une seule vidéo POC** (relu le 05/12, `data/runs/2026-12-03/poc.json`) : The Phoenix Domain, DXwhRATQRrM, **palier 4 « clear »** lu dans la description (Rank Score 4 000 000 déduit), **à vérifier**, non classée. Palier très bas face aux paliers 17-19 vus avant (26/11, titres) : vidéo de démonstration probable, **pas un top** (E). Rotation relevée : 25 événements sur 122,5 s, chasseurs inconnus (`data/rotations/2026-12-03/_rapport.md`). Pas de classement POC de la semaine : la fiche reste théorique.
-- Archives (semaines précédentes, règles seulement) : 26/11 : Willian palier 19, Nestix et SEOLHWA 18, Arise Nexus 17 ; 19/11 : trois joueurs au palier 17. **Tout vient des titres** (`a_verifier`, `data/runs/<semaine>/poc.json`) : ni Goal Progress ni Total Contribution lus.
-- Builds : seulement 2 builds partiels du 12/11, **avant la refonte** (SNG, Willian : SJW Poison bleu 6/8 ; Chair noble, Arrogance glorieuse, Kamish ; ombres Beru, Beste, Greed ; Elena Renault, Meri Laine). Non transposables tels quels.
-- Rotations POC du 26/11 : 43-46 événements sur ≈ 130 s, chasseurs inconnus.
-- Slagate : équipes POC (slagate.com/ennio : Eau 60B+ Ennio, Feu 15B+ Ennio, Ténèbres 11B et Vent 14B Cthulli) datées d'il y a 1 à 2 mois, donc **d'avant la refonte** : références de composition, pas de score actuel.
-
-## 3. Leviers propres au POC (inventaire, base complète)
-| Levier | Statut | Pourquoi |
+## 1. Règles depuis la refonte du 19/11
+| Règle | Statut | Conséquence |
 |---|---|---|
-| Élément de chaque équipe | **variable, prioritaire** | Faiblesse partout : on choisit l'élément où le compte a les meilleurs chasseurs et 8 pièces. Deux éléments différents pour les 2 équipes (chasseurs distincts). |
-| Kamish 8 sur l'accumulateur | variable | Faiblesse élémentaire équipe +20 % toujours active (S). |
-| Chair noble 8 sur le soutien | variable | [Iron Body] faiblesse élémentaire +25 %, 45 s (S) : toujours actif en POC. |
-| Soutien de conquête | variable | Ex. du 12/11 : ATQ/DEF/PV +20 %, dégâts sur surcharge +10 % (S, à mettre à jour). |
-| Ombres, rémanent ou successeur | variable | Autorisés en POC (formation du guide). |
-| QTE et soutiens des chasseurs | variable | Pas d'interdiction en POC (contrairement au GB). |
-| Durée d'un essai | **inconnue** | « Limite de temps » sans valeur publiée. Les rotations relevées durent ≈ 130 s de vidéo le 26/11 et 122,5 s le 03/12 (bornes incertaines, E). |
+| Paliers : vaincre le boss ouvre le palier suivant | V (note Netmarble 14-110997, 19/11/2026) | Le score monte par paliers entiers. |
+| Ennio et Cthulli alternent | V pour l'alternance (même note) ; **ordre par palier : inconnu** | Deux boss à préparer. Cette semaine, SNG affronte **Ennio au palier 17** (S : titre). |
+| **Tous les éléments comptent comme faiblesse** | V (même note) | Plus d'élément imposé en POC. Les éléments **Feu + Ténèbres** confirmés le 05/12 sont ceux du **GB**, pas du POC. |
+| Équipes 1 et 2 partagent les PV du boss | V (même note) | Score = PV retirés par les deux équipes. Effet d'un changement de phase sur l'ordre des équipes : non sourcé. |
+| Rank Score = 1 000 000 × (palier − 1 + progression) ; classement : palier, Goal Progress, Rank Score | V (décision d'Alexis 28/11, `docs/contexte/02-modes.md`) | — |
+| Même chasseur interdit dans 2 équipes ; même arme de SJW interdite deux fois en Difficile | V avant refonte (guide p. 103, `game_rules.json`) ; **non revérifié** sur les paliers | — |
+| Soutien de conquête : effets cumulables sur les 2 équipes ; maîtrise selon l'arme de SJW et l'avancement des chasseurs | V (guide p. 103) | Effets actifs de la semaine : non relus (`subjugation_support.json` date du 12/11). |
 
-## 4. Rotation et buffs (E)
-Avec ≈ 2 min par équipe, la logique est celle du GB (buffs à relancer), pas celle du BOT (une pose suffit). Plafond de présence = durée / recharge :
-- Ultimes (recharge 45 s) : 2 à 3 par essai ; un buff de 40 s par ultime (Thalia Fioritura A3) couvre ≤ 89 % du temps.
-- Soutiens (recharge 25 s) : ≈ 5 par essai ; Chair noble [Gloire] (+20 %, 20 s, sur relais ou soutien) peut tenir ≈ 80 % du temps en relançant le soutien dès qu'il revient (20 / 25), 100 % avec un relais entre deux.
-- Kamish 8 [Obsession brûlante] (+40 % compétences, 20 s, recharge 20 s) : se relance dès la surcharge suivante ; présence = part du temps où une surcharge tombe toutes les 20 s.
-Rien de cela n'est vérifié sur une run POC : le relevé des actions du top 3 (PC) le dira.
+## 2. Ce qu'on a cette semaine
+| Vidéo | Ce qu'on sait | Statut |
+|---|---|---|
+| **SNG**, w-tQkCqCdhg, publiée le 05/12 00:15 (Paris), donc après le reset | Titre : « ENNIO Tier 17 \| 80% \| Fire🔥Water🌊 » → palier 17, 80 %, Rank Score 16 800 000 ; équipes Feu et Eau (titre) | S (titre seul, `confidence: a_verifier`) |
+| SNG, rotation | 1 run détectée : 46 événements sur 130 s, chasseurs inconnus, « essais précédents » (vidéo de 6 min : la 2e équipe n'est pas découpée) | S (`data/rotations/2026-12-03/poc/w-tQkCqCdhg.json`) |
+| The Phoenix Domain, DXwhRATQRrM | Titre : « 53 SECOND Tier 4 **Igris** Clear! … \| **Deep Containment Zone** ». Deep Containment Zone est un autre contenu avec Igris pour boss (plusieurs vidéos YouTube du même nom, recherche du 05/12) ; les boss POC sont Ennio et Cthulli. | **Probablement pas du POC** (S, deux indices du titre). Signalé au chat central pour le thread classements ; je ne le retire pas moi-même. |
+
+- Cohérence (S) : Feu et Eau sur Ennio, comme SNG, sont aussi les deux équipes Ennio de slagate.com/ennio (Eau « 60B+ » : SJW, Seorin, Meri Laine, Elena Renault ; Feu « 15B+, no Velvet » : SJW, Jerim Yung, Liu Zhigang, Christopher Reed). Ces fiches slagate sont modifiées « il y a environ 1 mois », donc **d'avant la refonte** : compositions de référence, pas de score actuel.
+- Slagate Cthulli (même page, « il y a 2 mois ») : Ténèbres 11B (SJW, Son Kihoon, Sian Halat, Lee Bora), Vent 14B (SJW, Han Se-Mi, Sugimoto Reiji, Goto Ryuji).
+- Archives (règles seulement, plus le sujet) : 26/11 paliers 17-19 et 19/11 palier 17, tous lus sur les titres. Builds partiels du 12/11 (SNG, Willian), d'avant la refonte.
+
+## 3. Leviers propres au POC
+| Levier | Statut | Détail et source |
+|---|---|---|
+| Élément de chaque équipe | V : tout élément est une faiblesse (note 14-110997) ; E : prendre l'élément où le compte est le plus fort | Deux équipes = deux éléments, car chasseurs distincts. SNG : Feu + Eau sur Ennio (S, titre). |
+| Obsession de Kamish 8 | S | « Elemental Weakness damage +20 % » pour l'utilisateur et l'équipe, **seulement si porté par SJW ou un chasseur Elemental Stacker** ; texte officiel du 09/04/2026 (forum Netmarble 32/103975) repris par le wiki. Comme tout élément est une faiblesse, ce bonus s'applique en POC (E, déduit des deux textes). |
+| Chair noble 8 [Iron Body] | S | Faiblesse élémentaire +25 % équipe, 45 s, déclenché par compétence de base ou ultime ; [Glory] dégâts +20 %, 20 s, sur relais, soutien ou ultime (même source). |
+| Soutien de conquête | V (existe) ; effets de la semaine inconnus | Choix du 12/11 : ATQ/DEF/PV +20 %, dégâts sur surcharge +10 % (périmé). |
+| Ombres, rémanent ou successeur | V (guide p. 103) | Autorisés dans chaque équipe. |
+| Durée d'un essai | **inconnue** | « Limite de temps » sans valeur publiée. Les runs découpées durent 122,5 et 130 s de vidéo (S, bornes incertaines). |
+
+Valeurs des sets : Netmarble a annoncé des rééquilibrages de sets les 04/06, 02/07, 30/07, 17/09 et 22/10/2026 sans tout chiffrer (`patch_adjustments_unknown`). Les +20 % et +25 % restent **S** tant qu'un texte du jeu actuel ne les confirme pas.
+
+## 4. Rotation et buffs (E, rien de mesuré)
+Avec ≈ 2 min par équipe (S), la logique est celle du GB (buffs à relancer), pas celle du BOT. Plafond de présence d'un buff = durée / recharge :
+- [Iron Body] 45 s : 2 à 3 poses par essai suffisent à couvrir l'essai si une compétence de base ou un ultime tombe dès le début.
+- [Glory] 20 s, sans recharge depuis le 09/04 : couvrable en continu avec un relais ou un soutien toutes les 20 s.
+- Kamish [Burning Obsession] 20 s, recharge 20 s : présence = part du temps où une surcharge tombe toutes les 20 s.
+Aucun de ces taux n'est mesuré sur une run POC : il faut les chasseurs identifiés dans la rotation de SNG.
 
 ## 5. Simulateur
-**Non testable aujourd'hui** : aucun build ni chasseur identifié depuis la refonte, durée d'essai inconnue, et le moteur minimise un chrono alors que le POC maximise des PV retirés en temps fixe. Extension spécifiée pour Code : `videos/_optim/SPEC_OPTIM.md` §8 (sortie : Δ progression en % de palier).
+**Non testable** : aucun build ni chasseur identifié depuis la refonte, durée d'essai inconnue, et le moteur minimise un chrono alors que le POC maximise des PV retirés en temps fixe. Extension spécifiée : `videos/_optim/SPEC_OPTIM.md` §8.
 
 ## 6. Pistes (E)
-1. Choisir l'élément de chaque équipe par compte, pas par boss : tous les éléments sont faibles.
-2. Kamish 8 et Chair noble 8 gagnent de la valeur en POC (bonus de faiblesse toujours actif).
-3. Willian est en tête en POC le 26/11 (palier 19, **titre seulement**, semaine archivée) et en GB le 03/12 (205 RC sûr) : ses builds sont la meilleure référence commune aux deux modes, à relire en premier (E : aucune run POC de Willian cette semaine).
-4. Dès que le PC trouve des runs POC du 03/12 : lire palier, Goal Progress et Total Contribution du top 3, puis relever leurs builds. Le 26/11 n'est plus qu'une archive (règle d'Alexis du 03/12).
+1. Ennio : partir de Feu + Eau (SNG, titre ; compositions slagate d'avant la refonte), sans le présenter comme la meilleure combinaison tant qu'un seul joueur est lu.
+2. Kamish 8 et Chair noble 8 : leur bonus de faiblesse s'applique quel que soit l'élément. À confirmer sur les builds de SNG avant d'en faire une recommandation.
+3. Priorité de relevé : écran Results et builds de SNG (w-tQkCqCdhg, 2 équipes), puis toute autre vidéo POC Ennio palier ≥ 17 trouvée par le PC.
 
-Sources : note Netmarble 14-110997 (19/11/2026) ; guide p. 103 (`game_rules.json` power-of-calamity) ; `data/runs/2026-11-19|26/poc.json` (archives) ; `data/runs/2026-12-03/poc.json` (relu 05/12) ; `data/builds/2026-11-12/poc/` ; slagate.com/ennio (lu le 03/12/2026) ; `data/db/artifact_sets.json`.
+Sources : note Netmarble 14-110997 (19/11/2026) ; forum Netmarble 32/103975 (09/04/2026) via `data/db/artifact_sets.json` ; guide p. 103 (`game_rules.json`) ; `data/runs/2026-12-03/poc.json`, `_videos.json` (relus le 05/12) ; `data/rotations/2026-12-03/poc/` ; slagate.com/ennio (relu le 05/12/2026) ; recherche web « Deep Containment Zone Igris » (05/12/2026).

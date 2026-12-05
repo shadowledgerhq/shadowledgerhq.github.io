@@ -52,7 +52,7 @@ from pc_planif import (FICHIER_RELANCE, FICHIER_REPORT, NOM_TACHE_RELANCE, empec
                        programmer_relance, programmer_report, relance_manquee, reporter_relance_verrou)
 from pc_rejets import (annoter_non_verifies, regle_sous_titres, rejeter_actualites, rejeter_sans_score, rejeter_titre)  # noqa: F401  (ré-exports)
 from pc_lecture import (OcrTropLent, SOURCES_RESULTATS, MARQUEURS_ECRAN, ZONES_TEXTE, RESULTATS_TYPES, ZONES_TYPES, _elements_hud, _chasseurs_results, _est_results_gb, langues_ocr, ressemble_ecran, _ocr_image, lire_zones_results, zone_armes_bot, _bot_texte_complet, recadrer_bot, lire_zones_bot, _garder, palier_confirme, lire_palier, lire_palier_suite, lire_results_gb, departs_guides, GARDER_VIDE)  # noqa: F401  (ré-exports)
-from pc_rapport import (bloquante, entete_etat, lignes_exports_deplaces, resume_gb, semaine_du_passage, signaler_crash, signaler_echec)  # noqa: F401  (ré-exports)
+from pc_rapport import (raison_zero, bloquante, entete_etat, lignes_exports_deplaces, resume_gb, semaine_du_passage, signaler_crash, signaler_echec)  # noqa: F401  (ré-exports)
 
 
 def pid_vivant(pid):
@@ -1401,6 +1401,7 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
     journal(f"Passage PC {passage} — semaine {week}")
 
     antibot, bloquantes = False, []
+    suivi_file = {"file": 0, "verrouillees": 0, "laissees": 0, "anti_bot": 0}     # 05/12 : pourquoi un passage lit 0 vidéo (note du PC)
     alertes_sans_mode = []                  # v53 : vidéos rejetées par le filtre avant téléchargement
     alertes += alertes_sonde
     st_429 = img_429 = bool(pause_fin)      # v48 : weekly pendant la pause anti-bot = hors ligne (classement, gel, nouvelle semaine), aucun téléchargement
@@ -1433,6 +1434,13 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
             posees[w] = relectures.poser(d, w, config, processed, jour) + relectures.poser_manuelles(d, w, config, processed, jour)       # v34 + v39 §4 / v40 §8
             if posees[w]:
                 journal(f"Relectures posées ({w}) : " + ", ".join(f"{v} ({m})" for v, m in posees[w]))
+                if reseau and hasattr(reseau, "liberer_fait"):      # 05/12 : un verrou « fait » de la lecture précédente bloquait la relecture jusqu'à 6 h
+                    for v in dict.fromkeys(v for v, _ in posees[w]):
+                        try:
+                            if reseau.liberer_fait(v):
+                                journal(f"  verrou « fait » levé pour la relecture : {v}")
+                        except Exception:
+                            pass
                 d.ecrire("processed.json", processed)
         if refaire and w == week:  # diagnostic : la vidéo choisie est retraitée comme si rien n'avait été fait
             for v in (seulement or ()):
@@ -1532,8 +1540,10 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
         a_images = garde(ordre, cand)
         if reseau:                  # plusieurs PC : le renfort prend la file par la fin (secours : dans l'ordre si le principal est muet)
             a_images = reseau.ordonner(a_images)
+            suivi_file["file"] += len(a_images)
             if not reseau.peut_lire():       # pc_lecture = "secours" : un renfort est vivant, il lit ; ce PC garde les tâches légères (classement, git)
                 if a_images:
+                    suivi_file["laissees"] += len(a_images)
                     alertes.append(f"{len(a_images)} vidéo(s) laissée(s) aux PC de renfort (ce PC ne lit qu'en secours)")
                 a_images = []
         places = [i for i, v in enumerate(a_images) if v in a_rotation]      # v36 : entre elles, les vidéos de rotation passent BOT, POC, GB, HOTM
@@ -1573,6 +1583,7 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
                     break
                 if reseau and not reseau.prendre(vid):       # prise par un autre PC (ou GitHub injoignable) : on passe à la suivante
                     journal(f"[{n}/{len(lot)}] {vid} : verrouillée par un autre PC, ignorée")
+                    suivi_file["verrouillees"] += 1
                     continue
                 ctx["img"] -= 1
                 journal(f"[{n}/{len(lot)}] {vid} « {titre(vid)} » : images ({', '.join(videos[vid].get('mode_guess', []))})")
@@ -1626,6 +1637,8 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
                     if any(l["video_id"] == vid and l.get("score") is not None for l in lectures) and not etat.get("libelles_inconnus"):
                         processed[vid]["status"] = "termine"
                 sauver()
+                if reporte:
+                    suivi_file["anti_bot"] += 1
                 if reporte == "occupe":         # 05/12 : un autre PC télécharge depuis trop longtemps ou anti-bot signalé : on rend la main
                     break
                 if reporte:
@@ -1653,7 +1666,8 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
     if renfort:         # PC de renfort : pas de classement, de gel ni de rapport commun (le principal s'en charge) ; une note par PC, sans conflit possible
         note = {"pc": reseau.nom, "role": reseau.role, "passage": iso_utc(instant), "semaine": week, "traitees": sum(c["img"] for c in cpt.values()),
                 "ecartees_sans_mode": len(alertes_sans_mode),      # 05/12 : vidéos soldées sans téléchargement (verrou « fait » mais non comptées dans `traitees`)
-                "fin": iso_utc(maintenant()), "alertes": alertes}
+                "fin": iso_utc(maintenant()), "passage_paris": instant.astimezone(PARIS).strftime("%d/%m %H:%M"), "alertes": alertes, "file_vue": suivi_file["file"], "verrouillees": suivi_file["verrouillees"],
+                "laissees": suivi_file["laissees"], "raison_zero": raison_zero(suivi_file, sum(c["img"] for c in cpt.values()), len(alertes_sans_mode), antibot, ctx)}
         d.ecrire(f"pcs/{reseau.nom}.json", note)
         if git:
             git.pousser(f"données: renfort {reseau.nom} {jour}")
@@ -1756,7 +1770,10 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
             ecrire_rapport(d, w, f"pc-{passage}", instant, None, resultats[w], alertes, lignes)
     if reseau:          # note de ce PC (page d'état docs/etat_pc.md) : un fichier par PC, jamais de conflit
         d.ecrire(f"pcs/{reseau.nom}.json", {"pc": reseau.nom, "role": reseau.role, "passage": iso_utc(instant), "semaine": week,
-                                             "traitees": sum(c["img"] + c["st"] for c in cpt.values()), "alertes": alertes})
+                                             "traitees": sum(c["img"] + c["st"] for c in cpt.values()), "alertes": alertes,
+                                             "ecartees_sans_mode": len(alertes_sans_mode), "fin": iso_utc(maintenant()), "passage_paris": instant.astimezone(PARIS).strftime("%d/%m %H:%M"), "file_vue": suivi_file["file"],
+                                             "verrouillees": suivi_file["verrouillees"], "laissees": suivi_file["laissees"],
+                                             "raison_zero": raison_zero(suivi_file, sum(c["img"] + c["st"] for c in cpt.values()), len(alertes_sans_mode), antibot, ctx)})
     rapport()
     if git:
         conflit_avant = git.conflit_resolu

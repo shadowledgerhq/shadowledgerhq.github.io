@@ -181,6 +181,26 @@ def controler_faiblesses(runs, week, config):
             r["notes"].append(note)
 
 
+NOTE_AUTRE_MODE = "autre mode probable : le titre cite « {mot} » (preuve d'écran manquante, à vérifier)"
+
+
+def controler_mode_titre(runs, titres, config):
+    """Run POC dont le titre cite un autre mode du jeu (`config.poc.autres_modes_titre`, ex. « Deep Containment Zone », mode à 4 chasseurs
+    contre Igris/Kargalgan, source : notes Netmarble de la base). Un titre n'est pas une preuve d'écran : pas de rejet, seulement
+    `_contradiction` (jamais `sûr`) + note, jusqu'à une preuve d'écran."""
+    mots = ((config or {}).get("poc") or {}).get("autres_modes_titre") or []
+    for r in runs:
+        if r.get("mode") != "poc":
+            continue
+        t = (titres.get(r["video_id"]) or "").lower()
+        mot = next((m for m in mots if m.lower() in t), None)
+        if mot:
+            r["_contradiction"] = True
+            note = NOTE_AUTRE_MODE.format(mot=mot)
+            if note not in r["notes"]:
+                r["notes"].append(note)
+
+
 def refonte_poc(week, config):
     """Refonte du POC (19/11/2026) : vrai pour la semaine `config.poc_refonte.semaine_debut` et les suivantes (dates ISO comparées en texte)."""
     debut = ((config or {}).get("poc_refonte") or {}).get("semaine_debut")
