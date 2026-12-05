@@ -25,7 +25,7 @@
     "exact": false,
     "confidence": "sur",
     "rank": 1,
-    "notes": "publiée juste après le reset : semaine précédente ?; RC de la zone amputé du 1er chiffre : texte entier retenu; écart OCR zone/image : rage_count; RC rejeté du vote (inférieur au RC du HUD 153) : 115; lecture fusionnée (5 images); contrôle sans Hunter Rank : boss illisible; RC cohérent avec les dégâts (attendu ≈ 175); vérifié par Alexis (captures de l'écran Results par Alexis, 2026-12-04); lecture fusionnée (6 images); compteur animé; conflit de lecture : player_score; RC cohérent avec les dégâts (attendu ≈ 172); promu sûr (preuves convergentes v54) : RC 172 = titre/description + RC lu à l'écran (5 image(s)) + courbe RC/dégâts (attendu ≈ 172); élément associé titre + chasseurs; boss non contrôlé",
+    "notes": "publiée juste après le reset : semaine précédente ?; RC de la zone amputé du 1er chiffre : texte entier retenu; écart OCR zone/image : rage_count; RC rejeté du vote (inférieur au RC du HUD 153) : 115; lecture fusionnée (5 images); contrôle sans Hunter Rank : boss illisible; RC cohérent avec les dégâts (attendu ≈ 175); vérifié par Alexis (captures de l'écran Results par Alexis, 2026-12-04); lecture fusionnée (6 images); compteur animé; conflit de lecture : player_score; RC cohérent avec les dégâts (attendu ≈ 172); run 2/2 (RC 172) : promu sûr (preuves convergentes v54) : RC 172 = titre/description + RC lu à l'écran (5 image(s)) + courbe RC/dégâts (attendu ≈ 172); élément associé titre + chasseurs; boss non contrôlé",
     "runs_detail": [
       {
         "video_id": "pqw3q_sOO9U",
@@ -172,7 +172,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "lecture fusionnée (5 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score 90696962246 hors de [Points HUD 52453301289950 ; × 1.02]; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; Final Score implausible écarté : 90696962246; dégâts run 1 inconnus : Final Score lu tronqué (…90 696 962 246, 11 chiffres), HUD à 0,94 s = 52 453 301 289 950 donc Final Score ≥ 52,45 T ; ne pas additionner; écart OCR zone/image : rage_count; lecture fusionnée (10 images); conflit de lecture : hunter_rank_6; RC cohérent avec les dégâts (attendu ≈ 191); promu sûr (preuves convergentes v54) : RC 191 sur 10 images + Final Score sur 10 images + courbe RC/dégâts (attendu ≈ 191); élément associé titre + chasseurs; boss non contrôlé",
+    "notes": "lecture fusionnée (5 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score 90696962246 hors de [Points HUD 52453301289950 ; × 1.02]; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; Final Score implausible écarté : 90696962246; dégâts run 1 inconnus : Final Score lu tronqué (…90 696 962 246, 11 chiffres), HUD à 0,94 s = 52 453 301 289 950 donc Final Score ≥ 52,45 T ; ne pas additionner; écart OCR zone/image : rage_count; lecture fusionnée (10 images); conflit de lecture : hunter_rank_6; RC cohérent avec les dégâts (attendu ≈ 191); run 2/2 (RC 191) : promu sûr (preuves convergentes v54) : RC 191 sur 10 images + Final Score sur 10 images + courbe RC/dégâts (attendu ≈ 191) ; ligne à vérifier car l'autre run n'est pas confirmée; élément associé titre + chasseurs; boss non contrôlé",
     "runs_detail": [
       {
         "video_id": "rKg3N0mbB1s",

@@ -241,8 +241,11 @@ def construire_ligne(choix, sur, notes_ligne, cle, week):
     mode = choix[0]["mode"]
     principale = _meilleur(choix, mode)
     notes = []
-    for r in choix:
+    for i, r in enumerate(choix, 1):
         for n in r["notes"]:
+            if len(choix) > 1 and str(n).startswith("promu sûr"):
+                # 05/12 : la promotion concerne UNE run ; sans cette étiquette, la note sur une ligne `a_verifier` se lit comme contradictoire
+                n = f"run {i}/{len(choix)} (RC {r['score']}) : {n}" + ("" if sur else " ; ligne à vérifier car l'autre run n'est pas confirmée")
             if n not in notes:
                 notes.append(n)
     notes += [n for n in notes_ligne if n not in notes]
