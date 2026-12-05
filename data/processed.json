@@ -12674,11 +12674,11 @@
     "first_seen": "2026-12-03",
     "updated_at": "2026-12-05",
     "last_tri": 4,
-    "status": "en_cours",
+    "status": "termine",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 20,
     "pc": {
       "sous_titres": "inutile",
@@ -12696,12 +12696,18 @@
         [
           90,
           120
+        ],
+        [
+          186,
+          272
         ]
       ],
-      "hud_amont": [],
+      "hud_amont": [
+        212
+      ],
       "tri3": "fait",
       "date": "2026-12-05",
-      "tri4": "a_faire",
+      "tri4": "fait",
       "rotation": "fait",
       "rotation_version": 11,
       "hauteurs": [
@@ -12714,7 +12720,6 @@
         1080,
         1440
       ],
-      "libelles_inconnus": [],
       "fin_dense": true
     },
     "relecture": "2026-12-05",
