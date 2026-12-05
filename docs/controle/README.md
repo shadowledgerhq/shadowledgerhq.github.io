@@ -18,6 +18,8 @@ Tâche planifiée Claude « Contrôle quotidien Shadow Ledger », chaque jour à
 7. Pause anti-bot : `data/pc_pause_antibot.json` (absent, ou `jusqu_a` dans le passé = pas de pause ; un fichier périmé n'est pas une alerte) ; une pause affichée alors qu'un passage a téléchargé = incohérence à signaler.
 8. Santé du dépôt : dernières exécutions des workflows (`git log` des commits `données:` et fusions ; échec de `Contrôle de la base` ou `Contrôle du site` = alerte), `python3 pipeline/check_db.py` (0 erreur), cohérence `_rapport.md` ↔ lignes des classements (même nombre de lignes).
 
+10. Veille (`data/veille/etat.json`, écrit à chaque veille de 11:45 et 23:45) : `verifie_le` de moins de 13 h, `slagate` = `ok` et `slagate_json` = true. Sinon ALERTE « veille slagate en échec » (le forum Netmarble peut rester OK). Fichier absent = la veille n'a pas tourné depuis le 05/12.
+
 9. Réseau des 3 PC (perso, lycée, boulot) : lancer `python3 pipeline/controle_reseau.py` (lit `docs/etat_pc.md`, `data/pcs/*.json`, `processed.json` ; sans réseau). Il donne le verdict, la dernière activité et le dernier passage poussé par PC, les erreurs (yt-dlp/ffmpeg/tesseract/anti-bot/git), les verrous bloqués, les classements POC/BOT/GB présents et les vidéos `en_cours`. Compléter à la main seulement si `docs/etat_pc.md` date de plus de 5 h (workflow « État des PC » en panne) ou si un PC principal est muet.
 
 10. Veille Netmarble/slagate : dernier passage de `veille-netmarble.yml` (11:45 / 23:45, `git log` + fichiers `data/veille/`), nouveautés (lire seulement `a_traiter.md` et le diff depuis la veille), erreurs du workflow ou dates « None ».
