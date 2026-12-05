@@ -44,6 +44,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File "pipeline\pc\installer_resea
 if errorlevel 1 goto erreur
 echo.
 echo [6/6] Test de la liaison avec GitHub...
+py -3 pipeline\pc.py identite
 py -3 pipeline\pc.py reseau
 echo.
 echo --- Diagnostic YouTube (cookies) de ce PC ---

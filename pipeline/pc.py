@@ -26,7 +26,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import classement
-from donnees import RACINE, Donnees, JsonAbime, ajouter_rejet, charger_config, lire_json
+from donnees import CONFIG_PC_LOCALE, RACINE, Donnees, JsonAbime, ajouter_rejet, charger_config, lire_json
 from etape1 import ecrire_rapport, ouvrir_semaine
 from semaine import PARIS, id_semaine, iso_utc, maintenant, parse_iso, semaine_precedente
 import libelles_inconnus
@@ -500,7 +500,37 @@ class Git:
         self.delai_s = delai_s or self.DELAI_S
         self.dormir = dormir
 
+    identite_verifiee = False
+
+    def assurer_identite(self):
+        """Identité git locale au dépôt (jamais --global, jamais l'adresse d'Alexis) si aucune n'est définie : nom = `pc_nom`
+        de pc_local.json (sinon le nom de la machine), adresse noreply générique. Ne remplace jamais une identité existante
+        (ex. PC perso). Corrige « Please tell me who you are » sur le PC lycée. Retourne ce qui a été posé (dict) ou {}."""
+        if self.identite_verifiee:
+            return {}
+        self.identite_verifiee = True
+        posees = {}
+        try:
+            nom_pc = json.loads(Path(CONFIG_PC_LOCALE).read_text(encoding="utf-8-sig")).get("pc_nom")
+        except (OSError, ValueError, AttributeError):
+            nom_pc = None
+        nom_pc = re.sub(r"[^a-z0-9-]", "-", (nom_pc or os.environ.get("COMPUTERNAME") or "pc").lower()).strip("-") or "pc"
+        for cle, defaut in (("user.name", nom_pc), ("user.email", f"{nom_pc}@users.noreply.github.com")):
+            try:
+                r = subprocess.run(["git", "config", cle], cwd=self.racine, capture_output=True, text=True,
+                                   stdin=subprocess.DEVNULL, timeout=30)
+                if r.stdout.strip():
+                    continue
+                subprocess.run(["git", "config", "--local", cle, defaut], cwd=self.racine, capture_output=True, text=True,
+                               stdin=subprocess.DEVNULL, timeout=30, check=True)
+                posees[cle] = defaut
+            except (OSError, subprocess.SubprocessError):
+                pass
+        return posees
+
     def _run(self, *args):
+        if args and args[0] in ("commit", "merge", "pull", "rebase"):
+            self.assurer_identite()
         env = {**os.environ, "GIT_TERMINAL_PROMPT": "0", "GIT_EDITOR": "true"}
         try:
             r = subprocess.run(["git", *args], cwd=self.racine, capture_output=True, text=True, stdin=subprocess.DEVNULL,
@@ -1901,7 +1931,7 @@ if __name__ == "__main__":
     for flux in (sys.stdout, sys.stderr):  # titres coréens / japonais : la console Windows (cp1252) planterait sinon
         flux.reconfigure(encoding="utf-8", errors="replace")
     ap = argparse.ArgumentParser()
-    ap.add_argument("passage", choices=["daily", "weekly", "builds", "ytdlp-test", "ytdlp-profil", "reseau", "cookies"],
+    ap.add_argument("passage", choices=["daily", "weekly", "builds", "ytdlp-test", "ytdlp-profil", "reseau", "cookies", "identite"],
                     help="builds : étape 2 (images de composition, builds, PowerPoint) ; ytdlp-test : cherche les réglages yt-dlp qui passent l'anti-bot")
     ap.add_argument("--mode", choices=["poc", "bot", "gb", "hotm"], help="avec builds --video : mode de la vidéo (défaut bot)")
     ap.add_argument("--semaine", help="avec builds : semaine AAAA-MM-JJ (défaut : semaine courante)")
@@ -1928,6 +1958,13 @@ if __name__ == "__main__":
         print("\n".join(lignes))
         print("=> YouTube : tout est en place." if tout_ok else "=> YouTube : il manque quelque chose (voir les lignes NON ci-dessus). Sans ça, YouTube bloque (429).")
         sys.exit(0)
+    if a.passage == "identite":       # identité git de ce PC : la pose si absente (0_demarrer.bat, 8_verifier_taches.bat)
+        g = Git()
+        posees = g.assurer_identite()
+        nom = subprocess.run(["git", "config", "user.name"], cwd=RACINE, capture_output=True, text=True).stdout.strip()
+        mail = subprocess.run(["git", "config", "user.email"], cwd=RACINE, capture_output=True, text=True).stdout.strip()
+        print(f"Identité git : {nom} <{mail}>" + (" (posée à l'instant, locale au dépôt)" if posees else " (déjà définie)"))
+        sys.exit(0 if (nom and mail) else 1)
     if a.passage == "reseau":         # test du réseau de PC : battement de cœur + liste des PC vus (outils-pc\11_test_reseau.bat)
         try:
             r = pc_reseau.depuis_config(config["pc"], RACINE)
