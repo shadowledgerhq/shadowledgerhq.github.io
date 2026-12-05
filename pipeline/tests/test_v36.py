@@ -90,18 +90,18 @@ def test_top10_non_couvert_ordre_commun_et_rang_officiel_jamais_devant_un_meille
     runs = [ligne_bot("Bi5T", 28.349, 1, "sur"), ligne_bot("YSJ", 19.517, None, "a_verifier"), ligne_bot("znpy", 19.599, None, "a_verifier")]
     l = ex.lignes_mode(runs, "bot", couvert=False)
     assert [x["Joueur"] for x in l] == ["YSJ", "znpy", "Bi5T"]
-    assert [x["Rang"] for x in l] == [None, None, None]                                   # « 1er » jamais affiché derrière des provisoires meilleurs
+    assert [x["Rang"] for x in l] == [1, 2, 3]       # 05/12 : un seul classement, rang = place dans l'ordre commun                                   # « 1er » jamais affiché derrière des provisoires meilleurs
     assert l[0]["Statut"] == "À vérifier" and l[2]["Statut"] == "Sûr"
 
 
 def test_top10_non_couvert_sans_provisoire_meilleur_le_rang_reste():
     runs = [ligne_bot("A", 19.0, 1, "sur"), ligne_bot("B", 19.5, None, "a_verifier")]
-    assert [x["Rang"] for x in ex.lignes_mode(runs, "bot", couvert=False)] == [1, None]
+    assert [x["Rang"] for x in ex.lignes_mode(runs, "bot", couvert=False)] == [1, 2]
 
 
 def test_top10_couvert_ordre_inchange():
     runs = [ligne_bot("Bi5T", 28.349, 1, "sur"), ligne_bot("YSJ", 19.517, None, "a_verifier")]
-    assert [x["Joueur"] for x in ex.lignes_mode(runs, "bot", couvert=True)] == ["Bi5T", "YSJ"]
+    assert [x["Joueur"] for x in ex.lignes_mode(runs, "bot", couvert=True)] == ["YSJ", "Bi5T"]       # 05/12 : classement unique trié par score
 
 
 def test_fusionner_ecrans_borne_basse_ne_remplace_pas_le_titre():

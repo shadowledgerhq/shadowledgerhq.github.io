@@ -92,8 +92,8 @@
         "exact": false,
         "damage": 97203285808788,
         "damage_exact": false,
-        "element": null,
-        "element_source": null
+        "element": "dark",
+        "element_source": "titre"
       }
     ]
   },
@@ -216,24 +216,25 @@
       ],
       "unit": "rage_count"
     },
-    "score_source": "titre",
+    "score_source": "debut-fin",
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "score provisoire (titre) : 189 RC; une seule run trouvée; boss non contrôlé",
+    "notes": "format non standard; lecture fusionnée (3 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score illisible; contrôle sans Hunter Rank : Play Time illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); une seule run trouvée; boss non contrôlé",
     "runs_detail": [
       {
         "video_id": "CKnyudAGR8w",
         "published_at": "2026-12-05T06:26:23+01:00",
-        "t": null,
+        "t": 202,
         "stage": null,
         "team": null,
-        "score_source": "titre",
+        "score_source": "debut-fin",
         "exact": false,
         "damage": null,
         "damage_exact": null,
-        "element": null,
-        "element_source": null
+        "element": "fire",
+        "element_source": "titre",
+        "hud_rage_count": 164
       }
     ]
   },

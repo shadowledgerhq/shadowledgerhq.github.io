@@ -159,17 +159,11 @@ def lignes_mode(runs, mode=None, gele=False, couvert=True):
     et le rang officiel n'est affiché que s'aucune ligne provisoire (non sûre) ne le précède : « 1er » jamais devant un meilleur provisoire."""
     mode = mode or (runs[0].get("mode") if runs else "poc")
     nb = max([len(r.get("video_ids") or [1]) for r in runs] + [1])
-    ordonnees = ordre(runs, couvert)
+    ordonnees = ordre(runs, False)       # 05/12 (Alexis) : un seul classement trié par score, « sûr » et « à vérifier » mélangés, statut en colonne
     lignes = [ligne(r, mode, nb, gele) for r in ordonnees]
-    if not couvert:
-        provisoire_vu = False
-        for r, d in zip(ordonnees, lignes):
-            if r.get("confidence") != "sur":
-                provisoire_vu = True
-                d["Rang"] = None
-            elif provisoire_vu:
-                d["Rang"] = None
-            d["_commun"] = True
+    for i, d in enumerate(lignes, 1):
+        d["Rang"] = i
+        d["_commun"] = True
     return lignes
 
 

@@ -122,8 +122,8 @@ def test_boss_non_controle_et_gel():
 
 def test_v5_gb_classe_au_rage_count():
     # GB (v5) : groupe 1 + groupe 2 ; deux runs d'un même groupe ne s'additionnent jamais
-    d = preparer([lec("g1", "UCG", "gb", 167, team=1, damage=17 * T), lec("g2", "UCG", "gb", 165, team=2, damage=15 * T),
-                  lec("g3", "UCG", "gb", 166, team=1, damage=16 * T), lec("p1", "UCP", "poc", 100 * T, team=1)])
+    d = preparer([lec("g1", "UCG", "gb", 167, team=1, damage=17 * T, element="dark"), lec("g2", "UCG", "gb", 165, team=2, damage=15 * T, element="fire"),
+                  lec("g3", "UCG", "gb", 166, team=1, damage=16 * T, element="dark"), lec("p1", "UCP", "poc", 100 * T, team=1)])
     res = calculer(W, d, CONFIG, HORLOGE)
     l = lire(d, "gb")[0]
     assert "gb" in res["fichiers"] and l["score"] == {"total": 332, "runs": [167, 165], "unit": "rage_count"}
@@ -147,6 +147,25 @@ def test_v3_doublon_bot_hotm_note_sans_retrait():
     d = preparer([lec("a1", "UCA", "poc", 100 * T, team=1), lec("d1", "UCD", "poc", 100 * T, team=1, jour=14)])
     calculer(W, d, CONFIG, HORLOGE)
     assert [(r["video_id"], r["reason"]) for r in d.rejected(W)] == [("d1", "doublon")]  # plus aucune run : rejetée
+
+
+def test_v56_gb_sans_element_jamais_sur():
+    # v56 (05/12) : une run GB dont l'élément est inconnu ne passe pas « sûr » : à vérifier, raison affichée
+    d = preparer([lec("e0", "UCE", "gb", 205, damage=97 * T)])
+    calculer(W, d, CONFIG, HORLOGE)
+    l = lire(d, "gb")[0]
+    assert l["confidence"] == "a_verifier" and "élément de la run non identifié" in l["notes"] and l["rank"] is None
+    d = preparer([lec("e1", "UCE", "gb", 205, damage=97 * T, element="dark", element_source="titre")])
+    calculer(W, d, CONFIG, HORLOGE)
+    assert lire(d, "gb")[0]["confidence"] == "sur"
+
+
+def test_v56_element_titre_deux_elements_par_rc():
+    import elements
+    t = "Dark 97.2T 205RC + Fire Weapon Usage Guide 83.4T 202RC / Dargo GuildBoss"
+    assert elements.element_par_score_du_titre(t, {"score": 205}, CONFIG) == "dark"
+    assert elements.element_par_score_du_titre(t, {"score": 202}, CONFIG) == "fire"
+    assert elements.element_par_score_du_titre(t, {"score": 190}, CONFIG) is None
 
 
 if __name__ == "__main__":

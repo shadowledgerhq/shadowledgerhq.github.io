@@ -7,7 +7,13 @@ import ecrans
 import gb
 from classement import calculer
 from donnees import charger_config
-from test_classement import HORLOGE, W, lec, lire, preparer
+from test_classement import HORLOGE, W, lec as _lec, lire, preparer
+
+
+def lec(*a, **kw):      # v56 : une run GB sans élément n'est jamais « sûr » : élément connu par défaut
+    if len(a) > 2 and a[2] == "gb":
+        kw.setdefault("element", "dark"), kw.setdefault("element_source", "titre")
+    return _lec(*a, **kw)
 
 CONFIG = charger_config()
 T = 10**12
@@ -31,6 +37,7 @@ def test_v30_personal_record_ne_classe_aucune_run():
     assert [(r["team"], r["score"], r["confidence"], r["exact"]) for r in rec] == [(1, 167, "sur", True), (2, 165, "sur", True)]
     res = ecrans.lecture_gb_results(meta("v2", heure=12), RESULTS, CONFIG)
     assert res["confidence"] == "sur" and res["exact"] and res["damage"] == 15_763_121_797_048 and res["team"] is None
+    res["element"], res["element_source"] = "dark", "titre"
     d = preparer(rec + [res])
     r = calculer(W, d, CONFIG, HORLOGE)
     gb_l = lire(d, "gb")

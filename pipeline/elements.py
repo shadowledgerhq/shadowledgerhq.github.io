@@ -90,6 +90,28 @@ def _filmee(r):
             and not (r.get("detail") or {}).get("texte_miniature"))      # v34 : le texte d'une miniature n'est pas une run filmée
 
 
+def element_par_score_du_titre(titre, run, config):
+    """Titre qui cite plusieurs éléments pour UNE seule run filmée (« Dark 97.2T 205RC + Fire … 83.4T 202RC ») : le segment de chaque
+    élément (jusqu'au suivant) est lu ; l'élément dont le segment contient le RC de la run (mot entier suivi de « RC ») gagne, à condition
+    qu'il soit seul. Sinon None. Supposé (source `titre`), jamais `sûr` à lui seul au sens écran."""
+    rc = run.get("score")
+    if not isinstance(rc, (int, float)) or rc != int(rc):
+        return None
+    t = _sans_accents(titre)
+    marques = []
+    for el, mots in ((config or {}).get("elements_titre") or {}).items():
+        if el.startswith("_"):
+            continue
+        marques += [(m.start(), el) for mot in mots for m in re.finditer(_motif(mot), t)]
+    marques.sort()
+    gagnants = set()
+    for i, (pos, el) in enumerate(marques):
+        fin = marques[i + 1][0] if i + 1 < len(marques) else len(t)
+        if re.search(rf"(?<!\d){int(rc)}\s*rc", t[pos:fin]):
+            gagnants.add(el)
+    return next(iter(gagnants)) if len(gagnants) == 1 else None
+
+
 def annoter(runs, titres, config, hunters, builds=None):
     """GB et POC : renseigne `element`, `element_source` (`ecran` | `titre` | `titre+ecran` | None) et `_contradiction` (+ note) sur
     les runs FILMÉES de chaque vidéo. `titres` : {video_id: titre} ; `builds` : `charger_builds`. Modifie `runs` en place.
@@ -125,6 +147,10 @@ def annoter(runs, titres, config, hunters, builds=None):
         libres = [r for r in rs if r["element"] is None]
         if len(tit) == 1 and len(rs) == 1 and libres:
             libres[0]["element"], libres[0]["element_source"] = tit[0], "titre"
+        elif len(tit) >= 2 and len(rs) == 1 and libres:
+            el = element_par_score_du_titre(titres.get(vid, ""), libres[0], config)
+            if el:
+                libres[0]["element"], libres[0]["element_source"] = el, "titre"
         elif len(tit) == 2 and len(rs) == 2 and len(libres) == 1:
             connu = next(r["element"] for r in rs if r is not libres[0])
             if connu in tit:

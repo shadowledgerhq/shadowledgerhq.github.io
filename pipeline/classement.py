@@ -221,6 +221,9 @@ def ligne_joueur(runs_j, cle, config):
     if _inconnue(cle, config):
         notes.append("porte HOTM illisible")
         ok = False
+    if mode == "gb" and ok and any(not r.get("element") for r in choix):      # v56 : pas d'élément lu = jamais « sûr » (GB)
+        notes.append("à vérifier : élément de la run non identifié")
+        ok = False
     sur = ok and all(r["confidence"] == "sur" for r in choix) and not any(r.get("_contradiction") for r in choix)
     return choix, sur, notes
 
