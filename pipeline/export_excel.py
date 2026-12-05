@@ -22,7 +22,8 @@ ELEMENT_FR = {"light": "Lumière", "fire": "Feu", "water": "Eau", "wind": "Vent"
 SEMAINES_ESSAI = {"2026-11-12"}          # semaine d'essai : jamais gelée ni publiée (SPEC §6)
 CREDIT = "Scores lus sur les vidéos YouTube des joueurs cités."
 # Largeurs de colonnes (caractères)
-L = {"Rang": 11, "Joueur": 26, "Score": 21, "Détail des runs": 38, "Dégâts": 20, "Statut": 15, "Publiée (Paris)": 17,
+L = {"Run 1": 12, "Run 2": 12, "Run 1 RC": 11, "Run 2 RC": 11, "Run 1 dégâts": 26, "Run 2 dégâts": 26, "Total RC": 12,
+     "Total dégâts": 28, "Rang": 11, "Joueur": 26, "Score": 21, "Détail des runs": 38, "Dégâts": 20, "Statut": 15, "Publiée (Paris)": 17,
      "Vidéo": 18, "Notes": 58}
 CIBLE = 218          # largeur visée (caractères) d'une fenêtre Excel courante : les marges centrent le tableau
 # Palette (hex sans #)
@@ -103,8 +104,18 @@ def joueur(r):
     return f"{nom} ({pseudo})" if r.get("mode") == "bot" and pseudo else nom
 
 
+COLS_GB = ["Run 1", "Run 1 RC", "Run 1 dégâts", "Run 2", "Run 2 RC", "Run 2 dégâts", "Total RC", "Total dégâts"]
+
+
+def degats_txt(v, exact):
+    """Dégâts exacts : entier complet ; sinon `≈ 15,31 T (arrondi)` ; inconnu `—`."""
+    if v is None:
+        return "—"
+    return v if exact else f"≈ {arrondi(v)} (arrondi)"
+
+
 def colonnes_mode(mode, nb_videos):
-    cols = ["Rang", "Joueur", "Score", "Détail des runs"] + (["Dégâts"] if mode == "gb" else []) + ["Statut", "Publiée (Paris)"]
+    cols = ["Rang", "Joueur"] + (COLS_GB if mode == "gb" else ["Score", "Détail des runs"]) + ["Statut", "Publiée (Paris)"]
     cols += ["Vidéo"] + [f"Vidéo {i}" for i in range(2, nb_videos + 1)] + ["Notes"]
     return cols
 
@@ -120,8 +131,17 @@ def ligne(r, mode, nb_videos, gele=False):
          "Notes": notes_propres(r.get("notes")), "_unite": sc.get("unit"), "_sur": sur}
     if mode == "gb":
         v, exact = degats_gb(r)
-        d["Dégâts"] = v if exact else (f"≈ {arrondi(v)}" if v is not None else "—")
+        d["Total dégâts"] = degats_txt(v, exact)
         d["_degats_exact"] = exact
+        d["Total RC"] = total
+        rcs = sc.get("runs") or []
+        det = r.get("runs_detail") or []
+        for i in (1, 2):
+            x = det[i - 1] if len(det) >= i and len(det) == len(rcs) else {}
+            d[f"Run {i}"] = etiquette_run(x, "gb") if i <= len(rcs) else None
+            d[f"Run {i} RC"] = rcs[i - 1] if i <= len(rcs) else None
+            dm = x.get("damage")
+            d[f"Run {i} dégâts"] = degats_txt(dm, bool(x.get("damage_exact"))) if i <= len(rcs) else None
     ids = list(r.get("video_ids") or ([r["video_id"]] if r.get("video_id") else []))
     for i in range(nb_videos):
         d["Vidéo" if i == 0 else f"Vidéo {i + 1}"] = f"https://www.youtube.com/watch?v={ids[i]}" if i < len(ids) else None
@@ -376,7 +396,7 @@ def exporter(semaine, sortie=None, racine=RACINE):
                 c = ws.cell(k, j, d.get(t))
                 c.fill = fond(TOP10 if top10 else (PANNEAU if k % 2 == 0 else PANNEAU2))
                 c.border = Border(bottom=trait, left=Side(style="thick", color=VIOLET) if (top10 and j == 2) else None)
-                c.font = police(TEXTE if sur else SOURD, 11, t in ("Rang", "Joueur", "Score") and sur, not sur)
+                c.font = police(TEXTE if sur else SOURD, 11, t in ("Rang", "Joueur", "Score", "Total RC") and sur, not sur)
                 c.alignment = Alignment(vertical="center", horizontal="center", wrap_text=t in ("Détail des runs", "Notes", "Joueur"))
                 if t.startswith("Vidéo"):
                     if d.get(t):
@@ -392,8 +412,11 @@ def exporter(semaine, sortie=None, racine=RACINE):
                         c.value, c.number_format = c.value / 86400, "mm:ss.000"          # temps Excel affiché mm:ss.mmm
                     else:
                         c.number_format = '0" RC"' if u == "rage_count" else "#,##0"
-                elif t == "Dégâts" and isinstance(c.value, (int, float)):
-                    c.number_format = "#,##0"
+                elif t.endswith("dégâts") or t == "Total dégâts":
+                    if isinstance(c.value, (int, float)):
+                        c.number_format = "#,##0"
+                elif t in ("Total RC", "Run 1 RC", "Run 2 RC") and isinstance(c.value, (int, float)):
+                    c.number_format = '0" RC"'
             if rang in PODIUM:
                 medaille, couleur = PODIUM[rang]
                 ws.cell(k, 2).value = f"{medaille} {rang}"
