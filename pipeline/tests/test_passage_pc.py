@@ -57,10 +57,10 @@ def test_antibot_relance_unique_par_soir():
 def test_relance_non_programmable_et_nouveau_soir():
     with tempfile.TemporaryDirectory() as tmp:
         f = Path(tmp) / "r.json"
-        assert "non programmée (boom)" in pc.programmer_relance(INSTANT, "2026-11-13", lambda q, b: "boom", f)
+        assert "non programmée (boom)" in pc.programmer_relance(INSTANT, "2026-11-13", lambda q, b: "boom", f, horaires=((19, 30), (21, 30), (23, 30)))
         assert not f.exists()                                                   # échec : le soir n'est pas consommé
-        assert "22:30" in pc.programmer_relance(INSTANT, "2026-11-13", lambda q, b: None, f)
-        assert "22:30" in pc.programmer_relance(INSTANT, "2026-11-14", lambda q, b: None, f)   # soir suivant : permis
+        assert "22:30" in pc.programmer_relance(INSTANT, "2026-11-13", lambda q, b: None, f, horaires=((19, 30), (21, 30), (23, 30)))
+        assert "22:30" in pc.programmer_relance(INSTANT, "2026-11-14", lambda q, b: None, f, horaires=((19, 30), (21, 30), (23, 30)))   # soir suivant : permis
 
 
 def test_erreur_bloquante_et_crash():
@@ -187,13 +187,13 @@ def test_relance_evite_le_passage_planifie():
     with tempfile.TemporaryDirectory() as tmp:
         f = Path(tmp) / "r.json"
         t = datetime(2026, 11, 28, 19, 30, tzinfo=PARIS)
-        texte = pc.programmer_relance(t, "2026-11-28", lambda q, b: None, f)
+        texte = pc.programmer_relance(t, "2026-11-28", lambda q, b: None, f, horaires=((19, 30), (21, 30), (23, 30)))
         assert "28/11/2026 20:30" in texte and "mi-chemin" in texte and "21:30" in texte
         f.unlink()
         assert "aucune (passage planifié" in pc.programmer_relance(t, "2026-11-28", lambda q, b: None, f, horaires=((21, 30), (20, 30)))
         assert not f.exists()                                                      # « une par jour » pas consommée
         t2 = datetime(2026, 11, 28, 15, 51, tzinfo=PARIS)
-        assert "17:51" in pc.programmer_relance(t2, "2026-11-28", lambda q, b: None, f)            # aucun passage planifié proche : 2 h
+        assert "17:51" in pc.programmer_relance(t2, "2026-11-28", lambda q, b: None, f, horaires=((19, 30), (21, 30), (23, 30)))            # aucun passage planifié proche : 2 h
 
 
 def test_relance_depuis_la_fin_du_passage():
@@ -203,7 +203,7 @@ def test_relance_depuis_la_fin_du_passage():
     with tempfile.TemporaryDirectory() as tmp:
         f = Path(tmp) / "r.json"
         depart, fin = datetime(2026, 11, 29, 19, 30, tzinfo=PARIS), datetime(2026, 11, 29, 21, 14, tzinfo=PARIS)
-        assert "aucune (passage planifié" in pc.programmer_relance(depart, "2026-11-29", lambda q, b: None, f, fin=fin)
+        assert "aucune (passage planifié" in pc.programmer_relance(depart, "2026-11-29", lambda q, b: None, f, fin=fin, horaires=((19, 30), (21, 30), (23, 30)))
         assert not f.exists()
         fin2 = datetime(2026, 11, 29, 20, 5, tzinfo=PARIS)          # passage court : 2 h après le départ reste le plancher
         assert "29/11/2026 21:30" in pc.programmer_relance(depart, "2026-11-29", lambda q, b: None, f, fin=fin2, horaires=((23, 30),))

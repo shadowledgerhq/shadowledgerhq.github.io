@@ -20,9 +20,9 @@ def test_relance_de_nuit_ne_bloque_pas_la_relance_du_soir():
     soir = datetime(2026, 11, 13, 21, 15, tzinfo=PARIS)
     with tempfile.TemporaryDirectory() as tmp:
         f = Path(tmp) / "r.json"
-        assert "03:15" in pc.programmer_relance(nuit, JOUR, lambda q, b: None, f)
-        assert "22:15" in pc.programmer_relance(soir, JOUR, lambda q, b: None, f)           # avant : « déjà programmée » ; 23:15 serait à 15 min du passage de 23:30 : mi-chemin
-        assert "déjà été programmée" in pc.programmer_relance(soir, JOUR, lambda q, b: None, f)
+        assert "03:15" in pc.programmer_relance(nuit, JOUR, lambda q, b: None, f, horaires=((19, 30), (21, 30), (23, 30)))
+        assert "22:15" in pc.programmer_relance(soir, JOUR, lambda q, b: None, f, horaires=((19, 30), (21, 30), (23, 30)))           # avant : « déjà programmée » ; 23:15 serait à 15 min du passage de 23:30 : mi-chemin
+        assert "déjà été programmée" in pc.programmer_relance(soir, JOUR, lambda q, b: None, f, horaires=((19, 30), (21, 30), (23, 30)))
 
 
 def test_relance_manquee_fonction():

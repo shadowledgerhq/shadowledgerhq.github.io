@@ -1,4 +1,5 @@
-# Passage quotidien de l'étape 1 : 18h heure de Paris (27/11 : Actions peut démarrer avec ~45 min de retard ; il doit précéder le passage PC de 19h30) (docs/SPEC_ETAPE1.md §6).
+# Passage quotidien de l'étape 1 : 18h heure de Paris (Actions peut démarrer avec ~45 min de retard) (docs/SPEC_ETAPE1.md §6).
+# Le pc perso passe ensuite à 00:00 (mercredi 23:30) ; ses passages de 08:00 et 16:00 lisent la liste de midi.
 # Actions tourne en UTC : deux crons (heure d'été 16:00Z, heure d'hiver 17:00Z). Le script vérifie
 # le créneau Paris (18:00-23:59) et le passage du jour (_meta.json) : l'autre cron sort sans rien faire.
 name: Passage quotidien

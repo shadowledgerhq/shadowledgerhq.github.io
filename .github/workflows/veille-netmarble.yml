@@ -1,10 +1,14 @@
-# Veille quotidienne des notes officielles Netmarble (Developer Notes + Updates). Gratuit : Playwright.
+# Veille des notes officielles Netmarble (Developer Notes + Updates) et de slagate.com, 2 fois par jour : 11:45 et 23:45 heure de Paris
+# (choix d'Alexis 05/12 : « vers 12h et 00h » ; 15 min avant le passage de midi pour ne pas pousser en même temps). Gratuit : Playwright.
+# Actions tourne en UTC : crons d'hiver (10:45Z, 22:45Z) et d'été (9:45Z, 21:45Z) ; l'étape « Créneau » ne garde que celui qui
+# correspond à l'heure de Paris du jour (une seule veille par créneau, même si Actions part en retard).
 # Une nouvelle note s'inscrit dans data/veille/a_traiter.md ; la discussion 9 la lit à la reprise.
 name: Veille Netmarble
 
 on:
   schedule:
-    - cron: "17 6,14,20 * * *"
+    - cron: "45 10,22 * * *"
+    - cron: "45 9,21 * * *"
   workflow_dispatch:
 
 permissions:
@@ -19,27 +23,44 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
+      - name: Créneau (heure d'hiver ou d'été)
+        id: creneau
+        env:
+          CRON: ${{ github.event.schedule }}
+        run: |
+          decalage=$(TZ=Europe/Paris date +%z)
+          if [ -z "$CRON" ] || { [ "$CRON" = "45 10,22 * * *" ] && [ "$decalage" = "+0100" ]; } || { [ "$CRON" = "45 9,21 * * *" ] && [ "$decalage" = "+0200" ]; }
+          then echo "ok=true" >> "$GITHUB_OUTPUT"; else echo "Cron de l'autre saison : rien à faire."; echo "ok=false" >> "$GITHUB_OUTPUT"; fi
       - uses: actions/checkout@v4
+        if: steps.creneau.outputs.ok == 'true'
         with:
           ref: main
       - uses: actions/setup-python@v5
+        if: steps.creneau.outputs.ok == 'true'
         with:
           python-version: "3.12"
       - name: Installer Playwright
+        if: steps.creneau.outputs.ok == 'true'
         run: |
           pip install playwright
           playwright install --with-deps chromium
       - name: Lire le forum
+        if: steps.creneau.outputs.ok == 'true'
         run: python3 tools/veille_netmarble.py
       - name: Lire slagate.com
+        if: steps.creneau.outputs.ok == 'true'
         continue-on-error: true
         run: python3 tools/veille_slagate.py
       - name: Commit et push
+        if: steps.creneau.outputs.ok == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A data/veille   # slagate.json peut manquer si l'étape slagate échoue
           if git diff --cached --quiet; then echo "Rien à enregistrer."; exit 0; fi
           git commit -m "veille: notes Netmarble $(date -u +%Y-%m-%d)"
-          git pull --rebase origin main
-          git push origin HEAD:main
+          for essai in 1 2 3; do      # un autre workflow (midi, PC) peut pousser au même moment : on réessaie
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 20
+          done
+          exit 1

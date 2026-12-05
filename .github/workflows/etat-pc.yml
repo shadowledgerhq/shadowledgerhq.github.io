@@ -1,8 +1,9 @@
-# Page d'état des 3 PC (docs/etat_pc.md) : toutes les 2 h, à chaque poussée d'une note de PC, et au passage quotidien (manuel possible). Interne : rien de public.
+# Page d'état des 3 PC (docs/etat_pc.md) : à chaque poussée d'une note de PC (data/pcs/), plus 2 fois par jour pour repérer un PC muet
+# (05/12 : 06:45 et 18:45 Paris en hiver, 07:45 et 19:45 en été ; toujours avant le contrôle Claude de 08:00). Manuel possible. Interne : rien de public.
 name: État des PC
 on:
   schedule:
-    - cron: "20 */2 * * *"
+    - cron: "45 5,17 * * *"
   push:
     branches: [main]
     paths: ["data/pcs/**"]

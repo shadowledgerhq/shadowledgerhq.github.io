@@ -1,7 +1,11 @@
 # Prepare CE PC pour le reseau de 3 PC (Shadow Ledger). Appele par outils-pc\0_demarrer.bat.
 # - Premier lancement : demande 1/2/3 (perso / lycee / boulot) et l'enregistre dans pipeline\config\pc_local.json.
 # - Lancements suivants : ne demande plus rien, lit le nom dans pc_local.json.
-# - PC de renfort : recree la tache planifiee "ShadowLedger PC renfort" si elle est absente. PC perso : ne touche a aucune tache.
+# - Taches planifiees : (re)creees quand leurs horaires changent (taches_version dans pc_local.json). Renfort : "ShadowLedger PC renfort" ;
+#   PC perso : installer_taches.ps1 (quotidien + hebdomadaire).
+# -Forcer : reapplique les horaires meme s'ils sont deja a jour (outils-pc\6_horaires_ce_pc.bat).
+# -Auto : appel par lancer_pc.bat (passage planifie) : ne pose jamais de question ; applique seulement un nouvel horaire.
+param([switch]$Forcer, [switch]$Auto)
 $ErrorActionPreference = "Stop"
 $racine = Resolve-Path (Join-Path $PSScriptRoot "..\..")
 $fichier = Join-Path $racine "pipeline\config\pc_local.json"
@@ -11,6 +15,7 @@ if (Test-Path $fichier) {
   if ($brut.Trim()) { ($brut | ConvertFrom-Json).PSObject.Properties | ForEach-Object { $cfg[$_.Name] = $_.Value } }
 }
 if (-not $cfg["pc_nom"]) {
+  if ($Auto) { exit 0 }
   Write-Host ""
   Write-Host "Premier lancement sur ce PC. Quel PC est-ce ?"
   Write-Host "  1 = pc perso   (le principal, celui qui a tout)"
@@ -35,20 +40,29 @@ if ($role -eq "principal" -and -not $cfg.ContainsKey("pc_lecture")) {
   Write-Host "Reglage PC faible enregistre : lecture des videos en secours seulement, ffmpeg sur 1 thread."
 }
 Write-Host "Ce PC s'appelle $nom ($role)."
-if ($role -eq "renfort") {
-  $heure = "08:10"; if ($nom -eq "pc-boulot") { $heure = "08:40" }
-  $existe = Get-ScheduledTask -TaskName "ShadowLedger PC renfort" -ErrorAction SilentlyContinue
-  if ($existe) {
-    Write-Host "Tache planifiee deja en place : rien a refaire."
-  } else {
-    $bat = Join-Path $racine "pipeline\pc\lancer_pc.bat"
-    $reglages = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -MultipleInstances IgnoreNew -ExecutionTimeLimit (New-TimeSpan -Hours 3)
-    $decl = New-ScheduledTaskTrigger -Daily -At $heure
-    $decl.Repetition = (New-ScheduledTaskTrigger -Once -At $heure -RepetitionInterval (New-TimeSpan -Hours 2) -RepetitionDuration (New-TimeSpan -Hours 14)).Repetition
-    Register-ScheduledTask -TaskName "ShadowLedger PC renfort" -Force -Settings $reglages `
-      -Action (New-ScheduledTaskAction -Execute "cmd.exe" -Argument "/c `"$bat`" daily") -Trigger $decl | Out-Null
-    Write-Host "Tache planifiee creee : un passage toutes les 2 h a partir de $heure (PC allume, session ouverte)."
-  }
-} else {
-  Write-Host "PC perso : les taches planifiees ne sont pas modifiees."
+# Horaires des taches (05/12/2026). Augmenter $version_taches a chaque changement d'horaire : 0_demarrer.bat les reapplique alors une fois.
+$version_taches = 2
+if (($cfg["taches_version"] -eq $version_taches) -and -not $Forcer) {
+  Write-Host "Taches planifiees deja a jour (version $version_taches) : rien a refaire."
+  exit 0
 }
+if ($role -eq "renfort") {
+  # pc boulot (le plus puissant) : toutes les 2 h de 08:40 a 22:40 ; pc lycee (plus faible, renfort leger) : toutes les 4 h de 09:10 a 21:10.
+  $heure = "09:10"; $pas = 4; $duree = 12
+  if ($nom -eq "pc-boulot") { $heure = "08:40"; $pas = 2; $duree = 14 }
+  Get-ScheduledTask -TaskName "ShadowLedger PC*" -ErrorAction SilentlyContinue |
+    Where-Object { @("ShadowLedger PC relance", "ShadowLedger PC renfort") -notcontains $_.TaskName } |
+    ForEach-Object { Unregister-ScheduledTask -TaskName $_.TaskName -Confirm:$false }
+  $bat = Join-Path $racine "pipeline\pc\lancer_pc.bat"
+  $reglages = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -MultipleInstances IgnoreNew -ExecutionTimeLimit (New-TimeSpan -Hours 3)
+  $decl = New-ScheduledTaskTrigger -Daily -At $heure
+  $decl.Repetition = (New-ScheduledTaskTrigger -Once -At $heure -RepetitionInterval (New-TimeSpan -Hours $pas) -RepetitionDuration (New-TimeSpan -Hours $duree)).Repetition
+  Register-ScheduledTask -TaskName "ShadowLedger PC renfort" -Force -Settings $reglages `
+    -Action (New-ScheduledTaskAction -Execute "cmd.exe" -Argument "/c `"$bat`" daily") -Trigger $decl | Out-Null
+  Write-Host "Tache planifiee du renfort : un passage toutes les $pas h a partir de $heure (PC allume, session ouverte)."
+} else {
+  & (Join-Path $PSScriptRoot "installer_taches.ps1")
+}
+$cfg["taches_version"] = $version_taches
+$json = $cfg | ConvertTo-Json -Depth 10
+[System.IO.File]::WriteAllText($fichier, $json, (New-Object System.Text.UTF8Encoding($false)))

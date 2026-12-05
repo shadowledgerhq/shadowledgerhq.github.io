@@ -1,8 +1,14 @@
 Double-clique sur un fichier .bat (aucune commande a taper).
-1_mettre_a_jour.bat      : git pull + mise a jour de yt-dlp (a faire de temps en temps, et si YouTube refuse les telechargements)
+0_demarrer.bat           : POINT D ENTREE UNIQUE (les 3 PC) : mise a jour, outils, nom du PC, taches planifiees, test GitHub
+1_mettre_a_jour.bat      : git pull + mise a jour de yt-dlp (si YouTube refuse les telechargements)
 2_passage_une_video.bat  : test sur une seule video
-3_passage_complet.bat    : passage quotidien complet a la main
-4_journal.bat            : dernieres lignes de logs\pc.log (a coller a Code en cas de probleme)
-5_test_antibot.bat       : si un passage dit "anti-bot YouTube" (0 video traitee) : cherche les reglages yt-dlp qui passent et les enregistre
-6_horaire_21h15.bat       : une seule fois : passe la tache planifiee quotidienne a 21h15 (apres le passage GitHub de 20h)
-Le passage quotidien du PC attend le passage GitHub du jour : sinon il se reporte et se relance 30 min plus tard (2 fois au plus).
+3_passage_complet.bat    : passage quotidien complet a la main (eviter pendant un passage planifie : le 2e est refuse)
+4_journal.bat            : dernieres lignes de logs\pc.log (a coller a Claude en cas de probleme)
+5_test_antibot.bat       : si un passage dit "anti-bot YouTube" (0 video traitee) : cherche les reglages yt-dlp qui passent
+6_horaires_ce_pc.bat     : reapplique les horaires des taches de ce PC (0_demarrer.bat le fait deja seul apres un changement)
+8_verifier_taches.bat    : prochains passages des taches planifiees de ce PC
+11_test_reseau.bat       : quels PC GitHub voit (battement)
+Horaires (heure de Paris, 05/12/2026) :
+  pc perso  : 08:00, 16:00, 00:00 (mercredi 23:30) + hebdomadaire jeudi 02:00
+  pc boulot : toutes les 2 h de 08:40 a 22:40 (renfort : lecture des videos)
+  pc lycee  : 09:10, 13:10, 17:10, 21:10 (renfort leger)

@@ -30,7 +30,7 @@ def planifier_windows(quand, commande_bat, nom=NOM_TACHE_RELANCE):
     return None if r.returncode == 0 else (r.stderr or r.stdout).strip()[-300:]
 
 
-HORAIRES_PLANIFIES = ((19, 30), (21, 30), (23, 30))     # passages du Planificateur [à vérifier : horaire réel, BOITE 27/11] ; le weekly (01:15) est à part
+HORAIRES_PLANIFIES = ((0, 0), (8, 0), (16, 0), (23, 30))     # passages du Planificateur du pc perso (05/12 : 08:00, 16:00, 00:00 ; mercredi 23:30) ; le weekly (jeudi 02:00) est à part
 PROXIMITE_MIN = 45
 
 
