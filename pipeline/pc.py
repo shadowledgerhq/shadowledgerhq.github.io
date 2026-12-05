@@ -25,6 +25,12 @@ import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+# 05/12 : lancé en script, ce fichier est le module `__main__`. Sans cet alias, un `import pc` / `from pc import …` tardif
+# (ordre_pc, fusion_pc…) rechargeait pc.py DEPUIS LE DISQUE : après un pull en cours de passage, la nouvelle version de pc.py
+# était chargée avec l'ancien pc_rapport déjà en mémoire -> « cannot import name 'raison_zero' » (pc boulot, 18h00).
+if __name__ == "__main__":
+    sys.modules.setdefault("pc", sys.modules[__name__])
+
 import classement
 from donnees import CONFIG_PC_LOCALE, RACINE, Donnees, JsonAbime, ajouter_rejet, charger_config, lire_json
 from etape1 import ecrire_rapport, ouvrir_semaine
@@ -43,6 +49,8 @@ import pc_cache
 import pc_fin
 import pc_pause
 import pc_rejets
+import pc_rapport
+import pc_reparer
 import pc_reseau
 import rapport_pc
 import relectures
@@ -1364,6 +1372,8 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
     if passage == "weekly":
         ouvrir_semaine(d, courante)
     lancement = lancement_du_passage(relance, planifie, seulement)
+    if git is not None:      # 05/12 : réparation du code faite avant ce passage (lancer_pc.bat ou crash d'import) -> ligne en tête du rapport
+        pc_rapport.REPARATION = pc_reparer.lire_note(RACINE)
     if relance and passage == "daily":       # relance manquée de plus de 2 h (PC éteint, relance de nuit) : annulée, rien n'est traité
         manquee = relance_manquee(instant, (fichier_relance or FICHIER_RELANCE, fichier_report or FICHIER_REPORT))
         if manquee:
@@ -2139,6 +2149,14 @@ if __name__ == "__main__":
     except Exception as e:        # crash : tracé dans logs\pc.log, signalé en tête du rapport
         import traceback
         traceback.print_exc()
+        if isinstance(e, ImportError) and not a.no_git and pc_reparer.peut_relancer():
+            # 05/12 : code mélangé entre deux versions -> code remis sur origin/main puis passage relancé une fois (données intactes)
+            if pc_reparer.reparer(RACINE, f"crash : {type(e).__name__} : {e}"):
+                print("Code remis sur origin/main : passage relancé.", flush=True)
+                os.environ[pc_reparer.VARIABLE_RELANCE] = "1"
+                sys.stdout.flush()
+                verrou.liberer()                   # le passage relancé reprend le verrou
+                sys.exit(subprocess.call([sys.executable, *sys.argv]))
         _echec_bloc(a, f"crash : {type(e).__name__} : {str(e)[:200]}")
         sys.exit(2)
     if a.publier_essai:

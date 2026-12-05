@@ -80,6 +80,9 @@ def resume_gb(d, semaine, jour, maximum=5):
     return sortie[:maximum] + ([f"- Résumé GB : … et {len(sortie) - maximum} autre(s) vidéo(s)"] if len(sortie) > maximum else [])
 
 
+REPARATION = None      # 05/12 : note de `pc_reparer` (code remis sur origin/main avant ce passage), écrite en tête du rapport
+
+
 def entete_etat(complet, traitees, restantes, a_traiter, bloquantes, relance=None, duree_min=None, top10=None, gel3=None, decisions=None, lancement=None, vide=False):
     """Lignes placées en tête du rapport poussé (SPEC §6, critère de gel n° 3). v29 : `top10` = nombre de vidéos candidates au
     top 10 encore en attente (ligne « Top 10 couvert », en tête) ; `gel3` = texte du critère de gel n° 3 (passages couverts)."""
@@ -88,6 +91,8 @@ def entete_etat(complet, traitees, restantes, a_traiter, bloquantes, relance=Non
          + ("" if complet else " (" + (" ; ".join(b.split(" : ")[0] if b.startswith("anti-bot") else b for b in bloquantes[:1]) if bloquantes else "vidéos restantes à traiter") + ")"),
          f"- Vidéos traitées ce passage : {traitees} · en_cours restantes : {restantes} (dont {a_traiter} à traiter par le PC)",
          "- Erreurs bloquantes : " + (" ; ".join(bloquantes) if bloquantes else "aucune")]
+    if REPARATION:
+        l.append(f"- Code réparé : {REPARATION}")
     if lancement:       # v42 : planificateur | manuel | relance (seul « planificateur » compte pour le critère de gel n° 3)
         l.append(f"- Lancement : {lancement}")
     if duree_min is not None:       # durée réelle du passage (horloge monotone, hors push final) ; budget : `pc.budget_minutes`

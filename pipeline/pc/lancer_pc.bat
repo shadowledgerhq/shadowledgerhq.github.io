@@ -17,8 +17,9 @@ if %errorlevel%==0 goto lancer
 set /a essai+=1
 echo ===== code non importable, essai %essai%/3 >> logs\pc.log
 if %essai% GEQ 3 goto lancer
-ping -n 91 127.0.0.1 >nul
-call "%~dp0mettre_a_jour_code.bat" >> logs\pc.log 2>&1
+rem 05/12 : le code local peut rester melange (crash raison_zero du pc boulot) : on remet le code sur origin/main (donnees intactes)
+call "%~dp0reparer_code.bat" >> logs\pc.log 2>&1
+if %essai% GEQ 2 ping -n 91 127.0.0.1 >nul
 goto verif
 :lancer
 py -3 pipeline\pc.py %1 %2 --planifie >> logs\pc.log 2>&1
