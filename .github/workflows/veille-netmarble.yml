@@ -48,9 +48,23 @@ jobs:
         if: steps.creneau.outputs.ok == 'true'
         run: python3 tools/veille_netmarble.py
       - name: Lire slagate.com
+        id: slagate
         if: steps.creneau.outputs.ok == 'true'
-        continue-on-error: true
+        continue-on-error: true      # le forum est quand même enregistré ; l'échec est noté dans data/veille/etat.json et la veille finit en rouge
         run: python3 tools/veille_slagate.py
+      - name: Noter l'état de la veille
+        if: steps.creneau.outputs.ok == 'true'
+        env:
+          SLAGATE: ${{ steps.slagate.outcome }}
+        run: |
+          python3 - <<'PY'
+          import json, os, datetime
+          etat = {"verifie_le": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="minutes"),
+                  "slagate": "ok" if os.environ["SLAGATE"] == "success" else "echec",
+                  "slagate_json": os.path.exists("data/veille/slagate.json")}
+          json.dump(etat, open("data/veille/etat.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+          print(etat)
+          PY
       - name: Commit et push
         if: steps.creneau.outputs.ok == 'true'
         run: |
@@ -63,4 +77,9 @@ jobs:
             git pull --rebase origin main && git push origin HEAD:main && exit 0
             sleep 20
           done
+          exit 1
+      - name: Signaler un échec de slagate
+        if: steps.creneau.outputs.ok == 'true' && steps.slagate.outcome != 'success'
+        run: |
+          echo "::error::Lecture de slagate.com en échec (voir l'étape « Lire slagate.com »). Le forum Netmarble est enregistré."
           exit 1
