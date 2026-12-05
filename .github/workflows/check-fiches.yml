@@ -1,0 +1,25 @@
+# Garde-fou des fiches internes (erreur Ahmad1195 du 05/12/2026) : « autre semaine » sans preuve, élément d'image non marqué « supposé ».
+name: Contrôle des fiches
+
+on:
+  push:
+    paths:
+      - "videos/**/*.md"
+      - "pipeline/check_fiches.py"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check-fiches:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Contrôle (échoue s'il y a une erreur)
+        run: |
+          set -o pipefail
+          python3 pipeline/check_fiches.py | tee -a "$GITHUB_STEP_SUMMARY"

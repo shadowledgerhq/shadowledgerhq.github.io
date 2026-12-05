@@ -29,5 +29,7 @@ Règles :
   - BOT : phases cumulées croissantes, dernière phase = chrono du bandeau = `Play Time` tronqué à la seconde ;
   - GB : `Player's Score` + les 6 `Hunter Rank` = `Final Score` (écran Results).
 - Vidéo publiée moins de 3 h après le reset : note d'alerte « semaine précédente ? », jamais un rejet.
+- **Indices tirés d'une image (règle du 05/12/2026, erreur Ahmad1195)** : un élément lu sur une couleur ou une icône (losanges du HUD, etc.) est toujours écrit « supposé <élément> » tant qu'il n'est pas confirmé par les éléments recommandés du boss de la semaine ou par le titre ; s'il contredit le titre, on soupçonne d'abord la lecture. Une plage de couleur jamais mesurée sur une image confirmée ne rend aucun élément (`elements_hud.non_calibres`).
+- **Jamais de déclassement sur un seul indice** : « autre semaine » exige une preuve d'écran (boss ou date lus sur le Results) ; une vidéo publiée après le reset est de la semaine par défaut. Un indice faible n'est jamais la base d'un second (élément supposé ⇒ « semaine supposée » interdit). Contrôle : `python3 pipeline/check_fiches.py` (aussi en CI).
 - Légendes ajoutées par l'auteur de la vidéo (titre, texte incrusté) : au mieux un score provisoire, à confirmer sur l'écran RESULT.
 - *Décisions d'Alexis à partir du 13/11/2026 (discussion 1 — Classements).* Détail complet : `docs/SPEC_ETAPE1.md` du dépôt (état actuel, fait foi ; historique dans `docs/archives/`).

@@ -26,7 +26,7 @@ def classer_teinte(h, teintes):
 
 def lire_losanges(img, cfg):
     """[élément | None] pour chaque losange de `cfg` (`config.elements_hud`). Teinte moyenne (vecteur) des pixels vifs de la zone ;
-    moins de `pixels_min` pixels vifs : None. Format non 16:9 : [None] * n (zones non appliquées)."""
+    moins de `pixels_min` pixels vifs : None ; élément de `non_calibres` : None. Format non 16:9 : [None] * n (zones non appliquées)."""
     zones = cfg.get("zones") or []
     im = _image(img)
     if im is None:
@@ -49,7 +49,8 @@ def lire_losanges(img, cfg):
             sortie.append(None)
             continue
         teinte = (math.degrees(math.atan2(s_, c)) + 360) % 360
-        sortie.append(classer_teinte(teinte, cfg.get("teintes") or {}))
+        el = classer_teinte(teinte, cfg.get("teintes") or {})
+        sortie.append(None if el in (cfg.get("non_calibres") or []) else el)   # plage jamais mesurée : illisible (erreur Eau/Ténèbres du 05/12)
     return sortie
 
 
