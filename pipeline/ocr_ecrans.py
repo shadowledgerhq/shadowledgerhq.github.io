@@ -925,6 +925,9 @@ def fusionner_results(lectures, config=None):
             d["hunter_ids"] = ids_h
         if rc_texte:
             d["rc_texte"] = rc_texte
+        degats_texte = sorted({v for l in groupe for v in ((l.get("detail") or {}).get("degats_texte") or [])})
+        if degats_texte:                            # v56 : dégâts (arrondis) du titre / de la description
+            d["degats_texte"] = degats_texte
         if duree_v:
             d["duree_video_s"] = duree_v
         # v29 : exception « RC lu sur une seule image, la dernière de la vidéo » (le titre ou la description donne le même RC)

@@ -813,10 +813,14 @@ def fusionner_ecrans(lectures, vid, nouvelles, config=None, duree_s=None):
     ecran = [l for l in reste + nouvelles if l["video_id"] == vid and _est_ecran(l)]
     # v29 : contexte de l'exception « RC lu sur la dernière image » (SPEC §3.1) : RC du titre / de la description et durée de la
     # vidéo, gardés dans `detail` des lectures Results (les lectures de texte disparaissent à la fusion, la durée n'est pas relue)
-    rc_texte = sorted({l["score"] for l in lectures if l["video_id"] == vid and l["mode"] == "gb" and l.get("score") is not None
-                       and l["score_source"] in ("titre", "description")})
+    rc_texte = sorted({v for l in lectures if l["video_id"] == vid and l["mode"] == "gb" and l.get("score") is not None
+                       and l["score_source"] in ("titre", "description") for v in tri1.rc_candidats_texte(l)})      # v56 : + « autres candidats » (2 runs)
+    degats_texte = sorted({l["damage"] for l in lectures if l["video_id"] == vid and l["mode"] == "gb" and l.get("damage")
+                           and l["score_source"] in ("titre", "description")})      # v56 : dégâts arrondis du texte (corroboration du Final Score)
     for l in ecran:
         if _est_results_gb(l):
+            if degats_texte:
+                l["detail"]["degats_texte"] = sorted(set(l["detail"].get("degats_texte") or []) | set(degats_texte))
             if rc_texte:
                 l["detail"]["rc_texte"] = sorted(set(l["detail"].get("rc_texte") or []) | set(rc_texte))
             if duree_s:

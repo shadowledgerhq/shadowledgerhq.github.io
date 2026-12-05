@@ -103,6 +103,19 @@ def lectures_texte(meta, textes, config):
     return lectures, sorted(set(non_geres))
 
 
+def rc_candidats_texte(lec, maxi=500):
+    """v56 : valeurs de Rage Count d'une lecture de TEXTE GB (titre/description) : le score retenu ET les « autres candidats » notés
+    (vidéo de 2 runs : « Dark 99T 206RC + Fire 83.4T 202RC »). Seules les valeurs plausibles (1..`maxi`) sont gardées."""
+    valeurs = {lec["score"]} if isinstance(lec.get("score"), int) else set()
+    for n in lec.get("notes") or []:
+        if n.startswith(("autres candidats : ", "titre : ", "description : ")):
+            for brut in n.split(" : ", 1)[1].split(", "):
+                m = re.fullmatch(r"\s*(?:rage\s*:?\s*)?(\d{1,3})\s*(?:rc|rage)?\s*", brut, re.I)
+                if m and 1 <= int(m.group(1)) <= maxi:
+                    valeurs.add(int(m.group(1)))
+    return valeurs
+
+
 def remplacer_lectures(toutes, video_id, nouvelles, sources):
     """Remplace les lectures de `video_id` issues de `sources` (idempotent)."""
     gardees = [l for l in toutes if not (l["video_id"] == video_id and l["score_source"] in sources)]

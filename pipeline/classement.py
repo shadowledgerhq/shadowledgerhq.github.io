@@ -6,6 +6,7 @@ _boss.json ; mises à jour de rejected/<semaine>.json, processed.json, channels.
 
 Usage : python3 pipeline/classement.py [AAAA-MM-JJ]   (défaut : semaine en cours)
 """
+import difflib
 import re
 import unicodedata
 import sys
@@ -108,7 +109,28 @@ def boss_id(stage, config):
     nom inconnu : le nom lui-même. `stage` garde le texte lu."""
     alias = {_norm_nom(n): i for n, i in {**((config.get("gb") or {}).get("boss_alias") or {}),
                                            **((config.get("bot") or {}).get("boss_alias") or {})}.items() if not n.startswith("_")}
-    return alias.get(_norm_nom(stage), stage)
+    nom = _norm_nom(stage)
+    if nom in alias:
+        return alias[nom]
+    return _boss_approchant(nom, alias) or stage
+
+
+def _boss_approchant(nom, alias, part=0.6, bloc_min=9):
+    """v56 : nom de boss lu par OCR avec du bruit (« Dargo, the Horn of the Azure Sea 7 a: », « C he Horn of the Azure Sea , Fi ») -> identifiant
+    de l'alias dont il partage le plus long bloc commun (>= `part` du nom de l'alias ET >= `bloc_min` caractères), ou, pour un nom court
+    (« Dargo »), le nom contenu tel quel dans un alias. Un seul identifiant possible, sinon None : jamais deviné entre deux boss.
+    Sans cela, 3 vidéos `sûres` aux lectures différentes d'un même boss rendaient « boss différent » les bonnes runs."""
+    if len(nom) < 5:
+        return None
+    ids = set()
+    for cle, i in alias.items():
+        if nom in cle and len(nom) >= 5:
+            ids.add(i)
+            continue
+        bloc = difflib.SequenceMatcher(None, nom, cle, autojunk=False).find_longest_match(0, len(nom), 0, len(cle)).size
+        if bloc >= bloc_min and bloc >= part * len(cle):
+            ids.add(i)
+    return ids.pop() if len(ids) == 1 else None
 
 
 NOTE_RESET = "publiée juste après le reset"
@@ -491,7 +513,7 @@ def calculer(week, d=None, config=None, horloge=None):
     chrono_bot.appliquer_echecs_ecran(lectures_semaine)     # v35 : un écran BOT en échec de contrôle ne donne jamais un score
     chrono_bot.appliquer_phases_incompletes(lectures_semaine, config)     # v36 : phases incomplètes sans Play Time = borne basse, jamais un score
     lectures_semaine = coherence_gb.appliquer(lectures_semaine, config)   # v53 : RC <-> dégâts (conflit résolu, lecture hors courbe signalée)
-    lectures_semaine = preuves_gb.appliquer(lectures_semaine, config)     # v54 : Results GB aux preuves convergentes (titre/images + courbe) : `sur`
+    lectures_semaine = preuves_gb.appliquer(preuves_gb.enrichir_titres(lectures_semaine, d.videos(week), config), config)     # v54 (+ v56 : titres) : Results GB aux preuves convergentes (titre/images + courbe) : `sur`
     lectures_semaine = verifications.appliquer(lectures_semaine, verifications.charger())      # v54 : relevés manuels d'Alexis (datés)
     for lec in gb.appliquer_hud(lectures_semaine):  # v12 : dégâts provisoires du HUD attachés aux lectures GB
         if lec["video_id"] in rejetes or lec.get("score") is None or lec["mode"] not in modes_classes or (lec.get("detail") or {}).get("sans_score"):

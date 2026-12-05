@@ -9,13 +9,13 @@ Deux cas (les deux exigent la courbe RC <-> dégâts, calibrée sur d'AUTRES vid
 - `images` : RC identique sur >= 3 images, sans valeur plus haute, ET Final Score identique sur >= 2 images (le Player's Score ou
              un Hunter Rank en conflit n'entre pas dans le RC : ils bloquaient seulement le contrôle de somme).
 
-Jamais promu : RC en conflit de lecture / choisi par la courbe seule, somme GB fausse (`contrôle GB`), RC < RC du HUD, écart
+Jamais promu : RC en conflit de lecture / choisi par la courbe seule, somme GB fausse sans Final Score fiable (v56 : `somme_tolerable`), RC < RC du HUD, écart
 titre/écran, vidéo publiée juste après le reset, boss différent, note inconnue (liste blanche `NOTES_ADMISES`).
 La promotion garde `exact: false` et `damage_exact: false` (comme v32 : preuve convergente, pas preuve arithmétique).
 """
 import coherence_gb
 
-DEFAUT = {"actif": True, "tolerance": 1.0, "images_rc": 3, "images_final": 2, "chaines_min": 3}
+DEFAUT = {"actif": True, "tolerance": 1.0, "images_rc": 3, "images_final": 2, "chaines_min": 3, "somme_ecart_max": 0.02, "titre_degats_tol": 0.01}
 NOTE = "promu sûr (preuves convergentes v54) : {preuves}"
 
 # Notes qui n'infirment pas le RC (le reste bloque : jamais de promotion sur une note inconnue).
@@ -59,6 +59,28 @@ def _final_stable(l, images_min):
     return (d.get("final_images") or 0) >= images_min and len({v for v, _ in votes}) == 1
 
 
+PREFIXE_SOMME = "contrôle GB : somme "
+
+
+def somme_tolerable(l, r):
+    """v56 : la somme Player's Score + 6 Hunter Rank ≠ Final Score ne bloque la promotion du RC que si le Final Score n'est pas fiable.
+    Retourne le texte de la preuve, ou None (bloquant). Exige le Final Score identique sur >= `images_final` images, ET soit un écart de
+    somme <= `somme_ecart_max` (un chiffre d'un Hunter Rank mal lu, ex. Eden : 0,47 %), soit un Final Score à `titre_degats_tol` près
+    des dégâts du titre / de la description (ex. Ahmad1195 : somme +29 %, titre 96,3 T). Le RC n'entre pas dans cette somme."""
+    d, final = l.get("detail") or {}, l.get("damage")
+    if not isinstance(final, (int, float)) or not _final_stable(l, r["images_final"]):
+        return None
+    rangs, joueur = d.get("hunter_ranks") or [], d.get("player_score")
+    if joueur is not None and len(rangs) == 6 and None not in rangs:
+        ecart = abs(joueur + (d.get("successor_score") or 0) + sum(rangs) - final) / final
+        if ecart <= r["somme_ecart_max"]:
+            return f"Final Score sur {d.get('final_images')} images, somme GB discordante de {ecart * 100:.2f} %"
+    for t in d.get("degats_texte") or []:
+        if t and abs(final - t) / t <= r["titre_degats_tol"]:
+            return f"Final Score sur {d.get('final_images')} images = dégâts du titre/description"
+    return None
+
+
 def preuves(l, ordonnee, config):
     """Liste des preuves (texte) si la lecture peut être promue, sinon []."""
     r, d = reglages(config), l.get("detail") or {}
@@ -66,19 +88,52 @@ def preuves(l, ordonnee, config):
     if (not _est_results(l) or l.get("confidence") == "sur" or not isinstance(rc, int) or not isinstance(final, (int, float))
             or ordonnee is None or not d.get("play_time")):
         return []
-    if any(not n.startswith(NOTES_ADMISES) for n in l.get("notes") or []):
-        return []                                           # contradiction (somme, titre/écran, HUD, reset, RC choisi…) ou note inconnue
+    bloquantes = [n for n in l.get("notes") or [] if not n.startswith(NOTES_ADMISES)]
+    somme = [n for n in bloquantes if n.startswith(PREFIXE_SOMME)]
+    if len(somme) != len(bloquantes):
+        return []                                           # contradiction (titre/écran, HUD, reset, RC choisi…) ou note inconnue
+    preuve_somme = None
+    if somme:                                               # v56 : somme GB discordante : admise seulement si le Final Score est fiable
+        preuve_somme = somme_tolerable(l, r)
+        if preuve_somme is None:
+            return []
     hud = d.get("hud_rage_count")
     if hud is not None and hud > rc:
         return []                                           # un compteur ne décroît pas
     if abs(rc - coherence_gb.attendu(final, ordonnee, config)) > r["tolerance"] or final < coherence_gb.reglages(config)["degats_min"]:
         return []
     courbe = f"courbe RC/dégâts (attendu ≈ {round(coherence_gb.attendu(final, ordonnee, config))})"
+    extra = [preuve_somme] if preuve_somme else []
     if rc in (d.get("rc_texte") or []) and _rc_stable(l, 1):
-        return [f"RC {rc} = titre/description", f"RC lu à l'écran ({d.get('rc_images') or 1} image(s))", courbe]
+        return [f"RC {rc} = titre/description", f"RC lu à l'écran ({d.get('rc_images') or 1} image(s))", courbe] + extra
     if _rc_stable(l, r["images_rc"]) and _final_stable(l, r["images_final"]):
-        return [f"RC {rc} sur {d.get('rc_images')} images", f"Final Score sur {d.get('final_images')} images", courbe]
+        return [f"RC {rc} sur {d.get('rc_images')} images", f"Final Score sur {d.get('final_images')} images", courbe] + extra
     return []
+
+
+def enrichir_titres(lectures, videos, config):
+    """v56 : rattrape les lectures déjà stockées (sans `rc_texte` multi-runs ni `degats_texte`) avec le TITRE des vidéos (`_videos.json`) :
+    tous les RC du titre (vidéo de 2 runs : « 206RC … 202RC ») et ses dégâts arrondis. N'ajoute que des valeurs ; copie les lectures."""
+    import tri1
+    from scores import degats_gb, extraire
+    sortie = []
+    for l in lectures:
+        titre = ((videos or {}).get(l.get("video_id")) or {}).get("title")
+        if not titre or not _est_results(l):
+            sortie.append(l)
+            continue
+        r = extraire(titre, "gb", config, "titre")
+        rc = set()
+        if isinstance(r, dict) and r:
+            rc = tri1.rc_candidats_texte({"score": r["valeur"], "notes": ["autres candidats : " + ", ".join(r["autres"])] if r["autres"] else []})
+        dg = degats_gb(titre, config)
+        d = dict(l.get("detail") or {})
+        if rc:
+            d["rc_texte"] = sorted(set(d.get("rc_texte") or []) | rc)
+        if dg:
+            d["degats_texte"] = sorted(set(d.get("degats_texte") or []) | {dg})
+        sortie.append({**l, "detail": d})
+    return sortie
 
 
 def appliquer(lectures, config):
