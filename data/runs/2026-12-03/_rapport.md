@@ -1,14 +1,23 @@
-# Rapport — semaine 2026-12-03 — passage classement — 2026-12-05 07:41 (Paris)
+# Rapport — semaine 2026-12-03 — passage pc-daily — 2026-12-05 08:00 (Paris)
 
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
+- Top 10 couvert : non (1 vidéo candidate au top 10 restante)
+- **Passage complet : non** (vidéos restantes à traiter)
+- Vidéos traitées ce passage : 0 · en_cours restantes : 18 (dont 6 à traiter par le PC)
+- Erreurs bloquantes : aucune
+- Lancement : planificateur
+- Durée du passage : 0 min
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
+- Sous-titres en attente : 1 avant la règle → 2 après (4 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Relectures posées (règles plus anciennes, top 10 provisoire sans Results lu) : pqw3q_sOO9U (manuelle), JypGHz1DBZg (manuelle), qXP0zbsJjxw (manuelle)
+- Résumé GB : qXP0zbsJjxw · Ahmad1195 · aucun Results lu · 205 RC à vérifier · score provisoire (titre) : 205 rc
+- Résumé GB : pqw3q_sOO9U · RaidenShadow · aucun Results lu · 347 RC sûr · fire
+- Résumé GB : qQnBHDN5Rts · Results lu (200-230 s) · pas classée
+- Résumé GB : JFo8vlAR5ac · Eden(이든) · Results lu (203-279 s) · 178 RC à vérifier · fire · contrôle GB : somme 21176041262288 ≠ Final Score 21276041261888
+- Résumé GB : rKg3N0mbB1s · SNG · Results lu (220-279 s) · 386 RC à vérifier · dark · contrôle sans Hunter Rank : boss illisible
+- Résumé GB : … et 1 autre(s) vidéo(s)
 
-## Passage pc-daily — 2026-12-05 01:28 (Paris)
-
-- **Passage complet : non** (passage refusé : un autre passage PC tourne déjà (daily (PID 10412, depuis 57 min)))
-- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
-- Erreurs bloquantes : passage refusé : un autre passage PC tourne déjà (daily (PID 10412, depuis 57 min))
-
-- Semaine : 16 en cours (dont 4 pour le PC), 8 terminée(s), 8 rejetée(s)
+- Semaine : 18 en cours (dont 6 pour le PC), 6 terminée(s), 8 rejetée(s)
 - Classements : gb 6, poc 1
 
 ## À vérifier (4)
@@ -28,4 +37,5 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- 7 vidéo(s) laissée(s) aux PC de renfort (ce PC ne lit qu'en secours)
+- 18 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
