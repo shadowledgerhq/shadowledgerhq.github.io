@@ -20,7 +20,7 @@ def monde(results_detail=None, results_notes=None, results_conf="a_verifier", re
     notes = ["lecture fusionnée (8 images)", "conflit de lecture : player_score"] if results_notes is None else results_notes
     rec = lambda team, rc, dmg: lec("nh2D", "UCS", "gb", rc, team=team, score_source="record", damage=dmg, exact=True, confidence=record_conf,
                                     detail={"total_rage_count": total, "time_left": "6d 9h", "damage_step": 1e10, "damage_exact": False}, t=2)
-    res = lec("nh2D", "UCS", "gb", 165, damage=13763121797048, exact=False, confidence=results_conf, t=270, stage=None, detail=det, notes=notes)
+    res = lec("nh2D", "UCS", "gb", 165, damage=13763121797048, exact=False, confidence=results_conf, t=270, stage=None, element="dark", element_source="titre", detail=det, notes=notes)
     return preparer([rec(1, 167, 17.28 * T), rec(2, 165, 15.55 * T), res])
 
 
