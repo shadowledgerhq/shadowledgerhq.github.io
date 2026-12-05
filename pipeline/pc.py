@@ -147,6 +147,15 @@ def est_429(e):
     return "429" in t or "too many requests" in t or "not a bot" in t or "pass-cookies" in t or "sign in to confirm" in t
 
 
+def message_erreur(stderr, n=400):
+    """05/12 : texte d'erreur d'un outil pour le rapport. yt-dlp met la cause au début de la ligne « ERROR: » (« Sign in to confirm
+    you're not a bot », « members-only », « age »…) et l'aide sur les cookies à la fin : garder les 200 derniers caractères
+    cachait la cause (capture pc-lycee). Lignes « ERROR: » d'abord, sinon la fin du texte."""
+    t = (stderr or "").strip()
+    erreurs = [l.strip() for l in t.splitlines() if l.strip().startswith("ERROR:")]
+    return (" | ".join(erreurs)[:n] if erreurs else t[-200:]).strip()
+
+
 def nature_blocage(e):
     """05/12 : nature précise du refus, pour le rapport (diagnostic : volume de requêtes ou vérification du compte/cookies)."""
     t = str(e).lower()
@@ -341,7 +350,7 @@ class Outils:
         r = self.executer(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", stdin=subprocess.DEVNULL,
                           timeout=timeout, **({"env": env} if env else {}))
         if r.returncode != 0:
-            raise RuntimeError(f"{cmd[0]} code {r.returncode} : {(r.stderr or '')[-200:].strip()}")
+            raise RuntimeError(f"{cmd[0]} code {r.returncode} : {message_erreur(r.stderr)}")
         return r.stdout
 
     def sous_titres(self, video_id, dossier):
@@ -904,13 +913,17 @@ def traiter_images(vid, meta, outils, config, lectures, pc, jour, journal=lambda
     seuil_fin = config.get("gb", {}).get("chrono_fin_s", 15)
     with tempfile.TemporaryDirectory() as tmp:
         try:
-            if ocr_debug:    # diagnostic : résolutions proposées par YouTube (`yt-dlp -F`)
+            # diagnostic : résolutions proposées par YouTube (`yt-dlp -F`). 05/12 (qXP0zbsJjxw, pc-lycee) : sonde sautée si déjà
+            # connue (une requête YouTube de moins) ; un anti-bot sur la sonde arrête la vidéo comme au téléchargement (plus « avalé »)
+            if ocr_debug and not pc.get("hauteurs"):
                 try:
                     pc["hauteurs"] = outils.hauteurs(vid)
                     journal(f"  formats disponibles : {', '.join(str(h) + 'p' for h in pc['hauteurs']) or 'inconnus'}")
-                except OutilAbsent:
+                except (OutilAbsent, pc_reseau.YoutubeOccupe):
                     raise
                 except Exception as e:
+                    if est_429(e):
+                        raise
                     journal(f"  formats non lus : {e}")
             journal("  téléchargement…")
             t_dl = horloge()
