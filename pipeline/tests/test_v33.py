@@ -64,7 +64,7 @@ def test_c_hud_egal_ou_inferieur_ne_contredit_pas():
 
 
 def _gb(vid, ch, rc, dmg, exact, jour=13):
-    return lec(vid, ch, "gb", rc, jour=jour, damage=dmg, exact=exact, detail={"damage_exact": exact})
+    return lec(vid, ch, "gb", rc, jour=jour, damage=dmg, exact=exact, element="dark", element_source="titre", detail={"damage_exact": exact})
 
 
 def test_degat_non_controle_ne_departage_pas_une_egalite_de_rc():
