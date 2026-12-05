@@ -9,9 +9,9 @@ Généré depuis `video.json` (source unique ; ne pas modifier ce fichier à la 
 Lignes de la liste :
 
 1. Le classement de la semaine / *This week's ranking*
-2. Pourquoi 17 RC doublent les dégâts / *Why 17 RC more means 2.6× damage*
+2. Pourquoi 17 RC font ×2,6 de dégâts / *Why 17 RC means 2.6× damage*
 3. Le groupe de référence / *The reference group*
-4. Ce que le GB change aux soutiens / *What GB changes for supports*
+4. Ce que le GB change aux soutiens (théorie) / *What GB changes for supports (theory)*
 
 ## 2. intro — 0-2 s (2 s, type `intro`)
 
@@ -19,7 +19,7 @@ Lignes de la liste :
 
 ## 3. titre — 2-6 s (4 s, type `titre`)
 
-**Storyboard** : Carton titre : boss, semaine, question du guide. Éléments de la semaine : Feu + Ténèbres (notice Netmarble 19/11, capture Alexis 05/12).
+**Storyboard** : Carton titre : boss, semaine, question du guide. Feu + Ténèbres : notice Netmarble 14-110997 (19/11), GameWith, écran de jeu (captures du 05/12).
 
 | t | FR | EN | Mot-clé (FR / EN) |
 | --- | --- | --- | --- |
@@ -33,29 +33,29 @@ Sources : videos/2026-12-03/gb/theorycraft.md §1
 
 | t | FR | EN | Mot-clé (FR / EN) |
 | --- | --- | --- | --- |
-| 0.3 | Willian et Ahmad1195 sont à 205 RC, tous deux en Ténèbres. | Willian and Ahmad1195 are at 205 RC, both on Dark. | 205 RC / 205 RC |
-| 5.5 | Départage non sourcé. SNG, 386 sur deux groupes, reste à vérifier. | Tie-break not sourced. SNG, 386 over two groups, still needs checking. | |
+| 0.3 | RaidenShadow mène avec 347 RC sur deux groupes. | RaidenShadow leads with 347 RC over two groups. | 347 RC / 347 RC |
+| 5.5 | SNG (386), Ahmad1195 et Eden restent à vérifier. | SNG (386), Ahmad1195 and Eden still need checking. | |
 
-Sources : data/runs/2026-12-03/gb.json (état du 05/12) ; captures d'Alexis du 05/12 (Ahmad1195)
+Sources : data/runs/2026-12-03/gb.json (relu le 05/12)
 
 ## 5. ecart — 17-27 s (10 s, type `points`)
 
-**Storyboard** : 3 cartes : 97,2 T → 37,5 T (mesuré) ; écart 17 RC ; règle « 5,8 % ≈ 1 RC » étiquetée ESTIMATION.
+**Storyboard** : 3 cartes : 97,2 T → 37,5 T (mesuré) ; écart 17 RC ; règle « 5,8 % ≈ 1 RC » : ajustement sur 9 points, Dargo seulement, extrapolation hors 172-205 RC.
 
 | t | FR | EN | Mot-clé (FR / EN) |
 | --- | --- | --- | --- |
 | 0.3 | 188 RC contre 205 : 17 RC d'écart, soit 2,6 fois plus de dégâts. | 188 RC versus 205: a 17 RC gap, 2.6 times the damage. | ×2,6 / ×2.6 |
-| 5.5 | Environ 5,8 % de dégâts de plus font un RC. Estimation. | About 5.8% more damage buys one RC. Estimate. | 1 RC ≈ 5,8 % / 1 RC ≈ 5.8% |
+| 5.5 | Environ 5,8 % de dégâts de plus font un RC (mesuré sur 172-205 RC). | About 5.8% more damage buys one RC (measured over 172-205 RC). | 1 RC ≈ 5,8 % / 1 RC ≈ 5.8% |
 
 Texte à l'écran :
 
-- Willian 205 RC : 97,2 T (non exact) / *Willian 205 RC: 97.2 T (not exact)*
+- Willian 205 RC : 97,2 T / *Willian 205 RC: 97.2 T*
 - not rimuru play 188 RC : 37,5 T / *not rimuru play 188 RC: 37.5 T*
-- +5,8 % de dégâts ≈ +1 RC (ESTIMATION, 9 points) / *+5.8% damage ≈ +1 RC (ESTIMATE, 9 points)*
+- +5,8 % de dégâts ≈ +1 RC (ajustement, Dargo seul) / *+5.8% damage ≈ +1 RC (fit, Dargo only)*
 
 Estimations : points[2]
 
-Sources : videos/2026-12-03/gb/theorycraft.md §2 ; data/runs/2026-12-03/gb.json ; data/runs/2026-12-03/_lectures.json
+Sources : videos/2026-12-03/gb/theorycraft.md §2 ; data/runs/2026-12-03/gb.json ; data/runs/2026-11-26/gb.json
 
 ## 6. build — 27-35 s (8 s, type `build`)
 
@@ -63,9 +63,9 @@ Sources : videos/2026-12-03/gb/theorycraft.md §2 ; data/runs/2026-12-03/gb.json
 
 | t | FR | EN | Mot-clé (FR / EN) |
 | --- | --- | --- | --- |
-| 0.3 | Aucun build GB lu cette semaine. On ne complète rien. | No GB build read this week. We fill in nothing. | Non lu / Not read |
+| 0.3 | Aucun build GB lu. Ahmad1195 : six chasseurs vus sur capture, à vérifier. | No GB build read. Ahmad1195: six hunters seen on a capture, to be checked. | Non lu / Not read |
 
-Sources : data/builds/ (aucun build GB 2026-12-03)
+Sources : videos/2026-12-03/gb/theorycraft.md §4 bis (captures d'Alexis, 05/12) ; data/builds/ (aucun build GB 2026-12-03)
 
 ## 7. tc_titre — 35-39 s (4 s, type `titre`)
 
@@ -88,32 +88,32 @@ Sources : videos/2026-12-03/gb/theorycraft.md §3 ; guide Netmarble p. 138 (game
 
 ## 9. tc_team — 53-77 s (24 s, type `team`)
 
-**Storyboard** : Deux colonnes (groupe A, groupe B), cases THÉORIQUE (violet pointillé) apparaissant une à une ; pas de barre de gain.
+**Storyboard** : Deux colonnes (groupe A, groupe B), cases vertes « vu, à vérifier » apparaissant une à une ; pas de barre de gain.
 
 | t | FR | EN | Mot-clé (FR / EN) |
 | --- | --- | --- | --- |
-| 0.3 | Groupe Ténèbres de slagate : deux équipes de trois, sans chasseur commun. | Slagate's Dark group: two teams of three, no shared hunter. | 2 × 3 / 2 × 3 |
+| 0.3 | Le groupe Ténèbres de slagate, probablement celui d'Ahmad1195 à 205 RC. | Slagate's Dark group, probably Ahmad1195's at 205 RC. | 2 × 3 / 2 × 3 |
 | 9.0 | Agnes Rivera reste avec Thalia : Venerata donne +20 % d'attaque à un Buster Ténèbres. | Agnes Rivera stays with Thalia: Venerata gives +20% attack to a Dark Buster. | +20 % ATQ / +20% ATK |
-| 17.0 | Gain non chiffré : aucune formule sourcée, donc aucune barre. | Gain not quantified: no sourced formula, so no bar. | |
+| 17.0 | Identification visuelle, à vérifier. Gain non chiffré, faute de formule sourcée. | Visual identification, to be checked. Gain not quantified: no sourced formula. | |
 
 Cases de l'équipe :
 
 - **Équipe A** (élément dark)
-  - hunter `Agnes Rivera` — THÉORIQUE : Buster Ténèbres : cible de Venerata (+20 % ATQ). / *Dark Buster: target of Venerata (+20% ATK).* (source : slagate.com/en/bdg/60 (maj 22/11, lu le 03/12))
-  - hunter `Sian Halat` — THÉORIQUE : Accumulateur Kamish : Dargo résiste à l'accumulation. / *Kamish accumulator: Dargo resists accumulation.* (source : slagate.com/en/bdg/60 (maj 22/11, lu le 03/12))
-  - hunter `Thalia De Rossi` — THÉORIQUE : Soutien Chair noble : garde ultime, compétence et noyau en GB. / *Noble Flesh support: keeps ultimate, skill and core in GB.* (source : slagate.com/en/bdg/60 (maj 22/11, lu le 03/12))
+  - hunter `Agnes Rivera` — observé : Buster Ténèbres : cible de Venerata (+20 % ATQ). Vu chez Ahmad1195 (à vérifier). / *Dark Buster: target of Venerata (+20% ATK). Seen on Ahmad1195 (to be checked).* (source : slagate.com/en/bdg/60 (maj 22/11, revérifié 04/12))
+  - hunter `Sian Halat` — observé : Accumulateur Kamish : Dargo résiste à l'accumulation. Vu chez Ahmad1195 (à vérifier). / *Kamish accumulator: Dargo resists accumulation. Seen on Ahmad1195 (to be checked).* (source : slagate.com/en/bdg/60 (maj 22/11, revérifié 04/12))
+  - hunter `Thalia De Rossi` — observé : Soutien Chair noble : garde ultime, compétence et noyau en GB. Vu chez Ahmad1195 (à vérifier). / *Noble Flesh support: keeps ultimate, skill and core in GB. Seen on Ahmad1195 (to be checked).* (source : slagate.com/en/bdg/60 (maj 22/11, revérifié 04/12))
 - **Équipe B** (élément dark)
-  - hunter `Harper` — THÉORIQUE : Briseur en Arrogance glorieuse. / *Breaker in Glorious Arrogance.* (source : slagate.com/en/bdg/60 (maj 22/11, lu le 03/12))
-  - hunter `Kang Taeshik` — THÉORIQUE : Accumulateur Poison bleu. / *Blue Venom accumulator.* (source : slagate.com/en/bdg/60 (maj 22/11, lu le 03/12))
-  - hunter `Lee Bora` — THÉORIQUE : Soutien : le cercle Ténèbres +10 % dure 210 s (à vérifier). / *Support: the Dark circle +10% lasts 210 s (to verify).* (source : slagate.com/en/bdg/60 (maj 22/11, lu le 03/12))
+  - hunter `Harper` — observé : Briseur en Arrogance glorieuse. Vu chez Ahmad1195 (à vérifier). / *Breaker in Glorious Arrogance. Seen on Ahmad1195 (to be checked).* (source : slagate.com/en/bdg/60 (maj 22/11, revérifié 04/12))
+  - hunter `Kang Taeshik` — observé : Accumulateur Poison bleu. Vu chez Ahmad1195 (à vérifier). / *Blue Venom accumulator. Seen on Ahmad1195 (to be checked).* (source : slagate.com/en/bdg/60 (maj 22/11, revérifié 04/12))
+  - hunter `Lee Bora` — observé : Soutien : le cercle Ténèbres +10 % dure 210 s (à vérifier). Vu chez Ahmad1195 (à vérifier). / *Support: the Dark circle +10% lasts 210 s (to verify). Seen on Ahmad1195 (to be checked).* (source : slagate.com/en/bdg/60 (maj 22/11, revérifié 04/12))
 
 Rotation : SJW Lune d'ombre + Clé de transfiguration, set Poison bleu 8 ; rotation des IA non relevée. / *SJW Shadow Moon + Transfiguration Key, Blue Venom 8 set; AI rotation not recorded.*
 
 Gain : non calculé (aucune barre estimée)
 
-Estimations : columns[*].slots[*] : choix théoriques, aucune run GB lue avec ces chasseurs (chasseurs inconnus dans data/rotations/2026-12-03)
+Estimations : columns[*].slots[*] : identification visuelle sur capture ; chasseurs inconnus dans data/rotations/2026-12-03
 
-Sources : videos/2026-12-03/gb/theorycraft.md §4 ; slagate.com/en/bdg/60 (maj 22/11/2026, lu le 03/12) ; data/db/hunters.json
+Sources : videos/2026-12-03/gb/theorycraft.md §4 ; slagate.com/en/bdg/60 (maj 22/11/2026, revérifié 04/12) ; data/db/hunters.json
 
 ## 10. tc_buffs — 77-91 s (14 s, type `barres`)
 
@@ -121,8 +121,8 @@ Sources : videos/2026-12-03/gb/theorycraft.md §4 ; slagate.com/en/bdg/60 (maj 2
 
 | t | FR | EN | Mot-clé (FR / EN) |
 | --- | --- | --- | --- |
-| 0.3 | En GB le combat dure environ trois minutes. Chaque buff doit revenir. | In GB the fight lasts about three minutes. Every buff must come back. | ≈ 3 min / ≈ 3 min |
-| 7.0 | Applauso peut couvrir 100 % du combat, Fioritura 89 % au mieux. | Applauso can cover 100% of the fight, Fioritura 89% at best. | 100 % / 89 % / 100% / 89% |
+| 0.3 | Durée du combat non sourcée, environ 3 min. Chaque buff doit revenir. | Fight length unsourced, about 3 min. Every buff must come back. | ≈ 3 min (à vérifier) / ≈ 3 min (to check) |
+| 7.0 | Plafonds théoriques : Applauso 100 %, Fioritura 89 %. | Theoretical caps: Applauso 100%, Fioritura 89%. | 100 % / 89 % / 100% / 89% |
 
 Estimations : durée du combat ≈ 3 min (non sourcée), rows[*] : présence maximale, atteinte seulement si l'IA relance dès que possible
 
@@ -134,13 +134,13 @@ Sources : videos/2026-12-03/gb/theorycraft.md §5 ; data/db/hunters.json
 
 | t | FR | EN | Mot-clé (FR / EN) |
 | --- | --- | --- | --- |
-| 0.3 | Quatre pistes. Elles sont théoriques : les runs de la semaine les confirmeront ou non. | Four leads. They are theory: this week's runs will confirm them or not. | 4 pistes / 4 leads |
+| 0.3 | Quatre pistes théoriques, à vérifier sur builds et rotations. | Four theoretical leads, to check on builds and rotations. | 4 pistes / 4 leads |
 
 Texte à l'écran :
 
 - Garder Thalia avec Agnes Rivera (Venerata). / *Keep Thalia with Agnes Rivera (Venerata).*
 - Juger un soutien GB sur ce qu'il garde, pas sur son rôle de soutien. / *Judge a GB support on what it keeps, not on its support role.*
-- Esil Radiru vaut plus en GB : cumul sans plafond (+1,5 à +2 RC, ESTIMATION). / *Esil Radiru is worth more in GB: uncapped stacking (+1.5 to +2 RC, ESTIMATE).*
+- Esil Radiru vaut plus en GB : cumul sans plafond (+1,5 à +2 RC, ESTIMATION, à vérifier). / *Esil Radiru is worth more in GB: uncapped stacking (+1.5 to +2 RC, ESTIMATE, to be checked).*
 - Mesurer le temps passé en surcharge : Dargo résiste à l'accumulation. / *Measure time spent in Overload: Dargo resists accumulation.*
 
 Estimations : points[0], points[1], points[2], points[3]
@@ -149,18 +149,21 @@ Sources : videos/2026-12-03/gb/theorycraft.md §8
 
 ## 12. limites — 105-113 s (8 s, type `points`)
 
-**Storyboard** : 4 lignes de limites.
+**Storyboard** : 5 lignes de limites.
 
 | t | FR | EN |
 | --- | --- | --- |
-| 0.3 | Pas de build lu, pas de chasseur identifié, scores à vérifier. Cette vidéo n'est pas publiable. | No build read, no hunter identified, scores to check. This video is not publishable. |
+| 0.3 | Pas de build lu, chasseurs des rotations inconnus, trois scores à vérifier. Non publiable. | No build read, rotation hunters unknown, three scores to check. Not publishable. |
 
 Texte à l'écran :
 
 - Aucun build GB lu / *No GB build read*
 - Chasseurs des rotations inconnus / *Rotation hunters unknown*
-- SNG, Eden : scores à vérifier / *SNG, Eden: scores to check*
-- Chasseurs d'Ahmad1195 : identifiés à l'œil / *Ahmad1195's hunters: identified by eye*
+- SNG, Ahmad1195, Eden : scores à vérifier / *SNG, Ahmad1195, Eden: scores to check*
+- 172 RC de Raiden : lu dans un titre / *Raiden's 172 RC: read in a title*
+- Durée du combat et départage : non sourcés / *Fight length and tie-break: unsourced*
+
+Sources : videos/2026-12-03/gb/theorycraft.md ; data/rotations/2026-12-03/_rapport.md
 
 ## 13. outro — 113-118 s (5 s, type `outro`)
 

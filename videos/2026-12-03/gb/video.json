@@ -32,8 +32,8 @@
     },
     {
      "n": 2,
-     "fr": "Pourquoi 17 RC doublent les dégâts",
-     "en": "Why 17 RC more means 2.6× damage"
+     "fr": "Pourquoi 17 RC font ×2,6 de dégâts",
+     "en": "Why 17 RC means 2.6× damage"
     },
     {
      "n": 3,
@@ -42,8 +42,8 @@
     },
     {
      "n": 4,
-     "fr": "Ce que le GB change aux soutiens",
-     "en": "What GB changes for supports"
+     "fr": "Ce que le GB change aux soutiens (théorie)",
+     "en": "What GB changes for supports (theory)"
     }
    ],
    "estimates": [],
@@ -72,8 +72,8 @@
     "en": "Guild Boss · Dargo"
    },
    "subtitle": {
-    "fr": "Éléments recommandés : Ténèbres + Feu (écran de jeu)",
-    "en": "Recommended elements: Dark + Fire (in-game screen)"
+    "fr": "Faiblesses de la semaine : Feu + Ténèbres (confirmé)",
+    "en": "This week's weaknesses: Fire + Dark (confirmed)"
    },
    "narration": [
     {
@@ -86,7 +86,7 @@
      }
     }
    ],
-   "storyboard": "Carton titre : boss, semaine, question du guide. Éléments de la semaine : Feu + Ténèbres (notice Netmarble 19/11, capture Alexis 05/12).",
+   "storyboard": "Carton titre : boss, semaine, question du guide. Feu + Ténèbres : notice Netmarble 14-110997 (19/11), GameWith, écran de jeu (captures du 05/12).",
    "sources": [
     "videos/2026-12-03/gb/theorycraft.md §1"
    ]
@@ -96,8 +96,8 @@
    "type": "tableau",
    "duration": 11,
    "title": {
-    "fr": "Top 4 sûr + à vérifier",
-    "en": "Confirmed top 4 + to check"
+    "fr": "Top 5",
+    "en": "Top 5"
    },
    "columns": [
     {
@@ -129,24 +129,24 @@
    "rows": [
     {
      "rang": 1,
+     "joueur": "RaidenShadow",
+     "rc": 347,
+     "degats": null,
+     "etat": "sur",
+     "note": {
+      "fr": "175 Feu + 172 Ténèbres (le 172 vient du titre)",
+      "en": "175 Fire + 172 Dark (172 is from the title)"
+     }
+    },
+    {
+     "rang": 2,
      "joueur": "Willian",
      "rc": 205,
      "degats": 97203285808788,
      "etat": "sur",
      "note": {
-      "fr": "Ténèbres (titre) · RC lu sur une seule image",
-      "en": "Dark (title) · RC read on a single frame"
-     }
-    },
-    {
-     "rang": 1,
-     "joueur": "Ahmad1195",
-     "rc": 205,
-     "degats": 96364870583862,
-     "etat": "sur",
-     "note": {
-      "fr": "Ténèbres · captures d'Alexis",
-      "en": "Dark · Alexis's screenshots"
+      "fr": "Ténèbres ; 2e groupe (202, titre) non additionné",
+      "en": "Dark; 2nd group (202, title) not added"
      }
     },
     {
@@ -156,57 +156,67 @@
      "degats": 37505021315659,
      "etat": "sur",
      "note": {
-      "fr": "Ténèbres · vérifié sur Results",
-      "en": "Dark · checked on Results"
+      "fr": "Ténèbres ; captures d'Alexis",
+      "en": "Dark; Alexis's captures"
      }
     },
     {
-     "rang": 4,
-     "joueur": "RaidenShadow",
-     "rc": 175,
-     "degats": 18045346236195,
-     "etat": "sur",
-     "note": {
-      "fr": "Feu (titre) · vérifié sur Results",
-      "en": "Fire (title) · checked on Results"
-     }
-    },
-    {
-     "rang": "–",
+     "rang": null,
      "joueur": "SNG",
      "rc": 386,
      "degats": null,
      "etat": "a_verifier",
      "note": {
-      "fr": "2 groupes : Ténèbres 195 + Feu 191",
-      "en": "2 groups: Dark 195 + Fire 191"
+      "fr": "195 + 191 ; Final Score Ténèbres mal lu",
+      "en": "195 + 191; Dark Final Score misread"
+     }
+    },
+    {
+     "rang": null,
+     "joueur": "Ahmad1195",
+     "rc": 205,
+     "degats": 96364870583862,
+     "etat": "a_verifier",
+     "note": {
+      "fr": "Ténèbres ; 1 seul groupe vu",
+      "en": "Dark; one group seen"
+     }
+    },
+    {
+     "rang": null,
+     "joueur": "Eden(이든)",
+     "rc": 178,
+     "degats": 21276041261888,
+     "etat": "a_verifier",
+     "note": {
+      "fr": "Feu ; somme des scores ≠ Final Score",
+      "en": "Fire; score sum ≠ Final Score"
      }
     }
    ],
    "footnote": {
-    "fr": "Seules les runs sûres ont un rang ; égalité à 205, départage non sourcé. Willian Feu 202 (titre) non additionné. Eden(이든) 178 RC : à vérifier.",
-    "en": "Only confirmed runs are ranked; tie at 205, tie-break not sourced. Willian Fire 202 (title) not added. Eden(이든) 178 RC: to check."
+    "fr": "Seules les runs filmées comptent. Lignes sans rang : à vérifier, non classées. Départage à égalité : règle non sourcée.",
+    "en": "One run per player; only filmed runs count. SNG (386 RC, two groups, title) not shown: to be checked."
    },
    "narration": [
     {
      "t": 0.3,
-     "fr": "Willian et Ahmad1195 sont à 205 RC, tous deux en Ténèbres.",
-     "en": "Willian and Ahmad1195 are at 205 RC, both on Dark.",
+     "fr": "RaidenShadow mène avec 347 RC sur deux groupes.",
+     "en": "RaidenShadow leads with 347 RC over two groups.",
      "kw": {
-      "fr": "205 RC",
-      "en": "205 RC"
+      "fr": "347 RC",
+      "en": "347 RC"
      }
     },
     {
      "t": 5.5,
-     "fr": "Départage non sourcé. SNG, 386 sur deux groupes, reste à vérifier.",
-     "en": "Tie-break not sourced. SNG, 386 over two groups, still needs checking."
+     "fr": "SNG (386), Ahmad1195 et Eden restent à vérifier.",
+     "en": "SNG (386), Ahmad1195 and Eden still need checking."
     }
    ],
    "storyboard": "Tableau top 5 : RC (accent), dégâts ; lignes « à vérifier » en rouge, ex aequo au même rang.",
    "sources": [
-    "data/runs/2026-12-03/gb.json (état du 05/12)",
-    "captures d'Alexis du 05/12 (Ahmad1195)"
+    "data/runs/2026-12-03/gb.json (relu le 05/12)"
    ]
   },
   {
@@ -219,16 +229,16 @@
    },
    "points": [
     {
-     "fr": "Willian 205 RC : 97,2 T (non exact)",
-     "en": "Willian 205 RC: 97.2 T (not exact)"
+     "fr": "Willian 205 RC : 97,2 T",
+     "en": "Willian 205 RC: 97.2 T"
     },
     {
      "fr": "not rimuru play 188 RC : 37,5 T",
      "en": "not rimuru play 188 RC: 37.5 T"
     },
     {
-     "fr": "+5,8 % de dégâts ≈ +1 RC (ESTIMATION, 9 points)",
-     "en": "+5.8% damage ≈ +1 RC (ESTIMATE, 9 points)"
+     "fr": "+5,8 % de dégâts ≈ +1 RC (ajustement, Dargo seul)",
+     "en": "+5.8% damage ≈ +1 RC (fit, Dargo only)"
     }
    ],
    "estimates": [
@@ -246,19 +256,19 @@
     },
     {
      "t": 5.5,
-     "fr": "Environ 5,8 % de dégâts de plus font un RC. Estimation.",
-     "en": "About 5.8% more damage buys one RC. Estimate.",
+     "fr": "Environ 5,8 % de dégâts de plus font un RC (mesuré sur 172-205 RC).",
+     "en": "About 5.8% more damage buys one RC (measured over 172-205 RC).",
      "kw": {
       "fr": "1 RC ≈ 5,8 %",
       "en": "1 RC ≈ 5.8%"
      }
     }
    ],
-   "storyboard": "3 cartes : 97,2 T → 37,5 T (mesuré) ; écart 17 RC ; règle « 5,8 % ≈ 1 RC » étiquetée ESTIMATION.",
+   "storyboard": "3 cartes : 97,2 T → 37,5 T (mesuré) ; écart 17 RC ; règle « 5,8 % ≈ 1 RC » : ajustement sur 9 points, Dargo seulement, extrapolation hors 172-205 RC.",
    "sources": [
     "videos/2026-12-03/gb/theorycraft.md §2",
     "data/runs/2026-12-03/gb.json",
-    "data/runs/2026-12-03/_lectures.json"
+    "data/runs/2026-11-26/gb.json"
    ]
   },
   {
@@ -266,35 +276,43 @@
    "type": "build",
    "duration": 8,
    "title": {
-    "fr": "Les deux groupes du top 3",
-    "en": "The top 3 groups"
+    "fr": "Groupe Ténèbres d'Ahmad1195",
+    "en": "Ahmad1195's Dark group"
    },
    "subtitle": {
-    "fr": "Non lu : rien n'est complété",
-    "en": "Not read: nothing is filled in"
+    "fr": "Capture du 05/12 : rien d'autre n'est complété",
+    "en": "05/12 capture: nothing else is filled in"
    },
    "columns": [
     {
      "head": {
-      "fr": "Groupe 1",
-      "en": "Group 1"
+      "fr": "Ahmad1195 · équipe A (probable)",
+      "en": "Ahmad1195 · team A (probable)"
      },
      "items": [
       {
-       "fr": "6 chasseurs + SJW : non lus",
-       "en": "6 hunters + SJW: not read"
+       "fr": "Thalia De Rossi, Sian Halat, Agnes Rivera",
+       "en": "Thalia De Rossi, Sian Halat, Agnes Rivera"
+      },
+      {
+       "fr": "Identification visuelle, à vérifier",
+       "en": "Visual identification, to be checked"
       }
      ]
     },
     {
      "head": {
-      "fr": "Groupe 2",
-      "en": "Group 2"
+      "fr": "Ahmad1195 · équipe B (probable)",
+      "en": "Ahmad1195 · team B (probable)"
      },
      "items": [
       {
-       "fr": "6 chasseurs + SJW : non lus",
-       "en": "6 hunters + SJW: not read"
+       "fr": "Lee Bora, Kang Taeshik, Harper",
+       "en": "Lee Bora, Kang Taeshik, Harper"
+      },
+      {
+       "fr": "Armes et sets de SJW : non lus",
+       "en": "SJW weapons and sets: not read"
       }
      ]
     }
@@ -302,8 +320,8 @@
    "narration": [
     {
      "t": 0.3,
-     "fr": "Aucun build GB lu cette semaine. On ne complète rien.",
-     "en": "No GB build read this week. We fill in nothing.",
+     "fr": "Aucun build GB lu. Ahmad1195 : six chasseurs vus sur capture, à vérifier.",
+     "en": "No GB build read. Ahmad1195: six hunters seen on a capture, to be checked.",
      "kw": {
       "fr": "Non lu",
       "en": "Not read"
@@ -312,6 +330,7 @@
    ],
    "storyboard": "2 colonnes grisées : groupe 1, groupe 2, « 6 chasseurs + SJW : non lus ».",
    "sources": [
+    "videos/2026-12-03/gb/theorycraft.md §4 bis (captures d'Alexis, 05/12)",
     "data/builds/ (aucun build GB 2026-12-03)"
    ]
   },
@@ -405,34 +424,34 @@
     },
     {
      "rang": 3,
+     "h": "Jerim Yung (Feu)",
+     "perdu": {
+      "fr": "Pénétration SJW +12 %, surcharge Feu +30 %",
+      "en": "SJW penetration +12%, Fire Overload +30%"
+     },
+     "garde": {
+      "fr": "Ultime et compétences : perd le moins",
+      "en": "Ultimate and skills: loses the least"
+     },
+     "etat": "a_verifier"
+    },
+    {
+     "rang": 4,
      "h": "Esil Radiru",
      "perdu": {
       "fr": "Bonus de soutien sur SJW",
       "en": "Support bonus on SJW"
      },
      "garde": {
-      "fr": "+3 % ATQ par allié Feu, sans plafond en GB",
-      "en": "+3% ATK per Fire ally, uncapped in GB"
-     },
-     "etat": "a_verifier"
-    },
-    {
-     "rang": 4,
-     "h": "Jerim Yung",
-     "perdu": {
-      "fr": "Pénétration SJW +12 %, surcharge Feu +30 %",
-      "en": "SJW penetration +12%, Fire Overload +30%"
-     },
-     "garde": {
-      "fr": "Holy Bond et Prière (ultime), Marque (compétence 1)",
-      "en": "Holy Bond and Prayer (ultimate), Mark (skill 1)"
+      "fr": "+3 % ATQ par allié Feu, sans plafond",
+      "en": "+3% ATK per Fire ally, uncapped"
      },
      "etat": "a_verifier"
     }
    ],
    "footnote": {
-    "fr": "Valeurs A0, textes du wiki. Esil : cumul GB par allié (texte du jeu) ; 3 ou 6 alliés comptés, à vérifier. Jerim Yung = Jung Yerim (nom à confirmer).",
-    "en": "A0 values, wiki texts. Esil: GB per-ally stacking (game text); 3 or 6 allies counted, to verify. Jerim Yung = Jung Yerim (name to confirm)."
+    "fr": "Valeurs A0. Jerim Yung = Jung Yerim du wiki (nom à confirmer). Esil Radiru : « par allié » contre « passif = équipe » du guide, à vérifier sur vidéo.",
+    "en": "A0 values. Esil Radiru: “per ally” vs the guide's “passive = team”, to verify on video."
    },
    "narration": [
     {
@@ -481,32 +500,41 @@
       {
        "role": "hunter",
        "id": "Agnes Rivera",
-       "etat": "choix",
+       "etat": "observe",
+       "seen_in": [
+        "gb-2026-12-03-qXP0zbsJjxw (capture, identification visuelle)"
+       ],
        "why": {
-        "fr": "Buster Ténèbres : cible de Venerata (+20 % ATQ).",
-        "en": "Dark Buster: target of Venerata (+20% ATK)."
+        "fr": "Buster Ténèbres : cible de Venerata (+20 % ATQ). Vu chez Ahmad1195 (à vérifier).",
+        "en": "Dark Buster: target of Venerata (+20% ATK). Seen on Ahmad1195 (to be checked)."
        },
-       "source": "slagate.com/en/bdg/60 (maj 22/11, lu le 03/12)"
+       "source": "slagate.com/en/bdg/60 (maj 22/11, revérifié 04/12)"
       },
       {
        "role": "hunter",
        "id": "Sian Halat",
-       "etat": "choix",
+       "etat": "observe",
+       "seen_in": [
+        "gb-2026-12-03-qXP0zbsJjxw (capture, identification visuelle)"
+       ],
        "why": {
-        "fr": "Accumulateur Kamish : Dargo résiste à l'accumulation.",
-        "en": "Kamish accumulator: Dargo resists accumulation."
+        "fr": "Accumulateur Kamish : Dargo résiste à l'accumulation. Vu chez Ahmad1195 (à vérifier).",
+        "en": "Kamish accumulator: Dargo resists accumulation. Seen on Ahmad1195 (to be checked)."
        },
-       "source": "slagate.com/en/bdg/60 (maj 22/11, lu le 03/12)"
+       "source": "slagate.com/en/bdg/60 (maj 22/11, revérifié 04/12)"
       },
       {
        "role": "hunter",
        "id": "Thalia De Rossi",
-       "etat": "choix",
+       "etat": "observe",
+       "seen_in": [
+        "gb-2026-12-03-qXP0zbsJjxw (capture, identification visuelle)"
+       ],
        "why": {
-        "fr": "Soutien Chair noble : garde ultime, compétence et noyau en GB.",
-        "en": "Noble Flesh support: keeps ultimate, skill and core in GB."
+        "fr": "Soutien Chair noble : garde ultime, compétence et noyau en GB. Vu chez Ahmad1195 (à vérifier).",
+        "en": "Noble Flesh support: keeps ultimate, skill and core in GB. Seen on Ahmad1195 (to be checked)."
        },
-       "source": "slagate.com/en/bdg/60 (maj 22/11, lu le 03/12)"
+       "source": "slagate.com/en/bdg/60 (maj 22/11, revérifié 04/12)"
       }
      ]
     },
@@ -520,32 +548,41 @@
       {
        "role": "hunter",
        "id": "Harper",
-       "etat": "choix",
+       "etat": "observe",
+       "seen_in": [
+        "gb-2026-12-03-qXP0zbsJjxw (capture, identification visuelle)"
+       ],
        "why": {
-        "fr": "Briseur en Arrogance glorieuse.",
-        "en": "Breaker in Glorious Arrogance."
+        "fr": "Briseur en Arrogance glorieuse. Vu chez Ahmad1195 (à vérifier).",
+        "en": "Breaker in Glorious Arrogance. Seen on Ahmad1195 (to be checked)."
        },
-       "source": "slagate.com/en/bdg/60 (maj 22/11, lu le 03/12)"
+       "source": "slagate.com/en/bdg/60 (maj 22/11, revérifié 04/12)"
       },
       {
        "role": "hunter",
        "id": "Kang Taeshik",
-       "etat": "choix",
+       "etat": "observe",
+       "seen_in": [
+        "gb-2026-12-03-qXP0zbsJjxw (capture, identification visuelle)"
+       ],
        "why": {
-        "fr": "Accumulateur Poison bleu.",
-        "en": "Blue Venom accumulator."
+        "fr": "Accumulateur Poison bleu. Vu chez Ahmad1195 (à vérifier).",
+        "en": "Blue Venom accumulator. Seen on Ahmad1195 (to be checked)."
        },
-       "source": "slagate.com/en/bdg/60 (maj 22/11, lu le 03/12)"
+       "source": "slagate.com/en/bdg/60 (maj 22/11, revérifié 04/12)"
       },
       {
        "role": "hunter",
        "id": "Lee Bora",
-       "etat": "choix",
+       "etat": "observe",
+       "seen_in": [
+        "gb-2026-12-03-qXP0zbsJjxw (capture, identification visuelle)"
+       ],
        "why": {
-        "fr": "Soutien : le cercle Ténèbres +10 % dure 210 s (à vérifier).",
-        "en": "Support: the Dark circle +10% lasts 210 s (to verify)."
+        "fr": "Soutien : le cercle Ténèbres +10 % dure 210 s (à vérifier). Vu chez Ahmad1195 (à vérifier).",
+        "en": "Support: the Dark circle +10% lasts 210 s (to verify). Seen on Ahmad1195 (to be checked)."
        },
-       "source": "slagate.com/en/bdg/60 (maj 22/11, lu le 03/12)"
+       "source": "slagate.com/en/bdg/60 (maj 22/11, revérifié 04/12)"
       }
      ]
     }
@@ -556,13 +593,13 @@
    },
    "gain": null,
    "estimates": [
-    "columns[*].slots[*] : choix théoriques, aucune run GB lue avec ces chasseurs (chasseurs inconnus dans data/rotations/2026-12-03)"
+    "columns[*].slots[*] : identification visuelle sur capture ; chasseurs inconnus dans data/rotations/2026-12-03"
    ],
    "narration": [
     {
      "t": 0.3,
-     "fr": "Groupe Ténèbres de slagate : deux équipes de trois, sans chasseur commun.",
-     "en": "Slagate's Dark group: two teams of three, no shared hunter.",
+     "fr": "Le groupe Ténèbres de slagate, probablement celui d'Ahmad1195 à 205 RC.",
+     "en": "Slagate's Dark group, probably Ahmad1195's at 205 RC.",
      "kw": {
       "fr": "2 × 3",
       "en": "2 × 3"
@@ -579,14 +616,14 @@
     },
     {
      "t": 17.0,
-     "fr": "Gain non chiffré : aucune formule sourcée, donc aucune barre.",
-     "en": "Gain not quantified: no sourced formula, so no bar."
+     "fr": "Identification visuelle, à vérifier. Gain non chiffré, faute de formule sourcée.",
+     "en": "Visual identification, to be checked. Gain not quantified: no sourced formula."
     }
    ],
-   "storyboard": "Deux colonnes (groupe A, groupe B), cases THÉORIQUE (violet pointillé) apparaissant une à une ; pas de barre de gain.",
+   "storyboard": "Deux colonnes (groupe A, groupe B), cases vertes « vu, à vérifier » apparaissant une à une ; pas de barre de gain.",
    "sources": [
     "videos/2026-12-03/gb/theorycraft.md §4",
-    "slagate.com/en/bdg/60 (maj 22/11/2026, lu le 03/12)",
+    "slagate.com/en/bdg/60 (maj 22/11/2026, revérifié 04/12)",
     "data/db/hunters.json"
    ]
   },
@@ -663,17 +700,17 @@
    "narration": [
     {
      "t": 0.3,
-     "fr": "En GB le combat dure environ trois minutes. Chaque buff doit revenir.",
-     "en": "In GB the fight lasts about three minutes. Every buff must come back.",
+     "fr": "Durée du combat non sourcée, environ 3 min. Chaque buff doit revenir.",
+     "en": "Fight length unsourced, about 3 min. Every buff must come back.",
      "kw": {
-      "fr": "≈ 3 min",
-      "en": "≈ 3 min"
+      "fr": "≈ 3 min (à vérifier)",
+      "en": "≈ 3 min (to check)"
      }
     },
     {
      "t": 7.0,
-     "fr": "Applauso peut couvrir 100 % du combat, Fioritura 89 % au mieux.",
-     "en": "Applauso can cover 100% of the fight, Fioritura 89% at best.",
+     "fr": "Plafonds théoriques : Applauso 100 %, Fioritura 89 %.",
+     "en": "Theoretical caps: Applauso 100%, Fioritura 89%.",
      "kw": {
       "fr": "100 % / 89 %",
       "en": "100% / 89%"
@@ -704,8 +741,8 @@
      "en": "Judge a GB support on what it keeps, not on its support role."
     },
     {
-     "fr": "Esil Radiru vaut plus en GB : cumul sans plafond (+1,5 à +2 RC, ESTIMATION).",
-     "en": "Esil Radiru is worth more in GB: uncapped stacking (+1.5 to +2 RC, ESTIMATE)."
+     "fr": "Esil Radiru vaut plus en GB : cumul sans plafond (+1,5 à +2 RC, ESTIMATION, à vérifier).",
+     "en": "Esil Radiru is worth more in GB: uncapped stacking (+1.5 to +2 RC, ESTIMATE, to be checked)."
     },
     {
      "fr": "Mesurer le temps passé en surcharge : Dargo résiste à l'accumulation.",
@@ -721,8 +758,8 @@
    "narration": [
     {
      "t": 0.3,
-     "fr": "Quatre pistes. Elles sont théoriques : les runs de la semaine les confirmeront ou non.",
-     "en": "Four leads. They are theory: this week's runs will confirm them or not.",
+     "fr": "Quatre pistes théoriques, à vérifier sur builds et rotations.",
+     "en": "Four theoretical leads, to check on builds and rotations.",
      "kw": {
       "fr": "4 pistes",
       "en": "4 leads"
@@ -752,23 +789,30 @@
      "en": "Rotation hunters unknown"
     },
     {
-     "fr": "SNG, Eden : scores à vérifier",
-     "en": "SNG, Eden: scores to check"
+     "fr": "SNG, Ahmad1195, Eden : scores à vérifier",
+     "en": "SNG, Ahmad1195, Eden: scores to check"
     },
     {
-     "fr": "Chasseurs d'Ahmad1195 : identifiés à l'œil",
-     "en": "Ahmad1195's hunters: identified by eye"
+     "fr": "172 RC de Raiden : lu dans un titre",
+     "en": "Raiden's 172 RC: read in a title"
+    },
+    {
+     "fr": "Durée du combat et départage : non sourcés",
+     "en": "Fight length and tie-break: unsourced"
     }
    ],
    "narration": [
     {
      "t": 0.3,
-     "fr": "Pas de build lu, pas de chasseur identifié, scores à vérifier. Cette vidéo n'est pas publiable.",
-     "en": "No build read, no hunter identified, scores to check. This video is not publishable."
+     "fr": "Pas de build lu, chasseurs des rotations inconnus, trois scores à vérifier. Non publiable.",
+     "en": "No build read, rotation hunters unknown, three scores to check. Not publishable."
     }
    ],
-   "storyboard": "4 lignes de limites.",
-   "sources": []
+   "storyboard": "5 lignes de limites.",
+   "sources": [
+    "videos/2026-12-03/gb/theorycraft.md",
+    "data/rotations/2026-12-03/_rapport.md"
+   ]
   },
   {
    "id": "outro",
@@ -783,8 +827,8 @@
     "en": "@shadowledger_hq · shadowledgerhq.github.io · Full ranking on the website"
    },
    "credits": {
-    "fr": "Runs : Willian, not rimuru play, RaidenShadow, SNG, Ahmad1195, Eden(이든) (YouTube). Merci à eux.",
-    "en": "Runs: Willian, not rimuru play, RaidenShadow, SNG, Ahmad1195, Eden(이든) (YouTube). Thanks to them."
+    "fr": "Runs : RaidenShadow, Willian, not rimuru play, SNG, Ahmad1195, Eden(이든) (YouTube). Merci à eux.",
+    "en": "Runs: RaidenShadow, Willian, not rimuru play, SNG, Ahmad1195, Eden(이든) (YouTube). Thanks to them."
    },
    "cta": {
     "fr": "Suis le classement chaque semaine",
@@ -807,5 +851,5 @@
   "outro_duration": 3,
   "note": "Clip vertical 1080 × 1920, 61-180 s, zone sûre RESEAUX.md §4.1."
  },
- "note": "Brouillon du 04/12/2026 d'après les runs de la semaine 03/12 (état du 04/12) et videos/2026-12-03/gb/theorycraft.md. Aucune publication sans feu vert d'Alexis. Scène timeline omise : chasseurs des rotations inconnus."
+ "note": "Mis à jour le 05/12/2026 d'après les runs de la semaine 03/12 (gb.json relu le 05/12) et videos/2026-12-03/gb/theorycraft.md. Aucune publication sans feu vert d'Alexis. Scène timeline omise : chasseurs des rotations inconnus."
 }
