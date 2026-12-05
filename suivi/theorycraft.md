@@ -1,4 +1,4 @@
-# SUIVI — 3 Theorycraft & vidéos — 2026-12-03 (après-midi)
+# SUIVI — 3 Theorycraft & vidéos — 2026-12-05
 ## Fait
 - SPEC_ROTATION v2.2 vérifiée par Code (a-923 : 24 → 8 événements ; masque du portrait au centre)
 - Gabarit vidéo v1 (`videos/GABARIT.md`) ; `video.json` = source unique ; `script.md` généré ; prototype de rendu (`videos/_prototype/`)
@@ -21,8 +21,7 @@
 - mp4 BOT 26/11 avec theorycraft rendus (fichiers du projet) ; reste : `team` vertical sous le mot-clé → Code. SPEC_OPTIM v2 (`videos/_optim/`, inventaire de tous les leviers de la base) envoyée à Code le 03/12
 - Optim v2 lue (03/12) : modèle non fidèle (12,7 s), seuls des Δ relatifs tiennent ; équipe Thalia : −0,33 s médian, non démontré
 - Theorycraft chiffré (03/12) : theorycraft.md §8 rotation à la seconde (M/S/E), §9 chaque changement chiffré ; scènes `tc_rotation` et `tc_changements` (5 lignes max avec note) ; mp4 horizontal 191 s rendus. Attendu : Lee Bora au simulateur (Code §8), valeur Beste (BDD §9)
-- GB Dargo semaine 03/12 (Feu + Ténèbres) : `videos/2026-12-03/gb/theorycraft.md` ; règle GB (ni QTE ni soutien des chasseurs) → Thalia garde plus que Lee Bora ; conversion ≈ +5,8 % dégâts = +1 RC (13 points 26/11 + 03/12, revue 04/12) ; classement 03/12 : Ténèbres > Feu de 3 RC chez Willian, écart de compte ×2,6 entre 205 et 188 ; Jerim Yung absent de la base (→ BDD)
-- POC paliers : `videos/2026-12-03/poc/theorycraft.md` (faiblesse partout, PV partagés) ; données = titres seuls ; slagate POC d'avant refonte
+- GB/POC 03/12 relus le 05/12 contre gb.json/poc.json : SNG 386 (Eau 195 + Feu 191) et Eden 178 ajoutés (à vérifier), Ahmad1195 non classé (titre, équipe Eau au HUD : semaine précédente ?), conversion +5,8 % = +1 RC sur 9 points (5 écrans), Jerim Yung = Jung Yerim dans la base ; POC : 1 vidéo palier 4 (à vérifier) ; video.json + script.md régénérés
 - SPEC_OPTIM §8 (POC/GB, dégâts en temps fixe) → Code, à coder après relevés PC ; BOT §9 : Lee Bora −0,89 s non robuste
 ## Besoin d'Alexis
 - Avis sur la vidéo d'essai (rythme, lisibilité)

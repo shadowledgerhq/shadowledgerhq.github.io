@@ -72,8 +72,8 @@
     "en": "Guild Boss · Dargo"
    },
    "subtitle": {
-    "fr": "Éléments de la semaine : Feu + Ténèbres (à vérifier)",
-    "en": "This week's elements: Fire + Dark (to be checked)"
+    "fr": "Éléments de la semaine : Feu + Ténèbres (titres des joueurs, à vérifier en jeu)",
+    "en": "This week's elements: Fire + Dark (from players' titles, to be checked in game)"
    },
    "narration": [
     {
@@ -96,8 +96,8 @@
    "type": "tableau",
    "duration": 11,
    "title": {
-    "fr": "Top 5",
-    "en": "Top 5"
+    "fr": "Top 3 sûr + à vérifier",
+    "en": "Confirmed top 3 + to check"
    },
    "columns": [
     {
@@ -134,64 +134,64 @@
      "degats": 97203285808788,
      "etat": "sur",
      "note": {
-      "fr": "Dark · RC lu sur une seule image",
-      "en": "Dark · RC read on a single frame"
+      "fr": "Ténèbres (titre) · RC lu sur une seule image",
+      "en": "Dark (title) · RC read on a single frame"
      }
     },
     {
-     "rang": 1,
-     "joueur": "Ahmad1195",
-     "rc": 205,
-     "degats": 96300000000000,
-     "etat": "a_verifier",
-     "note": {
-      "fr": "lu dans le titre",
-      "en": "read in the title"
-     }
-    },
-    {
-     "rang": 3,
+     "rang": 2,
      "joueur": "not rimuru play",
      "rc": 188,
      "degats": 37505021315659,
      "etat": "sur",
      "note": {
-      "fr": "vérifié sur Results",
-      "en": "checked on Results"
+      "fr": "Ténèbres · vérifié sur Results",
+      "en": "Dark · checked on Results"
      }
     },
     {
-     "rang": 4,
-     "joueur": "Eden(이든)",
-     "rc": 178,
-     "degats": null,
-     "etat": "a_verifier",
-     "note": {
-      "fr": "lu dans la description",
-      "en": "read in the description"
-     }
-    },
-    {
-     "rang": 5,
+     "rang": 3,
      "joueur": "RaidenShadow",
      "rc": 175,
      "degats": 18045346236195,
      "etat": "sur",
      "note": {
-      "fr": "vérifié sur Results",
-      "en": "checked on Results"
+      "fr": "Feu (titre) · vérifié sur Results",
+      "en": "Fire (title) · checked on Results"
+     }
+    },
+    {
+     "rang": "–",
+     "joueur": "SNG",
+     "rc": 386,
+     "degats": null,
+     "etat": "a_verifier",
+     "note": {
+      "fr": "2 groupes : Eau 195 + Feu 191",
+      "en": "2 groups: Water 195 + Fire 191"
+     }
+    },
+    {
+     "rang": "–",
+     "joueur": "Ahmad1195",
+     "rc": 205,
+     "degats": 96300000000000,
+     "etat": "a_verifier",
+     "note": {
+      "fr": "titre seulement · équipe Eau au HUD",
+      "en": "title only · Water team on HUD"
      }
     }
    ],
    "footnote": {
-    "fr": "Une seule run par joueur ; seules les runs filmées comptent. SNG (386 RC, deux groupes, titre) non affiché : à vérifier.",
-    "en": "One run per player; only filmed runs count. SNG (386 RC, two groups, title) not shown: to be checked."
+    "fr": "Seules les runs sûres ont un rang. Willian Feu 202 (titre) non additionné. Eden(이든) 178 RC : à vérifier. Départage des égalités : non sourcé.",
+    "en": "Only confirmed runs are ranked. Willian Fire 202 (title) not added. Eden(이든) 178 RC: to check. Tie-break rule: not sourced."
    },
    "narration": [
     {
      "t": 0.3,
-     "fr": "Willian et Ahmad1195 sont à 205 RC. Les dégâts départagent.",
-     "en": "Willian and Ahmad1195 are at 205 RC. Damage breaks the tie.",
+     "fr": "Willian est premier avec 205 RC, lu à l'écran.",
+     "en": "Willian is first with 205 RC, read on screen.",
      "kw": {
       "fr": "205 RC",
       "en": "205 RC"
@@ -199,13 +199,14 @@
     },
     {
      "t": 5.5,
-     "fr": "Seul Willian est lu à l'écran. Ahmad reste à vérifier.",
-     "en": "Only Willian is read on screen. Ahmad still needs checking."
+     "fr": "SNG, 386 sur deux groupes, et Ahmad1195 restent à vérifier.",
+     "en": "SNG, 386 over two groups, and Ahmad1195 still need checking."
     }
    ],
    "storyboard": "Tableau top 5 : RC (accent), dégâts ; lignes « à vérifier » en rouge, ex aequo au même rang.",
    "sources": [
-    "data/runs/2026-12-03/gb.json (état du 04/12)"
+    "data/runs/2026-12-03/gb.json (état du 05/12)",
+    "data/runs/2026-12-03/_lectures.json"
    ]
   },
   {
@@ -226,8 +227,8 @@
      "en": "not rimuru play 188 RC: 37.5 T"
     },
     {
-     "fr": "+5,5 % de dégâts ≈ +1 RC (ESTIMATION)",
-     "en": "+5.5% damage ≈ +1 RC (ESTIMATE)"
+     "fr": "+5,8 % de dégâts ≈ +1 RC (ESTIMATION, 9 points)",
+     "en": "+5.8% damage ≈ +1 RC (ESTIMATE, 9 points)"
     }
    ],
    "estimates": [
@@ -245,19 +246,19 @@
     },
     {
      "t": 5.5,
-     "fr": "Environ 5,5 % de dégâts de plus font un RC. Estimation.",
-     "en": "About 5.5% more damage buys one RC. Estimate.",
+     "fr": "Environ 5,8 % de dégâts de plus font un RC. Estimation.",
+     "en": "About 5.8% more damage buys one RC. Estimate.",
      "kw": {
-      "fr": "1 RC ≈ 5,5 %",
-      "en": "1 RC ≈ 5.5%"
+      "fr": "1 RC ≈ 5,8 %",
+      "en": "1 RC ≈ 5.8%"
      }
     }
    ],
-   "storyboard": "3 cartes : 97,2 T → 37,5 T (mesuré) ; écart 17 RC ; règle « 5,5 % ≈ 1 RC » étiquetée ESTIMATION.",
+   "storyboard": "3 cartes : 97,2 T → 37,5 T (mesuré) ; écart 17 RC ; règle « 5,8 % ≈ 1 RC » étiquetée ESTIMATION.",
    "sources": [
     "videos/2026-12-03/gb/theorycraft.md §2",
     "data/runs/2026-12-03/gb.json",
-    "data/runs/2026-11-26/gb.json"
+    "data/runs/2026-12-03/_lectures.json"
    ]
   },
   {
@@ -410,15 +411,28 @@
       "en": "Support bonus on SJW"
      },
      "garde": {
-      "fr": "+3 % ATQ par allié Feu, sans plafond",
-      "en": "+3% ATK per Fire ally, uncapped"
+      "fr": "+3 % ATQ par allié Feu, sans plafond en GB",
+      "en": "+3% ATK per Fire ally, uncapped in GB"
+     },
+     "etat": "a_verifier"
+    },
+    {
+     "rang": 4,
+     "h": "Jerim Yung",
+     "perdu": {
+      "fr": "Pénétration SJW +12 %, surcharge Feu +30 %",
+      "en": "SJW penetration +12%, Fire Overload +30%"
+     },
+     "garde": {
+      "fr": "Holy Bond et Prière (ultime), Marque (compétence 1)",
+      "en": "Holy Bond and Prayer (ultimate), Mark (skill 1)"
      },
      "etat": "a_verifier"
     }
    ],
    "footnote": {
-    "fr": "Valeurs A0. Esil Radiru : « par allié » contre « passif = équipe » du guide, à vérifier sur vidéo.",
-    "en": "A0 values. Esil Radiru: “per ally” vs the guide's “passive = team”, to verify on video."
+    "fr": "Valeurs A0, textes du wiki. Esil : cumul GB par allié (texte du jeu) ; 3 ou 6 alliés comptés, à vérifier. Jerim Yung = Jung Yerim (nom à confirmer).",
+    "en": "A0 values, wiki texts. Esil: GB per-ally stacking (game text); 3 or 6 allies counted, to verify. Jerim Yung = Jung Yerim (name to confirm)."
    },
    "narration": [
     {
@@ -738,12 +752,12 @@
      "en": "Rotation hunters unknown"
     },
     {
-     "fr": "Ahmad1195, Eden : scores à vérifier",
-     "en": "Ahmad1195, Eden: scores to check"
+     "fr": "SNG, Ahmad1195, Eden : scores à vérifier",
+     "en": "SNG, Ahmad1195, Eden: scores to check"
     },
     {
-     "fr": "Éléments Feu + Ténèbres : déduits du calendrier",
-     "en": "Fire + Dark: inferred from the calendar"
+     "fr": "Feu + Ténèbres : lus dans des titres, pas en jeu",
+     "en": "Fire + Dark: read in titles, not in game"
     }
    ],
    "narration": [
@@ -769,8 +783,8 @@
     "en": "@shadowledger_hq · shadowledgerhq.github.io · Full ranking on the website"
    },
    "credits": {
-    "fr": "Runs : Willian, Ahmad1195, not rimuru play, Eden(이든), RaidenShadow (YouTube). Merci à eux.",
-    "en": "Runs: Willian, Ahmad1195, not rimuru play, Eden(이든), RaidenShadow (YouTube). Thanks to them."
+    "fr": "Runs : Willian, not rimuru play, RaidenShadow, SNG, Ahmad1195, Eden(이든) (YouTube). Merci à eux.",
+    "en": "Runs: Willian, not rimuru play, RaidenShadow, SNG, Ahmad1195, Eden(이든) (YouTube). Thanks to them."
    },
    "cta": {
     "fr": "Suis le classement chaque semaine",

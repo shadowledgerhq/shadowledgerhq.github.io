@@ -78,11 +78,11 @@ Sources : videos/2026-12-03/poc/theorycraft.md §6
 
 | t | FR | EN |
 | --- | --- | --- |
-| 0.3 | Aucune run POC lue cette semaine, aucun build depuis la refonte. Non publiable. | No POC run read this week, no build since the overhaul. Not publishable. |
+| 0.3 | Une seule vidéo POC cette semaine, palier non vérifié, aucun build depuis la refonte. Non publiable. | Only one POC video this week, tier unverified, no build since the overhaul. Not publishable. |
 
 Texte à l'écran :
 
-- Aucune run POC trouvée (04/12) / *No POC run found (12/04)*
+- Une vidéo POC, palier 4 non vérifié (05/12) / *One POC video, tier 4 unverified (12/05)*
 - Durée d'un essai inconnue / *Attempt length unknown*
 - Slagate : équipes d'avant la refonte / *Slagate: pre-overhaul teams*
 

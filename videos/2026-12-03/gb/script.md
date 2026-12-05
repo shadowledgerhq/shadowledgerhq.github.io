@@ -33,29 +33,29 @@ Sources : videos/2026-12-03/gb/theorycraft.md §1
 
 | t | FR | EN | Mot-clé (FR / EN) |
 | --- | --- | --- | --- |
-| 0.3 | Willian et Ahmad1195 sont à 205 RC. Les dégâts départagent. | Willian and Ahmad1195 are at 205 RC. Damage breaks the tie. | 205 RC / 205 RC |
-| 5.5 | Seul Willian est lu à l'écran. Ahmad reste à vérifier. | Only Willian is read on screen. Ahmad still needs checking. | |
+| 0.3 | Willian est premier avec 205 RC, lu à l'écran. | Willian is first with 205 RC, read on screen. | 205 RC / 205 RC |
+| 5.5 | SNG, 386 sur deux groupes, et Ahmad1195 restent à vérifier. | SNG, 386 over two groups, and Ahmad1195 still need checking. | |
 
-Sources : data/runs/2026-12-03/gb.json (état du 04/12)
+Sources : data/runs/2026-12-03/gb.json (état du 05/12) ; data/runs/2026-12-03/_lectures.json
 
 ## 5. ecart — 17-27 s (10 s, type `points`)
 
-**Storyboard** : 3 cartes : 97,2 T → 37,5 T (mesuré) ; écart 17 RC ; règle « 5,5 % ≈ 1 RC » étiquetée ESTIMATION.
+**Storyboard** : 3 cartes : 97,2 T → 37,5 T (mesuré) ; écart 17 RC ; règle « 5,8 % ≈ 1 RC » étiquetée ESTIMATION.
 
 | t | FR | EN | Mot-clé (FR / EN) |
 | --- | --- | --- | --- |
 | 0.3 | 188 RC contre 205 : 17 RC d'écart, soit 2,6 fois plus de dégâts. | 188 RC versus 205: a 17 RC gap, 2.6 times the damage. | ×2,6 / ×2.6 |
-| 5.5 | Environ 5,5 % de dégâts de plus font un RC. Estimation. | About 5.5% more damage buys one RC. Estimate. | 1 RC ≈ 5,5 % / 1 RC ≈ 5.5% |
+| 5.5 | Environ 5,8 % de dégâts de plus font un RC. Estimation. | About 5.8% more damage buys one RC. Estimate. | 1 RC ≈ 5,8 % / 1 RC ≈ 5.8% |
 
 Texte à l'écran :
 
 - Willian 205 RC : 97,2 T (non exact) / *Willian 205 RC: 97.2 T (not exact)*
 - not rimuru play 188 RC : 37,5 T / *not rimuru play 188 RC: 37.5 T*
-- +5,5 % de dégâts ≈ +1 RC (ESTIMATION) / *+5.5% damage ≈ +1 RC (ESTIMATE)*
+- +5,8 % de dégâts ≈ +1 RC (ESTIMATION, 9 points) / *+5.8% damage ≈ +1 RC (ESTIMATE, 9 points)*
 
 Estimations : points[2]
 
-Sources : videos/2026-12-03/gb/theorycraft.md §2 ; data/runs/2026-12-03/gb.json ; data/runs/2026-11-26/gb.json
+Sources : videos/2026-12-03/gb/theorycraft.md §2 ; data/runs/2026-12-03/gb.json ; data/runs/2026-12-03/_lectures.json
 
 ## 6. build — 27-35 s (8 s, type `build`)
 
@@ -159,8 +159,8 @@ Texte à l'écran :
 
 - Aucun build GB lu / *No GB build read*
 - Chasseurs des rotations inconnus / *Rotation hunters unknown*
-- Ahmad1195, Eden : scores à vérifier / *Ahmad1195, Eden: scores to check*
-- Éléments Feu + Ténèbres : déduits du calendrier / *Fire + Dark: inferred from the calendar*
+- SNG, Ahmad1195, Eden : scores à vérifier / *SNG, Ahmad1195, Eden: scores to check*
+- Feu + Ténèbres : lus dans des titres, pas en jeu / *Fire + Dark: read in titles, not in game*
 
 ## 13. outro — 113-118 s (5 s, type `outro`)
 
