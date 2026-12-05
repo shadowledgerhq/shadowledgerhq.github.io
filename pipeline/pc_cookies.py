@@ -9,9 +9,26 @@ from pathlib import Path
 MARQUES = ("SID", "__Secure-1PSID", "__Secure-3PSID", "LOGIN_INFO", "SAPISID")
 
 
-def firefox_installe():
-    pf = [os.environ.get(k) for k in ("ProgramFiles", "ProgramFiles(x86)")]
-    return bool(shutil.which("firefox")) or any(p and (Path(p) / "Mozilla Firefox" / "firefox.exe").exists() for p in pf)
+def firefox_installe(appdata=None):
+    """Firefox présent ? PATH, Program Files, AppData\\Local, registre Windows (App Paths), ou un profil dans %APPDATA% (preuve suffisante)."""
+    if shutil.which("firefox"):
+        return True
+    bases = [os.environ.get(k) for k in ("ProgramFiles", "ProgramFiles(x86)", "LOCALAPPDATA")]
+    if any(p and (Path(p) / "Mozilla Firefox" / "firefox.exe").exists() for p in bases):
+        return True
+    if any(p and (Path(p) / "Programs" / "Mozilla Firefox" / "firefox.exe").exists() for p in [os.environ.get("LOCALAPPDATA")]):
+        return True
+    try:
+        import winreg
+        for racine in (winreg.HKEY_LOCAL_MACHINE, winreg.HKEY_CURRENT_USER):
+            try:
+                winreg.CloseKey(winreg.OpenKey(racine, r"SOFTWARE\Microsoft\Windows\CurrentVersion\App Paths\firefox.exe"))
+                return True
+            except OSError:
+                continue
+    except ImportError:
+        pass
+    return bool(profils_firefox(appdata))
 
 
 def profils_firefox(appdata=None):
@@ -45,7 +62,7 @@ def connecte_youtube(cookies_sqlite):
 def diagnostic(cfg_pc, appdata=None):
     """(lignes de texte, tout_ok)."""
     lignes, ok = [], True
-    if firefox_installe():
+    if firefox_installe(appdata):
         lignes.append("Firefox installé : oui")
     else:
         ok = False

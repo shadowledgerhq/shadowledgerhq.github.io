@@ -141,15 +141,21 @@ def est_429(e):
 
 # --- essai des réglages yt-dlp (anti-bot) ----------------------------------------------------
 
-def strategies_ytdlp(avec_node=False):
+def strategies_ytdlp(avec_node=False, profils_ff=None):
     """Réglages yt-dlp essayés dans l'ordre. `--js-runtimes node` si Node.js est installé et pas Deno (YouTube exige
-    un moteur JavaScript). Cookies : Firefox d'abord (Chrome/Edge récents chiffrent leurs cookies, lecture souvent impossible)."""
+    un moteur JavaScript). Cookies : Firefox d'abord (Chrome/Edge récents chiffrent leurs cookies, lecture souvent impossible).
+    Si un profil Firefox connecté à YouTube existe (`pc_cookies`), les réglages avec ses cookies passent AVANT les réglages sans cookies
+    (sinon un réglage sans cookies « réussit » et est enregistré à la place) ; le profil est aussi essayé par son chemin exact."""
     base = ["--js-runtimes", "node"] if avec_node else []
     imp = ["--impersonate", "chrome"]
-    out = [("réglages par défaut", base), ("imitation de Chrome", base + imp)]
-    for nav in ("firefox", "edge", "chrome", "brave"):
-        out.append((f"cookies de {nav}", base + imp + ["--cookies-from-browser", nav]))
-    return out
+    firefox = [("cookies de firefox", base + imp + ["--cookies-from-browser", "firefox"])]
+    for prof in profils_ff or []:
+        firefox.append((f"cookies de firefox (profil {Path(prof).name})", base + imp + ["--cookies-from-browser", f"firefox:{prof}"]))
+    sans = [("réglages par défaut", base), ("imitation de Chrome", base + imp)]
+    autres = [(f"cookies de {nav}", base + imp + ["--cookies-from-browser", nav]) for nav in ("edge", "chrome", "brave")]
+    if profils_ff:
+        return firefox + autres + sans
+    return sans + firefox[:1] + autres
 
 
 def a_format_video(sortie):
@@ -173,7 +179,12 @@ def tester_ytdlp(cfg_pc, video_id, executer=subprocess.run, journal=print, etat=
     avec_node = shutil.which("deno") is None and shutil.which("node") is not None
     etat = {} if etat is None else etat
     repli = None
-    for nom, opts in strategies_ytdlp(avec_node):
+    try:
+        import pc_cookies
+        profils_ff = [str(p.parent) for p in pc_cookies.profils_firefox() if pc_cookies.connecte_youtube(p)]
+    except Exception:
+        profils_ff = []
+    for nom, opts in strategies_ytdlp(avec_node, profils_ff):
         o = Outils({**cfg_pc, "yt_dlp_options": opts}, executer)
         try:
             sortie = o._lancer([cfg_pc["yt_dlp"], *opts, "-F", f"https://www.youtube.com/watch?v={video_id}"], 120)
