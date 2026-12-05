@@ -55,17 +55,8 @@
   },
   "relectures_manuelles": {
     "_doc": "SPEC v39 §4 et v40 §8 : relectures demandées par la discussion 1, UNE FOIS par version (`processed[vid].relecture_manuelle`). `tris` : tris à refaire ; `forcer_tri4` : tri 4 complet même au-delà de `pc.images.max_minutes` et sans décision « actualités » ; `leve_rejet` : remise en_cours d'une vidéo rejetée (retirée de data/rejected) ; `dernier` : traitée après toutes les autres, jamais comptée dans « Top 10 couvert ».",
-    "version": 3,
-    "videos": [{"id": "pqw3q_sOO9U", "semaine": "2026-12-03", "tris": [3, 4]}, {"id": "JypGHz1DBZg", "semaine": "2026-12-03", "tris": [3, 4]}, {"id": "qXP0zbsJjxw", "semaine": "2026-12-03", "tris": [3, 4]}, 
-      {"id": "3y8yRhcSq4Y", "semaine": "2026-11-19", "tris": [4]},
-      {"id": "9BrduWR4aSY", "semaine": "2026-11-19", "tris": [4]},
-      {"id": "PJqW-zrX8qM", "semaine": "2026-11-19", "tris": [4]},
-      {"id": "cNIuOYknYg8", "semaine": "2026-11-19", "tris": [4]},
-      {"id": "wWySgU0_sIQ", "semaine": "2026-11-19", "tris": [4]},
-      {"id": "THxs2Y7QFI0", "semaine": "2026-11-19", "tris": [4], "forcer_tri4": true, "leve_rejet": true},
-      {"id": "TjnPwCk_VSc", "semaine": "2026-11-19", "tris": [3, 4], "dernier": true},
-      {"id": "Lo3sHrW18Vg", "semaine": "2026-11-19", "tris": [3, 4], "dernier": true}
-    ]
+    "version": 4,
+    "videos": [{"id": "qXP0zbsJjxw", "semaine": "2026-12-03", "tris": [3, 4]}, {"id": "rKg3N0mbB1s", "semaine": "2026-12-03", "tris": [3, 4]}, {"id": "JFo8vlAR5ac", "semaine": "2026-12-03", "tris": [3, 4]}, {"id": "CKnyudAGR8w", "semaine": "2026-12-03", "tris": [3, 4]}, {"id": "wJ6zC6RxXow", "semaine": "2026-12-03", "tris": [3, 4]}, {"id": "3y8yRhcSq4Y", "semaine": "2026-11-19", "tris": [4]}, {"id": "9BrduWR4aSY", "semaine": "2026-11-19", "tris": [4]}, {"id": "PJqW-zrX8qM", "semaine": "2026-11-19", "tris": [4]}, {"id": "cNIuOYknYg8", "semaine": "2026-11-19", "tris": [4]}, {"id": "wWySgU0_sIQ", "semaine": "2026-11-19", "tris": [4]}, {"id": "THxs2Y7QFI0", "semaine": "2026-11-19", "tris": [4], "forcer_tri4": true, "leve_rejet": true}, {"id": "TjnPwCk_VSc", "semaine": "2026-11-19", "tris": [3, 4], "dernier": true}, {"id": "Lo3sHrW18Vg", "semaine": "2026-11-19", "tris": [3, 4], "dernier": true}]
   },
   "faux_bot": {"_doc": "SPEC v39 §3 : autres modes « Battlefield » (pXOr3p3RvDE, CPtx3xJaPZg) : jamais le BOT.", "mots": ["battlefield of infinity", "battlefield of chaos", "無限の戦場"]},
   "mode_keywords": {
