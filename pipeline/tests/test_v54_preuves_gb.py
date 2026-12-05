@@ -167,3 +167,29 @@ def test_diagnostic_auto_ids_et_rien_a_publier(tmp_path, monkeypatch):
     assert pc.diagnostic_auto_ids(cfg) == {"a", "b"} and pc.diagnostic_auto_ids({}) == set()
     monkeypatch.setattr(pc, "DOSSIER_DIAG", tmp_path)
     assert pc.publier_diagnostic_auto(cfg, lambda ids: {}, None, journal=lambda m: None) == []
+
+
+def test_boss_dargo_reconnu_en_en_et_pt_meme_avec_ocr_abime():
+    """Le boss de la semaine 2026-12-03 est Dargo : absent de `boss_noms`, tout Results GB restait « boss illisible » (RaidenShadow)."""
+    import ocr_ecrans
+    from donnees import charger_config
+    c = charger_config()
+    for t in ("Dargo, he Horn of e Azure Sea - i oe.", "Dargo, the Horn of the Azure Sea", "Dargo, o Chifre do Mar Azul"):
+        assert ocr_ecrans.boss_connu(t, c)
+    assert ocr_ecrans.boss_connu("Temple Altar", c) is None
+    import classement
+    assert classement.boss_id("Dargo the Horn of the Azure Sea", c) == classement.boss_id("Dargo o Chifre do Mar Azul", c) == "dargo"
+
+
+def test_raiden_results_pt_sur_apres_reconnaissance_du_boss():
+    """Lecture réelle du PC (05/12) : RC 175 sur 4 images, Final 18 045 346 236 195 sur 5, Player's Score sur 5, 5 Hunter Rank sur 6 :
+    seul le boss manquait ; la somme exacte (avec le rang 3 = 452 214 872 812, capture d'Alexis) vaut le Final Score."""
+    import ecrans
+    from donnees import charger_config
+    d = {"play_time": "03:00", "rc_images": 4, "final_images": 5, "player_score": 6_526_317_053_761, "successor_score": None,
+         "hunter_ranks": [8_980_527_081_632, 1_329_931_409_872, None, 384_250_681_140, 280_520_143_202, 91_584_993_776],
+         "votes": {"rage_count": [[175, 4]]}}
+    lec = {"damage": 18_045_346_236_195, "score": 175, "detail": d, "stage": "Dargo o Chifre do Mar Azul"}
+    assert ecrans.controle_results_sans_hunter_rank(lec, None, charger_config())[0] is True
+    assert ecrans.controle_results_sans_hunter_rank({**lec, "stage": None}, None, charger_config())[0] is False
+    assert 6_526_317_053_761 + sum(x for x in d["hunter_ranks"] if x) + 452_214_872_812 == 18_045_346_236_195

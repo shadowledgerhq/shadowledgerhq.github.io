@@ -53,7 +53,7 @@
   },
   "relectures_manuelles": {
     "_doc": "SPEC v39 §4 et v40 §8 : relectures demandées par la discussion 1, UNE FOIS par version (`processed[vid].relecture_manuelle`). `tris` : tris à refaire ; `forcer_tri4` : tri 4 complet même au-delà de `pc.images.max_minutes` et sans décision « actualités » ; `leve_rejet` : remise en_cours d'une vidéo rejetée (retirée de data/rejected) ; `dernier` : traitée après toutes les autres, jamais comptée dans « Top 10 couvert ».",
-    "version": 2,
+    "version": 3,
     "videos": [{"id": "pqw3q_sOO9U", "semaine": "2026-12-03", "tris": [3, 4]}, {"id": "JypGHz1DBZg", "semaine": "2026-12-03", "tris": [3, 4]}, {"id": "qXP0zbsJjxw", "semaine": "2026-12-03", "tris": [3, 4]}, 
       {"id": "3y8yRhcSq4Y", "semaine": "2026-11-19", "tris": [4]},
       {"id": "9BrduWR4aSY", "semaine": "2026-11-19", "tris": [4]},
@@ -136,7 +136,7 @@
     "record_tolerance_minutes": 60,
     "record_tolerance_jours_minutes": 1440,
     "record_tolerance_min_minutes": 1,
-    "boss_noms": ["Giant Statue", "Estátua de Pedra Gigante", "Estátua Gigante", "거대 석상"],
+    "boss_noms": ["Giant Statue", "Estátua de Pedra Gigante", "Estátua Gigante", "거대 석상", "Dargo the Horn of the Azure Sea", "Dargo o Chifre do Mar Azul"],
     "libelles": {
       "_doc": "SPEC §3.1 (v15) : libellés par langue, jamais en dur. Seuls les libellés vus sur de vraies captures sont listés ; langue sans libellés connus = note « libellés <langue> inconnus ».",
       "en": {"hud": {"points": ["Points"], "rage": ["Boss Rage Count"], "equipe": ["Team A", "Team B"], "rage_x": true},
@@ -188,7 +188,7 @@
     "hud_points_min": 1000000000,
     "hud_points_max": 1000000000000000,
     "hud_points_groupes": "toutes",
-    "boss_alias": {"Giant Statue": "giant_statue", "Estátua Gigante": "giant_statue", "Estátua de Pedra Gigante": "giant_statue", "거대 석상": "giant_statue"},
+    "boss_alias": {"Dargo the Horn of the Azure Sea": "dargo", "Dargo o Chifre do Mar Azul": "dargo", "Giant Statue": "giant_statue", "Estátua Gigante": "giant_statue", "Estátua de Pedra Gigante": "giant_statue", "거대 석상": "giant_statue"},
     "zones_ocr": {"variantes": [{"echelle": 2, "seuil": null}, {"echelle": 2, "seuil": 140}, {"echelle": 3, "seuil": 140}], "variantes_compteurs": [{"echelle": 2, "seuil": null}, {"echelle": 2, "seuil": 140}, {"echelle": 3, "seuil": 140}, {"echelle": 4, "seuil": 140}, {"echelle": 3, "seuil": 120}, {"echelle": 3, "seuil": 160}, {"echelle": 4, "seuil": 120}, {"echelle": 4, "seuil": null}]},
     "_zones_ocr": "Prétraitements essayés puis vote (essai sur images réelles du 14/11 : 15 lectures sur 15 justes, contre 12 sur 15 pour le meilleur prétraitement seul). tesseract : OMP_THREAD_LIMIT=1.",
     "zones_record": {
