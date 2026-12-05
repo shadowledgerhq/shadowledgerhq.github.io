@@ -58,3 +58,10 @@ Un bloc par passage PC, le plus récent en bas, jamais effacé. Le passage GitHu
 - Résumé GB : pqw3q_sOO9U · RaidenShadow · Results lu (90-120 s) · 175 RC à vérifier · publiée juste après le reset : semaine précédente ?
 - Résumé GB : JypGHz1DBZg · Results lu (260-269 s) · pas classée
 - Résumé GB : wJ6zC6RxXow · Willian · Results lu (230-289 s) · 205 RC à vérifier · contrôle sans Hunter Rank : boss illisible
+
+<!-- passage-pc pc-daily 2026-12-05T00:28:22.518824+00:00 -->
+## Passage pc-daily — 2026-12-05 01:28 (Paris)
+
+- **Passage complet : non** (passage refusé : un autre passage PC tourne déjà (daily (PID 10412, depuis 57 min)))
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : passage refusé : un autre passage PC tourne déjà (daily (PID 10412, depuis 57 min))

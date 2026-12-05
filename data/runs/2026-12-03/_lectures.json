@@ -2459,5 +2459,83 @@
       "contrôle sans Hunter Rank : boss illisible",
       "contrôle sans Hunter Rank : Hunter Rank lus non décroissants"
     ]
+  },
+  {
+    "video_id": "qQnBHDN5Rts",
+    "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
+    "channel_title": "Eden(이든)",
+    "published_at": "2026-12-04T10:06:32Z",
+    "lang": "ko",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 20,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat_sans_chrono",
+      "hud_points": 80342322497,
+      "hud_rage_count": 42,
+      "separateur_perdu": false,
+      "elements_hud": [
+        "dark",
+        "water",
+        "water"
+      ]
+    },
+    "notes": []
+  },
+  {
+    "video_id": "qQnBHDN5Rts",
+    "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
+    "channel_title": "Eden(이든)",
+    "published_at": "2026-12-04T10:06:32Z",
+    "lang": "ko",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 200,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat",
+      "hud_points": 15086940543052,
+      "chrono_hud": 14.79,
+      "separateur_perdu": false,
+      "hud_rage_count": null,
+      "elements_hud": [
+        "water",
+        "water",
+        "water"
+      ],
+      "t_debut": 200,
+      "t_fin": 200,
+      "elements_hud_par_t": {
+        "200": [
+          "water",
+          "water",
+          "water"
+        ]
+      }
+    },
+    "notes": [
+      "HUD : Boss Rage Count xNone, chrono 14.79"
+    ]
   }
 ]
