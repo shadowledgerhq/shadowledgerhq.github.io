@@ -1,6 +1,6 @@
 """Passages du PC d'Alexis — docs/SPEC_ETAPE1.md §6 et §2.1.
 
-  python3 pipeline/pc.py daily  [--no-git] [--whisper] [--max N] [--garder-ocr]   (planificateur du pc perso : 08:00, 16:00, 00:00 ; mercredi 23:30 ; weekly jeudi 02:00)
+  python3 pipeline/pc.py daily  [--no-git] [--whisper] [--max N] [--garder-ocr]   (planificateur du pc perso : 08:00, 16:00, 00:00 ; mercredi 22:00 ; weekly jeudi 01:00, qui attend le weekly GitHub)
   python3 pipeline/pc.py weekly [--no-git] [--whisper] [--max N]   (planificateur, jeudi 01:15)
 
 Chaque passage : git pull --rebase -> sous-titres (yt-dlp) [+ Whisper] sur les vidéos `en_cours`
@@ -1248,6 +1248,25 @@ def miniatures_seules(d, w, outils, config, seulement=None, jour=None, journal=l
     return n
 
 
+def attendre_weekly_github(d, instant, jour, git, dormir, journal, essais=12, pas_s=300):
+    """05/12 (choix d'Alexis : weekly PC jeudi 01:00, même heure que le weekly GitHub, qui part souvent 10 à 45 min en retard) : le weekly
+    planifié du PC attend que le passage GitHub hebdomadaire soit fait (`passages.weekly` = jour, semaine écoulée), en refaisant un pull toutes
+    les 5 min, 60 min au plus ; sinon il continue et le signale. Sans cela, il gèlerait la semaine avant la dernière recherche YouTube."""
+    week = semaine_precedente(id_semaine(instant))
+    for n in range(essais + 1):
+        if ((d.meta(week) or {}).get("passages") or {}).get("weekly") == jour:
+            return [f"passage GitHub hebdomadaire attendu {n * pas_s // 60} min"] if n else []
+        if n == essais:
+            break
+        journal(f"Passage GitHub hebdomadaire pas encore fait : nouvel essai dans {pas_s // 60} min ({n + 1}/{essais})")
+        dormir(pas_s)
+        try:
+            git.tirer()
+        except GitErreur as e:
+            journal(f"pull impossible pendant l'attente : {e}")
+    return [f"passage GitHub hebdomadaire absent après {essais * pas_s // 60} min d'attente : semaine traitée sans sa dernière recherche"]
+
+
 def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper=False, maximum=None, images=None,
            journal=None, dormir=None, horloge=time.monotonic, ocr_debug=None, seulement=None, refaire=False,
            relance=False, planifier=None, fichier_relance=None, planifie=False, fichier_report=None, ignorer_pause=False, fichier_pause=None,
@@ -1262,6 +1281,8 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
     alertes, jour = [], instant.astimezone(PARIS).date().isoformat()
     if git:
         git.tirer()
+    if passage == "weekly" and planifie and git:
+        alertes += attendre_weekly_github(d, instant, jour, git, dormir or (lambda s: None), journal or (lambda m: None))
     renfort = bool(reseau and reseau.role == "renfort")      # PC de renfort : ne lit que des vidéos (verrou par vidéo) ; classement, gel, relectures : le principal
     if reseau:
         reseau.battement()

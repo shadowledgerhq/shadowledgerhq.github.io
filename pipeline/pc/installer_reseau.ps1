@@ -41,15 +41,15 @@ if ($role -eq "principal" -and -not $cfg.ContainsKey("pc_lecture")) {
 }
 Write-Host "Ce PC s'appelle $nom ($role)."
 # Horaires des taches (05/12/2026). Augmenter $version_taches a chaque changement d'horaire : 0_demarrer.bat les reapplique alors une fois.
-$version_taches = 2
+$version_taches = 3
 if (($cfg["taches_version"] -eq $version_taches) -and -not $Forcer) {
   Write-Host "Taches planifiees deja a jour (version $version_taches) : rien a refaire."
   exit 0
 }
 if ($role -eq "renfort") {
-  # pc boulot (le plus puissant) : toutes les 2 h de 08:40 a 22:40 ; pc lycee (plus faible, renfort leger) : toutes les 4 h de 09:10 a 21:10.
-  $heure = "09:10"; $pas = 4; $duree = 12
-  if ($nom -eq "pc-boulot") { $heure = "08:40"; $pas = 2; $duree = 14 }
+  # Choix d'Alexis (05/12) : pc boulot toutes les 2 h de 08:00 a 22:00 ; pc lycee toutes les 2 h de 09:00 a 23:00.
+  $heure = "09:00"; $pas = 2; $duree = 14
+  if ($nom -eq "pc-boulot") { $heure = "08:00" }
   Get-ScheduledTask -TaskName "ShadowLedger PC*" -ErrorAction SilentlyContinue |
     Where-Object { @("ShadowLedger PC relance", "ShadowLedger PC renfort") -notcontains $_.TaskName } |
     ForEach-Object { Unregister-ScheduledTask -TaskName $_.TaskName -Confirm:$false }

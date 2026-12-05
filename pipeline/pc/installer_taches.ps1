@@ -4,9 +4,9 @@
 # Les taches tournent sous ton compte, session ouverte (Git, yt-dlp et Tesseract utilisent ton PATH et tes identifiants).
 # Une tache deja en cours n'est pas relancee (IgnoreNew). Journal : logs\pc.log
 # Horaires (choix d'Alexis, 05/12/2026) :
-#   - quotidien : 08:00, 16:00 et 00:00 ; le mercredi soir, 23:30 au lieu de 00:00 (le passage dure jusqu'a 110 min :
-#     il doit etre fini avant le passage hebdomadaire du jeudi, sinon celui-ci est refuse par le verrou « un passage tourne deja »)
-#   - hebdomadaire : jeudi 02:00 (apres le passage GitHub de 01:00, qui peut partir avec ~45 min de retard)
+#   - quotidien : 08:00, 16:00 et 00:00 ; le mercredi soir, 22:00 au lieu de 00:00 (le passage dure jusqu'a 110 min :
+#     il doit etre fini avant le passage hebdomadaire du jeudi 01:00, sinon celui-ci est refuse par le verrou « un passage tourne deja »)
+#   - hebdomadaire : jeudi 01:00 (il attend lui-meme le passage GitHub de 01:00, jusqu'a 60 min, avant de geler)
 $ErrorActionPreference = "Stop"
 $bat = Join-Path $PSScriptRoot "lancer_pc.bat"
 $reglages = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries `
@@ -23,7 +23,7 @@ $declencheurs = @(
   (New-ScheduledTaskTrigger -Daily -At 08:00),
   (New-ScheduledTaskTrigger -Daily -At 16:00),
   (New-ScheduledTaskTrigger -Weekly -DaysOfWeek $sauf_jeudi -At 00:00),
-  (New-ScheduledTaskTrigger -Weekly -DaysOfWeek Wednesday -At 23:30)
+  (New-ScheduledTaskTrigger -Weekly -DaysOfWeek Wednesday -At 22:00)
 )
 Register-ScheduledTask -TaskName "ShadowLedger PC quotidien" -Force -Settings $reglages `
   -Action (New-ScheduledTaskAction -Execute "cmd.exe" -Argument "/c `"$bat`" daily") `
@@ -31,7 +31,7 @@ Register-ScheduledTask -TaskName "ShadowLedger PC quotidien" -Force -Settings $r
 
 Register-ScheduledTask -TaskName "ShadowLedger PC hebdomadaire" -Force -Settings $reglages `
   -Action (New-ScheduledTaskAction -Execute "cmd.exe" -Argument "/c `"$bat`" weekly") `
-  -Trigger (New-ScheduledTaskTrigger -Weekly -DaysOfWeek Thursday -At 02:00) | Out-Null
+  -Trigger (New-ScheduledTaskTrigger -Weekly -DaysOfWeek Thursday -At 01:00) | Out-Null
 
 Get-ScheduledTask -TaskName "ShadowLedger PC*" | Get-ScheduledTaskInfo | Select-Object TaskName, NextRunTime | Format-Table -AutoSize
-Write-Host "Taches du pc perso en place : quotidien 08:00, 16:00, 00:00 (mercredi 23:30) ; hebdomadaire jeudi 02:00."
+Write-Host "Taches du pc perso en place : quotidien 08:00, 16:00, 00:00 (mercredi 22:00) ; hebdomadaire jeudi 01:00."

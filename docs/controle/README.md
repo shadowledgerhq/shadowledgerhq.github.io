@@ -4,13 +4,13 @@ Tâche planifiée Claude « Contrôle quotidien Shadow Ledger », chaque jour à
 
 ## Horaires contrôlés (05/12/2026, heure de Paris)
 - GitHub Actions (départ possible avec ~45 min de retard) : midi 12:00 ; daily 18:00 ; weekly jeudi 01:00 ; veille Netmarble + slagate 11:45 et 23:45 ; état des PC 06:45 et 18:45 (hiver ; 07:45 et 19:45 en été) + à chaque note de PC poussée.
-- pc perso (principal, Planificateur) : quotidien 08:00, 16:00, 00:00, sauf la nuit de mercredi à jeudi : 23:30 au lieu de 00:00 ; hebdomadaire jeudi 02:00 ; relance ponctuelle (anti-bot ; manquée de plus de 2 h = annulée).
-- pc boulot (renfort) : toutes les 2 h de 08:40 à 22:40 ; pc lycée (renfort léger) : 09:10, 13:10, 17:10, 21:10. Renforts = lecture des vidéos seulement (blocs dans `data/pcs/<nom>.json`).
+- pc perso (principal, Planificateur) : quotidien 08:00, 16:00, 00:00, sauf la nuit de mercredi à jeudi : mercredi 22:00 au lieu de 00:00 ; hebdomadaire jeudi 01:00 (attend jusqu'à 60 min le weekly GitHub avant de geler : ligne « passage GitHub hebdomadaire attendu/absent » dans le rapport) ; relance ponctuelle (anti-bot ; manquée de plus de 2 h = annulée).
+- pc boulot (renfort) : toutes les 2 h de 08:00 à 22:00 ; pc lycée (renfort) : toutes les 2 h de 09:00 à 23:00. Renforts = lecture des vidéos seulement (blocs dans `data/pcs/<nom>.json`).
 - Mercredi, après le lancement public : contrôle 23:30, post 23:45 (retenu si problème).
 
 ## Points contrôlés (semaine en cours, et semaine écoulée si non gelée)
-1. Passages GitHub de la veille faits (`_meta.json` `passages.midi` et `passages.daily`) ; le passage PC de 00:00 (mercredi 23:30) vient après le daily.
-2. Blocs du pc perso sur les dernières 24 h (`_rapport_pc.md`) : un bloc « Lancement : planificateur » à 08:00, 16:00 et 00:00 (mercredi 23:30) ; aucun à une autre heure ; relances cohérentes. Un passage lancé trop tard (PC éteint) apparaît à l'heure du réveil : le signaler sans alerte.
+1. Passages GitHub de la veille faits (`_meta.json` `passages.midi` et `passages.daily`) ; le passage PC de 00:00 (mercredi 22:00) vient après le daily.
+2. Blocs du pc perso sur les dernières 24 h (`_rapport_pc.md`) : un bloc « Lancement : planificateur » à 08:00, 16:00 et 00:00 (mercredi 22:00) ; aucun à une autre heure ; relances cohérentes. Un passage lancé trop tard (PC éteint) apparaît à l'heure du réveil : le signaler sans alerte.
 3. Anti-bot : nombre de passages incomplets, vidéos traitées, `en_cours` restantes, candidates au top 10 restantes (évolution sur 3 jours).
 4. Critère de gel n° 3 : seuls les passages planifiés sur semaine non vide comptent ; état avant le jeudi.
 5. Classements publiés (`poc.json`, `bot.json`, `gb.json` ; HOTM arrêté le 28/11) : checklist Classements du skill (tri, une ligne par chaîne, `rank` seulement sur `sur`, écarts improbables) ; POC : ordre palier, Goal Progress, Rank Score (CONTEXTE §3).
