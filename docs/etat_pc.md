@@ -2,7 +2,7 @@
 
 **À corriger :** pc lycée : YouTube bloque (anti-bot) : ElBavHJE_zE : YouTube en pause sur le réseau (anti-b
 
-_Mis à jour le 05/12 19:01 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 05/12 19:28 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
 - Dernière activité : 05/12 16:00 (il y a 3 h)
@@ -12,7 +12,7 @@ _Mis à jour le 05/12 19:01 (Paris). Page automatique : ne pas modifier. Guide :
 - Erreurs du dernier passage : aucune
 
 ## pc lycée (renfort)
-- Dernière activité : 05/12 19:00 (il y a 1 min)
+- Dernière activité : 05/12 19:00 (il y a 28 min)
 - Prochain passage attendu : 05/12 21:00 (Paris)
 - Dernier passage : début 05/12 19:00, fin 05/12 19:00 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 8 ; lues 0 — rien lu : YouTube en pause ou occupé (anti-bot / jeton)
@@ -20,7 +20,7 @@ _Mis à jour le 05/12 19:01 (Paris). Page automatique : ne pas modifier. Guide :
   - YouTube bloque (anti-bot) : ElBavHJE_zE : YouTube en pause sur le réseau (anti-bot signalé par pc-lycee, encore 43 min) ; reportée au prochain passage
 
 ## pc boulot (renfort)
-- Dernière activité : 05/12 18:00 (il y a 61 min)
+- Dernière activité : 05/12 18:00 (il y a 88 min)
 - Prochain passage attendu : 05/12 20:00 (Paris)
 - Dernier passage : début 05/12 16:00, fin 05/12 16:00 (Paris) ; poussé sur GitHub : oui
 - Vidéos : lues 0
