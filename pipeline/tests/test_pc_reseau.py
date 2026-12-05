@@ -121,3 +121,18 @@ if __name__ == "__main__":
         if nom.startswith("test_"):
             f()
             print("ok", nom)
+
+
+def test_principal_faible_lit_seulement_en_secours():
+    perso, lycee, h = monde()
+    perso.lecture = "secours"
+    lycee.battement()
+    perso.lire()
+    assert perso.renfort_actif() and not perso.peut_lire()       # un renfort vit : le perso laisse la lecture
+    assert lycee.peut_lire()                                     # un renfort lit toujours
+    h.t += 4 * 3600                                              # renfort muet depuis 4 h : secours
+    perso.lire()
+    assert not perso.renfort_actif() and perso.peut_lire()
+    perso.lecture = "toujours"
+    lycee.battement(); perso.lire()
+    assert perso.peut_lire()                                     # sans réglage : comportement d'avant

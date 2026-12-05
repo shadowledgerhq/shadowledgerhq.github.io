@@ -33,14 +33,14 @@ def depuis_config(pc_cfg, racine, **kw):
         raise ValueError(f"pc_role « {role} » inconnu (principal ou renfort)")
     return Reseau(racine, str(nom).strip().lower().replace(" ", "-"), role,
                   verrou_min=pc_cfg.get("verrou_min", 90), fait_h=pc_cfg.get("verrou_fait_h", 6),
-                  silence_h=pc_cfg.get("silence_principal_h", 3), **kw)
+                  silence_h=pc_cfg.get("silence_principal_h", 3), lecture=pc_cfg.get("pc_lecture", "toujours"), **kw)
 
 
 class Reseau:
-    def __init__(self, racine, nom, role="principal", verrou_min=90, fait_h=6, silence_h=3, horloge=time.time, delai_s=60):
+    def __init__(self, racine, nom, role="principal", verrou_min=90, fait_h=6, silence_h=3, horloge=time.time, delai_s=60, lecture="toujours"):
         self.racine, self.nom, self.role = racine, nom, role
         self.ttl, self.ttl_fait, self.silence = verrou_min * 60, fait_h * 3600, silence_h * 3600
-        self.horloge, self.delai_s = horloge, delai_s
+        self.horloge, self.delai_s, self.lecture = horloge, delai_s, lecture
         self.verrous = {}            # id_video -> {"sha", "pc", "etat", "expire"} lus au dernier `lire()`
         self.pcs = {}                # nom -> {"role", "vu"}
         self.prises = set()
@@ -141,6 +141,15 @@ class Reseau:
         """True si aucun PC `principal` n'a donné signe de vie depuis `silence_h` (ou n'a jamais été vu) : le renfort prend le relais."""
         vus = [p["vu"] for n, p in self.pcs.items() if p.get("role") == "principal" and n != self.nom]
         return not vus or self.horloge() - max(vus) > self.silence
+
+    def renfort_actif(self):
+        """True si un PC `renfort` a donné signe de vie depuis moins de `silence_h` (il peut lire les vidéos à la place du principal)."""
+        return any(p.get("role") == "renfort" and self.horloge() - p.get("vu", 0) <= self.silence for n, p in self.pcs.items() if n != self.nom)
+
+    def peut_lire(self):
+        """Lecture des vidéos par CE PC ? Réglage `pc_lecture` : "toujours" (défaut) ; "secours" (PC faible : il laisse la lecture aux renforts vivants
+        et ne lit qu'en secours, quand aucun renfort n'a donné signe de vie depuis `silence_h`). Un renfort lit toujours."""
+        return self.role == "renfort" or self.lecture != "secours" or not self.renfort_actif()
 
     def ordonner(self, videos):
         """Ordre de travail de ce PC. Principal : l'ordre normal (candidates top 10 d'abord). Renfort : par la fin, pour ne pas lire en même

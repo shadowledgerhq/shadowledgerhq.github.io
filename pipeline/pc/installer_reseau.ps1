@@ -27,6 +27,13 @@ if (-not $cfg["pc_nom"]) {
   [System.IO.File]::WriteAllText($fichier, $json, (New-Object System.Text.UTF8Encoding($false)))
 }
 $nom = $cfg["pc_nom"]; $role = $cfg["pc_role"]
+if ($role -eq "principal" -and -not $cfg.ContainsKey("pc_lecture")) {
+  # PC perso faible (4 Go de RAM) : il laisse la lecture des videos aux renforts vivants, et ne lit qu'en secours (renforts muets depuis 3 h).
+  $cfg["pc_lecture"] = "secours"; $cfg["ffmpeg_threads"] = 1
+  $json = $cfg | ConvertTo-Json -Depth 10
+  [System.IO.File]::WriteAllText($fichier, $json, (New-Object System.Text.UTF8Encoding($false)))
+  Write-Host "Reglage PC faible enregistre : lecture des videos en secours seulement, ffmpeg sur 1 thread."
+}
 Write-Host "Ce PC s'appelle $nom ($role)."
 if ($role -eq "renfort") {
   $heure = "08:10"; if ($nom -eq "pc-boulot") { $heure = "08:40" }

@@ -28,6 +28,11 @@ class FauxReseau:
     def resume(self):
         return "réseau factice"
 
+    peut = True
+
+    def peut_lire(self):
+        return self.peut
+
     def ordonner(self, videos):
         return list(videos)[::-1] if self.role == "renfort" else list(videos)
 
@@ -66,8 +71,9 @@ def faux_images(lues):
     return traiter_miniature, traiter_images
 
 
-def lancer(role, autres=()):
+def lancer(role, autres=(), peut=True):
     lues, r = [], FauxReseau(role, autres)
+    r.peut = peut
     pc.traiter_miniature, pc.traiter_images = faux_images(lues)
     with tempfile.TemporaryDirectory() as tmp:
         d = monde(tmp)
@@ -95,6 +101,15 @@ def test_renfort_ne_fait_ni_rapport_commun_ni_sous_titres():
         pc.traiter_miniature, pc.traiter_images = sauve
     assert lues and lues == lues[:] and r.prises == set()
     assert f == {"note": True, "rapport": False, "rapport_pc": False}
+
+
+def test_pc_faible_ne_lit_pas_quand_un_renfort_vit():
+    sauve = (pc.traiter_miniature, pc.traiter_images)
+    try:
+        lues, r, res, d, f = lancer("principal", peut=False)
+    finally:
+        pc.traiter_miniature, pc.traiter_images = sauve
+    assert lues == [] and any("laissée(s) aux PC de renfort" in a for a in res["alertes"])
 
 
 if __name__ == "__main__":

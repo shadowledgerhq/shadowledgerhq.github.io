@@ -289,6 +289,8 @@ class Outils:
             if trouve is None:
                 raise OutilAbsent(f"{cmd[0]} introuvable (à installer, voir pipeline/pc.py)")
             cmd = [*trouve, *cmd[1:]]
+            if Path(cmd[0]).stem.lower() == "ffmpeg" and self.cfg.get("ffmpeg_threads"):       # PC faible : moins de threads (pc_local.json)
+                cmd = [cmd[0], "-threads", str(self.cfg["ffmpeg_threads"]), *cmd[1:]]
         # UTF-8 explicite : sous Windows, text=True seul décode en cp1252 et abîme le coréen lu par tesseract
         r = self.executer(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", stdin=subprocess.DEVNULL,
                           timeout=timeout, **({"env": env} if env else {}))
@@ -1431,6 +1433,10 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
         a_images = garde(ordre, cand)
         if reseau:                  # plusieurs PC : le renfort prend la file par la fin (secours : dans l'ordre si le principal est muet)
             a_images = reseau.ordonner(a_images)
+            if not reseau.peut_lire():       # pc_lecture = "secours" : un renfort est vivant, il lit ; ce PC garde les tâches légères (classement, git)
+                if a_images:
+                    alertes.append(f"{len(a_images)} vidéo(s) laissée(s) aux PC de renfort (ce PC ne lit qu'en secours)")
+                a_images = []
         places = [i for i, v in enumerate(a_images) if v in a_rotation]      # v36 : entre elles, les vidéos de rotation passent BOT, POC, GB, HOTM
         for i, v in zip(places, sorted((a_images[i] for i in places), key=ordre_rotation.index)):
             a_images[i] = v
@@ -1562,7 +1568,7 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
                 break
             if n_m:
                 alertes.append(("" if w == week else f"semaine {w} : ") + f"mode dégradé : {n_m} miniature(s) lue(s) (tri 2, sans yt-dlp)")
-    if passage == "daily" and not seulement and Path(d.data).resolve() == (RACINE / "data").resolve() and not antibot and not ctx["arret"] and not img_429 and (cfg_img["actif"] if images is None else images):
+    if passage == "daily" and not seulement and Path(d.data).resolve() == (RACINE / "data").resolve() and not antibot and not ctx["arret"] and not img_429 and (cfg_img["actif"] if images is None else images) and (not reseau or reseau.peut_lire()):
         try:        # v49 : rotations à refaire (semaines gelées, ex. mesure des animations demandée par Theorycraft)
             n_r, rep = rattrapage_rotation(d, outils, journal, horloge, fin_passage)
             if n_r:
