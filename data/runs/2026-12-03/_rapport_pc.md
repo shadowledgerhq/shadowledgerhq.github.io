@@ -113,3 +113,15 @@ Un bloc par passage PC, le plus récent en bas, jamais effacé. Le passage GitHu
 - Résumé GB : JFo8vlAR5ac · Eden(이든) · Results lu (203-279 s) · 178 RC à vérifier · fire · contrôle GB : somme 21176041262288 ≠ Final Score 21276041261888
 - Résumé GB : rKg3N0mbB1s · SNG · Results lu (220-279 s) · 386 RC à vérifier · dark · contrôle sans Hunter Rank : boss illisible
 - Résumé GB : … et 1 autre(s) vidéo(s)
+
+<!-- passage-pc pc-daily 2026-12-05T15:00:21.972175+00:00 -->
+## Passage pc-daily — 2026-12-05 16:00 (Paris)
+
+- **Passage complet : non** (git : git push : dgerhq/shadowledgerhq.github.io
+ ! [remote rejected] HEAD -> main (cannot lock ref 'refs/heads/main': is at 85cfa5cf8de0e785b9e5d8bfea9dcab53e887d5f but expected b7cbc8205ff8a63340b7242d2a6abea7566bb79d)
+error: failed to push some refs to )
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : git : git push : dgerhq/shadowledgerhq.github.io
+ ! [remote rejected] HEAD -> main (cannot lock ref 'refs/heads/main': is at 85cfa5cf8de0e785b9e5d8bfea9dcab53e887d5f but expected b7cbc8205ff8a63340b7242d2a6abea7566bb79d)
+error: failed to push some refs to 
+- Lancement : planificateur

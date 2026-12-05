@@ -1,4 +1,13 @@
-# Rapport — semaine 2026-12-03 — passage classement — 2026-12-05 14:25 (Paris)
+# Rapport — semaine 2026-12-03 — passage pc-daily — 2026-12-05 16:00 (Paris)
+
+- **Passage complet : non** (git : git push : dgerhq/shadowledgerhq.github.io
+ ! [remote rejected] HEAD -> main (cannot lock ref 'refs/heads/main': is at 85cfa5cf8de0e785b9e5d8bfea9dcab53e887d5f but expected b7cbc8205ff8a63340b7242d2a6abea7566bb79d)
+error: failed to push some refs to )
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : git : git push : dgerhq/shadowledgerhq.github.io
+ ! [remote rejected] HEAD -> main (cannot lock ref 'refs/heads/main': is at 85cfa5cf8de0e785b9e5d8bfea9dcab53e887d5f but expected b7cbc8205ff8a63340b7242d2a6abea7566bb79d)
+error: failed to push some refs to 
+- Lancement : planificateur
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
