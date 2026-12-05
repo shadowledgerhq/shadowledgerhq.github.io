@@ -32,6 +32,14 @@ td.rk{width:52px;font-weight:800;font-size:18px;text-align:center}
 tr.r1 td.rk{color:var(--gold)}tr.r2 td.rk{color:var(--silver)}tr.r3 td.rk{color:var(--bronze)}
 td.sc{font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
 .small{font-size:13px;color:var(--mute)}
+.tw{overflow-x:auto;border-radius:10px}.tw table{min-width:0}
+.st{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:99px;border:1px solid currentColor;white-space:nowrap}
+.st.ok{color:var(--wind)}.st.todo{color:var(--warn)}
+.why{display:block;color:var(--mute);font-size:12px;margin-top:4px}
+tr.pend td{background:#17150f}
+.legend{margin:10px 0;font-size:13px;color:var(--mute)}
+.dg{display:block;font-size:12px;color:var(--mute);font-variant-numeric:tabular-nums;word-break:break-all}.dg.ap{color:var(--warn)}
+td.run{min-width:92px}
 .el{display:inline-block;padding:1px 8px;border-radius:99px;font-size:12px;font-weight:600;margin:0 4px 2px 0;border:1px solid currentColor}
 .el.light{color:var(--light)}.el.fire{color:var(--fire)}.el.water{color:var(--water)}.el.wind{color:var(--wind)}.el.dark{color:var(--dark)}.el.none{color:var(--mute)}
 .tag{display:inline-block;font-size:11px;padding:1px 6px;border-radius:4px;background:#2a2410;color:var(--warn);margin-left:6px;vertical-align:middle}
@@ -59,6 +67,7 @@ footer .soc{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:10px}
   <h1 id="title"></h1>
   <p class="sub" id="sub"></p>
   <div id="board"></div>
+  <p class="legend" id="legend" hidden><span data-t="legend"></span> <a href="statuts.html" data-t="legendLink"></a></p>
   <details id="pending" hidden><summary id="pendingSum"></summary><div id="pendingBody"></div></details>
 </main>
 
@@ -75,6 +84,7 @@ footer .soc{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:10px}
   <p><a href="mentions-legales.html" data-t="legalLink"></a> · <span data-t="legal"></span></p>
 </div></footer>
 
+<script src="statut.js"></script>
 <script>
 const I18N={
  fr:{week:"Semaine",modes:{poc:"Power Of Calamity",bot:"Battlefield Of Time",gb:"Guild Boss"},
@@ -85,6 +95,7 @@ const I18N={
   trial:"Semaine d'essai du pipeline : non publiée, chiffres non fiables.",
   crit:{poc:"Rank Score le plus élevé",bot:"Chrono le plus court",gb:"Rage Count le plus élevé (2 groupes)"},
   empty:"Aucune run vérifiée pour l'instant.",pending:n=>`${n} run(s) en cours de vérification (non classées)`,
+  r1:"Run 1",r2:"Run 2",totalrc:"Total RC",status:"Statut",legend:"« ≈ » : valeur approximative (non lue de façon exacte). « — » : non lue. Un classement n'est « sûr » que si le score et l'élément de chaque run sont lus.",legendLink:"Comment lire les statuts",dmg:"dégâts",
   oneRun:"une seule run",prov:"provisoire",rounded:"arrondi",watch:"voir",build:"build",
   credit:"Chaque score renvoie à la vidéo de son auteur. Shadow Ledger n'est pas affilié à Netmarble.",
   removal:"Vous voulez retirer une de vos vidéos ?",removalLink:"Demande de retrait",
@@ -98,6 +109,7 @@ const I18N={
   trial:"Pipeline test week: not published, figures not reliable.",
   crit:{poc:"Highest Rank Score",bot:"Fastest time",gb:"Highest Rage Count (2 groups)"},
   empty:"No verified run yet.",pending:n=>`${n} run(s) being verified (not ranked)`,
+  r1:"Run 1",r2:"Run 2",totalrc:"Total RC",status:"Status",legend:"“≈”: approximate value (not read exactly). “—”: not read. A ranking is “verified” only when the score and the element of every run are read.",legendLink:"How to read the statuses",dmg:"damage",
   oneRun:"one run only",prov:"provisional",rounded:"rounded",watch:"watch",build:"build",
   credit:"Every score links to its author's video. Shadow Ledger is not affiliated with Netmarble.",
   removal:"Want one of your videos removed?",removalLink:"Removal request",
@@ -149,6 +161,12 @@ function render(){
 }
 async function drawBoard(file){
  const rows=file?(await getJSON(`${S.week}/${file}.json`))||[]:[];
+ const LG=document.getElementById("legend"),B0=document.getElementById("board");
+ if(S.mode==="gb"){ // GB : un seul tableau, lignes sûres puis à vérifier (statut et raison visibles)
+  LG.hidden=false;document.getElementById("pending").hidden=true;
+  B0.innerHTML=rows.length?gbTable(SLStatut.gbOrder(rows,S.lang)):`<div class="empty">${t("empty")}</div>`;return;
+ }
+ LG.hidden=true;
  const ranked=rows.filter(r=>r.confidence==="sur"&&r.rank!=null).sort((a,b)=>a.rank-b.rank);
  const pend=rows.filter(r=>!(r.confidence==="sur"&&r.rank!=null));
  const B=document.getElementById("board");
@@ -156,6 +174,18 @@ async function drawBoard(file){
  const P=document.getElementById("pending");P.hidden=!pend.length;
  document.getElementById("pendingSum").textContent=t("pending")(pend.length);
  document.getElementById("pendingBody").innerHTML=pend.length?table(pend,false):"";
+}
+function fmtDmg(v,exact){return exact?fmtNum(v,0):fmtScore(v,"damage")}
+function gbTable(rows){
+ const ST=SLStatut.TXT[S.lang];
+ const runCell=(r,i)=>{const d=(r.runs_detail||[])[i];if(!d&&r.score.runs[i]==null)return"<td class=\"run\">—</td>";
+  const g=SLStatut.gbDamage(d,fmtDmg);
+  return `<td class="run"><span class="el ${d&&d.element?d.element:"none"}">${d&&d.element?ELN[S.lang][d.element]:"?"}</span> ${r.score.runs[i]!=null?fmtNum(r.score.runs[i],0):"—"}<span class="dg${g.exact||!g.known?"":" ap"}" title="${t("dmg")}">${g.text}</span></td>`};
+ return `<div class="tw"><table><thead><tr><th>${t("rank")}</th><th>${t("player")}</th><th>${t("r1")}</th><th>${t("r2")}</th><th>${t("totalrc")}</th><th>${t("status")}</th><th>${t("video")}</th></tr></thead><tbody>`+
+ rows.map(r=>{const st=r._st,dt=SLStatut.gbDamageTotal(r.runs_detail||[],fmtDmg);
+  const vids=(r.video_ids&&r.video_ids.length?r.video_ids:[r.video_id]).map((v,i)=>`<a href="https://www.youtube.com/watch?v=${esc(v)}" target="_blank" rel="noopener">${t("watch")}${r.video_ids&&r.video_ids.length>1?" "+(i+1):""}</a>`).join(" · ")+(st.sure&&r.rank<=10&&r.run_id?` · <a href="build.html#week=${S.week}&board=gb&run=${encodeURIComponent(r.run_id)}&lang=${S.lang}">${t("build")}</a>`:"");
+  const ingame=r.player_ingame?`<div class="small">${esc(r.player_ingame)}</div>`:"";
+  return `<tr class="${st.sure?"r"+r.rank:"pend"}"><td class="rk">${st.sure?r.rank:"—"}</td><td><a href="https://www.youtube.com/channel/${esc(r.channel_id)}" target="_blank" rel="noopener">${esc(r.player)}</a>${ingame}</td>${runCell(r,0)}${runCell(r,1)}<td class="sc">${fmtNum(r.score.total,0)}<span class="dg${dt.exact||!dt.known?"":" ap"}">${dt.text}</span></td><td><span class="st ${st.sure?"ok":"todo"}">${st.label}</span>${st.reasons.map(x=>`<span class="why">${esc(x)}</span>`).join("")}</td><td>${vids}</td></tr>`}).join("")+"</tbody></table></div>";
 }
 function esc(s){return String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
 function table(rows,ranked){

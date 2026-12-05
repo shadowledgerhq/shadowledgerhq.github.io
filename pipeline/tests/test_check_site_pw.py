@@ -12,7 +12,8 @@ def _depot(tmp):
     r = Path(tmp)
     (r / "data/runs/2026-12-03").mkdir(parents=True)
     (r / "data/runs/index.json").write_text(json.dumps({"weeks": [{"week": "2026-11-26", "boards": ["gb"]}, {"week": "2026-12-03", "boards": ["gb", "poc"]}]}), encoding="utf-8")
-    rows = [{"player": "B", "confidence": "sur", "rank": 2}, {"player": "A", "confidence": "sur", "rank": 1}, {"player": "C", "confidence": "a_verifier", "rank": None}]
+    rd = [{"element": "fire"}, {"element": "dark"}]
+    rows = [{"player": "B", "confidence": "sur", "rank": 2, "runs_detail": rd}, {"player": "A", "confidence": "sur", "rank": 1, "runs_detail": rd}, {"player": "C", "confidence": "a_verifier", "rank": None}]
     (r / "data/runs/2026-12-03/gb.json").write_text(json.dumps(rows), encoding="utf-8")
     return r
 

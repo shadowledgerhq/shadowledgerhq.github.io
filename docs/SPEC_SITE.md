@@ -1,6 +1,6 @@
 # SPEC_SITE — Site Shadow Ledger (étape 5)
 
-État actuel : **v2.3 — 2026-12-02** (discussion 5 — Site). Historique : `docs/archives/` quand il y aura une v2.
+État actuel : **v2.4 — 2026-12-05** (tableau GB unique, statuts, page `statuts.html`, voir §4 bis) ; v2.3 — 2026-12-02 (discussion 5 — Site). Historique : `docs/archives/` quand il y aura une v2.
 
 ## 1. Principe
 
@@ -52,6 +52,14 @@ Un site statique ne peut pas lister un dossier : le pipeline écrit `data/runs/i
 - Bandeau : semaine en cours → « provisoire, mis à jour chaque soir, figé le jeudi 01h00 » ; semaine passée non figée → « encore provisoire » ; `frozen` → « définitif, figé le … ».
 - Langue : FR par défaut, EN si le navigateur est en anglais ; bouton FR/EN ; choix mémorisé.
 - Semaine par défaut : la plus récente.
+
+## 4 bis. Onglet GB : tableau unique (v2.4, 05/12/2026)
+
+- Un seul tableau : lignes **sûres** par rang, puis lignes **à vérifier** (rang « — », fond distinct). Colonnes : Rang, Joueur, Run 1, Run 2, Total RC (+ total des dégâts), Statut, Vidéo. Chaque run : pastille d'élément (« ? » si non lu), RC, dégâts.
+- Dégâts : sans symbole = `damage_exact: true` (entier complet) ; « ≈ » = approximatif (jamais présenté comme exact) ; « — » = non lu. Le total des dégâts n'est affiché que si toutes les runs ont des dégâts lus, « ≈ » si l'une est approximative.
+- **Sûr** seulement si `confidence: "sur"`, `rank` non nul **et** élément lu pour chaque run ; sinon « à vérifier » même si le JSON dit sûr. Raisons affichées sous le statut, déduites des champs (`runs_detail`) : élément non lu, dégâts non lus ou approximatifs, une seule run, score lu dans le titre seulement, sinon « vérification en cours ». Les `notes` ne sont jamais affichées. Un champ structuré `raison` dans gb.json (pipeline) rendrait les raisons plus précises.
+- Logique dans `site/statut.js` (pur, testé par `pipeline/tests/test_site_gb.py`). Légende + lien vers `site/statuts.html` (explication FR/EN des statuts et valeurs). Le bandeau « provisoire » (§4) reste affiché tant que la semaine n'est pas figée.
+- Contrôle Playwright : les lignes `.pend` (à vérifier) sont exclues du comptage des lignes classées.
 
 ## 5. Textes
 

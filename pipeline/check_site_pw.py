@@ -66,7 +66,10 @@ def semaine_recente(racine):
 def lignes_classees(racine, semaine, mode):
     f = racine / "data/runs" / semaine / f"{mode}.json"
     rows = json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
-    return sorted([r for r in rows if r.get("confidence") == "sur" and r.get("rank") is not None], key=lambda r: r["rank"])
+    ok = [r for r in rows if r.get("confidence") == "sur" and r.get("rank") is not None]
+    if mode == "gb":   # GB : sans élément lu, jamais « sûr » (site/statut.js)
+        ok = [r for r in ok if r.get("runs_detail") and all(d.get("element") is not None for d in r["runs_detail"])]
+    return sorted(ok, key=lambda r: r["rank"])
 
 
 def ouvrir(browser, base, largeur, lang, erreurs, page_rel, hash_=""):
@@ -157,8 +160,10 @@ def _controle_index(rap, browser, base, largeur, racine, sem):
                 rap.ok(f"index.html [{lang}]", "bandeau de semaine présent") if bandeau else rap.ko(f"index.html [{lang}]", "bandeau de semaine absent")
             if mode in boards:
                 attendu = lignes_classees(racine, sem["week"], mode)
-                lignes = page.query_selector_all("#board tbody tr")
-                if not attendu:
+                lignes = page.query_selector_all("#board tbody tr:not(.pend)")   # GB : les lignes « à vérifier » (.pend) sont dans le même tableau
+                if not attendu and mode == "gb" and page.query_selector("#board tbody tr.pend"):
+                    rap.ok(tag, "aucune ligne sûre : seules des lignes « à vérifier » sont affichées")
+                elif not attendu:
                     vide = page.query_selector("#board .empty")
                     rap.ok(tag, "message « aucune run vérifiée »") if vide and not lignes else rap.ko(tag, "aucune ligne sûre dans le JSON : message vide attendu")
                 else:

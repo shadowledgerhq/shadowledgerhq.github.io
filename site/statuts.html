@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Shadow Ledger · Statuts / Statuses</title>
+<style>
+:root{--bg:#0B0D17;--panel:#131628;--line:#252a42;--ink:#EDEBFF;--mute:#9a97b8;--acc:#7C5CFF;--acc2:#4FD1FF}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--acc2);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header{border-bottom:1px solid var(--line);background:#0e1020}
+.top{display:flex;align-items:center;gap:16px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-size:18px;color:var(--ink)}
+.logo svg{width:32px;height:32px;border-radius:6px}.logo span{color:var(--acc)}
+.sp{flex:1}
+button{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font:inherit;cursor:pointer}
+h1{font-size:26px;margin:28px 0 8px}h2{font-size:18px;margin:26px 0 6px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 18px}
+ol,ul{padding-left:20px}li{margin:4px 0}
+.mute{color:var(--mute)}
+.st{display:inline-block;font-size:14px;font-weight:700;padding:1px 10px;border-radius:99px;border:1px solid currentColor}.st.ok{color:#5ad69a}.st.todo{color:#f2b84b}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:20px 0 40px;color:var(--mute);font-size:13px}
+footer .soc{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:10px}
+[lang-only]{display:none}html[lang=fr] [lang-only=fr],html[lang=en] [lang-only=en]{display:block}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="top">
+  <a class="logo" href="./"><svg viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4FD1FF"/><stop offset="1" stop-color="#7C5CFF"/></linearGradient></defs><rect width="512" height="512" fill="#0B0D17"/><polygon points="256,56 429,156 429,356 256,456 83,356 83,156" fill="none" stroke="url(#g)" stroke-width="22" stroke-linejoin="round"/><path d="M330 178 H210 Q176 178 176 212 V226 Q176 256 210 256 H302 Q336 256 336 290 V302 Q336 336 302 336 H182" fill="none" stroke="#EDEBFF" stroke-width="40" stroke-linecap="square" stroke-linejoin="round"/><rect x="330" y="158" width="40" height="40" fill="#7C5CFF"/></svg><div>Shadow <span>Ledger</span></div></a>
+  <div class="sp"></div>
+  <button id="lang">EN</button>
+</div></div></header>
+
+<main class="wrap">
+<section lang-only="fr">
+  <h1>Comment lire les statuts</h1>
+  <p>Shadow Ledger lit les runs dans les vidéos publiées, souvent à l'image près. Chaque ligne du classement porte un statut qui dit à quel point la lecture est confirmée.</p>
+  <h2><span class="st ok">sûr</span></h2>
+  <p>Le score (Rage Count pour le Guild Boss) est confirmé par plusieurs lectures concordantes et l'élément de chaque run est lu. La ligne reçoit un rang.</p>
+  <h2><span class="st todo">à vérifier</span></h2>
+  <p>Au moins un point n'est pas confirmé. La raison est écrite sous le statut : élément non lu, dégâts non lus ou approximatifs, une seule run trouvée, score lu dans le titre seulement, ou vérification en cours. La ligne n'a pas de rang et peut changer ou disparaître.</p>
+  <h2>Valeurs</h2>
+  <ul>
+    <li><b>Valeur sans symbole</b> : lue exactement sur l'écran de résultats.</li>
+    <li><b>≈</b> : valeur approximative, jamais présentée comme exacte.</li>
+    <li><b>—</b> : valeur non lue.</li>
+    <li><b>?</b> à la place de l'élément : élément non lu. Sans élément lu, une ligne n'est jamais « sûre ».</li>
+  </ul>
+  <h2>Données provisoires</h2>
+  <p class="box">Tant que la semaine n'est pas figée (jeudi 01h00, heure de Paris), tous les classements sont provisoires : un statut peut changer après une nouvelle lecture.</p>
+</section>
+
+<section lang-only="en">
+  <h1>How to read the statuses</h1>
+  <p>Shadow Ledger reads runs in published videos, often frame by frame. Every ranking row carries a status that says how well the reading is confirmed.</p>
+  <h2><span class="st ok">verified</span></h2>
+  <p>The score (Rage Count for the Guild Boss) is confirmed by several matching readings and the element of each run is read. The row gets a rank.</p>
+  <h2><span class="st todo">to verify</span></h2>
+  <p>At least one point is not confirmed. The reason is written under the status: element not read, damage not read or approximate, only one run found, score read from the title only, or verification in progress. The row has no rank and may change or disappear.</p>
+  <h2>Values</h2>
+  <ul>
+    <li><b>Value without a symbol</b>: read exactly from the results screen.</li>
+    <li><b>≈</b>: approximate value, never shown as exact.</li>
+    <li><b>—</b>: value not read.</li>
+    <li><b>?</b> in place of the element: element not read. Without a read element, a row is never "verified".</li>
+  </ul>
+  <h2>Provisional data</h2>
+  <p class="box">Until the week is frozen (Thursday 01:00, Paris time), all rankings are provisional: a status may change after a new reading.</p>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <div class="soc">
+    <a href="https://www.youtube.com/@shadowledger_hq">YouTube</a>
+    <a href="https://www.tiktok.com/@shadowledger_hq">TikTok</a>
+    <a href="https://x.com/shadowledger_hq">X</a>
+    <a href="https://www.instagram.com/shadowledger_hq">Instagram</a>
+    <span>Discord</span>
+  </div>
+  <p><a href="./" id="back">Classements</a> · <a href="mentions-legales.html">Mentions légales / Legal notice</a> · <a href="retrait.html">Retrait / Removal</a></p>
+</div></footer>
+
+<script>
+{
+let lang=null;try{lang=localStorage.getItem("sl_lang")}catch(e){}
+if(!lang)lang=(navigator.language||"fr").slice(0,2)==="en"?"en":"fr";
+const set=l=>{lang=l;document.documentElement.lang=l;document.getElementById("lang").textContent=l==="fr"?"EN":"FR";document.getElementById("back").textContent=l==="fr"?"Classements":"Rankings";try{localStorage.setItem("sl_lang",l)}catch(e){}};
+document.getElementById("lang").addEventListener("click",()=>set(lang==="fr"?"en":"fr"));
+set(lang);
+}
+</script>
+</body>
+</html>
