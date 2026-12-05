@@ -12,7 +12,7 @@ Généré depuis `video.json` (source unique ; ne pas modifier ce fichier à la 
 
 | t | FR | EN | Mot-clé (FR / EN) |
 | --- | --- | --- | --- |
-| 0.3 | Ennio et Cthulli alternent. Cette semaine, la seule run lue est sur Ennio. | Ennio and Cthulli alternate. This week's only run read is on Ennio. | 2 boss / 2 bosses |
+| 0.3 | Ennio et Cthulli alternent. Cette semaine, une seule run POC : SNG sur Ennio, lue sur son titre. | Ennio and Cthulli alternate. This week there is one POC run: SNG on Ennio, read from its title. | 2 boss / 2 bosses |
 
 Sources : videos/2026-12-03/poc/theorycraft.md §1
 
@@ -44,17 +44,19 @@ Sources : videos/2026-12-03/poc/theorycraft.md §1 ; note Netmarble 14-110997 (1
 | --- | --- | --- | --- |
 | 0.3 | Theorycraft : la faiblesse universelle. | Theorycraft: universal weakness. | Theorycraft / Theorycraft |
 
-## 5. tc_leviers — 24-38 s (14 s, type `tableau`)
+## 5. tc_leviers — 24-40 s (16 s, type `tableau`)
 
-**Storyboard** : Tableau 3 lignes : levier, effet, statut.
+**Storyboard** : Tableau 4 lignes : levier, effet, statut.
 
 | t | FR | EN | Mot-clé (FR / EN) |
 | --- | --- | --- | --- |
-| 0.3 | Kamish 8 et Chair noble 8 : leur bonus de faiblesse s'applique à tout élément. Valeurs à revérifier. | Kamish 8 and Noble Flesh 8: their weakness bonus applies to every element. Values to recheck. | +20 % / +25 % / +20% / +25% |
+| 0.3 | Kamish 8 et Chair noble 8 : leur bonus devrait s'appliquer à tout élément (déduction de notre part). Valeurs du 09/04, à revérifier. | Kamish 8 and Noble Flesh 8: their bonus should apply to every element (our own deduction). Values from 04/09, to recheck. | +20 % / +25 % / +20% / +25% |
+
+Estimations : rows[0], rows[1]
 
 Sources : videos/2026-12-03/poc/theorycraft.md §3 ; data/db/artifact_sets.json (forum Netmarble 32/103975, 09/04/2026) ; note Netmarble 14-110997 (19/11/2026)
 
-## 6. tc_pistes — 38-52 s (14 s, type `points`)
+## 6. tc_pistes — 40-54 s (14 s, type `points`)
 
 **Storyboard** : 3 cartes THÉORIQUE.
 
@@ -72,24 +74,27 @@ Estimations : points[0], points[1]
 
 Sources : videos/2026-12-03/poc/theorycraft.md §6 ; slagate.com/ennio (lu le 05/12/2026)
 
-## 7. limites — 52-60 s (8 s, type `points`)
+## 7. limites — 54-64 s (10 s, type `points`)
 
 **Storyboard** : Limites.
 
 | t | FR | EN |
 | --- | --- | --- |
-| 0.3 | Une run POC lue sur son titre, aucun build depuis la refonte. Non publiable. | One POC run read from its title, no build since the overhaul. Not publishable. |
+| 0.3 | Une run POC lue sur son titre, aucun build depuis la refonte, valeurs de sets non confirmées. Non publiable. | One POC run read from its title, no build since the overhaul, set values unconfirmed. Not publishable. |
 
 Texte à l'écran :
 
-- Une run POC (SNG), lue sur le titre seulement / *One POC run (SNG), read from the title only*
-- Durée d'un essai inconnue / *Attempt length unknown*
-- Aucun build depuis la refonte / *No build since the overhaul*
+- Une run POC (SNG), lue sur le titre : aucun écran Results lu / *One POC run (SNG), read from the title: no Results screen read*
+- Chasseurs et durée d'un essai inconnus / *Hunters and attempt length unknown*
+- Aucun build depuis la refonte du 19/11 / *No build since the 11/19 overhaul*
+- Valeurs des sets : dernier texte officiel le 09/04 / *Set values: last official text on 04/09*
 
-## 8. outro — 60-65 s (5 s, type `outro`)
+Sources : videos/2026-12-03/poc/theorycraft.md §0, §2, §3
+
+## 8. outro — 64-69 s (5 s, type `outro`)
 
 **Storyboard** : Outro 5 s.
 
 Appel à l'action (outro verticale) : Suis le classement chaque semaine / *Follow for weekly rankings*
 
-Durée totale : 65 s.
+Durée totale : 69 s.

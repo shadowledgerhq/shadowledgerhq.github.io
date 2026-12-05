@@ -42,8 +42,8 @@
    "narration": [
     {
      "t": 0.3,
-     "fr": "Ennio et Cthulli alternent. Cette semaine, la seule run lue est sur Ennio.",
-     "en": "Ennio and Cthulli alternate. This week's only run read is on Ennio.",
+     "fr": "Ennio et Cthulli alternent. Cette semaine, une seule run POC : SNG sur Ennio, lue sur son titre.",
+     "en": "Ennio and Cthulli alternate. This week there is one POC run: SNG on Ennio, read from its title.",
      "kw": {
       "fr": "2 boss",
       "en": "2 bosses"
@@ -139,7 +139,7 @@
   {
    "id": "tc_leviers",
    "type": "tableau",
-   "duration": 14,
+   "duration": 16,
    "title": {
     "fr": "Leviers propres au POC",
     "en": "POC-specific levers"
@@ -168,8 +168,8 @@
      "rang": 1,
      "l": "Kamish 8",
      "e": {
-      "fr": "Faiblesse élémentaire équipe +20 % (porteur SJW ou accumulateur)",
-      "en": "Team elemental weakness +20% (SJW or Elemental Stacker wearer)"
+      "fr": "Faiblesse élémentaire équipe +20 % (porteur SJW ou accumulateur) · texte du 09/04, supposé",
+      "en": "Team elemental weakness +20% (SJW or Elemental Stacker wearer) · 04/09 text, assumed"
      },
      "etat": "a_verifier"
     },
@@ -177,8 +177,8 @@
      "rang": 2,
      "l": "Chair noble 8 [Iron Body]",
      "e": {
-      "fr": "Faiblesse élémentaire +25 %, 45 s",
-      "en": "Elemental weakness +25%, 45 s"
+      "fr": "Faiblesse élémentaire +25 %, 45 s · texte du 09/04, supposé",
+      "en": "Elemental weakness +25%, 45 s · 04/09 text, assumed"
      },
      "etat": "a_verifier"
     },
@@ -189,32 +189,48 @@
       "en": "Each team's element"
      },
      "e": {
-      "fr": "Tous faibles ; SNG : Feu + Eau (titre)",
-      "en": "All weak; SNG: Fire + Water (title)"
+      "fr": "Tous faibles (note du 19/11) ; SNG : Feu + Eau (titre, supposé)",
+      "en": "All weak (11/19 note); SNG: Fire + Water (title, assumed)"
+     },
+     "etat": "a_verifier"
+    },
+    {
+     "rang": 4,
+     "l": {
+      "fr": "Soutien de conquête",
+      "en": "Conquest support"
+     },
+     "e": {
+      "fr": "Existe ; effets de la semaine non relus",
+      "en": "Exists; this week's effects not read"
      },
      "etat": "a_verifier"
     }
    ],
    "footnote": {
-    "fr": "Textes officiels du 09/04/2026 ; rééquilibrages suivants non chiffrés.",
-    "en": "Official texts of 04/09/2026; later rebalances not quantified."
+    "fr": "Textes officiels du 09/04/2026 ; rééquilibrages suivants non chiffrés. Aucun gain chiffré.",
+    "en": "Official texts of 04/09/2026; later rebalances not quantified. No gain quantified."
    },
    "narration": [
     {
      "t": 0.3,
-     "fr": "Kamish 8 et Chair noble 8 : leur bonus de faiblesse s'applique à tout élément. Valeurs à revérifier.",
-     "en": "Kamish 8 and Noble Flesh 8: their weakness bonus applies to every element. Values to recheck.",
+     "fr": "Kamish 8 et Chair noble 8 : leur bonus devrait s'appliquer à tout élément (déduction de notre part). Valeurs du 09/04, à revérifier.",
+     "en": "Kamish 8 and Noble Flesh 8: their bonus should apply to every element (our own deduction). Values from 04/09, to recheck.",
      "kw": {
       "fr": "+20 % / +25 %",
       "en": "+20% / +25%"
      }
     }
    ],
-   "storyboard": "Tableau 3 lignes : levier, effet, statut.",
+   "storyboard": "Tableau 4 lignes : levier, effet, statut.",
    "sources": [
     "videos/2026-12-03/poc/theorycraft.md §3",
     "data/db/artifact_sets.json (forum Netmarble 32/103975, 09/04/2026)",
     "note Netmarble 14-110997 (19/11/2026)"
+   ],
+   "estimates": [
+    "rows[0]",
+    "rows[1]"
    ]
   },
   {
@@ -263,34 +279,40 @@
   {
    "id": "limites",
    "type": "points",
-   "duration": 8,
+   "duration": 10,
    "title": {
     "fr": "Ce que la vidéo ne dit pas encore",
     "en": "What this video does not say yet"
    },
    "points": [
     {
-     "fr": "Une run POC (SNG), lue sur le titre seulement",
-     "en": "One POC run (SNG), read from the title only"
+     "fr": "Une run POC (SNG), lue sur le titre : aucun écran Results lu",
+     "en": "One POC run (SNG), read from the title: no Results screen read"
     },
     {
-     "fr": "Durée d'un essai inconnue",
-     "en": "Attempt length unknown"
+     "fr": "Chasseurs et durée d'un essai inconnus",
+     "en": "Hunters and attempt length unknown"
     },
     {
-     "fr": "Aucun build depuis la refonte",
-     "en": "No build since the overhaul"
+     "fr": "Aucun build depuis la refonte du 19/11",
+     "en": "No build since the 11/19 overhaul"
+    },
+    {
+     "fr": "Valeurs des sets : dernier texte officiel le 09/04",
+     "en": "Set values: last official text on 04/09"
     }
    ],
    "narration": [
     {
      "t": 0.3,
-     "fr": "Une run POC lue sur son titre, aucun build depuis la refonte. Non publiable.",
-     "en": "One POC run read from its title, no build since the overhaul. Not publishable."
+     "fr": "Une run POC lue sur son titre, aucun build depuis la refonte, valeurs de sets non confirmées. Non publiable.",
+     "en": "One POC run read from its title, no build since the overhaul, set values unconfirmed. Not publishable."
     }
    ],
    "storyboard": "Limites.",
-   "sources": []
+   "sources": [
+    "videos/2026-12-03/poc/theorycraft.md §0, §2, §3"
+   ]
   },
   {
    "id": "outro",
@@ -326,7 +348,7 @@
    "outro"
   ],
   "outro_duration": 3,
-  "note": "Durée 61 s : à ajouter classement/barres dès que des runs sont lues."
+  "note": "Durée à recalculer ; à ajouter classement/barres dès que des runs sont lues."
  },
- "note": "Brouillon revu le 05/12/2026 : une run POC (SNG, titre seul) ; DXwhRATQRrM probablement Deep Containment Zone, pas POC. Classement et timeline omis jusqu'aux relevés PC (Results, builds)."
+ "note": "Brouillon revu le 05/12/2026 (théorycraft refait) : une run POC (SNG, titre seul) ; DXwhRATQRrM probablement Deep Containment Zone, pas POC. Classement et timeline omis jusqu'aux relevés PC (Results, builds)."
 }
