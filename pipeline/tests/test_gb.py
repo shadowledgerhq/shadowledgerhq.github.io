@@ -176,3 +176,41 @@ if __name__ == "__main__":
     for nom, fn in list(globals().items()):
         if nom.startswith("test_"):
             fn(); print("ok", nom)
+
+
+# --- v57 : accueil Guild Boss en coréen, vidéo sans Results (WERAD lGiP2VegAQo, 06/12/2026) ---
+ACCUEIL_KO = """길드 보스
+시즌 남은 시간 4일 9시간
+개인 기록
+총 점 수 도전 횟수 2
+184,100,857,995,474 총 격 노 횟수 408
+그룹 1 202 81.22T
+그룹 2 206 102.88T"""
+
+
+def _accueil(titre):
+    import ocr_ecrans
+    assert ocr_ecrans.detecter(ACCUEIL_KO) == "gb_record"
+    ecran = ocr_ecrans.lire_gb_record(ACCUEIL_KO)
+    assert ecran["time_left"] == "4d 9h" and ecran["total_rage_count"] == 408
+    assert {g: v["rage_count"] for g, v in ecran["groups"].items()} == {1: 202, 2: 206}
+    ecran["total_score"] = 184_100_857_995_474      # lu par zone sur l'image réelle
+    m = meta("v1", heure=16, titre=titre)
+    d = preparer(ecrans.lectures_gb_record(m, ecran, CONFIG))
+    d.ecrire(f"runs/{W}/_videos.json", {"v1": m})
+    return d, calculer(W, d, CONFIG, HORLOGE)
+
+
+def test_v57_accueil_coreen_titre_donne_le_groupe_a_verifier_jamais_sur():
+    d, r = _accueil("DARGO_Dark_102.88T_sololeveling")
+    (l,) = lire(d, "gb")
+    assert l["score"]["runs"] == [206] and l["confidence"] == "a_verifier" and l["rank"] is None and not l["exact"]
+    assert l["runs_detail"][0]["team"] == 2 and l["runs_detail"][0]["damage_exact"] is False and l["runs_detail"][0]["element"] is None
+    assert "pas d'écran Results : lu sur l'accueil" in l["notes"] and r["records_seuls"] == []
+
+
+def test_v57_accueil_sans_degats_au_titre_reste_record_seul():
+    d, r = _accueil("DARGO Dark sololeveling")
+    assert r["records_seuls"] == ["v1 : Personal Record seul : aucune run filmée"]
+    d, r = _accueil("DARGO 81.22T 102.88T")     # deux valeurs : ambigu
+    assert r["records_seuls"] == ["v1 : Personal Record seul : aucune run filmée"]
