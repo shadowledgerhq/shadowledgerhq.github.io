@@ -196,7 +196,8 @@ def reconnaitre(image, categorie, banque, seuil=0.55, ecart=0.05, restreint=None
     meilleur, ident = notes[0]
     second = notes[1][0] if len(notes) > 1 else 0.0
     ok = meilleur >= seuil and (meilleur - second) >= ecart
-    return {"id": ident if ok else None, "score": round(meilleur, 3), "second": round(second, 3), "ok": ok, "best_id": ident}
+    return {"id": ident if ok else None, "score": round(meilleur, 3), "second": round(second, 3), "ok": ok, "best_id": ident,
+            "scores": {k: round(v, 4) for v, k in notes}}       # 06/12 : tous les candidats (vote par colonne des artefacts)
 
 
 def recadrer(image, zone):

@@ -25,7 +25,7 @@ Bn = [(30, 30, 70, 40), (30, 30, 40, 80), (60, 30, 70, 80)]          # glyphe «
 
 
 def test_spec_version_13_ou_plus():
-    assert CFG["spec_version"] == 19
+    assert CFG["spec_version"] == 20
     assert CFG["glyphe"]["sjw_skills"] == 200 and len(CFG["masques"]["sjw_skills"]) == 3 and CFG["masques"]["weapons_poc"] == [[0, 0.5, 1, 0.7]]
 
 

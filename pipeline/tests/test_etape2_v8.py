@@ -49,7 +49,7 @@ def test_porte_inconnue_ignoree():
 
 def test_champ_spec_vient_de_la_config():
     cfg = builds.charger_config()
-    assert cfg["spec_version"] == 19 and "spec" not in cfg
+    assert cfg["spec_version"] == 20 and "spec" not in cfg
 
 
 def test_v9_ligne_classee_repoussee_garde_son_build():

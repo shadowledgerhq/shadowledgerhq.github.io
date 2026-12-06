@@ -47,6 +47,7 @@ import elements
 import elements_hud
 import hunters_results
 import ordre_pc
+import pc_builds_auto
 import pc_cache
 import pc_fin
 import pc_pause
@@ -1288,12 +1289,15 @@ def builds_db():
 
 # --- état du passage, relance anti-bot (discussion 1, critère de gel n° 3) ---------------------------------------------
 
-def passage_builds(semaine, outils, git=None, journal=None, force=False, pptx=True):
+def passage_builds(semaine, outils, git=None, journal=None, force=False, pptx=True, reseau=None):
     """Étape 2 sur le PC : images de composition des vidéos du top 10 (`composition.fournisseur_pc`), calcul des builds,
-    PowerPoint, puis commit/push de `data/builds`. Retourne la liste des builds."""
+    PowerPoint, puis commit/push de `data/builds`. Retourne la liste des builds. 06/12 : `reseau` -> yt-dlp sous le jeton YouTube."""
     import builds as B
     import composition
     journal = journal or (lambda m: None)
+    if reseau is not None and hasattr(reseau, "jeton_youtube") and getattr(outils, "jeton", "absent") is None:
+        outils.jeton = reseau.jeton_youtube
+        outils.journal = journal
     if git:
         git.tirer()
     cfg2 = B.charger_config()
@@ -1310,6 +1314,31 @@ def passage_builds(semaine, outils, git=None, journal=None, force=False, pptx=Tr
     if git:
         git.pousser(f"données: builds {semaine}")
     return liste
+
+
+def builds_automatiques(reseau, config, semaine, instant=None, passage=None, pause=None):
+    """06/12 : fin de passage daily -> builds de la semaine sur le seul PC désigné (etape2.json > auto_pc, défaut pc-boulot), au plus une
+    fois toutes les `intervalle_h` h, hors pause anti-bot. Jamais d'échec du passage daily : toute erreur est écrite et ignorée."""
+    instant = instant or maintenant()
+    ok, raison = pc_builds_auto.a_faire(reseau.nom, instant)
+    if not ok:
+        if pc_builds_auto.est_designe(reseau.nom):
+            print(f"Builds automatiques : {raison}.", flush=True)
+        return None
+    pause = pause if pause is not None else pc_pause.jusqu_a(instant)
+    if pause:
+        print(f"Builds automatiques : pause anti-bot jusqu'au {pc_pause.texte(pause)}, reportés.", flush=True)
+        return None
+    try:
+        liste = (passage or passage_builds)(semaine, Outils(config["pc"]), Git(), journal=lambda m: print(m, flush=True), reseau=reseau)
+        from collections import Counter
+        resume = dict(Counter(b["status"] for b in liste))
+        pc_builds_auto.noter(instant, {"semaine": semaine, **resume})
+        print(f"Builds automatiques {semaine} : {len(liste)} build(s) — {resume}", flush=True)
+        return liste
+    except Exception as e:          # git, YouTube, OCR : les builds attendront le passage suivant
+        print(f"Builds automatiques : échec ({type(e).__name__} : {str(e)[:200]}), nouvel essai au prochain passage.", file=sys.stderr, flush=True)
+        return None
 
 
 def lancement_du_passage(relance, planifie, seulement=None):
@@ -2142,7 +2171,7 @@ if __name__ == "__main__":
     except ValueError as e:
         print(f"ERREUR pc_local.json : {e}", file=sys.stderr)
         sys.exit(1)
-    if reseau and reseau.role == "renfort" and a.passage in ("weekly", "builds"):
+    if reseau and reseau.role == "renfort" and (a.passage == "weekly" or (a.passage == "builds" and not pc_builds_auto.est_designe(reseau.nom))):
         print(f"Ce PC est un PC de renfort ({reseau.nom}) : il ne fait que « daily » (lecture des vidéos). « {a.passage} » : PC principal seulement.")
         sys.exit(0)
     if verrou.perime and a.passage in ("daily", "weekly") and (verrou.perime.get("passage") or "").split(" ")[0] in ("daily", "weekly"):
@@ -2233,7 +2262,8 @@ if __name__ == "__main__":
     if a.passage == "builds":
         try:
             semaine = a.semaine or id_semaine(maintenant())
-            n = passage_builds(semaine, Outils(config["pc"]), None if a.no_git else Git(), journal=lambda m: print(m, flush=True), force=a.refaire)
+            n = passage_builds(semaine, Outils(config["pc"]), None if a.no_git else Git(), journal=lambda m: print(m, flush=True), force=a.refaire,
+                               reseau=reseau)
             from collections import Counter
             print(f"Semaine {semaine} : {len(n)} build(s) — {dict(Counter(b['status'] for b in n))}")
         except GitErreur as e:
@@ -2293,3 +2323,5 @@ if __name__ == "__main__":
     print(f"Semaine {r['week']} : {r['traitees']} vidéo(s) traitée(s).")
     for x in r["alertes"]:
         print("-", x)
+    if a.passage == "daily" and not a.no_git and not a.video and not a.publier_essai and reseau is not None:
+        builds_automatiques(reseau, config, r["week"])

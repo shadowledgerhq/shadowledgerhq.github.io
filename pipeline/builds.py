@@ -508,6 +508,53 @@ def apprendre_cartes(obs, images, cfg, banque, mode_cle):
                 obs["notes"].append(f"carte de {h['id']} apprise (data/icons/hunters_cartes)")
 
 
+COLONNES_ARTEFACT = (("helmet", "chestplate", "gloves", "boots"), ("necklace", "bracelet", "ring", "earrings"))
+
+
+def _vote_colonne_artefacts(lectures, valeurs, obs, cfg):
+    """06/12 (`cfg.vote_colonne_artefacts`) : un set se porte par colonne de 4 pièces (armure / accessoires). Par propriétaire et par colonne,
+    score moyen de chaque set sur les 4 emplacements (moyenne des images) ; le set nettement en tête complète les emplacements non reconnus
+    (score de ce set >= `plancher` et rang <= `rang_max` pour l'emplacement). Une pièce reconnue n'est jamais changée. Complété = faible."""
+    p = cfg.get("vote_colonne_artefacts") or {}
+    if not p.get("actif"):
+        return
+    for owner, element in {(k[0], k[1]) for k in lectures if k[1] in ("sjw_artifacts", "artifacts")}:
+        for colonne in COLONNES_ARTEFACT:
+            par_slot = {}
+            for slot in colonne:
+                L = lectures.get((owner, element, slot))
+                res = [r for r in (L or {}).get("res", []) if r.get("scores")]
+                if not res:
+                    break
+                tot = Counter()
+                for r in res:
+                    tot.update({k.split("--")[0]: v for k, v in r["scores"].items()})
+                par_slot[slot] = {k: v / len(res) for k, v in tot.items()}
+            if len(par_slot) != len(colonne):
+                continue
+            sets = set.intersection(*(set(d) for d in par_slot.values()))
+            moy = sorted(((sum(par_slot[s][S] for s in colonne) / len(colonne), S) for S in sets), reverse=True)
+            if not moy or moy[0][0] < p.get("moyenne_min", 0.5) or (len(moy) > 1 and moy[0][0] - moy[1][0] < p.get("ecart_min", 0.06)):
+                continue
+            S = moy[0][1]
+            for slot in colonne:
+                cle = (owner, element, slot)
+                if valeurs.get(cle) is not None or cle in obs.get("_conflits_cles", ()):
+                    continue
+                d = par_slot[slot]
+                rang = 1 + sum(1 for v in d.values() if v > d[S])
+                if d[S] < p.get("plancher", 0.45) or rang > p.get("rang_max", 3):
+                    continue
+                valeurs[cle] = f"{S}--{slot}"
+                obs["unmatched"] = [u for u in obs["unmatched"] if (u["owner"], u["element"], u["slot"]) != cle]
+                (obs.get("_crops") or {}).pop(cle, None)
+                if element not in obs["faibles"]:
+                    obs["faibles"].append(element)
+                n = f"set complété par la colonne : {slot} ({owner})"
+                if n not in obs["notes"]:
+                    obs["notes"].append(n)
+
+
 def observer(images, mode, cfg, banque, db=None, ctx_note=None):
     """`images` = {onglet: [PIL.Image]} (plusieurs images d'un même onglet : vote ; ombres et successeur : vote entre onglets).
     `mode` = clé de config (`poc`, `bot`, `gb` ; HOTM arrêté, v11). Zones : `cfg.zones.<mode>.<onglet>.<propriétaire>.<élément>`.
@@ -627,6 +674,7 @@ def observer(images, mode, cfg, banque, db=None, ctx_note=None):
                 obs["notes"].append(n)
         elif conflit:
             obs["conflits"].append(element)
+            obs.setdefault("_conflits_cles", set()).add(cle)
         elif ident is None and meilleur:
             obs["unmatched"].append({"element": element, "owner": owner, "slot": slot, "best_id": meilleur["best_id"],
                                      "score": meilleur["score"], "crop": None})
@@ -640,6 +688,7 @@ def observer(images, mode, cfg, banque, db=None, ctx_note=None):
             fort = max(r["score"] for r in L["res"] if r["id"] == ident)
             if fort < _par_categorie(cfg, "seuil_sur", L["cat"], _par_categorie(cfg, "seuil_icone", L["cat"], 0.55) + 0.10) and element not in obs["faibles"]:
                 obs["faibles"].append(element)
+    _vote_colonne_artefacts(lectures, valeurs, obs, cfg)
     get = lambda owner, element: [(k[2], v) for k, v in valeurs.items() if k[0] == owner and k[1] == element]
     if any(k[0] == "sjw" for k in valeurs):
         obs["sjw"] = {"weapons": [{"id": v, "level": None} for _, v in sorted(get("sjw", "sjw_weapons"))],
@@ -671,6 +720,7 @@ def observer(images, mode, cfg, banque, db=None, ctx_note=None):
             for a in arts:
                 if a["set_id"] and c[a["set_id"]] == 1:
                     obs["notes"].append(f"pièce isolée : {a['slot']} ({nom})")
+    obs.pop("_conflits_cles", None)
     return obs
 
 
