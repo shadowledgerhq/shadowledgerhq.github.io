@@ -8,7 +8,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
 - Erreurs bloquantes : passage refusé : un autre passage PC tourne déjà (builds (PID 17288, depuis 23 min))
 
-- Semaine : 64 en cours (dont 46 pour le PC), 14 terminée(s), 62 rejetée(s)
+- Semaine : 63 en cours (dont 45 pour le PC), 14 terminée(s), 63 rejetée(s)
 - Classements : gb 12, poc 2
 
 ## À vérifier (9)
