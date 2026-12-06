@@ -2,7 +2,7 @@
 
 **À corriger :** pc lycée : YouTube bloque (anti-bot) : GheEftWcFFU : 429 / anti-bot YouTube (téléchargement
 
-_Mis à jour le 06/12 19:04 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 06/12 19:26 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
 - Dernière activité : 06/12 16:00 (il y a 3 h)
@@ -12,7 +12,7 @@ _Mis à jour le 06/12 19:04 (Paris). Page automatique : ne pas modifier. Guide :
 - Erreurs du dernier passage : aucune
 
 ## pc lycée (renfort)
-- Dernière activité : 06/12 19:00 (il y a 3 min)
+- Dernière activité : 06/12 19:00 (il y a 26 min)
 - Prochain passage attendu : 06/12 21:00 (Paris)
 - Dernier passage : début 06/12 19:00, fin 06/12 19:03 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 31 ; lues 0 ; écartées sans téléchargement 4 ; prises par un autre PC 1
