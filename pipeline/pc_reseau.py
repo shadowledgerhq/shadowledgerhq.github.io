@@ -17,6 +17,7 @@ Jeton YouTube (05/12, anti-bot) : les 3 PC utilisent le même compte YouTube (co
 `espacement_youtube_s` secondes (défaut 45) pour tous. Après un anti-bot, le PC bloqué pose `etat: antibot` pour `antibot_reseau_min` minutes
 (défaut 90) : les autres PC n'appellent plus YouTube d'ici là (sans attendre que data/pc_pause_antibot.json arrive sur main). Un PC qui attend
 le jeton plus de `attente_youtube_min` minutes (défaut 10) laisse ses vidéos restantes au passage suivant (rien n'est marqué)."""
+import hashlib
 import json
 import os
 import subprocess
@@ -49,12 +50,29 @@ def depuis_config(pc_cfg, racine, **kw):
                   verrou_min=pc_cfg.get("verrou_min", 90), fait_h=pc_cfg.get("verrou_fait_h", 6),
                   silence_h=pc_cfg.get("silence_principal_h", 3), lecture=pc_cfg.get("pc_lecture", "toujours"),
                   espacement_s=pc_cfg.get("espacement_youtube_s", 45), attente_s=pc_cfg.get("attente_youtube_min", 10) * 60,
-                  antibot_s=pc_cfg.get("antibot_reseau_min", 90) * 60, **kw)
+                  antibot_s=pc_cfg.get("antibot_reseau_min", 90) * 60, repartition=charger_repartition(), **kw)
+
+
+def charger_repartition():
+    """06/12 : bloc `repartition` de pipeline/config/pc_horaires.json (commun aux 3 PC), avec les horaires de passage ; None si absent ou illisible."""
+    try:
+        import pc_horaires
+        cfg = pc_horaires.charger()
+    except Exception:
+        return None
+    rep = cfg.get("repartition")
+    if not rep or not any((rep.get("poids") or {}).values()):
+        return None
+    return {**rep, "horaires": {k: v for k, v in cfg.items() if k.startswith("pc-")}}
+
+
+def _cle_pc(nom):
+    return nom if nom.startswith("pc-") else f"pc-{nom}"
 
 
 class Reseau:
     def __init__(self, racine, nom, role="principal", verrou_min=90, fait_h=6, silence_h=3, horloge=time.time, delai_s=60, lecture="toujours",
-                 espacement_s=45, attente_s=600, antibot_s=5400, dormir=time.sleep):
+                 espacement_s=45, attente_s=600, antibot_s=5400, dormir=time.sleep, repartition=None):
         self.racine, self.nom, self.role = racine, nom, role
         self.espacement_s, self.attente_s, self.antibot_s, self.dormir = espacement_s, attente_s, antibot_s, dormir
         self.jeton_tenu = 0          # profondeur d'imbrication du jeton YouTube (un appel yt-dlp dans un autre : un seul jeton)
@@ -63,6 +81,7 @@ class Reseau:
         self.verrous = {}            # id_video -> {"sha", "pc", "etat", "expire"} lus au dernier `lire()`
         self.pcs = {}                # nom -> {"role", "vu"}
         self.prises = set()
+        self.repartition = repartition   # 06/12 : part de chaque PC (voir proprietaire / ordonner) ; None = ancien fonctionnement
 
     # --- git ----------------------------------------------------------------------------
     def _git(self, *args, entree=None):
@@ -255,6 +274,8 @@ class Reseau:
     def peut_lire(self):
         """Lecture des vidéos par CE PC ? Réglage `pc_lecture` : "toujours" (défaut) ; "secours" (PC faible : il laisse la lecture aux renforts vivants
         et ne lit qu'en secours, quand aucun renfort n'a donné signe de vie depuis `silence_h`). Un renfort lit toujours."""
+        if self.repartition:         # 06/12 : chaque PC lit sa part (poids) ; « secours » n'a plus d'effet
+            return True
         return self.role == "renfort" or self.lecture != "secours" or not self.renfort_actif()
 
     def _rang(self, nom, lecture):
@@ -267,10 +288,57 @@ class Reseau:
         return any(self.horloge() - p.get("vu", 0) <= self.silence and self._rang(n, p.get("lecture", "toujours")) < moi
                    for n, p in self.pcs.items() if n != self.nom and n != self.nom.removeprefix("pc-"))
 
+    # --- répartition par poids (06/12) ---------------------------------------------------------
+    def proprietaire(self, vid):
+        """PC propriétaire d'une vidéo : hachage stable de l'identifiant, réparti selon les poids (identique sur les 3 PC)."""
+        poids = sorted((k, int(v)) for k, v in self.repartition["poids"].items() if int(v) > 0)
+        total = sum(v for _, v in poids)
+        x = int(hashlib.sha1(vid.encode("utf-8")).hexdigest()[:12], 16) % total
+        for k, v in poids:
+            if x < v:
+                return k
+            x -= v
+        return poids[-1][0]
+
+    def present(self, nom):
+        """Le PC `nom` lira-t-il bientôt sa part ? Oui s'il a donné un battement depuis `present_min` (il tourne sans doute) ou si son prochain
+        passage prévu (pc_horaires.json) tombe dans moins de `reprise_min`. Sinon il est absent : les autres PC lisent sa part."""
+        rep, cle = self.repartition, _cle_pc(nom)
+        vu = max([p.get("vu", 0) for n, p in self.pcs.items() if _cle_pc(n) == cle] or [0])
+        if self.horloge() - vu <= rep.get("present_min", 60) * 60:
+            return True
+        regle = (rep.get("horaires") or {}).get(cle)
+        if not regle:
+            return False
+        try:
+            from datetime import datetime
+            import pc_horaires
+            from semaine import PARIS
+            maintenant = datetime.fromtimestamp(self.horloge(), PARIS)
+            suivant = pc_horaires.prochain(regle, maintenant)
+        except Exception:
+            return False
+        return bool(suivant) and (suivant - maintenant).total_seconds() <= rep.get("reprise_min", 90) * 60
+
+    def _ordonner_poids(self, videos):
+        moi = _cle_pc(self.nom)
+        a_moi = [v for v in videos if self.proprietaire(v) == moi]
+        absents = {}
+        reprises = []
+        for v in reversed(videos):           # part des absents : par la fin (moins de collisions avec un autre PC qui la reprend aussi)
+            p = self.proprietaire(v)
+            if p != moi and absents.setdefault(p, not self.present(p)):
+                reprises.append(v)
+        self.laissees_part = len(videos) - len(a_moi) - len(reprises)
+        return a_moi + reprises
+
     def ordonner(self, videos):
-        """Ordre de travail de ce PC. Principal : l'ordre normal (candidates top 10 d'abord). Renfort : par la fin si un PC qui lit avant lui est vivant
+        """Ordre de travail de ce PC. 06/12, répartition par poids active : sa part (ordre normal) puis la part des PC absents (par la fin) ;
+        la part d'un PC présent est laissée. Sinon (ancien fonctionnement) : Principal : l'ordre normal (candidates top 10 d'abord). Renfort : par la fin si un PC qui lit avant lui est vivant
         (05/12 : boulot devant lycée ; le perso en secours ne compte pas : il ne lit pas tant qu'un renfort vit), sinon l'ordre normal (secours)."""
         videos = list(videos)
+        if self.repartition:
+            return self._ordonner_poids(videos)
         if self.role == "renfort" and self.meilleur_vivant():
             return videos[::-1]
         return videos

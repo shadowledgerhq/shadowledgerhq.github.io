@@ -1652,8 +1652,11 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
         ordre, cand = ordre_pc.ordonner(d, w, a_images, processed, cfg_img["max_minutes"])       # v29 : idem pour les images (anti-bot : on s'arrête quand on peut)
         a_images = garde(ordre, cand)
         if reseau:                  # plusieurs PC : le renfort prend la file par la fin (secours : dans l'ordre si le principal est muet)
+            n_file = len(a_images)
             a_images = reseau.ordonner(a_images)
             suivi_file["file"] += len(a_images)
+            if len(a_images) < n_file:       # 06/12 : répartition par poids : part d'un PC présent (il la lit à son passage)
+                alertes.append(f"{n_file - len(a_images)} vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)")
             if not reseau.peut_lire():       # pc_lecture = "secours" : un renfort est vivant, il lit ; ce PC garde les tâches légères (classement, git)
                 if a_images:
                     suivi_file["laissees"] += len(a_images)

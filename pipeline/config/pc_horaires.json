@@ -8,5 +8,11 @@
     "creneaux_manques_alerte": 1
   },
   "pc-boulot": {"de": "08:00", "a": "22:00", "pas_h": 2, "creneaux_manques_alerte": 2},
-  "pc-lycee": {"de": "09:00", "a": "23:00", "pas_h": 2, "creneaux_manques_alerte": 2}
+  "pc-lycee": {"de": "09:00", "a": "23:00", "pas_h": 2, "creneaux_manques_alerte": 2},
+  "repartition": {
+    "_doc": "06/12 : part de la file de lecture de chaque PC (pipeline/pc_reseau.py, Reseau.ordonner). Chaque vidéo a un PC « propriétaire » tiré de son identifiant (hachage stable, mêmes poids = même répartition sur les 3 PC). Un PC lit d'abord SA part, puis celle d'un PC absent (pas de battement depuis present_min ET prochain passage prévu dans plus de reprise_min) : aucune vidéo n'attend un PC éteint. Poids mesurés le 06/12 (temps médian par vidéo lue, 3-6/12 : boulot 4,5 min, perso 7,9, lycée 9,6 ; lycée pénalisé pour ses anti-bot). Poids 0 = ne lit que la part des absents. Supprimer ce bloc = ancien fonctionnement (renforts par la fin, perso en secours).",
+    "poids": {"pc-boulot": 55, "pc-perso": 30, "pc-lycee": 15},
+    "present_min": 60,
+    "reprise_min": 90
+  }
 }

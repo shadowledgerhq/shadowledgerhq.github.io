@@ -182,3 +182,67 @@ def test_relecture_leve_le_verrou_fait():
     assert perso.liberer_fait("vid1") is False     # verrou « en_cours » (lecture en cours ailleurs) : laissé
     assert perso.prendre("vid1") is False
     assert perso.liberer_fait("absente") is False
+
+
+# --- 06/12 : répartition par poids -----------------------------------------------------------------
+REP = {"poids": {"pc-boulot": 55, "pc-perso": 30, "pc-lycee": 15}, "present_min": 60, "reprise_min": 90,
+       "horaires": {"pc-perso": {"quotidien": ["08:00", "16:00", "00:00"]},
+                    "pc-boulot": {"de": "08:00", "a": "22:00", "pas_h": 2},
+                    "pc-lycee": {"de": "09:00", "a": "23:00", "pas_h": 2}}}
+
+
+def _pc(nom, role="renfort", t=None):
+    from datetime import datetime
+    from semaine import PARIS
+    h = Horloge()
+    h.t = (t or datetime(2026, 12, 6, 14, 30, tzinfo=PARIS)).timestamp()
+    r = pc_reseau.Reseau(".", nom, role, horloge=h, repartition=REP)
+    return r, h
+
+
+def test_proprietaire_stable_et_proche_des_poids():
+    r, _ = _pc("pc-lycee")
+    vids = [f"v{i:05d}" for i in range(3000)]
+    parts = {}
+    for v in vids:
+        parts[r.proprietaire(v)] = parts.get(r.proprietaire(v), 0) + 1
+    assert abs(parts["pc-boulot"] / 3000 - 0.55) < 0.04 and abs(parts["pc-perso"] / 3000 - 0.30) < 0.04
+    autre, _ = _pc("pc-boulot")
+    assert all(autre.proprietaire(v) == r.proprietaire(v) for v in vids[:200])     # même répartition sur tous les PC
+
+
+def test_sa_part_puis_celle_des_absents():
+    from datetime import datetime
+    from semaine import PARIS
+    # samedi 14h30 Paris : boulot vu il y a 10 min (présent), perso vu à 08h (absent : prochain passage 16h, dans 90 min pile -> présent)
+    r, h = _pc("pc-lycee")
+    r.pcs = {"pc-boulot": {"role": "renfort", "vu": h.t - 600}, "pc-perso": {"role": "principal", "vu": h.t - 6.5 * 3600}}
+    vids = [f"v{i:03d}" for i in range(60)]
+    ordre = r.ordonner(vids)
+    assert all(r.proprietaire(v) == "pc-lycee" for v in ordre)                       # boulot présent, perso passe dans 90 min : rien à reprendre
+    assert r.peut_lire()
+    # 18h40 : perso absent (prochain 00h), boulot vu il y a 2 h (prochain 20h dans 80 min : présent)
+    h.t = datetime(2026, 12, 6, 18, 40, tzinfo=PARIS).timestamp()
+    r.pcs = {"pc-boulot": {"role": "renfort", "vu": h.t - 7200}, "pc-perso": {"role": "principal", "vu": h.t - 3 * 3600}}
+    ordre = r.ordonner(vids)
+    miens = [v for v in vids if r.proprietaire(v) == "pc-lycee"]
+    perso = [v for v in vids if r.proprietaire(v) == "pc-perso"]
+    assert ordre == miens + perso[::-1]
+    # 23h40 : boulot absent jusqu'à 08h : le lycée reprend aussi sa part
+    h.t = datetime(2026, 12, 6, 23, 40, tzinfo=PARIS).timestamp()
+    r.pcs = {"pc-boulot": {"role": "renfort", "vu": h.t - 3 * 3600}, "pc-perso": {"role": "principal", "vu": h.t - 8 * 3600}}
+    assert set(r.ordonner(vids)) == set(vids) - set(perso)        # 00h perso dans 20 min : présent -> sa part reste
+
+
+def test_perso_lit_sa_part_malgre_secours():
+    r, h = _pc("pc-perso", "principal")
+    r.lecture = "secours"
+    r.pcs = {"pc-boulot": {"role": "renfort", "vu": h.t - 600}}
+    assert r.peut_lire()
+    assert r.ordonner(["a", "b", "c", "d", "e", "f"])     # au moins sa part, même avec un renfort vivant
+
+
+def test_config_du_depot_charge_la_repartition():
+    rep = pc_reseau.charger_repartition()
+    assert rep and rep["poids"]["pc-boulot"] > rep["poids"]["pc-perso"] > rep["poids"]["pc-lycee"] > 0
+    assert set(rep["horaires"]) == {"pc-perso", "pc-boulot", "pc-lycee"}

@@ -3,6 +3,7 @@
 ## En deux mots
 - **pc perso** = le chef. Il fait tout comme avant (classement, gel du jeudi, builds, rotation) et lit les vidéos dans l'ordre normal.
 - **pc lycée** et **pc boulot** = les renforts. Ils ne font qu'une chose : lire des vidéos (OCR des images) et envoyer le résultat sur GitHub. Ils prennent la liste **par la fin**, le pc perso par le début : ils ne lisent donc jamais la même vidéo.
+- **Depuis le 06/12 : répartition par poids** (`repartition` dans `pipeline/config/pc_horaires.json`, commun aux 3 PC) : boulot 55 %, perso 30 %, lycée 15 %. Chaque vidéo a un PC propriétaire (tiré de son identifiant). Un PC lit sa part, puis celle d'un PC absent (pas vu depuis 1 h et pas de passage prévu dans les 90 min). Le réglage « secours » du perso n'a plus d'effet. Rien à changer sur les PC : `git pull` suffit.
 - **Secours** : si le pc perso n'a pas donné signe de vie depuis 3 h (en veille, éteint), les renforts prennent la liste dans l'ordre normal, candidates du top 10 d'abord. Le pc perso reprend la main dès qu'il se réveille.
 - Chaque lecture est envoyée sur GitHub **tout de suite après la vidéo** (avant, c'était seulement à la fin du passage : un PC qui s'endormait perdait tout).
 
