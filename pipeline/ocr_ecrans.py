@@ -481,6 +481,8 @@ def _appliquer_zones(ecran, zones, config):
         notes.append("format non standard")
         return
     z = interpreter_zones(zones, config)
+    if zones.get("_gabarits"):                    # 06/12 : candidats des gabarits de chiffres (`chiffres_gb`), départagés par la somme à la fusion
+        ecran["gabarits"] = zones["_gabarits"]
     if zones.get("_cadre"):
         notes.append("bandes noires : zones recalées")
     if zones.get("_layout") == "successeur":      # ligne « Successor Score » : valeur lue à part, comptée dans la somme des scores
@@ -662,6 +664,40 @@ def zone_valide(nom, texte, config=None):
 
 
 ZONES_COMPTEURS = ("rage", "g1_rc", "g2_rc", "challenge", "total_rage", "hud_rage")
+
+
+def reunir_gabarits(lectures):
+    """06/12 : {champ: [valeurs]} des gabarits de chiffres (`detail.gabarits`) de toutes les lectures d'une run, réunis."""
+    sortie = {}
+    for l in lectures:
+        for champ, vals in ((l.get("detail") or {}).get("gabarits") or {}).items():
+            sortie.setdefault(champ, set()).update(int(v) for v in vals)
+    return {k: sorted(v) for k, v in sortie.items()}
+
+
+def _somme_juste(retenu, final, detail):
+    """Somme Player's Score + Successor + 6 Hunter Rank retenus = Final Score (sans rien changer)."""
+    vals = [retenu.get(c) for c in ecrans.CHAMPS_SOMME[:7]]
+    if None in vals or final is None:
+        return False
+    if detail.get("successeur_present") and detail.get("successor_score") is None:
+        return False
+    return sum(vals) + (detail.get("successor_score") or 0) == final
+
+
+def resoudre_par_gabarits(votes, gabarits, detail):
+    """06/12 : candidats = valeurs lues par tesseract (`votes`) ET par les gabarits (`gabarits`), Successor compris (ligne vue par la
+    mise en page, lue par tesseract ou par les gabarits). Retourne (choix avec `successor_score`, note) si toutes les combinaisons exactes
+    donnent le même Final Score (`ecrans.final_par_candidats`), sinon None."""
+    cand = {c: sorted(set(votes.get(c, {})) | set(gabarits.get(c, []))) for c in ecrans.CHAMPS_SOMME}
+    sucs = set(gabarits.get("successor_score", []))
+    if detail.get("successor_score") is not None:
+        sucs.add(detail["successor_score"])
+    res = ecrans.final_par_candidats(cand, sorted(sucs) if sucs else None)
+    if not res:
+        return None
+    choix, n = res
+    return choix, f"somme exacte par gabarits de chiffres : Final Score {choix['final_score']} ({n} combinaison{'s' if n > 1 else ''} exacte{'s' if n > 1 else ''})"
 
 
 def consensus_zone(nom, textes, config=None):
@@ -933,6 +969,19 @@ def fusionner_results(lectures, config=None):
                     rangs = [retenu.get(f"hunter_rank_{k}") for k in range(1, 7)]
                     conflits = [c for c in conflits if c not in ecrans.CHAMPS_SOMME]
                     egalite_final = None
+        gabarits = reunir_gabarits(groupe)          # 06/12 : chiffres relus par les gabarits de la police du jeu (toutes les images de la run)
+        succ_gab = None
+        if gabarits and cs:
+            res_g = resoudre_par_gabarits(votes, gabarits, base.get("detail") or {})
+            if res_g and (res_g[0]["final_score"] != final or note_somme or conflits or egalite_final
+                          or not _somme_juste(retenu, final, base.get("detail") or {})):
+                choix, note_somme = res_g
+                succ_gab = choix.pop("successor_score")
+                retenu.update(choix)
+                final = choix["final_score"]
+                rangs = [retenu.get(f"hunter_rank_{k}") for k in range(1, 7)]
+                conflits = [c for c in conflits if c not in ecrans.CHAMPS_SOMME]
+                egalite_final = None
         d = {**base["detail"], "player_score": retenu.get("player_score"), "hunter_ranks": rangs,
              "hunter_ranks_lus": sum(r is not None for r in rangs), "play_time": retenu.get("play_time"),
              "new_record": any((l.get("detail") or {}).get("new_record") for l in groupe),
@@ -940,6 +989,10 @@ def fusionner_results(lectures, config=None):
              "rc_images": nombre("rage_count", rc), "final_images": nombre("final_score", final), "n_images": n_images,
              "rc_t": rc_t, "sequence": sequence, "par_t": [[t_i, par_t[t_i]] for t_i in sorted(par_t)],
              "t_debut": min(debut(l) for l in groupe), "t_fin": max(fin(l) for l in groupe)}
+        if gabarits:
+            d["gabarits"] = gabarits
+        if succ_gab is not None:
+            d["successor_score"], d["successeur_present"] = succ_gab, True
         rc_texte = sorted({v for l in groupe for v in ((l.get("detail") or {}).get("rc_texte") or [])})
         duree_v = max([(l.get("detail") or {}).get("duree_video_s") or 0 for l in groupe] or [0])
         ids_h = sorted({i for l in groupe for i in ((l.get("detail") or {}).get("hunter_ids") or [])})
@@ -976,7 +1029,7 @@ def fusionner_results(lectures, config=None):
         notes = []
         for l in groupe:
             for n in l["notes"]:
-                if not n.startswith(("contrôle sans Hunter Rank", "Hunter Rank incohérents", "chrono HUD déduit", "séparateur perdu", "lecture fusionnée", "conflit de lecture", "choisi par la somme", "corrigé par la somme", "somme corrigée :", "boss non contrôlé", "contrôle GB", "RC discordant écarté", "compteur animé")) and n not in notes:
+                if not n.startswith(("contrôle sans Hunter Rank", "Hunter Rank incohérents", "chrono HUD déduit", "séparateur perdu", "lecture fusionnée", "conflit de lecture", "choisi par la somme", "corrigé par la somme", "somme exacte par gabarits", "somme corrigée :", "boss non contrôlé", "contrôle GB", "RC discordant écarté", "compteur animé")) and n not in notes:
                     notes.append(n)
         if note_somme:
             notes.append(note_somme)

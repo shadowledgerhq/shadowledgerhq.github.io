@@ -25,7 +25,7 @@
     "exact": false,
     "confidence": "sur",
     "rank": 1,
-    "notes": "publiée juste après le reset : semaine précédente ?; RC de la zone amputé du 1er chiffre : texte entier retenu; écart OCR zone/image : rage_count; RC rejeté du vote (inférieur au RC du HUD 153) : 115; lecture fusionnée (5 images); contrôle sans Hunter Rank : boss illisible; RC cohérent avec les dégâts (attendu ≈ 175); vérifié par Alexis (captures de l'écran Results par Alexis, 2026-12-04); lecture fusionnée (6 images); compteur animé; conflit de lecture : player_score; RC cohérent avec les dégâts (attendu ≈ 172); run 2/2 (RC 172) : promu sûr (preuves convergentes v54) : RC 172 = titre/description + RC lu à l'écran (5 image(s)) + courbe RC/dégâts (attendu ≈ 172); élément associé titre + chasseurs; run 2/2 (RC 172) : exact : Final Score lu sur 6 images",
+    "notes": "publiée juste après le reset : semaine précédente ?; RC de la zone amputé du 1er chiffre : texte entier retenu; écart OCR zone/image : rage_count; RC rejeté du vote (inférieur au RC du HUD 153) : 115; lecture fusionnée (5 images); somme exacte par gabarits de chiffres : Final Score 18045346236195 (1 combinaison exacte) ; 3 image(s) gardée(s); RC cohérent avec les dégâts (attendu ≈ 175); vérifié par Alexis (captures de l'écran Results par Alexis, 2026-12-04); lecture fusionnée (6 images); compteur animé; conflit de lecture : player_score; RC cohérent avec les dégâts (attendu ≈ 172); run 2/2 (RC 172) : promu sûr (preuves convergentes v54) : RC 172 = titre/description + RC lu à l'écran (5 image(s)) + courbe RC/dégâts (attendu ≈ 172); élément associé titre + chasseurs; run 2/2 (RC 172) : exact : Final Score lu sur 6 images",
     "runs_detail": [
       {
         "video_id": "pqw3q_sOO9U",
@@ -61,6 +61,50 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-03-qXP0zbsJjxw",
+    "week": "2026-12-03",
+    "mode": "gb",
+    "channel_id": "UCuKvtm3f62VN1_katl-WtsA",
+    "player": "Ahmad1195",
+    "channel": "Ahmad1195",
+    "video_id": "qXP0zbsJjxw",
+    "video_ids": [
+      "qXP0zbsJjxw"
+    ],
+    "published_at": "2026-12-03T07:38:59+01:00",
+    "lang": "en",
+    "score": {
+      "total": 205,
+      "runs": [
+        205
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 2,
+    "notes": "écart OCR zone/image : player_score; écart OCR zone/image : final_score; écart OCR zone/image : rage_count; lecture fusionnée (14 images); somme exacte par gabarits de chiffres : Final Score 96364870583862 (1 combinaison exacte) ; 3 image(s) gardée(s); RC cohérent avec les dégâts (attendu ≈ 205); une seule run",
+    "runs_detail": [
+      {
+        "video_id": "qXP0zbsJjxw",
+        "published_at": "2026-12-03T07:38:59+01:00",
+        "t": 236,
+        "stage": "Dargo the Horn of the Azure Sea",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 96364870583862,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 4,
+        "element": "dark",
+        "element_source": "titre",
+        "hud_rage_count": 176
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-03-JypGHz1DBZg",
     "week": "2026-12-03",
     "mode": "gb",
@@ -83,7 +127,7 @@
     "score_source": "debut-fin",
     "exact": false,
     "confidence": "sur",
-    "rank": 2,
+    "rank": 3,
     "notes": "RC rejeté du vote (inférieur au RC du HUD 160) : 5; Final Score implausible écarté : 6, 767; bandes noires : zones recalées; écart OCR zone/image : player_score; écart OCR zone/image : final_score; Final Score implausible écarté : 767; lecture fusionnée (17 images); contrôle GB : somme 36420319853175 ≠ Final Score 37905021315659; contrôle sans Hunter Rank : Final Score 37905021315659 hors de [Points HUD 36716078012799 ; × 1.02]; vérifié par Alexis (captures de l'écran Results par Alexis, 2026-12-04); une seule run",
     "runs_detail": [
       {
@@ -125,10 +169,10 @@
       "unit": "rage_count"
     },
     "score_source": "video-complete",
-    "exact": false,
+    "exact": true,
     "confidence": "sur",
-    "rank": 3,
-    "notes": "écart OCR zone/image : rage_count; lecture fusionnée (7 images); conflit de lecture : player_score; RC cohérent avec les dégâts (attendu ≈ 167); promu sûr (preuves convergentes v54) : RC 168 sur 7 images + Final Score sur 7 images + courbe RC/dégâts (attendu ≈ 167); une seule run; run 1/1 (RC 168) : exact : Final Score lu sur 7 images",
+    "rank": 4,
+    "notes": "écart OCR zone/image : rage_count; lecture fusionnée (7 images); somme exacte par gabarits de chiffres : Final Score 11594437356343 (1 combinaison exacte) ; 5 image(s) gardée(s); RC cohérent avec les dégâts (attendu ≈ 167); une seule run",
     "runs_detail": [
       {
         "video_id": "dBlrS78-zmA",
@@ -137,7 +181,7 @@
         "stage": "Дарго, Рог лазурного моря",
         "team": null,
         "score_source": "video-complete",
-        "exact": false,
+        "exact": true,
         "damage": 11594437356343,
         "damage_exact": true,
         "damage_lu": true,
@@ -295,7 +339,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "lecture fusionnée (3 images); contrôle GB : somme 21176041262288 ≠ Final Score 21276041261888; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Hunter Rank lus non décroissants; RC cohérent avec les dégâts (attendu ≈ 178); run 1/2 (RC 178) : promu sûr (preuves convergentes v54) : RC 178 = titre/description + RC lu à l'écran (2 image(s)) + courbe RC/dégâts (attendu ≈ 178) + Final Score sur 2 images, somme GB discordante de 0.47 % ; ligne à vérifier car l'autre run n'est pas confirmée; écart OCR zone/image : rage_count; conflit de lecture : hunter_rank_1; conflit de lecture : hunter_rank_4; RC cohérent avec les dégâts (attendu ≈ 173); run 2/2 (RC 173) : promu sûr (preuves convergentes v54) : RC 173 = titre/description + RC lu à l'écran (2 image(s)) + courbe RC/dégâts (attendu ≈ 173) ; ligne à vérifier car l'autre run n'est pas confirmée; élément associé titre + chasseurs; à vérifier : dégâts exacts manquants run 1/2 (RC 178) : somme Player's Score + Hunter Rank ≠ Final Score; run 2/2 (RC 173) : exact : Final Score lu sur 2 images",
+    "notes": "lecture fusionnée (3 images); contrôle GB : somme 21176041262288 ≠ Final Score 21276041261888; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Hunter Rank lus non décroissants; RC cohérent avec les dégâts (attendu ≈ 178); run 1/2 (RC 178) : promu sûr (preuves convergentes v54) : RC 178 = titre/description + RC lu à l'écran (2 image(s)) + courbe RC/dégâts (attendu ≈ 178) + Final Score sur 2 images, somme GB discordante de 0.47 % ; ligne à vérifier car l'autre run n'est pas confirmée; écart OCR zone/image : rage_count; somme exacte par gabarits de chiffres : Final Score 16123960962213 (1 combinaison exacte) ; 4 image(s) gardée(s); RC cohérent avec les dégâts (attendu ≈ 173); élément associé titre + chasseurs; à vérifier : dégâts exacts manquants run 1/2 (RC 178) : somme Player's Score + Hunter Rank ≠ Final Score",
     "runs_detail": [
       {
         "video_id": "JFo8vlAR5ac",
@@ -320,7 +364,7 @@
         "stage": null,
         "team": null,
         "score_source": "debut-fin",
-        "exact": false,
+        "exact": true,
         "damage": 16123960962213,
         "damage_exact": true,
         "damage_lu": true,
@@ -328,50 +372,6 @@
         "element": "dark",
         "element_source": "titre+ecran",
         "hud_rage_count": 149
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-03-qXP0zbsJjxw",
-    "week": "2026-12-03",
-    "mode": "gb",
-    "channel_id": "UCuKvtm3f62VN1_katl-WtsA",
-    "player": "Ahmad1195",
-    "channel": "Ahmad1195",
-    "video_id": "qXP0zbsJjxw",
-    "video_ids": [
-      "qXP0zbsJjxw"
-    ],
-    "published_at": "2026-12-03T07:38:59+01:00",
-    "lang": "en",
-    "score": {
-      "total": 205,
-      "runs": [
-        205
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "écart OCR zone/image : player_score; écart OCR zone/image : final_score; écart OCR zone/image : rage_count; lecture fusionnée (14 images); contrôle GB : somme 124592754657777 ≠ Final Score 96364870583862; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; RC cohérent avec les dégâts (attendu ≈ 205); promu sûr (preuves convergentes v54) : RC 205 = titre/description + RC lu à l'écran (4 image(s)) + courbe RC/dégâts (attendu ≈ 205) + Final Score sur 4 images = dégâts du titre/description; une seule run; à vérifier : dégâts exacts manquants run 1/1 (RC 205) : somme Player's Score + Hunter Rank ≠ Final Score",
-    "runs_detail": [
-      {
-        "video_id": "qXP0zbsJjxw",
-        "published_at": "2026-12-03T07:38:59+01:00",
-        "t": 236,
-        "stage": "Dargo the Horn of the Azure Sea",
-        "team": null,
-        "score_source": "debut-fin",
-        "exact": false,
-        "damage": 96364870583862,
-        "damage_exact": false,
-        "damage_lu": true,
-        "damage_images": 4,
-        "element": "dark",
-        "element_source": "titre",
-        "hud_rage_count": 176
       }
     ]
   },
@@ -442,7 +442,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "bandes noires : zones recalées; lecture fusionnée (7 images); conflit de lecture : hunter_rank_1; RC cohérent avec les dégâts (attendu ≈ 185); une seule run trouvée",
+    "notes": "bandes noires : zones recalées; lecture fusionnée (7 images); conflit de lecture : hunter_rank_1; RC cohérent avec les dégâts (attendu ≈ 185); une seule run trouvée; écart improbable : à confirmer par l'écran",
     "runs_detail": [
       {
         "video_id": "G800ZYLetno",

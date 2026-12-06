@@ -1,0 +1,78 @@
+{
+ "_doc": "06/12 : écrans Results GB dont la somme Player's Score + Successor + 6 Hunter Rank = Final Score tombe juste (valeurs lues à l'écran, contrôlées par la somme ; pqw3q_sOO9U aussi relevé par Alexis). Sert à apprendre les gabarits de chiffres (python3 pipeline/chiffres_gb.py apprendre).",
+ "exemples": [
+  {
+   "image": "docs/essais/ocr/qXP0zbsJjxw_recherche_236_gb_results.jpg",
+   "successeur": true,
+   "valeurs": {
+    "joueur": 28045467258009,
+    "successeur": 11772115926085,
+    "rang_1": 52129459026047,
+    "rang_2": 1648364933990,
+    "rang_3": 1120224853032,
+    "rang_4": 633703555961,
+    "rang_5": 587810043127,
+    "rang_6": 427724987611,
+    "final": 96364870583862
+   }
+  },
+  {
+   "image": "docs/essais/ocr/qQnBHDN5Rts_recherche_232_gb_results_partiel.jpg",
+   "successeur": true,
+   "valeurs": {
+    "joueur": 4042407749929,
+    "successeur": 1171818654677,
+    "rang_1": 7580405556870,
+    "rang_2": 2268149028563,
+    "rang_3": 341093090298,
+    "rang_4": 261490200292,
+    "rang_5": 257474439674,
+    "rang_6": 201122241910,
+    "final": 16123960962213
+   }
+  },
+  {
+   "image": "docs/essais/ocr/dBlrS78-zmA_recherche_236_gb_results_partiel.jpg",
+   "successeur": true,
+   "valeurs": {
+    "joueur": 5009813618301,
+    "successeur": 773677987535,
+    "rang_1": 2969228808090,
+    "rang_2": 1975964463449,
+    "rang_3": 402381382495,
+    "rang_4": 247991661604,
+    "rang_5": 167503066669,
+    "rang_6": 47876368200,
+    "final": 11594437356343
+   }
+  },
+  {
+   "image": "docs/essais/ocr/pqw3q_sOO9U_recherche_213_gb_results_partiel.jpg",
+   "successeur": false,
+   "valeurs": {
+    "joueur": 6526317053761,
+    "rang_1": 8980527081632,
+    "rang_2": 1329931409872,
+    "rang_3": 452214872812,
+    "rang_4": 384250681140,
+    "rang_5": 280520143202,
+    "rang_6": 91584993776,
+    "final": 18045346236195
+   }
+  },
+  {
+   "image": "docs/essais/ocr/Oj_-5x6700s_recherche_232_gb_results_partiel.jpg",
+   "successeur": false,
+   "valeurs": {
+    "joueur": 1688587202020,
+    "rang_1": 545355914947,
+    "rang_2": 459719757408,
+    "rang_3": 160594165676,
+    "rang_4": 121330691491,
+    "rang_5": 95702114632,
+    "rang_6": 25475511452,
+    "final": 3096765357626
+   }
+  }
+ ]
+}

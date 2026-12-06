@@ -154,6 +154,7 @@ def lire_zones_results(outils, png, config, type_ecran="gb_results", texte=None,
     cadre = bandes_noires.cadre_utile(png)                 # 06/12 (G800ZYLetno, JypGHz1DBZg) : jeu filmé avec bandes noires haut/bas
     if not cadre:
         sortie.update(_lire_zones(outils, png, zones, config, langues))
+        _gabarits(sortie, png, config, type_ecran, layout)
         return sortie
     # bandes noires : deux recalages possibles (interface collée aux bords ou centrée), le plus cohérent est gardé
     essais = []
@@ -163,7 +164,22 @@ def lire_zones_results(outils, png, config, type_ecran="gb_results", texte=None,
         essais.append((_qualite_zones(lu, layout, config), mode, lu))
     _, mode, lu = max(essais, key=lambda e: e[0])
     sortie.update(lu, _cadre=list(cadre), _mode_cadre=mode)
+    _gabarits(sortie, png, config, type_ecran, layout, cadre, mode)
     return sortie
+
+
+def _gabarits(sortie, png, config, type_ecran, layout, cadre=None, mode="bords"):
+    """06/12 : chiffres du Results GB relus par les gabarits de la police du jeu (`chiffres_gb`) -> `sortie["_gabarits"]`
+    {champ: [valeurs candidates]}. Candidats seulement : retenus par la somme exacte à la fusion (`ecrans.final_par_candidats`)."""
+    if type_ecran not in RESULTATS_TYPES or not ((config.get("gb") or {}).get("gabarits_chiffres", True)):
+        return
+    try:
+        import chiffres_gb
+        cand = chiffres_gb.candidats_image(png, config, layout == "successeur", cadre, mode)
+    except Exception:
+        cand = {}
+    if cand:
+        sortie["_gabarits"] = cand
 
 
 def _lire_zones(outils, png, zones, config, langues):

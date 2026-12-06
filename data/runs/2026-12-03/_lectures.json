@@ -538,8 +538,8 @@
     "team": null,
     "score": 175,
     "score_source": "video-complete",
-    "exact": false,
-    "confidence": "a_verifier",
+    "exact": true,
+    "confidence": "sur",
     "detail": {
       "damage_exact": true,
       "play_time": "03:00",
@@ -548,12 +548,12 @@
       "hunter_ranks": [
         8980527081632,
         1329931409872,
-        null,
+        452214872812,
         384250681140,
         280520143202,
         91584993776
       ],
-      "hunter_ranks_lus": 5,
+      "hunter_ranks_lus": 6,
       "n_images": 5,
       "successor_score": null,
       "successeur_present": false,
@@ -810,7 +810,36 @@
         "fire",
         "fire",
         "fire"
-      ]
+      ],
+      "gabarits": {
+        "player_score": [
+          6526317053761
+        ],
+        "hunter_rank_1": [
+          80527081632,
+          8980527081632
+        ],
+        "hunter_rank_2": [
+          9872,
+          1329931409872
+        ],
+        "hunter_rank_3": [
+          452214872812
+        ],
+        "hunter_rank_4": [
+          681140,
+          384250681140
+        ],
+        "hunter_rank_5": [
+          280520143202
+        ],
+        "hunter_rank_6": [
+          91584993776
+        ],
+        "final_score": [
+          18045346236195
+        ]
+      }
     },
     "notes": [
       "publiée juste après le reset : semaine précédente ?",
@@ -818,7 +847,7 @@
       "écart OCR zone/image : rage_count",
       "RC rejeté du vote (inférieur au RC du HUD 153) : 115",
       "lecture fusionnée (5 images)",
-      "contrôle sans Hunter Rank : boss illisible"
+      "somme exacte par gabarits de chiffres : Final Score 18045346236195 (1 combinaison exacte) ; 3 image(s) gardée(s)"
     ]
   },
   {
@@ -2341,15 +2370,15 @@
     "team": null,
     "score": 205,
     "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
+    "exact": true,
+    "confidence": "sur",
     "detail": {
       "damage_exact": true,
       "play_time": "03:00",
       "new_record": true,
       "player_score": 28045467258009,
       "hunter_ranks": [
-        92129459026047,
+        52129459026047,
         1648364933990,
         1120224853032,
         633703555961,
@@ -2358,8 +2387,8 @@
       ],
       "hunter_ranks_lus": 6,
       "n_images": 14,
-      "successor_score": null,
-      "successeur_present": false,
+      "successor_score": 11772115926085,
+      "successeur_present": true,
       "rc_texte": [
         205
       ],
@@ -2729,15 +2758,46 @@
         "dark",
         "dark"
       ],
-      "hud_rage_count": 176
+      "hud_rage_count": 176,
+      "gabarits": {
+        "player_score": [
+          258009,
+          28045467258009
+        ],
+        "hunter_rank_1": [
+          129459026047,
+          52129459026047
+        ],
+        "hunter_rank_2": [
+          1648364933990
+        ],
+        "hunter_rank_3": [
+          1120224853032
+        ],
+        "hunter_rank_4": [
+          633703555961
+        ],
+        "hunter_rank_5": [
+          587810043127
+        ],
+        "hunter_rank_6": [
+          724987611,
+          427724987611
+        ],
+        "final_score": [
+          96364870583862
+        ],
+        "successor_score": [
+          11772115926085
+        ]
+      }
     },
     "notes": [
       "écart OCR zone/image : player_score",
       "écart OCR zone/image : final_score",
       "écart OCR zone/image : rage_count",
       "lecture fusionnée (14 images)",
-      "contrôle GB : somme 124592754657777 ≠ Final Score 96364870583862",
-      "contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score"
+      "somme exacte par gabarits de chiffres : Final Score 96364870583862 (1 combinaison exacte) ; 3 image(s) gardée(s)"
     ]
   },
   {
@@ -4263,25 +4323,25 @@
     "team": null,
     "score": 173,
     "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
+    "exact": true,
+    "confidence": "sur",
     "detail": {
       "damage_exact": true,
       "play_time": "03:00",
       "new_record": false,
       "player_score": 4042407749929,
       "hunter_ranks": [
-        7980405556870,
+        7580405556870,
         2268149028563,
         341093090298,
-        281490200292,
+        261490200292,
         257474439674,
         201122241910
       ],
       "hunter_ranks_lus": 6,
       "n_images": 3,
-      "successor_score": null,
-      "successeur_present": false,
+      "successor_score": 1171818654677,
+      "successeur_present": true,
       "rc_texte": [
         173
       ],
@@ -4469,13 +4529,46 @@
         "dark",
         "dark"
       ],
-      "hud_rage_count": 149
+      "hud_rage_count": 149,
+      "gabarits": {
+        "player_score": [
+          4042407749929
+        ],
+        "hunter_rank_1": [
+          405556870,
+          7580405556870
+        ],
+        "hunter_rank_2": [
+          2268149028563
+        ],
+        "hunter_rank_3": [
+          298,
+          341093090298
+        ],
+        "hunter_rank_4": [
+          200292,
+          261490200292
+        ],
+        "hunter_rank_5": [
+          439674,
+          257474439674
+        ],
+        "hunter_rank_6": [
+          201122241910
+        ],
+        "final_score": [
+          100000,
+          16123960962213
+        ],
+        "successor_score": [
+          1171818654677
+        ]
+      }
     },
     "notes": [
       "écart OCR zone/image : rage_count",
       "lecture fusionnée (3 images)",
-      "conflit de lecture : hunter_rank_1",
-      "conflit de lecture : hunter_rank_4"
+      "somme exacte par gabarits de chiffres : Final Score 16123960962213 (1 combinaison exacte) ; 4 image(s) gardée(s)"
     ]
   },
   {
@@ -5655,8 +5748,8 @@
     "team": null,
     "score": 168,
     "score_source": "video-complete",
-    "exact": false,
-    "confidence": "a_verifier",
+    "exact": true,
+    "confidence": "sur",
     "detail": {
       "damage_exact": true,
       "play_time": "03:00",
@@ -5664,15 +5757,15 @@
       "player_score": 5009813618301,
       "hunter_ranks": [
         2969228808090,
-        null,
+        1975964463449,
         402381382495,
         247991661604,
         167503066669,
         47876368200
       ],
-      "hunter_ranks_lus": 5,
+      "hunter_ranks_lus": 6,
       "n_images": 7,
-      "successor_score": null,
+      "successor_score": 773677987535,
       "successeur_present": true,
       "duree_video_s": 269,
       "votes": {
@@ -5942,12 +6035,47 @@
         "dark",
         "dark"
       ],
-      "hud_rage_count": 142
+      "hud_rage_count": 142,
+      "gabarits": {
+        "player_score": [
+          5009813618301
+        ],
+        "hunter_rank_3": [
+          402381382495
+        ],
+        "hunter_rank_4": [
+          7991661604,
+          247991661604
+        ],
+        "hunter_rank_6": [
+          7876368200,
+          47876368200
+        ],
+        "final_score": [
+          437356343,
+          11594437356343
+        ],
+        "successor_score": [
+          773677987535
+        ],
+        "hunter_rank_1": [
+          969228808090,
+          2969228808090
+        ],
+        "hunter_rank_2": [
+          463449,
+          1975964463449
+        ],
+        "hunter_rank_5": [
+          67503066669,
+          167503066669
+        ]
+      }
     },
     "notes": [
       "écart OCR zone/image : rage_count",
       "lecture fusionnée (7 images)",
-      "conflit de lecture : player_score"
+      "somme exacte par gabarits de chiffres : Final Score 11594437356343 (1 combinaison exacte) ; 5 image(s) gardée(s)"
     ]
   }
 ]
