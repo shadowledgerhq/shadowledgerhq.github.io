@@ -7082,5 +7082,282 @@
       "conflit de lecture : player_score",
       "conflit de lecture : rage_count"
     ]
+  },
+  {
+    "video_id": "-DmHZ5WfZbs",
+    "channel_id": "UCbcA8bndQM_Z7B5Tg5PorCQ",
+    "channel_title": "ZORO",
+    "published_at": "2026-12-06T11:03:02Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 20,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat_sans_chrono",
+      "hud_points": 2089196280834,
+      "hud_rage_count": 81,
+      "separateur_perdu": true,
+      "elements_hud": [
+        null,
+        null,
+        null
+      ]
+    },
+    "notes": []
+  },
+  {
+    "video_id": "-DmHZ5WfZbs",
+    "channel_id": "UCbcA8bndQM_Z7B5Tg5PorCQ",
+    "channel_title": "ZORO",
+    "published_at": "2026-12-06T11:03:02Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 198,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat",
+      "hud_points": null,
+      "chrono_hud": 5.68,
+      "separateur_perdu": false,
+      "hud_rage_count": 164,
+      "elements_hud": [
+        null,
+        null,
+        null
+      ],
+      "t_debut": 8,
+      "t_fin": 198,
+      "elements_hud_par_t": {
+        "8": [
+          null,
+          null,
+          null
+        ],
+        "60": [
+          null,
+          null,
+          null
+        ],
+        "90": [
+          null,
+          null,
+          null
+        ],
+        "100": [
+          null,
+          null,
+          null
+        ],
+        "140": [
+          null,
+          null,
+          null
+        ],
+        "195": [
+          null,
+          null,
+          null
+        ],
+        "198": [
+          null,
+          null,
+          null
+        ]
+      }
+    },
+    "notes": [
+      "HUD : Boss Rage Count x164, chrono 5.68"
+    ]
+  },
+  {
+    "video_id": "-DmHZ5WfZbs",
+    "channel_id": "UCbcA8bndQM_Z7B5Tg5PorCQ",
+    "channel_title": "ZORO",
+    "published_at": "2026-12-06T11:03:02Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 44647134866136,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 207,
+    "stage": null,
+    "team": null,
+    "score": 191,
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "damage_exact": true,
+      "play_time": "03:00",
+      "new_record": true,
+      "player_score": null,
+      "hunter_ranks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "hunter_ranks_lus": 0,
+      "n_images": 3,
+      "successor_score": null,
+      "successeur_present": false,
+      "duree_video_s": 259,
+      "votes": {
+        "final_score": [
+          [
+            44647134866136,
+            2
+          ]
+        ],
+        "rage_count": [
+          [
+            191,
+            1
+          ]
+        ],
+        "play_time": [
+          [
+            "03:00",
+            2
+          ]
+        ]
+      },
+      "rc_images": 1,
+      "final_images": 2,
+      "rc_t": {
+        "191": 207
+      },
+      "sequence": {
+        "rage_count": [
+          [
+            207,
+            191
+          ]
+        ],
+        "final_score": [
+          [
+            207,
+            44647134866136
+          ],
+          [
+            208,
+            44647134866136
+          ]
+        ]
+      },
+      "par_t": [
+        [
+          206,
+          {}
+        ],
+        [
+          207,
+          {
+            "final_score": 44647134866136,
+            "rage_count": 191,
+            "play_time": "03:00"
+          }
+        ],
+        [
+          208,
+          {
+            "final_score": 44647134866136,
+            "play_time": "03:00"
+          }
+        ]
+      ],
+      "t_debut": 206,
+      "t_fin": 208,
+      "elements_hud_images": [
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ]
+      ],
+      "elements_hud": [],
+      "hud_rage_count": 164
+    },
+    "notes": [
+      "format non standard",
+      "RC rejeté du vote (inférieur au RC du HUD 26) : 4",
+      "lecture fusionnée (3 images)",
+      "contrôle sans Hunter Rank : boss illisible",
+      "contrôle sans Hunter Rank : Rage Count lu sur une seule image",
+      "contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run)",
+      "contrôle sans Hunter Rank : Player's Score illisible"
+    ]
   }
 ]

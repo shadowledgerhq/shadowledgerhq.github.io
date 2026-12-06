@@ -14315,15 +14315,38 @@
     "published_at": "2026-12-06T11:03:02Z",
     "first_seen": "2026-12-06",
     "updated_at": "2026-12-06",
-    "last_tri": 1,
-    "status": "en_cours",
+    "last_tri": 4,
+    "status": "termine",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "notes": [
       "ajout manuel 06/12 : titre « DRAGO … GB RUN » (sans « solo leveling », « guild boss » ni « dargo »), absent des recherches ; handle @ZORO20002"
-    ]
+    ],
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        1280,
+        652
+      ],
+      "ecran_jeu": true,
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [
+        [
+          181,
+          258
+        ]
+      ],
+      "fin_dense": true,
+      "hud_amont": [
+        207
+      ],
+      "tri3": "fait",
+      "date": "2026-12-06",
+      "tri4": "fait"
+    }
   }
 }
