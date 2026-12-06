@@ -179,3 +179,11 @@ error: failed to push some refs to
 - **Passage complet : non** (passage refusé : un autre passage PC tourne déjà (builds (PID 17288, depuis 23 min)))
 - Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
 - Erreurs bloquantes : passage refusé : un autre passage PC tourne déjà (builds (PID 17288, depuis 23 min))
+
+<!-- passage-pc pc-daily 2026-12-06T23:01:00.447014+00:00 -->
+## Passage pc-daily — 2026-12-07 00:01 (Paris)
+
+- **Passage complet : non** (crash : AttributeError : 'NoneType' object has no attribute 'get')
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : crash : AttributeError : 'NoneType' object has no attribute 'get'
+- Lancement : planificateur
