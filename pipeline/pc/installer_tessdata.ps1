@@ -1,4 +1,4 @@
-# Langues de Tesseract (coreen, japonais) SANS droits administrateur : dossier utilisateur %LOCALAPPDATA%\ShadowLedger\tessdata.
+# Langues de Tesseract (coreen, japonais, russe) SANS droits administrateur : dossier utilisateur %LOCALAPPDATA%\ShadowLedger\tessdata.
 # Le pipeline (pc.py) utilise ce dossier tout seul s'il existe (variable TESSDATA_PREFIX donnee a tesseract).
 $ErrorActionPreference = "Stop"
 $dossier = Join-Path $env:LOCALAPPDATA "ShadowLedger\tessdata"
@@ -14,7 +14,7 @@ foreach ($l in @("eng", "osd")) {                      # l'anglais et osd vienne
   if ((-not (Test-Path $dest)) -and (Test-Path $src)) { Copy-Item $src $dest }
 }
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
-foreach ($l in @("kor", "jpn")) {
+foreach ($l in @("kor", "jpn", "rus")) {         # rus : client du jeu en russe (06/12, dBlrS78-zmA)
   $dest = Join-Path $dossier "$l.traineddata"
   $deja = Join-Path $source "$l.traineddata"
   if (Test-Path $dest) { continue }
@@ -25,5 +25,5 @@ foreach ($l in @("kor", "jpn")) {
 }
 $env:TESSDATA_PREFIX = $dossier
 $langues = (& $exe --list-langs 2>&1) -join " "
-if (($langues -match "kor") -and ($langues -match "jpn") -and ($langues -match "eng")) { Write-Host "Tesseract : anglais, coreen et japonais OK." }
-else { Write-Host "ATTENTION : il manque encore une langue (kor/jpn). Copie ce texte a Claude. Les videos BOT et GB (anglais) marchent quand meme." }
+if (($langues -match "kor") -and ($langues -match "jpn") -and ($langues -match "rus") -and ($langues -match "eng")) { Write-Host "Tesseract : anglais, coreen, japonais et russe OK." }
+else { Write-Host "ATTENTION : il manque encore une langue (kor/jpn/rus). Copie ce texte a Claude. Les videos BOT et GB (anglais) marchent quand meme." }

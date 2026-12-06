@@ -463,6 +463,8 @@ def _appliquer_zones(ecran, zones, config):
         notes.append("format non standard")
         return
     z = interpreter_zones(zones, config)
+    if zones.get("_cadre"):
+        notes.append("bandes noires : zones recalées")
     if zones.get("_layout") == "successeur":      # ligne « Successor Score » : valeur lue à part, comptée dans la somme des scores
         ecran["successeur_present"] = True
         ecran["successor_score"] = _nombre_zone(zones.get("successeur")) if _nombre_zone(zones.get("successeur")) is not None \

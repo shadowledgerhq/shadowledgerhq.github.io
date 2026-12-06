@@ -61,7 +61,7 @@ from tri1 import lectures_texte
 from pc_planif import (FICHIER_RELANCE, FICHIER_REPORT, NOM_TACHE_RELANCE, empecher_veille, planifier_windows,  # noqa: F401  (ré-exports)
                        programmer_relance, programmer_report, relance_manquee, reporter_relance_verrou)
 from pc_rejets import (annoter_non_verifies, regle_sous_titres, rejeter_actualites, rejeter_sans_score, rejeter_titre)  # noqa: F401  (ré-exports)
-from pc_lecture import (OcrTropLent, SOURCES_RESULTATS, MARQUEURS_ECRAN, ZONES_TEXTE, RESULTATS_TYPES, ZONES_TYPES, _elements_hud, _chasseurs_results, _est_results_gb, langues_ocr, ressemble_ecran, _ocr_image, lire_zones_results, zone_armes_bot, _bot_texte_complet, recadrer_bot, lire_zones_bot, _garder, palier_confirme, lire_palier, lire_palier_suite, lire_results_gb, departs_guides, balayer_results, GARDER_VIDE)  # noqa: F401  (ré-exports)
+from pc_lecture import (OcrTropLent, langue_video, SOURCES_RESULTATS, MARQUEURS_ECRAN, ZONES_TEXTE, RESULTATS_TYPES, ZONES_TYPES, _elements_hud, _chasseurs_results, _est_results_gb, langues_ocr, ressemble_ecran, _ocr_image, lire_zones_results, zone_armes_bot, _bot_texte_complet, recadrer_bot, lire_zones_bot, _garder, palier_confirme, lire_palier, lire_palier_suite, lire_results_gb, departs_guides, balayer_results, GARDER_VIDE)  # noqa: F401  (ré-exports)
 from pc_rapport import (raison_zero, bloquante, entete_etat, lignes_exports_deplaces, resume_gb, semaine_du_passage, signaler_crash, signaler_echec)  # noqa: F401  (ré-exports)
 
 
@@ -509,8 +509,33 @@ class Outils:
         cfg = self.cfg["images"]
         return self._tesseract(png, [str(png), "stdout", "-l", langues or cfg["ocr_langues"], "--psm", str(psm), *(extra or [])], timeout)
 
+    _langues_installees = None
+
+    def langues_installees(self):
+        """06/12 : langues de tesseract installées sur ce PC (`--list-langs`, lu une fois), ou None si inconnu (outils simulés, erreur)."""
+        if self.executer is not subprocess.run:
+            return None
+        if self._langues_installees is None:
+            try:
+                sortie = self._lancer([self.cfg["images"]["tesseract"], "--list-langs"], 30, env={**os.environ, **dossier_tessdata()})
+                self._langues_installees = {l.strip() for l in sortie.splitlines()[1:] if l.strip()} or set()
+            except Exception:
+                self._langues_installees = set()
+        return self._langues_installees or None
+
+    def langues_absentes(self, langues):
+        """Langues de `langues` (« eng+rus ») non installées sur ce PC ; [] si tout est là ou si la liste est inconnue."""
+        inst = self.langues_installees()
+        return [l for l in (langues or "").split("+") if l and inst and l not in inst]
+
     def _tesseract(self, png, args, timeout):
-        """tesseract sur `png` ; v53 : texte repris du cache si cette image exacte (octets) a déjà été lue avec les mêmes options."""
+        """tesseract sur `png` ; v53 : texte repris du cache si cette image exacte (octets) a déjà été lue avec les mêmes options.
+        06/12 : une langue absente de ce PC (ex. `rus` avant `0_demarrer.bat`) est retirée de `-l` : sinon tesseract échoue sur chaque image."""
+        if "-l" in args:
+            i = args.index("-l") + 1
+            absentes = self.langues_absentes(args[i])
+            if absentes:
+                args = [*args[:i], "+".join(l for l in args[i].split("+") if l not in absentes) or "eng", *args[i + 1:]]
         cle = None
         if self.cache:
             try:
@@ -938,6 +963,12 @@ def traiter_images(vid, meta, outils, config, lectures, pc, jour, journal=lambda
     if minutes is None or (longue and not (decision and minutes <= cfg.get("decision_max_minutes", 240))):
         return lectures, f"{vid} : durée {meta.get('duration')} hors limite ({cfg['max_minutes']} min), images non traitées", False
     langs = langues_ocr(meta, cfg)
+    absentes = outils.langues_absentes(langs) if hasattr(outils, "langues_absentes") else []
+    if absentes:                       # 06/12 : ex. vidéo russe et `rus` pas encore installé sur ce PC (outils-pc\0_demarrer.bat)
+        pc["ocr_absentes"] = absentes
+        journal(f"  langue OCR {'+'.join(absentes)} absente de ce PC : lancer outils-pc\\0_demarrer.bat (lecture sans elle)")
+    else:
+        pc.pop("ocr_absentes", None)
     fin = horloge() + cfg.get("budget_video_min", 15) * 60
     seuil_fin = config.get("gb", {}).get("chrono_fin_s", 15)
     with tempfile.TemporaryDirectory() as tmp:
@@ -1165,10 +1196,16 @@ def traiter_images(vid, meta, outils, config, lectures, pc, jour, journal=lambda
     if "gb" in meta.get("mode_guess", []) and pc.get("tri4") in ("fait", "inutile") and not any(
             l["video_id"] == vid and l["mode"] == "gb" and (l.get("score") is not None or (l.get("detail") or {}).get("ecran") == "combat")
             and not est_texte(l) for l in lectures):
-        langue = meta.get("lang") or "?"
+        langue = langue_video(meta) or meta.get("lang") or "?"
         pc.pop("libelles_inconnus_t", None)
         pc["libelles_inconnus"] = langue
-        return lectures, f"{vid} : libellés {langue} inconnus (aucun écran GB reconnu)", False
+        geree = langue.split("-")[0] in {l for l in ((config.get("gb") or {}).get("libelles") or {}) if not l.startswith("_")}
+        # 06/12 : langue sans libellés GB = « non supportée » (à ajouter à config.gb.libelles), plutôt qu'un silence
+        cause = (f"libellés {langue} inconnus ou écran Results absent (langue {langue} gérée)" if geree
+                 else f"langue {langue} non supportée : libellés {langue} inconnus")
+        if pc.get("ocr_absentes"):
+            cause += f" ; OCR {'+'.join(pc['ocr_absentes'])} absent de ce PC : lancer outils-pc\\0_demarrer.bat"
+        return lectures, f"{vid} : {cause} (aucun écran GB reconnu)", False
     pc.pop("libelles_inconnus", None)
     pc.pop("libelles_inconnus_t", None)
     return lectures, None, False

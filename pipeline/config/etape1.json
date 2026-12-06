@@ -140,7 +140,7 @@
     "record_tolerance_minutes": 60,
     "record_tolerance_jours_minutes": 1440,
     "record_tolerance_min_minutes": 1,
-    "boss_noms": ["Giant Statue", "Estátua de Pedra Gigante", "Estátua Gigante", "거대 석상", "Dargo the Horn of the Azure Sea", "Dargo o Chifre do Mar Azul"],
+    "boss_noms": ["Giant Statue", "Estátua de Pedra Gigante", "Estátua Gigante", "거대 석상", "Dargo the Horn of the Azure Sea", "Dargo o Chifre do Mar Azul", "Dargo, cuerno del mar azul", "Дарго, Рог лазурного моря"],
     "libelles": {
       "_doc": "SPEC §3.1 (v15) : libellés par langue, jamais en dur. Seuls les libellés vus sur de vraies captures sont listés ; langue sans libellés connus = note « libellés <langue> inconnus ».",
       "en": {"hud": {"points": ["Points"], "rage": ["Boss Rage Count"], "equipe": ["Team A", "Team B"], "rage_x": true},
@@ -148,7 +148,13 @@
       "pt": {"hud": {"points": ["Pontos"], "rage": ["Número de Fúrias do Chefão", "Fúrias do Chefão"], "equipe": ["Equipe A", "Equipe B"], "rage_x": false, "rage_optionnel": true},
              "results": {"signaux": ["Resultado", "Pontuação do Jogador", "Rank do Caçador", "Pontuação Final", "Número de Fúrias", "Novo Recorde Quebrado", "Tempo de Progresso"], "successeur": []}},
       "ko": {"hud": {"points": ["POINT"], "rage": ["보스 격노 횟수"], "equipe": ["A팀", "B팀"], "rage_x": true, "rage_optionnel": true},
-             "results": {"signaux": ["헌터 순위", "최종 스코어", "격노 횟수", "신기록 달성", "진행 시간", "격노 보상", "화면을 눌러 계속", "다시하기"], "successeur": ["계승자 스코어"]}}
+             "results": {"signaux": ["헌터 순위", "최종 스코어", "격노 횟수", "신기록 달성", "진행 시간", "격노 보상", "화면을 눌러 계속", "다시하기"], "successeur": ["계승자 스코어"]}},
+      "es": {"_source": "captures G800ZYLetno (06/12/2026, docs/essais/ocr) : HUD « Puntos » / « Conteo de ira del jefe x30 », Results « Resultado »",
+             "hud": {"points": ["Puntos"], "rage": ["Conteo de ira del jefe"], "equipe": ["Equipo A", "Equipo B"], "rage_x": true},
+             "results": {"signaux": ["Resultado", "Puntuación del jugador", "Rango de cazador", "Puntuación final", "Conteo de ira", "Nuevo récord", "Tiempo de progreso", "Recompensa de ira", "Pulsa aquí para continuar", "Reintentar", "Se han registrado tus puntos"], "successeur": ["Puntuación de sucesor"]}},
+      "ru": {"_source": "captures dBlrS78-zmA (06/12/2026, docs/essais/ocr) : HUD « Очки » / « Счетчик состояний ярости босса x137 », Results « Результат » ; OCR tesseract rus requis",
+             "hud": {"points": ["Очки"], "rage": ["Счетчик состояний ярости босса", "состояний ярости босса", "состояний"], "equipe": ["Команда А", "Команда A", "Команда B", "Команда В"], "rage_x": true},
+             "results": {"signaux": ["Результат", "Счет игрока", "Ранг охотника", "Итоговый счет", "Счетчик состояний ярости", "Новый рекорд", "Время прогресса", "Ваши очки зарегистрированы", "Повторить"], "successeur": ["Счет наследника", "наследника"]}}
     },
     "hud_nouvelle_run_s": 20,
     "chrono_fin_s": 15,
@@ -192,7 +198,7 @@
     "hud_points_min": 1000000000,
     "hud_points_max": 1000000000000000,
     "hud_points_groupes": "toutes",
-    "boss_alias": {"Dargo the Horn of the Azure Sea": "dargo", "Dargo o Chifre do Mar Azul": "dargo", "Giant Statue": "giant_statue", "Estátua Gigante": "giant_statue", "Estátua de Pedra Gigante": "giant_statue", "거대 석상": "giant_statue"},
+    "boss_alias": {"Dargo the Horn of the Azure Sea": "dargo", "Dargo o Chifre do Mar Azul": "dargo", "Dargo, cuerno del mar azul": "dargo", "Дарго, Рог лазурного моря": "dargo", "Giant Statue": "giant_statue", "Estátua Gigante": "giant_statue", "Estátua de Pedra Gigante": "giant_statue", "거대 석상": "giant_statue"},
     "zones_ocr": {"variantes": [{"echelle": 2, "seuil": null}, {"echelle": 2, "seuil": 140}, {"echelle": 3, "seuil": 140}], "variantes_compteurs": [{"echelle": 2, "seuil": null}, {"echelle": 2, "seuil": 140}, {"echelle": 3, "seuil": 140}, {"echelle": 4, "seuil": 140}, {"echelle": 3, "seuil": 120}, {"echelle": 3, "seuil": 160}, {"echelle": 4, "seuil": 120}, {"echelle": 4, "seuil": null}]},
     "_zones_ocr": "Prétraitements essayés puis vote (essai sur images réelles du 14/11 : 15 lectures sur 15 justes, contre 12 sur 15 pour le meilleur prétraitement seul). tesseract : OMP_THREAD_LIMIT=1.",
     "zones_record": {
@@ -273,7 +279,7 @@
       "tesseract": "tesseract",
       "ocr_langues": "eng+kor+jpn",
       "ocr_langues_mode": {"bot": "eng", "gb": "eng", "poc": "kor+eng", "hotm": "kor+eng"},
-      "ocr_langues_video": {"ko": "kor", "ja": "jpn"},
+      "ocr_langues_video": {"ko": "kor", "ja": "jpn", "ru": "rus"},
       "ocr_rapide": true,
       "ocr_largeur_rapide": 960,
       "ocr_psm_rapide": 11,

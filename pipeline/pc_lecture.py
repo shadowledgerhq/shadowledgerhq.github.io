@@ -1,9 +1,11 @@
 """Lecture des images du passage PC (OCR, zones, écran de palier, Results GB) — extrait de pc.py (scission), comportement inchangé.
 Les noms restent ré-exportés par `pc` (les tests et `traiter_images` les appellent par là)."""
+import re
 import shutil
 import time
 from pathlib import Path
 
+import bandes_noires
 import elements
 import elements_hud
 import hunters_results
@@ -41,6 +43,8 @@ def _chasseurs_results(png, texte, config, meta, lectures):
         from PIL import Image
         with Image.open(png) as im:
             img = im.convert("RGB").copy()
+        if bandes_noires.cadre_utile(img):
+            return                  # 06/12 : bandes noires, portraits hors de leurs zones : aucun chasseur reconnu (jamais deviné)
         succ = ocr_ecrans.mise_en_page_results(texte, config) == "successeur"
         week = id_semaine(parse_iso(meta["published_at"]))
         builds = elements.charger_builds(RACINE / "data", week)
@@ -67,6 +71,23 @@ MARQUEURS_ECRAN = ("contribution", "goal progress", "rank score", "results", "ph
                    "your points have been registered", "warning", "합산", "증명", "클리어", "이번", "플레이어 스코어", "계승자")
 
 
+_ECRITURES = (("ru", "\u0400", "\u04ff"), ("ko", "\uac00", "\ud7a3"), ("ja", "\u3040", "\u30ff"), ("th", "\u0e00", "\u0e7f"),
+              ("zh", "\u4e00", "\u9fff"))
+
+
+def langue_video(meta):
+    """06/12 : langue de la vidéo (« es », « ru »…) : langue YouTube déclarée, sinon écriture du titre (cyrillique -> ru, hangul -> ko,
+    kana -> ja, thaï -> th, idéogrammes seuls -> zh). None si inconnue. Une langue déclarée n'est jamais remplacée par le titre."""
+    lang = (meta.get("lang") or "").lower().replace("_", "-").split("-")[0]
+    if lang and lang not in ("und", "zxx", "mul"):
+        return lang
+    titre = meta.get("title") or ""
+    for code, debut, fin in _ECRITURES:
+        if any(debut <= c <= fin for c in titre):
+            return code
+    return None
+
+
 def langues_ocr(meta, cfg):
     """Langues tesseract selon les modes de la vidéo (`images.ocr_langues_mode`) : BOT et GB = client anglais,
     POC et HOTM = coréen (SPEC §3.1). Mode inconnu : `images.ocr_langues`. Moins de langues = OCR plus rapide."""
@@ -75,8 +96,7 @@ def langues_ocr(meta, cfg):
         for l in par_mode.get(m, cfg["ocr_langues"]).split("+"):
             if l not in langs:
                 langs.append(l)
-    langue_video = (meta.get("lang") or "").lower().replace("_", "-").split("-")[0]
-    for l in (cfg.get("ocr_langues_video") or {}).get(langue_video, "").split("+"):     # ex. vidéo coréenne : + kor
+    for l in (cfg.get("ocr_langues_video") or {}).get(langue_video(meta) or "", "").split("+"):     # ex. vidéo coréenne : + kor
         if l and l not in langs and ("gb" in meta.get("mode_guess", []) or "bot" in meta.get("mode_guess", [])):   # v26 : RESULT BOT japonais
             langs.append(l)
     return "+".join(langs) or cfg["ocr_langues"]
@@ -129,10 +149,31 @@ def lire_zones_results(outils, png, config, type_ecran="gb_results", texte=None,
     taille = outils.dimensions(png)
     if taille and taille[1] and abs(taille[0] / taille[1] - 16 / 9) > gb_cfg.get("format_tolerance", 0.02):
         return {"format_ok": False}
-    sortie = {"format_ok": True}
-    zocr = gb_cfg.get("zones_ocr") or {}
+    sortie = {"format_ok": True, "_layout": layout}       # 06/12 : mise en page transmise (`_appliquer_zones` : ligne Successor comptée)
+    cadre = bandes_noires.cadre_utile(png)                 # 06/12 (G800ZYLetno, JypGHz1DBZg) : jeu filmé avec bandes noires haut/bas
+    if not cadre:
+        sortie.update(_lire_zones(outils, png, zones, config, langues))
+        return sortie
+    # bandes noires : deux recalages possibles (interface collée aux bords ou centrée), le plus cohérent est gardé
+    essais = []
+    for mode in ("bords", "centre"):
+        lu = _lire_zones(outils, png, {nom: bandes_noires.recaler(z, cadre, nom, mode) if isinstance(z, list) else z
+                                       for nom, z in zones.items()}, config, langues)
+        essais.append((_qualite_zones(lu, layout, config), mode, lu))
+    _, mode, lu = max(essais, key=lambda e: e[0])
+    sortie.update(lu, _cadre=list(cadre), _mode_cadre=mode)
+    return sortie
+
+
+def _lire_zones(outils, png, zones, config, langues):
+    """{nom: texte retenu} de chaque zone (plusieurs prétraitements puis vote)."""
+    cfg = config["pc"]["images"]
+    zocr = (config.get("gb") or {}).get("zones_ocr") or {}
     variantes = zocr.get("variantes") or [{"echelle": 3, "seuil": None}]
+    sortie = {}
     for nom, zone in zones.items():
+        if not isinstance(zone, list):
+            continue
         textes = []
         # v38 : les compteurs (un « 1 » étroit se perd selon l'échelle) sont lus sous plus de prétraitements (`variantes_compteurs`)
         for v in (zocr.get("variantes_compteurs") or variantes) if nom in ocr_ecrans.ZONES_COMPTEURS else variantes:          # plusieurs prétraitements (seuil / agrandissement) puis vote : un chiffre mal lu est écarté
@@ -146,6 +187,21 @@ def lire_zones_results(outils, png, config, type_ecran="gb_results", texte=None,
                 textes.append("")
         sortie[nom] = ocr_ecrans.consensus_zone(nom, textes, config)
     return sortie
+
+
+def _qualite_zones(lu, layout, config):
+    """(somme Player + Successor + Hunter Rank = Final Score, zones au format valide, chiffres lus) : sert à choisir le recalage
+    des zones d'une image à bandes noires. Un nombre tronqué (chiffres de tête hors zone) a moins de chiffres."""
+    import ecrans
+    z = ocr_ecrans.interpreter_zones(lu, config)
+    succ = ocr_ecrans._nombre_zone(lu.get("successeur")) if layout == "successeur" else 0
+    ok = ecrans.controle_gb_results(z["player_score"], z["hunter_ranks"], z["final_score"], succ, layout == "successeur")[0]
+    valides = sum(1 for nom, t in lu.items() if ocr_ecrans.zone_valide(nom, t, config))
+    chiffres = 0
+    for t in lu.values():
+        m = re.search(r"\d[\d.,]*", t) if isinstance(t, str) else None
+        chiffres += len(re.sub(r"\D", "", m.group(0))) if m else 0
+    return (ok, valides, chiffres)
 
 
 def zone_armes_bot(png, config):
