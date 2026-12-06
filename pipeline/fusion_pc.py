@@ -50,6 +50,23 @@ def fusionner_processed(distant, local):
     return res
 
 
+def reprendre_disque(processed, disque):
+    """06/12 (ZORO perdues par pc-boulot) : un passage garde `processed` en mémoire pendant des heures, et le `git pull --rebase` de
+    ses poussées intermédiaires met à jour le fichier sur disque. Réécrire la copie en mémoire effaçait alors les ajouts faits
+    entre-temps (vidéos ajoutées à la main, relectures demandées). Avant chaque écriture : on reprend du disque (1) toute vidéo
+    absente de la mémoire, (2) toute entrée dont `relecture_manuelle` est plus récente (relecture demandée pendant le passage :
+    l'état distant l'emporte en entier, comme `fusionner_processed`). Modifie `processed` en place ; retourne le nombre d'entrées reprises."""
+    n = 0
+    for vid, e in (disque or {}).items():
+        if not isinstance(e, dict):
+            continue
+        m = processed.get(vid)
+        if m is None or (isinstance(m, dict) and (e.get("relecture_manuelle") or 0) > (m.get("relecture_manuelle") or 0)):
+            processed[vid] = e
+            n += 1
+    return n
+
+
 def fusionner_lectures(distant, local, config=None):
     """Lectures distantes, plus les lectures d'écran (images) du PC : pour chaque vidéo, `pc.fusionner_ecrans` les range comme
     au passage normal (l'écran contrôlé prime sur le titre, doublons retirés)."""

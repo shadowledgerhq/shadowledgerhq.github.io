@@ -1575,6 +1575,9 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
         etiquette = f" [{w}]" if len(semaines) > 1 else ""
 
         def sauver():
+            import fusion_pc
+            if fusion_pc.reprendre_disque(processed, d.processed()):       # 06/12 : ajouts/relectures arrivés par git pendant le passage
+                journal("  processed.json : entrées ajoutées ou relues pendant le passage reprises du disque")
             d.ecrire(f"runs/{w}/_lectures.json", lectures)
             d.ecrire("processed.json", processed)
 
