@@ -56,12 +56,10 @@
   },
   "relectures_manuelles": {
     "_doc": "SPEC v39 §4 et v40 §8 : relectures demandées par la discussion 1, UNE FOIS par version (`processed[vid].relecture_manuelle`). `tris` : tris à refaire ; `forcer_tri4` : tri 4 complet même au-delà de `pc.images.max_minutes` et sans décision « actualités » ; `leve_rejet` : remise en_cours d'une vidéo rejetée (retirée de data/rejected) ; `dernier` : traitée après toutes les autres, jamais comptée dans « Top 10 couvert ».",
-    "version": 6,
-    "_v6": "06/12 : libellés es/ru, OCR rus et zones recalées sur bandes noires (G800ZYLetno es + bandes noires, dBlrS78-zmA ru, JypGHz1DBZg en + bandes noires : Final Score illisible) ; v5 (7 vidéos) déjà relue",
+    "version": 7,
+    "_v7": "06/12 03h30 : dBlrS78-zmA relue (Results russe écarté par le filtre rapide du tri 4, fin dense et balayage non refaits) ; v6 (G800ZYLetno, JypGHz1DBZg) déjà relue",
     "videos": [
-    {"id": "G800ZYLetno", "semaine": "2026-12-03", "tris": [3, 4], "dernier": true},
-    {"id": "dBlrS78-zmA", "semaine": "2026-12-03", "tris": [3, 4], "dernier": true},
-    {"id": "JypGHz1DBZg", "semaine": "2026-12-03", "tris": [3, 4], "dernier": true}
+    {"id": "dBlrS78-zmA", "semaine": "2026-12-03", "tris": [3, 4], "dernier": true}
   ]
   },
   "poc": {"_doc": "Titre citant un autre mode (mode à 4 chasseurs contre Igris/Kargalgan, notes Netmarble db/netmarble_notes.json) : note + contradiction, jamais un rejet sur le titre seul.", "autres_modes_titre": ["deep containment zone"]},

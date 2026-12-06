@@ -187,3 +187,21 @@ def test_message_langue_geree_ou_non_supportee(monkeypatch, tmp_path, lang, atte
     etat = {"tri2": "fait", "results_lus": [], "fin_dense": True, "tri3": "a_faire", "tri4": "a_faire"}
     _, msg, _ = pc.traiter_images("v", video, OutilsImages({"v": {}}), CONFIG, [], etat, "2026-12-06")
     assert attendu in msg and "aucun écran GB reconnu" in msg and etat["libelles_inconnus"] == lang
+
+
+RU_RESULTS_RAPIDE = ("© время прогресса 03:00\n\nат\n\n——\n\nго моря\n\n'Счет игрока\n\nG\n\nНаграда ярости\n\nСчет nan\n\nae\n\nРанг охотн\n")
+
+
+def test_filtre_rapide_laisse_passer_le_results_russe():
+    """dBlrS78-zmA (06/12, 03h) : au tri 4, l'écran Results russe (t=230 s) était écarté par le filtre rapide (marqueurs en/ko
+    seulement) : aucune recherche du Results, vidéo restée « aucun écran GB reconnu »."""
+    assert pc_lecture.ressemble_ecran(RU_RESULTS_RAPIDE)
+    assert pc_lecture.ressemble_ecran(RU_RESULTS) and pc_lecture.ressemble_ecran(ES_RESULTS)
+
+
+def test_relecture_manuelle_refait_fin_dense_et_balayage():
+    import relectures
+    p = {"v": {"week": "2026-12-03", "status": "en_cours", "pc": {"fin_dense": True, "balayage": True, "results_vides": [[0, 9]], "tri3": "fait", "tri4": "fait"}}}
+    cfg = {"relectures_manuelles": {"version": 9, "videos": [{"id": "v", "semaine": "2026-12-03", "tris": [3, 4]}]}}
+    relectures.poser_manuelles(None, "2026-12-03", cfg, p, "2026-12-06")
+    assert not {"fin_dense", "balayage", "results_vides"} & set(p["v"]["pc"]) and p["v"]["pc"]["tri4"] == "a_faire"
