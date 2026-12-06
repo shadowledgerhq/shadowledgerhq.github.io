@@ -2171,9 +2171,12 @@ if __name__ == "__main__":
     except ValueError as e:
         print(f"ERREUR pc_local.json : {e}", file=sys.stderr)
         sys.exit(1)
-    if reseau and reseau.role == "renfort" and (a.passage == "weekly" or (a.passage == "builds" and not pc_builds_auto.est_designe(reseau.nom))):
+    if reseau and reseau.role == "renfort" and a.passage == "weekly":
         print(f"Ce PC est un PC de renfort ({reseau.nom}) : il ne fait que « daily » (lecture des vidéos). « {a.passage} » : PC principal seulement.")
         sys.exit(0)
+    if reseau and reseau.role == "renfort" and a.passage == "builds" and not pc_builds_auto.est_designe(reseau.nom):
+        # 06/12 : lancé à la main = voulu par Alexis : autorisé sur tout PC (les builds automatiques restent au seul PC de `auto_pc`)
+        print(f"Builds lancés à la main sur {reseau.nom} (les builds automatiques sont faits par {pc_builds_auto.config().get('pc')}).", flush=True)
     if verrou.perime and a.passage in ("daily", "weekly") and (verrou.perime.get("passage") or "").split(" ")[0] in ("daily", "weekly"):
         try:      # v26 : le passage précédent est mort sans rien écrire (PC éteint, fenêtre fermée, arrêt brutal) : on le dit
             debut = verrou.perime.get("debut")
