@@ -1,52 +1,24 @@
 {
  "semaine": "2026-12-03",
  "alertes": [
-  "MbXEnXlPH04 : YouTube en pause sur le réseau (anti-bot signalé par pc-lycee, encore 64 min) ; reportée au prochain passage"
+  "3 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
+  "MbXEnXlPH04 : YouTube en pause sur le réseau (anti-bot signalé par pc-lycee, encore 44 min) ; reportée au prochain passage"
  ],
  "lectures": [
   {
-   "video_id": "wJ6zC6RxXow",
-   "channel_id": "UCkLBHBaIjBkSPu2M45s0LsA",
-   "channel_title": "Willian",
-   "published_at": "2026-12-03T16:44:56Z",
+   "video_id": "rKg3N0mbB1s",
+   "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
+   "channel_title": "SNG",
+   "published_at": "2026-12-04T01:22:35Z",
    "lang": "en",
    "mode": "gb",
    "regles": 21,
    "bot_season_week": null,
    "player_ingame": null,
-   "damage": 99000000000000,
-   "gate": null,
-   "hunter_mode": null,
-   "t": null,
-   "stage": null,
-   "team": null,
-   "score": 206,
-   "score_source": "titre",
-   "exact": false,
-   "confidence": "a_verifier",
-   "detail": {
-    "damage_exact": false
-   },
-   "notes": [
-    "score provisoire (titre) : 206RC",
-    "autres candidats : 202RC",
-    "description : 203 RC"
-   ]
-  },
-  {
-   "video_id": "wJ6zC6RxXow",
-   "channel_id": "UCkLBHBaIjBkSPu2M45s0LsA",
-   "channel_title": "Willian",
-   "published_at": "2026-12-03T16:44:56Z",
-   "lang": "en",
-   "mode": "gb",
-   "regles": 20,
-   "bot_season_week": null,
-   "player_ingame": null,
    "damage": null,
    "gate": null,
    "hunter_mode": null,
-   "t": 150,
+   "t": 20,
    "stage": null,
    "team": null,
    "score": null,
@@ -55,22 +27,635 @@
    "confidence": "a_verifier",
    "detail": {
     "ecran": "combat_sans_chrono",
-    "hud_points": 51184755885037,
-    "hud_rage_count": 164,
+    "hud_points": 1501071447619,
+    "hud_rage_count": 76,
     "separateur_perdu": false,
     "elements_hud": [
-     null,
-     null,
-     null
+     "fire",
+     "fire",
+     "fire"
     ]
    },
    "notes": []
   },
   {
-   "video_id": "wJ6zC6RxXow",
-   "channel_id": "UCkLBHBaIjBkSPu2M45s0LsA",
-   "channel_title": "Willian",
-   "published_at": "2026-12-03T16:44:56Z",
+   "video_id": "rKg3N0mbB1s",
+   "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
+   "channel_title": "SNG",
+   "published_at": "2026-12-04T01:22:35Z",
+   "lang": "en",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": 44962347304953,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 220,
+   "stage": "C he Horn of the Azure Sea , Fi",
+   "team": null,
+   "score": 191,
+   "score_source": "video-complete",
+   "exact": false,
+   "confidence": "a_verifier",
+   "detail": {
+    "damage_exact": true,
+    "play_time": "03:00",
+    "new_record": false,
+    "player_score": 19887042081280,
+    "hunter_ranks": [
+     16148768312931,
+     3918135699568,
+     1411727512535,
+     739284213536,
+     728587105082,
+     634350805330
+    ],
+    "hunter_ranks_lus": 6,
+    "n_images": 10,
+    "successor_score": null,
+    "successeur_present": false,
+    "rc_texte": [
+     386
+    ],
+    "duree_video_s": 579,
+    "votes": {
+     "player_score": [
+      [
+       19887042081280,
+       10
+      ]
+     ],
+     "final_score": [
+      [
+       44962347304953,
+       10
+      ]
+     ],
+     "rage_count": [
+      [
+       191,
+       10
+      ]
+     ],
+     "play_time": [
+      [
+       "03:00",
+       10
+      ]
+     ],
+     "hunter_rank_2": [
+      [
+       3918135699568,
+       6
+      ],
+      [
+       3918195699568,
+       1
+      ],
+      [
+       3018135699568,
+       2
+      ],
+      [
+       9518195699568,
+       1
+      ]
+     ],
+     "hunter_rank_3": [
+      [
+       1411727512535,
+       9
+      ],
+      [
+       1411727512595,
+       1
+      ]
+     ],
+     "hunter_rank_4": [
+      [
+       739284213536,
+       10
+      ]
+     ],
+     "hunter_rank_5": [
+      [
+       728587105082,
+       10
+      ]
+     ],
+     "hunter_rank_6": [
+      [
+       634350805330,
+       5
+      ],
+      [
+       634350809330,
+       5
+      ]
+     ],
+     "hunter_rank_1": [
+      [
+       16148768312931,
+       9
+      ]
+     ],
+     "stage": [
+      [
+       "C he Horn of the Azure Sea , Fi",
+       1
+      ]
+     ]
+    },
+    "rc_images": 10,
+    "final_images": 10,
+    "rc_t": {
+     "191": 220
+    },
+    "sequence": {
+     "rage_count": [
+      [
+       220,
+       191
+      ],
+      [
+       221,
+       191
+      ],
+      [
+       222,
+       191
+      ],
+      [
+       223,
+       191
+      ],
+      [
+       224,
+       191
+      ],
+      [
+       225,
+       191
+      ],
+      [
+       226,
+       191
+      ],
+      [
+       227,
+       191
+      ],
+      [
+       228,
+       191
+      ],
+      [
+       229,
+       191
+      ]
+     ],
+     "final_score": [
+      [
+       220,
+       44962347304953
+      ],
+      [
+       221,
+       44962347304953
+      ],
+      [
+       222,
+       44962347304953
+      ],
+      [
+       223,
+       44962347304953
+      ],
+      [
+       224,
+       44962347304953
+      ],
+      [
+       225,
+       44962347304953
+      ],
+      [
+       226,
+       44962347304953
+      ],
+      [
+       227,
+       44962347304953
+      ],
+      [
+       228,
+       44962347304953
+      ],
+      [
+       229,
+       44962347304953
+      ]
+     ]
+    },
+    "par_t": [
+     [
+      220,
+      {
+       "player_score": 19887042081280,
+       "final_score": 44962347304953,
+       "rage_count": 191,
+       "play_time": "03:00",
+       "hunter_rank_2": 3918135699568,
+       "hunter_rank_3": 1411727512535,
+       "hunter_rank_4": 739284213536,
+       "hunter_rank_5": 728587105082,
+       "hunter_rank_6": 634350805330
+      }
+     ],
+     [
+      221,
+      {
+       "player_score": 19887042081280,
+       "final_score": 44962347304953,
+       "rage_count": 191,
+       "play_time": "03:00",
+       "hunter_rank_1": 16148768312931,
+       "hunter_rank_2": 3918135699568,
+       "hunter_rank_3": 1411727512535,
+       "hunter_rank_4": 739284213536,
+       "hunter_rank_5": 728587105082,
+       "hunter_rank_6": 634350805330
+      }
+     ],
+     [
+      222,
+      {
+       "stage": "C he Horn of the Azure Sea , Fi",
+       "player_score": 19887042081280,
+       "final_score": 44962347304953,
+       "rage_count": 191,
+       "play_time": "03:00",
+       "hunter_rank_1": 16148768312931,
+       "hunter_rank_2": 3918135699568,
+       "hunter_rank_3": 1411727512535,
+       "hunter_rank_4": 739284213536,
+       "hunter_rank_5": 728587105082,
+       "hunter_rank_6": 634350805330
+      }
+     ],
+     [
+      223,
+      {
+       "player_score": 19887042081280,
+       "final_score": 44962347304953,
+       "rage_count": 191,
+       "play_time": "03:00",
+       "hunter_rank_1": 16148768312931,
+       "hunter_rank_2": 3918195699568,
+       "hunter_rank_3": 1411727512535,
+       "hunter_rank_4": 739284213536,
+       "hunter_rank_5": 728587105082,
+       "hunter_rank_6": 634350805330
+      }
+     ],
+     [
+      224,
+      {
+       "player_score": 19887042081280,
+       "final_score": 44962347304953,
+       "rage_count": 191,
+       "play_time": "03:00",
+       "hunter_rank_1": 16148768312931,
+       "hunter_rank_2": 3918135699568,
+       "hunter_rank_3": 1411727512535,
+       "hunter_rank_4": 739284213536,
+       "hunter_rank_5": 728587105082,
+       "hunter_rank_6": 634350805330
+      }
+     ],
+     [
+      225,
+      {
+       "player_score": 19887042081280,
+       "final_score": 44962347304953,
+       "rage_count": 191,
+       "play_time": "03:00",
+       "hunter_rank_1": 16148768312931,
+       "hunter_rank_2": 3018135699568,
+       "hunter_rank_3": 1411727512535,
+       "hunter_rank_4": 739284213536,
+       "hunter_rank_5": 728587105082,
+       "hunter_rank_6": 634350809330
+      }
+     ],
+     [
+      226,
+      {
+       "player_score": 19887042081280,
+       "final_score": 44962347304953,
+       "rage_count": 191,
+       "play_time": "03:00",
+       "hunter_rank_1": 16148768312931,
+       "hunter_rank_2": 3918135699568,
+       "hunter_rank_3": 1411727512595,
+       "hunter_rank_4": 739284213536,
+       "hunter_rank_5": 728587105082,
+       "hunter_rank_6": 634350809330
+      }
+     ],
+     [
+      227,
+      {
+       "player_score": 19887042081280,
+       "final_score": 44962347304953,
+       "rage_count": 191,
+       "play_time": "03:00",
+       "hunter_rank_1": 16148768312931,
+       "hunter_rank_2": 9518195699568,
+       "hunter_rank_3": 1411727512535,
+       "hunter_rank_4": 739284213536,
+       "hunter_rank_5": 728587105082,
+       "hunter_rank_6": 634350809330
+      }
+     ],
+     [
+      228,
+      {
+       "player_score": 19887042081280,
+       "final_score": 44962347304953,
+       "rage_count": 191,
+       "play_time": "03:00",
+       "hunter_rank_1": 16148768312931,
+       "hunter_rank_2": 3918135699568,
+       "hunter_rank_3": 1411727512535,
+       "hunter_rank_4": 739284213536,
+       "hunter_rank_5": 728587105082,
+       "hunter_rank_6": 634350809330
+      }
+     ],
+     [
+      229,
+      {
+       "player_score": 19887042081280,
+       "final_score": 44962347304953,
+       "rage_count": 191,
+       "play_time": "03:00",
+       "hunter_rank_1": 16148768312931,
+       "hunter_rank_2": 3018135699568,
+       "hunter_rank_3": 1411727512535,
+       "hunter_rank_4": 739284213536,
+       "hunter_rank_5": 728587105082,
+       "hunter_rank_6": 634350809330
+      }
+     ]
+    ],
+    "t_debut": 220,
+    "t_fin": 229,
+    "elements_hud_images": [
+     [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     [
+      "fire",
+      "fire",
+      "fire"
+     ]
+    ],
+    "elements_hud": [
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire"
+    ],
+    "hud_rage_count": 162
+   },
+   "notes": [
+    "écart OCR zone/image : rage_count",
+    "lecture fusionnée (10 images)",
+    "conflit de lecture : hunter_rank_6"
+   ]
+  },
+  {
+   "video_id": "rKg3N0mbB1s",
+   "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
+   "channel_title": "SNG",
+   "published_at": "2026-12-04T01:22:35Z",
+   "lang": "en",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": 52453301289950,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 474,
+   "stage": null,
+   "team": null,
+   "score": null,
+   "score_source": null,
+   "exact": false,
+   "confidence": "a_verifier",
+   "detail": {
+    "ecran": "combat",
+    "hud_points": 52453301289950,
+    "chrono_hud": 0.94,
+    "separateur_perdu": false,
+    "hud_rage_count": 167,
+    "elements_hud": [
+     null,
+     "water",
+     "water"
+    ],
+    "t_debut": 70,
+    "t_fin": 491,
+    "elements_hud_par_t": {
+     "70": [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     "110": [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     "170": [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     "180": [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     "190": [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     "300": [
+      null,
+      null,
+      "water"
+     ],
+     "340": [
+      "water",
+      null,
+      "water"
+     ],
+     "370": [
+      "water",
+      "water",
+      "water"
+     ],
+     "440": [
+      null,
+      null,
+      null
+     ],
+     "470": [
+      "dark",
+      "dark",
+      "dark"
+     ],
+     "191": [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     "200": [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     "209": [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     "212": [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     "469": [
+      "dark",
+      "water",
+      "water"
+     ],
+     "473": [
+      "dark",
+      "water",
+      null
+     ],
+     "474": [
+      null,
+      "water",
+      "water"
+     ],
+     "479": [
+      null,
+      "water",
+      "dark"
+     ],
+     "481": [
+      "water",
+      null,
+      "water"
+     ],
+     "491": [
+      "dark",
+      "water",
+      null
+     ]
+    },
+    "points_deduits": {
+     "t": 475,
+     "points": 52497553948007,
+     "separateur_perdu": false
+    },
+    "damage_exact": false,
+    "damage_source": "hud"
+   },
+   "notes": [
+    "HUD : Boss Rage Count x167, chrono 0.94"
+   ]
+  },
+  {
+   "video_id": "rKg3N0mbB1s",
+   "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
+   "channel_title": "SNG",
+   "published_at": "2026-12-04T01:22:35Z",
    "lang": "en",
    "mode": "gb",
    "regles": 21,
@@ -79,613 +664,297 @@
    "damage": null,
    "gate": null,
    "hunter_mode": null,
-   "t": 210,
+   "t": 496,
    "stage": null,
    "team": null,
-   "score": null,
-   "score_source": null,
-   "exact": false,
-   "confidence": "a_verifier",
-   "detail": {
-    "ecran": "combat",
-    "hud_points": null,
-    "chrono_hud": 13.56,
-    "separateur_perdu": false,
-    "hud_rage_count": 173,
-    "elements_hud": [
-     null,
-     null,
-     null
-    ],
-    "t_debut": 50,
-    "t_fin": 210,
-    "elements_hud_par_t": {
-     "50": [
-      null,
-      null,
-      null
-     ],
-     "60": [
-      null,
-      null,
-      null
-     ],
-     "70": [
-      null,
-      null,
-      null
-     ],
-     "120": [
-      null,
-      null,
-      null
-     ],
-     "150": [
-      "light",
-      null,
-      null
-     ],
-     "170": [
-      null,
-      null,
-      null
-     ],
-     "200": [
-      null,
-      null,
-      null
-     ],
-     "210": [
-      null,
-      null,
-      null
-     ]
-    }
-   },
-   "notes": [
-    "HUD : Boss Rage Count x173, chrono 13.56"
-   ]
-  },
-  {
-   "video_id": "wJ6zC6RxXow",
-   "channel_id": "UCkLBHBaIjBkSPu2M45s0LsA",
-   "channel_title": "Willian",
-   "published_at": "2026-12-03T16:44:56Z",
-   "lang": "en",
-   "mode": "gb",
-   "regles": 20,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": 97203285808788,
-   "gate": null,
-   "hunter_mode": null,
-   "t": 230,
-   "stage": null,
-   "team": null,
-   "score": 205,
+   "score": 195,
    "score_source": "video-complete",
    "exact": false,
    "confidence": "a_verifier",
    "detail": {
-    "damage_exact": true,
     "play_time": "03:00",
-    "new_record": false,
-    "player_score": null,
+    "new_record": true,
+    "player_score": 15016081316225,
     "hunter_ranks": [
+     26533697238204,
+     1273404096679,
      null,
-     null,
-     null,
-     null,
-     null,
-     null
+     370130889751,
+     312017126447,
+     165342630377
     ],
-    "hunter_ranks_lus": 0,
-    "n_images": 1,
+    "hunter_ranks_lus": 5,
+    "n_images": 5,
     "successor_score": null,
     "successeur_present": false,
-    "rc_texte": [
-     202,
-     203,
-     205,
-     206
-    ],
-    "duree_video_s": 588,
+    "duree_video_s": 579,
     "votes": {
-     "final_score": [
-      [
-       97203285808788,
-       1
-      ]
-     ],
-     "rage_count": [
-      [
-       205,
-       1
-      ]
-     ],
      "play_time": [
       [
        "03:00",
+       4
+      ],
+      [
+       "03:09",
        1
       ]
-     ]
-    },
-    "rc_images": 1,
-    "final_images": 1,
-    "rc_t": {
-     "205": 230
-    },
-    "sequence": {
+     ],
      "rage_count": [
       [
-       230,
-       205
+       195,
+       4
       ]
      ],
-     "final_score": [
+     "hunter_rank_1": [
       [
-       230,
-       97203285808788
+       26533697238204,
+       3
+      ],
+      [
+       26933697238204,
+       1
       ]
-     ]
-    },
-    "par_t": [
-     [
-      230,
-      {
-       "final_score": 97203285808788,
-       "rage_count": 205,
-       "play_time": "03:00"
-      }
-     ]
-    ],
-    "t_debut": 230,
-    "t_fin": 230,
-    "elements_hud_images": [
-     [
-      null,
-      null,
-      null
      ],
-     [
-      null,
-      "fire",
-      null
+     "hunter_rank_2": [
+      [
+       1273404096679,
+       2
+      ]
      ],
-     [
-      null,
-      null,
-      null
+     "hunter_rank_5": [
+      [
+       312017126447,
+       4
+      ]
      ],
-     [
-      null,
-      null,
-      null
+     "hunter_rank_6": [
+      [
+       165342630377,
+       4
+      ]
      ],
-     [
-      null,
-      null,
-      null
-     ],
-     [
-      null,
-      null,
-      null
-     ],
-     [
-      null,
-      null,
-      null
-     ],
-     [
-      "light",
-      null,
-      null
-     ],
-     [
-      null,
-      null,
-      null
-     ],
-     [
-      null,
-      null,
-      null
-     ],
-     [
-      null,
-      null,
-      null
-     ]
-    ],
-    "elements_hud": [
-     "fire",
-     "light"
-    ],
-    "hud_rage_count": 173,
-    "degats_texte": [
-     99000000000000
-    ]
-   },
-   "notes": [
-    "contrôle sans Hunter Rank : boss illisible",
-    "contrôle sans Hunter Rank : Rage Count lu sur une seule image",
-    "contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run",
-    "contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run)",
-    "contrôle sans Hunter Rank : Player's Score illisible"
-   ]
-  },
-  {
-   "video_id": "wJ6zC6RxXow",
-   "channel_id": "UCkLBHBaIjBkSPu2M45s0LsA",
-   "channel_title": "Willian",
-   "published_at": "2026-12-03T16:44:56Z",
-   "lang": "en",
-   "mode": "gb",
-   "regles": 21,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": 78971027846451,
-   "gate": null,
-   "hunter_mode": null,
-   "t": 529,
-   "stage": null,
-   "team": null,
-   "score": null,
-   "score_source": null,
-   "exact": false,
-   "confidence": "a_verifier",
-   "detail": {
-    "ecran": "combat",
-    "hud_points": 78971027846451,
-    "chrono_hud": 2.6,
-    "separateur_perdu": true,
-    "hud_rage_count": 175,
-    "elements_hud": [
-     "fire",
-     "fire",
-     "fire"
-    ],
-    "t_debut": 50,
-    "t_fin": 529,
-    "elements_hud_par_t": {
-     "330": [
-      "light",
-      "fire",
-      "fire"
-     ],
-     "350": [
-      null,
-      "fire",
-      "fire"
-     ],
-     "360": [
-      null,
-      "fire",
-      "fire"
-     ],
-     "430": [
-      null,
-      "fire",
-      "fire"
-     ],
-     "440": [
-      null,
-      "fire",
-      "fire"
-     ],
-     "510": [
-      null,
-      "fire",
-      "fire"
-     ],
-     "50": [
-      null,
-      null,
-      null
-     ],
-     "60": [
-      null,
-      "fire",
-      null
-     ],
-     "70": [
-      null,
-      null,
-      null
-     ],
-     "120": [
-      null,
-      null,
-      null
-     ],
-     "150": [
-      "light",
-      null,
-      null
-     ],
-     "170": [
-      null,
-      null,
-      null
-     ],
-     "200": [
-      null,
-      null,
-      null
-     ],
-     "210": [
-      null,
-      null,
-      null
-     ],
-     "90": [
-      null,
-      null,
-      null
-     ],
-     "110": [
-      null,
-      null,
-      null
-     ],
-     "140": [
-      null,
-      null,
-      null
-     ],
-     "370": [
-      null,
-      "fire",
-      "fire"
-     ],
-     "390": [
-      null,
-      "fire",
-      "fire"
-     ],
-     "470": [
-      null,
-      "fire",
-      "fire"
-     ],
-     "529": [
-      "fire",
-      "fire",
-      "fire"
-     ]
-    },
-    "points_deduits": {
-     "t": 530,
-     "points": 80061572504528,
-     "separateur_perdu": true
-    },
-    "damage_exact": false,
-    "damage_source": "hud"
-   },
-   "notes": [
-    "HUD : Boss Rage Count x175, chrono 2.6"
-   ]
-  },
-  {
-   "video_id": "wJ6zC6RxXow",
-   "channel_id": "UCkLBHBaIjBkSPu2M45s0LsA",
-   "channel_title": "Willian",
-   "published_at": "2026-12-03T16:44:56Z",
-   "lang": "en",
-   "mode": "gb",
-   "regles": 21,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": 83390098061180,
-   "gate": null,
-   "hunter_mode": null,
-   "t": 534,
-   "stage": null,
-   "team": null,
-   "score": 202,
-   "score_source": "debut-fin",
-   "exact": false,
-   "confidence": "a_verifier",
-   "detail": {
-    "damage_exact": true,
-    "play_time": "03:00",
-    "new_record": false,
-    "player_score": 37062404266981,
-    "hunter_ranks": [
-     null,
-     null,
-     null,
-     null,
-     null,
-     null
-    ],
-    "hunter_ranks_lus": 0,
-    "n_images": 2,
-    "successor_score": null,
-    "successeur_present": false,
-    "duree_video_s": 588,
-    "votes": {
      "player_score": [
       [
-       37062404266981,
-       2
+       15016081316225,
+       3
       ]
      ],
-     "final_score": [
+     "hunter_rank_4": [
       [
-       83390098061180,
-       2
-      ]
-     ],
-     "rage_count": [
-      [
-       202,
-       2
-      ]
-     ],
-     "play_time": [
-      [
-       "03:00",
+       370130889751,
        2
       ]
      ]
     },
-    "rc_images": 2,
-    "final_images": 2,
+    "rc_images": 4,
+    "final_images": 0,
     "rc_t": {
-     "202": 534
+     "195": 496
     },
     "sequence": {
      "rage_count": [
       [
-       534,
-       202
+       496,
+       195
       ],
       [
-       535,
-       202
+       497,
+       195
+      ],
+      [
+       498,
+       195
+      ],
+      [
+       499,
+       195
       ]
      ],
      "final_score": [
       [
-       534,
-       83390098061180
+       496,
+       90696962246
       ],
       [
-       535,
-       83390098061180
+       497,
+       90696962246
+      ],
+      [
+       498,
+       90696962246
+      ],
+      [
+       499,
+       90696962246
       ]
      ]
     },
     "par_t": [
      [
-      534,
+      495,
       {
-       "player_score": 37062404266981,
-       "final_score": 83390098061180,
-       "rage_count": 202,
        "play_time": "03:00"
       }
      ],
      [
-      535,
+      496,
       {
-       "player_score": 37062404266981,
-       "final_score": 83390098061180,
-       "rage_count": 202,
-       "play_time": "03:00"
+       "final_score": 90696962246,
+       "rage_count": 195,
+       "play_time": "03:09",
+       "hunter_rank_1": 26533697238204,
+       "hunter_rank_2": 1273404096679,
+       "hunter_rank_5": 312017126447,
+       "hunter_rank_6": 165342630377
+      }
+     ],
+     [
+      497,
+      {
+       "player_score": 15016081316225,
+       "final_score": 90696962246,
+       "rage_count": 195,
+       "play_time": "03:00",
+       "hunter_rank_1": 26533697238204,
+       "hunter_rank_2": 1273404096679,
+       "hunter_rank_5": 312017126447,
+       "hunter_rank_6": 165342630377
+      }
+     ],
+     [
+      498,
+      {
+       "player_score": 15016081316225,
+       "final_score": 90696962246,
+       "rage_count": 195,
+       "play_time": "03:00",
+       "hunter_rank_1": 26533697238204,
+       "hunter_rank_4": 370130889751,
+       "hunter_rank_5": 312017126447,
+       "hunter_rank_6": 165342630377
+      }
+     ],
+     [
+      499,
+      {
+       "player_score": 15016081316225,
+       "final_score": 90696962246,
+       "rage_count": 195,
+       "play_time": "03:00",
+       "hunter_rank_1": 26933697238204,
+       "hunter_rank_4": 370130889751,
+       "hunter_rank_5": 312017126447,
+       "hunter_rank_6": 165342630377
       }
      ]
     ],
-    "t_debut": 534,
-    "t_fin": 535,
+    "t_debut": 495,
+    "t_fin": 499,
     "elements_hud_images": [
      [
-      "light",
-      "fire",
-      "fire"
+      null,
+      null,
+      "water"
+     ],
+     [
+      "water",
+      null,
+      "water"
+     ],
+     [
+      "water",
+      "water",
+      "water"
      ],
      [
       null,
-      "fire",
-      "fire"
+      null,
+      null
+     ],
+     [
+      "dark",
+      "water",
+      "water"
+     ],
+     [
+      "dark",
+      "dark",
+      "dark"
+     ],
+     [
+      "dark",
+      "water",
+      null
      ],
      [
       null,
-      "fire",
-      "fire"
+      "water",
+      "water"
      ],
      [
       null,
-      "fire",
-      "fire"
+      "water",
+      "dark"
      ],
      [
+      "water",
       null,
-      "fire",
-      "fire"
+      "water"
      ],
      [
-      null,
-      "fire",
-      "fire"
-     ],
-     [
-      null,
-      "fire",
-      "fire"
-     ],
-     [
-      null,
-      "fire",
-      "fire"
-     ],
-     [
-      null,
-      "fire",
-      "fire"
-     ],
-     [
-      "fire",
-      "fire",
-      "fire"
+      "dark",
+      "water",
+      null
      ]
     ],
     "elements_hud": [
-     "light",
-     "fire",
-     "fire",
-     "fire",
-     "fire",
-     "fire",
-     "fire",
-     "fire",
-     "fire",
-     "fire",
-     "fire",
-     "fire",
-     "fire",
-     "fire",
-     "fire",
-     "fire",
-     "fire",
-     "fire",
-     "fire",
-     "fire",
-     "fire",
-     "fire"
+     "water",
+     "water",
+     "water",
+     "water",
+     "water",
+     "water",
+     "dark",
+     "water",
+     "water",
+     "dark",
+     "dark",
+     "dark",
+     "dark",
+     "water",
+     "water",
+     "water",
+     "water",
+     "dark",
+     "water",
+     "water",
+     "dark",
+     "water"
     ],
-    "hud_rage_count": 175,
-    "degats_texte": [
-     99000000000000
-    ],
-    "rc_texte": [
-     202,
-     203,
-     206
-    ]
+    "hud_rage_count": 167
    },
    "notes": [
-    "écart OCR zone/image : rage_count",
-    "lecture fusionnée (2 images)",
+    "Final Score implausible écarté : 90696962246",
+    "dégâts run 1 inconnus : Final Score lu tronqué (…90 696 962 246, 11 chiffres), HUD à 0,94 s = 52 453 301 289 950 donc Final Score ≥ 52,45 T ; ne pas additionner",
+    "lecture fusionnée (5 images)",
+    "Final Score implausible écarté : 90696962246",
     "contrôle sans Hunter Rank : boss illisible",
-    "contrôle sans Hunter Rank : Final Score 83390098061180 hors de [Points HUD 78971027846451 ; × 1.02]"
+    "contrôle sans Hunter Rank : Final Score illisible",
+    "contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run"
    ]
   }
  ],
  "processed": {
-  "wJ6zC6RxXow": {
+  "rKg3N0mbB1s": {
    "week": "2026-12-03",
-   "channel_id": "UCkLBHBaIjBkSPu2M45s0LsA",
-   "published_at": "2026-12-03T16:44:56Z",
-   "first_seen": "2026-12-03",
+   "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
+   "published_at": "2026-12-04T01:22:35Z",
+   "first_seen": "2026-12-04",
    "updated_at": "2026-12-06",
    "last_tri": 4,
    "status": "termine",
    "modes": [
-    "gb",
-    "hotm"
+    "gb"
    ],
    "pc_needed": false,
    "regles": 21,
@@ -697,20 +966,24 @@
     ],
     "ecran_jeu": true,
     "hud_suite": [
-     529
+     474
     ],
     "palier_suite": [],
-    "results_lus": [],
+    "results_lus": [
+     [
+      220,
+      279
+     ]
+    ],
     "hud_amont": [
-     230,
-     534
+     496,
+     220
     ],
     "tri3": "fait",
     "date": "2026-12-06",
     "tri4": "fait",
     "rotation": "fait",
     "rotation_version": 11,
-    "essais": 1,
     "hauteurs": [
      144,
      180,
@@ -718,120 +991,238 @@
      360,
      480,
      720,
-     1080,
-     1440,
-     2160
+     1080
     ],
     "fin_dense": true
    },
    "relecture": "2026-12-06",
-   "relecture_manuelle": 10
+   "relecture_manuelle": 11
   }
  },
  "fichiers_logs_ocr": [
-  "wJ6zC6RxXow_recherche_576.txt",
-  "wJ6zC6RxXow_recherche_577.txt",
-  "wJ6zC6RxXow_recherche_578.txt",
-  "wJ6zC6RxXow_recherche_579.txt",
-  "wJ6zC6RxXow_recherche_580.txt",
-  "wJ6zC6RxXow_recherche_581.txt",
-  "wJ6zC6RxXow_recherche_582.txt",
-  "wJ6zC6RxXow_recherche_583.txt",
-  "wJ6zC6RxXow_recherche_584.txt",
-  "wJ6zC6RxXow_recherche_585.txt",
-  "wJ6zC6RxXow_recherche_586.txt",
-  "wJ6zC6RxXow_recherche_587.txt",
-  "wJ6zC6RxXow_tri3_0.txt",
-  "wJ6zC6RxXow_tri3_2.txt",
-  "wJ6zC6RxXow_tri3_4.txt",
-  "wJ6zC6RxXow_tri3_558.txt",
-  "wJ6zC6RxXow_tri3_560.txt",
-  "wJ6zC6RxXow_tri3_562.txt",
-  "wJ6zC6RxXow_tri3_564.txt",
-  "wJ6zC6RxXow_tri3_566.txt",
-  "wJ6zC6RxXow_tri3_568.txt",
-  "wJ6zC6RxXow_tri3_570.txt",
-  "wJ6zC6RxXow_tri3_572.txt",
-  "wJ6zC6RxXow_tri3_574.txt",
-  "wJ6zC6RxXow_tri3_576.txt",
-  "wJ6zC6RxXow_tri3_578.txt",
-  "wJ6zC6RxXow_tri3_580.txt",
-  "wJ6zC6RxXow_tri3_582.txt",
-  "wJ6zC6RxXow_tri3_584.txt",
-  "wJ6zC6RxXow_tri3_586.txt",
-  "wJ6zC6RxXow_tri3_6.txt",
-  "wJ6zC6RxXow_tri3_8.txt",
-  "wJ6zC6RxXow_tri4_0.txt",
-  "wJ6zC6RxXow_tri4_10.txt",
-  "wJ6zC6RxXow_tri4_100.txt",
-  "wJ6zC6RxXow_tri4_110.txt",
-  "wJ6zC6RxXow_tri4_120_gb_combat_incertain.txt",
-  "wJ6zC6RxXow_tri4_130.txt",
-  "wJ6zC6RxXow_tri4_140.txt",
-  "wJ6zC6RxXow_tri4_150_gb_combat.txt",
-  "wJ6zC6RxXow_tri4_160.txt",
-  "wJ6zC6RxXow_tri4_170_gb_combat.txt",
-  "wJ6zC6RxXow_tri4_180_gb_combat_incertain.txt",
-  "wJ6zC6RxXow_tri4_190.txt",
-  "wJ6zC6RxXow_tri4_20.txt",
-  "wJ6zC6RxXow_tri4_200_gb_combat_incertain.txt",
-  "wJ6zC6RxXow_tri4_210_gb_combat_incertain.txt",
-  "wJ6zC6RxXow_tri4_220.txt",
-  "wJ6zC6RxXow_tri4_230.txt",
-  "wJ6zC6RxXow_tri4_240.txt",
-  "wJ6zC6RxXow_tri4_250.txt",
-  "wJ6zC6RxXow_tri4_260.txt",
-  "wJ6zC6RxXow_tri4_270.txt",
-  "wJ6zC6RxXow_tri4_280.txt",
-  "wJ6zC6RxXow_tri4_290.txt",
-  "wJ6zC6RxXow_tri4_30.txt",
-  "wJ6zC6RxXow_tri4_300.txt",
-  "wJ6zC6RxXow_tri4_310.txt",
-  "wJ6zC6RxXow_tri4_320.txt",
-  "wJ6zC6RxXow_tri4_330_gb_combat_incertain.txt",
-  "wJ6zC6RxXow_tri4_340.txt",
-  "wJ6zC6RxXow_tri4_350_gb_combat_incertain.txt",
-  "wJ6zC6RxXow_tri4_360_gb_combat_incertain.txt",
-  "wJ6zC6RxXow_tri4_370.txt",
-  "wJ6zC6RxXow_tri4_380.txt",
-  "wJ6zC6RxXow_tri4_390.txt",
-  "wJ6zC6RxXow_tri4_40.txt",
-  "wJ6zC6RxXow_tri4_400.txt",
-  "wJ6zC6RxXow_tri4_410.txt",
-  "wJ6zC6RxXow_tri4_420.txt",
-  "wJ6zC6RxXow_tri4_430_gb_combat_incertain.txt",
-  "wJ6zC6RxXow_tri4_440_gb_combat.txt",
-  "wJ6zC6RxXow_tri4_450.txt",
-  "wJ6zC6RxXow_tri4_460.txt",
-  "wJ6zC6RxXow_tri4_470.txt",
-  "wJ6zC6RxXow_tri4_480_gb_combat.txt",
-  "wJ6zC6RxXow_tri4_490.txt",
-  "wJ6zC6RxXow_tri4_500.txt",
-  "wJ6zC6RxXow_tri4_50_gb_combat_incertain.txt",
-  "wJ6zC6RxXow_tri4_510_gb_combat_incertain.txt",
-  "wJ6zC6RxXow_tri4_520.txt",
-  "wJ6zC6RxXow_tri4_530.txt",
-  "wJ6zC6RxXow_tri4_540.txt",
-  "wJ6zC6RxXow_tri4_550.txt",
-  "wJ6zC6RxXow_tri4_560.txt",
-  "wJ6zC6RxXow_tri4_570.txt",
-  "wJ6zC6RxXow_tri4_60_gb_combat_incertain.txt",
-  "wJ6zC6RxXow_tri4_70_gb_combat_incertain.txt",
-  "wJ6zC6RxXow_tri4_80.txt",
-  "wJ6zC6RxXow_tri4_90.txt"
+  "rKg3N0mbB1s_recherche_220_gb_results_partiel.txt",
+  "rKg3N0mbB1s_recherche_221_gb_results.txt",
+  "rKg3N0mbB1s_recherche_222_gb_results_partiel.txt",
+  "rKg3N0mbB1s_recherche_223_gb_results_partiel.txt",
+  "rKg3N0mbB1s_recherche_224_gb_results_partiel.txt",
+  "rKg3N0mbB1s_recherche_225_gb_results_partiel.txt",
+  "rKg3N0mbB1s_recherche_226_gb_results_partiel.txt",
+  "rKg3N0mbB1s_recherche_227_gb_results_partiel.txt",
+  "rKg3N0mbB1s_recherche_228_gb_results_partiel.txt",
+  "rKg3N0mbB1s_recherche_229_gb_results_partiel.txt",
+  "rKg3N0mbB1s_recherche_230.txt",
+  "rKg3N0mbB1s_recherche_231.txt",
+  "rKg3N0mbB1s_recherche_232.txt",
+  "rKg3N0mbB1s_recherche_233.txt",
+  "rKg3N0mbB1s_recherche_234.txt",
+  "rKg3N0mbB1s_recherche_235.txt",
+  "rKg3N0mbB1s_recherche_236.txt",
+  "rKg3N0mbB1s_recherche_237.txt",
+  "rKg3N0mbB1s_recherche_238.txt",
+  "rKg3N0mbB1s_recherche_239.txt",
+  "rKg3N0mbB1s_recherche_240.txt",
+  "rKg3N0mbB1s_recherche_241.txt",
+  "rKg3N0mbB1s_recherche_242.txt",
+  "rKg3N0mbB1s_recherche_243.txt",
+  "rKg3N0mbB1s_recherche_244.txt",
+  "rKg3N0mbB1s_recherche_245.txt",
+  "rKg3N0mbB1s_recherche_246.txt",
+  "rKg3N0mbB1s_recherche_247.txt",
+  "rKg3N0mbB1s_recherche_248.txt",
+  "rKg3N0mbB1s_recherche_249.txt",
+  "rKg3N0mbB1s_recherche_250.txt",
+  "rKg3N0mbB1s_recherche_251.txt",
+  "rKg3N0mbB1s_recherche_252.txt",
+  "rKg3N0mbB1s_recherche_253.txt",
+  "rKg3N0mbB1s_recherche_254.txt",
+  "rKg3N0mbB1s_recherche_255.txt",
+  "rKg3N0mbB1s_recherche_256.txt",
+  "rKg3N0mbB1s_recherche_257.txt",
+  "rKg3N0mbB1s_recherche_258.txt",
+  "rKg3N0mbB1s_recherche_259.txt",
+  "rKg3N0mbB1s_recherche_260.txt",
+  "rKg3N0mbB1s_recherche_261.txt",
+  "rKg3N0mbB1s_recherche_262.txt",
+  "rKg3N0mbB1s_recherche_263.txt",
+  "rKg3N0mbB1s_recherche_264.txt",
+  "rKg3N0mbB1s_recherche_265.txt",
+  "rKg3N0mbB1s_recherche_266.txt",
+  "rKg3N0mbB1s_recherche_267.txt",
+  "rKg3N0mbB1s_recherche_268.txt",
+  "rKg3N0mbB1s_recherche_269.txt",
+  "rKg3N0mbB1s_recherche_270.txt",
+  "rKg3N0mbB1s_recherche_271.txt",
+  "rKg3N0mbB1s_recherche_272.txt",
+  "rKg3N0mbB1s_recherche_273.txt",
+  "rKg3N0mbB1s_recherche_274.txt",
+  "rKg3N0mbB1s_recherche_275.txt",
+  "rKg3N0mbB1s_recherche_276.txt",
+  "rKg3N0mbB1s_recherche_277.txt",
+  "rKg3N0mbB1s_recherche_278.txt",
+  "rKg3N0mbB1s_recherche_279.txt",
+  "rKg3N0mbB1s_recherche_567.txt",
+  "rKg3N0mbB1s_recherche_568.txt",
+  "rKg3N0mbB1s_recherche_569.txt",
+  "rKg3N0mbB1s_recherche_570.txt",
+  "rKg3N0mbB1s_recherche_571.txt",
+  "rKg3N0mbB1s_recherche_572.txt",
+  "rKg3N0mbB1s_recherche_573.txt",
+  "rKg3N0mbB1s_recherche_574.txt",
+  "rKg3N0mbB1s_recherche_575.txt",
+  "rKg3N0mbB1s_recherche_576.txt",
+  "rKg3N0mbB1s_recherche_577.txt",
+  "rKg3N0mbB1s_recherche_578.txt",
+  "rKg3N0mbB1s_tri3_0.txt",
+  "rKg3N0mbB1s_tri3_2.txt",
+  "rKg3N0mbB1s_tri3_4.txt",
+  "rKg3N0mbB1s_tri3_549.txt",
+  "rKg3N0mbB1s_tri3_551.txt",
+  "rKg3N0mbB1s_tri3_553.txt",
+  "rKg3N0mbB1s_tri3_555.txt",
+  "rKg3N0mbB1s_tri3_557.txt",
+  "rKg3N0mbB1s_tri3_559.txt",
+  "rKg3N0mbB1s_tri3_561.txt",
+  "rKg3N0mbB1s_tri3_563.txt",
+  "rKg3N0mbB1s_tri3_565.txt",
+  "rKg3N0mbB1s_tri3_567.txt",
+  "rKg3N0mbB1s_tri3_569.txt",
+  "rKg3N0mbB1s_tri3_571.txt",
+  "rKg3N0mbB1s_tri3_573.txt",
+  "rKg3N0mbB1s_tri3_575.txt",
+  "rKg3N0mbB1s_tri3_577.txt",
+  "rKg3N0mbB1s_tri3_6_gb_combat_incertain.txt",
+  "rKg3N0mbB1s_tri3_8.txt",
+  "rKg3N0mbB1s_tri4_0.txt",
+  "rKg3N0mbB1s_tri4_100_gb_combat.txt",
+  "rKg3N0mbB1s_tri4_10_gb_combat_incertain.txt",
+  "rKg3N0mbB1s_tri4_110_gb_combat.txt",
+  "rKg3N0mbB1s_tri4_120.txt",
+  "rKg3N0mbB1s_tri4_130_gb_combat_incertain.txt",
+  "rKg3N0mbB1s_tri4_140.txt",
+  "rKg3N0mbB1s_tri4_150.txt",
+  "rKg3N0mbB1s_tri4_160.txt",
+  "rKg3N0mbB1s_tri4_170_gb_combat.txt",
+  "rKg3N0mbB1s_tri4_180_gb_combat_incertain.txt",
+  "rKg3N0mbB1s_tri4_190_gb_combat.txt",
+  "rKg3N0mbB1s_tri4_200.txt",
+  "rKg3N0mbB1s_tri4_20_gb_combat_incertain.txt",
+  "rKg3N0mbB1s_tri4_210.txt",
+  "rKg3N0mbB1s_tri4_220_gb_results.txt",
+  "rKg3N0mbB1s_tri4_230.txt",
+  "rKg3N0mbB1s_tri4_240.txt",
+  "rKg3N0mbB1s_tri4_250.txt",
+  "rKg3N0mbB1s_tri4_260.txt",
+  "rKg3N0mbB1s_tri4_270.txt",
+  "rKg3N0mbB1s_tri4_280.txt",
+  "rKg3N0mbB1s_tri4_290_gb_combat_incertain.txt",
+  "rKg3N0mbB1s_tri4_300_gb_combat.txt",
+  "rKg3N0mbB1s_tri4_30_gb_combat_incertain.txt",
+  "rKg3N0mbB1s_tri4_310.txt",
+  "rKg3N0mbB1s_tri4_320.txt",
+  "rKg3N0mbB1s_tri4_330.txt",
+  "rKg3N0mbB1s_tri4_340_gb_combat.txt",
+  "rKg3N0mbB1s_tri4_350.txt",
+  "rKg3N0mbB1s_tri4_360_gb_combat_incertain.txt",
+  "rKg3N0mbB1s_tri4_370_gb_combat_incertain.txt",
+  "rKg3N0mbB1s_tri4_380_gb_combat_incertain.txt",
+  "rKg3N0mbB1s_tri4_390_gb_combat_incertain.txt",
+  "rKg3N0mbB1s_tri4_400_gb_combat_incertain.txt",
+  "rKg3N0mbB1s_tri4_40_gb_combat_incertain.txt",
+  "rKg3N0mbB1s_tri4_410.txt",
+  "rKg3N0mbB1s_tri4_420_gb_combat_incertain.txt",
+  "rKg3N0mbB1s_tri4_430.txt",
+  "rKg3N0mbB1s_tri4_440_gb_combat.txt",
+  "rKg3N0mbB1s_tri4_450.txt",
+  "rKg3N0mbB1s_tri4_460_gb_combat_incertain.txt",
+  "rKg3N0mbB1s_tri4_470_gb_combat.txt",
+  "rKg3N0mbB1s_tri4_480.txt",
+  "rKg3N0mbB1s_tri4_490.txt",
+  "rKg3N0mbB1s_tri4_50.txt",
+  "rKg3N0mbB1s_tri4_500.txt",
+  "rKg3N0mbB1s_tri4_510.txt",
+  "rKg3N0mbB1s_tri4_520.txt",
+  "rKg3N0mbB1s_tri4_530.txt",
+  "rKg3N0mbB1s_tri4_540.txt",
+  "rKg3N0mbB1s_tri4_550.txt",
+  "rKg3N0mbB1s_tri4_560.txt",
+  "rKg3N0mbB1s_tri4_570.txt",
+  "rKg3N0mbB1s_tri4_60.txt",
+  "rKg3N0mbB1s_tri4_70_gb_combat.txt",
+  "rKg3N0mbB1s_tri4_80_gb_combat.txt",
+  "rKg3N0mbB1s_tri4_90_gb_combat_incertain.txt"
  ],
  "textes_recherche": {
-  "wJ6zC6RxXow_recherche_576.txt": "< 헌터? & 609 + @ 493302 se 」\n> =e) 0 sn © mg SSR oo RAZ 2\n내 시 ‘~ ~~ / 일 반 스 킬 득 화 | (스트 5 하 ㅣ\n권세 내여 “he , Lv. 170 / 170 9\n@ ssh < gor © :\ney. : 1 oa te 0\noe 주 <: 6)\nMy 02 에 1 | 전투력 3,080,963\nasad ? ? re ‘ , ) one 107,796\n× 공격력 191739\nNS x . 세 「 ; 0 방어력 97,868\n170 JZ. 께 건 | = ' gaa a | |\n© #8 © 5500.38 — \\ Ｌ at\n를 , ; & - : ' _\n@ 2 OGa . ' 8 * + ===)\n- 2 = o\n",
-  "wJ6zC6RxXow_recherche_577.txt": "\" Vs\n나 — HREYS. 6 - 재 앙 의 지배자 No @-\n- 아가씨 2 ies) ： 드 miss WO : vii\nme 6 Ne) “4 | So\neo £ ¢} ‘gl : =\nrage) 스페셜 스카우트 2 ¥ &\naS ES q 군 주 의 이정표 업적\n77, 배틀 클 래 스 | ㅣ 제작소 합성 스킬 연구\nyi \\ /\n“\" 2°? © & &\n|\n： } 보석 무기고 || 조각상 || 협 동 훈 련\n‘\n| ‘ ㅣ 카드 그 림 자 자 경 단 | ㅣ 콜렉션 인연\n~ *\n' 4a @ 한\n전술 훈련 랭킹 가 이 드 북 0)\n",
-  "wJ6zC6RxXow_recherche_578.txt": "P 2 1\neee aes. 21 z1Mixt ~ (090 =\n(fi. ios & ~, | | ㅣ 보초 SA # a w os\n. OH \\ al \" 길드 때 4756 0 000\n9 eg Vana ies 『 2 4 &\nSy 확정 가능 대 군 주 의 이정표 업적\nDS s\nnes \\ 2 aE Se ane\na 배 들 클 래 스 | | 제작소 || 합성 || 스 킬 연구\nHi 「\n| 보석 무기고 || 조각상 || 협 동 훈 련\n「 if i = 카드 그림자 자 경 단 콜렉션\n， 4 || ds it\n전 술 훈련 |) az 0)\n",
-  "wJ6zC6RxXow_recherche_579.txt": "a 이 ow\n, , 스태 |\n~ ee OE |\n- os Fay zy |\nGu) Bcd ' Pe, ,\n2 나 Li NOR - —+ %\nway \\<ay \\GsS Cy\n",
-  "wJ6zC6RxXow_recherche_580.txt": ": Hig}\n: ×\n개  &\n＊ ㆍ BARRY  ‥ ㅇ\n; k\n\nee  …\n×, 공 격 력 (%) 120% 2 체 력 (%) 120%\nY 방 어 력 (%) 120% *% 치명타 피해 8,685\n,@ 정밀도 27.000 © 추가 마력 2280\n마력 소모량 감소 1100\n\n————————— Eee\n",
-  "wJ6zC6RxXow_recherche_581.txt": "“es? a a ~ As\nOS (a> =X\n그 ~ ( ee\n) AS ^ 2 ^ (3-)\na in Rn 5B 점 …\n@ 에 에 에 | 907 이\n",
-  "wJ6zC6RxXow_recherche_582.txt": "ㆍ 4 127 isc ES 시\n“ _ HS 067 fi\n=. (0), 180)\nWs | 론\n0. - ee). =.\n| Lt) Jn? fe) ne) Gy\n~ ㆍ 0) 10 、\n",
-  "wJ6zC6RxXow_recherche_583.txt": "c Y / 3 \\ . ~\"\n¢ ㆍ Wh ie 채 oy WA ~ ~, .’\nee … .… . _) i ㆍ ㆍ / 4 \\ +\n0 Ze), : AN HN Be:\n¢. eee: Af Ag “a 「 나. ¢\nf y 4/ \\ w ㆍ 0 & 세 { i) 7% Ay?\n+ ㆍ @ .. =. ae 2 Ly\na) eC 2 「 Wee’ hy\n4 q A ‘\n",
-  "wJ6zC6RxXow_recherche_584.txt": "y { \" ㅣ '\nWA aes f ‘ i os : \\ oN\n\\ z 4 2 1 | 5 )\n\niy. - 0, : \\ ' [ “ a 1” ; ; ' 수 ~\n. - ( ) 6 | f - | |\n",
-  "wJ6zC6RxXow_recherche_585.txt": "Da [# . 3 ㆍ Wa 개 LAG Ie aay -\n4, weg oN 1 Kee. ~ es “2 2 hie ON 7\n4 720 > ”, < ye ~ id) 2 Wf) / 2 // \\ 개 『 Vi ih di\n: : 4 1 \" Sl MT / ra ; 1 ; ：\nam ‘ibe i 02 0 /\nRE 1 바고 ea & ^ 2 7 / 일 렵 “ }\n00. 4 004 ^ ab \" ㆍ\n이타 가 이 0 룬 그 ~ =a \"\n제 \\ <8 나 Vy las AT / \\ ii sae 개\n| ㆍ ¥, .- | | ro 에 4 ss it 그 1 2 \\\\\n7 ot \\ … 0 ^ (ie .\n. 4 ae 4? | 0 ^ Y \\ ) \"\nach hi “ 때 1 ‘ 2 산 4 61 ' tt.\n~*~ ; 「 | af es “= ~. 이 bs\n",
-  "wJ6zC6RxXow_recherche_586.txt": "Pas rd 「 &' 4 idly } 226 ~ 4 ag fs.\n\n~ 이 2. {\n\n~ ~ 기스 8 2 2 0“ \\\n\n@ * 5 : Abe, i Fe Pa 2 / 40 ( | [\n\neae 차 m7! 4 닛 . Vt 그\n\n' \"나 ee 072! Pai wy. X iL fA! iy 년 . he\nVii) es (\n",
-  "wJ6zC6RxXow_recherche_587.txt": "PB =e fe * 2 wy a P 27. eae A, Uf / 2/ / ㅣ \\ ye *\n\n* 226” ^ /, Bs) 5 ~ ae 6 < / iy f 「 \\ j i,\n\n>” Ce, / Oe a AX, 224 iby Lif: ie X mS | |} 개\n\n_ 00 é Be 7 / 3 . |\n\nA 내 기 .Sk 7 ! bal - y \"| \\ » i\n\nYe AF > 1 \\ Roan. rs j ANN ^ ㅠㅠ » )\\\n\ni Ae ) 바즈\n\n\" 책 | i EE “Ae a ‘A q , x 탈 주 5 *\n"
+  "rKg3N0mbB1s_recherche_220_gb_results_partiel.txt": "Dac | aS © Play Time 03:00\nLAS OUTLD e : :\nPlayer's Score\n\n(is IN { aR b\nSuccessor Score ww a\nHunter Rank , a WS * x\n\nyy J10,1d0,000,000 2\nSH 739204210538 & aN ap\n\nNG 634,350,809330 a ae toe = $B\n© NDP somos ee =\n\nRetry Exit\n",
+  "rKg3N0mbB1s_recherche_221_gb_results.txt": "Results ee ee\nargo, the Horn of the Azure Sea . ; |\nPlayer's Score\n\n( = , / {¢ %\nSuccessor Score . x\nHunter Rank = WA & <\n& SF 7139:20421536 | KW lL . = »\n\n‘ —- ew Record Achieved! ;\n\n- > Final Score a Rage Count E ef 3\n\nOR Meo va 053 ABI —\nRetry Exit\n",
+  "rKg3N0mbB1s_recherche_222_gb_results_partiel.txt": "— , 7 © Pla Time 03:00\nResults a\nC he Horn of the Azure Sea , A\nPlayer's Score ;\nyy y ZL Na b\nSuccessor Score . 2\\\nHunter Rank — i * <\n= = a 5 D. a\nid AV) | } att\nZ 739,284,213,538 s== |\nr —— —— a ee 4\n634,350,809,3 } 77 3n1 4 <4 $B\n© NH sxsscnaa0 Te vaste 953 ie—< +~e7- .\nRetry Exit\n",
+  "rKg3N0mbB1s_recherche_223_gb_results_partiel.txt": "ReSU : © Play Time 03:00\nDargo, the Horn of the Azure Sea 7 , :\nPlayer's Score ,\nSuccessor Score x\nHunter Rank K —~, Ws aso, «|\n739,284,213,536 pot . <=\no> . = p )\nZ pi os x . = =o ..\n634,350,809,330 yy. -_>¥ AN1 y <4 $B\n® w = Af 962.347.304.953 =< ero\nRetry Exit\n",
+  "rKg3N0mbB1s_recherche_224_gb_results_partiel.txt": "LeSUII : © Play Time 03:00\nING OUTLS os :\nargo, the Horn of the AzureSea_ ; ;\nPlayer's Score\na 4 : Nae b\nSuccessor Score \\\n| AC SZ \\ r .\niy) 1894.451570.691 —_ NN 4 \\. =\nSVE eID fee j - Ee, ,\nHunter Rank re . << Ne 3 <\ni Th ma nN = i = fal if N ?, »\n® | “] 7) 2 <_ “E>\nSF 320023538 Lan a ey\na to ew Record Achieved! , ’\n| ae ep) og\n© SF eouma 44,962,347,304953 19] G~ |\nRetry Exit\n",
+  "rKg3N0mbB1s_recherche_225_gb_results_partiel.txt": "54 ACI 1 t. ; © Play Time 03:00\nFAN IU ‘ a\no, the Horn of the Azure Sea . f\nPlayer's Score ;\n( VA < BE hk\n\nSuccessor Score \\ a\n\nHunter Rank - 7 —s 4 ES)\n\nZ 739,28471598 & re )\n\n© NP somusiPr sas ie .\n\nRetry Exit\n",
+  "rKg3N0mbB1s_recherche_226_gb_results_partiel.txt": "xX a1 | t — ; © Play Time 03:00\nargo, the Horn of the Azure Sea i *\nPlayer's Score\na. \\ : % b\nSuccessor Score \\ a\nHunter Rank pz ie <\na \\s? _— yD owe id\n-——\"s — ¢ a\n> B\\arasnss Va\n. 739,284,213,536 5 .. Ee a\n5 ae > ee 4 . is\nWG 634350809330 =, p fa ———aw ee 5G\n® Ww ~~ *44,962,347,304953 19] = =. ~~ ,\nRetry Exit\n",
+  "rKg3N0mbB1s_recherche_227_gb_results_partiel.txt": "argo, the Horn of the Azure Sea © ; '\nPlayer's Score\nSuccessor Score . ~ \\ a\nHunter Rank ‘ —— 4 Le <i\ni ya > 7 wi a’ a\ni “ a fe = a |\n— ‘\n© Bunsesss , a\n& SH rs2002059 Wo ep\n728587105082, té ~ P\naD ENG core Rage C unt rn\n& WH cxas0009330 Oreo 4.4 Huma, aoe SG\n- “\"G4,962,347,304953 |9) = =. >\nRetry Exit\n",
+  "rKg3N0mbB1s_recherche_228_gb_results_partiel.txt": "R asSUItS © Play Time 03:00\nBX ww VI Soe is\ngc the Horn of the Azure Sea : A :\n\nPlayer's Score\n\nSuccessor Score \\ : \\ 2\\\n\nHunter Rank . 4 “ md\n\nrm Si a > 2 owe ¥\n\nin b ey \"(\\erm y,\n\n739,284,213,538 : =\n© NP «omnia oe\nRetry Exit\n",
+  "rKg3N0mbB1s_recherche_229_gb_results_partiel.txt": "°) AC] . ~ — © Play Time 03:00\nNS Ae .\nyo, the Horn of the Azure Sea : ;\n\nPlayer's Score\n\na oe : Te,\n\nSuccessor Score ‘ - \\ ES\n\nHunter Rank se DZ bee <4\n\n© GA ovrasesss , ee |\n\n739,284,213,536 <\n© SP omni sass oe\nRetry Exit\n",
+  "rKg3N0mbB1s_recherche_230.txt": "<€ FormTeam 2? ‘&> Bp % Rane\" 14,751,162 Te B)\nf XI Guild Boss Mode\nRd Team A Team B @- Successors\n— p © y 4M, © ssh 4 © ssR QD Ze Gl:\n\\ NG y w\nvy es } & Nee)\n4 tevel 170, Sal ar Level Al | Aj oi Zs\n“  23507261B Ny \\ NG 130 ™2146.278 » . \\ wo Cee er\n+ + ATOR AN} Ar SSSSS saa WAR ae a\nyh a NN Fabel 4 x\n; OS <> \\ 2 Ses & Bi Ssh be NY y; Bi\n8 pect ied) bese > He) a\nSSR f Yo . S wa © , >a ; al \\ UE\n— Re OY A A Ky J, tm 3 eee\nx we [Ne Psa s | evel J, \\ ‘we OnE tevel|170 y= (] ’ \\ 170\nM70 Op. | 8. 1S in ees 240109 Vis ; [Scgactens 7\n2729181 hasse Gtasaay | 444 sag QR) VG SSR ttt k iY\nRi 4 Bi a my Fy 8 Recommended) = >\nSUS Passives 8) ¢P)%) 218) | torallpower 100.000 | a al\nok Recommended | | Formation |’ Wi) fe)\nBer 6) Element eo Score a ~ — — —\n",
+  "rKg3N0mbB1s_recherche_231.txt": "< FormTeam 2? 4 > % ane\" 14,751,162 Te B)\nf XI Guild Boss Mode\n# Team A Team |B © @. (Successors\nni Ot Ve o = BOs o sn |O\nSs y «th ( 4/ WN\ni Ting a | all ' rE, A\n2 PN 5) >a Ap 2146278 » . \\ Kee Wer\n+ a GaN Laue dea ed Thar ¥ Ss ae —?4\niy \\ aN Lf ( »\nx O88 & ly c mo, =n Kas men Ryo scp Et ‘ yy ry\n| ee ot: Bas - ie F,\nteve 170 @ ea tevel70 | © me lL >) 4|\n£3 eee) ee es Pe\nee 4 ss SiS Nd dp.\n— SSR g, SSR % si ee) © oe { \\ oe Y |\nox \\ OY ; o a a\n= ESSE) Laat, ees Wh > / S¢ © SS ‘Sy iN boll aa q\nRL ven), “iia q \\ 170\nteverl 70 Sl] a a 2284502, in eon NP K)24)0009 Vis 3 JSersa4'5e5 {\n2729181 2 et OR aa ag RRM Ve SSR Ast i ~ Ly\n‘isiee) 8 a Ps AR ided|\nSUS passives 8) e)% 218) | Totallpower 100.000 fae 4 ; y\n",
+  "rKg3N0mbB1s_recherche_232.txt": "oe GHB xe a 8\n< FormTeam ? <&> % fem\" 14,751,162 =\nTeam) A\n> 1 Dawe |\nf ns 2 2 | Ge | © ©\n. nN a AN PS) : ‘\n2 en g ‘| Ao + Ap\n+ = oe oe ee\n4 ) ee, (ez20%) eh vel20) ay (20 vio) By zoe ein)\nort | r A 5 ae } Pe, N 7 a bee 7 ,\n3 6 1204) ayo 12055) @iv=120) ' 611204) Bvi202) ; ee See\nai, ais efit ed SB atinis aioe | avn03) lat. 120 rs\nSy Ss co”\n' So) Auto-Equip 1 Auto-Equip Auto-Equip Auto-Equip\nIva eB mF § Recommended -\n|. a i o\n\"| Recommended To i Formation |\nae Element’ we) Ss cOtie - 4) A\n",
+  "rKg3N0mbB1s_recherche_233.txt": "<Fformteam? & > Gz» % a\" 14,751,162 _ B)\nTeam) B\naf > Y Vg © Sg © ©\nhon) Coie A: Oe\ncd PW ries ei0+, Pa! ae Bynes @sin0s)|av0+\nS : ‘ : ae hee, yon\n(ent (emis) a ee, DP euazerms | ( eum lecny\ngi CH 20% a) 20) = lacie las sai lavvos, euz0), (ev. 04) an 20,\nei 20.4 120+ ag, Bi 03, v.20) v.20, | lai wos) auras,\nif 4 Auto-Equip ): Auto-Equip Auto-Equip Auto-Equip\nvilsopes)) Boss) SS i) AB + Recommended 100,000 7 . =\nEAN) Element eo | score = at a\n",
+  "rKg3N0mbB1s_recherche_234.txt": "<€ Formteam 2? &> @ % jane\" 14,751,162 - B)\nTeam) B\n‘oa %o [eo | + ¢\n\\eiz04 eis, Ra eet ay 08) 103 euisi20) v.20\n+ ie oy Ecco Eee\n120+, ere Bi 0 v0 eu.n0s airs, Bvi20+) avii20+\n> Se, EE oe St Daa\n03 ai 20% 20% 1204) v.20 euros avs, ers en 203,\nei 20-4) 8 120+ atm: ai03, A vse08) ai, uy, | au 4 lato,\nSS = \\\niy si Auto-Equip yy Auto-Equip Auto-Equip Auto-Equip\nwee’ resent aR ded\nVIM Paves | t1*12/99N | Totalpower 100.000 a 2 : 7\nFeo A Recommended ee | score i) Formation puce:korm fe) Enter\n",
+  "rKg3N0mbB1s_recherche_235.txt": "<Fformteam? & > GD % ea\" 14,751,162 _ B)\nTeam A\n‘. oe @¢ oT ome ¢ ©\nahs <, See Whee Waly ert Wp ee\nwy e204 aot, aio) aves, Pia Wy E a\n9 eo) 2 ee, 0 ee A\nee (e120% me eon!) Bins, ton, ali aia s\n©) S&S 4 ie, < ‘, Aa 4 , y: Ad\ne104) jay eth. lsd eis evn) ev iz03) By. i204\nbe ae ye, ee oe we\nei 20) 21204, hit laced Ai. 20+ avzo4) avi), ais,\n0 ne Auto-Equip Auto-Equip Auto-Equip Auto-Equip\n. ) oar tomy i ded\nNE ptnes 0 Oe] *1e1ONm | totaiirower 100,000 (ae 7 7\naw —a “ne Wl Formation . jg AUto-Form fe) Enter\nerent Recommended I) Scone = 4 y)\nPip) Element uA\n",
+  "rKg3N0mbB1s_recherche_236.txt": "<Fformteam? “& > Gz» X eo\" 14,751,162 Le B)\nf Xt Guild Boss Mode\nTeamyA\\ Team)B g @, (Successors\n; Ma ae Medi ok BSN\n9, 4 Jes 0k ¥\n-- Bas ty SOO | ewwo PA,\n4 geN ial YVAN Sy eee yey 365 n| , |\noe .s, ] eure [so Ra!\n63 Oe. Ww KAI 4] @ AG 2 kOy O Vy A R a\n+4> 4 ye x . ‘Sipe\n| aaa 1 eS OWE & oS Ly | ese\nVSO pe) Boss erm “Recommended I 7 7 >\n=] Bee EY nOeG parva 100/000 | t\n| A oy (9) Element I) | BC One A a a)\n",
+  "rKg3N0mbB1s_recherche_237.txt": "<Fformteam? &£ > GD X eo\" 14,751,162 Te B)\nf XI Guild Boss Mode\nTeam|A\\ Team\\B L>(@. (Successors\nEe ee ML Be uM\n3 { Avge\nAe a OEHOO | eewo Coe,\n‘ Cine 4 ROWS eB AY eD NI y; id\nRB ngs ¢ WW katy ia (oO) AG IZ roy (@) JR )) ‘ 6 P. i\nOmep =} ra EY\nl NX u » —\nCATT) Boss, porate “Recommended I ae 7 >\noe | Pee  . OE ul #)9 i ee Power 100/000 | t\n",
+  "rKg3N0mbB1s_recherche_238.txt": "<Fformteam? £ > Gz» X eg\" 14,751,162 Te B)\nf x Guild Boss Mode\n> Tjeam)A\\ Team B > (©, Successors\n£ '\nSee We rm \"Ty >\nSo . TRS ri\neo) ww\n@. © 4¥ k = ‘ES 4\nSn —* ‘ ie =<\n} S| ‘ E JSersaa'5e5 all\n/ \\ : x =)\nTvs) Bess: One a R Recommended| 100,000 |Z 7 7 >\n=| 2-2 ac %\nSe Gen To 5 :\n",
+  "rKg3N0mbB1s_recherche_239.txt": "<Formteam? ‘ > Gz» X Fg\" 14,751,162 Te B)\nf x Guild Boss Mode\nTeamyA\\ Team)B © @ (Successors\n£ ’\n\nSe | PN PI\n\na QRS a a) 4\n\nKea SK alls = \\ UE! |\n\nROATING \\ i 0\n\na] ‘ aren |\n\nyt Y t rs =\nLVIS0 Boss) rely o “Recommended 100,000 \"4 - - 5\n",
+  "rKg3N0mbB1s_recherche_240.txt": "<Fformteam? £ > Gz» fae\" 14,751 162 _ B)\nf x Guild Boss Mode\no Team)A\\ Team)|B K>(@, (Successors\n2) oHoleae (za\n% 6a i) ¢ A %, U G A ULI\nSant y v.25. 1.25 Lv.25 v.20) Lv.22)—Lv.25 £4 wy)\na ‘ 5 ( Auto-Equip ) ( Auto-Equip_) Ata) eae\nyas WV Wr A 4 { N/ yy\nGain Kk \\ © vi . > \\oeee D x} % 7.\n6 7 i cae IC 2m G+ i Gl Gh\n©) Ss ) MAX. nie Max) \\ Hy { Pate ~ ~~,\nC W.25 v.25 Lv.25 W.25  Wv.25 v.25 | a. > 4\nlv.25 PRR ae Saran by R *\n8 . Auto-Equip ) ( Auto-Equip ) > pr\na | a = WO yr\n= ey /: y ar) a» ae ) (Ge) (a> 4 4eoetd\nigs! AMAX 4 AX | MAX. MAX, teat a\nRS es \\ lv.25 9 Wv.25 Lv. 25 v.25) lv.25 Lv. 25 170)\na. <7 a \"AUtO-Eduion aNUtOEGnn JSa 634,525 |\nig ( Auto-Equip ) ( Auto-Equip ) ( Auto-Equip ) y caadbaoeseeh* (RN\nik = AR ded\ngad Ge 1) Ponmaso |) Sqn 100.000 amen 7 y\naes a I) | score - 4 A\n",
+  "rKg3N0mbB1s_recherche_241.txt": "<Fformteam? £ > Giz» fae\" 14,751,162 _ B)\nf ka Guild Boss Mode\n0 Tieam\\A\\ Tjeam|B § @. | Successors\n: O ee ) (8) (ay a) (ad ap\nwy 8 Yar\" AX A) NT Ate >\n“a W.25 v.25 v.25 Wv.20 v.22 v.25 Ad ‘ JIN\n© ae vel ar ‘&) ee, ar &) a. We pa iy\nSe _ Gz AX. MAX. MAX. Mi Flas —~S\nWv.25 v.25 v.25 MM v.25 1.25 Lv. 25 a 5) 4\nro} v.25 ap aa p>” Te ee\ng C Auto-Equip ) (_ Auto-Equip ) TP pet”\n= uy) ee a» ae ) (Ge) (a> ok 4\nPenis Tes Ww25 W.25 v.25 Wv.25 Wv.25 v.25 \\170\nHelp want! pil Sa ——— aren |\nr y* ( Auto-Equip ) (_ Auto-Equip ) ( Auto-Equip ) y RN\n= aa AR ded\nMEY Paccves #111218) | tocalrower 100,000 (a, 7 ‘ V\n23 | + ol Formation | Auto-Form fe Enter\nFedo, | Recommended 80 sore = 4 4)\nPp) Element | :\n",
+  "rKg3N0mbB1s_recherche_242.txt": "<FormTeam? ‘4 > Gz» fae\" 14,751,162 _ B)\nf ka Guild Boss Mode\nTieam\\A\\ Team B § @. | Successors\nte my 6 O= NOES + OK o Bg:\n( ar ) Tag Bs) (am ef  ,\nry 8 Yar” AX A) Yh, Ake >\num Wv.25 v.25 v.25 Wv.20 v.22 v.25 ya ny py)\na Lv. 7B ( Auto-Equip ) ( Auto-Equip ) Ato.) ee\nZPaN ] > > \" ‘ i ,.\n© s CEaaele es PR.\n© Ce AX. MAX MAX/ Wt Allie Fig,\n; W.25 tv.25 Wv.25 0 MH LW.25 v.25 v.25 | yo ami\n2 wa ( “Auto-Equip D (Auto-Equip_) f 7} wr\n= Cy). te a» ar ) (ae a» eed\neen, ! Max 7 AX. MAX MAX ee\nJa lms | wW2 W.25 v.25 Wv.25 v.25 v.25 \\170\n' PAS tg Auto-Equip yi ( Auto-Equip ) ( Auto-Equip_) [Scrsau'es es\nrm Se ae es batted ee i =\nSING passives | #11210) | Totairower 100,000 a 4 ‘ V\n= I — = Pe ol Formation | Auto-Form) fe Enter\n| ae 65) Element wo score i ~ -\n",
+  "rKg3N0mbB1s_recherche_243.txt": "<€ FormTeam 2? &> > % Fane\" 14,751,162 Te B)\nf XI Guild Boss Mode\n# Tleam\\A\\ Team B § ©, (Successors\napd OF DD, © s2 BOP © ssh © a\n> oS eh. ‘ y \\\n& ~ ~ Sh oP Ss AZ\ncf tevel JO ie \" wf wa level Wh “ fi, N {Ns\n“ &* 235026 WN 30 % 2146.278 130 AO oe\na} oe aes ee? Bee - : i\n\\ a), =n 4 . ssh i NN = ys\n<s or ohare W a aay |\ni Se Ne a oy Atevel JN P 7 | Level WO yw -*%4 : \\ 170\nteveMl 70 By <Siiy ae aN * 7284 90 : 30 “Mrana09 Vis 5 i |'Seac'sa al\n2779181 to 0 rer are =F Reeee 4 VA SSR Atak en d x N\nym) Bi amAMNA a Recommended)\n|. a © fee GSE\nny Me eo score mae formesion\n",
+  "rKg3N0mbB1s_recherche_244.txt": "= ae\n_— b #\nrae ee \\ = Preset @ b/) 4 Rul = we Bg\nLady ofthec<“a@) m7 ee | ey 2 BAG —\n“DarkeGardap tw dca ( SS ea lv.170 . ec .\nPAS LAC ZZ — Guild gs a\nA Z bd) TeamyA\\ : %\nag OS wn / oS : a a\ney (, i Successor of the Fangs DY Wh <> o hh Game Mo des. “| foo\nKT 3 x 73500 Bees (iv) [ee Bl chapter 36in Pro ress \\ i\nyp & JS SENG = 6 Se. Aw We -\n< Bag) | } NST PRO Be! tp.\ntevet 170) mi Ar hon A) Ae\n4 Z3B48BN- we 30 2 >| lez SU hong eS\na iy |SBRYEAAAA ar Sung Jinwoo Hunters Legacy\nso 4 7 K » y y y\ns! g ’ 5 CS)\n\"OL ge 9 Pd %\noS Fee TOI fi ee level Weapons Artifacts Core\n“322849020 Nin as 2\nit Pie), +44 kag SSN A a+] v\nwa) Wicca 100,000 — bz\nee _— ae) oom °\n",
+  "rKg3N0mbB1s_recherche_245.txt": "— = hee\nSa peo 2= Preset onl. ITE ea Rul - —\nie ee s “gs a w REZ SNG =\n|Pbady. ofthe, quay ( tal (IST Ss a See evi . fic :\n- DarkGard FAS y =—\" Guild hs =\ni So ZN ) TeamyA\\ 5 ; 5 ; =\ner |: “ Successor of the Fangs o ‘i a at o Game Mago » hoof\npsy ves eet 7g Sas SN [v) [ee BH chapter 36 th ro ress Pa tad\n2 ik BNI} > a2 = = oa\no.oo “hee. ‘ie Re\n= PN. BR Muy ea |\ntevel 170 Ne Tevel “@ RS Wage Ee A |\n+h hr |SBBZ EAA 4) | Sung Jinwoo Hunters Legacy\n> ‘lS m |\nSSR 2 Vey\nON revel 170, 1 \\¥ pee) le Weapons Artifacts Core\nae X7204500aN ie.\nae ee +4 rag Sa + ,\niw ee 100000\ney Score dF O\n* oe\n",
+  "rKg3N0mbB1s_recherche_246.txt": "€ Hunters 2 “KD > 146900 + © 1575492005 Te Bg\n© ssn ogee © mp) PSR Oo YUQI p\nio ig we 4 9 Lv. 170/170 So\nSe os ee ef Fg mn Aad dy 8\na we ' lee (= Total Power 2,146,278\n; 1 . 1. a ( ») HP 285,499\n= [ @ bs \\ Attack 79,714\nY % 2 <4 F 2 —\"* Defense 79,502\n70M 70 ee 70 oN ’ Vac .\\\nOm 0 of 7 Z —\n(y) Total Power (v) 6 Level i | : ; 8 Sd + =\n",
+  "rKg3N0mbB1s_recherche_247.txt": "Weapons Artifacts >\n\n| > 285499\n© MP 4892\n*\\ Attack 79714\n\nT < Precision 99% (59505) ? > i\n\nU Defense 76.08% (79502)\n\n| \\y Critical Hit Rate 50% (14368) ?\n\n| ~ critical Hit Damage 206.6% (18076) 2\n© Cooldown Reduction 0% (0)\nY Defense Penetration 40.12% (33498) 9?\n Damaae Increase AR NAM (IAIN) =F = j\n",
+  "rKg3N0mbB1s_recherche_248.txt": "Stat Details ~\nWeapons Artifacts »\n= Jou 285499\ny % . x\n» © MP 4892\nq mA \\ *\\ Attack T9714\n{ < » | at i © Precision Cm 99% (59505)? » i\n~ - \\ W Defense i 76.08% (79502)\n7 57] S\n\\) ; y= | | ™ Critical Hit Rate 50% (14368) ?\nOoch y @\\ | *y Critical Hit Damage 206.66% (18076) 2\n}\ners 5 Coold Reduction 0% (0)\nFOREVER ) pg .\n© ® 4 Y Defense Penetration 40.12% (33498) ?\n{ Damage Increase 36.08% (28219) ?\n",
+  "rKg3N0mbB1s_recherche_249.txt": "Stat Details ~\nWeapons Artifacts »\nay Jour 285489\nLat (~~\n» © MP 4892\nq k \\ *\\ Attack 79714\n| < » | ot i © Precision 99% (59505)? >» T\nLA . 0 Defense 76.08% (79502)\n. Oe\n\\ ; = r | Ny Critical Hit Rate 50% (14368) ?\nnud - i\\ | Critical Hit Damage 206.66% (18076) 2\n chaER ; ) © Cooldown Reduction 0% (0)\n© ® y Y Defense Penetration 40.12% (33498)  ?\nDamage Increase 36.08% (28219) ?\n",
+  "rKg3N0mbB1s_recherche_250.txt": "a\nQQ, Stat Details ~\nJ IF, | 0\nDF 1) >\nmp | Weapons Artifacts >\nEN a) /\\\" © MP 4585\nYS y \\\\ }\nye Vee .\\ yi) | ‘ | \\ attack 167412\n| WW) fo Pee\n4 We « © Precision 99% (59505) ? » ii\nNS ~ : | U Defense 76.47% (81247)\nas N Z\nRew A as S | ™y Critical Hit Rate 50% (17331)?\nS LZ =\nLiv Phigang ee Fy | *y Critical Hit Damage 226,45% (34136)?\nee we 5\nDaybreak Guild KS > as © Cooldown Reduction 0% (0)\n© ® # 4 rt Y Defense Penetration 24.44% (16173)?\nDamage Increase 40.99% (34736) ?\n",
+  "rKg3N0mbB1s_recherche_251.txt": "a\n~ A ) Stat Details ~\nWe ZW a eee\nV Weapons Artifacts »\n\\ WN . Jour 293950\n‘ = © MP 4877\n=m ; . \\y ~ Attack 88186\n+ .! i . vy © Precision 99% (59505) ? » ail\nY ee \\ 0 Defense 71.85% (86855)\nNs o f . \\\\y Critical Hit Rate 50% (20483) ?\nmanorial “a |= Critical Hit Damage 25.04% (35056) 2\nKnights Guild TAN © Cooldown Reduction 0% (0)\n© ® : . Y Defense Penetration 32.34% (23903) ?\n{ Damage Increase 28.44% (19867)?\n",
+  "rKg3N0mbB1s_recherche_252.txt": "———\n~ A Stat Details ~\nWes ZI 7\nVv Weapons Artifacts »\n: iN | 9 HP 233950\ny ~, © MP 4877\n*\\ Attack 88186\n(yas /\n+ y \\ a © Precision 99% (59505) ? » iy\n~ ee \\ U Defense 71.85% (86855)\nNs be | . Wy Critical Hit Rate 50% (20483) ?\n= s) >. aie | *y Critical Hit Damage 225.04% (35056) 2\nJung Yerim |\nKnights Guild \\ © Cooldown Reduction 0% (0)\n© ® ‘ . Y Defense Penetration 32.34% (23903) ?\n! Damage Increase 28.44% (19867)?\n",
+  "rKg3N0mbB1s_recherche_253.txt": "0—™_RT_oe,_,qo i i2 ATS\nlA V/A) \\ Stat Details ~\nKe) J ee\na, j)\nA Weapons Artifacts »\n(i ip @ HP 105113\nalt Je!) 8 MP 4585\na) WN ASN [Nate 160934\nT <€ pe iekl | z, © Precision 99% (59505) 2 » 7\n4 ’ ey WU Defense 76.61% (81861)\nUy; Ep y\nY v\nSo S_ A 6 \\y Critical Hit Rate 50% (2071) ?\n. ° NW Critical Hit Damage 222.16% (30921) =?\nEsil Radiru Ses\n~ Ahjin Guild © Cooldown Reduction 0% (0)\n© ® q | Y Defense Penetration 37.97% (30604) ?\n4 Damage Increase 39.66% (32865)  ?\n",
+  "rKg3N0mbB1s_recherche_254.txt": "irm__,a\nlA WPA) \\ Stat Details ~\nKe) i ee\na, j)\neZ Weapons Artifacts »\n(<i ip 9 HP 105113\nalt Je!) 8 MP 4585\ny A iA \\ |x Attack 160934\n| < a li z, ‘ © Precision 99% (59505)? >» +\n4 ’ ey WU Defense 76.61% (81861)\nUy; Ep y\nY v\nSo 7 S_ A 6 \\y Critical Hit Rate 50% (2071) ?\n. ‘ *\\ Critical Hit Damage 222.16% (30921)?\nEsil Radiru =\n~ Ahjin Guild © Cooldown Reduction 0% (0)\n© ® | | Y Defense Penetration 37.97% (30604) ?\nDamage Increase 39.66% (32865)  ?\n",
+  "rKg3N0mbB1s_recherche_255.txt": "TO ) Stat Details ~%\n\\ Sg) 2 :\niN\nAZ 1 Weapons Artifacts >\nPt [A\nN i\n\\, / @ HP 106616\n{ ‘SMP 5495\nte \\ f PW attack 86495\nT < Z , 4 © Precision 99% (59505) ? » 7\n? /\\® a:\nA | W Defense 86.54% (160788)\nag TAT , | > critical nit Rate 50% (14281)?\n: a %y Critical Hit Damage 717.8% (26058) ?\nChristopher Reed — \\ ss\nThe Federal Bureau of Hunters 9) CooldowniReduction 0% (0)\nF © Y Defense Penetration 25.73% (17320)  ?\nDamage Increase 92.42% (23983)  ?\n",
+  "rKg3N0mbB1s_recherche_256.txt": "ey ay DN ooo\ny)\ner \\ Stat Details ~\nil y Weapons Artifacts »\n\"YY, VY “a .\nN\\ V @ HP 107525\n; 7 \\ | © MP 5070\n| ) \\\\ | \\ attack 162730\n / } |\nt Py) Y poss \\ © Precision 99% (59505) ? » +\n| rp ee \\ U Defense 76.2% (80024)\n1 < @ \\@ \\ Sy Critical Hit Rate 50% (18923)\n= — B\\\\ critical Hit bamage 206.78% (18128) 2\n| Yoo Soohyun re 1 —\n|_ ae } ; fy\nAhjin Guild & © Cooldown Reduction 0% (0)\n[\\ ae © ® \" ‘ Y Defense Penetration 45.34% (41473) ?\nDamage Increase 36.7% (28994) ?\n",
+  "rKg3N0mbB1s_recherche_257.txt": "ey ay DN ooo\nS)\nhad \\ Stat Details ~\na > eee\nJ =\nil ° y Weapons Artifacts »\n\". VY “a .\nN\\ y © HP > 107525\n; aa © MP 5070\n’ ) \\\\ | ~ attack 162730\ny y | }\n+ < Y/ Os = i, © Precision 99% (59505) ? » T\n|  — ae \\\\ U Defense 78.2% (80024)\n]/ /, @ \\@ \\ Sy Critical Hit Rate 50% (18923) 2\nomell — BY SShcritical Hit Damage 206.78% (18128) 2\n| Yoo Soohyun re 1 —\n= ee \\ A 9\nAhjin Guild g © Cooldown Reduction 0% (0)\n(\\ © ® \" ‘ Y Defense Penetration 45.34% (41473) ?\nDamage Increase 36.7% (28994) ?\n",
+  "rKg3N0mbB1s_recherche_258.txt": "ey ay ~~ —__———— sr\ner \\ Stat Details\nDa > eee .\nJ =\nil ° y Weapons Artifacts »\nYY, VY “a .\nN\\ y @ HP 107525\n; aa © MP 5070\n’ ) \\\\ | \\ attack 162730\ny y | }\n+ < Y/ ase © Precision 99% (59505) ? >» 7\n| 7 ae \\ W Defense 78.2% (80024)\n; 1 4 @ \\@ \\ Sy Critical Hit Rate 50% (18923)?\nomel — BY SShcritical Hit Damage 206.78% (18128) 2\n| Yoo Soohyun i 1 —\n= ee \\ A 9\nAhjin Guild g © Cooldown Reduction 0% (0)\n(\\ © ® \" ‘ Y Defense Penetration 45.34% (41473) ?\nDamage Increase 36.7% (28994) 2\n",
+  "rKg3N0mbB1s_recherche_259.txt": "€ Hunters 2 KS wean +) @ is7s4e2.005 se LJ\n© ssR Oger © aaa , mg) 2oR ¢o@ yuai i)\nv, Y mf ~ “>\n@ A ns aes . lv. 170/170 rr)\nRee eeo meeeeee, meeeeee\nssh © ssA lO }\n7 |\\ ae 2 -\na \\ 1 ak \\we ' TotalPower 7,146,278\nCeeees; peeeces) | Reeee | | f OHP 265,499\n> « ‘ \\ * Attack 79,714\n$ @ % es : An _ 9 Defense 79,502\nby we ay oi | \\ : ; c =A\nia y . Righteous Sun\n@ Total Power (v) 6 Level ‘ 8 Sg + eS\n",
+  "rKg3N0mbB1s_recherche_260.txt": "<€ Hunters 2 <&S wes +) @ is7s42005 ge LJ\n6 © oust y mp) PSR o@ YUQI p\nopm © ‘me o> } suppor\nvy &, F SA ew G=sp specialist\naN NE eRe Lv. 170/170 S\nare) 4 4 4c de ee\nssR © SSR =)\ns 2 “Ss ‘ + z Advancement Pd Pd » Pd Pd a [t)\n‘ 4, Se ( 2\nc £ \\ Total Power 2,146,278\nOe ae Ae Ae ea arg | | 1 / QOHP 265,499\n= = , % Attack 79,14\n2 4 5 ¥ es ’ . v . 0 Defense 79/502\nie rad tN ae i ' OCs a\n70 ee 70 0 a , FP a\n= . or D = an eous Sun.\n© #5) Ogun Wor sss ym Ce, SSN\n@ Total Power (v) e Level . 4 ; 8 Dg + =)\n",
+  "rKg3N0mbB1s_recherche_261.txt": "t@ —\n(Ge SSG ® Poun + Ruler b@ Ce\n“of ae a) &e. *@\n‘the, “es ] ‘ | $ * ta - -\nin en EEG | | Guild Tim) vs145 eee\ney wn L\nre & ah puccessemonmnc|rands f oS Game M oh &\nJ : ri Bi chapter 361 Pro es:\n /D f , , sta Bs. o\niad\n| ay, G y) K ig 2 Hi he a oy ea\n| | Rent et SY :\na Sung Jinwoo Hunters Legacy\n* - | om\n",
+  "rKg3N0mbB1s_recherche_262.txt": "< Sung Jinwoo © ® 46900 + @ 1575492005 He\n~~\n",
+  "rKg3N0mbB1s_recherche_263.txt": "€ sung Jinwoo ? sJwire ¥) @ & 146900 +) @  1575492,005 He B)\nStrength i ,\n‘504 . qe Sung Jinwoo 2\nVitality. © Agility Lv.170/170 Max\nst 3 — Ba\n[+] : e r Total Power 2,729,181\n\\ . ides \\ p\nIntelligence g Perception @ Ve 3) 9 HP 138,606\npie ; ; A k Wy + # Attack 196,451\n. a... Tenowreiomions Defense 78,640\nskill 01 Skill 02 bea | in =a. t a a\nQTEO1 QTE 02 QTE 03 po) | my “Ss =S YP SKammish's Wrath\n‘Sw re dnat foe 3 iis\nLt | | oS A . SSR\nAll e = SS .\nWore oo, + 7\n",
+  "rKg3N0mbB1s_recherche_264.txt": "€ sung Jinwoo ? sWwrire wv) @ & 1465900 + @® 1575492005 Hy B)\nStren i : os Sung Jinwoo &\nVitality © Agility Lv.170/170 Max\n10 io rey —\n© © an A\n[+] \"| r Total Power 2,729,181\n, - 4 g Th, 5\nIntelligence g — Perception ; | \\, 3) @ @ HP 138,606\nUL \\ Wy + # Attack 196,451\n= i... se | Themonarchofshadows Defense 78,640\nSkill 01 Skill 02 Cal fl Fh! ) ja -\noO 6 Ovi y Lae ,\nQTEO1 QTE 02 QTE 03 x) it a <= AS es < »=kamish's Wrath\n5 “er anal a Saat\n+ NN e\n- A a. es. = SSR\n_ eo. r Z f | Y —S 7 :\nNed ' ~—\nOW On. O.. .\nEND :\neres A es + ¢ wy\n",
+  "rKg3N0mbB1s_recherche_265.txt": "Wy Stat Details y4 :\n\\< Weapons Artifacts >\nJ, \\S\n' $435 ~\n< la» | 9 HP 138606\ngar Sy © MP 6123\n( 4 | ~\\ Attack 196451\nqi “4 © Precision 98%1% (39200)  ? 7\nU Defense 75.88% (78640)\nSom |» critical Hit Rate 50% (11205)?\nal oe\nSuny iW ae | | critical Hit Damage 27.44% (30010)?\nAhjin Guild S wv © Cooldown Reduction 14.51% (7068)\nY Defense Penetration 30.42% (21860) ?\n Damaae Increase 87.99% (ANnRIAY =?\n",
+  "rKg3N0mbB1s_recherche_266.txt": "Wy) Stat Details ~\n\nwe Weapons Artifacts >\n\nSS yo \\ | 9 HP —-\nI 1e o a \\) Wei © TE\n( |S Atco 196451\niT 4 OMe Precition 98.41% (39200)? i\n\nU Defense 75.88% (78640)\n\n_ Oo. | \\ critical Hit rate 50% (11205)?\n\nBund co = | | & critical Hit Damage 221.44% (30010)?\n~AhjinGuild uae hs © Cooldown Reduction 14.51% (7068)\n\n; Y Defense Penetration 30.42% (21860) ?\n\n Damaae Increase — 97.99% (ANRIAD a\n",
+  "rKg3N0mbB1s_recherche_267.txt": "my) Stat Details ~K\n> Weapons Artifacts >\nB Ne 7\np Te\ny y= | one 138606\n4 wet\nea ~ 4 © MP 6123 &\nke \\A\ni 1 + 2 Sia\nC fs ateac 196451\nt Mite trrecsion 98.41% (39200) 2 i\nU Defense 75.88% (78640)\n—_ “e : | \\y Critical Hit Rate 50% (11205) ?\nLOSSX I\nBung yiwodlise. | j | %y Critical Hit Damage 271.44% (30010)?\nAbjin Guild ee fs © Cooldown Reduction 14.51% (7068)\n9 &Y Defense Penetration 30.42% (21860) ?\n* Damaae Increase 97.99% (ANID 9\n",
+  "rKg3N0mbB1s_recherche_268.txt": "my) Stat Details ~\nJy Wes | ee en Ci\nwe Weapons Artifacts >\nB Ne 7\np SN\ny y= | one 138606\n4 wet\nea iE © MP 6123\nke \\A\ni 1 + 2 Sa\nC fs Atco 196451\nt Mite trrecsion 98.41% (39200) 2 i\nU Defense 75.88% (78640)\n—_ “e : | \\y Critical Hit Rate 50% (11205) ?\nLOSSEX I\nBung yiwodlise. | j | %y Critical Hit Damage 22.44% (30010) 2\nAbjin Guild ee fs © Cooldown Reduction 14.51% (7068)\n9 &Y Defense Penetration 30.42% (21860) ?\n* Damaae Increase 97.99% (ANID 9\n",
+  "rKg3N0mbB1s_recherche_269.txt": "iN Stat Details 4\nwe Weapons Artifacts >\nB Ne 7\np Sa\nv y= | one 138606\n4 whet\nEG < iE © MP 6123\nke \\AR\ni 1 + 2 Sa\nC fs steak 196451\nt Mite trrecsion 98.41% (39200) 2 i\nU Defense 75.88% (78640)\n—_ Se : | \\y Critical Hit Rate 50% (11205) ?\nBunayitvod = f | > critical Hit Damage 21.44% (30010)?\nAbjin Guild ee Bs © Cooldown Reduction 14.51% (7068)\n9 Y Defense Penetration 30.42% (21860) ?\n* Damaae Increase 97.99% (ANID 9\n",
+  "rKg3N0mbB1s_recherche_270.txt": "€ sung Jinwoo ? sJwrire ¥) @ & 146900 +) ®  1575492,005 Ht Bg)\nstPength ; Ss i JD)\n504 , oe ung Jinwoo\nVitality- © Agility Lv.170/ 170 Max\n1 ir \" & SEE\nt i+] nt s a ~T TotalPower —_7.725,181\nIntelligence g Perception F eel @ @ HP 138,606\na N Wy + # Attack 196,451\nZ — = 1 : mevomretomios Defense 78,640\nSkill 01 Skill 02 Skill RCS Je ‘i _ =\noH 9 Quis mc >. ;\nfe | —\nQTEO1 QTE 02 QTE 03 te i uy te » a »Kamish's Wrath\n* ge, Soe, - i: | ie ERS SS rave\n3g —— j Y, \" ’ SS\n@ Om, | ' wy Dp) Kamish's Roar\nOX On. O,, | ,\nVote) - eo ¢ ==\n",
+  "rKg3N0mbB1s_recherche_271.txt": "< Hunters? & & we900 + © 1575492005 an\n: — \"qUley)\na —\n\n7 hil ”)\n\n+ ; Peer ark &\n\n. 4 Mm\n\npe\n=\n2 - >\n. a * + zw\n",
+  "rKg3N0mbB1s_recherche_272.txt": "€ Hunters 2 &b wean +) @ is7s4e2.005 oe E)\n, Ssh ' ® YUQI\nQ SSR = ° ; ' Os SSR © YUQ 5)\nD, < ension pecialist\nBy he A\n170 vo | 0 t Lv. 170 / 170 S\n2 © SSR © Ban }\n& & my + Advancement Me dy dy dy a A\ne's) a\n\\ 2 ) :\n4 rn \\ \\p)\nvo 8 70 yeas ‘ Total Power 2,146,278\n. - - 4 : HP 265,499\no SR Y, Q 35h ; \\ Attack 79.714\n- @ & ay U Defense 79,502\n|) bes P\n170 Ue 170 # 170 ‘s . \\ — ee =\naad 4 ac deo ae : gee D\n(y) Total Power (v) 6 Level . d \" , 8 Dd + eS\n",
+  "rKg3N0mbB1s_recherche_273.txt": "< FormTeam 3? “&> E> fae\" 14,751,162 _ B)\nf x I Guild Boss Mode\nPd TeamyA\\ Team |B > (@, (Successors hk\neal, Qe SAB © ssn ©? © ssR © <a\n% tevel 170, Rw OYE Level Wh | 4 G Cy i IN\ny ™ 2.350261 \\e Y 246,278 130 Kae ao\nfe ee. SE) Rape dea a ed eee y a <. :\n©) Ss go \\, © a Pe a (!\n% 2384669\". i) ee 2390.62 a0 a , a\n& —v ISS eeeeeg secon =—) aeeee ) i \\. le |\n\\ \"> ry Q) SSA ® = | aS \\ >. SSR ] \\ 4 |\n— SSAg®, SSR {yy ~ 7a é} y U ‘ er Ape |\n¥ = i ee i J Jievel 7 J \\ 78 ® cevel 70 A > (] a \\ 170\nLevel 70 ef] he... y om % 2p Ss i. ee? pats Aus a ** [Sersae m5 |\n* 2,728,181 Atta ALES | = sa | SAREE ERC mo | > eS\nhs } = ‘R ded .\nA es) BORO | eeitarcs 100,000 | aa : 4\na | Recommended if Wy) Formation fy Auto-Form Fe |\nee ha) Element © Score 5 1, - aay,\n",
+  "rKg3N0mbB1s_recherche_274.txt": "<€ Formteam 2? &> ® % a\" 14,751 162 Te B)\n{ XI Guild Boss Mode\ny eau A Team)|B © Successors hk\nnae Ct ae 6x oss 60 Md:\nme tevell 70 Rs wf er Level Wh | 4 Oe: HN\nZ 235026 lw \\ Ne 130 x ™ 2146,278 . 130 Ba\neS WA ‘SE ar aor ae dl CEL ELD, > a lei a\nGis, oO ig SSR © Rh Bi ssh i NY N yy al\n©) Ss & S \\ © @ ge iy\nio 2384669\" S30 08) PK 7390.621% min | ( R\n& a bed J Vaeeene Geeeere =): Sseeee: ‘ at ie al\n. y vv . = V ——_ > SA\nSe ep we Ss Rie EY\nSIRS rae i { Jevell7 1 wae) ) | aa 70 We (] | \\ 170\nol 70 Niel ee grt N OS) St xe 24na09 Vis 5 ['Sereae'sz5 Van\n/2.729,181 eee Tha Hienene 2. 5”) SSaeeees aa v@G@4 SSR ttt » >\nvasope) 8 Paahs Recommended r P\non aoa i o maa\nA ee | we ee a\n",
+  "rKg3N0mbB1s_recherche_275.txt": "< FormTeam 2? &> E> % a\" 14,751 162 Te B)\n{ ka Guild Boss Mode\n7 Teamy\\A\\ Team)B © @. (Successors kb\nseul, ©4 Y AJ < SSR ©4 © ssa @® LZ a\n* tevel 170, SX): w wa Level Wh . VE, Cy js\nGas OY va es <A AK Bi ssp NY @ by\n8) S o .y \\ © < Gas y\nlevel 70 @ | ig tevel 170 | im i i fa NY >) 4)\n2 ee Oo\n— Dy AA . | ‘ \\ eae 4\n‘a ee Se SaaS ms evel) URN\\ w=” Ct tevell70 iA q \\ 170\nweve 70 I he age, 22848 NSF ino con! 62-0109 Veo, 8 arenes |\n2725181 eae Phen ay | +44 rag SS io *** 444GG SSR ate - yy\ni moartinn a AR ded) ———\n<a r ip) formation | [jAuto-Form BE ©)\nBem 6) Element we Score 7 = a a\n",
+  "rKg3N0mbB1s_recherche_276.txt": "< FormTeam 3? *&> Bp % a\" 14,751 162 Te B)\n{ ka Guild Boss Mode\n4 TeamyA\\ Team B © @. (Successors be\nsaat OF WM © = Fos o ssn |O _\n> Nh w&) Cx AV NEN\n* tevel 170, SX): OYE Level Wh : fii nN\nJ 2350260 Ne a0 2166278» . \\ tao ZN,\n+ a EN IS erg aaa Adi REnE® » a ia ee\nZe Oh: Sea) Clee \\ QBs\n® S « . oD &< GEPas y\nevel 170 @ J <Q eal | 7 _& 7 a fe»... > ) 4\nro) 2384669\". / 5.130 008) 7390,621 Min 4 { oy |\n(Sy bed SJ Vseeene Cxeeere =o) Sseeee Ve A\n\\ \\ 3 ‘ ’ RS SSR ® |! a >. SSF ~ 5 UE!\nSI oo io aon CIA =a) J ©} i; mM Ld ars —\n“GS ; ‘ FAT! ~ S¢ ae ws N ail Level\ney i, Ss SAAR OD OF | 24)0109 V3 5 1634'505\n7 aap AR ded) ———\nNU Psccives | #1111 #199) | otalrower 100.000 (ae oe y\neS Recommended ~— y Te Formation , Auto-Form fe)\nBer ip) Element © | Score nas = a —2\n",
+  "rKg3N0mbB1s_recherche_277.txt": "f \\ - : =\nMs\n23\n",
+  "rKg3N0mbB1s_recherche_278.txt": ": ;’ #4 _\na {\noof\n",
+  "rKg3N0mbB1s_recherche_279.txt": ". 2. ee: ' .\n== . TENG aa = — 7: 2\nR I fi ° a ;\nat, z fi ii f i)\n; P 4 2 6 é . ; . 3\n",
+  "rKg3N0mbB1s_recherche_567.txt": "a | 3 +@ #5\na OO @ pa Vir Ruler a> =\nae / ey oo IN F\naed eae I w ey cnc S\nCY OVINE 7, eae eRe ae . -\n; Dapegaigien |e A) Guild aig i) a ac : sie\n: ——* Armory o : ] Ce 4 w ~\nCD ke i y te re)\ndh peer 1 i ; P ; ;\n\\ a\" 1g t i : yy Renstcie Achievements} | Codex ag\n\\ i” i 1 JB\n> e+) 8\n7 Battle Tier) |Workshop) | Fusion aa\n+10 0-0 cs &\n4 Bei a eaera\n- “wer\n(7) ; *Stat Increase applies to Sung)Jinwoo/Hun PH A rc] & :O}\nWH Card Shadow i\nZaks er 076,230 (©) - Attack, Defense, and HP hed Enforcer_| [Collection | Bonds U)\n",
+  "rKg3N0mbB1s_recherche_568.txt": "&\n",
+  "rKg3N0mbB1s_recherche_569.txt": "€ Figures ? + wpe [a @  1544319.052 iv\nSS a ae oe WSs\n\n| ea TF jae ty Ye:\n: Knight Figure Conjurer Figure ‘Figure of White Flames _ Figure of Trans\n",
+  "rKg3N0mbB1s_recherche_570.txt": "€ Figures ? > i379 + @  1544,319,052 [J\n| - i\nOwned Figures 5/5 Knight Figure Figure Stats (Hunters Exclusive)\nACW EN f @ q Attack and Defense (%)\nNp | 4 f\nawe a ( y 4 S om\n— ~ a Wo Ls = i\n@|<D N ‘ WA a Additional HP\n~ Ny @E 750\n— a L | HM, { ss\nae)? E : aS € A Attack and Defense (%) |\nny =”; - ire o ag\nNO B BE ®) \\ 2 Unique Effects\nMLE ID ‘ ¥ Li \\ _{ Hunters’ Critical Hit damage increases by 30%\nl e- Ni ; * ix a | B Activates when all effects reach B-Rank or higher |\n© <E 3 '\n: vd ya, © x30000 4 son & A\nSEs 24 7\n",
+  "rKg3N0mbB1s_recherche_571.txt": "i i\n€ Figures ? * 7g + © 15441052 oe Bg)\nj 4\nOwned Figures 5/5 Knight Figure Figure Stats (Hunters Exclusive)\n—= y =\nAX y=] ~~ A NN ‘ \\ S Attack and Defense (%) ta |\nLF ww 60%\n| 4 \\ —s-\nwed. © 1D) ‘ } A, @y Additional HP\nAS bh i 7 Y \\ 730\n— - r Gr t se :\nae)? E a ea A Attack and Defense (%)\ni i 2 ie X 40%\ny © B >| WB Be 7 Unique Effects\nBy <0) aa Uy Ge 4 _| Hunters' Critical Hit damage increases by 30%\ni =! YUN hf ( Y ff } B Activates when all effects reach B-Rank or higher |\n7 oh -@ xx00000 B00 ew oO”\n, —— i ; =: > E\n",
+  "rKg3N0mbB1s_recherche_572.txt": "< Figures ? > i779 + @  1544319.052 He [J\n| 4 }\nOwned Figures 5/5 Conjuror Figure Figure Stats (Sung Jinwoo, Successors excusive) GSI\na 7 E j © { S Additional Attack and Defense\nFe ae ~~ a \"| y) 8,000\nWits (OLO. & N! / J YG if Additional MP\nee) CA yay : Ale « D 125\niA b / ~y WARD Attack and Defense (%)\nmace is > VZ NN (\\ | € s 80%\nTAC 7 i 5\ny AY AB Unique Effects\nNaNee B W\\ ) = eed Neriticarel\nfA Ve) —\" \" | _ | Sung Jinwoo and Successors’ Critical Hit damage increases\n— ——EE ) : by 30%\nLe rs E> il | “BActivates when all effects reach B-Rank or higher\nfit TA GN 3\npe. _ tA = % © 300000 4 400 & A\n2 Se = —\nSe | SN Bisave stats @\n",
+  "rKg3N0mbB1s_recherche_573.txt": "1 4 as\n€ Figures ? | + wns + @ 14439052 2S Bl\n1, ,\nOwned Figures 5/5 4 Figure of White Flames Fire Stats (Hunters Exclusive) 4 Ratelnfo |\nY= / ear HP (%)\neK ge D> | J, \\ 14 S Attack and Defense (%) [a | |\neis NY 60%\ni iy Bm | f 4 ' f Critical Hit Rate\nio _ wy _|  & mm) | D_ 1000\nwe —— vl Fa |) ry a -- ee\n. aT a 4 ey j | Hunters’ Basie Skill damage increases by 50%\n. : 1 5 | ’ “W ctivates when all effects reach B-Rank or higher\nwae? ES Fe aid | ise 1 = {a\ntg a ta —— ae e _  - _\njj i —-— © anni om 4 aon 7A\nj = a e iS +: [=| Save Stats ? Set Preferred Rank\na\n",
+  "rKg3N0mbB1s_recherche_574.txt": "i =\n€ Figures ? + wns + @ 14439052 2s Bl\n| 4 1\nOwned Figures 5/5 Figure of White Flames Figure Stats (Hunters Exclusive)\nre iS i7oON [ | WY 7 Af HP |\nLZ (%)\n. FN | Y/ k and Defense (%)\n@ <D | / attac a\nWEG: ay if, Ke ) 80%\nNYVZ Ww i eID) Z, peal 7\nay NE & 1 We Critical Hit Rat |\nWve y anil ritical Hit Rate\n— Mme Di 1,000\ny 7@ K B SS ) ahd q Unique Effect:\nUAE VAY yy | Hunters' Basic Skill damage increases by 50%.\nr l { 4 { ‘ia Bi Activates when all effects reach B-Rank or higher |\nms Z _ , © wooo 4 awo0o on\n- : t ° 2 -\n+ le r : sk ; wl Save Stats’ ? - ( Set Preferred Rank\n",
+  "rKg3N0mbB1s_recherche_575.txt": "€ Figures ? + 1379 + @ 544,319,052 an |]\nI 4\nOwned Figures 5/5 Figure of Transfiguration Figure Stats (Sung Jinwoo, Successors Exclusive)\n1 << —<— <Q oO — -\nZ, \\ Critical Hit Damage\nan ee! oe MC , t aa\n| ; i / 4 _—\n}@ D | 1k r Additional HP\natte)? ED | >. x. Ws 7 V4 v Attack and Defense (%)\nf j . | LIND / ack and Defense Gq\nWee __— a 3 i i Nine Sung Jinwoo and Successors’ Basic Skill Damage\n—— _ | j 3 f pereases by 50%\nSs WM\n; ey, ANY “© va § son on\n1 ; i; * \\ | ys a je | Save Stats ? ( Set Preferred Rank\n~ “SS, i) \\ea : _ la\n",
+  "rKg3N0mbB1s_recherche_576.txt": "€ Figures ? + 79 + @ 544,319,052 an J\n| ]\nOwned Figures 5/5 { Figure of Steel Fpfire Stats (Hunters Exclusive) 4 Ratelnfo\nUh) if \\ F bo | t\nNY ay p , : ! Damage Increase\nhe ge <p» | F { if S Critical Hit Rate\nSe f/ « 6,000\n= “Tree I y a S Attack and Defense (%)\nA\" ME: ' 60%\noT t= Va f i) NbN ad\nNY Z ' | | 4 o 1 |\n; Wav i @ B \\ > — «Un que Effect: i} :\n6 B= <A ae @ | he J | Hilnters' Ovafioad damage increases by 30%\n: ”, ay | | Bctlvaies geen all effects reach B-Rank or higher\n= ys cy ian ‘O ann00 & ar & 0”\n, -- A i = —_\na - z + 7 | _ ae Save Stats ? Set Preferred Rank\n",
+  "rKg3N0mbB1s_recherche_577.txt": "! as\n€ Figures ? + wns + @ 14439052 2s Bl\nI :\nOwned Figures 5/5 Figure of Steel Figure Stats (Hunters Exclusive)\n| a i} © i Za , Sa 7\nZ. | i Damage Increase\nwed. ® D | S Critical Hit Rate\na)? E> . (> i / Attack and Defense (%) ra |\naA “ ACS \\ (\nVEE), eee\nMLS 7 AAA _| Hunters' Overload damage increases by 30%\nay Ba! | : \\ -B Activates when all effects reach B-Rank or higher |\nri3 4 4 -\nEozx Ey Fes Bi ay\n: a a “© woo 4 «ow on\nVJ aes ? 5\n",
+  "rKg3N0mbB1s_recherche_578.txt": ". Pe\n€ Figures ? + wns + @ 1443902 2s Bl\ni J )\nOwned Figures 5/5 Figure of Steel Figure Stats (Hunters Exclusive)\nZ. | Damage Increase\na CE xo |\nWEG ° D | wr | & S Critical Hit Rate\nae)? E ‘Gg ‘: ZA ¢ S w Attack and Defense (%) fa |\nq Vf NY ih tA KN t . TT > |\nWING » <B»| EN Unique Effects\nCPEs | ARAN { Hunters' Overload damage increases by 30%\nAy | h \\ B Activates when all effects reach B-Rank or higher |\n| yy 0 € © FP Fak A\\ || \\pith dec hana Se\nmy 5 | “© x00 4 cow on\na 3 4 “ a) iy i | Save Stats 2 ( Set Preferred Rank\n——- = OO\n"
  }
 }
