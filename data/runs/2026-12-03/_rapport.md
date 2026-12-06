@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-03 — passage classement — 2026-12-06 08:32 (Paris)
+# Rapport — semaine 2026-12-03 — passage midi — 2026-12-06 12:39 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -20,8 +20,10 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : CKnyudAGR8w · Black Thunder X · aucun Results lu · 189 RC à vérifier · fire · format non standard
 - Résumé GB : … et 2 autre(s) vidéo(s)
 
-- Semaine : 16 en cours (dont 0 pour le PC), 14 terminée(s), 22 rejetée(s)
-- Classements : gb 10, poc 2
+- Quota : 1413 unités
+- Ce passage : 10 vidéo(s) nouvelle(s), 3 rejetée(s), 1 score(s) provisoire(s)
+- Semaine : 26 en cours (dont 10 pour le PC), 14 terminée(s), 25 rejetée(s)
+- Classements : gb 11, poc 2
 
 ## À vérifier (8)
 - gb · Willian · 407 · wJ6zC6RxXow · contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); contrôle sans Hunter Rank : Player's Score illisible; RC cohérent avec les dégâts (attendu ≈ 205); run 1/2 (RC 205) : promu sûr (preuves convergentes v54) : RC 205 = titre/description + RC lu à l'écran (1 image(s)) + courbe RC/dégâts (attendu ≈ 205) ; ligne à vérifier car l'autre run n'est pas confirmée; écart OCR zone/image : rage_count; lecture fusionnée (2 images); contrôle sans Hunter Rank : Final Score 83390098061180 hors de [Points HUD 78971027846451 ; × 1.02]; RC cohérent avec les dégâts (attendu ≈ 202); run 2/2 (RC 202) : promu sûr (preuves convergentes v54) : RC 202 = titre/description + RC lu à l'écran (2 image(s)) + courbe RC/dégâts (attendu ≈ 202) ; ligne à vérifier car l'autre run n'est pas confirmée; élément associé titre + chasseurs; à vérifier : dégâts exacts manquants run 1/2 (RC 205) : Final Score lu (1 image) sans somme de contrôle (Player's Score illisible); run 2/2 (RC 202) : exact : Final Score lu sur 2 images
@@ -43,4 +45,4 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- semaine 2026-11-26 en attente de gel (passage PC hebdomadaire)
