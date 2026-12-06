@@ -13,7 +13,10 @@
   "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
   "video_id": "qQnBHDN5Rts",
   "t_result": 231,
-  "t_composition": null,
+  "t_composition": [
+    249,
+    341
+  ],
   "team": null,
   "element": "dark",
   "rules": {
@@ -24,14 +27,151 @@
     "shadows": null,
     "successor": true
   },
-  "status": "pas_de_build",
+  "status": "build_partiel",
   "confidence": "a_verifier",
-  "sjw": null,
+  "sjw": {
+    "weapons": [
+      {
+        "id": null,
+        "level": null
+      },
+      {
+        "id": "moonshadow",
+        "level": null
+      }
+    ],
+    "artifacts": [
+      {
+        "slot": "helmet",
+        "set_id": "set-of-the-architects-blue-poison",
+        "level": null
+      },
+      {
+        "slot": "chestplate",
+        "set_id": "set-of-the-architects-blue-poison",
+        "level": null
+      },
+      {
+        "slot": "gloves",
+        "set_id": "set-of-the-architects-blue-poison",
+        "level": null
+      },
+      {
+        "slot": "boots",
+        "set_id": "set-of-the-architects-blue-poison",
+        "level": null
+      },
+      {
+        "slot": "necklace",
+        "set_id": "set-of-burning-greed",
+        "level": null
+      },
+      {
+        "slot": "bracelet",
+        "set_id": "set-of-the-architects-blue-poison",
+        "level": null
+      },
+      {
+        "slot": "ring",
+        "set_id": "set-of-the-architects-blue-poison",
+        "level": null
+      },
+      {
+        "slot": "earrings",
+        "set_id": "set-of-the-architects-blue-poison",
+        "level": null
+      }
+    ],
+    "cores": [
+      {
+        "slot": "mind",
+        "id": null,
+        "level": null
+      },
+      {
+        "slot": "body",
+        "id": null,
+        "level": null
+      },
+      {
+        "slot": "spirit",
+        "id": null,
+        "level": null
+      }
+    ],
+    "stats": {},
+    "skills": [
+      {
+        "slot": "skill_1",
+        "id": null,
+        "level": null
+      },
+      {
+        "slot": "skill_2",
+        "id": null,
+        "level": null
+      },
+      {
+        "slot": "ultimate",
+        "id": "rune--void",
+        "level": null
+      },
+      {
+        "slot": "qte_1",
+        "id": "qte--frappe-de-glace",
+        "level": null
+      },
+      {
+        "slot": "qte_2",
+        "id": "qte--frappe-de-glace",
+        "level": null
+      },
+      {
+        "slot": "qte_3",
+        "id": "qte--frappe-de-glace",
+        "level": null
+      }
+    ],
+    "blessings": [
+      {
+        "id": "reawakening",
+        "level": null
+      },
+      {
+        "id": "kasakas-steel-scales",
+        "level": null
+      },
+      {
+        "id": "architects-plan",
+        "level": null
+      },
+      {
+        "id": "kandiarus-blessing",
+        "level": null
+      },
+      {
+        "id": null,
+        "level": null
+      },
+      {
+        "id": "daily-quest-completion",
+        "level": null
+      },
+      {
+        "id": null,
+        "level": null
+      },
+      {
+        "id": null,
+        "level": null
+      }
+    ]
+  },
   "hunters": [
     {
       "position": 1,
       "team_slot": "A1",
-      "id": null,
+      "id": "agnes-rivera",
       "weapon": {
         "id": null,
         "level": null
@@ -240,7 +380,7 @@
       "team_slot": "B1",
       "id": null,
       "weapon": {
-        "id": null,
+        "id": "solid-logic",
         "level": null
       },
       "artifacts": [
@@ -307,7 +447,7 @@
     {
       "position": 5,
       "team_slot": "B2",
-      "id": null,
+      "id": "sung-il-hwan",
       "weapon": {
         "id": null,
         "level": null
@@ -376,7 +516,7 @@
     {
       "position": 6,
       "team_slot": "B3",
-      "id": null,
+      "id": "son-kihoon",
       "weapon": {
         "id": null,
         "level": null
@@ -444,6 +584,20 @@
     }
   ],
   "set_bonuses": {
+    "sjw": [
+      {
+        "set_id": "set-of-burning-greed",
+        "pieces": 1,
+        "tiers": []
+      },
+      {
+        "set_id": "set-of-the-architects-blue-poison",
+        "pieces": 7,
+        "tiers": [
+          4
+        ]
+      }
+    ],
     "hunter_1": [],
     "hunter_2": [],
     "hunter_3": [],
@@ -474,12 +628,12 @@
   "statues": null,
   "gems": null,
   "found": {
-    "sjw": false,
+    "sjw": true,
     "sjw_weapons": false,
-    "sjw_artifacts": false,
+    "sjw_artifacts": true,
     "sjw_cores": false,
     "sjw_stats": null,
-    "sjw_skills": null,
+    "sjw_skills": true,
     "blessings": null,
     "hunters": false,
     "weapons": false,
@@ -494,15 +648,142 @@
     "gems": null
   },
   "counts": {
-    "hunters": "0/6",
-    "weapons": "0/6",
+    "sjw_weapons": "1/2",
+    "sjw_artifacts": "8/8",
+    "sjw_cores": "0/3",
+    "sjw_stats": "0/15",
+    "sjw_skills": "4/6",
+    "blessings": "5/8",
+    "hunters": "3/6",
+    "weapons": "1/6",
     "artifacts": "0/48",
     "cores": "0/18",
     "stats": "0/90",
     "shadows": "0/3"
   },
   "found_at": {},
-  "unmatched": [],
+  "unmatched": [
+    {
+      "element": "sjw_weapons",
+      "owner": "sjw",
+      "slot": 0,
+      "best_id": "divine-quarterstaff",
+      "score": 0.584,
+      "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-JFo8vlAR5ac-2_sjw_weapons_sjw_0.jpg"
+    },
+    {
+      "element": "successor",
+      "owner": "successor",
+      "slot": null,
+      "best_id": "the-monarch-of-shadows",
+      "score": 0.362,
+      "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-JFo8vlAR5ac-2_successor_successor.jpg"
+    },
+    {
+      "element": "weapons",
+      "owner": "hunter_1",
+      "slot": null,
+      "best_id": "prankster",
+      "score": 0.601,
+      "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-JFo8vlAR5ac-2_weapons_hunter_1.jpg"
+    },
+    {
+      "element": "hunters",
+      "owner": "hunter_4",
+      "slot": null,
+      "best_id": "han-song-yi",
+      "score": 0.66,
+      "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-JFo8vlAR5ac-2_hunters_hunter_4.jpg"
+    },
+    {
+      "element": "hunters",
+      "owner": "hunter_2",
+      "slot": null,
+      "best_id": "cha-hae-in",
+      "score": 0.504,
+      "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-JFo8vlAR5ac-2_hunters_hunter_2.jpg"
+    },
+    {
+      "element": "weapons",
+      "owner": "hunter_2",
+      "slot": null,
+      "best_id": "prankster",
+      "score": 0.602,
+      "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-JFo8vlAR5ac-2_weapons_hunter_2.jpg"
+    },
+    {
+      "element": "weapons",
+      "owner": "hunter_5",
+      "slot": null,
+      "best_id": "someones-downfall",
+      "score": 0.576,
+      "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-JFo8vlAR5ac-2_weapons_hunter_5.jpg"
+    },
+    {
+      "element": "hunters",
+      "owner": "hunter_3",
+      "slot": null,
+      "best_id": "go-gunhee",
+      "score": 0.632,
+      "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-JFo8vlAR5ac-2_hunters_hunter_3.jpg"
+    },
+    {
+      "element": "weapons",
+      "owner": "hunter_3",
+      "slot": null,
+      "best_id": "prankster",
+      "score": 0.6,
+      "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-JFo8vlAR5ac-2_weapons_hunter_3.jpg"
+    },
+    {
+      "element": "weapons",
+      "owner": "hunter_6",
+      "slot": null,
+      "best_id": "prankster",
+      "score": 0.519,
+      "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-JFo8vlAR5ac-2_weapons_hunter_6.jpg"
+    },
+    {
+      "element": "sjw_skills",
+      "owner": "sjw",
+      "slot": "skill_2",
+      "best_id": "deaths-dance--eruption",
+      "score": 3.26,
+      "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-JFo8vlAR5ac-2_sjw_skills_sjw_skill_2.jpg"
+    },
+    {
+      "element": "sjw_skills",
+      "owner": "sjw",
+      "slot": "skill_1",
+      "best_id": "sonic-stream--magnifying-slashes",
+      "score": 5.024,
+      "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-JFo8vlAR5ac-2_sjw_skills_sjw_skill_1.jpg"
+    },
+    {
+      "element": "blessings",
+      "owner": "sjw",
+      "slot": 4,
+      "best_id": "do-or-die",
+      "score": 0.476,
+      "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-JFo8vlAR5ac-2_blessings_sjw_4.jpg"
+    },
+    {
+      "element": "blessings",
+      "owner": "sjw",
+      "slot": 6,
+      "best_id": "we-are-one",
+      "score": 0.457,
+      "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-JFo8vlAR5ac-2_blessings_sjw_6.jpg"
+    },
+    {
+      "element": "blessings",
+      "owner": "sjw",
+      "slot": 7,
+      "best_id": "ravenous-instinct",
+      "score": 0.431,
+      "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-JFo8vlAR5ac-2_blessings_sjw_7.jpg"
+    }
+  ],
   "attendus": {
     "sjw": true,
     "sjw_weapons": true,
@@ -521,12 +802,15 @@
   },
   "plafonds": [],
   "erreurs": [],
-  "notes": "ligne non classée (score provisoire); images gb/personnages absentes; images gb/artefacts absentes; images gb/competences absentes; images gb/benedictions absentes; zones gb/noyaux non définies; composition non filmée; images de composition non disponibles",
+  "notes": "ligne non classée (score provisoire); zones gb/noyaux non définies; hunter_1 reconnu par sa carte, icône lue : aucune (118 correspondances); hunter_5 reconnu par sa carte, icône lue : aucune (112 correspondances); hunter_6 reconnu par sa carte, icône lue : aucune (76 correspondances); pièce isolée : necklace (sjw); composition filmée après le résultat; compétences de SJW non lues (méthode en cours); reconnaissance faible : sjw_artifacts; reconnaissance faible : sjw_skills; reconnaissance faible : blessings",
   "sources": [
     {
       "type": "video",
       "video_id": "qQnBHDN5Rts",
-      "t": null
+      "t": [
+        249,
+        341
+      ]
     }
   ],
   "dossier": "gb"

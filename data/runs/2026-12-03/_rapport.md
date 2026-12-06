@@ -1,4 +1,8 @@
-# Rapport — semaine 2026-12-03 — passage classement — 2026-12-06 16:14 (Paris)
+# Rapport — semaine 2026-12-03 — passage pc-daily — 2026-12-06 18:00 (Paris)
+
+- **Passage complet : non** (passage refusé : un autre passage PC tourne déjà (builds (PID 17288, depuis 23 min)))
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : passage refusé : un autre passage PC tourne déjà (builds (PID 17288, depuis 23 min))
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
