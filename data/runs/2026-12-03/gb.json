@@ -358,6 +358,68 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-03-UupIGpEoHG4",
+    "week": "2026-12-03",
+    "mode": "gb",
+    "channel_id": "UCTkimV5zcyVi7xELcCSziHQ",
+    "player": "Antares leveling ",
+    "channel": "Antares leveling ",
+    "video_id": "UupIGpEoHG4",
+    "video_ids": [
+      "UupIGpEoHG4",
+      "G800ZYLetno"
+    ],
+    "published_at": "2026-12-06T00:08:19+01:00",
+    "lang": "es",
+    "score": {
+      "total": 370,
+      "runs": [
+        185,
+        185
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "bandes noires : zones recalées; lecture fusionnée (3 images); contrôle sans Hunter Rank : Hunter Rank lus non décroissants; RC cohérent avec les dégâts (attendu ≈ 185); lecture fusionnée (7 images); conflit de lecture : hunter_rank_1; groupes distingués par le titre (Fire / Dark)",
+    "runs_detail": [
+      {
+        "video_id": "UupIGpEoHG4",
+        "published_at": "2026-12-06T00:08:19+01:00",
+        "t": 586,
+        "stage": "Dargo, cuerno del mar azul",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": false,
+        "damage": 31938478215729,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 3,
+        "element": "fire",
+        "element_source": "titre",
+        "hud_rage_count": 159
+      },
+      {
+        "video_id": "G800ZYLetno",
+        "published_at": "2026-12-05T18:30:12+01:00",
+        "t": 524,
+        "stage": "Dargo, cuerno del mar azul",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": false,
+        "damage": 31503862196817,
+        "damage_exact": false,
+        "damage_lu": true,
+        "damage_images": 6,
+        "element": "dark",
+        "element_source": "titre",
+        "hud_rage_count": 59
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-03-JFo8vlAR5ac",
     "week": "2026-12-03",
     "mode": "gb",
@@ -443,7 +505,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "format non standard; dégâts inconnus : Final Score illisible ; HUD déduit à t=195 (chrono 0,33) = 40 047 997 691 312, donc ≥ 40,05 T (non exact); lecture fusionnée (3 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score illisible; contrôle sans Hunter Rank : Play Time illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); une seule run trouvée",
+    "notes": "format non standard; dégâts inconnus : Final Score illisible ; HUD déduit à t=195 (chrono 0,33) = 40 047 997 691 312, donc ≥ 40,05 T (non exact); lecture fusionnée (3 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score illisible; contrôle sans Hunter Rank : Play Time illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); une seule run trouvée; écart improbable : à confirmer par l'écran",
     "runs_detail": [
       {
         "video_id": "CKnyudAGR8w",
@@ -459,50 +521,6 @@
         "element": "fire",
         "element_source": "titre",
         "hud_rage_count": 164
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-03-G800ZYLetno",
-    "week": "2026-12-03",
-    "mode": "gb",
-    "channel_id": "UCTkimV5zcyVi7xELcCSziHQ",
-    "player": "Antares leveling ",
-    "channel": "Antares leveling ",
-    "video_id": "G800ZYLetno",
-    "video_ids": [
-      "G800ZYLetno"
-    ],
-    "published_at": "2026-12-05T18:30:12+01:00",
-    "lang": "es",
-    "score": {
-      "total": 185,
-      "runs": [
-        185
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "bandes noires : zones recalées; lecture fusionnée (7 images); conflit de lecture : hunter_rank_1; RC cohérent avec les dégâts (attendu ≈ 185); une seule run trouvée; écart improbable : à confirmer par l'écran",
-    "runs_detail": [
-      {
-        "video_id": "G800ZYLetno",
-        "published_at": "2026-12-05T18:30:12+01:00",
-        "t": 524,
-        "stage": "Dargo, cuerno del mar azul",
-        "team": null,
-        "score_source": "debut-fin",
-        "exact": false,
-        "damage": 31503862196817,
-        "damage_exact": false,
-        "damage_lu": true,
-        "damage_images": 6,
-        "element": "dark",
-        "element_source": "titre",
-        "hud_rage_count": 59
       }
     ]
   },
