@@ -1,4 +1,8 @@
-# Rapport — semaine 2026-12-03 — passage pc-daily — 2026-12-06 08:07 (Paris)
+# Rapport — semaine 2026-12-03 — passage classement — 2026-12-06 08:08 (Paris)
+
+Dernier passage du PC (`_rapport_pc.md`, recopié) :
+
+## Passage pc-daily — 2026-12-06 08:07 (Paris)
 
 - Top 10 couvert : non (3 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
@@ -16,7 +20,7 @@
 - Résumé GB : CKnyudAGR8w · Black Thunder X · aucun Results lu · 189 RC à vérifier · fire · format non standard
 - Résumé GB : … et 2 autre(s) vidéo(s)
 
-- Semaine : 18 en cours (dont 3 pour le PC), 12 terminée(s), 22 rejetée(s)
+- Semaine : 17 en cours (dont 2 pour le PC), 13 terminée(s), 22 rejetée(s)
 - Classements : gb 10, poc 2
 
 ## À vérifier (8)
@@ -39,5 +43,4 @@
 - rien
 
 ## Erreurs et alertes
-- 4 vidéo(s) laissée(s) aux PC de renfort (ce PC ne lit qu'en secours)
-- 18 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- rien
