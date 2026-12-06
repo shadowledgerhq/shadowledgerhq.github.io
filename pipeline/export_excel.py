@@ -121,6 +121,27 @@ COLS_POC = ["Run 1", "Run 1 score", "Run 2", "Run 2 score"]      # 06/12 : POC, 
 COLS_GB = ["Run 1", "Run 1 RC", "Run 1 dégâts", "Run 2", "Run 2 RC", "Run 2 dégâts", "Total RC", "Total dégâts"]
 
 
+def placement_gb(r):
+    """06/12 (Alexis) : GB, Run 1 = run Ténèbres, Run 2 = run Feu (pas l'ordre de la vidéo). {1: idx|None, 2: idx|None}.
+    Prudent : élément inconnu/autre ou doublon -> premier emplacement libre dans l'ordre de la vidéo ; au-delà de 2 runs, ignorées."""
+    rcs = (r.get("score") or {}).get("runs") or []
+    det = r.get("runs_detail") or []
+    det = det if len(det) == len(rcs) else [{}] * len(rcs)
+    slots, reste = {1: None, 2: None}, []
+    for i, x in enumerate(det):
+        k = {"dark": 1, "fire": 2}.get(x.get("element"))
+        if k and slots[k] is None:
+            slots[k] = i
+        else:
+            reste.append(i)
+    for i in reste:
+        for k in (1, 2):
+            if slots[k] is None:
+                slots[k] = i
+                break
+    return slots
+
+
 def fiabilite_degats(r):
     """Texte court de fiabilité des dégâts GB (colonne « Détail dégâts »), séparé des valeurs numériques :
     `R1 lu (1) · R2 exact` (lu (n) = lu à l'écran sur n images, non recoupé ; — = inconnu). Ne change aucune donnée."""
@@ -129,7 +150,11 @@ def fiabilite_degats(r):
     if len(det) != len(rcs):
         return ""
     out = []
-    for i, x in enumerate(det[:2], 1):
+    pl = placement_gb(r)
+    for i in (1, 2):
+        if pl[i] is None:
+            continue
+        x = det[pl[i]]
         if x.get("damage") is None:
             t = "—"
         elif x.get("damage_exact"):
@@ -148,9 +173,10 @@ def degats_num(r):
     rcs = (r.get("score") or {}).get("runs") or []
     det = r.get("runs_detail") or []
     out = {}
+    pl = placement_gb(r)
     for i in (1, 2):
-        x = det[i - 1] if len(det) >= i and len(det) == len(rcs) else {}
-        dm = x.get("damage") if i <= len(rcs) else None
+        x = det[pl[i]] if pl[i] is not None and len(det) == len(rcs) else {}
+        dm = x.get("damage") if pl[i] is not None else None
         out[f"Run {i} dégâts"] = (None if dm is None else int(round(dm)), dm is not None and not (x.get("damage_exact") or x.get("damage_lu")))
     v, exact = degats_gb(r)
     lus = degats_lus(r)
@@ -200,12 +226,14 @@ def ligne(r, mode, nb_videos, gele=False):
         d["Total RC"] = total
         rcs = sc.get("runs") or []
         det = r.get("runs_detail") or []
+        pl = placement_gb(r)
         for i in (1, 2):
-            x = det[i - 1] if len(det) >= i and len(det) == len(rcs) else {}
-            d[f"Run {i}"] = etiquette_run(x, "gb") if i <= len(rcs) else None
-            d[f"Run {i} RC"] = rcs[i - 1] if i <= len(rcs) else None
+            j = pl[i]
+            x = det[j] if j is not None and len(det) == len(rcs) else {}
+            d[f"Run {i}"] = etiquette_run(x, "gb") if j is not None else None
+            d[f"Run {i} RC"] = rcs[j] if j is not None else None
             dm = x.get("damage")
-            d[f"Run {i} dégâts"] = degats_txt(dm, bool(x.get("damage_exact")), bool(x.get("damage_lu")), x.get("damage_images")) if i <= len(rcs) else None
+            d[f"Run {i} dégâts"] = degats_txt(dm, bool(x.get("damage_exact")), bool(x.get("damage_lu")), x.get("damage_images")) if j is not None else None
     if mode == "poc":
         rcs = sc.get("runs") or []
         det = r.get("runs_detail") or []
