@@ -6216,5 +6216,173 @@
       "écart OCR zone/image : total_score",
       "relu le 06/12 sur l'image gardée docs/essais/ocr/lGiP2VegAQo_balayage_237 (accueil Guild Boss coréen)"
     ]
+  },
+  {
+    "video_id": "lGiP2VegAQo",
+    "channel_id": "UCQtYfW7nKdHB0GIVUfVhx4A",
+    "channel_title": "WERAD",
+    "published_at": "2026-12-05T16:26:39Z",
+    "lang": "ko",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 102880097751894,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 228.0,
+    "stage": null,
+    "team": null,
+    "score": 206,
+    "score_source": "video-complete",
+    "exact": false,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": true,
+      "play_time": "03:00",
+      "new_record": false,
+      "player_score": 32464717513010,
+      "hunter_ranks": [
+        52851983374849,
+        1584851199711,
+        1152203877452,
+        649538420817,
+        570257489299,
+        430004333184
+      ],
+      "hunter_ranks_lus": 6,
+      "n_images": 1,
+      "successor_score": 13176541543572,
+      "successeur_present": true,
+      "gabarits": {
+        "player_score": [
+          32464717513010
+        ],
+        "hunter_rank_1": [
+          52851983374849
+        ],
+        "hunter_rank_2": [
+          1584851199711
+        ],
+        "hunter_rank_3": [
+          1152203877452
+        ],
+        "hunter_rank_4": [
+          649538420817
+        ],
+        "hunter_rank_5": [
+          489299,
+          570257489299
+        ],
+        "hunter_rank_6": [
+          333184,
+          4333184
+        ],
+        "final_score": [
+          102880097751894
+        ],
+        "successor_score": [
+          13176541543572
+        ]
+      },
+      "votes": {
+        "player_score": [
+          [
+            32464717913010,
+            1
+          ]
+        ],
+        "final_score": [
+          [
+            102880097751894,
+            1
+          ]
+        ],
+        "rage_count": [
+          [
+            206,
+            1
+          ]
+        ],
+        "play_time": [
+          [
+            "03:00",
+            1
+          ]
+        ],
+        "hunter_rank_1": [
+          [
+            52851989374849,
+            1
+          ]
+        ],
+        "hunter_rank_4": [
+          [
+            649538420817,
+            1
+          ]
+        ],
+        "hunter_rank_5": [
+          [
+            570257489299,
+            1
+          ]
+        ],
+        "hunter_rank_6": [
+          [
+            430004333184,
+            1
+          ]
+        ]
+      },
+      "rc_images": 1,
+      "final_images": 1,
+      "rc_t": {
+        "206": 228.0
+      },
+      "sequence": {
+        "rage_count": [
+          [
+            228.0,
+            206
+          ]
+        ],
+        "final_score": [
+          [
+            228.0,
+            102880097751894
+          ]
+        ]
+      },
+      "par_t": [
+        [
+          228.0,
+          {
+            "player_score": 32464717913010,
+            "final_score": 102880097751894,
+            "rage_count": 206,
+            "play_time": "03:00",
+            "hunter_rank_1": 52851989374849,
+            "hunter_rank_4": 649538420817,
+            "hunter_rank_5": 570257489299,
+            "hunter_rank_6": 430004333184
+          }
+        ]
+      ],
+      "t_debut": 228.0,
+      "t_fin": 228.0,
+      "hud_rage_count": 173,
+      "verifie_alexis": "2026-12-06"
+    },
+    "notes": [
+      "somme exacte par gabarits de chiffres : Final Score 102880097751894 (1 combinaison exacte)",
+      "somme corrigée : Rage Count lu sur une seule image",
+      "contrôle sans Hunter Rank : boss illisible",
+      "contrôle sans Hunter Rank : Rage Count lu sur une seule image",
+      "contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run",
+      "contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score",
+      "vérifié par Alexis (capture de l'écran Results (run 2, groupe 2) envoyée par Alexis, 2026-12-06)",
+      "relu le 06/12 sur l'image gardée docs/essais/ocr/lGiP2VegAQo_balayage_228 (Results coréen non reconnu au passage du PC)"
+    ]
   }
 ]

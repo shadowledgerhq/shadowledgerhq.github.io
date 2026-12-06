@@ -89,3 +89,14 @@ def test_fusion_prend_les_gabarits():
 def test_sans_opencv_ou_sans_gabarits_rien():
     assert C.lire_nombre(None) == []
     assert C.lire_nombre(cv2.imread(str(next(OCR.glob("qXP0zbsJjxw*_236_gb_results.jpg")))), tpl={}) == []
+
+
+def test_results_coreen_mal_lu_reconnu():
+    """WERAD lGiP2VegAQo t=228 : image entière mal lue (seuls « 플레이어 스코어 », « 계승자 스코어 », « 다시하기 », « 나가기 ») = Results GB ;
+    les gabarits lisent le Final Score relevé par Alexis."""
+    config = charger_config()
+    texte = (OCR / "lGiP2VegAQo_balayage_228.txt").read_text("utf-8")
+    assert ocr_ecrans.detecter(texte, config) == "gb_results_partiel"
+    assert ocr_ecrans.detecter("이번 기록 플레이어 스코어 다시하기 나가기", config) != "gb_results_partiel"
+    cand = C.candidats_image(OCR / "lGiP2VegAQo_balayage_228.jpg", config, True, tpl=_sans("lGiP2VegAQo"))
+    assert 102880097751894 in cand.get("final_score", [])       # la somme exacte se ferme à la fusion avec les lectures tesseract

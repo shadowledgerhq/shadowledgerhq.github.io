@@ -205,7 +205,7 @@ def test_v57_accueil_coreen_titre_donne_le_groupe_a_verifier_jamais_sur():
     d, r = _accueil("DARGO_Dark_102.88T_sololeveling")
     (l,) = lire(d, "gb")
     assert l["score"]["runs"] == [206] and l["confidence"] == "a_verifier" and l["rank"] is None and not l["exact"]
-    assert l["runs_detail"][0]["team"] == 2 and l["runs_detail"][0]["damage_exact"] is False and l["runs_detail"][0]["element"] is None
+    assert l["runs_detail"][0]["team"] == 2 and l["runs_detail"][0]["damage_exact"] is False and l["runs_detail"][0]["element_source"] in (None, "titre")   # 06/12 : élément du titre permis (WERAD)
     assert "pas d'écran Results : lu sur l'accueil" in l["notes"] and r["records_seuls"] == []
 
 

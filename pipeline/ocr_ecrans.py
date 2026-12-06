@@ -240,6 +240,11 @@ def detecter(texte, config=None):
         return "gb_record"
     if poc_palier.detecter(t):
         return "poc_palier"     # v40 : Results du POC refonte (Tier N Team M), valeurs lues par ancres (`pc.lire_palier`)
+    if ("플레이어스코어" in cpk or "계승자스코어" in cpk) and "다시하기" in cpk and "나가기" in cpk and "이번기록" not in cpk:
+        # 06/12 (WERAD lGiP2VegAQo t=228) : Results GB coréen dont l'image entière est mal lue (fond chargé) : « 헌터 순위 », « 최종 스코어 »,
+        # « 격노 횟수 » perdus, seuls « 플레이어 스코어 » / « 계승자 스코어 » et les boutons « 다시하기 » / « 나가기 » restent. Le POC coréen
+        # (« 이번 기록 ») est exclu. Valeurs lues par zones ; dégâts exacts seulement si la somme tombe juste.
+        return "gb_results_partiel"
     if "final score" in bas and ("hunter rank" in bas or "your points have been registered" in bas):
         return "gb_results"
     cp0 = compact(t)

@@ -61,6 +61,50 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-03-lGiP2VegAQo",
+    "week": "2026-12-03",
+    "mode": "gb",
+    "channel_id": "UCQtYfW7nKdHB0GIVUfVhx4A",
+    "player": "WERAD",
+    "channel": "WERAD",
+    "video_id": "lGiP2VegAQo",
+    "video_ids": [
+      "lGiP2VegAQo"
+    ],
+    "published_at": "2026-12-05T17:26:39+01:00",
+    "lang": "ko",
+    "score": {
+      "total": 206,
+      "runs": [
+        206
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "video-complete",
+    "exact": false,
+    "confidence": "sur",
+    "rank": 2,
+    "notes": "somme exacte par gabarits de chiffres : Final Score 102880097751894 (1 combinaison exacte); somme corrigée : Rage Count lu sur une seule image; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; vérifié par Alexis (capture de l'écran Results (run 2, groupe 2) envoyée par Alexis, 2026-12-06); relu le 06/12 sur l'image gardée docs/essais/ocr/lGiP2VegAQo_balayage_228 (Results coréen non reconnu au passage du PC); RC cohérent avec les dégâts (attendu ≈ 206); groupe 2 d'après le Personal Record (RC égal); une seule run",
+    "runs_detail": [
+      {
+        "video_id": "lGiP2VegAQo",
+        "published_at": "2026-12-05T17:26:39+01:00",
+        "t": 228.0,
+        "stage": null,
+        "team": 2,
+        "score_source": "video-complete",
+        "exact": false,
+        "damage": 102880097751894,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 1,
+        "element": "dark",
+        "element_source": "titre",
+        "hud_rage_count": 173
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-03-qXP0zbsJjxw",
     "week": "2026-12-03",
     "mode": "gb",
@@ -83,7 +127,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 2,
+    "rank": 3,
     "notes": "écart OCR zone/image : player_score; écart OCR zone/image : final_score; écart OCR zone/image : rage_count; lecture fusionnée (14 images); somme exacte par gabarits de chiffres : Final Score 96364870583862 (1 combinaison exacte) ; 3 image(s) gardée(s); RC cohérent avec les dégâts (attendu ≈ 205); une seule run",
     "runs_detail": [
       {
@@ -127,7 +171,7 @@
     "score_source": "debut-fin",
     "exact": false,
     "confidence": "sur",
-    "rank": 3,
+    "rank": 4,
     "notes": "RC rejeté du vote (inférieur au RC du HUD 160) : 5; Final Score implausible écarté : 6, 767; bandes noires : zones recalées; écart OCR zone/image : player_score; écart OCR zone/image : final_score; Final Score implausible écarté : 767; lecture fusionnée (17 images); contrôle GB : somme 36420319853175 ≠ Final Score 37905021315659; contrôle sans Hunter Rank : Final Score 37905021315659 hors de [Points HUD 36716078012799 ; × 1.02]; vérifié par Alexis (captures de l'écran Results par Alexis, 2026-12-04); une seule run",
     "runs_detail": [
       {
@@ -171,7 +215,7 @@
     "score_source": "video-complete",
     "exact": true,
     "confidence": "sur",
-    "rank": 4,
+    "rank": 5,
     "notes": "écart OCR zone/image : rage_count; lecture fusionnée (7 images); somme exacte par gabarits de chiffres : Final Score 11594437356343 (1 combinaison exacte) ; 5 image(s) gardée(s); RC cohérent avec les dégâts (attendu ≈ 167); une seule run",
     "runs_detail": [
       {
@@ -376,53 +420,6 @@
     ]
   },
   {
-    "run_id": "gb-2026-12-03-lGiP2VegAQo",
-    "week": "2026-12-03",
-    "mode": "gb",
-    "channel_id": "UCQtYfW7nKdHB0GIVUfVhx4A",
-    "player": "WERAD",
-    "channel": "WERAD",
-    "video_id": "lGiP2VegAQo",
-    "video_ids": [
-      "lGiP2VegAQo"
-    ],
-    "published_at": "2026-12-05T17:26:39+01:00",
-    "lang": "ko",
-    "score": {
-      "total": 206,
-      "runs": [
-        206
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "record",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "écart OCR zone/image : total_score; relu le 06/12 sur l'image gardée docs/essais/ocr/lGiP2VegAQo_balayage_237 (accueil Guild Boss coréen); RC cohérent avec les dégâts (attendu ≈ 206); pas d'écran Results : lu sur l'accueil Guild Boss (Personal Record), groupe 2 attribué par les dégâts du titre (102.88T) ; dégâts exacts de la run non lus; une seule run trouvée",
-    "runs_detail": [
-      {
-        "video_id": "lGiP2VegAQo",
-        "published_at": "2026-12-05T17:26:39+01:00",
-        "t": 237,
-        "stage": null,
-        "team": 2,
-        "score_source": "record",
-        "exact": false,
-        "damage": 102880000000000,
-        "damage_exact": false,
-        "damage_lu": false,
-        "element": null,
-        "element_source": null,
-        "total_score": 184100857995474,
-        "total_rage_count": 408,
-        "challenge_count": 2,
-        "time_left": "4d 9h",
-        "damage_source": "accueil"
-      }
-    ]
-  },
-  {
     "run_id": "gb-2026-12-03-CKnyudAGR8w",
     "week": "2026-12-03",
     "mode": "gb",
@@ -489,7 +486,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "bandes noires : zones recalées; lecture fusionnée (7 images); conflit de lecture : hunter_rank_1; RC cohérent avec les dégâts (attendu ≈ 185); une seule run trouvée",
+    "notes": "bandes noires : zones recalées; lecture fusionnée (7 images); conflit de lecture : hunter_rank_1; RC cohérent avec les dégâts (attendu ≈ 185); une seule run trouvée; écart improbable : à confirmer par l'écran",
     "runs_detail": [
       {
         "video_id": "G800ZYLetno",
