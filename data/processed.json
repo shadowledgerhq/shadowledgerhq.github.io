@@ -13191,13 +13191,13 @@
     "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
     "published_at": "2026-12-04T10:06:32Z",
     "first_seen": "2026-12-04",
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-06",
     "last_tri": 4,
-    "status": "termine",
+    "status": "en_cours",
     "modes": [
       "gb"
     ],
-    "pc_needed": false,
+    "pc_needed": true,
     "regles": 21,
     "pc": {
       "sous_titres": "inutile",
@@ -13209,18 +13209,16 @@
       "ecran_jeu": true,
       "hud_suite": [],
       "palier_suite": [],
-      "results_lus": [
-        [
-          200,
-          230
-        ]
-      ],
+      "results_lus": [],
       "fin_dense": true,
       "hud_amont": [],
-      "tri3": "fait",
+      "tri3": "a_faire",
       "date": "2026-12-05",
-      "tri4": "fait"
-    }
+      "tri4": "a_faire"
+    },
+    "relecture": "2026-12-06",
+    "relecture_manuelle": 5,
+    "relecture_dernier": true
   },
   "JFo8vlAR5ac": {
     "week": "2026-12-03",
@@ -13397,13 +13395,13 @@
     "channel_id": "UCXeHUviylBa-oaWln1cGBXQ",
     "published_at": "2026-12-04T14:00:31Z",
     "first_seen": "2026-12-04",
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-06",
     "last_tri": 4,
-    "status": "termine",
+    "status": "en_cours",
     "modes": [
       "poc"
     ],
-    "pc_needed": false,
+    "pc_needed": true,
     "regles": 21,
     "pc": {
       "sous_titres": "inutile",
@@ -13417,25 +13415,28 @@
       "palier_suite": [],
       "results_lus": [],
       "hud_amont": [],
-      "tri3": "fait",
+      "tri3": "a_faire",
       "date": "2026-12-05",
-      "tri4": "fait",
+      "tri4": "a_faire",
       "rotation": "fait",
       "rotation_version": 11
-    }
+    },
+    "relecture": "2026-12-06",
+    "relecture_manuelle": 5,
+    "relecture_dernier": true
   },
   "dBlrS78-zmA": {
     "week": "2026-12-03",
     "channel_id": "UCpO5zo-sI9gOFRN-kva5NmQ",
     "published_at": "2026-12-04T12:41:39Z",
     "first_seen": "2026-12-04",
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-06",
     "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "gb"
     ],
-    "pc_needed": false,
+    "pc_needed": true,
     "regles": 21,
     "pc": {
       "tri2": "fait",
@@ -13449,10 +13450,13 @@
       "results_lus": [],
       "fin_dense": true,
       "hud_amont": [],
-      "tri3": "fait",
+      "tri3": "a_faire",
       "date": "2026-12-05",
-      "tri4": "fait"
-    }
+      "tri4": "a_faire"
+    },
+    "relecture": "2026-12-06",
+    "relecture_manuelle": 5,
+    "relecture_dernier": true
   },
   "hdF_3MxNlYs": {
     "week": "2026-12-03",
@@ -13586,7 +13590,7 @@
     "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
     "published_at": "2026-12-04T23:15:13Z",
     "first_seen": "2026-12-05",
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-06",
     "last_tri": 4,
     "status": "termine",
     "modes": [
@@ -13606,11 +13610,23 @@
       "results_lus": [],
       "hud_amont": [],
       "tri3": "fait",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "tri4": "fait",
       "rotation": "fait",
-      "rotation_version": 11
-    }
+      "rotation_version": 11,
+      "hauteurs": [
+        144,
+        180,
+        240,
+        360,
+        480,
+        720,
+        1080
+      ]
+    },
+    "relecture": "2026-12-06",
+    "relecture_manuelle": 5,
+    "relecture_dernier": true
   },
   "F4PXDr63sHI": {
     "week": "2026-12-03",
@@ -13704,13 +13720,13 @@
     "channel_id": "UCZdD_hZZGOctL2QuGrL0RPg",
     "published_at": "2026-12-05T05:26:23Z",
     "first_seen": "2026-12-05",
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-06",
     "last_tri": 4,
-    "status": "termine",
+    "status": "en_cours",
     "modes": [
       "gb"
     ],
-    "pc_needed": false,
+    "pc_needed": true,
     "regles": 21,
     "pc": {
       "tri2": "fait",
@@ -13728,12 +13744,13 @@
       "hud_amont": [
         202
       ],
-      "tri3": "fait",
+      "tri3": "a_faire",
       "date": "2026-12-05",
-      "tri4": "fait"
+      "tri4": "a_faire"
     },
-    "relecture": "2026-12-05",
-    "relecture_manuelle": 4
+    "relecture": "2026-12-06",
+    "relecture_manuelle": 5,
+    "relecture_dernier": true
   },
   "xHqETYeaSxI": {
     "week": "2026-12-03",
@@ -13796,13 +13813,13 @@
     "channel_id": "UCTkimV5zcyVi7xELcCSziHQ",
     "published_at": "2026-12-05T17:30:12Z",
     "first_seen": "2026-12-05",
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-06",
     "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "gb"
     ],
-    "pc_needed": false,
+    "pc_needed": true,
     "regles": 21,
     "pc": {
       "tri2": "fait",
@@ -13817,10 +13834,13 @@
       "results_lus": [],
       "fin_dense": true,
       "hud_amont": [],
-      "tri3": "fait",
+      "tri3": "a_faire",
       "date": "2026-12-05",
-      "tri4": "fait"
-    }
+      "tri4": "a_faire"
+    },
+    "relecture": "2026-12-06",
+    "relecture_manuelle": 5,
+    "relecture_dernier": true
   },
   "ElBavHJE_zE": {
     "week": "2026-12-03",
@@ -13864,13 +13884,13 @@
     "channel_id": "UCQtYfW7nKdHB0GIVUfVhx4A",
     "published_at": "2026-12-05T16:26:39Z",
     "first_seen": "2026-12-05",
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-06",
     "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "gb"
     ],
-    "pc_needed": false,
+    "pc_needed": true,
     "regles": 21,
     "notes": [
       "ajout manuel 05/12 : titre sans « solo leveling » ni « guild boss », absent des recherches ; handle @WERAD-kor"
@@ -13886,7 +13906,13 @@
       "palier_suite": [],
       "hud_amont": [],
       "date": "2026-12-05",
-      "diagnostic_v56": "images gardées au prochain passage (écran Results non trouvé le 05/12)"
-    }
+      "diagnostic_v56": "images gardées au prochain passage (écran Results non trouvé le 05/12)",
+      "results_lus": [],
+      "tri3": "a_faire",
+      "tri4": "a_faire"
+    },
+    "relecture": "2026-12-06",
+    "relecture_manuelle": 5,
+    "relecture_dernier": true
   }
 }
