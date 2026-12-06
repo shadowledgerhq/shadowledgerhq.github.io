@@ -2,10 +2,10 @@
 
 **Tout va bien.**
 
-_Mis à jour le 06/12 08:07 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 06/12 08:32 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
-- Dernière activité : 06/12 08:07 (il y a 0 min)
+- Dernière activité : 06/12 08:07 (il y a 25 min)
 - Prochain passage attendu : 06/12 16:00 (Paris)
 - Dernier passage : début 06/12 08:07, fin 06/12 08:07 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 4 ; lues 0 ; laissées (PC en secours) 4 — rien lu : laissées aux renforts (ce PC ne lit qu'en secours)
@@ -19,13 +19,13 @@ _Mis à jour le 06/12 08:07 (Paris). Page automatique : ne pas modifier. Guide :
 - Erreurs du dernier passage : aucune
 
 ## pc boulot (renfort)
-- Dernière activité : 06/12 08:00 (il y a 6 min)
+- Dernière activité : 06/12 08:00 (il y a 31 min)
 - Prochain passage attendu : 06/12 10:00 (Paris)
-- Dernier passage : début 06/12 03:40, fin 06/12 03:46 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 2 ; lues 1 ; prises par un autre PC 1
+- Dernier passage : début 06/12 08:00, fin 06/12 08:31 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 5 ; lues 5
 - Erreurs du dernier passage : aucune
 
 ## Verrous
-- Vidéos en cours de lecture maintenant : 1
+- Vidéos en cours de lecture maintenant : 0
 - Verrous bloqués (PC éteint en route) : 1 (EN8K-p3QpGE) : ils se libèrent seuls.
 - Jeton YouTube : libre
