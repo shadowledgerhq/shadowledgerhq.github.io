@@ -13937,7 +13937,7 @@
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "notes": [
       "ajout manuel 05/12 : titre sans « solo leveling » ni « guild boss », absent des recherches ; handle @WERAD-kor"
@@ -13952,11 +13952,28 @@
       "hud_suite": [],
       "palier_suite": [],
       "hud_amont": [],
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "diagnostic_v56": "images gardées au prochain passage (écran Results non trouvé le 05/12)",
       "results_lus": [],
-      "tri3": "a_faire",
-      "tri4": "a_faire"
+      "tri3": "fait",
+      "tri4": "fait",
+      "hauteurs": [
+        144,
+        180,
+        240,
+        360,
+        480,
+        720,
+        1080
+      ],
+      "results_vides": [
+        [
+          194,
+          224
+        ]
+      ],
+      "fin_dense": true,
+      "balayage": true
     },
     "relecture": "2026-12-06",
     "relecture_manuelle": 5,
