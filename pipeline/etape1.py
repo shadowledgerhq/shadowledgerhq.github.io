@@ -75,6 +75,8 @@ def passage_recherche(d, config, week, debut, fin, gelee, instant):
             resume["non_geres"] |= set(non_geres)
             resume["provisoires"] += len(nouvelles)
             videos[vid] = {k: v for k, v in m.items() if k != "description"}
+            if scores.chapitres(m["description"]):          # 06/12 : chapitres gardés (écran Results cherché avant chaque changement)
+                videos[vid]["chapitres"] = scores.chapitres(m["description"])
             processed[vid] = {"week": week, "channel_id": m["channel_id"],
                               "published_at": m["published_at"], "first_seen": jour,
                               "updated_at": jour, "last_tri": 1, "status": "en_cours",
@@ -113,6 +115,8 @@ def relire(d, config, week, api=None, ids=None):
                 r = api.appel("videos", part="snippet", id=",".join(ids[i:i + 50]))
                 for it in r.get("items", []):
                     descriptions[it["id"]] = it.get("snippet", {}).get("description", "")
+                    if scores.chapitres(descriptions[it["id"]]):
+                        videos[it["id"]]["chapitres"] = scores.chapitres(descriptions[it["id"]])
                     if it.get("snippet", {}).get("title"):
                         videos[it["id"]]["title"] = it["snippet"]["title"]  # titre relu aussi
         except Exception as e:  # quota ou réseau : on continue avec ce qu'on a

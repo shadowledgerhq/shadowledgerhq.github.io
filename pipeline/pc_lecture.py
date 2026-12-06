@@ -462,6 +462,26 @@ def balayer_results(vid, meta, outils, config, chemin, tmp, duree_s, langs, jour
     return [], n, None
 
 
+def departs_chapitres(meta, res_t, duree_s, config):
+    """06/12 (Alexis) : beaucoup de vidéos ont des chapitres dans leur description (`meta.chapitres`, etape1). L'écran Results d'une
+    run est juste avant le chapitre suivant (Willian wJ6zC6RxXow : « 0:12 Dark Run », « 3:57 Dark Set » -> Results vers 3:50). Pour
+    chaque changement de chapitre `b` sans Results déjà lu autour, on cherche l'écran à partir de b − `gb.chapitres_avant_s` (30) :
+    fenêtre de recherche habituelle (`recherche_results_s`) puis lecture de toutes ses images. Au plus `gb.chapitres_max` (8) départs.
+    Ne change aucune règle de fiabilité : les lectures passent par la même fusion et les mêmes contrôles."""
+    gb_cfg = config.get("gb") or {}
+    if not gb_cfg.get("chapitres_actif", True) or "gb" not in (meta.get("mode_guess") or []):
+        return []
+    avant, maxi = gb_cfg.get("chapitres_avant_s", 30), gb_cfg.get("chapitres_max", 8)
+    sortie = []
+    for b, _ in (meta.get("chapitres") or [])[1:]:
+        if duree_s and b >= duree_s:
+            break
+        if b < gb_cfg.get("chapitres_debut_min_s", 60) or any(b - avant - 60 <= r <= b + 15 for r in res_t):      # aucune run finie avant 1 min
+            continue
+        sortie.append((max(0, int(b - avant)), True))
+    return sortie[:maxi]
+
+
 def departs_guides(lectures, vid, res_t, seuil_fin, config):
     """v54 : départs de recherche de l'écran Results GUIDÉS par le chrono du HUD. Un HUD de combat au chrono `c` (15 s < c <=
     `gb.chrono_guide_max_s`, 190) sans Results lu dans les `c` + 90 s qui suivent : la run finit vers t + c, on cherche l'écran

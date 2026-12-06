@@ -203,6 +203,20 @@ def masquer_chapitres(description, mode=None):
     return texte
 
 
+def chapitres(description):
+    """06/12 (Alexis) : chapitres d'une description YouTube (« 0:12 Dark Run », un par ligne), comme YouTube les lit :
+    au moins 2 lignes commençant par un horodatage, strictement croissants, le premier à 0:00. Retourne [[secondes, libellé]]
+    ou [] (pas de chapitres). Sert à chercher l'écran Results juste avant chaque changement de chapitre (pc_lecture)."""
+    res = []
+    for ligne in (description or "").splitlines():
+        m = re.match(rf"^[ \t\W_]{{0,6}}({_HORODATAGE})[ \t\-–—:|.)\]]*(.*)$", ligne)
+        if m:
+            res.append([_secondes(m.group(1)), m.group(2).strip()[:80]])
+    if len(res) < 2 or res[0][0] != 0 or any(b[0] <= a[0] for a, b in zip(res, res[1:])):
+        return []
+    return res
+
+
 def _mot_present(mot, texte):
     if mot.isascii():
         return re.search(rf"(?<![a-z0-9]){re.escape(mot)}(?![a-z0-9])", texte) is not None
