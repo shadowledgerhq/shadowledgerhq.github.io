@@ -22,9 +22,9 @@ ELEMENT_FR = {"light": "Lumière", "fire": "Feu", "water": "Eau", "wind": "Vent"
 SEMAINES_ESSAI = {"2026-11-12"}          # semaine d'essai : jamais gelée ni publiée (SPEC §6)
 CREDIT = "Scores lus sur les vidéos YouTube des joueurs cités."
 # Largeurs de colonnes (caractères)
-L = {"Run 1": 17, "Run 2": 17, "Run 1 RC": 10, "Run 2 RC": 10, "Run 1 dégâts": 22, "Run 2 dégâts": 22, "Total RC": 11,
-     "Total dégâts": 24, "Rang": 8, "Joueur": 28, "Score": 21, "Détail des runs": 46, "Dégâts": 20, "Statut": 14, "Publiée (Paris)": 17,
-     "Détail dégâts": 32, "Vidéo": 16, "Notes": 60}
+L = {"Run 1": 16, "Run 2": 16, "Run 1 RC": 13, "Run 2 RC": 13, "Run 1 dégâts": 25, "Run 2 dégâts": 25, "Total RC": 13,
+     "Total dégâts": 27, "Rang": 9, "Joueur": 24, "Score": 21, "Détail des runs": 46, "Dégâts": 20, "Statut": 16, "Publiée (Paris)": 17,
+     "Détail dégâts": 30, "Vidéo": 16, "Notes": 60}
 HAUTEUR = 24         # hauteur d'une ligne de données (points) ; plus haute seulement si « Détail des runs » passe à la ligne
 # Palette (hex sans #)
 NUIT, PANNEAU, PANNEAU2, ENTETE, TOP10 = "0B0E1A", "121830", "181F3D", "1E1B4B", "261C5C"
@@ -358,16 +358,17 @@ def exporter(semaine, sortie=None, racine=RACINE):
                 c.fill, c.font = fond(NUIT), police()
         ws.sheet_view.showGridLines = False
 
-    def banniere(ws, colonnes, titre, sous):
+    def banniere(ws, colonnes, titre, sous, fusion=True):
         for r_ in (1, 2):
-            ws.merge_cells(start_row=r_, start_column=1, end_row=r_, end_column=colonnes)
+            if fusion:
+                ws.merge_cells(start_row=r_, start_column=1, end_row=r_, end_column=colonnes)
         ws["A1"], ws["A2"] = "⚔  SHADOW LEDGER  ·  " + titre, sous
         ws["A1"].font, ws["A2"].font = police(BLEU, 20, True), police(SOURD, 11, i=True)
         ws["A1"].alignment = Alignment(horizontal="left", vertical="center", indent=2)
         ws["A2"].alignment = Alignment(horizontal="left", vertical="center", indent=2)
         for c in range(1, colonnes + 1):
             ws.cell(3, c).fill = fond(VIOLET)
-        ws.row_dimensions[1].height, ws.row_dimensions[2].height, ws.row_dimensions[3].height = 40, 22, 4
+        ws.row_dimensions[1].height, ws.row_dimensions[2].height, ws.row_dimensions[3].height, ws.row_dimensions[4].height = 32, 20, 4, 6
 
     def fusionne_centre(ws, r_, c1, c2, texte, f):
         ws.merge_cells(start_row=r_, start_column=c1, end_row=r_, end_column=c2)
@@ -428,16 +429,24 @@ def exporter(semaine, sortie=None, racine=RACINE):
         marge = 2
         n = len(cols) + 2
         lignes = lignes_mode(runs, mode, gele, couvert)
+        # 06/12 (Alexis) : sûrs d'abord (rang 1..n), puis les « À vérifier » sous un séparateur, sans rang. Ordre interne inchangé ; statuts inchangés.
+        sures = [d for d in lignes if d["_sur"]]
+        prov = [d for d in lignes if not d["_sur"]]
+        for i, d in enumerate(sures, 1):
+            d["Rang"], d["_commun"] = i, False
+        for d in prov:
+            d["Rang"], d["_commun"] = None, False
+        lignes = sures + prov
         peindre(ws, len(lignes) + 40, 30)
-        banniere(ws, n, _nom_onglet(cle), _semaine_txt(semaine) + ("   ·   ESSAI — non publié" if semaine in SEMAINES_ESSAI else ""))
+        banniere(ws, n, _nom_onglet(cle), _semaine_txt(semaine) + ("   ·   ESSAI — non publié" if semaine in SEMAINES_ESSAI else ""), fusion=False)
         ws.column_dimensions["A"].width = ws.column_dimensions[lettre(n)].width = marge
         for i, w in enumerate(larg, 2):
             ws.column_dimensions[lettre(i)].width = w
         for j, t in enumerate(cols, 2):
             c = ws.cell(5, j, t if not t.startswith("Vidéo ") else t)
-            c.font, c.fill, c.alignment = police(BLEU, 11, True), fond(ENTETE), centre
+            c.font, c.fill, c.alignment = police(BLEU, 11, True), fond(ENTETE), Alignment(horizontal="left", vertical="center", indent=1)
             c.border = Border(bottom=Side(style="medium", color=VIOLET))
-        ws.row_dimensions[5].height = 26
+        ws.row_dimensions[5].height = 30
         k = 6
         if not lignes:
             fusionne_centre(ws, 7, 2, n - 1, "Aucune run cette semaine pour ce classement." if mode == "hotm" else "Aucune donnée cette semaine.",
@@ -445,9 +454,9 @@ def exporter(semaine, sortie=None, racine=RACINE):
         separe = False
         classes = 0
         for d in lignes:
-            if d["Rang"] is None and not separe and not d.get("_commun"):
+            if d["Rang"] is None and not separe and not d.get("_commun") and classes > 0:
                 separe = True
-                fusionne_centre(ws, k, 2, n - 1, "À vérifier", police(AMBRE, 12, True))
+                fusionne_centre(ws, k, 2, n - 1, "À vérifier — non classées (valeurs provisoires ou non contrôlées)", police(AMBRE, 12, True))
                 for c in range(2, n):
                     ws.cell(k, c).fill, ws.cell(k, c).border = fond(ENTETE), Border(top=Side(style="thin", color=AMBRE))
                 ws.row_dimensions[k].height = 24
@@ -464,7 +473,9 @@ def exporter(semaine, sortie=None, racine=RACINE):
                         c.number_format = '"≈ "#,##0' if approx else "#,##0"
                 c.fill = fond(TOP10 if top10 else (PANNEAU if k % 2 == 0 else PANNEAU2))
                 c.border = Border(bottom=trait, left=Side(style="thick", color=VIOLET) if (top10 and j == 2) else None)
-                c.font = police(TEXTE if sur else SOURD, 11, t in ("Rang", "Joueur", "Score", "Total RC") and sur, not sur)
+                c.font = police(TEXTE if sur else "C3CAE0", 11, t in ("Rang", "Joueur", "Score", "Total RC") and sur)
+                if t in ("Run 1", "Run 2") and str(d.get(t) or "").endswith("(titre)"):
+                    c.font = police("E0B25A", 11, False, True)          # élément déduit du titre seul : ambre italique (≠ élément lu à l'écran)
                 c.alignment = Alignment(vertical="center", horizontal="center", wrap_text=t == "Détail des runs")
                 if t in ("Notes", "Détail dégâts"):
                     c.alignment = Alignment(vertical="center", horizontal="left", indent=1)
@@ -492,7 +503,7 @@ def exporter(semaine, sortie=None, racine=RACINE):
                         c.number_format = "#,##0"
                 elif t in ("Total RC", "Run 1 RC", "Run 2 RC") and isinstance(c.value, (int, float)):
                     c.number_format = '0" RC"'
-            if rang in PODIUM:
+            if rang in PODIUM and sur:
                 medaille, couleur = PODIUM[rang]
                 ws.cell(k, 2).value = f"{medaille} {rang}"
                 for j in (2, 3, 4):
@@ -502,7 +513,7 @@ def exporter(semaine, sortie=None, racine=RACINE):
             long = len(str(d.get("Détail des runs") or "")) / 44
             ws.row_dimensions[k].height = HAUTEUR if long <= 1 else HAUTEUR + 15 * int(long)
             k += 1
-        ws.freeze_panes = "D6"                                    # en-tête + Rang/Joueur figés
+        ws.freeze_panes = "A6"                                    # en-tête figé seulement (pas de trait vertical de volet)
         ws.auto_filter.ref = f"B5:{lettre(n - 1)}{max(k - 1, 6)}"
         ws.print_title_rows = "5:5"
         ws.print_area = f"A1:{lettre(n)}{max(k, 8)}"
@@ -516,7 +527,7 @@ def exporter(semaine, sortie=None, racine=RACINE):
     larg = [60, 30, 22, 60]
     marge = 2
     peindre(ws, len(rejetees) + 40, 30)
-    banniere(ws, len(cols) + 2, "Vidéos rejetées", _semaine_txt(semaine))
+    banniere(ws, len(cols) + 2, "Vidéos rejetées", _semaine_txt(semaine), fusion=False)
     ws.column_dimensions["A"].width = ws.column_dimensions[lettre(len(cols) + 2)].width = marge
     for i, w in enumerate(larg, 2):
         ws.column_dimensions[lettre(i)].width = w
