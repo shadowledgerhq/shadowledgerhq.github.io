@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-03 — passage classement — 2026-12-06 02:18 (Paris)
+# Rapport — semaine 2026-12-03 — passage classement — 2026-12-06 03:04 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -9,11 +9,12 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Erreurs bloquantes : crash : ImportError : cannot import name 'raison_zero' from 'pc_rapport' (C:\Users\<utilisateur>\shadowledgerhq.github.io\pipeline\pc_rapport.py)
 - Lancement : planificateur
 
-- Semaine : 18 en cours (dont 0 pour le PC), 12 terminée(s), 22 rejetée(s)
-- Classements : gb 8, poc 2
+- Semaine : 18 en cours (dont 2 pour le PC), 12 terminée(s), 22 rejetée(s)
+- Classements : gb 9, poc 2
 
-## À vérifier (4)
+## À vérifier (5)
 - gb · Black Thunder X · 189 · CKnyudAGR8w · format non standard; dégâts inconnus : Final Score illisible ; HUD déduit à t=195 (chrono 0,33) = 40 047 997 691 312, donc ≥ 40,05 T (non exact); lecture fusionnée (3 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score illisible; contrôle sans Hunter Rank : Play Time illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); une seule run trouvée
+- gb · Antares leveling  · 185 · G800ZYLetno · bandes noires : zones recalées; lecture fusionnée (7 images); conflit de lecture : hunter_rank_1; RC cohérent avec les dégâts (attendu ≈ 185); une seule run trouvée
 - gb · HS Retro Gaming · 30 · ElBavHJE_zE · écart OCR zone/image : player_score; lecture fusionnée (6 images); conflit de lecture : hunter_rank_6; une seule run trouvée
 - poc · SNG · 16800000 · w-tQkCqCdhg · palier et % du titre
 - poc · The Phoenix Domain · 4000000 · DXwhRATQRrM · palier du titre : clear; autre mode probable : le titre cite « deep containment zone » (preuve d'écran manquante, à vérifier)
