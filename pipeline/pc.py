@@ -11,6 +11,7 @@ PC éteint : rien n'est perdu, le passage suivant reprend ce qui est `en_cours`.
 Outils externes : git, yt-dlp (obligatoires), ffmpeg + tesseract (tris 3-4), whisper (facultatif). Python >= 3.9, `pip install tzdata` sous Windows.
 """
 import argparse
+import contextlib
 import hashlib
 import html
 import json
@@ -21,6 +22,7 @@ import struct
 import subprocess
 import sys
 import tempfile
+import threading
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -338,6 +340,28 @@ class Outils:
         with self.jeton(self.journal, signaler):
             return self._lancer(cmd, timeout)
 
+    @contextlib.contextmanager
+    def _battement(self, cmd, pas_s=None):
+        """06/12 : un outil externe long (yt-dlp, ffmpeg, tesseract) écrit « … en cours depuis N min » au journal toutes les `pas_s`
+        secondes (défaut 60), pour distinguer un écran lent d'un écran bloqué. Rien avec des outils simulés (tests)."""
+        pas_s = pas_s or self.cfg.get("battement_s", 60)
+        if self.executer is not subprocess.run or not pas_s:
+            yield
+            return
+        fin, t0, nom = threading.Event(), time.monotonic(), Path(str(cmd[0])).stem
+        def boucle():
+            while not fin.wait(pas_s):
+                try:
+                    self.journal(f"  … {nom} en cours depuis {int((time.monotonic() - t0) // 60)} min")
+                except Exception:
+                    pass
+        th = threading.Thread(target=boucle, daemon=True)
+        th.start()
+        try:
+            yield
+        finally:
+            fin.set()
+
     def _lancer(self, cmd, timeout, env=None):
         if self.executer is subprocess.run:
             trouve = trouver_outil(cmd[0])
@@ -347,8 +371,9 @@ class Outils:
             if Path(cmd[0]).stem.lower() == "ffmpeg" and self.cfg.get("ffmpeg_threads"):       # PC faible : moins de threads (pc_local.json)
                 cmd = [cmd[0], "-threads", str(self.cfg["ffmpeg_threads"]), *cmd[1:]]
         # UTF-8 explicite : sous Windows, text=True seul décode en cp1252 et abîme le coréen lu par tesseract
-        r = self.executer(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", stdin=subprocess.DEVNULL,
-                          timeout=timeout, **({"env": env} if env else {}))
+        with self._battement(cmd):
+            r = self.executer(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", stdin=subprocess.DEVNULL,
+                              timeout=timeout, **({"env": env} if env else {}))
         if r.returncode != 0:
             raise RuntimeError(f"{cmd[0]} code {r.returncode} : {message_erreur(r.stderr)}")
         return r.stdout
