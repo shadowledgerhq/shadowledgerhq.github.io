@@ -75,7 +75,7 @@ def test_fichier():
         wb = openpyxl.load_workbook(ex.exporter("2026-11-12", racine=tmp))
         assert wb.sheetnames == ["Shadow Ledger", "POC", "BOT", "GB", "Rejetées"]
         poc_ws = wb["POC"]
-        assert poc_ws["D6"].value == 20 * 10**12 and poc_ws["D6"].number_format == "#,##0" and poc_ws["E6"].value.startswith("? :")      # entier complet
+        assert poc_ws["D6"].value == 20 * 10**12 and poc_ws["D6"].number_format == "#,##0" and poc_ws["E6"].value == "?" and poc_ws["F6"].value == "20 000 000 000 000"      # entier complet
         valeurs = [poc_ws.cell(k, 2).value for k in range(6, 22)]
         assert not any(str(v).startswith("À vérifier") for v in valeurs)                        # 06/12 : tableau unique, pas de séparateur
         assert "Prov" in [str(c.value) for row in poc_ws.iter_rows(min_row=6) for c in row if c.value]
@@ -116,3 +116,11 @@ def test_gb_nombres_reels_et_detail():
     assert l["_num"]["Run 1 dégâts"] == (97203285808788, False) and l["_num"]["Run 2 dégâts"] == (15500000000000, True)
     assert l["Détail dégâts"] == "R1 lu (1) · R2 ≈ arrondi"
     assert l["_num"]["Total dégâts"][1] is True
+
+
+def test_poc_une_colonne_par_run():
+    r = {"mode": "poc", "score": {"total": 389, "unit": "points", "runs": [198, 191]},
+         "runs_detail": [{"element": "dark"}, {"element": "fire"}]}
+    d = ex.ligne(r, "poc", 1)
+    assert (d["Run 1"], d["Run 1 score"], d["Run 2"], d["Run 2 score"]) == ("Ténèbres", "198", "Feu", "191")
+    assert ex.colonnes_mode("poc", 1)[:7] == ["Rang", "Joueur", "Score", "Run 1", "Run 1 score", "Run 2", "Run 2 score"]

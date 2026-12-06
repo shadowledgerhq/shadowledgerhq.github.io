@@ -24,7 +24,7 @@ CREDIT = "Scores lus sur les vidéos YouTube des joueurs cités."
 # Largeurs de colonnes (caractères)
 L = {"Run 1": 16, "Run 2": 16, "Run 1 RC": 12, "Run 2 RC": 12, "Run 1 dégâts": 23, "Run 2 dégâts": 23, "Total RC": 12,
      "Total dégâts": 24, "Rang": 9, "Joueur": 20, "Score": 18, "Détail des runs": 46, "Dégâts": 20, "Statut": 15, "Publiée (Paris)": 19,
-     "Détail dégâts": 22, "Vidéo": 14, "Notes": 70}
+     "Détail dégâts": 22, "Run 1 score": 14, "Run 2 score": 14, "Vidéo": 14, "Notes": 70}
 CIBLE = 250          # largeur visée (caractères) : Rang → Notes remplissent un écran 1920 px à 100 %
 HAUTEUR = 26         # hauteur d'une ligne de données (points) ; plus haute seulement si « Détail des runs » passe à la ligne
 # Palette (hex sans #)
@@ -117,6 +117,7 @@ def joueur(r):
     return f"{nom} ({pseudo})" if r.get("mode") == "bot" and pseudo else nom
 
 
+COLS_POC = ["Run 1", "Run 1 score", "Run 2", "Run 2 score"]      # 06/12 : POC, un seul élément par colonne de run
 COLS_GB = ["Run 1", "Run 1 RC", "Run 1 dégâts", "Run 2", "Run 2 RC", "Run 2 dégâts", "Total RC", "Total dégâts"]
 
 
@@ -175,7 +176,7 @@ def degats_txt(v, exact, lu=False, images=None):
 
 
 def colonnes_mode(mode, nb_videos, avec_detail=True):
-    cols = ["Rang", "Joueur"] + (COLS_GB if mode == "gb" else ["Score"] + (["Détail des runs"] if avec_detail else [])) + ["Statut"] + (["Détail dégâts"] if mode == "gb" else []) + ["Publiée (Paris)"]
+    cols = ["Rang", "Joueur"] + (COLS_GB if mode == "gb" else ["Score"] + (COLS_POC if avec_detail and mode == "poc" else ["Détail des runs"] if avec_detail else [])) + ["Statut"] + (["Détail dégâts"] if mode == "gb" else []) + ["Publiée (Paris)"]
     cols += ["Vidéo"] + [f"Vidéo {i}" for i in range(2, nb_videos + 1)] + ["Notes"]
     return cols
 
@@ -205,6 +206,13 @@ def ligne(r, mode, nb_videos, gele=False):
             d[f"Run {i} RC"] = rcs[i - 1] if i <= len(rcs) else None
             dm = x.get("damage")
             d[f"Run {i} dégâts"] = degats_txt(dm, bool(x.get("damage_exact")), bool(x.get("damage_lu")), x.get("damage_images")) if i <= len(rcs) else None
+    if mode == "poc":
+        rcs = sc.get("runs") or []
+        det = r.get("runs_detail") or []
+        for i in (1, 2):
+            x = det[i - 1] if len(det) >= i and len(det) == len(rcs) else {}
+            d[f"Run {i}"] = etiquette_run(x, "poc") if i <= len(rcs) else None
+            d[f"Run {i} score"] = valeur_run(rcs[i - 1], sc.get("unit")) if i <= len(rcs) else None
     ids = list(r.get("video_ids") or ([r["video_id"]] if r.get("video_id") else []))
     for i in range(nb_videos):
         d["Vidéo" if i == 0 else f"Vidéo {i + 1}"] = f"https://www.youtube.com/watch?v={ids[i]}" if i < len(ids) else None
@@ -480,7 +488,7 @@ def exporter(semaine, sortie=None, racine=RACINE):
             classes += rang is not None
             for j, t in enumerate(cols, 2):
                 c = ws.cell(k, j, d.get(t))
-                if c.value is None and (t in COLS_GB or t == "Score" or t.startswith("Vidéo")):
+                if c.value is None and (t in COLS_GB or t in COLS_POC or t == "Score" or t.startswith("Vidéo")):
                     c.value = "—"                                          # vide uniforme (run 2 absente, valeur inconnue)
                 if mode == "gb" and t in d.get("_num", {}):          # nombre réel (tri/filtre) ; la fiabilité est dans « Détail dégâts »
                     nb_, approx = d["_num"][t]
