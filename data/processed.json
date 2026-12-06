@@ -13066,12 +13066,7 @@
         529
       ],
       "palier_suite": [],
-      "results_lus": [
-        [
-          508,
-          587
-        ]
-      ],
+      "results_lus": [],
       "hud_amont": [
         230,
         534
@@ -13081,11 +13076,22 @@
       "tri4": "fait",
       "rotation": "fait",
       "rotation_version": 11,
-      "fin_dense": true,
-      "essais": 1
+      "essais": 1,
+      "hauteurs": [
+        144,
+        180,
+        240,
+        360,
+        480,
+        720,
+        1080,
+        1440,
+        2160
+      ],
+      "fin_dense": true
     },
-    "relecture": "2026-12-05",
-    "relecture_manuelle": 4
+    "relecture": "2026-12-06",
+    "relecture_manuelle": 9
   },
   "NnCFeUoe-Ng": {
     "week": "2026-12-03",
@@ -13246,11 +13252,11 @@
     "first_seen": "2026-12-04",
     "updated_at": "2026-12-06",
     "last_tri": 4,
-    "status": "termine",
+    "status": "en_cours",
     "modes": [
       "gb"
     ],
-    "pc_needed": false,
+    "pc_needed": true,
     "regles": 21,
     "pc": {
       "tri2": "fait",
@@ -13262,16 +13268,15 @@
       "hud_suite": [],
       "palier_suite": [],
       "results_lus": [],
-      "fin_dense": true,
       "hud_amont": [],
-      "tri3": "fait",
+      "tri3": "a_faire",
       "date": "2026-12-05",
-      "tri4": "fait",
+      "tri4": "a_faire",
       "rotation": "fait",
       "rotation_version": 11
     },
-    "relecture": "2026-12-05",
-    "relecture_manuelle": 4
+    "relecture": "2026-12-06",
+    "relecture_manuelle": 9
   },
   "Zsw1-J78XRw": {
     "week": "2026-12-03",
@@ -13356,13 +13361,13 @@
     "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
     "published_at": "2026-12-04T01:22:35Z",
     "first_seen": "2026-12-04",
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-06",
     "last_tri": 4,
-    "status": "termine",
+    "status": "en_cours",
     "modes": [
       "gb"
     ],
-    "pc_needed": false,
+    "pc_needed": true,
     "regles": 21,
     "pc": {
       "tri2": "fait",
@@ -13375,25 +13380,19 @@
         474
       ],
       "palier_suite": [],
-      "results_lus": [
-        [
-          220,
-          279
-        ]
-      ],
-      "fin_dense": true,
+      "results_lus": [],
       "hud_amont": [
         496,
         220
       ],
-      "tri3": "fait",
+      "tri3": "a_faire",
       "date": "2026-12-05",
-      "tri4": "fait",
+      "tri4": "a_faire",
       "rotation": "fait",
       "rotation_version": 11
     },
-    "relecture": "2026-12-05",
-    "relecture_manuelle": 4
+    "relecture": "2026-12-06",
+    "relecture_manuelle": 9
   },
   "kvy5Er7EP8Y": {
     "week": "2026-12-03",
@@ -13966,7 +13965,7 @@
     "modes": [
       "gb"
     ],
-    "pc_needed": false,
+    "pc_needed": true,
     "regles": 21,
     "notes": [
       "ajout manuel 05/12 : titre sans « solo leveling » ni « guild boss », absent des recherches ; handle @WERAD-kor"
@@ -13984,8 +13983,8 @@
       "date": "2026-12-06",
       "diagnostic_v56": "images gardées au prochain passage (écran Results non trouvé le 05/12)",
       "results_lus": [],
-      "tri3": "fait",
-      "tri4": "fait",
+      "tri3": "a_faire",
+      "tri4": "a_faire",
       "hauteurs": [
         144,
         180,
@@ -13994,18 +13993,10 @@
         480,
         720,
         1080
-      ],
-      "results_vides": [
-        [
-          194,
-          224
-        ]
-      ],
-      "fin_dense": true,
-      "balayage": true
+      ]
     },
     "relecture": "2026-12-06",
-    "relecture_manuelle": 5,
+    "relecture_manuelle": 9,
     "relecture_dernier": true
   }
 }
