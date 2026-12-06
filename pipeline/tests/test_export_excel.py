@@ -52,7 +52,7 @@ def test_ordre_et_lignes():
     mixte = bot + [run("bot", "Z", 99.0, "seconds", rang=1)]
     assert [l["Joueur"] for l in ex.lignes_mode(mixte, "bot")] == ["B", "C", "A", "Z"] and [l["Joueur"] for l in ex.lignes_mode(gb, "gb")] == ["B", "A"]
     deux = [run("gb", "A", 10, "rage_count", "a_verifier", video_ids=["x", "y"])]
-    assert ex.colonnes_mode("gb", 2) == ["Rang", "Joueur", "Run 1", "Run 1 RC", "Run 1 dégâts", "Run 2", "Run 2 RC", "Run 2 dégâts", "Total RC", "Total dégâts", "Statut", "Publiée (Paris)", "Vidéo", "Vidéo 2", "Notes"]
+    assert ex.colonnes_mode("gb", 2) == ["Rang", "Joueur", "Run 1", "Run 1 RC", "Run 1 dégâts", "Run 2", "Run 2 RC", "Run 2 dégâts", "Total RC", "Total dégâts", "Statut", "Détail dégâts", "Publiée (Paris)", "Vidéo", "Vidéo 2", "Notes"]
     assert ex.lignes_mode(deux, "gb")[0]["Vidéo 2"].endswith("/watch?v=y") and ex.lignes_mode(deux, "gb", gele=True)[0]["Statut"] == "Non vérifié"
 
 
@@ -105,3 +105,14 @@ def test_degats_lus_a_l_ecran_affiches_en_entier():
     assert ex.ligne(r, "gb", 1)["Run 1 dégâts"].startswith("≈ 96,30 T")
     r["runs_detail"] = [{"damage": None}]
     assert ex.ligne(r, "gb", 1)["Run 1 dégâts"] == "—"
+
+
+def test_gb_nombres_reels_et_detail():
+    """Affichage v57 : dégâts GB = nombres réels (format #,##0), fiabilité séparée dans « Détail dégâts »."""
+    r = run("gb", "W", 407, "rage_count", "sur", runs=[205, 202])
+    r["runs_detail"] = [{"damage": 97203285808788, "damage_exact": False, "damage_lu": True, "damage_images": 1},
+                        {"damage": 15.5e12, "damage_exact": False, "damage_lu": False}]
+    l = ex.ligne(r, "gb", 1)
+    assert l["_num"]["Run 1 dégâts"] == (97203285808788, False) and l["_num"]["Run 2 dégâts"] == (15500000000000, True)
+    assert l["Détail dégâts"] == "R1 lu (1 img) · R2 ≈ arrondi"
+    assert l["_num"]["Total dégâts"][1] is True

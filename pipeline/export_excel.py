@@ -22,10 +22,10 @@ ELEMENT_FR = {"light": "Lumière", "fire": "Feu", "water": "Eau", "wind": "Vent"
 SEMAINES_ESSAI = {"2026-11-12"}          # semaine d'essai : jamais gelée ni publiée (SPEC §6)
 CREDIT = "Scores lus sur les vidéos YouTube des joueurs cités."
 # Largeurs de colonnes (caractères)
-L = {"Run 1": 12, "Run 2": 12, "Run 1 RC": 11, "Run 2 RC": 11, "Run 1 dégâts": 26, "Run 2 dégâts": 26, "Total RC": 12,
-     "Total dégâts": 28, "Rang": 11, "Joueur": 26, "Score": 21, "Détail des runs": 38, "Dégâts": 20, "Statut": 15, "Publiée (Paris)": 17,
-     "Vidéo": 18, "Notes": 58}
-CIBLE = 218          # largeur visée (caractères) d'une fenêtre Excel courante : les marges centrent le tableau
+L = {"Run 1": 17, "Run 2": 17, "Run 1 RC": 10, "Run 2 RC": 10, "Run 1 dégâts": 22, "Run 2 dégâts": 22, "Total RC": 11,
+     "Total dégâts": 24, "Rang": 8, "Joueur": 28, "Score": 21, "Détail des runs": 46, "Dégâts": 20, "Statut": 14, "Publiée (Paris)": 17,
+     "Détail dégâts": 32, "Vidéo": 16, "Notes": 60}
+HAUTEUR = 24         # hauteur d'une ligne de données (points) ; plus haute seulement si « Détail des runs » passe à la ligne
 # Palette (hex sans #)
 NUIT, PANNEAU, PANNEAU2, ENTETE, TOP10 = "0B0E1A", "121830", "181F3D", "1E1B4B", "261C5C"
 VIOLET, BLEU, OR, ARGENT, BRONZE, TEXTE, SOURD = "7C3AED", "38BDF8", "F5C542", "C0C8D8", "CD7F32", "E5E9F5", "7F88A8"
@@ -119,6 +119,48 @@ def joueur(r):
 COLS_GB = ["Run 1", "Run 1 RC", "Run 1 dégâts", "Run 2", "Run 2 RC", "Run 2 dégâts", "Total RC", "Total dégâts"]
 
 
+def fiabilite_degats(r):
+    """Texte court de fiabilité des dégâts GB (colonne « Détail dégâts »), séparé des valeurs numériques :
+    `R1 lu (1 img) · R2 exact` (lu = lu à l'écran, non recoupé). Ne change aucune donnée."""
+    rcs = (r.get("score") or {}).get("runs") or []
+    det = r.get("runs_detail") or []
+    if len(det) != len(rcs):
+        return ""
+    out = []
+    for i, x in enumerate(det[:2], 1):
+        if x.get("damage") is None:
+            t = "inconnu"
+        elif x.get("damage_exact"):
+            t = "exact"
+        elif x.get("damage_lu"):
+            n = x.get("damage_images")
+            t = "lu" + (f" ({n} img)" if n else "")          # lu à l'écran, non recoupé
+        else:
+            t = "≈ arrondi"
+        out.append(f"R{i} {t}")
+    return " · ".join(out)
+
+
+def degats_num(r):
+    """Valeurs numériques GB pour Excel : {colonne: (nombre|None, approx)} ; approx=True -> affiché `≈ 1 234` (arrondi titre/HUD)."""
+    rcs = (r.get("score") or {}).get("runs") or []
+    det = r.get("runs_detail") or []
+    out = {}
+    for i in (1, 2):
+        x = det[i - 1] if len(det) >= i and len(det) == len(rcs) else {}
+        dm = x.get("damage") if i <= len(rcs) else None
+        out[f"Run {i} dégâts"] = (None if dm is None else int(round(dm)), dm is not None and not (x.get("damage_exact") or x.get("damage_lu")))
+    v, exact = degats_gb(r)
+    lus = degats_lus(r)
+    if exact:
+        out["Total dégâts"] = (int(v), False)
+    elif lus is not None:
+        out["Total dégâts"] = (int(lus), False)
+    else:
+        out["Total dégâts"] = (None if v is None else int(round(v)), v is not None)
+    return out
+
+
 def degats_txt(v, exact, lu=False, images=None):
     """Dégâts exacts : entier complet ; lus en entier à l'écran mais non recoupés : `97 203 285 808 788 (lu, 1 image)` ; sinon
     `≈ 15,31 T (arrondi)` (titre, HUD) ; inconnu `—`."""
@@ -132,7 +174,7 @@ def degats_txt(v, exact, lu=False, images=None):
 
 
 def colonnes_mode(mode, nb_videos):
-    cols = ["Rang", "Joueur"] + (COLS_GB if mode == "gb" else ["Score", "Détail des runs"]) + ["Statut", "Publiée (Paris)"]
+    cols = ["Rang", "Joueur"] + (COLS_GB if mode == "gb" else ["Score", "Détail des runs"]) + ["Statut"] + (["Détail dégâts"] if mode == "gb" else []) + ["Publiée (Paris)"]
     cols += ["Vidéo"] + [f"Vidéo {i}" for i in range(2, nb_videos + 1)] + ["Notes"]
     return cols
 
@@ -151,6 +193,8 @@ def ligne(r, mode, nb_videos, gele=False):
         lus = degats_lus(r)
         d["Total dégâts"] = degats_txt(v, exact) if exact or lus is None else f"{entier_espaces(lus)} (lu, non recoupé)"
         d["_degats_exact"] = exact
+        d["_num"] = degats_num(r)
+        d["Détail dégâts"] = fiabilite_degats(r)
         d["Total RC"] = total
         rcs = sc.get("runs") or []
         det = r.get("runs_detail") or []
@@ -319,7 +363,8 @@ def exporter(semaine, sortie=None, racine=RACINE):
             ws.merge_cells(start_row=r_, start_column=1, end_row=r_, end_column=colonnes)
         ws["A1"], ws["A2"] = "⚔  SHADOW LEDGER  ·  " + titre, sous
         ws["A1"].font, ws["A2"].font = police(BLEU, 20, True), police(SOURD, 11, i=True)
-        ws["A1"].alignment = ws["A2"].alignment = centre
+        ws["A1"].alignment = Alignment(horizontal="left", vertical="center", indent=2)
+        ws["A2"].alignment = Alignment(horizontal="left", vertical="center", indent=2)
         for c in range(1, colonnes + 1):
             ws.cell(3, c).fill = fond(VIOLET)
         ws.row_dimensions[1].height, ws.row_dimensions[2].height, ws.row_dimensions[3].height = 40, 22, 4
@@ -380,7 +425,7 @@ def exporter(semaine, sortie=None, racine=RACINE):
         nb = max([len(r.get("video_ids") or [1]) for r in runs] + [1])
         cols = colonnes_mode(mode, nb)
         larg = [L.get(c, L["Vidéo"] if c.startswith("Vidéo") else 20) for c in cols]
-        marge = max(3, (CIBLE - sum(larg)) / 2)
+        marge = 2
         n = len(cols) + 2
         lignes = lignes_mode(runs, mode, gele, couvert)
         peindre(ws, len(lignes) + 40, 30)
@@ -412,18 +457,30 @@ def exporter(semaine, sortie=None, racine=RACINE):
             classes += rang is not None
             for j, t in enumerate(cols, 2):
                 c = ws.cell(k, j, d.get(t))
+                if mode == "gb" and t in d.get("_num", {}):          # nombre réel (tri/filtre) ; la fiabilité est dans « Détail dégâts »
+                    nb_, approx = d["_num"][t]
+                    c.value = nb_ if nb_ is not None else "—"
+                    if nb_ is not None:
+                        c.number_format = '"≈ "#,##0' if approx else "#,##0"
                 c.fill = fond(TOP10 if top10 else (PANNEAU if k % 2 == 0 else PANNEAU2))
                 c.border = Border(bottom=trait, left=Side(style="thick", color=VIOLET) if (top10 and j == 2) else None)
                 c.font = police(TEXTE if sur else SOURD, 11, t in ("Rang", "Joueur", "Score", "Total RC") and sur, not sur)
-                c.alignment = Alignment(vertical="center", horizontal="center", wrap_text=t in ("Détail des runs", "Notes", "Joueur"))
+                c.alignment = Alignment(vertical="center", horizontal="center", wrap_text=t == "Détail des runs")
+                if t in ("Notes", "Détail dégâts"):
+                    c.alignment = Alignment(vertical="center", horizontal="left", indent=1)
+                elif t == "Joueur":
+                    c.alignment = Alignment(vertical="center", horizontal="left", indent=1)
+                elif t.endswith("dégâts") or t == "Score":
+                    c.alignment = Alignment(vertical="center", horizontal="right", indent=1)
                 if t.startswith("Vidéo"):
                     if d.get(t):
                         c.hyperlink, c.value, c.font = d[t], "▶ Voir la vidéo", lien
                 elif t == "Statut":
                     c.value, c.font = (("✔ Sûr", police(VERT, 11, True)) if sur
-                                       else (d[t], police(AMBRE, 11, False, True)) if d[t] == "À vérifier" else (d[t], police(ROUGE, 11, False, True)))
+                                       else (d[t], police(AMBRE, 11, True)) if d[t] == "À vérifier" else (d[t], police(ROUGE, 11, True)))
                     if sur is False:
                         c.value = "⚠ " + d[t]
+                    c.fill = fond("0F3D2E" if sur else ("4A3508" if d[t] == "À vérifier" else "4A1515"))
                 elif t == "Score" and isinstance(c.value, (int, float)):
                     u = d["_unite"]
                     if u == "seconds":
@@ -442,10 +499,12 @@ def exporter(semaine, sortie=None, racine=RACINE):
                     ws.cell(k, j).font = police(couleur, 12, True)
             elif rang is None:
                 ws.cell(k, 2).value = "—"
-            long = max(len(str(d.get("Notes") or "")) / 58, len(str(d.get("Détail des runs") or "")) / 36, len(str(d.get("Joueur") or "")) / 24)
-            ws.row_dimensions[k].height = 22 if long <= 1 else 22 + 15 * (int(long))
+            long = len(str(d.get("Détail des runs") or "")) / 44
+            ws.row_dimensions[k].height = HAUTEUR if long <= 1 else HAUTEUR + 15 * int(long)
             k += 1
-        ws.freeze_panes = "A6"
+        ws.freeze_panes = "D6"                                    # en-tête + Rang/Joueur figés
+        ws.auto_filter.ref = f"B5:{lettre(n - 1)}{max(k - 1, 6)}"
+        ws.print_title_rows = "5:5"
         ws.print_area = f"A1:{lettre(n)}{max(k, 8)}"
         ws.page_setup.orientation, ws.page_setup.fitToWidth, ws.page_setup.fitToHeight = "landscape", 1, 0
         ws.sheet_properties.pageSetUpPr = PageSetupProperties(fitToPage=True)
@@ -455,7 +514,7 @@ def exporter(semaine, sortie=None, racine=RACINE):
     ws.sheet_properties.tabColor = "6B7280"
     cols = ["Vidéo", "Chaîne", "Raison", "Détail"]
     larg = [60, 30, 22, 60]
-    marge = max(3, (CIBLE - sum(larg)) / 2)
+    marge = 2
     peindre(ws, len(rejetees) + 40, 30)
     banniere(ws, len(cols) + 2, "Vidéos rejetées", _semaine_txt(semaine))
     ws.column_dimensions["A"].width = ws.column_dimensions[lettre(len(cols) + 2)].width = marge
