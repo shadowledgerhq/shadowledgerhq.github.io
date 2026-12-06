@@ -1466,8 +1466,8 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
             alertes.append(f"semaine {w} déjà gelée : rien à traiter")
     for w in ouvertes:
         processed, videos, lectures = d.processed(), d.videos(w), d.lectures(w)
-        if not seulement and not renfort:           # v34 : relecture automatique du top 10 provisoire (règles plus anciennes, aucun Results lu) ; renfort : principal seulement
-            posees[w] = relectures.poser(d, w, config, processed, jour) + relectures.poser_manuelles(d, w, config, processed, jour)       # v34 + v39 §4 / v40 §8
+        if not seulement:           # v34 : relecture automatique du top 10 provisoire (règles plus anciennes, aucun Results lu) : principal seulement ; 06/12 : relectures manuelles posées aussi par un renfort (le principal perso pouvait rester muet des heures et les vidéos restaient hors file)
+            posees[w] = ([] if renfort else relectures.poser(d, w, config, processed, jour)) + relectures.poser_manuelles(d, w, config, processed, jour)       # v34 + v39 §4 / v40 §8
             if posees[w]:
                 journal(f"Relectures posées ({w}) : " + ", ".join(f"{v} ({m})" for v, m in posees[w]))
                 if reseau and hasattr(reseau, "liberer_fait"):      # 05/12 : un verrou « fait » de la lecture précédente bloquait la relecture jusqu'à 6 h
