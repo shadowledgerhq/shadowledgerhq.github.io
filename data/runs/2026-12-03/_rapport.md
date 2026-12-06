@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-03 — passage midi — 2026-12-06 12:39 (Paris)
+# Rapport — semaine 2026-12-03 — passage classement — 2026-12-06 13:01 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -20,9 +20,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : CKnyudAGR8w · Black Thunder X · aucun Results lu · 189 RC à vérifier · fire · format non standard
 - Résumé GB : … et 2 autre(s) vidéo(s)
 
-- Quota : 1413 unités
-- Ce passage : 10 vidéo(s) nouvelle(s), 3 rejetée(s), 1 score(s) provisoire(s)
-- Semaine : 26 en cours (dont 10 pour le PC), 14 terminée(s), 25 rejetée(s)
+- Semaine : 25 en cours (dont 9 pour le PC), 14 terminée(s), 26 rejetée(s)
 - Classements : gb 11, poc 2
 
 ## À vérifier (8)
@@ -45,4 +43,4 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- semaine 2026-11-26 en attente de gel (passage PC hebdomadaire)
+- rien
