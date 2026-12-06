@@ -217,9 +217,9 @@ def _dominee(r, choix):
 
 def degats_exacts_gb(r):
     """06/12 (Alexis, SNG) : dégâts EXACTS d'une run GB = Final Score de l'écran Results contrôlé par l'arithmétique (somme Player's Score
-    + 6 Hunter Rank (+ Successor) = Final Score : lecture `exact`) ou relevé à la main par Alexis (`data/verifications_alexis.json`).
-    Lu sur une ou plusieurs images sans cette somme, déduit du HUD, du titre ou du Personal Record : PAS exact (hypothèse la plus
-    prudente : des images identiques ne sont pas des lectures indépendantes). Retourne (bool, raison si faux)."""
+    + 6 Hunter Rank (+ Successor) = Final Score : lecture `exact`), relevé à la main par Alexis (`data/verifications_alexis.json`), ou
+    (choix d'Alexis du 06/12) Final Score de l'écran Results identique sur >= 2 images sans autre valeur lue et sans somme fausse.
+    Lu sur une seule image, déduit du HUD, du titre ou du Personal Record : PAS exact. Retourne (bool, raison si faux)."""
     dd = r.get("detail") or {}
     if r.get("damage") is None:
         return False, "dégâts non lus"
@@ -234,6 +234,9 @@ def degats_exacts_gb(r):
     if any(str(n).startswith("contrôle GB : somme") for n in r.get("notes") or []):
         return False, "somme Player's Score + Hunter Rank ≠ Final Score"
     n = dd.get("final_images") or 0
+    finals = {v for v, _ in (dd.get("votes") or {}).get("final_score") or []}
+    if n >= 2 and finals <= {r["damage"]} and r.get("score_source") in ("video-complete", "debut-fin"):
+        return True, f"exact : Final Score lu sur {n} images"            # 06/12 (choix d'Alexis) : Final Score identique sur >= 2 images, aucune autre valeur lue, sans somme fausse
     conflits = [str(x)[len("conflit de lecture : "):] for x in r.get("notes") or [] if str(x).startswith("conflit de lecture : ")]
     if conflits:
         pourquoi = "conflit de lecture : " + ", ".join(conflits)
@@ -293,6 +296,10 @@ def ligne_joueur(runs_j, cle, config):
         for i, r, raison in manque:
             notes.append(f"à vérifier : dégâts exacts manquants run {i}/{len(choix)} (RC {r['score']}) : {raison}")
         ok = ok and not manque
+        for i, r in enumerate(choix, 1):
+            ex, motif = degats_exacts_gb(r)
+            if ex and motif:
+                notes.append(f"run {i}/{len(choix)} (RC {r['score']}) : {motif}")
     sur = ok and all(r["confidence"] == "sur" for r in choix) and not any(r.get("_contradiction") for r in choix)
     return choix, sur, notes
 
