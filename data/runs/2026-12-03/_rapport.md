@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-03 — passage classement — 2026-12-06 01:12 (Paris)
+# Rapport — semaine 2026-12-03 — passage classement — 2026-12-06 01:14 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -9,7 +9,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Erreurs bloquantes : crash : ImportError : cannot import name 'raison_zero' from 'pc_rapport' (C:\Users\<utilisateur>\shadowledgerhq.github.io\pipeline\pc_rapport.py)
 - Lancement : planificateur
 
-- Semaine : 21 en cours (dont 6 pour le PC), 9 terminée(s), 22 rejetée(s)
+- Semaine : 20 en cours (dont 5 pour le PC), 10 terminée(s), 22 rejetée(s)
 - Classements : gb 8, poc 2
 
 ## À vérifier (5)
