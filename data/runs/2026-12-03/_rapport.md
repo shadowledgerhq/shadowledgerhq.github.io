@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-03 — passage classement — 2026-12-06 14:03 (Paris)
+# Rapport — semaine 2026-12-03 — passage classement — 2026-12-06 15:03 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -21,7 +21,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : rKg3N0mbB1s · SNG · aucun Results lu · 386 RC à vérifier · dark · Final Score implausible écarté : 90696962246
 - Résumé GB : … et 5 autre(s) vidéo(s)
 
-- Semaine : 23 en cours (dont 6 pour le PC), 12 terminée(s), 32 rejetée(s)
+- Semaine : 22 en cours (dont 5 pour le PC), 13 terminée(s), 32 rejetée(s)
 - Classements : gb 11, poc 2
 
 ## À vérifier (8)
