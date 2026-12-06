@@ -81,7 +81,7 @@ def test_fichier():
         assert "Prov" in [str(c.value) for row in poc_ws.iter_rows(min_row=6) for c in row if c.value]
         assert poc_ws["B6"].fill.fgColor.rgb.endswith(ex.TOP10) and not poc_ws["B16"].fill.fgColor.rgb.endswith(ex.TOP10)   # Top 10 marqué (10 lignes)
         bot_ws = wb["BOT"]
-        assert bot_ws["C6"].value == "B (Pseudo)" and bot_ws["D6"].number_format == "mm:ss.000" and "boss non contrôlé" not in bot_ws["I6"].value
+        assert bot_ws["C6"].value == "B (Pseudo)" and bot_ws["D6"].number_format == "mm:ss.000" and "boss non contrôlé" not in bot_ws["H6"].value
         assert "HOTM" not in wb.sheetnames and wb["Rejetées"]["B6"].value == "Titre" and wb["Rejetées"]["B6"].hyperlink.target.endswith("abc")
         garde = [str(c.value) for row in wb["Shadow Ledger"].iter_rows() for c in row if c.value]
         assert any("ESSAI — non publié" in t for t in garde) and any("Provisoire" in t for t in garde) and any(ex.CREDIT == t for t in garde)
@@ -114,5 +114,5 @@ def test_gb_nombres_reels_et_detail():
                         {"damage": 15.5e12, "damage_exact": False, "damage_lu": False}]
     l = ex.ligne(r, "gb", 1)
     assert l["_num"]["Run 1 dégâts"] == (97203285808788, False) and l["_num"]["Run 2 dégâts"] == (15500000000000, True)
-    assert l["Détail dégâts"] == "R1 lu (1 img) · R2 ≈ arrondi"
+    assert l["Détail dégâts"] == "R1 lu (1) · R2 ≈ arrondi"
     assert l["_num"]["Total dégâts"][1] is True
