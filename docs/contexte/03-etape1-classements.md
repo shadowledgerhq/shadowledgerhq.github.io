@@ -20,6 +20,7 @@ Règles :
 - Boss de la semaine **déduit des données** : libellé le plus fréquent parmi les runs sûres, à partir de 3 vidéos (`_boss.json`). Run avec un autre libellé → `a_verifier` ; libellé de la semaine précédente → `rejected`.
 - Toutes régions et langues (OCR multilingue, formats 1.2B / 억 / 万). Écrans aux libellés inconnus : collectés par le pipeline.
 - Champ `confiance` : `sur` ou `a_verifier`.
+- **GB « sûr » (règle d'Alexis du 06/12/2026, cas SNG)** : pour CHAQUE run comptée, élément lu + RC confirmé + **dégâts exacts** = Final Score contrôlé par la somme `Player's Score` + 6 `Hunter Rank` (+ Successor) ou relevé par Alexis (`data/verifications_alexis.json`). Dégâts absents, lus sans somme (même sur plusieurs images identiques : pas des lectures indépendantes), du HUD, du titre ou du Personal Record → ligne `a_verifier`, note « dégâts exacts manquants run i/n : raison » (`classement.degats_exacts_gb`).
 - Compteurs animés (RC, Final Score) : seule la valeur finale compte ; les valeurs croissantes lues avant sont des étapes de l'animation (note « compteur animé »).
 - Seul l'écran RESULT donne un score sûr, **sans exception** (GB : le Personal Record identifie le groupe, il ne donne jamais le score classé).
 - POC : le score retenu est « 이번 기록 » (score de cette run) de l'écran RESULT, **jamais** « 기존 기록 » (ancien record) ni le score de l'écran de composition.
