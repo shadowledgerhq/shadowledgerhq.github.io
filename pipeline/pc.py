@@ -957,7 +957,7 @@ def traiter_images(vid, meta, outils, config, lectures, pc, jour, journal=lambda
                         st["doublons"] += 1
                         texte, zones = vus[h]
                     else:
-                        inconnus = pc.setdefault("libelles_inconnus", [])
+                        inconnus = instants_inconnus(pc)
                         texte = _ocr_image(outils, png, langs, cfg, st, complet=(tri == 3 and cfg.get("tri3_ocr_complet", True)),
                                            collecte=len(inconnus) < libelles_inconnus.MAX_PAR_VIDEO)
                         type_img = ocr_ecrans.detecter(texte)
@@ -1141,10 +1141,24 @@ def traiter_images(vid, meta, outils, config, lectures, pc, jour, journal=lambda
             l["video_id"] == vid and l["mode"] == "gb" and (l.get("score") is not None or (l.get("detail") or {}).get("ecran") == "combat")
             and not est_texte(l) for l in lectures):
         langue = meta.get("lang") or "?"
+        pc.pop("libelles_inconnus_t", None)
         pc["libelles_inconnus"] = langue
         return lectures, f"{vid} : libellés {langue} inconnus (aucun écran GB reconnu)", False
     pc.pop("libelles_inconnus", None)
+    pc.pop("libelles_inconnus_t", None)
     return lectures, None, False
+
+
+def instants_inconnus(pc):
+    """Instants (s) des écrans à libellés inconnus déjà gardés pour la vidéo. 06/12 (G800ZYLetno, dBlrS78-zmA) : la même clé
+    `libelles_inconnus` servait aussi de marque de langue (« es », « ru ») posée en fin de tri 4 ; à la relecture, la chaîne était
+    parcourue comme une liste d'instants (`t - "r"` : « unsupported operand type(s) for -: 'int' and 'str' »). Les instants ont
+    désormais leur propre clé ; une ancienne liste est reprise, une marque de langue est laissée en place."""
+    ancienne = pc.get("libelles_inconnus")
+    if isinstance(ancienne, list):
+        pc.pop("libelles_inconnus")
+        pc.setdefault("libelles_inconnus_t", []).extend(ancienne)
+    return pc.setdefault("libelles_inconnus_t", [])
 
 
 def traiter_miniature(vid, meta, outils, config, lectures, pc, journal=lambda m: None, telecharger=None):
