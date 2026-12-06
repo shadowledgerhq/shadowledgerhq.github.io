@@ -1,4 +1,8 @@
-# Rapport — semaine 2026-12-03 — passage pc-daily — 2026-12-06 13:34 (Paris)
+# Rapport — semaine 2026-12-03 — passage classement — 2026-12-06 13:35 (Paris)
+
+Dernier passage du PC (`_rapport_pc.md`, recopié) :
+
+## Passage pc-daily — 2026-12-06 13:34 (Paris)
 
 - Top 10 couvert : non (8 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
@@ -40,5 +44,4 @@
 - rien
 
 ## Erreurs et alertes
-- 9 vidéo(s) laissée(s) aux PC de renfort (ce PC ne lit qu'en secours)
-- 25 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- rien
