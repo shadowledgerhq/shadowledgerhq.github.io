@@ -417,7 +417,7 @@ def exporter(semaine, sortie=None, racine=RACINE):
             c.fill, c.alignment = fond(PANNEAU if r_ % 2 else PANNEAU2), centre
     r_ += 2
     fusionne_centre(accueil, r_, 2, 5, "Légende", police(OR, 12, True))
-    for txt, couleur in (("✔ Sûr : valeurs contrôlées (GB : élément, RC et dégâts exacts de chaque run)", VERT),
+    for txt, couleur in (("✔ Sûr : valeurs contrôlées (GB : élément, RC et dégâts exacts de chaque run ; dégâts = somme contrôlée ou Final Score identique sur ≥ 2 images)", VERT),
                          ("⚠ À vérifier : valeur provisoire ou non contrôlée (la ligne garde son rang)", AMBRE),
                          ("Détail dégâts GB : exact · lu (n) = lu sur n images, non recoupé · ≈ arrondi · — inconnu", SOURD),
                          ("🥇🥈🥉 Podium · fond violet et liseré : Top 10 du classement", OR)):
