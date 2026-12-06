@@ -91,7 +91,46 @@ def rc_contredit_par_hud(run):
             "notes": list(run.get("notes", [])) + [NOTE_RC_HUD.format(rc=run["score"], hud=hud)]}
 
 
-def attribuer_groupes(runs):
+NOTE_ACCUEIL = "pas d'écran Results : lu sur l'accueil Guild Boss (Personal Record), groupe {g} attribué par les dégâts du titre ({deg}) ; dégâts exacts de la run non lus"
+
+
+def _degats_du_titre(titre):
+    """Dégâts arrondis annoncés dans un titre (`102.88T`), normalisés comme ceux d'un groupe du Personal Record, ou None."""
+    m = re.findall(r"(?<![A-Za-z0-9.])(\d+(?:[.,]\d+)?)\s*([KMBT])(?![A-Za-z])", titre or "", re.IGNORECASE)
+    return f"{m[0][0].replace(',', '.')}{m[0][1].upper()}" if len(m) == 1 else None
+
+
+def _run_depuis_accueil(video_id, records, titre):
+    """v57 (06/12, WERAD lGiP2VegAQo) : vidéo sans Results, Personal Record lu (2 groupes, Total Rage Count = somme) : si le titre
+    annonce des dégâts arrondis égaux à ceux d'UN SEUL groupe, ce groupe est la run filmée. Ligne `a_verifier` (jamais `sûr` :
+    dégâts exacts de la run absents), RC = celui du groupe. Sinon None (le record reste « seul »)."""
+    cible = _degats_du_titre(titre)
+    groupes = [x for x in records if x["video_id"] == video_id and x.get("team") in (1, 2) and x.get("confidence") == "sur"]
+    if not cible or len(groupes) != 2 or len({x["team"] for x in groupes}) != 2:
+        return None
+    memes = [x for x in groupes if _degats_texte(x) == cible]
+    if len(memes) != 1:
+        return None
+    x = memes[0]
+    d = dict(x.get("detail") or {})
+    d.update(damage_exact=False, damage_source="accueil")
+    return {**x, "confidence": "a_verifier", "exact": False, "detail": d,
+            "notes": list(x.get("notes", [])) + [NOTE_ACCUEIL.format(g=x["team"], deg=cible)]}
+
+
+def _degats_texte(record):
+    """Dégâts arrondis d'une ligne de Personal Record sous la forme du libellé (`102.88T`), reconstruits depuis `damage` et `damage_step`."""
+    pas, deg = (record.get("detail") or {}).get("damage_step"), record.get("damage")
+    if not pas or not deg:
+        return None
+    import math
+    m, unite = next(((m, u) for m, u in ((10**12, "T"), (10**9, "B"), (10**6, "M"), (10**3, "K")) if deg >= m), (None, None))
+    if not m:
+        return None
+    return f"{deg / m:.{max(0, round(math.log10(m / pas)))}f}{unite}"
+
+
+def attribuer_groupes(runs, titres=None):
     """SPEC v30 §4.7 : le Personal Record ne classe plus aucune run. Il sert seulement à attribuer un groupe (`team`) à une run
     `Results` de la MÊME vidéo : si le RC du Results est égal au RC d'UN SEUL groupe du Personal Record contrôlé (`sûr`), ce groupe
     est attribué (note). Total Score, Total Rage Count et dégâts arrondis du record ne servent plus. Retourne
@@ -111,7 +150,13 @@ def attribuer_groupes(runs):
                 r = _rc_confirme_par_record(r, [x for x in records if x["video_id"] == r["video_id"]])
         sortie.append(r)
     avec_results = {r["video_id"] for r in sortie if _est_results(r)}
-    return sortie, sorted({x["video_id"] for x in records} - avec_results)
+    seules = sorted({x["video_id"] for x in records} - avec_results)
+    for v in list(seules):          # v57 : Personal Record seul + dégâts du titre = une ligne « à vérifier »
+        run = _run_depuis_accueil(v, records, (titres or {}).get(v))
+        if run:
+            sortie.append(run)
+            seules.remove(v)
+    return sortie, seules
 
 
 def temps_restant(texte):

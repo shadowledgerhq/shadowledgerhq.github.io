@@ -575,7 +575,7 @@ def calculer(week, d=None, config=None, horloge=None):
     runs = chrono_bot.reconcilier(runs)               # v34 : chronos BOT incomplets, lectures de plusieurs sources
     chrono_bot.appliquer_bornes_basses(runs, lectures_semaine)      # v36 : borne basse = contrôle des lectures provisoires, jamais un remplacement
     runs, saisons_prec = controler_saison_record(runs, week, config)
-    runs, records_seuls = gb.attribuer_groupes(runs)      # v30 : le Personal Record ne classe plus aucune run
+    runs, records_seuls = gb.attribuer_groupes(runs, {v: m.get('title', '') for v, m in d.videos(week).items()})      # v30 : le Personal Record ne classe plus aucune run
     runs, semaines_prec, alertes_semaine_bot = controler_semaine_bot(runs, week, config)
     runs, doublons = dedoublonner(runs, config)
     cles = sorted({r["_cle"] for r in runs})

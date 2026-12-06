@@ -233,6 +233,11 @@ def detecter(texte, config=None):
     if "personal record" in bas and ("total rage count" in bas or "group 1" in bas or "total score" in bas
                                      or "challenge count" in bas or "time left in season" in bas):
         return "gb_record"      # salon Guild Boss ; v14 : tolère un OCR abîmé (« Total Rage Gount », « Group? »)
+    cpk = re.sub(r"\s+", "", t)      # sans compact() : sans_accents décompose le hangul
+    if "개인기록" in cpk and sum(m in cpk for m in ("총점수", "도전횟수", "총격노횟수", "시즌남은시간")) >= 2:
+        # v57 (06/12, WERAD lGiP2VegAQo) : salon Guild Boss en coréen (개인 기록 = Personal Record), mêmes zones que l'anglais ;
+        # reconnu AVANT langue_results (« 격노 보상 » le faisait lire comme un Results sans rien trouver)
+        return "gb_record"
     if poc_palier.detecter(t):
         return "poc_palier"     # v40 : Results du POC refonte (Tier N Team M), valeurs lues par ancres (`pc.lire_palier`)
     if "final score" in bas and ("hunter rank" in bas or "your points have been registered" in bas):
@@ -408,10 +413,23 @@ def lire_gb_record(texte):
         groupes[int(g)] = {"rage_count": int(rc), "damage": deg.replace(" ", "").replace(",", ".")}
     for g in re.findall(r"group\s*([12])\s*no\s*hist", texte, re.IGNORECASE):   # v15/v16 : groupe sans run cette semaine
         groupes.setdefault(int(g), {"no_history": True})
+    for g, rc, deg in re.findall(r"그룹\s*([12])" + _SEP + r"(\d{1,3})(?!\d)[^\d\n]{0,12}(\d+(?:[.,]\d+)?\s*[KMBT])\b", texte, re.IGNORECASE):
+        groupes.setdefault(int(g), {"rage_count": int(rc), "damage": deg.replace(" ", "").replace(",", ".")})     # v57 : libellés coréens
     tl = re.search(r"time\s*left\s*in\s*season\D{0,6}((?:\d+\s*d)?\s*(?:\d+\s*h)?\s*(?:\d+\s*m)?)", texte, re.IGNORECASE)
-    return {"stage": None, "groups": groupes, "total_rage_count": _nombre_apres(r"total\s*rage\s*count", texte, r"(\d{1,4})(?!\d)"),
-            "total_score": _nombre_apres(r"total\s*score", texte), "challenge_count": _nombre_apres(r"challenge\s*count", texte, r"(\d+)"),
-            "time_left": tl.group(1).strip() if tl and tl.group(1).strip() else None}
+    temps = tl.group(1).strip() if tl and tl.group(1).strip() else temps_coreen(texte)
+    return {"stage": None, "groups": groupes,
+            "total_rage_count": _nombre_apres(r"total\s*rage\s*count", texte, r"(\d{1,4})(?!\d)") or _nombre_apres(r"총\s*격\s*노\s*횟\s*수", texte, r"(\d{1,4})(?!\d)"),
+            "total_score": _nombre_apres(r"total\s*score", texte) or _nombre_apres(r"총\s*점\s*수", texte),
+            "challenge_count": _nombre_apres(r"challenge\s*count", texte, r"(\d+)") or _nombre_apres(r"도\s*전\s*횟\s*수", texte, r"(\d+)"),
+            "time_left": temps}
+
+
+def temps_coreen(texte):
+    """v57 : `시즌 남은 시간 4일 9시간` -> `4d 9h` (jours 일, heures 시간, minutes 분), ou None."""
+    m = re.search(r"남은\s*시간\s*(?:(\d+)\s*일)?\s*(?:(\d+)\s*시간)?\s*(?:(\d+)\s*분)?", texte or "")
+    if not m or not any(m.groups()):
+        return None
+    return " ".join(f"{v}{u}" for v, u in zip(m.groups(), "dhm") if v)
 
 
 def lire_hotm(texte):
@@ -546,6 +564,8 @@ def _appliquer_zones_record(ecran, zones, config):
     tl = re.search(r"(\d+\s*d)?\s*(\d+\s*h)?\s*(\d+\s*m)?", (zones.get("time_left") or "").replace(" ", " "))
     if tl and tl.group(0).strip():
         ecran["time_left"] = " ".join(x.strip() for x in tl.groups() if x)
+    elif temps_coreen("남은 시간 " + (zones.get("time_left") or "")):      # v57 : client coréen (`4일 9시간`)
+        ecran["time_left"] = temps_coreen("남은 시간 " + (zones.get("time_left") or ""))
 
 
 def lectures_depuis_texte(texte, meta, config, source, t=None, zones=None):
@@ -637,7 +657,7 @@ def zone_valide(nom, texte, config=None):
     if nom in ("g1_dmg", "g2_dmg"):
         return bool(re.search(r"\d+(?:[.,]\d+)?\s*[KMBT]\b|no\s*hist", t, re.IGNORECASE))
     if nom == "time_left":
-        return bool(re.search(r"\d+\s*[dhm]", t, re.IGNORECASE))
+        return bool(re.search(r"\d+\s*(?:[dhm]|일|시간|분)", t, re.IGNORECASE))
     return bool(t.strip())
 
 

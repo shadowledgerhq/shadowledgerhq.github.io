@@ -77,7 +77,7 @@ def test_fichier():
         poc_ws = wb["POC"]
         assert poc_ws["D6"].value == 20 * 10**12 and poc_ws["D6"].number_format == "#,##0" and poc_ws["E6"].value.startswith("? :")      # entier complet
         valeurs = [poc_ws.cell(k, 2).value for k in range(6, 22)]
-        assert "À vérifier" not in valeurs                                                      # classement unique : plus de ligne de séparation
+        assert not any(str(v).startswith("À vérifier") for v in valeurs)                        # 06/12 : tableau unique, pas de séparateur
         assert "Prov" in [str(c.value) for row in poc_ws.iter_rows(min_row=6) for c in row if c.value]
         assert poc_ws["B6"].fill.fgColor.rgb.endswith(ex.TOP10) and not poc_ws["B16"].fill.fgColor.rgb.endswith(ex.TOP10)   # Top 10 marqué (10 lignes)
         bot_ws = wb["BOT"]
