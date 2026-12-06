@@ -22,9 +22,9 @@ ELEMENT_FR = {"light": "Lumière", "fire": "Feu", "water": "Eau", "wind": "Vent"
 SEMAINES_ESSAI = {"2026-11-12"}          # semaine d'essai : jamais gelée ni publiée (SPEC §6)
 CREDIT = "Scores lus sur les vidéos YouTube des joueurs cités."
 # Largeurs de colonnes (caractères)
-L = {"Run 1": 16, "Run 2": 16, "Run 1 RC": 13, "Run 2 RC": 13, "Run 1 dégâts": 25, "Run 2 dégâts": 25, "Total RC": 13,
-     "Total dégâts": 27, "Rang": 9, "Joueur": 24, "Score": 21, "Détail des runs": 46, "Dégâts": 20, "Statut": 16, "Publiée (Paris)": 17,
-     "Détail dégâts": 30, "Vidéo": 16, "Notes": 60}
+L = {"Run 1": 15, "Run 2": 15, "Run 1 RC": 13, "Run 2 RC": 13, "Run 1 dégâts": 24, "Run 2 dégâts": 24, "Total RC": 13,
+     "Total dégâts": 26, "Rang": 9, "Joueur": 22, "Score": 21, "Détail des runs": 46, "Dégâts": 20, "Statut": 16, "Publiée (Paris)": 16,
+     "Détail dégâts": 26, "Vidéo": 14, "Notes": 70}
 HAUTEUR = 24         # hauteur d'une ligne de données (points) ; plus haute seulement si « Détail des runs » passe à la ligne
 # Palette (hex sans #)
 NUIT, PANNEAU, PANNEAU2, ENTETE, TOP10 = "0B0E1A", "121830", "181F3D", "1E1B4B", "261C5C"
@@ -329,6 +329,7 @@ def _texte_bot(semaine, racine):
 def exporter(semaine, sortie=None, racine=RACINE):
     try:
         from openpyxl import Workbook
+        from openpyxl.comments import Comment
         from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
         from openpyxl.utils import get_column_letter as lettre
         from openpyxl.worksheet.properties import PageSetupProperties
@@ -345,7 +346,7 @@ def exporter(semaine, sortie=None, racine=RACINE):
     chaines = {c.get("channel_id"): c.get("name") or c.get("title") for c in _json(racine / "data" / "channels.json", []) if isinstance(c, dict)}
     fond = lambda c: PatternFill("solid", fgColor=c)
     police = lambda c=TEXTE, t=11, g=False, i=False: Font(name="Segoe UI", size=t, bold=g, italic=i, color=c)
-    lien = Font(name="Segoe UI", size=11, color="7DD3FC", underline="single")
+    lien = Font(name="Segoe UI", size=11, bold=True, color="7DD3FC", underline="single")
     trait = Side(style="thin", color="2A3158")
     centre = Alignment(horizontal="center", vertical="center")
     wb = Workbook()
@@ -429,14 +430,6 @@ def exporter(semaine, sortie=None, racine=RACINE):
         marge = 2
         n = len(cols) + 2
         lignes = lignes_mode(runs, mode, gele, couvert)
-        # 06/12 (Alexis) : sûrs d'abord (rang 1..n), puis les « À vérifier » sous un séparateur, sans rang. Ordre interne inchangé ; statuts inchangés.
-        sures = [d for d in lignes if d["_sur"]]
-        prov = [d for d in lignes if not d["_sur"]]
-        for i, d in enumerate(sures, 1):
-            d["Rang"], d["_commun"] = i, False
-        for d in prov:
-            d["Rang"], d["_commun"] = None, False
-        lignes = sures + prov
         peindre(ws, len(lignes) + 40, 30)
         banniere(ws, n, _nom_onglet(cle), _semaine_txt(semaine) + ("   ·   ESSAI — non publié" if semaine in SEMAINES_ESSAI else ""), fusion=False)
         ws.column_dimensions["A"].width = ws.column_dimensions[lettre(n)].width = marge
@@ -454,7 +447,7 @@ def exporter(semaine, sortie=None, racine=RACINE):
         separe = False
         classes = 0
         for d in lignes:
-            if d["Rang"] is None and not separe and not d.get("_commun") and classes > 0:
+            if d["Rang"] is None and not separe and not d.get("_commun") and False:
                 separe = True
                 fusionne_centre(ws, k, 2, n - 1, "À vérifier — non classées (valeurs provisoires ou non contrôlées)", police(AMBRE, 12, True))
                 for c in range(2, n):
@@ -477,6 +470,9 @@ def exporter(semaine, sortie=None, racine=RACINE):
                 if t in ("Run 1", "Run 2") and str(d.get(t) or "").endswith("(titre)"):
                     c.font = police("E0B25A", 11, False, True)          # élément déduit du titre seul : ambre italique (≠ élément lu à l'écran)
                 c.alignment = Alignment(vertical="center", horizontal="center", wrap_text=t == "Détail des runs")
+                if t == "Notes" and c.value and len(str(c.value)) > 85:       # 06/12 : notes coupées proprement, texte complet en commentaire
+                    c.comment = Comment(str(c.value), "Shadow Ledger", width=520, height=260)
+                    c.value = str(c.value)[:82].rsplit(" ", 1)[0] + " …"
                 if t in ("Notes", "Détail dégâts"):
                     c.alignment = Alignment(vertical="center", horizontal="left", indent=1)
                 elif t == "Joueur":
@@ -485,7 +481,7 @@ def exporter(semaine, sortie=None, racine=RACINE):
                     c.alignment = Alignment(vertical="center", horizontal="right", indent=1)
                 if t.startswith("Vidéo"):
                     if d.get(t):
-                        c.hyperlink, c.value, c.font = d[t], "▶ Voir la vidéo", lien
+                        c.hyperlink, c.value, c.font = d[t], "▶ Vidéo", lien
                 elif t == "Statut":
                     c.value, c.font = (("✔ Sûr", police(VERT, 11, True)) if sur
                                        else (d[t], police(AMBRE, 11, True)) if d[t] == "À vérifier" else (d[t], police(ROUGE, 11, True)))
