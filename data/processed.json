@@ -13462,7 +13462,7 @@
     "first_seen": "2026-12-04",
     "updated_at": "2026-12-06",
     "last_tri": 4,
-    "status": "en_cours",
+    "status": "termine",
     "modes": [
       "gb"
     ],
@@ -13474,12 +13474,19 @@
         1920,
         1080
       ],
-      "libelles_inconnus": "ru",
-      "hud_suite": [],
+      "hud_suite": [
+        219
+      ],
       "palier_suite": [],
-      "results_lus": [],
-      "fin_dense": true,
-      "hud_amont": [],
+      "results_lus": [
+        [
+          230,
+          267
+        ]
+      ],
+      "hud_amont": [
+        233
+      ],
       "tri3": "fait",
       "date": "2026-12-06",
       "tri4": "fait",
@@ -13492,10 +13499,12 @@
         720,
         1080
       ],
-      "balayage": true
+      "fin_dense": true,
+      "balayage": true,
+      "ecran_jeu": true
     },
     "relecture": "2026-12-06",
-    "relecture_manuelle": 6,
+    "relecture_manuelle": 7,
     "relecture_dernier": true
   },
   "hdF_3MxNlYs": {
