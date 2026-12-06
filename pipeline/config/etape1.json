@@ -202,7 +202,7 @@
     "zones_ocr": {"variantes": [{"echelle": 2, "seuil": null}, {"echelle": 2, "seuil": 140}, {"echelle": 3, "seuil": 140}], "variantes_compteurs": [{"echelle": 2, "seuil": null}, {"echelle": 2, "seuil": 140}, {"echelle": 3, "seuil": 140}, {"echelle": 4, "seuil": 140}, {"echelle": 3, "seuil": 120}, {"echelle": 3, "seuil": 160}, {"echelle": 4, "seuil": 120}, {"echelle": 4, "seuil": null}]},
     "_zones_ocr": "Prétraitements essayés puis vote (essai sur images réelles du 14/11 : 15 lectures sur 15 justes, contre 12 sur 15 pour le meilleur prétraitement seul). tesseract : OMP_THREAD_LIMIT=1.",
     "zones_record": {
-      "time_left": [0.16, 0.115, 0.075, 0.055],
+      "time_left": [0.15, 0.115, 0.085, 0.055],
       "total_score": [0.69, 0.225, 0.17, 0.065],
       "total_rage": [0.935, 0.225, 0.055, 0.065],
       "challenge": [0.945, 0.19, 0.04, 0.05],

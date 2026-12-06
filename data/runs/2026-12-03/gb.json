@@ -376,6 +376,53 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-03-lGiP2VegAQo",
+    "week": "2026-12-03",
+    "mode": "gb",
+    "channel_id": "UCQtYfW7nKdHB0GIVUfVhx4A",
+    "player": "WERAD",
+    "channel": "WERAD",
+    "video_id": "lGiP2VegAQo",
+    "video_ids": [
+      "lGiP2VegAQo"
+    ],
+    "published_at": "2026-12-05T17:26:39+01:00",
+    "lang": "ko",
+    "score": {
+      "total": 206,
+      "runs": [
+        206
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "record",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "écart OCR zone/image : total_score; relu le 06/12 sur l'image gardée docs/essais/ocr/lGiP2VegAQo_balayage_237 (accueil Guild Boss coréen); RC cohérent avec les dégâts (attendu ≈ 206); pas d'écran Results : lu sur l'accueil Guild Boss (Personal Record), groupe 2 attribué par les dégâts du titre (102.88T) ; dégâts exacts de la run non lus; une seule run trouvée",
+    "runs_detail": [
+      {
+        "video_id": "lGiP2VegAQo",
+        "published_at": "2026-12-05T17:26:39+01:00",
+        "t": 237,
+        "stage": null,
+        "team": 2,
+        "score_source": "record",
+        "exact": false,
+        "damage": 102880000000000,
+        "damage_exact": false,
+        "damage_lu": false,
+        "element": null,
+        "element_source": null,
+        "total_score": 184100857995474,
+        "total_rage_count": 408,
+        "challenge_count": 2,
+        "time_left": "4d 9h",
+        "damage_source": "accueil"
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-03-CKnyudAGR8w",
     "week": "2026-12-03",
     "mode": "gb",
@@ -442,7 +489,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "bandes noires : zones recalées; lecture fusionnée (7 images); conflit de lecture : hunter_rank_1; RC cohérent avec les dégâts (attendu ≈ 185); une seule run trouvée; écart improbable : à confirmer par l'écran",
+    "notes": "bandes noires : zones recalées; lecture fusionnée (7 images); conflit de lecture : hunter_rank_1; RC cohérent avec les dégâts (attendu ≈ 185); une seule run trouvée",
     "runs_detail": [
       {
         "video_id": "G800ZYLetno",
