@@ -13,6 +13,7 @@ import sys
 from collections import defaultdict
 from datetime import timezone
 
+import chaines
 import chrono_bot
 import coherence_gb
 import preuves_gb
@@ -659,16 +660,10 @@ def calculer(week, d=None, config=None, horloge=None):
     d.ecrire(f"rejected/{week}.json", rejected)
     d.ecrire("processed.json", processed)
 
-    # Chaînes avec au moins une run classée : suivies automatiquement (§1.4).
+    # Chaînes des auteurs de runs (toute ligne de classement, toutes semaines, tout rang) : suivies
+    # automatiquement (06/12, pipeline/chaines.py ; avant : rang non nul de cette semaine seulement).
     channels = d.channels()
-    connues = {c["channel_id"] for c in channels}
-    for lignes in fichiers.values():
-        for l in lignes:
-            if l["rank"] is not None and l["channel_id"] not in connues:
-                connues.add(l["channel_id"])
-                channels.append({"channel_id": l["channel_id"], "name": l["channel"],
-                                 "uploads_playlist": "UU" + l["channel_id"][2:],
-                                 "added_at": date, "source": "auto"})
+    chaines.suivre_auteurs(d, date, channels)
     d.ecrire("channels.json", channels)
 
     a_verifier = [(cle, l) for cle, ls in fichiers.items() for l in ls if l["confidence"] != "sur"]

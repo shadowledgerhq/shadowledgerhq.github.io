@@ -24,7 +24,7 @@ Marqueurs : **[À CONFIRMER]** = hypothèse codée en paramètre, modifiable san
 - Une vidéo publiée avant `debut` n'est jamais rattachée à la semaine en cours ; une vidéo publiée après le reset ne compte jamais pour la précédente.
 
 ### 1.2 Sources (dans cet ordre)
-1. **Chaînes suivies** (`data/channels.json`) : `playlistItems.list` sur la playlist d'uploads (`UU…`), 50 par page, pages suivantes tant que le dernier élément est publié après `debut` (1 unité/page).
+1. **Chaînes suivies** (`data/channels.json`) : `playlistItems.list` sur la playlist d'uploads (`UU…`), 50 par page, pages suivantes tant que le dernier élément est publié après `debut` (1 unité/page). Suivi automatique (06/12, `pipeline/chaines.py`) : toute chaîne ayant une ligne dans un classement `data/runs/<semaine>/<clé>.json` (toutes semaines, tout rang, « à vérifier » compris) ou une vidéo `termine` est ajoutée, avant chaque recherche et à chaque classement ; pas les chaînes de vidéos seulement rejetées. Leurs vidéos passent par la lecture normale (fenêtre de la semaine, tri 1, préfiltre `sans_mode`).
 2. **Recherche** : `search.list` (`type=video`, `order=date`, `publishedAfter=debut`, `publishedBefore=fin`, 50 résultats, `q=<requête>`) ; page 2 seulement si le dernier résultat de la page 1 est dans la fenêtre ; 2 pages au plus par requête (100 unités/page).
 3. **Détails** : `videos.list` par lots de 50, `part=snippet,contentDetails,liveStreamingDetails` (1 unité/lot).
 

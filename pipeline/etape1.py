@@ -15,6 +15,7 @@ import argparse
 import json
 import os
 
+import chaines
 import classement
 from donnees import Donnees, ajouter_rejet, charger_config
 from semaine import (PARIS, bornes, dans_creneau, id_semaine, iso_utc, maintenant, parse_iso,
@@ -45,6 +46,7 @@ def passage_recherche(d, config, week, debut, fin, gelee, instant):
     if not cle:
         resume["erreurs"].append("YOUTUBE_API_KEY absente : recherche non faite")
         return resume
+    chaines.suivre_auteurs(d, instant.astimezone(PARIS).date().isoformat())   # 06/12 : auteurs de runs suivis avant la recherche
     processed = d.processed()
     api = ApiYouTube(cle, config["quota_max_units"])
     r = recherche(api, debut, fin, config, d.channels(), set(processed) | d.tous_rejetes())
