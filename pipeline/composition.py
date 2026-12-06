@@ -511,7 +511,8 @@ def _positions_portraits(images, ecrans, ctx, cfg, journal):
                 continue
             total = [0] * len(zones)
             for im in base:
-                total = [x + y for x, y in zip(total, P.notes_cartes(pt, P.decouper_cartes(im, zones, cfg)))]
+                cartes = P.cartes_par_position(im, pers, cfg)          # 06/12 : zone `carte` exacte si définie (GB)
+                total = [x + y for x, y in zip(total, P.notes_cartes(pt, [cartes[i] for i in sorted(cartes)][:len(zones)]))]
             idx = P.choisir(total, cfg)
             sortie.append(idx + 1 if idx is not None else None)
             journal(f"  portrait de stats -> carte {sortie[-1] or '?'} (correspondances {total})")
@@ -598,8 +599,26 @@ def fournisseur_pc(outils, cfg, journal=None, ocr_debug=None):
                     ecrans = _lire_hors_composition(outils, cfg, autres, journal, ocr_debug, vid, toutes)
                     cache[cle] = (*choisir_images(images_t, cfg), None, ecrans)
                     d = choisir_images.diagnostic
+                    apres = e.get("fenetre_apres_s", 0)
+                    if not cache[cle][0] and apres and ctx.get("apres_resultat") and t_fin:
+                        # 06/12 : composition non vue avant le résultat (1er passage GB 2026-12-03 : 11 vidéos sur 14) : certains joueurs
+                        # la montrent après le combat. Seulement si aucune run ne suit dans la vidéo (sinon ce serait la composition suivante).
+                        suite = []
+                        for t, png in outils.images(chemin, [(int(t_fin), apres, e["pas_s"])], tmp, "a"):
+                            with Image.open(png) as im:
+                                suite.append((t, im.convert("RGB")))
+                        trouve = choisir_images(suite, cfg)
+                        if trouve[0]:
+                            journal(f"  composition {vid} : trouvée APRÈS le résultat ({', '.join(trouve[0])})")
+                            cache[cle] = (*trouve, None, ecrans)
+                            images_t = images_t + suite
+                            d = {**d, "apres_resultat": choisir_images.diagnostic.get("vues") or {}}
+                        else:
+                            images_t = images_t + suite
                     _affiner.temps = {}
                     traces[cle] = {"video": video_info, "fenetre_s": [debut, fin], "images": d["images"], "vues": d["vues"], "retenues": d["retenues"], "blancs_max": d["blancs_max"]}
+                    if "apres_resultat" in d:
+                        traces[cle]["apres_resultat"] = d["apres_resultat"]
                     if e.get("pas_fin_s") and cache[cle][1]:
                         fin, fenetre = _affiner(outils, cfg, chemin, cache[cle][1], tmp, journal)
                         if fin:                                  # onglet absent à 0,5 s : on garde le choix à pas_s
@@ -639,6 +658,8 @@ def fournisseur_pc(outils, cfg, journal=None, ocr_debug=None):
         notes = []
         if cle in equipes:                               # v10 : seules les images de l'équipe de la run servent au build
             images, notes = filtrer_par_equipe(images, equipes[cle], ctx.get("team"))
+        if images and (traces.get(cle) or {}).get("apres_resultat") is not None:
+            notes = list(notes) + ["composition filmée après le résultat"]
         return images, {"t_composition": t, "erreur": err, "ecrans": ecrans, "ocr_resume": list(getattr(_lire_hors_composition, "resume", [])),
                         "trace_images": traces.get(cle), "notes": notes}
     return lire

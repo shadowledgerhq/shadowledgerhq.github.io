@@ -107,7 +107,7 @@ def test_6_aucun_element_pas_de_build():
     b = build(ctx("bot"), {"notes": ["zones bot/sjw non définies"], "analyse_terminee": True}, REGLES_TOUT)
     assert b["status"] == "pas_de_build" and "zones bot/sjw non définies" in b["notes"]
     g = build(ctx("gb"), B.observer({}, "gb", CFG, icones.Banque(RACINE), DB), None)
-    assert g["status"] == "pas_de_build" and "composition GB non décrite" in g["notes"] and len(g["hunters"]) == 6
+    assert g["status"] == "pas_de_build" and "images gb/personnages absentes" in g["notes"] and len(g["hunters"]) == 6      # GB calé le 06/12
     i = build(ctx("bot"), {"illisible": "vidéo privée"}, REGLES_TOUT)
     assert i["status"] == "pas_de_build" and "vidéo privée" in i["notes"]
 

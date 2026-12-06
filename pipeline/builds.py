@@ -419,8 +419,7 @@ def _hunters_par_bibliotheque(obs, images, zones_mode, banque, cfg):
     zones = _zones_cartes(zones_mode)
     if not base or not zones:
         return
-    pos = sorted(zones)
-    crops = dict(zip(pos, P.decouper_cartes(base[0], [zones[p] for p in pos], cfg)))
+    crops = P.cartes_par_position(base[0], (zones_mode or {}).get("personnages"), cfg)       # 06/12 GB : zone `carte` exacte
     obs["_cartes_pleines"] = crops          # carte entière de chaque chasseur : recadrage des `unmatched` en grand (jamais dans le JSON)
     cartes = P.charger_cartes(banque.dossier) if candidats else {}
     if not cartes:
@@ -500,11 +499,13 @@ def apprendre_cartes(obs, images, cfg, banque, mode_cle):
     base = (images.get("personnages") or [])[:1]
     if not zones or not base:
         return
-    pos = sorted(zones)
-    crops = P.decouper_cartes(base[0], [zones[p] for p in pos], cfg)
+    pers = ((cfg.get("zones") or {}).get(mode_cle) or {}).get("personnages") or {}
+    if any(v.get("carte") for v in pers.values() if isinstance(v, dict)):
+        return          # 06/12 : cartes horizontales (GB) : jamais apprises dans la banque des cartes verticales
+    crops = P.cartes_par_position(base[0], pers, cfg)
     for h in obs.get("hunters") or []:
         if h.get("via_portrait") and h.get("id") and h.get("position") in zones:
-            if P.apprendre(banque.dossier, h["id"], crops[pos.index(h["position"])]):
+            if P.apprendre(banque.dossier, h["id"], crops[h["position"]]):
                 obs["notes"].append(f"carte de {h['id']} apprise (data/icons/hunters_cartes)")
 
 
@@ -704,6 +705,25 @@ def observer(images, mode, cfg, banque, db=None, ctx_note=None):
                                "artifacts": [{"slot": sl, "set_id": v.split("--")[0] if v else None, "level": None} for sl, v in get(o, "artifacts")],
                                "cores": [{"slot": sl, "id": v, "level": None} for sl, v in get(o, "cores")], "stats": {}})
     _hunters_par_bibliotheque(obs, images, zones_mode, banque, cfg)
+    # 06/12 : armes relues une fois le chasseur connu (souvent par sa carte, après la lecture des armes) : arme exclusive d'un autre
+    # chasseur ou même arme exclusive sur plusieurs chasseurs = lecture impossible -> écartée ; l'arme propre du chasseur est relue seule.
+    armes_db = db.get("weapons", {})
+    lues = Counter(h["weapon"]["id"] for h in obs["hunters"] if h["weapon"]["id"] and (armes_db.get(h["weapon"]["id"]) or {}).get("hunter_id"))
+    pers_z = zones_mode.get("personnages") or {}
+    for h in obs["hunters"]:
+        wid = h["weapon"]["id"]
+        proprio = (armes_db.get(wid) or {}).get("hunter_id") if wid else None
+        if wid and proprio and ((h["id"] and proprio != h["id"]) or lues[wid] > 1):
+            h["weapon"]["id"] = None
+            obs["notes"].append(f"arme {wid} écartée sur hunter_{h['position']} (arme exclusive de {proprio})")
+        z = (pers_z.get(f"hunter_{h['position']}") or {}).get("weapon")
+        propres = {k for k, w in armes_db.items() if w.get("hunter_id") == h["id"] and k in banque.categorie("weapons")} if h["id"] else set()
+        if h["id"] and z and propres and h["weapon"]["id"] not in propres and (images or {}).get("personnages"):
+            ident, _, _ = _voter([reco(im, z, "weapons", propres) for im in images["personnages"]])
+            if ident:
+                h["weapon"]["id"] = ident
+                obs["notes"].append(f"arme de hunter_{h['position']} relue parmi les armes de {h['id']} : {ident}")
+                _retirer_non_reconnu(obs, f"hunter_{h['position']}", "weapons")
     if any(k[0] == "shadows" for k in valeurs):
         obs["shadows"] = [{"position": i + 1, "id": v} for i, v in sorted(get("shadows", "shadows"))]
     _ombres_par_bibliotheque(obs, images, zones_mode, banque, cfg)
@@ -809,6 +829,10 @@ def contextes(nom_mode, ligne, week):
                "player": ligne.get("player"), "channel_id": ligne.get("channel_id"),
                "video_id": d.get("video_id") or ligne.get("video_id"), "t_result": d.get("t"), "team": d.get("team"),
                "element": d.get("element"),
+               # 06/12 : aucune run plus loin dans la même vidéo -> la composition peut être cherchée après l'écran de résultat
+               "apres_resultat": isinstance(d.get("t"), (int, float)) and not any(
+                   (x.get("video_id") or ligne.get("video_id")) == vid and isinstance(x.get("t"), (int, float)) and x["t"] > d["t"]
+                   for j, x in enumerate(details, 1) if j != i),
                "published_at": d.get("published_at") or ligne.get("published_at"), "score": ligne.get("score"), "lang": ligne.get("lang")}
 
 
@@ -1025,15 +1049,48 @@ def ecrire_rapport(week, builds, racine=RACINE, fichiers_pptx=()):
     return chemin
 
 
+def fournisseur_images_gardees(racine=RACINE, cfg=None):
+    """06/12 : relecture SANS téléchargement, sur les images de composition déjà gardées dans le dépôt
+    (`docs/essais/composition/auto/<mode>/<video_id>_<onglet>_<t>.png`). Une image n'est prise que si son instant `t` tombe dans la fenêtre
+    de la run (début -> résultat, ou après le résultat si aucune run ne suit dans la vidéo). Le pc garde au plus quelques images par onglet."""
+    from PIL import Image
+    apres = ((cfg or charger_config()).get("extraction") or {}).get("fenetre_apres_s", 0)
+
+    def lire(ctx):
+        dossier = Path(racine) / "docs" / "essais" / "composition" / "auto" / ctx["mode"]
+        debut, fin = ctx.get("t_debut") or 0, ctx.get("t_result")
+        images, temps, apres_vu = {}, [], False
+        for f in sorted(dossier.glob(f"{ctx['video_id']}_*.png")):
+            onglet, _, t = f.stem[len(ctx["video_id"]) + 1:].rpartition("_")
+            if not t.isdigit():
+                continue
+            t = int(t)
+            dedans = fin is None or debut <= t <= fin
+            apres_ok = bool(fin is not None and ctx.get("apres_resultat") and apres and fin < t <= fin + apres)
+            if not (dedans or apres_ok):
+                continue
+            apres_vu |= apres_ok and not dedans
+            with Image.open(f) as im:
+                images.setdefault(onglet, []).append(im.convert("RGB"))
+            temps.append(t)
+        notes = ["relecture des images gardées (sans téléchargement)"] if images else []
+        if apres_vu:
+            notes.append("composition filmée après le résultat")
+        return images, {"t_composition": [min(temps), max(temps)] if temps else None, "notes": notes}
+    return lire
+
+
 def main(argv=None):
     import argparse
     ap = argparse.ArgumentParser(description="Étape 2 : calcul des builds du top 10 (SPEC_ETAPE2)")
     ap.add_argument("semaine", nargs="?")
     ap.add_argument("--force", action="store_true", help="retraite aussi les builds déjà complets")
+    ap.add_argument("--images-gardees", action="store_true",
+                    help="relit les images de composition déjà gardées dans docs/essais/composition/auto (aucun téléchargement)")
     a = ap.parse_args(argv)
     from semaine import id_semaine, maintenant
     week = a.semaine or id_semaine(maintenant())
-    builds = calculer(week, force=a.force)
+    builds = calculer(week, force=a.force, fournisseur=fournisseur_images_gardees() if a.images_gardees else None)
     c = Counter(b["status"] for b in builds)
     print(f"Semaine {week} : {len(builds)} build(s) — {dict(c)}")
 

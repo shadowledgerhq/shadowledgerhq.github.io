@@ -130,9 +130,28 @@ def test_gb_telecharge_sans_zones_et_build_essai():
         (t / "data" / "runs" / "2026-11-19" / "gb.json").write_text(json.dumps([ligne]), encoding="utf-8")
         outils = FauxOutils(["noyaux"])
         res = B.calculer("2026-11-19", t, CFG, banque=icones.Banque(t), fournisseur=C.fournisseur_pc(outils, CFG))
-        assert outils.appels == ["VIDEOGB0001"] and res[0]["status"] == "pas_de_build" and "composition GB non décrite" in res[0]["notes"]
+        # 06/12 : GB calé (personnages, artefacts SJW, compétences, bénédictions) ; noyaux GB encore sans zones
+        assert outils.appels == ["VIDEOGB0001"] and res[0]["status"] == "pas_de_build" and "zones gb/noyaux non définies" in res[0]["notes"]
+        assert B.observer({}, "gb", {**CFG, "onglets": {**CFG["onglets"], "gb": []}}, icones.Banque(t))["notes"] == ["composition GB non décrite"]
     b = B.build_essai("VID", "bot", fournisseur=C.fournisseur_pc(FauxOutils(["autre", "noyaux"]), CFG))
     assert b["rank"] is None and b["status"] == "build_partiel" and b["counts"]["cores"] == "6/9"
+
+
+class OutilsApres(FauxOutils):
+    """06/12 : combat seulement avant le résultat ; écran de composition (noyaux) seulement après."""
+    def images(self, chemin, segments, dossier, prefixe="f", hauteur=None):
+        self.sequence = ["noyaux", "noyaux", "noyaux"] if prefixe == "a" else ["autre"] * 3
+        return super().images(chemin, segments, dossier, prefixe, hauteur)
+
+
+def test_composition_cherchee_apres_le_resultat_de_la_derniere_run():
+    ctx = {"video_id": "VIDAPRES001", "t_result": 40, "mode": "bot", "apres_resultat": True}
+    images, extra = C.fournisseur_pc(OutilsApres([]), CFG)(ctx)
+    assert images.get("noyaux") and "composition filmée après le résultat" in extra["notes"]
+    images, extra = C.fournisseur_pc(OutilsApres([]), CFG)({**ctx, "video_id": "VIDAPRES002", "apres_resultat": False})
+    assert not images                    # une autre run suit dans la vidéo : jamais la composition d'après
+    lignes = {"run_id": "gb-x", "runs_detail": [{"video_id": "V", "t": 496}, {"video_id": "V", "t": 220}, {"video_id": "W", "t": 50}]}
+    assert [c["apres_resultat"] for c in B.contextes("gb", lignes, "2026-12-03")] == [True, False, True]
 
 
 def test_debut_de_visite_ignore():
