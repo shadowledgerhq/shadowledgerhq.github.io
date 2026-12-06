@@ -15,7 +15,7 @@
   "t_result": null,
   "t_composition": [
     154,
-    322
+    154
   ],
   "team": null,
   "element": null,
@@ -173,7 +173,7 @@
       "team_slot": null,
       "id": null,
       "weapon": {
-        "id": "prankster",
+        "id": null,
         "level": null
       },
       "artifacts": [
@@ -242,7 +242,7 @@
       "team_slot": null,
       "id": "jung-yerim",
       "weapon": {
-        "id": "prankster",
+        "id": null,
         "level": null
       },
       "artifacts": [
@@ -311,7 +311,7 @@
       "team_slot": null,
       "id": "yoo-soohyun",
       "weapon": {
-        "id": "prankster",
+        "id": "overdrive",
         "level": null
       },
       "artifacts": [
@@ -359,12 +359,12 @@
       "cores": [
         {
           "slot": "mind",
-          "id": null,
+          "id": "ferocious-protectors-desire",
           "level": null
         },
         {
           "slot": "body",
-          "id": null,
+          "id": "arrogant-rulers-will",
           "level": null
         },
         {
@@ -452,9 +452,9 @@
     "sjw_skills": null,
     "blessings": null,
     "hunters": false,
-    "weapons": true,
+    "weapons": false,
     "artifacts": false,
-    "cores": false,
+    "cores": true,
     "stats": null,
     "shadows": true,
     "successor": null,
@@ -471,9 +471,9 @@
     "sjw_skills": "4/6",
     "blessings": "7/8",
     "hunters": "2/3",
-    "weapons": "3/3",
+    "weapons": "1/3",
     "artifacts": "23/24",
-    "cores": "7/9",
+    "cores": "9/9",
     "stats": "0/45",
     "shadows": "3/3"
   },
@@ -512,6 +512,14 @@
       "crop": "data/builds/2026-12-03/poc/_crops/poc-2026-12-03-w-tQkCqCdhg-1_hunters_hunter_1.jpg"
     },
     {
+      "element": "weapons",
+      "owner": "hunter_2",
+      "slot": null,
+      "best_id": "prankster",
+      "score": 0.655,
+      "crop": "data/builds/2026-12-03/poc/_crops/poc-2026-12-03-w-tQkCqCdhg-1_weapons_hunter_2.jpg"
+    },
+    {
       "element": "artifacts",
       "owner": "hunter_1",
       "slot": "earrings",
@@ -532,7 +540,7 @@
       "owner": "sjw",
       "slot": "qte_2",
       "best_id": "qte--grain",
-      "score": 0.233,
+      "score": 0.232,
       "crop": "data/builds/2026-12-03/poc/_crops/poc-2026-12-03-w-tQkCqCdhg-1_sjw_skills_sjw_qte_2.jpg"
     },
     {
@@ -563,14 +571,14 @@
   },
   "plafonds": [],
   "erreurs": [],
-  "notes": "ligne non classée (score provisoire); set complété par la colonne : earrings (hunter_3); set complété par la colonne : earrings (sjw); hunter_2 reconnu par sa carte, icône lue : aucune (115 correspondances); hunter_3 reconnu par sa carte, icône lue : aucune (70 correspondances); shadow_1 reconnu par sa carte, icône lue : beste (254 correspondances); shadow_2 reconnu par sa carte, icône lue : brute (94 correspondances); shadow_3 reconnu par sa carte, icône lue : aucune (41 correspondances); pièce isolée : necklace (sjw); équipe de la run inconnue; compétences de SJW non lues (méthode en cours); conflit : cores; arme d'un autre chasseur; reconnaissance faible : shadows; reconnaissance faible : sjw_artifacts; reconnaissance faible : artifacts; reconnaissance faible : sjw_skills; reconnaissance faible : blessings",
+  "notes": "ligne non classée (score provisoire); set complété par la colonne : earrings (sjw); set complété par la colonne : earrings (hunter_3); hunter_2 reconnu par sa carte, icône lue : aucune (115 correspondances); hunter_3 reconnu par sa carte, icône lue : aucune (70 correspondances); arme prankster écartée sur hunter_1 (arme exclusive de charlotte); arme prankster écartée sur hunter_3 (arme exclusive de charlotte); arme de hunter_3 relue parmi les armes de yoo-soohyun : overdrive; shadow_2 reconnu par sa carte, icône lue : brute (94 correspondances); shadow_3 reconnu par sa carte, icône lue : aucune (41 correspondances); pièce isolée : necklace (sjw); relecture des images gardées (sans téléchargement); compétences de SJW non lues (méthode en cours); reconnaissance faible : shadows; reconnaissance faible : sjw_artifacts; reconnaissance faible : artifacts; reconnaissance faible : sjw_skills; reconnaissance faible : blessings",
   "sources": [
     {
       "type": "video",
       "video_id": "w-tQkCqCdhg",
       "t": [
         154,
-        322
+        154
       ]
     }
   ],
