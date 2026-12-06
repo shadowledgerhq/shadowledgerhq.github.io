@@ -1,25 +1,27 @@
 # État des 3 PC (interne)
 
-**Tout va bien.**
+**À corriger :** pc lycée : YouTube bloque (anti-bot) : MbXEnXlPH04 : 429 / anti-bot YouTube (téléchargement
 
-_Mis à jour le 06/12 12:00 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 06/12 13:17 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
-- Dernière activité : 06/12 08:07 (il y a 3 h)
+- Dernière activité : 06/12 08:07 (il y a 5 h)
 - Prochain passage attendu : 06/12 16:00 (Paris)
 - Dernier passage : début 06/12 08:07, fin 06/12 08:07 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 4 ; lues 0 ; laissées (PC en secours) 4 — rien lu : laissées aux renforts (ce PC ne lit qu'en secours)
 - Erreurs du dernier passage : aucune
 
 ## pc lycée (renfort)
-- Dernière activité : 06/12 11:00 (il y a 60 min)
-- Prochain passage attendu : 06/12 13:00 (Paris)
-- Dernier passage : début 06/12 11:00, fin 06/12 11:00 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 0 ; lues 0 — rien lu : file vide (aucune vidéo à lire)
-- Erreurs du dernier passage : aucune
+- Dernière activité : 06/12 13:00 (il y a 17 min)
+- Prochain passage attendu : 06/12 15:00 (Paris)
+- Dernier passage : début 06/12 13:00, fin 06/12 13:17 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 10 ; lues 1 ; écartées sans téléchargement 6
+- Erreurs du dernier passage :
+  - YouTube bloque (anti-bot) : MbXEnXlPH04 : 429 / anti-bot YouTube (téléchargement : vérification « not a bot » (cookies refusés ou expirés ?)), reportée au prochain pass
+  - YouTube bloque (anti-bot) : 429 / anti-bot YouTube : images arrêtées pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h)
 
 ## pc boulot (renfort)
-- Dernière activité : 06/12 12:00 (il y a 0 min)
+- Dernière activité : 06/12 12:00 (il y a 77 min)
 - Prochain passage attendu : 06/12 14:00 (Paris)
 - Dernier passage : début 06/12 12:00, fin 06/12 12:00 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 0 ; lues 0 — rien lu : file vide (aucune vidéo à lire)
@@ -28,4 +30,4 @@ _Mis à jour le 06/12 12:00 (Paris). Page automatique : ne pas modifier. Guide :
 ## Verrous
 - Vidéos en cours de lecture maintenant : 0
 - Verrous bloqués (PC éteint en route) : 1 (EN8K-p3QpGE) : ils se libèrent seuls.
-- Jeton YouTube : libre
+- Jeton YouTube : anti-bot signalé par pc-lycee, aucun PC n'appelle YouTube avant 06/12 14:46
