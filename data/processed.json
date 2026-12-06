@@ -12843,13 +12843,13 @@
     "channel_id": "UCyTU8kbUMk8QjPdQjPhMD9w",
     "published_at": "2026-12-03T11:00:38Z",
     "first_seen": "2026-12-03",
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-06",
     "last_tri": 4,
-    "status": "termine",
+    "status": "en_cours",
     "modes": [
       "gb"
     ],
-    "pc_needed": false,
+    "pc_needed": true,
     "regles": 20,
     "pc": {
       "tri2": "fait",
@@ -12862,16 +12862,11 @@
         254
       ],
       "palier_suite": [],
-      "results_lus": [
-        [
-          260,
-          269
-        ]
-      ],
+      "results_lus": [],
       "hud_amont": [],
-      "tri3": "fait",
+      "tri3": "a_faire",
       "date": "2026-12-05",
-      "tri4": "fait",
+      "tri4": "a_faire",
       "hauteurs": [
         144,
         180,
@@ -12883,8 +12878,9 @@
       ],
       "fin_dense": true
     },
-    "relecture": "2026-12-05",
-    "relecture_manuelle": 2
+    "relecture": "2026-12-06",
+    "relecture_manuelle": 6,
+    "relecture_dernier": true
   },
   "JVxZNakNAaE": {
     "week": "2026-12-03",
@@ -13465,7 +13461,7 @@
     "modes": [
       "gb"
     ],
-    "pc_needed": false,
+    "pc_needed": true,
     "regles": 21,
     "pc": {
       "tri2": "fait",
@@ -13479,9 +13475,9 @@
       "results_lus": [],
       "fin_dense": true,
       "hud_amont": [],
-      "tri3": "fait",
+      "tri3": "a_faire",
       "date": "2026-12-06",
-      "tri4": "fait",
+      "tri4": "a_faire",
       "hauteurs": [
         144,
         180,
@@ -13494,7 +13490,7 @@
       "balayage": true
     },
     "relecture": "2026-12-06",
-    "relecture_manuelle": 5,
+    "relecture_manuelle": 6,
     "relecture_dernier": true
   },
   "hdF_3MxNlYs": {
@@ -13865,7 +13861,7 @@
     "first_seen": "2026-12-05",
     "updated_at": "2026-12-06",
     "last_tri": 4,
-    "status": "en_cours",
+    "status": "termine",
     "modes": [
       "gb"
     ],
@@ -13877,11 +13873,17 @@
         1920,
         1080
       ],
-      "libelles_inconnus": "es",
       "ecran_jeu": true,
-      "hud_suite": [],
+      "hud_suite": [
+        510
+      ],
       "palier_suite": [],
-      "results_lus": [],
+      "results_lus": [
+        [
+          524,
+          530
+        ]
+      ],
       "fin_dense": true,
       "hud_amont": [],
       "tri3": "fait",
@@ -13899,7 +13901,7 @@
       "balayage": true
     },
     "relecture": "2026-12-06",
-    "relecture_manuelle": 5,
+    "relecture_manuelle": 6,
     "relecture_dernier": true
   },
   "ElBavHJE_zE": {
