@@ -21,7 +21,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : rKg3N0mbB1s · SNG · aucun Results lu · 386 RC à vérifier · dark · Final Score implausible écarté : 90696962246
 - Résumé GB : … et 5 autre(s) vidéo(s)
 
-- Semaine : 25 en cours (dont 8 pour le PC), 11 terminée(s), 31 rejetée(s)
+- Semaine : 19 en cours (dont 2 pour le PC), 14 terminée(s), 32 rejetée(s)
 - Classements : gb 11, poc 2
 
 ## À vérifier (8)
