@@ -2725,94 +2725,6 @@
     ]
   },
   {
-    "video_id": "lGiP2VegAQo",
-    "channel_id": "UCQtYfW7nKdHB0GIVUfVhx4A",
-    "channel_title": "WERAD",
-    "published_at": "2026-12-05T16:26:39Z",
-    "lang": "ko",
-    "mode": "gb",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 50,
-    "stage": null,
-    "team": null,
-    "score": null,
-    "score_source": null,
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "ecran": "combat_sans_chrono",
-      "hud_points": 13761882518351,
-      "hud_rage_count": 139,
-      "separateur_perdu": false,
-      "elements_hud": [
-        "dark",
-        "dark",
-        "dark"
-      ]
-    },
-    "notes": []
-  },
-  {
-    "video_id": "lGiP2VegAQo",
-    "channel_id": "UCQtYfW7nKdHB0GIVUfVhx4A",
-    "channel_title": "WERAD",
-    "published_at": "2026-12-05T16:26:39Z",
-    "lang": "ko",
-    "mode": "gb",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 120,
-    "stage": null,
-    "team": null,
-    "score": null,
-    "score_source": null,
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "ecran": "combat",
-      "hud_points": 44511614976949,
-      "chrono_hud": 77,
-      "separateur_perdu": false,
-      "hud_rage_count": 162,
-      "elements_hud": [
-        null,
-        null,
-        null
-      ],
-      "t_debut": 8,
-      "t_fin": 120,
-      "elements_hud_par_t": {
-        "110": [
-          "dark",
-          "dark",
-          null
-        ],
-        "8": [
-          "dark",
-          "dark",
-          "dark"
-        ],
-        "120": [
-          null,
-          null,
-          null
-        ]
-      }
-    },
-    "notes": [
-      "HUD : Boss Rage Count x162, chrono 77"
-    ]
-  },
-  {
     "video_id": "G800ZYLetno",
     "channel_id": "UCTkimV5zcyVi7xELcCSziHQ",
     "channel_title": "Antares leveling ",
@@ -6149,6 +6061,94 @@
       "contrôle GB : somme 21176041262288 ≠ Final Score 21276041261888",
       "contrôle sans Hunter Rank : boss illisible",
       "contrôle sans Hunter Rank : Hunter Rank lus non décroissants"
+    ]
+  },
+  {
+    "video_id": "lGiP2VegAQo",
+    "channel_id": "UCQtYfW7nKdHB0GIVUfVhx4A",
+    "channel_title": "WERAD",
+    "published_at": "2026-12-05T16:26:39Z",
+    "lang": "ko",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 50,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat_sans_chrono",
+      "hud_points": 13761882518351,
+      "hud_rage_count": 139,
+      "separateur_perdu": false,
+      "elements_hud": [
+        "dark",
+        "dark",
+        "dark"
+      ]
+    },
+    "notes": []
+  },
+  {
+    "video_id": "lGiP2VegAQo",
+    "channel_id": "UCQtYfW7nKdHB0GIVUfVhx4A",
+    "channel_title": "WERAD",
+    "published_at": "2026-12-05T16:26:39Z",
+    "lang": "ko",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 120,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat",
+      "hud_points": 44511614976949,
+      "chrono_hud": 77,
+      "separateur_perdu": false,
+      "hud_rage_count": 162,
+      "elements_hud": [
+        null,
+        null,
+        null
+      ],
+      "t_debut": 8,
+      "t_fin": 120,
+      "elements_hud_par_t": {
+        "110": [
+          "dark",
+          "dark",
+          null
+        ],
+        "8": [
+          "dark",
+          "dark",
+          "dark"
+        ],
+        "120": [
+          null,
+          null,
+          null
+        ]
+      }
+    },
+    "notes": [
+      "HUD : Boss Rage Count x162, chrono 77"
     ]
   }
 ]
