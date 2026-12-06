@@ -2,7 +2,7 @@
 
 **À corriger :** pc perso muet : passage de 00:00 manqué (dernier signe 05/12 16:00 (Paris)) ; sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat
 
-_Mis à jour le 06/12 01:03 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 06/12 01:32 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
 - Dernière activité : 05/12 16:00 (il y a 9 h)
@@ -21,13 +21,13 @@ _Mis à jour le 06/12 01:03 (Paris). Page automatique : ne pas modifier. Guide :
 - Erreurs du dernier passage : aucune
 
 ## pc boulot (renfort)
-- Dernière activité : 06/12 01:00 (il y a 3 min)
+- Dernière activité : 06/12 01:11 (il y a 21 min)
 - Prochain passage attendu : 06/12 08:00 (Paris)
-- Dernier passage : début 06/12 01:00, fin 06/12 01:03 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 1 ; lues 1
+- Dernier passage : début 06/12 01:11, fin 06/12 01:32 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 7 ; lues 5
 - Erreurs du dernier passage : aucune
 
 ## Verrous
 - Vidéos en cours de lecture maintenant : 0
 - Verrous bloqués (PC éteint en route) : 1 (EN8K-p3QpGE) : ils se libèrent seuls.
-- Jeton YouTube : libre
+- Jeton YouTube : pc-boulot (pause)
