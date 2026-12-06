@@ -56,15 +56,13 @@
   },
   "relectures_manuelles": {
     "_doc": "SPEC v39 §4 et v40 §8 : relectures demandées par la discussion 1, UNE FOIS par version (`processed[vid].relecture_manuelle`). `tris` : tris à refaire ; `forcer_tri4` : tri 4 complet même au-delà de `pc.images.max_minutes` et sans décision « actualités » ; `leve_rejet` : remise en_cours d'une vidéo rejetée (retirée de data/rejected) ; `dernier` : traitée après toutes les autres, jamais comptée dans « Top 10 couvert ».",
-    "version": 9,
+    "version": 10,
+    "_v10": "06/12 13h : wJ6zC6RxXow (Willian, client coréen) relue seule : Player's Score de la run 1 illisible ; la règle gb_results_partiel (42cad68) est postérieure à la relecture v9 ; images Results gardées (diagnostic_auto)",
     "_v9": "06/12 05h : relecture avec les gabarits de chiffres (chiffres_gb : somme Player's Score + Successor + 6 Hunter Rank exacte) et images gardées : wJ6zC6RxXow (Willian), rKg3N0mbB1s (SNG), JFo8vlAR5ac (Eden run 1) ; lGiP2VegAQo gardée de v8",
     "_v8": "06/12 04h : lGiP2VegAQo (WERAD) relue : l'accueil Guild Boss coréen est maintenant reconnu (gb_record), sans Results ; v7 : dBlrS78-zmA déjà posée",
     "_v7": "06/12 03h30 : dBlrS78-zmA relue (Results russe écarté par le filtre rapide du tri 4, fin dense et balayage non refaits) ; v6 (G800ZYLetno, JypGHz1DBZg) déjà relue",
     "videos": [
-    {"id": "wJ6zC6RxXow", "semaine": "2026-12-03", "tris": [3, 4]},
-    {"id": "rKg3N0mbB1s", "semaine": "2026-12-03", "tris": [3, 4]},
-    {"id": "JFo8vlAR5ac", "semaine": "2026-12-03", "tris": [3, 4]},
-    {"id": "lGiP2VegAQo", "semaine": "2026-12-03", "tris": [3, 4], "dernier": true}
+    {"id": "wJ6zC6RxXow", "semaine": "2026-12-03", "tris": [3, 4]}
   ]
   },
   "poc": {"_doc": "Titre citant un autre mode (mode à 4 chasseurs contre Igris/Kargalgan, notes Netmarble db/netmarble_notes.json) : note + contradiction, jamais un rejet sur le titre seul.", "autres_modes_titre": ["deep containment zone"]},
