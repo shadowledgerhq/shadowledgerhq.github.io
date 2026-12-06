@@ -359,14 +359,14 @@ def exporter(semaine, sortie=None, racine=RACINE):
                 c.fill, c.font = fond(NUIT), police()
         ws.sheet_view.showGridLines = False
 
-    def banniere(ws, colonnes, titre, sous, fusion=True):
+    def banniere(ws, colonnes, titre, sous, fusion=True, milieu=False):
         for r_ in (1, 2):
             if fusion:
                 ws.merge_cells(start_row=r_, start_column=1, end_row=r_, end_column=colonnes)
         ws["A1"], ws["A2"] = "⚔  SHADOW LEDGER  ·  " + titre, sous
         ws["A1"].font, ws["A2"].font = police(BLEU, 20, True), police(SOURD, 11, i=True)
-        ws["A1"].alignment = Alignment(horizontal="left", vertical="center", indent=2)
-        ws["A2"].alignment = Alignment(horizontal="left", vertical="center", indent=2)
+        al = centre if milieu else Alignment(horizontal="left", vertical="center", indent=2)
+        ws["A1"].alignment = ws["A2"].alignment = al
         for c in range(1, colonnes + 1):
             ws.cell(3, c).fill = fond(VIOLET)
         ws.row_dimensions[1].height, ws.row_dimensions[2].height, ws.row_dimensions[3].height, ws.row_dimensions[4].height = 32, 20, 4, 6
@@ -378,7 +378,7 @@ def exporter(semaine, sortie=None, racine=RACINE):
 
     # --- page de garde ----------------------------------------------------------------------------------------------
     peindre(accueil, 60, 26)
-    banniere(accueil, 6, "Solo Leveling: Arise", _semaine_txt(semaine))
+    banniere(accueil, 6, "Solo Leveling: Arise", _semaine_txt(semaine), milieu=True)       # page de garde : un seul axe (A:F symétrique, contenu B:E)
     for i, larg in enumerate([69, 44, 14, 14, 14, 69], 1):
         accueil.column_dimensions[lettre(i)].width = larg
     r_ = 5
@@ -393,31 +393,35 @@ def exporter(semaine, sortie=None, racine=RACINE):
         accueil.row_dimensions[r_].height = 22
     if not couvert:
         r_ += 1
-        fusionne_centre(accueil, r_, 2, 5, "Top 10 non couvert : lignes sûres et provisoires dans l'ordre commun (« à vérifier »)", police(AMBRE, 10, True))
+        fusionne_centre(accueil, r_, 2, 5, "Top 10 non couvert : lignes sûres et à vérifier mélangées, triées par score", police(AMBRE, 10, True))
     texte_bot = _texte_bot(semaine, racine)
     if texte_bot:
         r_ += 1
         fusionne_centre(accueil, r_, 2, 5, f"BOT : {texte_bot}", police(BLEU, 11, True))
     r_ += 2
-    for j, t in enumerate(["Mode", "Classées", "À vérifier", "Total"], 2):
+    for j, t in enumerate(["Mode", "Sûres", "À vérifier", "Total"], 2):
         c = accueil.cell(r_, j, t)
         c.font, c.fill, c.alignment = police(TEXTE, 11, True), fond(ENTETE), centre
     for cle, runs in donnees.items():
         r_ += 1
-        sur = sum(1 for r in runs if r.get("confidence") == "sur" and r.get("rank") is not None)
+        sur = sum(1 for r in runs if r.get("confidence") == "sur")
         for j, v in enumerate([_nom_onglet(cle), sur, len(runs) - sur, len(runs)], 2):
             c = accueil.cell(r_, j, v)
             c.font = police(TEXTE if j == 2 else (VERT if j == 3 else AMBRE if j == 4 else SOURD), 11, j == 2)
             c.fill, c.alignment = fond(PANNEAU if r_ % 2 else PANNEAU2), centre
     r_ += 2
     fusionne_centre(accueil, r_, 2, 5, "Légende", police(OR, 12, True))
-    for txt, couleur in (("✔ Sûr : valeur contrôlée, ligne classée", VERT),
-                         ("⚠ À vérifier : valeur provisoire ou non contrôlée, ligne non classée", AMBRE),
+    for txt, couleur in (("✔ Sûr : valeurs contrôlées (GB : élément, RC et dégâts exacts de chaque run)", VERT),
+                         ("⚠ À vérifier : valeur provisoire ou non contrôlée (la ligne garde son rang)", AMBRE),
                          ("🥇🥈🥉 Podium · fond violet et liseré : Top 10 du classement", OR)):
         r_ += 1
         fusionne_centre(accueil, r_, 2, 5, txt, police(couleur, 10))
     r_ += 2
     fusionne_centre(accueil, r_, 2, 5, CREDIT, police(SOURD, 10, i=True))
+
+    accueil.print_area = f"A1:F{r_ + 2}"
+    accueil.page_setup.orientation, accueil.page_setup.fitToWidth, accueil.page_setup.fitToHeight = "landscape", 1, 1
+    accueil.sheet_properties.pageSetUpPr = PageSetupProperties(fitToPage=True)
 
     # --- un onglet par mode (ou par porte HOTM) ---------------------------------------------------------------------
     for cle, runs in donnees.items():
