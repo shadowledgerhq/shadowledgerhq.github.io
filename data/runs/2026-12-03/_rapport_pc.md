@@ -152,3 +152,23 @@ error: failed to push some refs to
 - Résumé GB : dBlrS78-zmA · Zefir  · Results lu (230-267 s) · 168 RC sûr · dark
 - Résumé GB : CKnyudAGR8w · Black Thunder X · aucun Results lu · 189 RC à vérifier · fire · format non standard
 - Résumé GB : … et 2 autre(s) vidéo(s)
+
+<!-- passage-pc pc-daily 2026-12-06T12:34:45.333860+00:00 -->
+## Passage pc-daily — 2026-12-06 13:34 (Paris)
+
+- Top 10 couvert : non (8 vidéos candidates au top 10 restantes)
+- **Passage complet : non** (vidéos restantes à traiter)
+- Vidéos traitées ce passage : 0 · en_cours restantes : 25 (dont 8 à traiter par le PC)
+- Erreurs bloquantes : aucune
+- Lancement : manuel
+- Durée du passage : 0 min
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
+- Sous-titres en attente : 8 avant la règle → 5 après (3 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Relectures posées (règles plus anciennes, top 10 provisoire sans Results lu) : wJ6zC6RxXow (manuelle), rKg3N0mbB1s (manuelle), CKnyudAGR8w (manuelle)
+- Résumé GB : JypGHz1DBZg · not rimuru play · Results lu (260-269 s) · 188 RC sûr · dark
+- Résumé GB : wJ6zC6RxXow · Willian · aucun Results lu · 407 RC à vérifier · dark · contrôle sans Hunter Rank : boss illisible
+- Résumé GB : qQnBHDN5Rts · Eden(이든) · aucun Results lu · 351 RC à vérifier · fire · contrôle GB : somme 21176041262288 ≠ Final Score 21276041261888
+- Résumé GB : JFo8vlAR5ac · Eden(이든) · aucun Results lu · 351 RC à vérifier · fire · contrôle GB : somme 21176041262288 ≠ Final Score 21276041261888
+- Résumé GB : rKg3N0mbB1s · SNG · aucun Results lu · 386 RC à vérifier · dark · Final Score implausible écarté : 90696962246
+- Résumé GB : … et 5 autre(s) vidéo(s)
