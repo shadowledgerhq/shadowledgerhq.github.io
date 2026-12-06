@@ -58,9 +58,9 @@ def test_zones_reelles_sur_le_results_1080p_de_nh2d():
 
 
 def test_c_hud_egal_ou_inferieur_ne_contredit_pas():
-    for hud in (133, 164, 165):
-        assert run_nh2d(hud=hud)["confidence"] == "sur", hud
-    assert run_nh2d(hud=166)["confidence"] == "a_verifier"
+    for hud in (133, 164, 165):      # 06/12 : la ligne reste « à vérifier » (dégâts non contrôlés) mais le RC est confirmé
+        assert "RC confirmé par le Personal Record" in run_nh2d(hud=hud)["notes"], hud
+    assert "RC confirmé par le Personal Record" not in run_nh2d(hud=166)["notes"]
 
 
 def _gb(vid, ch, rc, dmg, exact, jour=13):
@@ -73,7 +73,7 @@ def test_degat_non_controle_ne_departage_pas_une_egalite_de_rc():
     calculer(W, d, CFG1, HORLOGE)
     a, b = lire(d, "gb")
     par = {x["channel_id"]: x for x in (a, b)}
-    assert par["UCA"]["confidence"] == "a_verifier" and "égalité départagée par un dégât non contrôlé" in par["UCA"]["notes"]
+    assert par["UCA"]["confidence"] == "a_verifier" and "à vérifier : dégâts exacts manquants" in par["UCA"]["notes"]     # 06/12
     assert (par["UCB"]["confidence"], par["UCB"]["rank"]) == ("sur", 1)
 
 
@@ -87,7 +87,7 @@ def test_egalite_de_rc_avec_degats_controles_reste_departagee():
 def test_pas_d_egalite_pas_de_changement():
     d = preparer([_gb("v1", "UCA", 165, 15 * T, False), _gb("v2", "UCB", 160, 13 * T, True, jour=14)])
     calculer(W, d, CFG1, HORLOGE)
-    assert {x["channel_id"]: (x["rank"], x["confidence"]) for x in lire(d, "gb")} == {"UCA": (1, "sur"), "UCB": (2, "sur")}
+    assert {x["channel_id"]: (x["rank"], x["confidence"]) for x in lire(d, "gb")} == {"UCA": (None, "a_verifier"), "UCB": (1, "sur")}   # 06/12 : UCA sans dégâts exacts
 
 
 if __name__ == "__main__":

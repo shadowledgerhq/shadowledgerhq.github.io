@@ -104,8 +104,8 @@ def test_poc_equipe_lue_prime_et_total_par_element_sans_equipe():
 
 
 def test_un_rc_du_titre_reste_provisoire_et_ne_change_rien_au_total():
-    d = monde([lec("v1", "UCA", "gb", 160), lec("v1", "UCA", "gb", 200, exact=False, confidence="a_verifier", score_source="titre", jour=13)],
+    d = monde([lec("v1", "UCA", "gb", 160, damage=20 * T), lec("v1", "UCA", "gb", 200, exact=False, confidence="a_verifier", score_source="titre", jour=13)],
               {"v1": "GB 200 RC Fire"})
     calculer(W, d, CONFIG, HORLOGE)
     (l,) = lire(d, "gb")
-    assert l["score"]["total"] == 160 and l["confidence"] == "sur"        # la run provisoire du titre n'est jamais additionnée à une run exacte
+    assert l["score"]["total"] == 160 and l["confidence"] == "sur", l["notes"]        # la run provisoire du titre n'est jamais additionnée à une run exacte

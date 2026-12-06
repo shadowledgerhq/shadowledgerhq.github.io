@@ -215,10 +215,43 @@ def _dominee(r, choix):
             and any(c.get("element") == r["element"] and c["score"] >= r["score"] for c in choix))
 
 
+def degats_exacts_gb(r):
+    """06/12 (Alexis, SNG) : dégâts EXACTS d'une run GB = Final Score de l'écran Results contrôlé par l'arithmétique (somme Player's Score
+    + 6 Hunter Rank (+ Successor) = Final Score : lecture `exact`) ou relevé à la main par Alexis (`data/verifications_alexis.json`).
+    Lu sur une ou plusieurs images sans cette somme, déduit du HUD, du titre ou du Personal Record : PAS exact (hypothèse la plus
+    prudente : des images identiques ne sont pas des lectures indépendantes). Retourne (bool, raison si faux)."""
+    dd = r.get("detail") or {}
+    if r.get("damage") is None:
+        return False, "dégâts non lus"
+    if dd.get("verifie_alexis") and dd.get("damage_exact"):
+        return True, None
+    if r.get("score_source") == "record":
+        return False, "dégâts arrondis du Personal Record"
+    if dd.get("damage_source") == "hud":
+        return False, "dégâts du HUD (borne basse)"
+    if r.get("exact") and dd.get("damage_exact", True):
+        return True, None
+    if any(str(n).startswith("contrôle GB : somme") for n in r.get("notes") or []):
+        return False, "somme Player's Score + Hunter Rank ≠ Final Score"
+    n = dd.get("final_images") or 0
+    conflits = [str(x)[len("conflit de lecture : "):] for x in r.get("notes") or [] if str(x).startswith("conflit de lecture : ")]
+    if conflits:
+        pourquoi = "conflit de lecture : " + ", ".join(conflits)
+    elif dd.get("player_score") is None:
+        pourquoi = "Player's Score illisible"
+    elif (dd.get("hunter_ranks_lus") or 0) < 6:
+        pourquoi = f"{dd.get('hunter_ranks_lus') or 0}/6 Hunter Rank lus"
+    else:
+        pourquoi = "somme non vérifiée"
+    return False, f"Final Score lu ({n} image{'s' if n > 1 else ''}) sans somme de contrôle ({pourquoi})"
+
+
 def ligne_joueur(runs_j, cle, config):
     mode = runs_j[0]["mode"]
     exactes = [r for r in runs_j if r["exact"]]
     utiles = exactes or runs_j  # §4.3 : provisoire remplacé par toute run exacte
+    if mode == "gb" and exactes:     # 06/12 : une run GB `sûre` (RC confirmé) sans dégâts exacts n'est plus masquée par une run exacte
+        utiles = [r for r in runs_j if r["exact"] or r["confidence"] == "sur"]     # d'un autre groupe : elle compte, et la ligne passe « à vérifier »
     sures = [r for r in utiles if r["confidence"] == "sur"]
     choix, ok = choisir_runs(sures, mode) if sures else ([], False)
     nb_requis = 2 if mode in ("poc", "gb") else 1
@@ -255,6 +288,11 @@ def ligne_joueur(runs_j, cle, config):
     if mode == "gb" and ok and any(not r.get("element") for r in choix):      # v56 : pas d'élément lu = jamais « sûr » (GB)
         notes.append("à vérifier : élément de la run non identifié")
         ok = False
+    if mode == "gb" and ok:          # 06/12 (Alexis) : « sûr » exige les dégâts EXACTS de CHAQUE run comptée
+        manque = [(i, r, degats_exacts_gb(r)[1]) for i, r in enumerate(choix, 1) if not degats_exacts_gb(r)[0]]
+        for i, r, raison in manque:
+            notes.append(f"à vérifier : dégâts exacts manquants run {i}/{len(choix)} (RC {r['score']}) : {raison}")
+        ok = ok and not manque
     sur = ok and all(r["confidence"] == "sur" for r in choix) and not any(r.get("_contradiction") for r in choix)
     return choix, sur, notes
 
@@ -309,8 +347,7 @@ def construire_ligne(choix, sur, notes_ligne, cle, week):
         ligne["player_ingame"] = principale.get("player_ingame")  # v4 : information seulement
     if mode == "gb":
         ligne["_degats"] = gb.somme_degats(choix)  # départage (retiré avant l'écriture)
-        ligne["_degats_exacts"] = all(r.get("damage") is not None and (r.get("detail") or {}).get("damage_exact", r.get("score_source") != "record")
-                                      for r in choix)        # v33 : dégâts contrôlés (somme Player's Score + Hunter Rank) ?
+        ligne["_degats_exacts"] = all(degats_exacts_gb(r)[0] for r in choix)        # v33 / 06/12 : dégâts contrôlés (somme ou relevé d'Alexis) ?
     detail = []
     for r in choix:
         d = {"video_id": r["video_id"], "published_at": iso_paris(r["published_at"]), "t": r["t"],
@@ -318,11 +355,8 @@ def construire_ligne(choix, sur, notes_ligne, cle, week):
              "exact": r["exact"]}
         if mode == "gb":  # v5 : dégâts de la run (arrondis si lus sur le Personal Record)
             d["damage"] = r.get("damage")
-            d["damage_exact"] = (None if r.get("damage") is None  # v7 : pas de dégâts lus -> pas d'exactitude
-                                 else (r.get("detail") or {}).get("damage_exact", r.get("score_source") != "record"))
+            d["damage_exact"] = None if r.get("damage") is None else degats_exacts_gb(r)[0]   # v7 ; 06/12 : exact = somme contrôlée ou relevé d'Alexis
             dd = r.get("detail") or {}
-            if d["damage_exact"] and any(str(n).startswith("contrôle GB : somme") for n in r.get("notes") or []):
-                d["damage_exact"] = False      # 05/12 : la somme Player's Score + Hunter Rank ≠ Final Score (Eden) : lu, mais pas « exact »
             # 05/12 : Final Score LU en entier sur l'écran Results (pas le titre, pas le HUD) mais non recoupé par la somme : `damage_lu`
             d["damage_lu"] = bool(r.get("damage") is not None and r.get("score_source") in ("video-complete", "debut-fin")
                                   and dd.get("damage_source") != "hud" and (dd.get("final_images") or 0) >= 1)

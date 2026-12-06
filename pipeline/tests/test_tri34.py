@@ -178,7 +178,7 @@ def test_passage_images_suffisant_puis_gel():
         assert [a for a in o2.appels if a[0] == "dl"] == []   # aucune vidéo n'est retraitée (tri3/tri4 déjà faits)
         # gel : b (sans score) -> rejected pas_de_score ; lignes provisoires annotées « non vérifié »
         from test_classement import lec as _lec         # v30 : une run GB sûre filmée (Results) pour que la semaine ne soit pas « toute provisoire »
-        d.ecrire(f"runs/{SEM}/_lectures.json", d.lectures(SEM) + [_lec("a", videos["a"]["channel_id"], "gb", 150, jour=13, element="dark", element_source="titre")])
+        d.ecrire(f"runs/{SEM}/_lectures.json", d.lectures(SEM) + [_lec("a", videos["a"]["channel_id"], "gb", 150, jour=13, element="dark", element_source="titre", damage=30_000_000_000_000)])
         config["pc"]["geler"] = True
         r = pc.lancer("weekly", JEUDI, d, config, OutilsImages({}))
         assert d.meta(SEM)["frozen"] is True

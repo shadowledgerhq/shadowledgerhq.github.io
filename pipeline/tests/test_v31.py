@@ -9,7 +9,7 @@ import elements
 import elements_hud
 import hunters_results
 from classement import calculer
-from test_classement import CONFIG, HORLOGE, W, lec, lire
+from test_classement import CONFIG, HORLOGE, T, W, lec, lire
 from test_v30 import monde
 
 OCR = Path(__file__).resolve().parents[2] / "docs" / "essais" / "ocr"
@@ -42,7 +42,7 @@ def test_element_de_la_run_majoritaire_2_losanges_sur_2_images():
 def test_priorite_ids_puis_hud_puis_titre_et_contradiction():
     hud = {"elements_hud_images": [["fire"] * 3, ["fire"] * 3]}
     # HUD fire + titre Fire : élément `titre+ecran`, deux runs de vidéos différentes distinguées par l'écran / le titre
-    d = monde([lec("v1", "UCA", "gb", 160, detail=dict(hud)), lec("v2", "UCA", "gb", 150, jour=14)], {"v1": "GB Fire 160", "v2": "GB Light 150"})
+    d = monde([lec("v1", "UCA", "gb", 160, damage=20 * T, detail=dict(hud)), lec("v2", "UCA", "gb", 150, damage=18 * T, jour=14)], {"v1": "GB Fire 160", "v2": "GB Light 150"})
     calculer(W, d, CONFIG, HORLOGE)
     (l,) = lire(d, "gb")
     assert l["confidence"] == "sur" and l["score"]["total"] == 310
