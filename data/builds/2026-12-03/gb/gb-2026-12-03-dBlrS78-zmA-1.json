@@ -28,7 +28,7 @@
     "successor": true
   },
   "status": "build_partiel",
-  "confidence": "sur",
+  "confidence": "a_verifier",
   "sjw": {
     "weapons": [
       {
@@ -242,7 +242,7 @@
       "team_slot": "A2",
       "id": "sian-halat",
       "weapon": {
-        "id": null,
+        "id": "crimson-shadow",
         "level": null
       },
       "artifacts": [
@@ -311,7 +311,7 @@
       "team_slot": "A3",
       "id": "agnes-rivera",
       "weapon": {
-        "id": null,
+        "id": "la-famiglia",
         "level": null
       },
       "artifacts": [
@@ -518,7 +518,7 @@
       "team_slot": "B3",
       "id": "son-kihoon",
       "weapon": {
-        "id": null,
+        "id": "iron-resolve",
         "level": null
       },
       "artifacts": [
@@ -642,7 +642,7 @@
     "sjw_skills": "0/6",
     "blessings": "0/8",
     "hunters": "4/6",
-    "weapons": "1/6",
+    "weapons": "4/6",
     "artifacts": "0/48",
     "cores": "0/18",
     "stats": "0/90",
@@ -683,14 +683,6 @@
       "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-dBlrS78-zmA-1_weapons_hunter_1.jpg"
     },
     {
-      "element": "weapons",
-      "owner": "hunter_2",
-      "slot": null,
-      "best_id": "prankster",
-      "score": 0.595,
-      "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-dBlrS78-zmA-1_weapons_hunter_2.jpg"
-    },
-    {
       "element": "hunters",
       "owner": "hunter_5",
       "slot": null,
@@ -705,22 +697,6 @@
       "best_id": "someones-downfall",
       "score": 0.616,
       "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-dBlrS78-zmA-1_weapons_hunter_5.jpg"
-    },
-    {
-      "element": "weapons",
-      "owner": "hunter_3",
-      "slot": null,
-      "best_id": "prankster",
-      "score": 0.599,
-      "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-dBlrS78-zmA-1_weapons_hunter_3.jpg"
-    },
-    {
-      "element": "weapons",
-      "owner": "hunter_6",
-      "slot": null,
-      "best_id": "soul-plunderer",
-      "score": 0.549,
-      "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-dBlrS78-zmA-1_weapons_hunter_6.jpg"
     }
   ],
   "attendus": {
@@ -741,7 +717,7 @@
   },
   "plafonds": [],
   "erreurs": [],
-  "notes": "images gb/artefacts absentes; images gb/competences absentes; images gb/benedictions absentes; zones gb/noyaux non définies; hunter_2 reconnu par sa carte, icône lue : aucune (57 correspondances); hunter_3 reconnu par sa carte, icône lue : aucune (96 correspondances); hunter_4 reconnu par sa carte, icône lue : aucune (72 correspondances); hunter_6 reconnu par sa carte, icône lue : aucune (55 correspondances); compétences de SJW non lues (méthode en cours)",
+  "notes": "images gb/artefacts absentes; images gb/competences absentes; images gb/benedictions absentes; zones gb/noyaux non définies; hunter_2 reconnu par sa carte, icône lue : aucune (57 correspondances); hunter_3 reconnu par sa carte, icône lue : aucune (96 correspondances); hunter_4 reconnu par sa carte, icône lue : aucune (72 correspondances); hunter_6 reconnu par sa carte, icône lue : aucune (55 correspondances); compétences de SJW non lues (méthode en cours); arme de hunter_2 déduite de l'arme exclusive du chasseur : crimson-shadow (icône non lue); arme de hunter_3 déduite de l'arme exclusive du chasseur : la-famiglia (icône non lue); arme de hunter_6 déduite de l'arme exclusive du chasseur : iron-resolve (icône non lue); reconnaissance faible : weapons",
   "sources": [
     {
       "type": "video",

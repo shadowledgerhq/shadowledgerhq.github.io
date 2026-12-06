@@ -556,6 +556,29 @@ def _vote_colonne_artefacts(lectures, valeurs, obs, cfg):
                     obs["notes"].append(n)
 
 
+def _arme_deduite(obs, h, zone, armes_db, imgs):
+    """06/12 : chaque chasseur n'a qu'UNE arme exclusive (61 chasseurs / 61 armes, `weapons.json`). Chasseur reconnu et carte d'arme
+    bien présente dans la zone (image non uniforme) mais icône non lue (l'art de l'arme est à des échelles très variables, 4 lectures
+    sur 22 aboutissaient) : l'arme exclusive est inscrite, jamais comme lue : note `arme déduite…` + `reconnaissance faible : weapons`
+    (-> confidence a_verifier)."""
+    propres = [k for k, w in armes_db.items() if w.get("kind") == "hunter" and w.get("hunter_id") == h["id"]]
+    if len(propres) != 1:
+        return
+    try:
+        import numpy as np
+        from icones import recadrer
+        vue = any(float(np.asarray(recadrer(im, zone).convert("L")).std()) > 25 for im in imgs)
+    except Exception:
+        return
+    if not vue:
+        return
+    h["weapon"]["id"] = propres[0]
+    _retirer_non_reconnu(obs, f"hunter_{h['position']}", "weapons")
+    if "weapons" not in obs["faibles"]:
+        obs["faibles"].append("weapons")
+    obs["notes"].append(f"arme de hunter_{h['position']} déduite de l'arme exclusive du chasseur : {propres[0]} (icône non lue)")
+
+
 def observer(images, mode, cfg, banque, db=None, ctx_note=None):
     """`images` = {onglet: [PIL.Image]} (plusieurs images d'un même onglet : vote ; ombres et successeur : vote entre onglets).
     `mode` = clé de config (`poc`, `bot`, `gb` ; HOTM arrêté, v11). Zones : `cfg.zones.<mode>.<onglet>.<propriétaire>.<élément>`.
@@ -724,6 +747,8 @@ def observer(images, mode, cfg, banque, db=None, ctx_note=None):
                 h["weapon"]["id"] = ident
                 obs["notes"].append(f"arme de hunter_{h['position']} relue parmi les armes de {h['id']} : {ident}")
                 _retirer_non_reconnu(obs, f"hunter_{h['position']}", "weapons")
+        if h["id"] and z and not h["weapon"]["id"] and (images or {}).get("personnages"):
+            _arme_deduite(obs, h, z, armes_db, images["personnages"])
     if any(k[0] == "shadows" for k in valeurs):
         obs["shadows"] = [{"position": i + 1, "id": v} for i, v in sorted(get("shadows", "shadows"))]
     _ombres_par_bibliotheque(obs, images, zones_mode, banque, cfg)
@@ -1080,6 +1105,49 @@ def fournisseur_images_gardees(racine=RACINE, cfg=None):
     return lire
 
 
+def completer_armes_json(week, racine=RACINE):
+    """06/12 : même déduction que `_arme_deduite`, appliquée aux builds déjà écrits (sans vidéo) : chasseur reconnu, arme non lue, et
+    recadrage de la carte d'arme gardé dans `_crops` (= carte filmée, icône non reconnue). Met à jour arme, `counts.weapons`,
+    `found.weapons`, `unmatched`, notes et `confidence` (a_verifier). Retourne le nombre d'armes ajoutées."""
+    from PIL import Image
+    import numpy as np
+    db = json.loads((Path(racine) / "data" / "db" / "weapons.json").read_text(encoding="utf-8"))
+    armes = {w["id"]: w for w in (db if isinstance(db, list) else db.get("weapons", []))}
+    n = 0
+    for f in sorted((Path(racine) / "data" / "builds" / week).glob("*/*-*.json")):
+        b = json.loads(f.read_text(encoding="utf-8"))
+        if not isinstance(b, dict) or not b.get("hunters"):
+            continue
+        change = False
+        ajouts = []
+        for h in b["hunters"]:
+            if not h.get("id") or (h.get("weapon") or {}).get("id"):
+                continue
+            propres = [k for k, w in armes.items() if w.get("kind") == "hunter" and w.get("hunter_id") == h["id"]]
+            crop = f.parent / "_crops" / f"{b['run_id']}-{b['run_index']}_weapons_hunter_{h['position']}.jpg"
+            if len(propres) != 1 or not crop.exists():
+                continue
+            with Image.open(crop) as im:
+                if float(np.asarray(im.convert("L")).std()) <= 25:
+                    continue
+            h["weapon"] = {"id": propres[0], "level": None}
+            b["unmatched"] = [u for u in b.get("unmatched") or []
+                              if not (u.get("owner") == f"hunter_{h['position']}" and u.get("element") == "weapons")]
+            ajouts.append(f"arme de hunter_{h['position']} déduite de l'arme exclusive du chasseur : {propres[0]} (icône non lue)")
+            change = True
+            n += 1
+        if change:
+            nw = sum(1 for h in b["hunters"] if (h.get("weapon") or {}).get("id"))
+            tot = len(b["hunters"])
+            b["counts"]["weapons"] = f"{nw}/{tot}"
+            b["found"]["weapons"] = nw == tot
+            ajouts.append("reconnaissance faible : weapons")
+            b["notes"] = "; ".join(dict.fromkeys([x for x in (b.get("notes") or "").split("; ") if x] + ajouts))
+            b["confidence"] = "a_verifier"
+            f.write_text(json.dumps(b, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return n
+
+
 def main(argv=None):
     import argparse
     ap = argparse.ArgumentParser(description="Étape 2 : calcul des builds du top 10 (SPEC_ETAPE2)")
@@ -1087,9 +1155,14 @@ def main(argv=None):
     ap.add_argument("--force", action="store_true", help="retraite aussi les builds déjà complets")
     ap.add_argument("--images-gardees", action="store_true",
                     help="relit les images de composition déjà gardées dans docs/essais/composition/auto (aucun téléchargement)")
+    ap.add_argument("--armes-deduites", action="store_true",
+                    help="complète les armes des builds déjà écrits (arme exclusive du chasseur reconnu), sans vidéo ni recalcul")
     a = ap.parse_args(argv)
     from semaine import id_semaine, maintenant
     week = a.semaine or id_semaine(maintenant())
+    if a.armes_deduites:
+        print(f"{completer_armes_json(week)} arme(s) déduite(s)")
+        return
     builds = calculer(week, force=a.force, fournisseur=fournisseur_images_gardees() if a.images_gardees else None)
     c = Counter(b["status"] for b in builds)
     print(f"Semaine {week} : {len(builds)} build(s) — {dict(c)}")

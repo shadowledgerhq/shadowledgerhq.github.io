@@ -173,7 +173,7 @@
       "team_slot": "A1",
       "id": "agnes-rivera",
       "weapon": {
-        "id": null,
+        "id": "la-famiglia",
         "level": null
       },
       "artifacts": [
@@ -449,7 +449,7 @@
       "team_slot": "B2",
       "id": "kang-taeshik",
       "weapon": {
-        "id": null,
+        "id": "unstoppable-frenzy",
         "level": null
       },
       "artifacts": [
@@ -518,7 +518,7 @@
       "team_slot": "B3",
       "id": "harper",
       "weapon": {
-        "id": null,
+        "id": "mischievous",
         "level": null
       },
       "artifacts": [
@@ -650,7 +650,7 @@
     "sjw_skills": "0/6",
     "blessings": "0/8",
     "hunters": "3/6",
-    "weapons": "1/6",
+    "weapons": "4/6",
     "artifacts": "0/48",
     "cores": "0/18",
     "stats": "0/90",
@@ -673,14 +673,6 @@
       "best_id": "the-monarch-of-shadows",
       "score": 0.37,
       "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-lGiP2VegAQo-1_successor_successor.jpg"
-    },
-    {
-      "element": "weapons",
-      "owner": "hunter_1",
-      "slot": null,
-      "best_id": "prankster",
-      "score": 0.607,
-      "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-lGiP2VegAQo-1_weapons_hunter_1.jpg"
     },
     {
       "element": "hunters",
@@ -707,14 +699,6 @@
       "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-lGiP2VegAQo-1_weapons_hunter_2.jpg"
     },
     {
-      "element": "weapons",
-      "owner": "hunter_5",
-      "slot": null,
-      "best_id": "unstoppable-frenzy",
-      "score": 0.585,
-      "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-lGiP2VegAQo-1_weapons_hunter_5.jpg"
-    },
-    {
       "element": "hunters",
       "owner": "hunter_3",
       "slot": null,
@@ -729,14 +713,6 @@
       "best_id": "prankster",
       "score": 0.61,
       "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-lGiP2VegAQo-1_weapons_hunter_3.jpg"
-    },
-    {
-      "element": "weapons",
-      "owner": "hunter_6",
-      "slot": null,
-      "best_id": "prankster",
-      "score": 0.54,
-      "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-lGiP2VegAQo-1_weapons_hunter_6.jpg"
     },
     {
       "element": "sjw_artifacts",
@@ -765,7 +741,7 @@
   },
   "plafonds": [],
   "erreurs": [],
-  "notes": "images gb/competences absentes; images gb/benedictions absentes; zones gb/noyaux non définies; set complété par la colonne : chestplate (sjw); set complété par la colonne : boots (sjw); hunter_1 reconnu par sa carte, icône lue : aucune (71 correspondances); hunter_5 reconnu par sa carte, icône lue : aucune (90 correspondances); hunter_6 reconnu par sa carte, icône lue : aucune (60 correspondances); composition filmée après le résultat; compétences de SJW non lues (méthode en cours); reconnaissance faible : sjw_artifacts",
+  "notes": "images gb/competences absentes; images gb/benedictions absentes; zones gb/noyaux non définies; set complété par la colonne : chestplate (sjw); set complété par la colonne : boots (sjw); hunter_1 reconnu par sa carte, icône lue : aucune (71 correspondances); hunter_5 reconnu par sa carte, icône lue : aucune (90 correspondances); hunter_6 reconnu par sa carte, icône lue : aucune (60 correspondances); composition filmée après le résultat; compétences de SJW non lues (méthode en cours); reconnaissance faible : sjw_artifacts; arme de hunter_1 déduite de l'arme exclusive du chasseur : la-famiglia (icône non lue); arme de hunter_5 déduite de l'arme exclusive du chasseur : unstoppable-frenzy (icône non lue); arme de hunter_6 déduite de l'arme exclusive du chasseur : mischievous (icône non lue); reconnaissance faible : weapons",
   "sources": [
     {
       "type": "video",

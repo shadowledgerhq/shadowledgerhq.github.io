@@ -173,7 +173,7 @@
       "team_slot": "A1",
       "id": "agnes-rivera",
       "weapon": {
-        "id": null,
+        "id": "la-famiglia",
         "level": null
       },
       "artifacts": [
@@ -449,7 +449,7 @@
       "team_slot": "B2",
       "id": "sung-il-hwan",
       "weapon": {
-        "id": null,
+        "id": "unbreakable-will",
         "level": null
       },
       "artifacts": [
@@ -518,7 +518,7 @@
       "team_slot": "B3",
       "id": "son-kihoon",
       "weapon": {
-        "id": null,
+        "id": "iron-resolve",
         "level": null
       },
       "artifacts": [
@@ -655,7 +655,7 @@
     "sjw_skills": "4/6",
     "blessings": "5/8",
     "hunters": "3/6",
-    "weapons": "1/6",
+    "weapons": "4/6",
     "artifacts": "0/48",
     "cores": "0/18",
     "stats": "0/90",
@@ -678,14 +678,6 @@
       "best_id": "the-monarch-of-shadows",
       "score": 0.362,
       "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-JFo8vlAR5ac-2_successor_successor.jpg"
-    },
-    {
-      "element": "weapons",
-      "owner": "hunter_1",
-      "slot": null,
-      "best_id": "prankster",
-      "score": 0.601,
-      "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-JFo8vlAR5ac-2_weapons_hunter_1.jpg"
     },
     {
       "element": "hunters",
@@ -712,14 +704,6 @@
       "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-JFo8vlAR5ac-2_weapons_hunter_2.jpg"
     },
     {
-      "element": "weapons",
-      "owner": "hunter_5",
-      "slot": null,
-      "best_id": "someones-downfall",
-      "score": 0.576,
-      "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-JFo8vlAR5ac-2_weapons_hunter_5.jpg"
-    },
-    {
       "element": "hunters",
       "owner": "hunter_3",
       "slot": null,
@@ -734,14 +718,6 @@
       "best_id": "prankster",
       "score": 0.6,
       "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-JFo8vlAR5ac-2_weapons_hunter_3.jpg"
-    },
-    {
-      "element": "weapons",
-      "owner": "hunter_6",
-      "slot": null,
-      "best_id": "prankster",
-      "score": 0.519,
-      "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-JFo8vlAR5ac-2_weapons_hunter_6.jpg"
     },
     {
       "element": "sjw_skills",
@@ -802,7 +778,7 @@
   },
   "plafonds": [],
   "erreurs": [],
-  "notes": "ligne non classée (score provisoire); zones gb/noyaux non définies; hunter_1 reconnu par sa carte, icône lue : aucune (118 correspondances); hunter_5 reconnu par sa carte, icône lue : aucune (112 correspondances); hunter_6 reconnu par sa carte, icône lue : aucune (76 correspondances); pièce isolée : necklace (sjw); composition filmée après le résultat; compétences de SJW non lues (méthode en cours); reconnaissance faible : sjw_artifacts; reconnaissance faible : sjw_skills; reconnaissance faible : blessings",
+  "notes": "ligne non classée (score provisoire); zones gb/noyaux non définies; hunter_1 reconnu par sa carte, icône lue : aucune (118 correspondances); hunter_5 reconnu par sa carte, icône lue : aucune (112 correspondances); hunter_6 reconnu par sa carte, icône lue : aucune (76 correspondances); pièce isolée : necklace (sjw); composition filmée après le résultat; compétences de SJW non lues (méthode en cours); reconnaissance faible : sjw_artifacts; reconnaissance faible : sjw_skills; reconnaissance faible : blessings; arme de hunter_1 déduite de l'arme exclusive du chasseur : la-famiglia (icône non lue); arme de hunter_5 déduite de l'arme exclusive du chasseur : unbreakable-will (icône non lue); arme de hunter_6 déduite de l'arme exclusive du chasseur : iron-resolve (icône non lue); reconnaissance faible : weapons",
   "sources": [
     {
       "type": "video",

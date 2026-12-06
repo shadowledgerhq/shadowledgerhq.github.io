@@ -311,7 +311,7 @@
       "team_slot": "A3",
       "id": "liu-zhigang",
       "weapon": {
-        "id": null,
+        "id": "nightcleaver",
         "level": null
       },
       "artifacts": [
@@ -449,7 +449,7 @@
       "team_slot": "B2",
       "id": "christopher-reed",
       "weapon": {
-        "id": null,
+        "id": "strategy-for-victory",
         "level": null
       },
       "artifacts": [
@@ -655,7 +655,7 @@
     "sjw_skills": "3/6",
     "blessings": "5/8",
     "hunters": "4/6",
-    "weapons": "1/6",
+    "weapons": "3/6",
     "artifacts": "0/48",
     "cores": "0/18",
     "stats": "0/90",
@@ -728,22 +728,6 @@
       "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-rKg3N0mbB1s-1_weapons_hunter_2.jpg"
     },
     {
-      "element": "weapons",
-      "owner": "hunter_5",
-      "slot": null,
-      "best_id": "the-battlefields-guiding-star",
-      "score": 0.508,
-      "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-rKg3N0mbB1s-1_weapons_hunter_5.jpg"
-    },
-    {
-      "element": "weapons",
-      "owner": "hunter_3",
-      "slot": null,
-      "best_id": "prankster",
-      "score": 0.582,
-      "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-rKg3N0mbB1s-1_weapons_hunter_3.jpg"
-    },
-    {
       "element": "sjw_skills",
       "owner": "sjw",
       "slot": "skill_2",
@@ -810,7 +794,7 @@
   },
   "plafonds": [],
   "erreurs": [],
-  "notes": "ligne non classée (score provisoire); zones gb/noyaux non définies; hunter_1 reconnu par sa carte, icône lue : aucune (112 correspondances); hunter_3 reconnu par sa carte, icône lue : aucune (46 correspondances); hunter_5 reconnu par sa carte, icône lue : aucune (62 correspondances); hunter_6 reconnu par sa carte, icône lue : aucune (64 correspondances); pièce isolée : necklace (sjw); compétences de SJW non lues (méthode en cours); élément de la run incohérent; reconnaissance faible : sjw_artifacts; reconnaissance faible : sjw_skills; reconnaissance faible : blessings",
+  "notes": "ligne non classée (score provisoire); zones gb/noyaux non définies; hunter_1 reconnu par sa carte, icône lue : aucune (112 correspondances); hunter_3 reconnu par sa carte, icône lue : aucune (46 correspondances); hunter_5 reconnu par sa carte, icône lue : aucune (62 correspondances); hunter_6 reconnu par sa carte, icône lue : aucune (64 correspondances); pièce isolée : necklace (sjw); compétences de SJW non lues (méthode en cours); élément de la run incohérent; reconnaissance faible : sjw_artifacts; reconnaissance faible : sjw_skills; reconnaissance faible : blessings; arme de hunter_3 déduite de l'arme exclusive du chasseur : nightcleaver (icône non lue); arme de hunter_5 déduite de l'arme exclusive du chasseur : strategy-for-victory (icône non lue); reconnaissance faible : weapons",
   "sources": [
     {
       "type": "video",
