@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-03 — passage classement — 2026-12-06 03:09 (Paris)
+# Rapport — semaine 2026-12-03 — passage classement — 2026-12-06 03:46 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -9,8 +9,8 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Erreurs bloquantes : crash : ImportError : cannot import name 'raison_zero' from 'pc_rapport' (C:\Users\<utilisateur>\shadowledgerhq.github.io\pipeline\pc_rapport.py)
 - Lancement : planificateur
 
-- Semaine : 17 en cours (dont 0 pour le PC), 13 terminée(s), 22 rejetée(s)
-- Classements : gb 9, poc 2
+- Semaine : 16 en cours (dont 0 pour le PC), 14 terminée(s), 22 rejetée(s)
+- Classements : gb 10, poc 2
 
 ## À vérifier (5)
 - gb · Black Thunder X · 189 · CKnyudAGR8w · format non standard; dégâts inconnus : Final Score illisible ; HUD déduit à t=195 (chrono 0,33) = 40 047 997 691 312, donc ≥ 40,05 T (non exact); lecture fusionnée (3 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score illisible; contrôle sans Hunter Rank : Play Time illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); une seule run trouvée

@@ -2,10 +2,10 @@
 
 **Tout va bien.**
 
-_Mis à jour le 06/12 03:09 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 06/12 03:46 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
-- Dernière activité : 06/12 02:09 (il y a 59 min)
+- Dernière activité : 06/12 02:09 (il y a 96 min)
 - Prochain passage attendu : 06/12 08:00 (Paris)
 - Dernier passage : début 05/12 16:00 (Paris) ; poussé sur GitHub : oui
 - Vidéos : lues 0
@@ -19,10 +19,10 @@ _Mis à jour le 06/12 03:09 (Paris). Page automatique : ne pas modifier. Guide :
 - Erreurs du dernier passage : aucune
 
 ## pc boulot (renfort)
-- Dernière activité : 06/12 03:00 (il y a 8 min)
+- Dernière activité : 06/12 03:40 (il y a 6 min)
 - Prochain passage attendu : 06/12 08:00 (Paris)
-- Dernier passage : début 06/12 03:00, fin 06/12 03:08 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 4 ; lues 3 ; prises par un autre PC 1
+- Dernier passage : début 06/12 03:40, fin 06/12 03:46 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 2 ; lues 1 ; prises par un autre PC 1
 - Erreurs du dernier passage : aucune
 
 ## Verrous

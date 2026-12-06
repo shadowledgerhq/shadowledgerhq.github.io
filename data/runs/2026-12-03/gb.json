@@ -332,6 +332,50 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-03-dBlrS78-zmA",
+    "week": "2026-12-03",
+    "mode": "gb",
+    "channel_id": "UCpO5zo-sI9gOFRN-kva5NmQ",
+    "player": "Zefir ",
+    "channel": "Zefir ",
+    "video_id": "dBlrS78-zmA",
+    "video_ids": [
+      "dBlrS78-zmA"
+    ],
+    "published_at": "2026-12-04T13:41:39+01:00",
+    "lang": "ru",
+    "score": {
+      "total": 168,
+      "runs": [
+        168
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "video-complete",
+    "exact": false,
+    "confidence": "sur",
+    "rank": 7,
+    "notes": "écart OCR zone/image : rage_count; lecture fusionnée (7 images); conflit de lecture : player_score; RC cohérent avec les dégâts (attendu ≈ 167); promu sûr (preuves convergentes v54) : RC 168 sur 7 images + Final Score sur 7 images + courbe RC/dégâts (attendu ≈ 167); une seule run",
+    "runs_detail": [
+      {
+        "video_id": "dBlrS78-zmA",
+        "published_at": "2026-12-04T13:41:39+01:00",
+        "t": 230,
+        "stage": "Дарго, Рог лазурного моря",
+        "team": null,
+        "score_source": "video-complete",
+        "exact": false,
+        "damage": 11594437356343,
+        "damage_exact": false,
+        "damage_lu": true,
+        "damage_images": 7,
+        "element": "dark",
+        "element_source": "ecran",
+        "hud_rage_count": 142
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-03-CKnyudAGR8w",
     "week": "2026-12-03",
     "mode": "gb",

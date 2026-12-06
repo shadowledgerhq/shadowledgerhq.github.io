@@ -5584,5 +5584,370 @@
       "contrôle GB : somme 36420319853175 ≠ Final Score 37905021315659",
       "contrôle sans Hunter Rank : Final Score 37905021315659 hors de [Points HUD 36716078012799 ; × 1.02]"
     ]
+  },
+  {
+    "video_id": "dBlrS78-zmA",
+    "channel_id": "UCpO5zo-sI9gOFRN-kva5NmQ",
+    "channel_title": "Zefir ",
+    "published_at": "2026-12-04T12:41:39Z",
+    "lang": "ru",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 10909694042250,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 219,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat",
+      "hud_points": 10909694042250,
+      "chrono_hud": 4.16,
+      "separateur_perdu": false,
+      "hud_rage_count": 142,
+      "elements_hud": [
+        "dark",
+        "dark",
+        null
+      ],
+      "t_debut": 206,
+      "t_fin": 219,
+      "elements_hud_par_t": {
+        "206": [
+          "dark",
+          "dark",
+          "dark"
+        ],
+        "219": [
+          "dark",
+          "dark",
+          null
+        ]
+      },
+      "damage_exact": false,
+      "damage_source": "hud"
+    },
+    "notes": [
+      "HUD : Boss Rage Count x142, chrono 4.16"
+    ]
+  },
+  {
+    "video_id": "dBlrS78-zmA",
+    "channel_id": "UCpO5zo-sI9gOFRN-kva5NmQ",
+    "channel_title": "Zefir ",
+    "published_at": "2026-12-04T12:41:39Z",
+    "lang": "ru",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 11594437356343,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 230,
+    "stage": "Дарго, Рог лазурного моря",
+    "team": null,
+    "score": 168,
+    "score_source": "video-complete",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "damage_exact": true,
+      "play_time": "03:00",
+      "new_record": false,
+      "player_score": 5009813618301,
+      "hunter_ranks": [
+        2969228808090,
+        null,
+        402381382495,
+        247991661604,
+        167503066669,
+        47876368200
+      ],
+      "hunter_ranks_lus": 5,
+      "n_images": 7,
+      "successor_score": null,
+      "successeur_present": true,
+      "duree_video_s": 269,
+      "votes": {
+        "player_score": [
+          [
+            5009813618301,
+            3
+          ],
+          [
+            3009813618301,
+            1
+          ],
+          [
+            9009813618301,
+            3
+          ]
+        ],
+        "final_score": [
+          [
+            11594437356343,
+            7
+          ]
+        ],
+        "rage_count": [
+          [
+            168,
+            7
+          ]
+        ],
+        "play_time": [
+          [
+            "03:00",
+            7
+          ]
+        ],
+        "hunter_rank_3": [
+          [
+            402381382495,
+            7
+          ]
+        ],
+        "hunter_rank_4": [
+          [
+            247991661604,
+            7
+          ]
+        ],
+        "hunter_rank_5": [
+          [
+            167503066669,
+            7
+          ]
+        ],
+        "hunter_rank_6": [
+          [
+            47876368200,
+            7
+          ]
+        ],
+        "successor_score": [
+          [
+            773877987535,
+            2
+          ],
+          [
+            113877987535,
+            1
+          ]
+        ],
+        "hunter_rank_1": [
+          [
+            2969228808090,
+            2
+          ]
+        ],
+        "stage": [
+          [
+            "Дарго, Рог лазурного моря",
+            1
+          ]
+        ]
+      },
+      "rc_images": 7,
+      "final_images": 7,
+      "rc_t": {
+        "168": 230
+      },
+      "sequence": {
+        "rage_count": [
+          [
+            230,
+            168
+          ],
+          [
+            233,
+            168
+          ],
+          [
+            234,
+            168
+          ],
+          [
+            235,
+            168
+          ],
+          [
+            236,
+            168
+          ],
+          [
+            237,
+            168
+          ],
+          [
+            238,
+            168
+          ]
+        ],
+        "final_score": [
+          [
+            230,
+            11594437356343
+          ],
+          [
+            233,
+            11594437356343
+          ],
+          [
+            234,
+            11594437356343
+          ],
+          [
+            235,
+            11594437356343
+          ],
+          [
+            236,
+            11594437356343
+          ],
+          [
+            237,
+            11594437356343
+          ],
+          [
+            238,
+            11594437356343
+          ]
+        ]
+      },
+      "par_t": [
+        [
+          230,
+          {
+            "player_score": 5009813618301,
+            "final_score": 11594437356343,
+            "rage_count": 168,
+            "play_time": "03:00",
+            "hunter_rank_3": 402381382495,
+            "hunter_rank_4": 247991661604,
+            "hunter_rank_5": 167503066669,
+            "hunter_rank_6": 47876368200
+          }
+        ],
+        [
+          233,
+          {
+            "player_score": 3009813618301,
+            "final_score": 11594437356343,
+            "rage_count": 168,
+            "play_time": "03:00",
+            "hunter_rank_3": 402381382495,
+            "hunter_rank_4": 247991661604,
+            "hunter_rank_5": 167503066669,
+            "hunter_rank_6": 47876368200
+          }
+        ],
+        [
+          234,
+          {
+            "player_score": 9009813618301,
+            "final_score": 11594437356343,
+            "rage_count": 168,
+            "play_time": "03:00",
+            "hunter_rank_3": 402381382495,
+            "hunter_rank_4": 247991661604,
+            "hunter_rank_5": 167503066669,
+            "hunter_rank_6": 47876368200
+          }
+        ],
+        [
+          235,
+          {
+            "player_score": 9009813618301,
+            "final_score": 11594437356343,
+            "rage_count": 168,
+            "play_time": "03:00",
+            "hunter_rank_3": 402381382495,
+            "hunter_rank_4": 247991661604,
+            "hunter_rank_5": 167503066669,
+            "hunter_rank_6": 47876368200
+          }
+        ],
+        [
+          236,
+          {
+            "player_score": 5009813618301,
+            "successor_score": 773877987535,
+            "final_score": 11594437356343,
+            "rage_count": 168,
+            "play_time": "03:00",
+            "hunter_rank_1": 2969228808090,
+            "hunter_rank_3": 402381382495,
+            "hunter_rank_4": 247991661604,
+            "hunter_rank_5": 167503066669,
+            "hunter_rank_6": 47876368200
+          }
+        ],
+        [
+          237,
+          {
+            "stage": "Дарго, Рог лазурного моря",
+            "player_score": 9009813618301,
+            "successor_score": 113877987535,
+            "final_score": 11594437356343,
+            "rage_count": 168,
+            "play_time": "03:00",
+            "hunter_rank_1": 2969228808090,
+            "hunter_rank_3": 402381382495,
+            "hunter_rank_4": 247991661604,
+            "hunter_rank_5": 167503066669,
+            "hunter_rank_6": 47876368200
+          }
+        ],
+        [
+          238,
+          {
+            "player_score": 5009813618301,
+            "successor_score": 773877987535,
+            "final_score": 11594437356343,
+            "rage_count": 168,
+            "play_time": "03:00",
+            "hunter_rank_3": 402381382495,
+            "hunter_rank_4": 247991661604,
+            "hunter_rank_5": 167503066669,
+            "hunter_rank_6": 47876368200
+          }
+        ]
+      ],
+      "t_debut": 230,
+      "t_fin": 238,
+      "elements_hud_images": [
+        [
+          "dark",
+          "dark",
+          "dark"
+        ],
+        [
+          "dark",
+          "dark",
+          null
+        ]
+      ],
+      "elements_hud": [
+        "dark",
+        "dark",
+        "dark",
+        "dark",
+        "dark"
+      ],
+      "hud_rage_count": 142
+    },
+    "notes": [
+      "écart OCR zone/image : rage_count",
+      "lecture fusionnée (7 images)",
+      "conflit de lecture : player_score"
+    ]
   }
 ]
