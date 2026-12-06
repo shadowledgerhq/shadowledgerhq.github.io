@@ -5,7 +5,7 @@
  "builds_provisoires": true,
  "seuil_icone": {
   "hunters": 0.8,
-  "weapons": 0.55,
+  "weapons": 0.62,
   "artifact_pieces": 0.55,
   "cores": 0.55,
   "shadows": 0.55,
@@ -33,7 +33,7 @@
    "benedictions",
    "noyaux"
   ],
-  "gb": []
+  "gb": ["personnages", "artefacts", "competences", "benedictions", "noyaux"]
  },
  "_onglets": "Onglets = icônes de la colonne de gauche de l'écran de composition (SPEC §1.3) : 1 personnages, 2 artefacts, 3 compétences, 4 bénédictions, 5 noyaux ; `subjugation` (POC) = fenêtre facultative ; GB non décrit. HOTM retiré (v11).",
  "zones": {
@@ -1293,7 +1293,12 @@
     }
    }
   },
-  "gb": {}
+  "gb": {
+   "personnages": {"sjw": {"weapons": [[0.2083, 0.6407, 0.263, 0.8074], [0.2693, 0.6407, 0.3229, 0.8074]]}, "successor": {"successor": [0.7995, 0.213, 0.9557, 0.5926]}, "hunter_1": {"hunter_face": [0.3958, 0.1898, 0.4714, 0.3056], "carte": [0.3411, 0.1898, 0.4714, 0.3704], "weapon": [0.4714, 0.1991, 0.5312, 0.3704]}, "hunter_4": {"hunter_face": [0.6146, 0.1898, 0.6901, 0.3056], "carte": [0.5599, 0.1898, 0.6901, 0.3704], "weapon": [0.6901, 0.1991, 0.75, 0.3704]}, "hunter_2": {"hunter_face": [0.3958, 0.3935, 0.4714, 0.5093], "carte": [0.3411, 0.3935, 0.4714, 0.5741], "weapon": [0.4714, 0.4028, 0.5312, 0.5741]}, "hunter_5": {"hunter_face": [0.6146, 0.3935, 0.6901, 0.5093], "carte": [0.5599, 0.3935, 0.6901, 0.5741], "weapon": [0.6901, 0.4028, 0.75, 0.5741]}, "hunter_3": {"hunter_face": [0.3958, 0.5972, 0.4714, 0.713], "carte": [0.3411, 0.5972, 0.4714, 0.7778], "weapon": [0.4714, 0.6065, 0.5312, 0.7778]}, "hunter_6": {"hunter_face": [0.6146, 0.5972, 0.6901, 0.713], "carte": [0.5599, 0.5972, 0.6901, 0.7778], "weapon": [0.6901, 0.6065, 0.75, 0.7778]}},
+   "artefacts": {"sjw": {"artifacts": {"helmet": [0.1964, 0.2278, 0.2495, 0.3222], "chestplate": [0.1964, 0.3398, 0.2495, 0.4343], "gloves": [0.1964, 0.45, 0.2495, 0.5444], "boots": [0.1964, 0.562, 0.2495, 0.6565], "necklace": [0.2708, 0.2278, 0.324, 0.3222], "bracelet": [0.2708, 0.3398, 0.324, 0.4343], "ring": [0.2708, 0.45, 0.324, 0.5444], "earrings": [0.2708, 0.562, 0.324, 0.6565]}}},
+   "competences": {"sjw": {"skills": {"ultimate": [0.1969, 0.3148, 0.2615, 0.4148], "skill_2": [0.1943, 0.4491, 0.2589, 0.5491], "skill_1": [0.1943, 0.5787, 0.2589, 0.6787], "qte_3": [0.262, 0.2685, 0.3266, 0.3685], "qte_2": [0.2646, 0.3935, 0.3292, 0.4935], "qte_1": [0.2646, 0.5231, 0.3292, 0.6231]}}},
+   "benedictions": {"sjw": {"blessings": [[0.2047, 0.2481, 0.2672, 0.3407], [0.2698, 0.2481, 0.3323, 0.3407], [0.2047, 0.3611, 0.2672, 0.4537], [0.2698, 0.3611, 0.3323, 0.4537], [0.2047, 0.4722, 0.2672, 0.5648], [0.2698, 0.4722, 0.3323, 0.5648], [0.2047, 0.5852, 0.2672, 0.6778], [0.2698, 0.5852, 0.3323, 0.6778]]}}
+  }
  },
  "_zones": "Fractions [x0, y0, x1, y1] de l'image. zones.<mode>.<onglet>.<propriétaire>.<élément> ; propriétaires : sjw, hunter_1..3, shadows, successor ; éléments : hunter_face, weapon, weapons[], artifacts{slot}, cores{slot}, skills{slot}, blessings[], shadows[], successor, subjugation[]. BOT : calibré sur les 5 captures JA du 14/11/2026 (docs/essais/composition/). [EN ATTENTE] SPEC §5 pt 1 : GB sans captures. HOTM retiré (v11).",
  "libelles": {
@@ -1551,7 +1556,7 @@
  },
  "seuil_sur": {
   "hunters": 0.9,
-  "weapons": 0.65,
+  "weapons": 0.7,
   "artifact_pieces": 0.65,
   "cores": 0.65,
   "shadows": 0.65,
@@ -1633,6 +1638,7 @@
   "visite_ecart_s": 3,
   "max_par_onglet": 3,
   "fenetre_max_s": 600,
+  "fenetre_apres_s": 240,
   "resolution": 1080,
   "bouton": [
    0.772,
@@ -2159,6 +2165,9 @@
  "_portraits": "[À CONFIRMER] lie l'écran de stats d'un chasseur (nom lu par l'OCR) à sa carte de la composition par points d'intérêt (`pipeline/portraits.py`) : portrait = partie gauche de l'écran de stats, carte = zone du visage élargie (y 0,15-0,5) ; accepté si ≥ `min_corr` correspondances et ≥ `rapport` × la 2e carte. Mesuré 15/11 sur v0tuXJNxudk : 84 contre 19 et 4. Cartes apprises (`data/icons/hunters_cartes/`, une par chasseur identifié par nom + portrait) : `min_corr_biblio` 40 (le bruit monte à ~30 avec une seule carte connue), et la carte doit dominer ≥ `rapport` × les autres cartes / les autres positions.",
  "_zones_artefacts_bot_chasseurs": "Colonne de DROITE des chasseurs (collier, bracelet, bague, boucles) décalée de -0,010 en x et +0,005 en y le 16/11/2026 : calée sur 5MI-RLj7FSk (sets lus à l'œil : noble flesh, kamish's obsession, glorious arrogance ; score moyen de la colonne 0,40 -> 0,68-0,76). [À CONFIRMER] sur d'autres vidéos BOT.",
  "auto_pc": {"actif": true, "pc": "pc-boulot", "intervalle_h": 8},
+ "_seuil_armes": "06/12 : armes 0,55 -> 0,62 (bande sûre 0,70) : l'arme `prankster` sortait à 0,54-0,60 sur presque toutes les cartes d'arme (GB rKg3N0mbB1s et dBlrS78-zmA, capture BOT JA : 3 chasseurs sur 3), alors que les vraies reconnaissances font 0,71-0,83 (overdrive, unexpected-luck, moonshadow) avec un écart de 0,10 à 0,25.",
+ "_fenetre_apres": "[À CONFIRMER] 06/12 : `extraction.fenetre_apres_s` = si la composition n'est pas vue avant le résultat de la DERNIÈRE run de la vidéo, on la cherche aussi pendant N s après le résultat (note `composition filmée après le résultat`). 1er passage GB 2026-12-03 : les 5 images les plus proches gardées pour 11 vidéos sur 14 sont toutes des images de combat (composition non filmée avant le résultat).",
+ "_zones_gb": "06/12 : GB calé sur rKg3N0mbB1s (client EN, 1920×1080, onglets personnages, artefacts, compétences, bénédictions) et vérifié sur dBlrS78-zmA (client RU, personnages). Écran : SJW à gauche, Team A (hunter_1-3) et Team B (hunter_4-6) en 2 colonnes de 3 cartes horizontales, successeur à droite, pas d'ombres. `carte` = carte entière du chasseur (cartes SIFT). Artefacts et noyaux des chasseurs NON calés : l'onglet artefacts montre une seule équipe à la fois (carrousel, titre Team A / Team B) ; noyaux : aucune image. [À CONFIRMER] sur d'autres vidéos.",
  "_auto_pc": "06/12 : builds lancés automatiquement en fin de passage daily, sur ce seul PC (pipeline/pc_builds_auto.py), au plus une fois toutes les `intervalle_h` heures. pc-boulot : 16 Go de RAM et la plus grande part de lecture (vidéos déjà en cache) ; pc perso : 4 Go, à éviter. `actif: false` = seulement `pc.py builds` à la main.",
  "vote_colonne_artefacts": {"actif": true, "moyenne_min": 0.5, "ecart_min": 0.06, "plancher": 0.45, "rang_max": 3},
  "_vote_colonne_artefacts": "[À CONFIRMER] 06/12 : un set d'artefact se porte par colonne de 4 (armure : casque, plastron, gants, bottes ; accessoires : collier, bracelet, bague, boucles). Par propriétaire et par colonne, le set dont le score moyen sur les 4 emplacements est >= `moyenne_min` et dépasse le 2e de >= `ecart_min` complète les emplacements NON reconnus seulement, si ce set y a un score >= `plancher` et figure dans les `rang_max` premiers candidats. Une pièce reconnue seule n'est jamais changée. Complété = reconnaissance faible (build `a_verifier`), note `set complété par la colonne`. Mesure 06/12 sur zFsAGI_xyOQ (POC) et la capture BOT JA, 14 colonnes vérifiées à l'œil : vote juste 14/14 ; pièces 46 -> 48 justes sur 56, fausses 2 -> 2 (les 2 fausses sont des colliers reconnus seuls)."

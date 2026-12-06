@@ -1292,14 +1292,23 @@ def builds_db():
 def passage_builds(semaine, outils, git=None, journal=None, force=False, pptx=True, reseau=None):
     """Étape 2 sur le PC : images de composition des vidéos du top 10 (`composition.fournisseur_pc`), calcul des builds,
     PowerPoint, puis commit/push de `data/builds`. Retourne la liste des builds. 06/12 : `reseau` -> yt-dlp sous le jeton YouTube."""
-    import builds as B
-    import composition
     journal = journal or (lambda m: None)
     if reseau is not None and hasattr(reseau, "jeton_youtube") and getattr(outils, "jeton", "absent") is None:
         outils.jeton = reseau.jeton_youtube
         outils.journal = journal
     if git:
         git.tirer()
+    # 06/12 : builds automatiques en fin de daily : les modules de l'étape 2 ont pu être chargés AVANT le pull (rotation importe builds) ;
+    # on les recharge depuis le disque pour calculer avec le code tout juste récupéré (sinon : anciennes zones, « composition GB non décrite »).
+    import importlib
+    for nom in ("icones", "portraits", "sjw_glyphes", "ecrans_hors_compo", "builds", "composition", "export_pptx"):
+        if git and nom in sys.modules:
+            try:
+                importlib.reload(sys.modules[nom])
+            except Exception as e:
+                journal(f"  rechargement de {nom} impossible : {e}")
+    import builds as B
+    import composition
     cfg2 = B.charger_config()
     fournisseur = composition.fournisseur_pc(outils, cfg2, journal)
     journal(f"Builds — semaine {semaine}")
@@ -2096,6 +2105,12 @@ def _echec_bloc(a, cause):
 if __name__ == "__main__":
     for flux in (sys.stdout, sys.stderr):  # titres coréens / japonais : la console Windows (cp1252) planterait sinon
         flux.reconfigure(encoding="utf-8", errors="replace")
+    if os.name == "nt":                    # 06/12 : la console affichait l'UTF-8 en cp850 (« tÃ©lÃ©chargement ») : page de code UTF-8
+        try:
+            import ctypes
+            ctypes.windll.kernel32.SetConsoleOutputCP(65001)
+        except Exception:
+            pass
     ap = argparse.ArgumentParser()
     ap.add_argument("passage", choices=["daily", "weekly", "builds", "ytdlp-test", "ytdlp-profil", "reseau", "cookies", "identite"],
                     help="builds : étape 2 (images de composition, builds, PowerPoint) ; ytdlp-test : cherche les réglages yt-dlp qui passent l'anti-bot")

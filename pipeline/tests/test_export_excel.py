@@ -37,12 +37,12 @@ def test_colonnes_gb_runs_et_totaux():
         {"team": 1, "element": "fire", "damage": 17280000000001, "damage_exact": True},
         {"team": 2, "element": "dark", "element_source": "titre", "damage": 15.55e12, "damage_exact": False}])
     d = ex.ligne(r, "gb", 1)
-    assert d["Run 1"] == "Feu" and d["Run 1 RC"] == 167 and d["Run 1 dégâts"] == 17280000000001
-    assert d["Run 2"] == "Ténèbres (titre)" and d["Run 2 dégâts"] == "≈ 15,55 T (arrondi)"
+    assert d["Run 2"] == "Feu" and d["Run 2 RC"] == 167 and d["Run 2 dégâts"] == 17280000000001
+    assert d["Run 1"] == "Ténèbres (titre)" and d["Run 1 RC"] == 165 and d["Run 1 dégâts"] == "≈ 15,55 T (arrondi)"
     assert d["Total RC"] == 332 and d["Total dégâts"] == "≈ 32,83 T (arrondi)"
     ex2 = run("gb", "G", 100, "rage_count", runs=[100], runs_detail=[{"damage": 5000000000001, "damage_exact": True}])
     d2 = ex.ligne(ex2, "gb", 1)
-    assert d2["Total dégâts"] == 5000000000001 and d2["Run 2 RC"] is None
+    assert d2["Total dégâts"] == 5000000000001 and d2["Run 2 RC"] is None and d2["Run 1 RC"] == 100
 
 
 def test_ordre_et_lignes():
@@ -75,7 +75,7 @@ def test_fichier():
         wb = openpyxl.load_workbook(ex.exporter("2026-11-12", racine=tmp))
         assert wb.sheetnames == ["Shadow Ledger", "POC", "BOT", "GB", "Rejetées"]
         poc_ws = wb["POC"]
-        assert poc_ws["D6"].value == 20 * 10**12 and poc_ws["D6"].number_format == "#,##0" and poc_ws["E6"].value.startswith("? :")      # entier complet
+        assert poc_ws["D6"].value == 20 * 10**12 and poc_ws["D6"].number_format == "#,##0" and poc_ws["E6"].value == "?" and poc_ws["F6"].value == "20 000 000 000 000"      # entier complet
         valeurs = [poc_ws.cell(k, 2).value for k in range(6, 22)]
         assert not any(str(v).startswith("À vérifier") for v in valeurs)                        # 06/12 : tableau unique, pas de séparateur
         assert "Prov" in [str(c.value) for row in poc_ws.iter_rows(min_row=6) for c in row if c.value]
@@ -116,3 +116,22 @@ def test_gb_nombres_reels_et_detail():
     assert l["_num"]["Run 1 dégâts"] == (97203285808788, False) and l["_num"]["Run 2 dégâts"] == (15500000000000, True)
     assert l["Détail dégâts"] == "R1 lu (1) · R2 ≈ arrondi"
     assert l["_num"]["Total dégâts"][1] is True
+
+
+def test_poc_une_colonne_par_run():
+    r = {"mode": "poc", "score": {"total": 389, "unit": "points", "runs": [198, 191]},
+         "runs_detail": [{"element": "dark"}, {"element": "fire"}]}
+    d = ex.ligne(r, "poc", 1)
+    assert (d["Run 1"], d["Run 1 score"], d["Run 2"], d["Run 2 score"]) == ("Ténèbres", "198", "Feu", "191")
+    assert ex.colonnes_mode("poc", 1)[:7] == ["Rang", "Joueur", "Score", "Run 1", "Run 1 score", "Run 2", "Run 2 score"]
+
+
+def test_gb_run1_tenebres_run2_feu():
+    r = {"mode": "gb", "score": {"total": 389, "unit": "rage_count", "runs": [191, 198]},
+         "runs_detail": [{"element": "fire", "damage": 5}, {"element": "dark", "damage": 7}]}
+    d = ex.ligne(r, "gb", 1)
+    assert (d["Run 1"], d["Run 1 RC"], d["Run 2"], d["Run 2 RC"]) == ("Ténèbres", 198, "Feu", 191)
+    assert d["_num"]["Run 1 dégâts"][0] == 7 and d["_num"]["Run 2 dégâts"][0] == 5
+    r2 = {"mode": "gb", "score": {"total": 100, "unit": "rage_count", "runs": [100]}, "runs_detail": [{"element": "fire"}]}
+    d2 = ex.ligne(r2, "gb", 1)
+    assert d2["Run 1"] is None and d2["Run 2"] == "Feu" and d2["Run 2 RC"] == 100

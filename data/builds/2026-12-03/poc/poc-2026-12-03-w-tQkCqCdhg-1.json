@@ -19,7 +19,14 @@
   ],
   "team": null,
   "element": null,
-  "rules": null,
+  "rules": {
+    "week": "2026-12-03",
+    "sjw": null,
+    "sjw_skills": null,
+    "blessings": null,
+    "shadows": true,
+    "successor": null
+  },
   "status": "build_partiel",
   "confidence": "a_verifier",
   "sjw": {
@@ -166,7 +173,7 @@
       "team_slot": null,
       "id": null,
       "weapon": {
-        "id": "prankster",
+        "id": null,
         "level": null
       },
       "artifacts": [
@@ -235,7 +242,7 @@
       "team_slot": null,
       "id": "jung-yerim",
       "weapon": {
-        "id": "prankster",
+        "id": null,
         "level": null
       },
       "artifacts": [
@@ -304,7 +311,7 @@
       "team_slot": null,
       "id": "yoo-soohyun",
       "weapon": {
-        "id": "prankster",
+        "id": "overdrive",
         "level": null
       },
       "artifacts": [
@@ -445,7 +452,7 @@
     "sjw_skills": null,
     "blessings": null,
     "hunters": false,
-    "weapons": true,
+    "weapons": false,
     "artifacts": false,
     "cores": false,
     "stats": null,
@@ -464,7 +471,7 @@
     "sjw_skills": "4/6",
     "blessings": "7/8",
     "hunters": "2/3",
-    "weapons": "3/3",
+    "weapons": "1/3",
     "artifacts": "23/24",
     "cores": "7/9",
     "stats": "0/45",
@@ -550,15 +557,13 @@
     "artifacts": true,
     "cores": true,
     "stats": "fac",
-    "shadows": "fac",
+    "shadows": true,
     "successor": "fac",
     "subjugation_support": "fac"
   },
-  "plafonds": [
-    "règles poc inconnues"
-  ],
+  "plafonds": [],
   "erreurs": [],
-  "notes": "ligne non classée (score provisoire); set complété par la colonne : earrings (sjw); set complété par la colonne : earrings (hunter_3); hunter_2 reconnu par sa carte, icône lue : aucune (115 correspondances); hunter_3 reconnu par sa carte, icône lue : aucune (70 correspondances); shadow_1 reconnu par sa carte, icône lue : beste (254 correspondances); shadow_2 reconnu par sa carte, icône lue : brute (94 correspondances); shadow_3 reconnu par sa carte, icône lue : aucune (41 correspondances); pièce isolée : necklace (sjw); équipe de la run inconnue; compétences de SJW non lues (méthode en cours); règles poc inconnues; conflit : cores; arme d'un autre chasseur; reconnaissance faible : shadows; reconnaissance faible : sjw_artifacts; reconnaissance faible : artifacts; reconnaissance faible : sjw_skills; reconnaissance faible : blessings",
+  "notes": "ligne non classée (score provisoire); set complété par la colonne : earrings (sjw); set complété par la colonne : earrings (hunter_3); hunter_2 reconnu par sa carte, icône lue : aucune (115 correspondances); hunter_3 reconnu par sa carte, icône lue : aucune (70 correspondances); arme prankster écartée sur hunter_1 (arme exclusive de charlotte); arme prankster écartée sur hunter_2 (arme exclusive de charlotte); arme prankster écartée sur hunter_3 (arme exclusive de charlotte); arme de hunter_3 relue parmi les armes de yoo-soohyun : overdrive; shadow_1 reconnu par sa carte, icône lue : beste (254 correspondances); shadow_2 reconnu par sa carte, icône lue : brute (94 correspondances); shadow_3 reconnu par sa carte, icône lue : aucune (41 correspondances); pièce isolée : necklace (sjw); équipe de la run inconnue; compétences de SJW non lues (méthode en cours); conflit : cores; reconnaissance faible : shadows; reconnaissance faible : weapons; reconnaissance faible : sjw_artifacts; reconnaissance faible : artifacts; reconnaissance faible : sjw_skills; reconnaissance faible : blessings",
   "sources": [
     {
       "type": "video",

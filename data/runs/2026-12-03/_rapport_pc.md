@@ -173,10 +173,9 @@ error: failed to push some refs to
 - Résumé GB : rKg3N0mbB1s · SNG · aucun Results lu · 386 RC à vérifier · dark · Final Score implausible écarté : 90696962246
 - Résumé GB : … et 5 autre(s) vidéo(s)
 
-<!-- passage-pc pc-daily 2026-12-06T15:06:43.771349+00:00 -->
-## Passage pc-daily — 2026-12-06 16:06 (Paris)
+<!-- passage-pc pc-daily 2026-12-06T17:00:17.281220+00:00 -->
+## Passage pc-daily — 2026-12-06 18:00 (Paris)
 
-- **Passage complet : non** (crash : AttributeError : 'NoneType' object has no attribute 'get')
+- **Passage complet : non** (passage refusé : un autre passage PC tourne déjà (builds (PID 17288, depuis 23 min)))
 - Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
-- Erreurs bloquantes : crash : AttributeError : 'NoneType' object has no attribute 'get'
-- Lancement : planificateur
+- Erreurs bloquantes : passage refusé : un autre passage PC tourne déjà (builds (PID 17288, depuis 23 min))

@@ -298,6 +298,66 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-03-tpH_Im-EsZc",
+    "week": "2026-12-03",
+    "mode": "gb",
+    "channel_id": "UCbcA8bndQM_Z7B5Tg5PorCQ",
+    "player": "ZORO",
+    "channel": "ZORO",
+    "video_id": "tpH_Im-EsZc",
+    "video_ids": [
+      "tpH_Im-EsZc",
+      "-DmHZ5WfZbs"
+    ],
+    "published_at": "2026-12-04T16:12:19+01:00",
+    "lang": "en",
+    "score": {
+      "total": 389,
+      "runs": [
+        198,
+        191
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "titre",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "RC du titre seul : aucune lecture exploitable de l'écran Results (à vérifier, jamais sûr); format non standard; RC rejeté du vote (inférieur au RC du HUD 26) : 4; lecture fusionnée (3 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); contrôle sans Hunter Rank : Player's Score illisible; RC cohérent avec les dégâts (attendu ≈ 191); groupes distingués par le titre (Dark / Fire)",
+    "runs_detail": [
+      {
+        "video_id": "tpH_Im-EsZc",
+        "published_at": "2026-12-04T16:12:19+01:00",
+        "t": 209,
+        "stage": null,
+        "team": null,
+        "score_source": "titre",
+        "exact": false,
+        "damage": null,
+        "damage_exact": null,
+        "damage_lu": false,
+        "element": "dark",
+        "element_source": "titre"
+      },
+      {
+        "video_id": "-DmHZ5WfZbs",
+        "published_at": "2026-12-06T12:03:02+01:00",
+        "t": 207,
+        "stage": null,
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": false,
+        "damage": 44647134866136,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 2,
+        "element": "fire",
+        "element_source": "titre",
+        "hud_rage_count": 164
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-03-rKg3N0mbB1s",
     "week": "2026-12-03",
     "mode": "gb",

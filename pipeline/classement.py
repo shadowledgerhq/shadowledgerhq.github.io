@@ -256,6 +256,9 @@ def ligne_joueur(runs_j, cle, config):
     utiles = exactes or runs_j  # §4.3 : provisoire remplacé par toute run exacte
     if mode == "gb" and exactes:     # 06/12 : une run GB `sûre` (RC confirmé) sans dégâts exacts n'est plus masquée par une run exacte
         utiles = [r for r in runs_j if r["exact"] or r["confidence"] == "sur"]     # d'un autre groupe : elle compte, et la ligne passe « à vérifier »
+    if mode == "gb" and exactes:     # v57 : la run « RC du titre » d'une AUTRE vidéo du même joueur reste une 2e run à vérifier (jamais perdue)
+        vids = {r["video_id"] for r in utiles}
+        utiles = utiles + [r for r in runs_j if (r.get("detail") or {}).get("fallback_titre") and r["video_id"] not in vids and r not in utiles]
     sures = [r for r in utiles if r["confidence"] == "sur"]
     choix, ok = choisir_runs(sures, mode) if sures else ([], False)
     nb_requis = 2 if mode in ("poc", "gb") else 1
@@ -546,6 +549,32 @@ def controler_saison_record(runs, week, config):
 
 # --- passage complet -----------------------------------------------------------
 
+def _runs_titre_gb(runs, lectures, videos, rejetes, modes_classes, config):
+    """v57 : une vidéo GB déjà lue (au moins une lecture) mais sans aucune run exploitable (RC de l'écran Results rejeté ou illisible)
+    devient une ligne `a_verifier` portant le RC du titre : jamais « sûr » (pas de dégâts exacts), jamais supprimée sans trace."""
+    if "gb" not in modes_classes:
+        return []
+    from scores import extraire
+    avec_run = {r["video_id"] for r in runs}
+    lues = {l["video_id"] for l in lectures if l.get("mode") == "gb"}
+    sortie = []
+    for vid in sorted(lues - avec_run - set(rejetes)):
+        m = (videos or {}).get(vid) or {}
+        ex = extraire(m.get("title", ""), "gb", config, "titre")
+        if not isinstance(ex, dict) or not ex or not isinstance(ex.get("valeur"), int):
+            continue
+        base = next(l for l in lectures if l["video_id"] == vid and l.get("mode") == "gb")
+        det = {"fallback_titre": True, "n_lectures": sum(1 for l in lectures if l["video_id"] == vid)}
+        r = {**base, "score": ex["valeur"], "score_source": "titre", "exact": False, "confidence": "a_verifier", "damage": None,
+             "detail": det, "notes": ["RC du titre seul : aucune lecture exploitable de l'écran Results (à vérifier, jamais sûr)"]}
+        els = elements.elements_du_titre(m.get("title", ""), config)
+        if len(els) == 1:      # élément du titre (une seule mention) : distingue cette run d'une autre vidéo du même joueur
+            r["element"], r["element_source"] = els[0], "titre"
+        r["_cle"] = cle_classement(r, config)
+        sortie.append(r)
+    return sortie
+
+
 def calculer(week, d=None, config=None, horloge=None):
     """Recalcule tout le classement de `week`. Retourne un résumé pour le rapport."""
     d = d or Donnees()
@@ -578,6 +607,7 @@ def calculer(week, d=None, config=None, horloge=None):
                 continue                    # v43 : borne basse 0 (« Tier 1 » sans %) : jamais un score ni une ligne (gardée dans _lectures.json)
             r["_refonte"] = True            # POC refonte du 19/11/2026 : règles de `config.poc_refonte`
         runs.append(r)
+    runs.extend(_runs_titre_gb(runs, lectures_semaine, d.videos(week), rejetes, modes_classes, config))     # v57 : vidéo GB lue sans run exploitable = ligne « à vérifier » (RC du titre), jamais perdue
     videos_avant = {r["video_id"] for r in runs}
 
     runs = chrono_bot.reconcilier(runs)               # v34 : chronos BOT incomplets, lectures de plusieurs sources

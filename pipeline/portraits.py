@@ -64,6 +64,18 @@ def decouper_cartes(image, zones, cfg):
     return sortie
 
 
+def cartes_par_position(image, pers, cfg):
+    """{position: carte recadrée} des chasseurs de l'onglet personnages (`pers` = zones.<mode>.personnages). 06/12 (GB) : si chaque
+    chasseur a une zone `carte` (cartes horizontales sur 2 colonnes), recadrage exact ; sinon visage élargi (`decouper_cartes`)."""
+    faces = {int(k.split("_")[1]): v["hunter_face"] for k, v in (pers or {}).items() if k.startswith("hunter_") and v.get("hunter_face")}
+    exactes = {int(k.split("_")[1]): v["carte"] for k, v in (pers or {}).items() if k.startswith("hunter_") and v.get("carte")}
+    pos = sorted(faces)
+    if exactes and set(exactes) == set(pos):
+        w, h = image.size
+        return {p: image.crop((round(exactes[p][0] * w), round(exactes[p][1] * h), round(exactes[p][2] * w), round(exactes[p][3] * h))) for p in pos}
+    return dict(zip(pos, decouper_cartes(image, [faces[p] for p in pos], cfg)))
+
+
 def choisir(notes, cfg):
     """Index de la meilleure carte si ≥ `min_corr` correspondances et ≥ `rapport` × la 2e (défauts 25 et 2), sinon None."""
     c = cfg.get("portraits") or {}
