@@ -20,7 +20,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : CKnyudAGR8w · Black Thunder X · aucun Results lu · 189 RC à vérifier · fire · format non standard
 - Résumé GB : … et 2 autre(s) vidéo(s)
 
-- Semaine : 24 en cours (dont 8 pour le PC), 14 terminée(s), 27 rejetée(s)
+- Semaine : 23 en cours (dont 7 pour le PC), 14 terminée(s), 28 rejetée(s)
 - Classements : gb 11, poc 2
 
 ## À vérifier (8)
