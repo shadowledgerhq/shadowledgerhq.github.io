@@ -33,11 +33,11 @@ def run_nh2d(**kw):
 
 def test_nh2d_rc_confirme_par_le_personal_record():
     l = run_nh2d()
-    # 06/12 (Alexis) : RC confirmé par le Personal Record, mais dégâts non contrôlés par la somme -> ligne « à vérifier »
-    assert (l["score"]["total"], l["confidence"], l["rank"]) == (165, "a_verifier", None)
-    assert "à vérifier : dégâts exacts manquants run 1/1 (RC 165)" in l["notes"]
+    # 06/12 (Alexis) : RC confirmé par le Personal Record ; dégâts exacts car Final Score identique sur 6 images
+    assert (l["score"]["total"], l["confidence"], l["rank"]) == (165, "sur", 1)
+    assert "run 1/1 (RC 165) : exact : Final Score lu sur 6 images" in l["notes"]
     (r,) = l["runs_detail"]
-    assert (r["team"], r["damage"], r["damage_exact"]) == (2, 13763121797048, False)
+    assert (r["team"], r["damage"], r["damage_exact"]) == (2, 13763121797048, True)
     assert "groupe 2 d'après le Personal Record (RC égal)" in l["notes"] and "une seule run" in l["notes"]
     assert "RC confirmé par le Personal Record ; contrôle de somme impossible (Player's Score illisible)" in l["notes"]
 
