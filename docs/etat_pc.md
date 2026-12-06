@@ -1,14 +1,12 @@
 # État des 3 PC (interne)
 
-**À corriger :** pc perso muet : passage de 00:00 manqué (dernier signe 05/12 16:00 (Paris)) ; sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat
+**Tout va bien.**
 
-_Mis à jour le 06/12 02:03 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 06/12 02:18 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
-- Dernière activité : 05/12 16:00 (il y a 10 h)
+- Dernière activité : 06/12 02:09 (il y a 8 min)
 - Prochain passage attendu : 06/12 08:00 (Paris)
-- **Muet** : 1 passage(s) attendu(s) sans signe (dernier attendu 06/12 00:00) ; dernier signe 05/12 16:00 (Paris).
-- À faire sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat.
 - Dernier passage : début 05/12 16:00 (Paris) ; poussé sur GitHub : oui
 - Vidéos : lues 0
 - Erreurs du dernier passage : aucune
@@ -21,10 +19,10 @@ _Mis à jour le 06/12 02:03 (Paris). Page automatique : ne pas modifier. Guide :
 - Erreurs du dernier passage : aucune
 
 ## pc boulot (renfort)
-- Dernière activité : 06/12 01:44 (il y a 18 min)
+- Dernière activité : 06/12 02:12 (il y a 6 min)
 - Prochain passage attendu : 06/12 08:00 (Paris)
-- Dernier passage : début 06/12 01:44, fin 06/12 02:03 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 4 ; lues 1 ; prises par un autre PC 3
+- Dernier passage : début 06/12 02:12, fin 06/12 02:18 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 3 ; lues 2 ; prises par un autre PC 1
 - Erreurs du dernier passage : aucune
 
 ## Verrous
