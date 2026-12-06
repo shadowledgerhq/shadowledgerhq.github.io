@@ -22,9 +22,9 @@ ELEMENT_FR = {"light": "Lumière", "fire": "Feu", "water": "Eau", "wind": "Vent"
 SEMAINES_ESSAI = {"2026-11-12"}          # semaine d'essai : jamais gelée ni publiée (SPEC §6)
 CREDIT = "Scores lus sur les vidéos YouTube des joueurs cités."
 # Largeurs de colonnes (caractères)
-L = {"Run 1": 18, "Run 2": 18, "Run 1 RC": 13, "Run 2 RC": 13, "Run 1 dégâts": 26, "Run 2 dégâts": 26, "Total RC": 13,
-     "Total dégâts": 27, "Rang": 9, "Joueur": 22, "Score": 21, "Détail des runs": 46, "Dégâts": 20, "Statut": 16, "Publiée (Paris)": 16,
-     "Détail dégâts": 26, "Vidéo": 14, "Notes": 70}
+L = {"Run 1": 16, "Run 2": 16, "Run 1 RC": 12, "Run 2 RC": 12, "Run 1 dégâts": 23, "Run 2 dégâts": 23, "Total RC": 12,
+     "Total dégâts": 24, "Rang": 9, "Joueur": 20, "Score": 18, "Détail des runs": 46, "Dégâts": 20, "Statut": 15, "Publiée (Paris)": 19,
+     "Détail dégâts": 22, "Vidéo": 14, "Notes": 70}
 CIBLE = 250          # largeur visée (caractères) : Rang → Notes remplissent un écran 1920 px à 100 %
 HAUTEUR = 26         # hauteur d'une ligne de données (points) ; plus haute seulement si « Détail des runs » passe à la ligne
 # Palette (hex sans #)
@@ -417,9 +417,11 @@ def exporter(semaine, sortie=None, racine=RACINE):
             c.fill, c.alignment = fond(PANNEAU if r_ % 2 else PANNEAU2), centre
     r_ += 2
     fusionne_centre(accueil, r_, 2, 5, "Légende", police(OR, 12, True))
-    for txt, couleur in (("✔ Sûr : valeurs contrôlées (GB : élément, RC et dégâts exacts de chaque run ; dégâts = somme contrôlée ou Final Score identique sur ≥ 2 images)", VERT),
+    for txt, couleur in (("✔ Sûr : valeurs contrôlées", VERT),
+                         ("GB : élément, RC et dégâts exacts de chaque run", VERT),
+                         ("(dégâts = somme contrôlée, ou Final Score identique sur ≥ 2 images)", VERT),
                          ("⚠ À vérifier : valeur provisoire ou non contrôlée (la ligne garde son rang)", AMBRE),
-                         ("Détail dégâts GB : exact · lu (n) = lu sur n images, non recoupé · ≈ arrondi · — inconnu", SOURD),
+                         ("Détail dégâts GB : exact · lu (n) = lu sur n images · ≈ arrondi · — inconnu", SOURD),
                          ("🥇🥈🥉 Podium · fond violet et liseré : Top 10 du classement", OR)):
         r_ += 1
         fusionne_centre(accueil, r_, 2, 5, txt, police(couleur, 10))
@@ -440,22 +442,23 @@ def exporter(semaine, sortie=None, racine=RACINE):
         lignes = lignes_mode(runs, mode, gele, couvert)
         cols = colonnes_mode(mode, nb, avec_detail=any(d.get("Détail des runs") for d in lignes))      # colonne vide supprimée
         larg = [L.get(c, L["Vidéo"] if c.startswith("Vidéo") else 20) for c in cols]
-        larg = [max(w, len(c) + 6) for w, c in zip(larg, cols)]
-        larg = [16 if c.startswith("Vidéo") else w for w, c in zip(larg, cols)]       # liens vidéo : colonnes de même largeur             # marge à droite des titres : le bouton de filtre ne les masque pas
+        larg = [max(w, len(c) + 4) for w, c in zip(larg, cols)]
+        larg = [14 if c.startswith("Vidéo") else w for w, c in zip(larg, cols)]       # liens vidéo : colonnes de même largeur             # marge à droite des titres : le bouton de filtre ne les masque pas
         if "Joueur" in cols:
-            larg[cols.index("Joueur")] = max(20, min(34, max([len(str(d.get("Joueur") or "")) for d in lignes] + [0]) + 5))
+            larg[cols.index("Joueur")] = max(16, min(26, max([len(str(d.get("Joueur") or "")) for d in lignes] + [0]) + 4))
         i_notes = cols.index("Notes")
         larg[i_notes] = max(40, CIBLE - sum(larg[:i_notes]))                 # Notes remplit la largeur de l'écran
         marge = 2
         n = len(cols) + 2
         peindre(ws, len(lignes) + 40, 30)
-        banniere(ws, n, _nom_onglet(cle), _semaine_txt(semaine) + ("   ·   ESSAI — non publié" if semaine in SEMAINES_ESSAI else ""), fusion=False)
+        banniere(ws, n, _nom_onglet(cle), _semaine_txt(semaine) + ("   ·   ESSAI — non publié" if semaine in SEMAINES_ESSAI else ""), milieu=True)
         ws.column_dimensions["A"].width = ws.column_dimensions[lettre(n)].width = marge
         for i, w in enumerate(larg, 2):
             ws.column_dimensions[lettre(i)].width = w
         for j, t in enumerate(cols, 2):
             c = ws.cell(5, j, t if not t.startswith("Vidéo ") else t)
-            c.font, c.fill, c.alignment = police(BLEU, 11, True), fond(ENTETE), centre
+            c.font, c.fill = police(BLEU, 11, True), fond(ENTETE)
+            c.alignment = Alignment(horizontal="left", vertical="center", indent=1) if t in ("Joueur", "Notes", "Détail dégâts", "Détail des runs") else centre
             c.border = Border(bottom=Side(style="medium", color=VIOLET))
         ws.row_dimensions[5].height = 30
         k = 6
@@ -486,11 +489,11 @@ def exporter(semaine, sortie=None, racine=RACINE):
                         c.number_format = '"≈ "#,##0' if approx else "#,##0"
                 c.fill = fond(TOP10 if top10 else (PANNEAU if k % 2 == 0 else PANNEAU2))
                 c.border = Border(bottom=trait, left=Side(style="thick", color=VIOLET) if (top10 and j == 2) else None)
-                c.font = police(TEXTE if sur else "C3CAE0", 12, t in ("Rang", "Joueur", "Score", "Total RC") and sur)
+                c.font = police(TEXTE if sur else "C3CAE0", 11, t in ("Rang", "Joueur", "Score", "Total RC") and sur)
                 if t in ("Run 1", "Run 2") and str(d.get(t) or "").endswith("(titre)"):
-                    c.font = police("E0B25A", 12, False, True)          # élément déduit du titre seul : ambre italique (≠ élément lu à l'écran)
+                    c.font = police("E0B25A", 11, False, True)          # élément déduit du titre seul : ambre italique (≠ élément lu à l'écran)
                 c.alignment = Alignment(vertical="center", horizontal="center", wrap_text=t == "Détail des runs")
-                lim = int(larg[i_notes] * 0.95)
+                lim = int(larg[i_notes] * 0.85)
                 if t == "Notes" and c.value and len(str(c.value)) > lim:       # 06/12 : notes coupées proprement, texte complet en commentaire
                     c.comment = Comment(str(c.value), "Shadow Ledger", width=520, height=260)
                     c.value = str(c.value)[:lim - 2].rsplit(" ", 1)[0] + " …"
@@ -499,7 +502,7 @@ def exporter(semaine, sortie=None, racine=RACINE):
                 elif t == "Joueur":
                     c.alignment = Alignment(vertical="center", horizontal="left", indent=1)
                 elif t.endswith("dégâts") or t == "Score":
-                    c.alignment = Alignment(vertical="center", horizontal="right", indent=2)
+                    c.alignment = Alignment(vertical="center", horizontal="right", indent=1)
                 if t.startswith("Vidéo"):
                     if d.get(t):
                         c.hyperlink, c.value, c.font = d[t], "▶ Vidéo", lien
@@ -546,13 +549,14 @@ def exporter(semaine, sortie=None, racine=RACINE):
     larg = [max(w, len(c) + 6) for w, c in zip(larg, cols)]
     marge = 2
     peindre(ws, len(rejetees) + 40, 30)
-    banniere(ws, len(cols) + 2, "Vidéos rejetées", _semaine_txt(semaine), fusion=False)
+    banniere(ws, len(cols) + 2, "Vidéos rejetées", _semaine_txt(semaine), milieu=True)
     ws.column_dimensions["A"].width = ws.column_dimensions[lettre(len(cols) + 2)].width = marge
     for i, w in enumerate(larg, 2):
         ws.column_dimensions[lettre(i)].width = w
     for j, t in enumerate(cols, 2):
         c = ws.cell(5, j, t)
-        c.font, c.fill, c.alignment = police(BLEU, 11, True), fond(ENTETE), centre
+        c.font, c.fill = police(BLEU, 11, True), fond(ENTETE)
+        c.alignment = centre if t == "Raison" else Alignment(horizontal="left", vertical="center", indent=1)
         c.border = Border(bottom=Side(style="medium", color=VIOLET))
     ws.row_dimensions[5].height = 30
     if not rejetees:
@@ -568,19 +572,17 @@ def exporter(semaine, sortie=None, racine=RACINE):
         nom = chaines.get(x.get("channel_id"))
         lib, defaut = RAISONS.get(x.get("reason"), (str(x.get("reason") or "?").replace("_", " ").capitalize(), ""))
         titre = str(x.get("title") or x.get("video_id") or "")
-        vals = [titre if len(titre) <= 62 else titre[:60].rstrip() + " …", nom or x.get("channel_id"), lib, x.get("detail") or defaut]
+        vals = [titre if len(titre) <= 62 else titre[:60].rstrip() + " …", nom or x.get("channel_id"), lib, (("aucun mode ni score trouvé, vidéo non téléchargée" if str(x.get("detail") or "").startswith("aucun mode dans le titre") else x.get("detail")) or defaut)]
         for j, v in enumerate(vals, 2):
             c = ws.cell(k, j, v)
             c.fill, c.border = fond(PANNEAU if k % 2 == 0 else PANNEAU2), Border(bottom=trait)
-            c.font = police(TEXTE, 12)
+            c.font = police(TEXTE, 11)
             c.alignment = Alignment(vertical="center", horizontal="center" if j == 4 else "left", indent=1)
         if not nom:
             ws.cell(k, 3).font = police(SOURD, 11, i=True)
         if x.get("video_id"):
             v = ws.cell(k, 2)
-            v.hyperlink, v.font = f"https://www.youtube.com/watch?v={x['video_id']}", Font(name="Segoe UI", size=12, color="7DD3FC", underline="single")
-            if len(titre) > 62:
-                v.comment = Comment(titre, "Shadow Ledger", width=420, height=90)
+            v.hyperlink, v.font = f"https://www.youtube.com/watch?v={x['video_id']}", Font(name="Segoe UI", size=11, color="7DD3FC", underline="single")
         ws.row_dimensions[k].height = HAUTEUR
     masquer_apres(ws, len(cols) + 2)
     ws.print_area = f"A1:{lettre(len(cols) + 2)}{max(len(rejetees) + 6, 8)}"
