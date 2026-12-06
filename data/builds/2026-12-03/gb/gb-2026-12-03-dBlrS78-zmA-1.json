@@ -15,7 +15,7 @@
   "t_result": 230,
   "t_composition": [
     0,
-    0
+    2
   ],
   "team": null,
   "element": "dark",
@@ -27,146 +27,9 @@
     "shadows": null,
     "successor": true
   },
-  "status": "build_partiel",
+  "status": "pas_de_build",
   "confidence": "sur",
-  "sjw": {
-    "weapons": [
-      {
-        "id": "moonshadow",
-        "level": null
-      },
-      {
-        "id": null,
-        "level": null
-      }
-    ],
-    "artifacts": [
-      {
-        "slot": "helmet",
-        "set_id": null,
-        "level": null
-      },
-      {
-        "slot": "chestplate",
-        "set_id": null,
-        "level": null
-      },
-      {
-        "slot": "gloves",
-        "set_id": null,
-        "level": null
-      },
-      {
-        "slot": "boots",
-        "set_id": null,
-        "level": null
-      },
-      {
-        "slot": "necklace",
-        "set_id": null,
-        "level": null
-      },
-      {
-        "slot": "bracelet",
-        "set_id": null,
-        "level": null
-      },
-      {
-        "slot": "ring",
-        "set_id": null,
-        "level": null
-      },
-      {
-        "slot": "earrings",
-        "set_id": null,
-        "level": null
-      }
-    ],
-    "cores": [
-      {
-        "slot": "mind",
-        "id": null,
-        "level": null
-      },
-      {
-        "slot": "body",
-        "id": null,
-        "level": null
-      },
-      {
-        "slot": "spirit",
-        "id": null,
-        "level": null
-      }
-    ],
-    "stats": {},
-    "skills": [
-      {
-        "slot": "skill_1",
-        "id": null,
-        "level": null
-      },
-      {
-        "slot": "skill_2",
-        "id": null,
-        "level": null
-      },
-      {
-        "slot": "ultimate",
-        "id": null,
-        "level": null
-      },
-      {
-        "slot": "qte_1",
-        "id": null,
-        "level": null
-      },
-      {
-        "slot": "qte_2",
-        "id": null,
-        "level": null
-      },
-      {
-        "slot": "qte_3",
-        "id": null,
-        "level": null
-      }
-    ],
-    "blessings": [
-      {
-        "id": null,
-        "level": null
-      },
-      {
-        "id": null,
-        "level": null
-      },
-      {
-        "id": null,
-        "level": null
-      },
-      {
-        "id": null,
-        "level": null
-      },
-      {
-        "id": null,
-        "level": null
-      },
-      {
-        "id": null,
-        "level": null
-      },
-      {
-        "id": null,
-        "level": null
-      },
-      {
-        "id": null,
-        "level": null
-      }
-    ]
-  },
+  "sjw": null,
   "hunters": [
     {
       "position": 1,
@@ -240,7 +103,7 @@
     {
       "position": 2,
       "team_slot": "A2",
-      "id": "sian-halat",
+      "id": null,
       "weapon": {
         "id": null,
         "level": null
@@ -309,7 +172,7 @@
     {
       "position": 3,
       "team_slot": "A3",
-      "id": "agnes-rivera",
+      "id": null,
       "weapon": {
         "id": null,
         "level": null
@@ -378,9 +241,9 @@
     {
       "position": 4,
       "team_slot": "B1",
-      "id": "isla-wright",
+      "id": null,
       "weapon": {
-        "id": "unexpected-luck",
+        "id": null,
         "level": null
       },
       "artifacts": [
@@ -516,7 +379,7 @@
     {
       "position": 6,
       "team_slot": "B3",
-      "id": "son-kihoon",
+      "id": null,
       "weapon": {
         "id": null,
         "level": null
@@ -584,7 +447,6 @@
     }
   ],
   "set_bonuses": {
-    "sjw": [],
     "hunter_1": [],
     "hunter_2": [],
     "hunter_3": [],
@@ -615,7 +477,7 @@
   "statues": null,
   "gems": null,
   "found": {
-    "sjw": true,
+    "sjw": false,
     "sjw_weapons": false,
     "sjw_artifacts": false,
     "sjw_cores": false,
@@ -635,94 +497,15 @@
     "gems": null
   },
   "counts": {
-    "sjw_weapons": "1/2",
-    "sjw_artifacts": "0/8",
-    "sjw_cores": "0/3",
-    "sjw_stats": "0/15",
-    "sjw_skills": "0/6",
-    "blessings": "0/8",
-    "hunters": "4/6",
-    "weapons": "1/6",
+    "hunters": "0/6",
+    "weapons": "0/6",
     "artifacts": "0/48",
     "cores": "0/18",
     "stats": "0/90",
     "shadows": "0/3"
   },
   "found_at": {},
-  "unmatched": [
-    {
-      "element": "sjw_weapons",
-      "owner": "sjw",
-      "slot": 1,
-      "best_id": "truth-demon-knights-spear",
-      "score": 0.637,
-      "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-dBlrS78-zmA-1_sjw_weapons_sjw_1.jpg"
-    },
-    {
-      "element": "successor",
-      "owner": "successor",
-      "slot": null,
-      "best_id": "the-monarch-of-shadows",
-      "score": 0.364,
-      "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-dBlrS78-zmA-1_successor_successor.jpg"
-    },
-    {
-      "element": "hunters",
-      "owner": "hunter_1",
-      "slot": null,
-      "best_id": "han-song-yi",
-      "score": 0.645,
-      "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-dBlrS78-zmA-1_hunters_hunter_1.jpg"
-    },
-    {
-      "element": "weapons",
-      "owner": "hunter_1",
-      "slot": null,
-      "best_id": "prankster",
-      "score": 0.595,
-      "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-dBlrS78-zmA-1_weapons_hunter_1.jpg"
-    },
-    {
-      "element": "weapons",
-      "owner": "hunter_2",
-      "slot": null,
-      "best_id": "prankster",
-      "score": 0.595,
-      "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-dBlrS78-zmA-1_weapons_hunter_2.jpg"
-    },
-    {
-      "element": "hunters",
-      "owner": "hunter_5",
-      "slot": null,
-      "best_id": "han-song-yi",
-      "score": 0.573,
-      "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-dBlrS78-zmA-1_hunters_hunter_5.jpg"
-    },
-    {
-      "element": "weapons",
-      "owner": "hunter_5",
-      "slot": null,
-      "best_id": "someones-downfall",
-      "score": 0.616,
-      "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-dBlrS78-zmA-1_weapons_hunter_5.jpg"
-    },
-    {
-      "element": "weapons",
-      "owner": "hunter_3",
-      "slot": null,
-      "best_id": "prankster",
-      "score": 0.599,
-      "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-dBlrS78-zmA-1_weapons_hunter_3.jpg"
-    },
-    {
-      "element": "weapons",
-      "owner": "hunter_6",
-      "slot": null,
-      "best_id": "soul-plunderer",
-      "score": 0.549,
-      "crop": "data/builds/2026-12-03/gb/_crops/gb-2026-12-03-dBlrS78-zmA-1_weapons_hunter_6.jpg"
-    }
-  ],
+  "unmatched": [],
   "attendus": {
     "sjw": true,
     "sjw_weapons": true,
@@ -741,14 +524,14 @@
   },
   "plafonds": [],
   "erreurs": [],
-  "notes": "images gb/artefacts absentes; images gb/competences absentes; images gb/benedictions absentes; zones gb/noyaux non définies; hunter_2 reconnu par sa carte, icône lue : aucune (57 correspondances); hunter_3 reconnu par sa carte, icône lue : aucune (96 correspondances); hunter_4 reconnu par sa carte, icône lue : aucune (72 correspondances); hunter_6 reconnu par sa carte, icône lue : aucune (55 correspondances); relecture des images gardées (sans téléchargement); compétences de SJW non lues (méthode en cours)",
+  "notes": "composition GB non décrite",
   "sources": [
     {
       "type": "video",
       "video_id": "dBlrS78-zmA",
       "t": [
         0,
-        0
+        2
       ]
     }
   ],
