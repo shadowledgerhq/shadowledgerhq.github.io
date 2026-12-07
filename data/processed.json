@@ -14915,12 +14915,15 @@
     "channel_id": "UCRyghiMbSKcN8axMkaIBSjg",
     "published_at": "2026-12-03T02:16:09Z",
     "first_seen": "2026-12-06",
-    "updated_at": "2026-12-06",
+    "updated_at": "2026-12-07",
     "last_tri": 1,
-    "status": "en_cours",
+    "status": "rejete",
     "modes": [],
-    "pc_needed": true,
-    "regles": 21
+    "pc_needed": false,
+    "regles": 21,
+    "pc": {
+      "tri2": "fait"
+    }
   },
   "GheEftWcFFU": {
     "week": "2026-12-03",
