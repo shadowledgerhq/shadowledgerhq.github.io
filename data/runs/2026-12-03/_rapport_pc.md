@@ -227,3 +227,11 @@ no
 - Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
 - Erreurs bloquantes : crash : TypeError : the JSON object must be str, bytes or bytearray, not NoneType
 - Lancement : manuel
+
+<!-- passage-pc pc-daily 2026-12-07T19:00:12.670071+00:00 -->
+## Passage pc-daily — 2026-12-07 20:00 (Paris)
+
+- **Passage complet : non** (crash : TypeError : the JSON object must be str, bytes or bytearray, not NoneType)
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : crash : TypeError : the JSON object must be str, bytes or bytearray, not NoneType
+- Lancement : planificateur
