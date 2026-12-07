@@ -1,4 +1,21 @@
-# Rapport — semaine 2026-12-03 — passage midi — 2026-12-07 12:45 (Paris)
+# Rapport — semaine 2026-12-03 — passage pc-daily — 2026-12-07 14:00 (Paris)
+
+- **Passage complet : non** (git : git commit : IGpEoHG4-fr.pptx
+	exports/2026-12-03/builds/gb/p05-JFo8vlAR5ac-en.pptx
+	exports/2026-12-03/builds/gb/p05-JFo8vlAR5ac-fr.pptx
+	exports/2026-12-03/builds/gb/p05-qQnBHDN5Rts-en.pptx
+	exports/2026-12-03/builds/gb/p05-qQnBHDN5Rts-fr.pptx
+
+no )
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : git : git commit : IGpEoHG4-fr.pptx
+	exports/2026-12-03/builds/gb/p05-JFo8vlAR5ac-en.pptx
+	exports/2026-12-03/builds/gb/p05-JFo8vlAR5ac-fr.pptx
+	exports/2026-12-03/builds/gb/p05-qQnBHDN5Rts-en.pptx
+	exports/2026-12-03/builds/gb/p05-qQnBHDN5Rts-fr.pptx
+
+no 
+- Lancement : planificateur
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 

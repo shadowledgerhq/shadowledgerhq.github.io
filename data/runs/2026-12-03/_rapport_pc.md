@@ -179,3 +179,23 @@ error: failed to push some refs to
 - **Passage complet : non** (passage refusé : un autre passage PC tourne déjà (builds (PID 17288, depuis 23 min)))
 - Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
 - Erreurs bloquantes : passage refusé : un autre passage PC tourne déjà (builds (PID 17288, depuis 23 min))
+
+<!-- passage-pc pc-daily 2026-12-07T13:00:09.455764+00:00 -->
+## Passage pc-daily — 2026-12-07 14:00 (Paris)
+
+- **Passage complet : non** (git : git commit : IGpEoHG4-fr.pptx
+	exports/2026-12-03/builds/gb/p05-JFo8vlAR5ac-en.pptx
+	exports/2026-12-03/builds/gb/p05-JFo8vlAR5ac-fr.pptx
+	exports/2026-12-03/builds/gb/p05-qQnBHDN5Rts-en.pptx
+	exports/2026-12-03/builds/gb/p05-qQnBHDN5Rts-fr.pptx
+
+no )
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : git : git commit : IGpEoHG4-fr.pptx
+	exports/2026-12-03/builds/gb/p05-JFo8vlAR5ac-en.pptx
+	exports/2026-12-03/builds/gb/p05-JFo8vlAR5ac-fr.pptx
+	exports/2026-12-03/builds/gb/p05-qQnBHDN5Rts-en.pptx
+	exports/2026-12-03/builds/gb/p05-qQnBHDN5Rts-fr.pptx
+
+no 
+- Lancement : planificateur
