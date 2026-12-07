@@ -180,26 +180,66 @@ error: failed to push some refs to
 - Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
 - Erreurs bloquantes : passage refusé : un autre passage PC tourne déjà (builds (PID 17288, depuis 23 min))
 
-<!-- passage-pc pc-daily 2026-12-06T23:01:00.447014+00:00 -->
-## Passage pc-daily — 2026-12-07 00:01 (Paris)
+<!-- passage-pc pc-daily 2026-12-07T13:00:09.455764+00:00 -->
+## Passage pc-daily — 2026-12-07 14:00 (Paris)
 
-- **Passage complet : non** (crash : AttributeError : 'NoneType' object has no attribute 'get')
+- **Passage complet : non** (git : git commit : IGpEoHG4-fr.pptx
+	exports/2026-12-03/builds/gb/p05-JFo8vlAR5ac-en.pptx
+	exports/2026-12-03/builds/gb/p05-JFo8vlAR5ac-fr.pptx
+	exports/2026-12-03/builds/gb/p05-qQnBHDN5Rts-en.pptx
+	exports/2026-12-03/builds/gb/p05-qQnBHDN5Rts-fr.pptx
+
+no )
 - Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
-- Erreurs bloquantes : crash : AttributeError : 'NoneType' object has no attribute 'get'
+- Erreurs bloquantes : git : git commit : IGpEoHG4-fr.pptx
+	exports/2026-12-03/builds/gb/p05-JFo8vlAR5ac-en.pptx
+	exports/2026-12-03/builds/gb/p05-JFo8vlAR5ac-fr.pptx
+	exports/2026-12-03/builds/gb/p05-qQnBHDN5Rts-en.pptx
+	exports/2026-12-03/builds/gb/p05-qQnBHDN5Rts-fr.pptx
+
+no 
 - Lancement : planificateur
 
-<!-- passage-pc pc-daily 2026-12-07T07:00:33.295807+00:00 -->
-## Passage pc-daily — 2026-12-07 08:00 (Paris)
-
-- **Passage complet : non** (crash : AttributeError : 'NoneType' object has no attribute 'get')
-- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
-- Erreurs bloquantes : crash : AttributeError : 'NoneType' object has no attribute 'get'
-- Lancement : planificateur
-
-<!-- passage-pc pc-daily 2026-12-07T15:00:29.817722+00:00 -->
+<!-- passage-pc pc-daily 2026-12-07T15:00:12.008520+00:00 -->
 ## Passage pc-daily — 2026-12-07 16:00 (Paris)
 
-- **Passage complet : non** (crash : AttributeError : 'NoneType' object has no attribute 'get')
+- **Passage complet : non** (git : git commit : IGpEoHG4-fr.pptx
+	exports/2026-12-03/builds/gb/p05-JFo8vlAR5ac-en.pptx
+	exports/2026-12-03/builds/gb/p05-JFo8vlAR5ac-fr.pptx
+	exports/2026-12-03/builds/gb/p05-qQnBHDN5Rts-en.pptx
+	exports/2026-12-03/builds/gb/p05-qQnBHDN5Rts-fr.pptx
+
+no )
 - Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
-- Erreurs bloquantes : crash : AttributeError : 'NoneType' object has no attribute 'get'
+- Erreurs bloquantes : git : git commit : IGpEoHG4-fr.pptx
+	exports/2026-12-03/builds/gb/p05-JFo8vlAR5ac-en.pptx
+	exports/2026-12-03/builds/gb/p05-JFo8vlAR5ac-fr.pptx
+	exports/2026-12-03/builds/gb/p05-qQnBHDN5Rts-en.pptx
+	exports/2026-12-03/builds/gb/p05-qQnBHDN5Rts-fr.pptx
+
+no 
+- Lancement : planificateur
+
+<!-- passage-pc pc-daily 2026-12-07T18:48:17.366959+00:00 -->
+## Passage pc-daily — 2026-12-07 19:48 (Paris)
+
+- **Passage complet : non** (crash : TypeError : the JSON object must be str, bytes or bytearray, not NoneType)
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : crash : TypeError : the JSON object must be str, bytes or bytearray, not NoneType
+- Lancement : manuel
+
+<!-- passage-pc pc-daily 2026-12-07T19:00:12.670071+00:00 -->
+## Passage pc-daily — 2026-12-07 20:00 (Paris)
+
+- **Passage complet : non** (crash : TypeError : the JSON object must be str, bytes or bytearray, not NoneType)
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : crash : TypeError : the JSON object must be str, bytes or bytearray, not NoneType
+- Lancement : planificateur
+
+<!-- passage-pc pc-daily 2026-12-07T21:00:23.106896+00:00 -->
+## Passage pc-daily — 2026-12-07 22:00 (Paris)
+
+- **Passage complet : non** (crash : TypeError : the JSON object must be str, bytes or bytearray, not NoneType)
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : crash : TypeError : the JSON object must be str, bytes or bytearray, not NoneType
 - Lancement : planificateur
