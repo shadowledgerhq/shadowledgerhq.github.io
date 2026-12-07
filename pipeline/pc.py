@@ -655,8 +655,38 @@ class Git:
                 cible.parent.mkdir(parents=True, exist_ok=True)
                 shutil.move(str(racine / f), str(cible))
                 deplaces.append(f)
+        # v57 (07/12, pc-boulot) : fichiers SUIVIS d'`exports/` modifiés ou supprimés par le PC (PowerPoint régénérés par les builds
+        # auto) : `pull --rebase` refusait (« unstaged changes ») et chaque passage s'arrêtait. Version du PC copiée dans
+        # `exports/_local/`, puis fichier remis à la version du dépôt (le PC ne pousse jamais `exports/`).
+        try:
+            modifies = [f for f in self._run("diff", "--name-only", "HEAD", "--", "exports").splitlines()
+                        if f.strip() and not f.startswith("exports/_local/")]
+        except GitErreur:
+            modifies = []
+        for f in modifies:
+            source = racine / f
+            if source.exists():
+                cible = racine / "exports/_local" / Path(f).relative_to("exports")
+                if cible.exists():
+                    cible = cible.with_name(f"{cible.stem}.{int(time.time())}{cible.suffix}")
+                cible.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(str(source), str(cible))
+                deplaces.append(f)
+        if modifies:
+            self._ignorer_local()
+            self._run("checkout", "HEAD", "--", *modifies)
         self.exports_deplaces = tuple(self.exports_deplaces) + tuple(deplaces)
         return deplaces
+
+    def _ignorer_local(self):
+        try:
+            excl = Path(self.racine) / ".git/info/exclude"
+            if "exports/_local/" not in (excl.read_text(encoding="utf-8") if excl.exists() else ""):
+                excl.parent.mkdir(parents=True, exist_ok=True)
+                with excl.open("a", encoding="utf-8") as fh:
+                    fh.write("\nexports/_local/\n")
+        except OSError:
+            pass
 
     def _rebase(self):
         """pull --rebase ; en cas d'échec, le rebase est abandonné (pas d'état « rebase en cours » qui bloque la suite), puis
@@ -723,9 +753,15 @@ class Git:
                     cible.write_text(json.dumps(fusion, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         self.verifier_json()
         self._run("add", "data")
-        if self._run("status", "--porcelain").strip():
+        if self._a_commiter():                  # v57 : seulement s'il y a quelque chose d'indexé (arbre sale hors data/ : pas de commit à vide)
             self._run("commit", "-m", "données: conflit git résolu automatiquement (PC)")
         self.conflit_resolu = True
+
+    def _a_commiter(self):
+        """Vrai si l'index contient des changements (ou si une fusion attend son commit)."""
+        if (Path(self.racine) / ".git" / "MERGE_HEAD").exists():
+            return True
+        return bool(self._run("diff", "--cached", "--name-only").strip())
 
     def tirer(self):
         # Reprise après un arrêt du PC / un plantage : les lectures du passage interrompu sont dans data/ (écrites après

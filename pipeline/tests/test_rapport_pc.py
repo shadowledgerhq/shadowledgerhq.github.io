@@ -217,3 +217,58 @@ def test_v31_relecture_demandee_cote_github_n_est_pas_ecrasee_par_le_pc():
     # le PC a recopié le jeton : son avancement compte de nouveau
     local["v"] = {"status": "termine", "relecture": "2026-11-17", "pc": {"tri4": "fait"}}
     assert fusion_pc.fusionner_processed(distant, local)["v"]["status"] == "termine"
+
+
+def test_v57_export_suivi_modifie_par_le_pc_ne_bloque_plus_le_passage():
+    """07/12, pc-boulot : les builds auto régénèrent `exports/…/builds/*.pptx` (suivis, modifiés localement) -> `pull --rebase`
+    refusait (« unstaged changes »), la « résolution de conflit » fusionnait puis lançait `git commit` sans rien d'indexé
+    (« no changes added to commit ») : chaque passage s'arrêtait. Le fichier suivi modifié est copié dans `exports/_local/` puis
+    remis à la version du dépôt ; les fichiers non suivis absents du distant (p05-…) ne sont pas touchés."""
+    with tempfile.TemporaryDirectory() as t:
+        t = Path(t)
+        _git(t, "init", "-q", "--bare", "-b", "main", "r.git")
+        for nom in ("pcw", "gh"):
+            _git(t, "clone", "-q", "r.git", nom)
+            for k, v in (("user.email", "a@b"), ("user.name", "t")):
+                _git(t / nom, "config", k, v)
+        pcw, gh = t / "pcw", t / "gh"
+        Donnees(gh).ecrire("processed.json", {})
+        (gh / "exports/2026-12-03/builds/gb").mkdir(parents=True)
+        (gh / "exports/2026-12-03/builds/gb/p03-UupIGpEoHG4-fr.pptx").write_text("distant")
+        _git(gh, "checkout", "-q", "-b", "main")
+        _git(gh, "add", "."); _git(gh, "commit", "-qm", "init"); _git(gh, "push", "-q", "origin", "main")
+        _git(pcw, "pull", "-q", "origin", "main")
+        Donnees(gh).ecrire(f"runs/{SEM}/classement.json", {"x": 1})
+        _git(gh, "add", "."); _git(gh, "commit", "-qm", "gh"); _git(gh, "push", "-q", "origin", "main")
+        (pcw / "exports/2026-12-03/builds/gb/p03-UupIGpEoHG4-fr.pptx").write_text("local")       # suivi, modifié par le PC
+        (pcw / "exports/2026-12-03/builds/gb/p05-JFo8vlAR5ac-fr.pptx").write_text("nouveau")     # non suivi, absent du distant
+        Donnees(pcw).ecrire(f"runs/{SEM}/_rapport_pc.md", "bloc\n")
+        g = pc.Git(pcw)
+        g.tirer()
+        assert (pcw / f"data/runs/{SEM}/classement.json").exists()                                  # pull fait
+        assert (pcw / "exports/2026-12-03/builds/gb/p03-UupIGpEoHG4-fr.pptx").read_text() == "distant"
+        assert (pcw / "exports/_local/2026-12-03/builds/gb/p03-UupIGpEoHG4-fr.pptx").read_text() == "local"
+        assert (pcw / "exports/2026-12-03/builds/gb/p05-JFo8vlAR5ac-fr.pptx").read_text() == "nouveau"
+        assert "exports/2026-12-03/builds/gb/p03-UupIGpEoHG4-fr.pptx" in g.exports_deplaces
+        Donnees(pcw).ecrire(f"runs/{SEM}/_rapport_pc.md", "bloc 2\n")
+        (pcw / "exports/2026-12-03/builds/gb/p03-UupIGpEoHG4-fr.pptx").write_text("local 2")    # régénéré pendant le passage
+        assert g.pousser("données: essai") is True
+        assert _git(t / "r.git", "log", "-1", "--format=%s", "main").strip() == "données: essai"
+
+
+def test_v57_resolution_de_conflit_sans_rien_a_commiter_ne_plante_pas():
+    """Arbre sale hors de data/ (fichier non suivi) après la fusion : pas de `git commit` à vide."""
+    with tempfile.TemporaryDirectory() as t:
+        t = Path(t)
+        _git(t, "init", "-q", "--bare", "-b", "main", "r.git")
+        _git(t, "clone", "-q", "r.git", "pcw")
+        pcw = t / "pcw"
+        for k, v in (("user.email", "a@b"), ("user.name", "t")):
+            _git(pcw, "config", k, v)
+        Donnees(pcw).ecrire("processed.json", {})
+        _git(pcw, "checkout", "-q", "-b", "main")
+        _git(pcw, "add", "."); _git(pcw, "commit", "-qm", "init"); _git(pcw, "push", "-q", "origin", "main")
+        (pcw / "notes.txt").write_text("sale")
+        g = pc.Git(pcw)
+        g._resoudre_conflit(pc.GitErreur("essai"))
+        assert g.conflit_resolu
