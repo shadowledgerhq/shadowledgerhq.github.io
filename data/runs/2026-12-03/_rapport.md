@@ -1,19 +1,15 @@
-# Rapport — semaine 2026-12-03 — passage pc-daily — 2026-12-07 22:00 (Paris)
+# Rapport — semaine 2026-12-03 — passage classement — 2026-12-07 22:01 (Paris)
+
+Dernier passage du PC (`_rapport_pc.md`, recopié) :
+
+## Passage pc-daily — 2026-12-07 22:00 (Paris)
 
 - **Passage complet : non** (crash : TypeError : the JSON object must be str, bytes or bytearray, not NoneType)
 - Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
 - Erreurs bloquantes : crash : TypeError : the JSON object must be str, bytes or bytearray, not NoneType
 - Lancement : planificateur
 
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
-
-## Passage pc-daily — 2026-12-06 18:00 (Paris)
-
-- **Passage complet : non** (passage refusé : un autre passage PC tourne déjà (builds (PID 17288, depuis 23 min)))
-- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
-- Erreurs bloquantes : passage refusé : un autre passage PC tourne déjà (builds (PID 17288, depuis 23 min))
-
-- Semaine : 37 en cours (dont 16 pour le PC), 17 terminée(s), 113 rejetée(s)
+- Semaine : 36 en cours (dont 15 pour le PC), 17 terminée(s), 114 rejetée(s)
 - Classements : gb 12, poc 2
 
 ## À vérifier (9)
