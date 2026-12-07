@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-03 — passage classement — 2026-12-07 08:12 (Paris)
+# Rapport — semaine 2026-12-03 — passage classement — 2026-12-07 08:13 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -8,7 +8,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
 - Erreurs bloquantes : passage refusé : un autre passage PC tourne déjà (builds (PID 17288, depuis 23 min))
 
-- Semaine : 25 en cours (dont 5 pour le PC), 16 terminée(s), 99 rejetée(s)
+- Semaine : 24 en cours (dont 4 pour le PC), 16 terminée(s), 100 rejetée(s)
 - Classements : gb 12, poc 2
 
 ## À vérifier (9)
