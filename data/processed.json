@@ -13797,11 +13797,11 @@
     "first_seen": "2026-12-05",
     "updated_at": "2026-12-07",
     "last_tri": 4,
-    "status": "en_cours",
+    "status": "termine",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "pc": {
       "tri2": "fait",
@@ -13818,9 +13818,9 @@
       "hud_amont": [
         202
       ],
-      "tri3": "a_faire",
-      "date": "2026-12-06",
-      "tri4": "a_faire",
+      "tri3": "fait",
+      "date": "2026-12-07",
+      "tri4": "fait",
       "hauteurs": [
         128,
         180,
@@ -13831,7 +13831,8 @@
         858,
         1144,
         1716
-      ]
+      ],
+      "fin_dense": true
     },
     "relecture": "2026-12-06",
     "relecture_manuelle": 11,
