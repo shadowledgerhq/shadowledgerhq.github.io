@@ -199,3 +199,23 @@ no )
 
 no 
 - Lancement : planificateur
+
+<!-- passage-pc pc-daily 2026-12-07T15:00:12.008520+00:00 -->
+## Passage pc-daily — 2026-12-07 16:00 (Paris)
+
+- **Passage complet : non** (git : git commit : IGpEoHG4-fr.pptx
+	exports/2026-12-03/builds/gb/p05-JFo8vlAR5ac-en.pptx
+	exports/2026-12-03/builds/gb/p05-JFo8vlAR5ac-fr.pptx
+	exports/2026-12-03/builds/gb/p05-qQnBHDN5Rts-en.pptx
+	exports/2026-12-03/builds/gb/p05-qQnBHDN5Rts-fr.pptx
+
+no )
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : git : git commit : IGpEoHG4-fr.pptx
+	exports/2026-12-03/builds/gb/p05-JFo8vlAR5ac-en.pptx
+	exports/2026-12-03/builds/gb/p05-JFo8vlAR5ac-fr.pptx
+	exports/2026-12-03/builds/gb/p05-qQnBHDN5Rts-en.pptx
+	exports/2026-12-03/builds/gb/p05-qQnBHDN5Rts-fr.pptx
+
+no 
+- Lancement : planificateur
