@@ -1,4 +1,9 @@
-# Rapport — semaine 2026-12-03 — passage classement — 2026-12-07 23:03 (Paris)
+# Rapport — semaine 2026-12-03 — passage pc-daily — 2026-12-08 00:00 (Paris)
+
+- **Passage complet : non** (crash : AttributeError : 'NoneType' object has no attribute 'get')
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : crash : AttributeError : 'NoneType' object has no attribute 'get'
+- Lancement : planificateur
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
