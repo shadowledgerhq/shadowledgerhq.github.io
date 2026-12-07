@@ -14816,12 +14816,15 @@
     "channel_id": "UCj01oba-0Kuz8yj3dwC_ZXw",
     "published_at": "2026-12-04T23:35:29Z",
     "first_seen": "2026-12-06",
-    "updated_at": "2026-12-06",
+    "updated_at": "2026-12-07",
     "last_tri": 1,
-    "status": "en_cours",
+    "status": "rejete",
     "modes": [],
-    "pc_needed": true,
-    "regles": 21
+    "pc_needed": false,
+    "regles": 21,
+    "pc": {
+      "tri2": "fait"
+    }
   },
   "iitZXR8ga2k": {
     "week": "2026-12-03",
