@@ -1,14 +1,4 @@
-# Rapport — semaine 2026-12-03 — passage pc-daily — 2026-12-07 08:00 (Paris)
-
-- **Passage complet : non** (crash : AttributeError : 'NoneType' object has no attribute 'get')
-- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
-- Erreurs bloquantes : crash : AttributeError : 'NoneType' object has no attribute 'get'
-- Lancement : planificateur
-
-- **Passage complet : non** (crash : AttributeError : 'NoneType' object has no attribute 'get')
-- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
-- Erreurs bloquantes : crash : AttributeError : 'NoneType' object has no attribute 'get'
-- Lancement : planificateur
+# Rapport — semaine 2026-12-03 — passage midi — 2026-12-07 12:45 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -18,7 +8,9 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
 - Erreurs bloquantes : passage refusé : un autre passage PC tourne déjà (builds (PID 17288, depuis 23 min))
 
-- Semaine : 46 en cours (dont 27 pour le PC), 15 terminée(s), 79 rejetée(s)
+- Quota : 1553 unités
+- Ce passage : 13 vidéo(s) nouvelle(s), 3 rejetée(s), 1 score(s) provisoire(s)
+- Semaine : 35 en cours (dont 15 pour le PC), 16 terminée(s), 105 rejetée(s)
 - Classements : gb 12, poc 2
 
 ## À vérifier (9)
@@ -42,4 +34,4 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- semaine 2026-11-26 en attente de gel (passage PC hebdomadaire)
