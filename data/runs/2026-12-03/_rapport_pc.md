@@ -219,3 +219,11 @@ no )
 
 no 
 - Lancement : planificateur
+
+<!-- passage-pc pc-daily 2026-12-07T18:48:17.366959+00:00 -->
+## Passage pc-daily — 2026-12-07 19:48 (Paris)
+
+- **Passage complet : non** (crash : TypeError : the JSON object must be str, bytes or bytearray, not NoneType)
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : crash : TypeError : the JSON object must be str, bytes or bytearray, not NoneType
+- Lancement : manuel

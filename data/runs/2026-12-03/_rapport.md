@@ -1,4 +1,9 @@
-# Rapport — semaine 2026-12-03 — passage daily — 2026-12-07 18:56 (Paris)
+# Rapport — semaine 2026-12-03 — passage pc-daily — 2026-12-07 19:48 (Paris)
+
+- **Passage complet : non** (crash : TypeError : the JSON object must be str, bytes or bytearray, not NoneType)
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : crash : TypeError : the JSON object must be str, bytes or bytearray, not NoneType
+- Lancement : manuel
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
