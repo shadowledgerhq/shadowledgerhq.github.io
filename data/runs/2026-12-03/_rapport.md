@@ -1,38 +1,4 @@
-# Rapport — semaine 2026-12-03 — passage pc-daily — 2026-12-07 16:00 (Paris)
-
-- **Passage complet : non** (git : git commit : IGpEoHG4-fr.pptx
-	exports/2026-12-03/builds/gb/p05-JFo8vlAR5ac-en.pptx
-	exports/2026-12-03/builds/gb/p05-JFo8vlAR5ac-fr.pptx
-	exports/2026-12-03/builds/gb/p05-qQnBHDN5Rts-en.pptx
-	exports/2026-12-03/builds/gb/p05-qQnBHDN5Rts-fr.pptx
-
-no )
-- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
-- Erreurs bloquantes : git : git commit : IGpEoHG4-fr.pptx
-	exports/2026-12-03/builds/gb/p05-JFo8vlAR5ac-en.pptx
-	exports/2026-12-03/builds/gb/p05-JFo8vlAR5ac-fr.pptx
-	exports/2026-12-03/builds/gb/p05-qQnBHDN5Rts-en.pptx
-	exports/2026-12-03/builds/gb/p05-qQnBHDN5Rts-fr.pptx
-
-no 
-- Lancement : planificateur
-
-- **Passage complet : non** (git : git commit : IGpEoHG4-fr.pptx
-	exports/2026-12-03/builds/gb/p05-JFo8vlAR5ac-en.pptx
-	exports/2026-12-03/builds/gb/p05-JFo8vlAR5ac-fr.pptx
-	exports/2026-12-03/builds/gb/p05-qQnBHDN5Rts-en.pptx
-	exports/2026-12-03/builds/gb/p05-qQnBHDN5Rts-fr.pptx
-
-no )
-- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
-- Erreurs bloquantes : git : git commit : IGpEoHG4-fr.pptx
-	exports/2026-12-03/builds/gb/p05-JFo8vlAR5ac-en.pptx
-	exports/2026-12-03/builds/gb/p05-JFo8vlAR5ac-fr.pptx
-	exports/2026-12-03/builds/gb/p05-qQnBHDN5Rts-en.pptx
-	exports/2026-12-03/builds/gb/p05-qQnBHDN5Rts-fr.pptx
-
-no 
-- Lancement : planificateur
+# Rapport — semaine 2026-12-03 — passage daily — 2026-12-07 18:56 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -43,8 +9,8 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Erreurs bloquantes : passage refusé : un autre passage PC tourne déjà (builds (PID 17288, depuis 23 min))
 
 - Quota : 1553 unités
-- Ce passage : 13 vidéo(s) nouvelle(s), 3 rejetée(s), 1 score(s) provisoire(s)
-- Semaine : 35 en cours (dont 15 pour le PC), 16 terminée(s), 105 rejetée(s)
+- Ce passage : 8 vidéo(s) nouvelle(s), 3 rejetée(s), 0 score(s) provisoire(s)
+- Semaine : 43 en cours (dont 23 pour le PC), 16 terminée(s), 108 rejetée(s)
 - Classements : gb 12, poc 2
 
 ## À vérifier (9)
