@@ -2,10 +2,10 @@
 
 **À corriger :** pc perso muet : passage de 08:00 manqué (dernier signe 06/12 16:00 (Paris)) ; sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat ; pc perso : un passage a démarré mais n'a rien poussé
 
-_Mis à jour le 07/12 09:03 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 07/12 11:00 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
-- Dernière activité : 06/12 16:00 (il y a 17 h)
+- Dernière activité : 06/12 16:00 (il y a 19 h)
 - Prochain passage attendu : 07/12 16:00 (Paris)
 - **Muet** : 2 passage(s) attendu(s) sans signe (dernier attendu 07/12 08:00) ; dernier signe 06/12 16:00 (Paris).
 - À faire sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat.
@@ -15,15 +15,15 @@ _Mis à jour le 07/12 09:03 (Paris). Page automatique : ne pas modifier. Guide :
 - Erreurs du dernier passage : aucune
 
 ## pc lycée (renfort)
-- Dernière activité : 07/12 09:00 (il y a 3 min)
-- Prochain passage attendu : 07/12 11:00 (Paris)
-- Dernier passage : début 07/12 09:00, fin 07/12 09:03 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 3 ; lues 0 ; écartées sans téléchargement 1
+- Dernière activité : 07/12 11:00 (il y a 0 min)
+- Prochain passage attendu : 07/12 13:00 (Paris)
+- Dernier passage : début 07/12 11:00, fin 07/12 11:00 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 2 ; lues 0 ; prises par un autre PC 2 — rien lu : 2 vidéo(s) déjà prises par un autre PC
 - Erreurs du dernier passage : aucune
 
 ## pc boulot (renfort)
-- Dernière activité : 07/12 08:00 (il y a 63 min)
-- Prochain passage attendu : 07/12 10:00 (Paris)
+- Dernière activité : 07/12 08:00 (il y a 3 h)
+- Prochain passage attendu : 07/12 12:00 (Paris)
 - Dernier passage : début 07/12 08:00, fin 07/12 08:13 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 26 ; lues 4 ; écartées sans téléchargement 21
 - Erreurs du dernier passage : aucune
@@ -31,4 +31,4 @@ _Mis à jour le 07/12 09:03 (Paris). Page automatique : ne pas modifier. Guide :
 ## Verrous
 - Vidéos en cours de lecture maintenant : 0
 - Verrous bloqués (PC éteint en route) : 0
-- Jeton YouTube : pc-lycee (pause)
+- Jeton YouTube : libre
