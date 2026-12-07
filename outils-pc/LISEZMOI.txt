@@ -1,4 +1,5 @@
 Double-clique sur un fichier .bat (aucune commande a taper).
+0_reparer_et_lancer.bat  : LE PLUS SIMPLE : repare git sans rien perdre, met a jour, lance le passage complet (cree aussi un raccourci Bureau)
 0_demarrer.bat           : POINT D ENTREE UNIQUE (les 3 PC) : mise a jour, outils, nom du PC, taches planifiees, test GitHub
 1_mettre_a_jour.bat      : git pull + mise a jour de yt-dlp (si YouTube refuse les telechargements)
 2_passage_une_video.bat  : test sur une seule video
