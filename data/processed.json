@@ -15307,16 +15307,29 @@
     "channel_id": "UC3RUqawXiSFMnLhRrO8zIUA",
     "published_at": "2026-12-06T13:20:31Z",
     "first_seen": "2026-12-06",
-    "updated_at": "2026-12-06",
-    "last_tri": 1,
-    "status": "en_cours",
+    "updated_at": "2026-12-07",
+    "last_tri": 3,
+    "status": "rejete",
     "modes": [
       "poc"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "pc": {
-      "tri2": "fait"
+      "tri2": "fait",
+      "decision_tri3": {
+        "video_min": 71.4,
+        "telechargement_s": 150
+      },
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "libelles_inconnus_t": [],
+      "rejet": "actualites",
+      "tri3": "fait",
+      "tri4": "inutile",
+      "date": "2026-12-07"
     }
   }
 }
