@@ -1,15 +1,19 @@
 {
   "pc": "pc-lycee",
   "role": "renfort",
-  "passage": "2026-12-07T10:00:10Z",
+  "passage": "2026-12-07T20:00:14Z",
   "semaine": "2026-12-03",
-  "traitees": 0,
-  "ecartees_sans_mode": 0,
-  "fin": "2026-12-07T10:00:23Z",
-  "passage_paris": "07/12 11:00",
-  "alertes": [],
-  "file_vue": 2,
-  "verrouillees": 2,
+  "traitees": 2,
+  "ecartees_sans_mode": 5,
+  "fin": "2026-12-07T20:14:21Z",
+  "passage_paris": "07/12 21:00",
+  "alertes": [
+    "14 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
+    "ke3Y3ZDyOh0 : images : C:\\Users\\Eleve\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\yt-dlp.EXE code 1 : ERROR: unable to download video data: HTTP Error 403: Forbidden",
+    "kQ1z1WAz94w : images : C:\\Users\\Eleve\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\yt-dlp.EXE code 1 : ERROR: unable to download video data: HTTP Error 403: Forbidden"
+  ],
+  "file_vue": 9,
+  "verrouillees": 0,
   "laissees": 0,
-  "raison_zero": "2 vidéo(s) déjà prises par un autre PC"
+  "raison_zero": null
 }
