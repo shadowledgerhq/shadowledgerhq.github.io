@@ -14693,12 +14693,15 @@
     "channel_id": "UCpumN785NVCPhvCN-l_3FiA",
     "published_at": "2026-12-03T15:48:31Z",
     "first_seen": "2026-12-06",
-    "updated_at": "2026-12-06",
+    "updated_at": "2026-12-07",
     "last_tri": 1,
-    "status": "en_cours",
+    "status": "rejete",
     "modes": [],
-    "pc_needed": true,
-    "regles": 21
+    "pc_needed": false,
+    "regles": 21,
+    "pc": {
+      "tri2": "fait"
+    }
   },
   "ClntfKC_F-I": {
     "week": "2026-12-03",
