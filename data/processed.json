@@ -15054,12 +15054,15 @@
     "channel_id": "UCZdD_hZZGOctL2QuGrL0RPg",
     "published_at": "2026-12-03T09:47:49Z",
     "first_seen": "2026-12-06",
-    "updated_at": "2026-12-06",
+    "updated_at": "2026-12-07",
     "last_tri": 1,
-    "status": "en_cours",
+    "status": "rejete",
     "modes": [],
-    "pc_needed": true,
-    "regles": 21
+    "pc_needed": false,
+    "regles": 21,
+    "pc": {
+      "tri2": "fait"
+    }
   },
   "xxvLjnrkyMw": {
     "week": "2026-12-03",
