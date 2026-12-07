@@ -15240,12 +15240,15 @@
     "channel_id": "UCYyuk8KY4i7bEwnHL8sEUCw",
     "published_at": "2026-12-04T22:00:04Z",
     "first_seen": "2026-12-06",
-    "updated_at": "2026-12-06",
+    "updated_at": "2026-12-07",
     "last_tri": 1,
-    "status": "en_cours",
+    "status": "rejete",
     "modes": [],
-    "pc_needed": true,
-    "regles": 21
+    "pc_needed": false,
+    "regles": 21,
+    "pc": {
+      "tri2": "fait"
+    }
   },
   "56JRvRfXxT8": {
     "week": "2026-12-03",
