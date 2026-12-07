@@ -1,11 +1,11 @@
 # État des 3 PC (interne)
 
-**À corriger :** pc perso muet : passage de 16:00 manqué (dernier signe 06/12 16:00 (Paris)) ; sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat ; pc perso : un passage a démarré mais n'a rien poussé ; pc lycée muet : passage de 17:00 manqué (dernier signe 07/12 11:00 (Paris)) ; sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat ; pc boulot muet : passage de 18:00 manqué (dernier signe 07/12 12:00 (Paris)) ; sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat
+**À corriger :** pc perso muet : passage de 16:00 manqué (dernier signe 06/12 16:00 (Paris)) ; sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat ; pc perso : un passage a démarré mais n'a rien poussé
 
-_Mis à jour le 07/12 19:42 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 07/12 21:14 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
-- Dernière activité : 06/12 16:00 (il y a 27 h)
+- Dernière activité : 06/12 16:00 (il y a 29 h)
 - Prochain passage attendu : 08/12 00:00 (Paris)
 - **Muet** : 3 passage(s) attendu(s) sans signe (dernier attendu 07/12 16:00) ; dernier signe 06/12 16:00 (Paris).
 - À faire sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat.
@@ -15,19 +15,15 @@ _Mis à jour le 07/12 19:42 (Paris). Page automatique : ne pas modifier. Guide :
 - Erreurs du dernier passage : aucune
 
 ## pc lycée (renfort)
-- Dernière activité : 07/12 11:00 (il y a 8 h)
-- Prochain passage attendu : 07/12 21:00 (Paris)
-- **Muet** : 3 passage(s) attendu(s) sans signe (dernier attendu 07/12 17:00) ; dernier signe 07/12 11:00 (Paris).
-- À faire sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat.
-- Dernier passage : début 07/12 11:00, fin 07/12 11:00 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 2 ; lues 0 ; prises par un autre PC 2 — rien lu : 2 vidéo(s) déjà prises par un autre PC
+- Dernière activité : 07/12 21:00 (il y a 14 min)
+- Prochain passage attendu : 07/12 23:00 (Paris)
+- Dernier passage : début 07/12 21:00, fin 07/12 21:14 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 9 ; lues 2 ; écartées sans téléchargement 5
 - Erreurs du dernier passage : aucune
 
 ## pc boulot (renfort)
-- Dernière activité : 07/12 12:00 (il y a 7 h)
-- Prochain passage attendu : 07/12 20:00 (Paris)
-- **Muet** : 3 passage(s) attendu(s) sans signe (dernier attendu 07/12 18:00) ; dernier signe 07/12 12:00 (Paris).
-- À faire sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat.
+- Dernière activité : 07/12 19:47 (il y a 87 min)
+- Prochain passage attendu : 07/12 22:00 (Paris)
 - Dernier passage : début 07/12 12:00, fin 07/12 12:00 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 1 ; lues 0 ; prises par un autre PC 1 — rien lu : 1 vidéo(s) déjà prises par un autre PC
 - Erreurs du dernier passage : aucune
