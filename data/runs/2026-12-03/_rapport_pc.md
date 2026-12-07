@@ -187,3 +187,11 @@ error: failed to push some refs to
 - Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
 - Erreurs bloquantes : crash : AttributeError : 'NoneType' object has no attribute 'get'
 - Lancement : planificateur
+
+<!-- passage-pc pc-daily 2026-12-07T07:00:33.295807+00:00 -->
+## Passage pc-daily — 2026-12-07 08:00 (Paris)
+
+- **Passage complet : non** (crash : AttributeError : 'NoneType' object has no attribute 'get')
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : crash : AttributeError : 'NoneType' object has no attribute 'get'
+- Lancement : planificateur
