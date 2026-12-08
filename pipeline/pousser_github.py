@@ -17,10 +17,10 @@ RACINE = Path(__file__).resolve().parents[1]
 
 
 def git(racine, *args, ok=False):
-    r = subprocess.run(["git", *args], cwd=racine, capture_output=True, text=True, stdin=subprocess.DEVNULL)
+    r = subprocess.run(["git", *args], cwd=racine, capture_output=True, text=True, encoding="utf-8", errors="replace", stdin=subprocess.DEVNULL)
     if r.returncode != 0 and not ok:
-        raise RuntimeError(f"git {args[0]} : {(r.stderr or r.stdout)[-300:].strip()}")
-    return r.stdout
+        raise RuntimeError(f"git {args[0]} : {(r.stderr or r.stdout or '')[-300:].strip()}")
+    return r.stdout or ""
 
 
 def _json(racine, ref, chemin):

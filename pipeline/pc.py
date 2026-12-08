@@ -585,11 +585,11 @@ class Git:
         nom_pc = re.sub(r"[^a-z0-9-]", "-", (nom_pc or os.environ.get("COMPUTERNAME") or "pc").lower()).strip("-") or "pc"
         for cle, defaut in (("user.name", nom_pc), ("user.email", f"{nom_pc}@users.noreply.github.com")):
             try:
-                r = subprocess.run(["git", "config", cle], cwd=self.racine, capture_output=True, text=True,
+                r = subprocess.run(["git", "config", cle], cwd=self.racine, capture_output=True, text=True, encoding="utf-8", errors="replace",
                                    stdin=subprocess.DEVNULL, timeout=30)
-                if r.stdout.strip():
+                if (r.stdout or "").strip():
                     continue
-                subprocess.run(["git", "config", "--local", cle, defaut], cwd=self.racine, capture_output=True, text=True,
+                subprocess.run(["git", "config", "--local", cle, defaut], cwd=self.racine, capture_output=True, text=True, encoding="utf-8", errors="replace",
                                stdin=subprocess.DEVNULL, timeout=30, check=True)
                 posees[cle] = defaut
             except (OSError, subprocess.SubprocessError):
@@ -2178,8 +2178,8 @@ if __name__ == "__main__":
     if a.passage == "identite":       # identité git de ce PC : la pose si absente (0_demarrer.bat, 8_verifier_taches.bat)
         g = Git()
         posees = g.assurer_identite()
-        nom = subprocess.run(["git", "config", "user.name"], cwd=RACINE, capture_output=True, text=True).stdout.strip()
-        mail = subprocess.run(["git", "config", "user.email"], cwd=RACINE, capture_output=True, text=True).stdout.strip()
+        nom = subprocess.run(["git", "config", "user.name"], cwd=RACINE, capture_output=True, text=True, encoding="utf-8", errors="replace").stdout.strip()
+        mail = subprocess.run(["git", "config", "user.email"], cwd=RACINE, capture_output=True, text=True, encoding="utf-8", errors="replace").stdout.strip()
         print(f"Identité git : {nom} <{mail}>" + (" (posée à l'instant, locale au dépôt)" if posees else " (déjà définie)"))
         sys.exit(0 if (nom and mail) else 1)
     if a.passage == "reseau":         # test du réseau de PC : battement de cœur + liste des PC vus (outils-pc\11_test_reseau.bat)

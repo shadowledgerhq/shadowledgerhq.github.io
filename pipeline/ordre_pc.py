@@ -65,9 +65,13 @@ def candidate(info, vid):
     return True if vid not in info else info[vid][0]
 
 
+MIN_MINUTES = 1 / 3
+
+
 def derniers(d, week, processed, ids, max_minutes=30):
     """v37 §6 : vidéos traitées APRÈS toutes les autres et jamais comptées dans « Top 10 couvert » : `processed.hors_sujet_probable`, ou
-    durée > `max_minutes` (30) sans score dans le texte (titre, description, sous-titres). Vidéo dont le tri 3 a vu un écran de jeu : non."""
+    durée > `max_minutes` (30) sans score dans le texte (titre, description, sous-titres), ou durée < `MIN_MINUTES` (20 s, 08/12 : clip de 10 s
+    qui déclenchait des anti-bot en boucle) sans score dans le texte. Vidéo dont le tri 3 a vu un écran de jeu : non. Jamais écartées : lues en dernier."""
     import tri1
     from pc import duree_minutes
     videos, lectures = d.videos(week), d.lectures(week)
@@ -77,7 +81,7 @@ def derniers(d, week, processed, ids, max_minutes=30):
         if (p.get("pc") or {}).get("ecran_jeu"):
             continue
         minutes = duree_minutes((videos.get(v) or {}).get("duration"))
-        if p.get("hors_sujet_probable") or p.get("relecture_dernier") or (minutes is not None and minutes > max_minutes and not tri1.score_dans_le_texte(lectures, v)):
+        if p.get("hors_sujet_probable") or p.get("relecture_dernier") or (minutes is not None and (minutes > max_minutes or minutes < MIN_MINUTES) and not tri1.score_dans_le_texte(lectures, v)):
             sortie.add(v)
     return sortie
 
