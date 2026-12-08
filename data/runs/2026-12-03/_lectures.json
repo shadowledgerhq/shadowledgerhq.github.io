@@ -7371,5 +7371,167 @@
       "contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run",
       "contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run)"
     ]
+  },
+  {
+    "video_id": "ib33fX1kB_Q",
+    "channel_id": "UC0-FmfncaRF6ma6XeHuQIxw",
+    "channel_title": "LOST AJ",
+    "published_at": "2026-12-08T05:35:30Z",
+    "lang": "hi",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 68000000000000,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 394,
+    "stage": null,
+    "team": 1,
+    "score": 189,
+    "score_source": "record",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": false,
+      "damage_step": 1000000000000,
+      "total_score": null,
+      "total_rage_count": 384,
+      "challenge_count": 2,
+      "time_left": "2d 4h"
+    },
+    "notes": [
+      "contrôle Personal Record : Total Score 97716050279448 incohérent avec les dégâts des groupes"
+    ]
+  },
+  {
+    "video_id": "ib33fX1kB_Q",
+    "channel_id": "UC0-FmfncaRF6ma6XeHuQIxw",
+    "channel_title": "LOST AJ",
+    "published_at": "2026-12-08T05:35:30Z",
+    "lang": "hi",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 56030000000000,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 394,
+    "stage": null,
+    "team": 2,
+    "score": 195,
+    "score_source": "record",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": false,
+      "damage_step": 10000000000.0,
+      "total_score": null,
+      "total_rage_count": 384,
+      "challenge_count": 2,
+      "time_left": "2d 4h"
+    },
+    "notes": [
+      "contrôle Personal Record : Total Score 97716050279448 incohérent avec les dégâts des groupes"
+    ]
+  },
+  {
+    "video_id": "ib33fX1kB_Q",
+    "channel_id": "UC0-FmfncaRF6ma6XeHuQIxw",
+    "channel_title": "LOST AJ",
+    "published_at": "2026-12-08T05:35:30Z",
+    "lang": "hi",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 606,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat",
+      "hud_points": null,
+      "chrono_hud": 2.76,
+      "separateur_perdu": false,
+      "hud_rage_count": 166,
+      "elements_hud": [
+        "dark",
+        "dark",
+        "dark"
+      ],
+      "t_debut": 600,
+      "t_fin": 606,
+      "elements_hud_par_t": {
+        "600": [
+          "dark",
+          "dark",
+          "dark"
+        ],
+        "602": [
+          "dark",
+          "dark",
+          null
+        ],
+        "604": [
+          "dark",
+          "dark",
+          "dark"
+        ],
+        "606": [
+          "dark",
+          "dark",
+          "dark"
+        ]
+      },
+      "points_deduits": {
+        "t": 608,
+        "points": 55841897106,
+        "separateur_perdu": false
+      }
+    },
+    "notes": [
+      "HUD : Boss Rage Count x166, chrono 2.76"
+    ]
+  },
+  {
+    "video_id": "ib33fX1kB_Q",
+    "channel_id": "UC0-FmfncaRF6ma6XeHuQIxw",
+    "channel_title": "LOST AJ",
+    "published_at": "2026-12-08T05:35:30Z",
+    "lang": "hi",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 608,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat_sans_chrono",
+      "hud_points": 55841897106,
+      "hud_rage_count": null,
+      "separateur_perdu": false,
+      "elements_hud": [
+        "dark",
+        "dark",
+        "dark"
+      ]
+    },
+    "notes": []
   }
 ]
