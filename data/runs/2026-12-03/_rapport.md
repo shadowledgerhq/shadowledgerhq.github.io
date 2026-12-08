@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-03 — passage midi — 2026-12-08 12:49 (Paris)
+# Rapport — semaine 2026-12-03 — passage classement — 2026-12-08 13:17 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -9,8 +9,6 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Erreurs bloquantes : crash : TypeError : the JSON object must be str, bytes or bytearray, not NoneType
 - Lancement : planificateur
 
-- Quota : 1553 unités
-- Ce passage : 16 vidéo(s) nouvelle(s), 3 rejetée(s), 0 score(s) provisoire(s)
 - Semaine : 41 en cours (dont 19 pour le PC), 17 terminée(s), 128 rejetée(s)
 - Classements : gb 12, poc 2
 
@@ -29,10 +27,10 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - poc : boss non contrôlé (< 3 vidéos)
 
 ## Personal Record seul (v30)
-- rien
+- ib33fX1kB_Q : Personal Record seul : aucune run filmée
 
 ## Semaine BOT (titre S<n>-<w>)
 - rien
 
 ## Erreurs et alertes
-- semaine 2026-11-26 en attente de gel (passage PC hebdomadaire)
+- rien
