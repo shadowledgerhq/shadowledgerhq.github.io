@@ -14986,12 +14986,12 @@
     "published_at": "2026-12-04T03:00:22Z",
     "first_seen": "2026-12-06",
     "updated_at": "2026-12-08",
-    "last_tri": 3,
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "pc": {
       "tri2": "fait",
@@ -14999,7 +14999,6 @@
         1920,
         1080
       ],
-      "libelles_inconnus_t": [],
       "hud_suite": [],
       "palier_suite": [],
       "results_lus": [],
@@ -15009,7 +15008,8 @@
       "tri3": "fait",
       "date": "2026-12-08",
       "essais": 1,
-      "tri4": "partiel"
+      "tri4": "fait",
+      "libelles_inconnus": "en"
     }
   },
   "d6jBwlL87WY": {
@@ -16303,9 +16303,6 @@
     "modes": [],
     "pc_needed": false,
     "regles": 21,
-    "notes": [
-      "actualités probables (titre)"
-    ],
     "pc": {
       "tri2": "fait"
     }
@@ -16393,9 +16390,6 @@
     "modes": [],
     "pc_needed": false,
     "regles": 21,
-    "notes": [
-      "actualités probables (titre)"
-    ],
     "pc": {
       "tri2": "fait"
     }
@@ -16413,9 +16407,6 @@
     ],
     "pc_needed": false,
     "regles": 21,
-    "notes": [
-      "actualités probables (titre)"
-    ],
     "pc": {
       "tri2": "fait",
       "decision_tri3": {
