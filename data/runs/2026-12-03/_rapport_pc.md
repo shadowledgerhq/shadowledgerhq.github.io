@@ -251,3 +251,17 @@ no
 - Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
 - Erreurs bloquantes : crash : AttributeError : 'NoneType' object has no attribute 'get'
 - Lancement : planificateur
+
+<!-- passage-pc pc-daily 2026-12-08T07:00:28.579023+00:00 -->
+## Passage pc-daily — 2026-12-08 08:00 (Paris)
+
+- Top 10 couvert : non (10 vidéos candidates au top 10 restantes)
+- **Passage complet : non** (vidéos restantes à traiter)
+- Vidéos traitées ce passage : 0 · en_cours restantes : 32 (dont 11 à traiter par le PC)
+- Erreurs bloquantes : aucune
+- Lancement : planificateur
+- Durée du passage : 0 min
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
+- Sous-titres en attente : 11 avant la règle → 3 après (8 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Conflit git résolu automatiquement
