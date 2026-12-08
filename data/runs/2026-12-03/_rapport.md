@@ -1,4 +1,8 @@
-# Rapport — semaine 2026-12-03 — passage daily — 2026-12-08 18:50 (Paris)
+# Rapport — semaine 2026-12-03 — passage pc-daily — 2026-12-08 20:00 (Paris)
+
+- **Passage complet : non** (passage refusé : un autre passage PC tourne déjà (daily (PID 10784, depuis 1 min)))
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : passage refusé : un autre passage PC tourne déjà (daily (PID 10784, depuis 1 min))
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 

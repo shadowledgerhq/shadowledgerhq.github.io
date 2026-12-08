@@ -307,3 +307,10 @@ hint: See the
 - Résumé GB : zexSejrqnmM · INVINCIBLE_YT · Results lu (291-316 s) · 179 RC à vérifier · fire · bandes noires : zones recalées
 - Résumé GB : s2nM7A5_jXY · aucun Results lu · pas classée
 - Résumé GB : too8Trt963w · aucun Results lu · pas classée
+
+<!-- passage-pc pc-daily 2026-12-08T19:00:59.928570+00:00 -->
+## Passage pc-daily — 2026-12-08 20:00 (Paris)
+
+- **Passage complet : non** (passage refusé : un autre passage PC tourne déjà (daily (PID 10784, depuis 1 min)))
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : passage refusé : un autre passage PC tourne déjà (daily (PID 10784, depuis 1 min))
