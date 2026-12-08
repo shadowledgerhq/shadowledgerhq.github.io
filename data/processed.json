@@ -15500,12 +15500,15 @@
     "channel_id": "UC0-FmfncaRF6ma6XeHuQIxw",
     "published_at": "2026-12-06T19:12:37Z",
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07",
+    "updated_at": "2026-12-08",
     "last_tri": 1,
-    "status": "en_cours",
+    "status": "rejete",
     "modes": [],
-    "pc_needed": true,
-    "regles": 21
+    "pc_needed": false,
+    "regles": 21,
+    "pc": {
+      "tri2": "fait"
+    }
   },
   "APZaXPCBmso": {
     "week": "2026-12-03",
