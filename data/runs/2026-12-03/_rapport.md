@@ -1,14 +1,16 @@
-# Rapport — semaine 2026-12-03 — passage classement — 2026-12-08 22:19 (Paris)
+# Rapport — semaine 2026-12-03 — passage pc-daily — 2026-12-09 00:01 (Paris)
 
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
+- Top 10 couvert : non (3 vidéos candidates au top 10 restantes)
+- **Passage complet : non** (vidéos restantes à traiter)
+- Vidéos traitées ce passage : 0 · en_cours restantes : 30 (dont 4 à traiter par le PC)
+- Erreurs bloquantes : aucune
+- Lancement : manuel
+- Durée du passage : 0 min
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
+- Sous-titres en attente : 2 avant la règle → 2 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 
-## Passage pc-daily — 2026-12-08 20:00 (Paris)
-
-- **Passage complet : non** (passage refusé : un autre passage PC tourne déjà (daily (PID 10784, depuis 1 min)))
-- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
-- Erreurs bloquantes : passage refusé : un autre passage PC tourne déjà (daily (PID 10784, depuis 1 min))
-
-- Semaine : 29 en cours (dont 3 pour le PC), 19 terminée(s), 147 rejetée(s)
+- Semaine : 30 en cours (dont 4 pour le PC), 18 terminée(s), 147 rejetée(s)
 - Classements : bot 1, gb 13, poc 2
 
 ## À vérifier (11)
@@ -29,10 +31,10 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - poc : boss non contrôlé (< 3 vidéos)
 
 ## Personal Record seul (v30)
-- ib33fX1kB_Q : Personal Record seul : aucune run filmée
+- rien
 
 ## Semaine BOT (titre S<n>-<w>)
 - rien
 
 ## Erreurs et alertes
-- rien
+- 30 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
