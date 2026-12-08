@@ -818,13 +818,31 @@ class Git:
         self._run("add", *chemins)
         if not self._index_change(*chemins):
             if self.conflit_resolu:                      # v26 : fusion locale (conflit résolu) pas encore poussée
-                self._run("push", "origin", "HEAD:main")
+                self._pousser_main()
                 return True
             return False
         self._run("commit", "-m", message)
         self._rebase()                                   # une seule tentative ; conflit -> GitErreur (rebase abandonné)
-        self._run("push", "origin", "HEAD:main")
+        self._pousser_main()
         return True
+
+    PUSH_REJETS = 4                                      # 08/12 : tentatives de push si main a avancé entre le pull et le push
+
+    def _pousser_main(self):
+        """Push vers main ; si main a avancé entre le `pull --rebase` et le push (course avec les autres PC ou le workflow
+        « classement après lectures », qui pousse toutes les quelques minutes : rejet non-fast-forward), on refait pull + push
+        au lieu d'abandonner jusqu'à la fin du passage."""
+        for essai in range(self.PUSH_REJETS):
+            try:
+                self._run("push", "origin", "HEAD:main")
+                return
+            except GitErreur as e:
+                t = str(e).lower()
+                rejete = "non-fast-forward" in t or "fetch first" in t or "rejected" in t or "failed to push" in t
+                if not rejete or essai == self.PUSH_REJETS - 1:
+                    raise
+                self.dormir(2 + 3 * essai)
+                self._rebase()
 
 
 # --- traitement -----------------------------------------------------------------------------
