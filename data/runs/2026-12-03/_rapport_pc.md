@@ -256,12 +256,36 @@ no
 ## Passage pc-daily — 2026-12-08 08:00 (Paris)
 
 - Top 10 couvert : non (10 vidéos candidates au top 10 restantes)
-- **Passage complet : non** (vidéos restantes à traiter)
+- **Passage complet : non** (git : git push : the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.)
 - Vidéos traitées ce passage : 0 · en_cours restantes : 32 (dont 11 à traiter par le PC)
-- Erreurs bloquantes : aucune
+- Erreurs bloquantes : git : git push : the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 - Lancement : planificateur
 - Durée du passage : 0 min
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
 - Sous-titres en attente : 11 avant la règle → 3 après (8 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Conflit git résolu automatiquement
+
+<!-- passage-pc pc-daily 2026-12-08T07:01:12.653503+00:00 -->
+## Passage pc-daily — 2026-12-08 08:01 (Paris)
+
+- **Passage complet : non** (git : git push : the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the )
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : git : git push : the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 
+- Lancement : planificateur
