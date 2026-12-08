@@ -15531,13 +15531,13 @@
     "published_at": "2026-12-06T18:12:33Z",
     "first_seen": "2026-12-07",
     "updated_at": "2026-12-08",
-    "last_tri": 3,
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "gb",
       "poc"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "pc": {
       "tri2": "fait",
@@ -16032,14 +16032,10 @@
     "first_seen": "2026-12-08",
     "updated_at": "2026-12-08",
     "last_tri": 1,
-    "status": "rejete",
+    "status": "en_cours",
     "modes": [],
-    "pc_needed": false,
-    "regles": 21,
-    "pc": {
-      "sous_titres": "inutile",
-      "tri2": "fait"
-    }
+    "pc_needed": true,
+    "regles": 21
   },
   "RBOGhJUFJWw": {
     "week": "2026-12-03",
