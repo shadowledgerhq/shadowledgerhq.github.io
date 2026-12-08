@@ -1,4 +1,8 @@
-# Rapport — semaine 2026-12-03 — passage pc-daily — 2026-12-09 00:01 (Paris)
+# Rapport — semaine 2026-12-03 — passage classement — 2026-12-09 00:01 (Paris)
+
+Dernier passage du PC (`_rapport_pc.md`, recopié) :
+
+## Passage pc-daily — 2026-12-09 00:01 (Paris)
 
 - Top 10 couvert : non (3 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (ib33fX1kB_Q : images : Command '['C:\\Users\\moniq\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.0.2-full_build\\bin\\ffmpeg.EXE', '-threads', '1', '-nostdin', '-v', 'error', '-y', '-i', 'C:\\Users\\moniq\\AppData\\Local\\Temp\\tmplx5kti3l\\f0_0001.png', '-vf', 'scale=1600:-2', 'C:\\Users\\moniq\\AppData\\Local\\Temp\\tmplx5kti3l\\f0_0001_p.png']' timed out after 60 seconds)
@@ -38,5 +42,4 @@
 - rien
 
 ## Erreurs et alertes
-- ib33fX1kB_Q : images : Command '['C:\\Users\\moniq\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.0.2-full_build\\bin\\ffmpeg.EXE', '-threads', '1', '-nostdin', '-v', 'error', '-y', '-i', 'C:\\Users\\moniq\\AppData\\Local\\Temp\\tmplx5kti3l\\f0_0001.png', '-vf', 'scale=1600:-2', 'C:\\Users\\moniq\\AppData\\Local\\Temp\\tmplx5kti3l\\f0_0001_p.png']' timed out after 60 seconds
-- 30 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- rien
