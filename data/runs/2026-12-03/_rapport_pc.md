@@ -327,3 +327,17 @@ hint: See the
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
 - Sous-titres en attente : 2 avant la règle → 2 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+
+<!-- passage-pc pc-daily 2026-12-08T23:01:20.906302+00:00 -->
+## Passage pc-daily — 2026-12-09 00:01 (Paris)
+
+- Top 10 couvert : non (3 vidéos candidates au top 10 restantes)
+- **Passage complet : non** (ib33fX1kB_Q : images : Command '['C:\\Users\\<utilisateur>\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.0.2-full_build\\bin\\ffmpeg.EXE', '-threads', '1', '-nostdin', '-v', 'error', '-y', '-i', 'C:\\Users\\<utilisateur>\\AppData\\Local\\Temp\\tmplx5kti3l\\f0_0001.png', '-vf', 'scale=1600:-2', 'C:\\Users\\<utilisateur>\\AppData\\Local\\Temp\\tmplx5kti3l\\f0_0001_p.png']' timed out after 60 seconds)
+- Vidéos traitées ce passage : 0 · en_cours restantes : 30 (dont 4 à traiter par le PC)
+- Erreurs bloquantes : ib33fX1kB_Q : images : Command '['C:\\Users\\<utilisateur>\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.0.2-full_build\\bin\\ffmpeg.EXE', '-threads', '1', '-nostdin', '-v', 'error', '-y', '-i', 'C:\\Users\\<utilisateur>\\AppData\\Local\\Temp\\tmplx5kti3l\\f0_0001.png', '-vf', 'scale=1600:-2', 'C:\\Users\\<utilisateur>\\AppData\\Local\\Temp\\tmplx5kti3l\\f0_0001_p.png']' timed out after 60 seconds
+- Lancement : planificateur
+- Durée du passage : 15 min
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
+- Sous-titres en attente : 4 avant la règle → 3 après (1 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Relectures posées (règles plus anciennes, top 10 provisoire sans Results lu) : ib33fX1kB_Q (manuelle)

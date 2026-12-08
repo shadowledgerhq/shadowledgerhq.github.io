@@ -15970,14 +15970,37 @@
     "channel_id": "UC0-FmfncaRF6ma6XeHuQIxw",
     "published_at": "2026-12-08T05:35:30Z",
     "first_seen": "2026-12-08",
-    "updated_at": "2026-12-08",
+    "updated_at": "2026-12-09",
     "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "gb"
     ],
     "pc_needed": true,
-    "regles": 21
+    "regles": 21,
+    "relecture": "2026-12-09",
+    "relecture_manuelle": 11,
+    "pc": {
+      "results_lus": [],
+      "palier_suite": [],
+      "tri3": "a_faire",
+      "tri4": "a_faire",
+      "tri2": "fait",
+      "hauteurs": [
+        144,
+        180,
+        240,
+        360,
+        480,
+        720,
+        1080
+      ],
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "libelles_inconnus_t": []
+    }
   },
   "R4bq9iBMwU4": {
     "week": "2026-12-03",
@@ -16330,7 +16353,8 @@
       "hud_amont": [],
       "date": "2026-12-08",
       "essais": 1,
-      "tri3": "partiel"
+      "tri3": "partiel",
+      "sous_titres": "inutile"
     }
   },
   "XN-mF81ZMOU": {
