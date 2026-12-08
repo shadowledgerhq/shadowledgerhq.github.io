@@ -165,6 +165,21 @@ def test_pousser_ajoute_le_dossier_des_libelles_inconnus():
         assert "docs/essais/ocr/libelles_inconnus/vidJA_10.txt" in vus
 
 
+def test_pousser_ne_commite_pas_si_add_n_indexe_rien():
+    """07/12 pc perso : `status --porcelain` listait un fichier que `add` n'indexait pas -> `git commit` échouait à chaque passage."""
+    import pc
+    appels = []
+    g = pc.Git.__new__(pc.Git)
+    g.racine = "."
+    g.verifier_json = lambda: None
+    def faux(*a):
+        appels.append(a)
+        return " M data/x.json\n" if a[0] == "status" else ""   # status trompeur, index vide
+    g._run = faux
+    assert g.pousser("test") is False
+    assert not any(a[0] == "commit" for a in appels)
+
+
 if __name__ == "__main__":
     for nom, f in sorted(globals().items()):
         if nom.startswith("test_"):
