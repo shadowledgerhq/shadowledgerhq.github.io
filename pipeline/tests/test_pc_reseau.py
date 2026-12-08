@@ -223,14 +223,14 @@ def test_sa_part_puis_celle_des_absents():
     assert r.peut_lire()
     # 18h40 : perso absent (prochain 00h), boulot vu il y a 2 h (prochain 20h dans 80 min : présent)
     h.t = datetime(2026, 12, 6, 18, 40, tzinfo=PARIS).timestamp()
-    r.pcs = {"pc-boulot": {"role": "renfort", "vu": h.t - 7200}, "pc-perso": {"role": "principal", "vu": h.t - 3 * 3600}}
+    r.pcs = {"pc-boulot": {"role": "renfort", "vu": h.t - 2400}, "pc-perso": {"role": "principal", "vu": h.t - 3 * 3600}}
     ordre = r.ordonner(vids)
     miens = [v for v in vids if r.proprietaire(v) == "pc-lycee"]
     perso = [v for v in vids if r.proprietaire(v) == "pc-perso"]
     assert ordre == miens + perso[::-1]
     # 23h40 : boulot absent jusqu'à 08h : le lycée reprend aussi sa part
     h.t = datetime(2026, 12, 6, 23, 40, tzinfo=PARIS).timestamp()
-    r.pcs = {"pc-boulot": {"role": "renfort", "vu": h.t - 3 * 3600}, "pc-perso": {"role": "principal", "vu": h.t - 8 * 3600}}
+    r.pcs = {"pc-boulot": {"role": "renfort", "vu": h.t - 3 * 3600}, "pc-perso": {"role": "principal", "vu": h.t - (7 * 3600 + 40 * 60)}}
     assert set(r.ordonner(vids)) == set(vids) - set(perso)        # 00h perso dans 20 min : présent -> sa part reste
 
 
@@ -246,3 +246,20 @@ def test_config_du_depot_charge_la_repartition():
     rep = pc_reseau.charger_repartition()
     assert rep and rep["poids"]["pc-boulot"] > rep["poids"]["pc-perso"] > rep["poids"]["pc-lycee"] > 0
     assert set(rep["horaires"]) == {"pc-perso", "pc-boulot", "pc-lycee"}
+
+
+def test_pc_muet_apres_passage_manque_est_absent():
+    """08/12 : lycée muet depuis 13h (passages de 15h et 17h manqués) : à 16h00 son prochain créneau (17h) est proche, mais il a déjà manqué 15h
+    -> absent, ses vidéos sont lues par les autres. Un PC à l'heure (créneau pas encore dépassé) reste présent."""
+    from datetime import datetime
+    from semaine import PARIS
+    r, h = _pc("pc-perso", "principal", datetime(2026, 12, 8, 16, 0, 30, tzinfo=PARIS))
+    r.pcs = {"pc-lycee": {"role": "renfort", "vu": datetime(2026, 12, 8, 13, 0, 14, tzinfo=PARIS).timestamp()},
+             "pc-boulot": {"role": "renfort", "vu": datetime(2026, 12, 8, 15, 30, tzinfo=PARIS).timestamp()}}
+    assert not r.present("pc-lycee")
+    assert r.present("pc-boulot")          # battement de 15h30 (moins de 60 min)
+    vids = [f"v{i:03d}" for i in range(80)]
+    lycee = [v for v in vids if r.proprietaire(v) == "pc-lycee"]
+    assert lycee and set(lycee) <= set(r.ordonner(vids))        # le perso reprend la part du lycée muet
+    r.pcs["pc-lycee"]["vu"] = datetime(2026, 12, 8, 15, 0, 5, tzinfo=PARIS).timestamp()
+    assert r.present("pc-lycee")           # lycée venu à 15h : présent (prochain 17h)

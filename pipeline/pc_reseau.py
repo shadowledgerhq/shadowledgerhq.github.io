@@ -315,6 +315,11 @@ class Reseau:
             import pc_horaires
             from semaine import PARIS
             maintenant = datetime.fromtimestamp(self.horloge(), PARIS)
+            # 08/12 : un PC qui a MANQUÉ un passage prévu (aucun battement depuis ce créneau + `manque_min`) est muet, pas « bientôt de retour » :
+            # sinon sa part (ex. lycée muet depuis 13h, passages de 15h et 17h) restait non lue tant que son prochain créneau tombait dans `reprise_min`.
+            dernier = datetime.fromtimestamp(vu, PARIS) if vu else None
+            if pc_horaires.manques(regle, dernier, maintenant, cfg_tolerance=rep.get("manque_min", 20)):
+                return False
             suivant = pc_horaires.prochain(regle, maintenant)
         except Exception:
             return False
