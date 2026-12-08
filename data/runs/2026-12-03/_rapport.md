@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-03 — passage classement — 2026-12-08 13:17 (Paris)
+# Rapport — semaine 2026-12-03 — passage classement — 2026-12-08 13:18 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -9,7 +9,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Erreurs bloquantes : crash : TypeError : the JSON object must be str, bytes or bytearray, not NoneType
 - Lancement : planificateur
 
-- Semaine : 40 en cours (dont 18 pour le PC), 17 terminée(s), 129 rejetée(s)
+- Semaine : 39 en cours (dont 17 pour le PC), 17 terminée(s), 130 rejetée(s)
 - Classements : gb 12, poc 2
 
 ## À vérifier (9)
