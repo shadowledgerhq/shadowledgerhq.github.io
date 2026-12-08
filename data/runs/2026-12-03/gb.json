@@ -585,6 +585,50 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-03-zexSejrqnmM",
+    "week": "2026-12-03",
+    "mode": "gb",
+    "channel_id": "UCgt9PtN0OSu4jlRWEPXwnsw",
+    "player": "INVINCIBLE_YT",
+    "channel": "INVINCIBLE_YT",
+    "video_id": "zexSejrqnmM",
+    "video_ids": [
+      "zexSejrqnmM"
+    ],
+    "published_at": "2026-12-07T19:15:58+01:00",
+    "lang": "hi",
+    "score": {
+      "total": 179,
+      "runs": [
+        179
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "bandes noires : zones recalées; écart OCR zone/image : player_score; écart OCR zone/image : final_score; écart OCR zone/image : rage_count; écart OCR zone/image : stage; RC rejeté du vote (inférieur au RC du HUD 154) : 2; RC rejeté du vote (inférieur au RC du HUD 154) : 51; lecture fusionnée (8 images); conflit de lecture : hunter_rank_5; RC cohérent avec les dégâts (attendu ≈ 179); une seule run trouvée; écart improbable : à confirmer par l'écran",
+    "runs_detail": [
+      {
+        "video_id": "zexSejrqnmM",
+        "published_at": "2026-12-07T19:15:58+01:00",
+        "t": 291,
+        "stage": "Dargo the Horn of the Azure Sea",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": false,
+        "damage": 22287734591151,
+        "damage_exact": false,
+        "damage_lu": true,
+        "damage_images": 5,
+        "element": "fire",
+        "element_source": "titre",
+        "hud_rage_count": 154
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-03-ElBavHJE_zE",
     "week": "2026-12-03",
     "mode": "gb",

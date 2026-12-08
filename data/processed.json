@@ -14967,8 +14967,8 @@
     "channel_id": "UCEnZSic9jYjDfGLyfRy7UgA",
     "published_at": "2026-12-04T03:00:22Z",
     "first_seen": "2026-12-06",
-    "updated_at": "2026-12-07",
-    "last_tri": 1,
+    "updated_at": "2026-12-08",
+    "last_tri": 3,
     "status": "en_cours",
     "modes": [
       "gb"
@@ -14976,7 +14976,22 @@
     "pc_needed": true,
     "regles": 21,
     "pc": {
-      "tri2": "fait"
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "libelles_inconnus_t": [],
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "fin_dense": true,
+      "balayage": true,
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-08",
+      "essais": 1,
+      "tri4": "partiel"
     }
   },
   "d6jBwlL87WY": {
@@ -15469,14 +15484,14 @@
     "channel_id": "UC0-FmfncaRF6ma6XeHuQIxw",
     "published_at": "2026-12-06T19:12:37Z",
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07",
+    "updated_at": "2026-12-08",
     "last_tri": 1,
-    "status": "en_cours",
+    "status": "rejete",
     "modes": [],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "pc": {
-      "sous_titres": "inutile"
+      "tri2": "fait"
     }
   },
   "APZaXPCBmso": {
@@ -15484,8 +15499,8 @@
     "channel_id": "UCkLBHBaIjBkSPu2M45s0LsA",
     "published_at": "2026-12-06T18:12:33Z",
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07",
-    "last_tri": 1,
+    "updated_at": "2026-12-08",
+    "last_tri": 3,
     "status": "en_cours",
     "modes": [
       "gb",
@@ -15494,7 +15509,45 @@
     "pc_needed": true,
     "regles": 21,
     "pc": {
-      "sous_titres": "inutile"
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "libelles_inconnus_t": [],
+      "ecran_jeu": true,
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "results_vides": [
+        [
+          328,
+          358
+        ],
+        [
+          363,
+          393
+        ],
+        [
+          796,
+          826
+        ],
+        [
+          846,
+          876
+        ],
+        [
+          1185,
+          1215
+        ]
+      ],
+      "fin_dense": true,
+      "balayage": true,
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-08",
+      "essais": 1,
+      "tri4": "partiel"
     }
   },
   "2E5I4lkJXUo": {
@@ -15502,14 +15555,14 @@
     "channel_id": "UCxh6JiQJrR7B7vCWZETe08A",
     "published_at": "2026-12-07T08:21:43Z",
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07",
+    "updated_at": "2026-12-08",
     "last_tri": 1,
-    "status": "en_cours",
+    "status": "rejete",
     "modes": [],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "pc": {
-      "sous_titres": "inutile"
+      "tri2": "fait"
     }
   },
   "GV7BJKplwZo": {
@@ -15517,14 +15570,14 @@
     "channel_id": "UCZdD_hZZGOctL2QuGrL0RPg",
     "published_at": "2026-12-07T09:07:28Z",
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07",
+    "updated_at": "2026-12-08",
     "last_tri": 1,
-    "status": "en_cours",
+    "status": "rejete",
     "modes": [],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "pc": {
-      "sous_titres": "inutile"
+      "tri2": "fait"
     }
   },
   "CIskDpPXkL4": {
@@ -15532,14 +15585,14 @@
     "channel_id": "UC8_J1WiVqloIG-XWwmHq1Gg",
     "published_at": "2026-12-07T11:28:59Z",
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07",
+    "updated_at": "2026-12-08",
     "last_tri": 1,
-    "status": "en_cours",
+    "status": "rejete",
     "modes": [],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "pc": {
-      "sous_titres": "inutile"
+      "tri2": "fait"
     }
   },
   "L5wqePEWfpI": {
@@ -15547,14 +15600,14 @@
     "channel_id": "UC8_J1WiVqloIG-XWwmHq1Gg",
     "published_at": "2026-12-07T10:19:58Z",
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07",
+    "updated_at": "2026-12-08",
     "last_tri": 1,
-    "status": "en_cours",
+    "status": "rejete",
     "modes": [],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "pc": {
-      "sous_titres": "inutile"
+      "tri2": "fait"
     }
   },
   "wYY7lqMXA80": {
@@ -15608,16 +15661,30 @@
     "channel_id": "UCmJPWQhdeSQa9KpQggi-NvQ",
     "published_at": "2026-12-07T07:24:22Z",
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07",
-    "last_tri": 1,
+    "updated_at": "2026-12-08",
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "pc": {
-      "tri2": "fait"
+      "tri2": "fait",
+      "image_taille": [
+        608,
+        1080
+      ],
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "fin_dense": true,
+      "balayage": true,
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-08",
+      "tri4": "fait",
+      "libelles_inconnus": "pa"
     }
   },
   "AMRGjcvJkwo": {
@@ -15766,7 +15833,7 @@
     "channel_id": "UCVAjypOn3nXevAxc4d3welQ",
     "published_at": "2026-12-07T16:29:30Z",
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07",
+    "updated_at": "2026-12-08",
     "last_tri": 1,
     "status": "en_cours",
     "modes": [
@@ -15775,7 +15842,400 @@
     "pc_needed": true,
     "regles": 21,
     "pc": {
+      "tri2": "fait",
+      "decision_tri3": {
+        "video_min": 83.7,
+        "telechargement_s": 1093
+      },
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "hud_amont": [],
+      "date": "2026-12-08",
+      "essais": 1,
+      "tri3": "partiel"
+    }
+  },
+  "F24nwx4hxC0": {
+    "week": "2026-12-03",
+    "channel_id": "UCxWr6z4N0E0g6dNJ3gl4Anw",
+    "published_at": "2026-12-08T03:55:19Z",
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08",
+    "last_tri": 0,
+    "status": "rejete",
+    "modes": [],
+    "pc_needed": false
+  },
+  "fq4eb8ARl-c": {
+    "week": "2026-12-03",
+    "channel_id": "UCxWr6z4N0E0g6dNJ3gl4Anw",
+    "published_at": "2026-12-08T03:11:31Z",
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08",
+    "last_tri": 0,
+    "status": "rejete",
+    "modes": [],
+    "pc_needed": false
+  },
+  "gZan9c1ErXk": {
+    "week": "2026-12-03",
+    "channel_id": "UCWrd_-Ei9eW2ng4jkwAiaLA",
+    "published_at": "2026-12-08T11:11:16Z",
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08",
+    "last_tri": 0,
+    "status": "rejete",
+    "modes": [],
+    "pc_needed": false
+  },
+  "DlOQ9G876YI": {
+    "week": "2026-12-03",
+    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
+    "published_at": "2026-12-07T19:55:06Z",
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08",
+    "last_tri": 1,
+    "status": "rejete",
+    "modes": [],
+    "pc_needed": false,
+    "regles": 21,
+    "pc": {
       "tri2": "fait"
+    }
+  },
+  "SdgBEluFnJU": {
+    "week": "2026-12-03",
+    "channel_id": "UCxWr6z4N0E0g6dNJ3gl4Anw",
+    "published_at": "2026-12-08T06:00:12Z",
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08",
+    "last_tri": 1,
+    "status": "rejete",
+    "modes": [],
+    "pc_needed": false,
+    "regles": 21,
+    "pc": {
+      "tri2": "fait"
+    }
+  },
+  "P08OH0j0Qzc": {
+    "week": "2026-12-03",
+    "channel_id": "UCxWr6z4N0E0g6dNJ3gl4Anw",
+    "published_at": "2026-12-08T00:37:04Z",
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08",
+    "last_tri": 1,
+    "status": "rejete",
+    "modes": [],
+    "pc_needed": false,
+    "regles": 21,
+    "notes": [
+      "actualités probables (titre)"
+    ],
+    "pc": {
+      "tri2": "fait"
+    }
+  },
+  "ib33fX1kB_Q": {
+    "week": "2026-12-03",
+    "channel_id": "UC0-FmfncaRF6ma6XeHuQIxw",
+    "published_at": "2026-12-08T05:35:30Z",
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08",
+    "last_tri": 3,
+    "status": "en_cours",
+    "modes": [
+      "gb"
+    ],
+    "pc_needed": true,
+    "regles": 21,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "libelles_inconnus_t": [],
+      "ecran_jeu": true,
+      "hud_suite": [
+        606
+      ],
+      "palier_suite": [],
+      "results_lus": [
+        [
+          618,
+          627
+        ]
+      ],
+      "results_vides": [
+        [
+          166,
+          196
+        ],
+        [
+          211,
+          241
+        ],
+        [
+          243,
+          273
+        ],
+        [
+          274,
+          304
+        ],
+        [
+          365,
+          395
+        ]
+      ],
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-08",
+      "essais": 1,
+      "tri4": "partiel"
+    }
+  },
+  "R4bq9iBMwU4": {
+    "week": "2026-12-03",
+    "channel_id": "UCxh6JiQJrR7B7vCWZETe08A",
+    "published_at": "2026-12-08T09:30:10Z",
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08",
+    "last_tri": 1,
+    "status": "en_cours",
+    "modes": [],
+    "pc_needed": true,
+    "regles": 21
+  },
+  "RBOGhJUFJWw": {
+    "week": "2026-12-03",
+    "channel_id": "UCxh6JiQJrR7B7vCWZETe08A",
+    "published_at": "2026-12-08T08:00:23Z",
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08",
+    "last_tri": 1,
+    "status": "rejete",
+    "modes": [],
+    "pc_needed": false,
+    "regles": 21,
+    "pc": {
+      "tri2": "fait"
+    }
+  },
+  "UVIx-gz2hvM": {
+    "week": "2026-12-03",
+    "channel_id": "UCFcYmsvelaU0rxAXo_srFhg",
+    "published_at": "2026-12-07T22:24:40Z",
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08",
+    "last_tri": 1,
+    "status": "rejete",
+    "modes": [],
+    "pc_needed": false,
+    "regles": 21,
+    "pc": {
+      "tri2": "fait"
+    }
+  },
+  "MLvum0JHLas": {
+    "week": "2026-12-03",
+    "channel_id": "UCWl9fBoznIu59xO6prxZwNw",
+    "published_at": "2026-12-08T00:30:47Z",
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08",
+    "last_tri": 1,
+    "status": "rejete",
+    "modes": [],
+    "pc_needed": false,
+    "regles": 21,
+    "pc": {
+      "tri2": "fait"
+    }
+  },
+  "in7Gv9kZV0I": {
+    "week": "2026-12-03",
+    "channel_id": "UCWl9fBoznIu59xO6prxZwNw",
+    "published_at": "2026-12-08T00:28:12Z",
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08",
+    "last_tri": 1,
+    "status": "rejete",
+    "modes": [],
+    "pc_needed": false,
+    "regles": 21,
+    "pc": {
+      "tri2": "fait"
+    }
+  },
+  "zexSejrqnmM": {
+    "week": "2026-12-03",
+    "channel_id": "UCgt9PtN0OSu4jlRWEPXwnsw",
+    "published_at": "2026-12-07T18:15:58Z",
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08",
+    "last_tri": 4,
+    "status": "termine",
+    "modes": [
+      "gb"
+    ],
+    "pc_needed": false,
+    "regles": 21,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "ecran_jeu": true,
+      "hud_suite": [
+        287,
+        288
+      ],
+      "palier_suite": [],
+      "results_lus": [
+        [
+          291,
+          316
+        ],
+        [
+          290,
+          316
+        ]
+      ],
+      "fin_dense": true,
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-08",
+      "tri4": "fait"
+    }
+  },
+  "s2nM7A5_jXY": {
+    "week": "2026-12-03",
+    "channel_id": "UCEnZSic9jYjDfGLyfRy7UgA",
+    "published_at": "2026-12-08T09:00:36Z",
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08",
+    "last_tri": 4,
+    "status": "en_cours",
+    "modes": [
+      "gb"
+    ],
+    "pc_needed": false,
+    "regles": 21,
+    "pc": {
+      "tri2": "fait",
+      "decision_tri3": {
+        "video_min": 24.0,
+        "telechargement_s": 56
+      },
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "ecran_jeu": true,
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "fin_dense": true,
+      "balayage": true,
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-08",
+      "tri4": "fait",
+      "libelles_inconnus": "en"
+    }
+  },
+  "81pymFWgSLg": {
+    "week": "2026-12-03",
+    "channel_id": "UCZdD_hZZGOctL2QuGrL0RPg",
+    "published_at": "2026-12-08T09:03:50Z",
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08",
+    "last_tri": 1,
+    "status": "rejete",
+    "modes": [],
+    "pc_needed": false,
+    "regles": 21,
+    "pc": {
+      "tri2": "fait"
+    }
+  },
+  "lgZ3x3RTVVw": {
+    "week": "2026-12-03",
+    "channel_id": "UCf2mudjqYhmDcsuM8LXIQCQ",
+    "published_at": "2026-12-08T03:36:55Z",
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08",
+    "last_tri": 1,
+    "status": "rejete",
+    "modes": [],
+    "pc_needed": false,
+    "regles": 21,
+    "pc": {
+      "tri2": "fait"
+    }
+  },
+  "qggEScyNAOM": {
+    "week": "2026-12-03",
+    "channel_id": "UC8_J1WiVqloIG-XWwmHq1Gg",
+    "published_at": "2026-12-08T09:36:24Z",
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08",
+    "last_tri": 1,
+    "status": "rejete",
+    "modes": [],
+    "pc_needed": false,
+    "regles": 21,
+    "pc": {
+      "tri2": "fait"
+    }
+  },
+  "qJbpvFbZ-YA": {
+    "week": "2026-12-03",
+    "channel_id": "UC8_J1WiVqloIG-XWwmHq1Gg",
+    "published_at": "2026-12-08T08:16:33Z",
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08",
+    "last_tri": 1,
+    "status": "rejete",
+    "modes": [],
+    "pc_needed": false,
+    "regles": 21,
+    "pc": {
+      "tri2": "fait"
+    }
+  },
+  "too8Trt963w": {
+    "week": "2026-12-03",
+    "channel_id": "UCVZxNnyu6h8em16jbmvpvNg",
+    "published_at": "2026-12-07T23:25:53Z",
+    "first_seen": "2026-12-08",
+    "updated_at": "2026-12-08",
+    "last_tri": 4,
+    "status": "en_cours",
+    "modes": [
+      "gb"
+    ],
+    "pc_needed": false,
+    "regles": 21,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        1916,
+        1080
+      ],
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "fin_dense": true,
+      "balayage": true,
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-08",
+      "tri4": "fait",
+      "libelles_inconnus": "en"
     }
   }
 }

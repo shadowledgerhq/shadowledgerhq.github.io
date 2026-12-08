@@ -606,7 +606,10 @@ class Git:
         except subprocess.TimeoutExpired:
             raise GitErreur(f"git {args[0]} : sans réponse après {self.delai_s} s (réseau ?)") from None
         if r.returncode != 0:
-            raise GitErreur(f"git {args[0]} : {(r.stderr or r.stdout)[-300:].strip()}")
+            sortie = (r.stderr or r.stdout or "").strip()
+            if len(sortie) > 400:                    # garder le début (la cause) et la fin, pas seulement la fin
+                sortie = sortie[:200] + " […] " + sortie[-200:]
+            raise GitErreur(f"git {args[0]} : {sortie}")
         return r.stdout or ""   # Windows : stdout peut être None si le décodage échoue
 
     def verifier_json(self):
@@ -763,12 +766,18 @@ class Git:
             return True
         return bool(self._run("diff", "--cached", "--name-only").strip())
 
+    def _index_change(self, *chemins):
+        """Vrai si `git add` a réellement indexé un changement sous ces chemins. `status --porcelain` ne convient pas : sous Windows
+        (fins de ligne, dates) il liste des fichiers « modifiés » que `add` n'indexe pas, puis `commit` échoue (« nothing added to commit »,
+        échecs du 07/12 sur le pc perso)."""
+        return bool(self._run("diff", "--cached", "--name-only", "--", *chemins).strip())
+
     def tirer(self):
         # Reprise après un arrêt du PC / un plantage : les lectures du passage interrompu sont dans data/ (écrites après
         # chaque vidéo) mais pas encore commitées ; on les commite d'abord, sinon `pull --rebase` refuserait de tourner.
         self.verifier_json()
         self._run("add", "data")
-        if self._run("status", "--porcelain", "data").strip():
+        if self._index_change("data"):
             self._run("commit", "-m", "données: reprise après interruption du passage PC")
         try:
             self._rebase()
@@ -784,7 +793,7 @@ class Git:
         de travail. Aucun `pull` ni `rebase` : les résultats d'essai (`data/` modifié par `--no-git`) ne créent jamais de
         conflit. Le contenu arrive dans `main` ; le prochain `git pull` le récupère."""
         self._run("add", chemin)
-        if not self._run("status", "--porcelain", chemin).strip():
+        if not self._index_change(chemin):
             return False
         self._run("commit", "-m", message, "--", chemin)
         branche = "claude/essai-pc-" + maintenant().strftime("%Y%m%d-%H%M%S")
@@ -807,7 +816,7 @@ class Git:
         if (Path(self.racine) / "docs" / "essais" / "composition" / "auto").exists():
             chemins.append("docs/essais/composition/auto")               # v33 : images de composition extraites (zones à définir)
         self._run("add", *chemins)
-        if not self._run("status", "--porcelain", *chemins).strip():
+        if not self._index_change(*chemins):
             if self.conflit_resolu:                      # v26 : fusion locale (conflit résolu) pas encore poussée
                 self._run("push", "origin", "HEAD:main")
                 return True
