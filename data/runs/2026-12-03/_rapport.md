@@ -1,23 +1,12 @@
-# Rapport — semaine 2026-12-03 — passage classement — 2026-12-08 20:01 (Paris)
+# Rapport — semaine 2026-12-03 — passage classement — 2026-12-08 20:32 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
-## Passage pc-daily — 2026-12-08 16:00 (Paris)
+## Passage pc-daily — 2026-12-08 20:00 (Paris)
 
-- Top 10 couvert : non (3 vidéos candidates au top 10 restantes)
-- **Passage complet : non** (vidéos restantes à traiter)
-- Vidéos traitées ce passage : 0 · en_cours restantes : 28 (dont 4 à traiter par le PC)
-- Erreurs bloquantes : aucune
-- Lancement : planificateur
-- Durée du passage : 0 min
-- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
-- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : s2nM7A5_jXY 24.0 min → 56 s
-- Sous-titres en attente : 4 avant la règle → 3 après (2 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
-- Conflit git résolu automatiquement
-- Résumé GB : ib33fX1kB_Q · Results lu (618-627 s) · pas classée
-- Résumé GB : zexSejrqnmM · INVINCIBLE_YT · Results lu (291-316 s) · 179 RC à vérifier · fire · bandes noires : zones recalées
-- Résumé GB : s2nM7A5_jXY · aucun Results lu · pas classée
-- Résumé GB : too8Trt963w · aucun Results lu · pas classée
+- **Passage complet : non** (passage refusé : un autre passage PC tourne déjà (daily (PID 10784, depuis 1 min)))
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : passage refusé : un autre passage PC tourne déjà (daily (PID 10784, depuis 1 min))
 
 - Semaine : 36 en cours (dont 11 pour le PC), 18 terminée(s), 141 rejetée(s)
 - Classements : gb 13, poc 2
