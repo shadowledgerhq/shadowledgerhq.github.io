@@ -2,7 +2,7 @@
 
 **À corriger :** pc lycée muet : passage de 21:00 manqué (dernier signe 08/12 13:00 (Paris)) ; sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat ; pc lycée : un passage a démarré mais n'a rien poussé
 
-_Mis à jour le 08/12 22:04 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 08/12 22:19 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
 - Dernière activité : 08/12 16:00 (il y a 6 h)
@@ -22,10 +22,10 @@ _Mis à jour le 08/12 22:04 (Paris). Page automatique : ne pas modifier. Guide :
 - Erreurs du dernier passage : aucune
 
 ## pc boulot (renfort)
-- Dernière activité : 08/12 20:00 (il y a 2 h)
+- Dernière activité : 08/12 22:12 (il y a 7 min)
 - Prochain passage attendu : 09/12 08:00 (Paris)
-- Dernier passage : début 08/12 20:00, fin 08/12 22:04 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 12 ; lues 3 ; écartées sans téléchargement 5 ; prises par un autre PC 1
+- Dernier passage : début 08/12 22:12, fin 08/12 22:19 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 5 ; lues 1 ; écartées sans téléchargement 1 ; prises par un autre PC 3
 - Erreurs du dernier passage : aucune
 
 ## Verrous
