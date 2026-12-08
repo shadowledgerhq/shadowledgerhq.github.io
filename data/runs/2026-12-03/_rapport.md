@@ -9,7 +9,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Erreurs bloquantes : crash : TypeError : the JSON object must be str, bytes or bytearray, not NoneType
 - Lancement : planificateur
 
-- Semaine : 36 en cours (dont 14 pour le PC), 18 terminée(s), 132 rejetée(s)
+- Semaine : 35 en cours (dont 13 pour le PC), 18 terminée(s), 133 rejetée(s)
 - Classements : gb 13, poc 2
 
 ## À vérifier (10)
