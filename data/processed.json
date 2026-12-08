@@ -13818,9 +13818,9 @@
       "hud_amont": [
         202
       ],
-      "tri3": "fait",
+      "tri3": "a_faire",
       "date": "2026-12-06",
-      "tri4": "fait",
+      "tri4": "a_faire",
       "hauteurs": [
         128,
         180,
@@ -13831,8 +13831,7 @@
         858,
         1144,
         1716
-      ],
-      "fin_dense": true
+      ]
     },
     "relecture": "2026-12-06",
     "relecture_manuelle": 11,
@@ -14010,7 +14009,7 @@
       "palier_suite": [],
       "hud_amont": [],
       "date": "2026-12-06",
-      "diagnostic_v56": "images gardées au prochain passage (écran Results non trouvé le 05/12)",
+      "diagnostic_v56": "images gardÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â©es au prochain passage (ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â©cran Results non trouvÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â© le 05/12)",
       "results_lus": [],
       "tri3": "fait",
       "tri4": "fait",
@@ -14118,7 +14117,20 @@
     "regles": 21,
     "pc": {
       "tri2": "fait",
-      "sous_titres": "inutile"
+      "image_taille": [
+        608,
+        1080
+      ],
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "fin_dense": true,
+      "balayage": true,
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-06",
+      "tri4": "fait",
+      "libelles_inconnus": "pt"
     }
   },
   "SZIAepjxBJc": {
@@ -14215,10 +14227,10 @@
         1920,
         1080
       ],
-      "libelles_inconnus_t": [],
       "ecran_jeu": true,
       "hud_suite": [
-        578
+        578,
+        579
       ],
       "palier_suite": [],
       "results_lus": [
@@ -14227,7 +14239,11 @@
           588
         ]
       ],
-      "fin_dense": true
+      "fin_dense": true,
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-06",
+      "tri4": "fait"
     }
   },
   "YjulNBjv_6E": {
@@ -14334,7 +14350,9 @@
       ],
       "tri3": "fait",
       "date": "2026-12-06",
-      "tri4": "fait"
+      "tri4": "fait",
+      "rotation": "absent",
+      "rotation_version": 11
     }
   },
   "SZtpWd3Gvck": {
@@ -14976,7 +14994,22 @@
     "pc_needed": true,
     "regles": 21,
     "pc": {
-      "tri2": "fait"
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "libelles_inconnus_t": [],
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "fin_dense": true,
+      "balayage": true,
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-08",
+      "essais": 1,
+      "tri4": "partiel"
     }
   },
   "d6jBwlL87WY": {
@@ -15366,7 +15399,20 @@
     "pc_needed": false,
     "regles": 21,
     "pc": {
-      "tri2": "fait"
+      "tri2": "fait",
+      "decision_tri3": {
+        "video_min": 71.4,
+        "telechargement_s": 150
+      },
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "libelles_inconnus_t": [],
+      "rejet": "actualites",
+      "tri3": "fait",
+      "tri4": "inutile",
+      "date": "2026-12-07"
     }
   },
   "CtYBg59MxjU": {
@@ -15431,7 +15477,7 @@
     "pc_needed": false,
     "regles": 21,
     "pc": {
-      "sous_titres": "inutile"
+      "tri2": "fait"
     }
   },
   "3d5QkvcYXC8": {
@@ -15461,7 +15507,7 @@
     "pc_needed": false,
     "regles": 21,
     "pc": {
-      "sous_titres": "inutile"
+      "tri2": "fait"
     }
   },
   "fENnwAyWdBw": {
@@ -15476,7 +15522,7 @@
     "pc_needed": false,
     "regles": 21,
     "pc": {
-      "sous_titres": "inutile"
+      "tri2": "fait"
     }
   },
   "APZaXPCBmso": {
@@ -15485,16 +15531,54 @@
     "published_at": "2026-12-06T18:12:33Z",
     "first_seen": "2026-12-07",
     "updated_at": "2026-12-08",
-    "last_tri": 4,
+    "last_tri": 3,
     "status": "en_cours",
     "modes": [
       "gb",
       "poc"
     ],
-    "pc_needed": false,
+    "pc_needed": true,
     "regles": 21,
     "pc": {
-      "sous_titres": "inutile"
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "ecran_jeu": true,
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "results_vides": [
+        [
+          328,
+          358
+        ],
+        [
+          363,
+          393
+        ],
+        [
+          796,
+          826
+        ],
+        [
+          846,
+          876
+        ],
+        [
+          1185,
+          1215
+        ]
+      ],
+      "fin_dense": true,
+      "balayage": true,
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-08",
+      "essais": 1,
+      "tri4": "fait",
+      "libelles_inconnus": "ko"
     }
   },
   "2E5I4lkJXUo": {
@@ -15509,7 +15593,7 @@
     "pc_needed": false,
     "regles": 21,
     "pc": {
-      "sous_titres": "inutile"
+      "tri2": "fait"
     }
   },
   "GV7BJKplwZo": {
@@ -15524,7 +15608,7 @@
     "pc_needed": false,
     "regles": 21,
     "pc": {
-      "sous_titres": "inutile"
+      "tri2": "fait"
     }
   },
   "CIskDpPXkL4": {
@@ -15539,7 +15623,7 @@
     "pc_needed": false,
     "regles": 21,
     "pc": {
-      "sous_titres": "inutile"
+      "tri2": "fait"
     }
   },
   "L5wqePEWfpI": {
@@ -15554,7 +15638,7 @@
     "pc_needed": false,
     "regles": 21,
     "pc": {
-      "sous_titres": "inutile"
+      "tri2": "fait"
     }
   },
   "wYY7lqMXA80": {
@@ -15617,7 +15701,21 @@
     "pc_needed": false,
     "regles": 21,
     "pc": {
-      "tri2": "fait"
+      "tri2": "fait",
+      "image_taille": [
+        608,
+        1080
+      ],
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "fin_dense": true,
+      "balayage": true,
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-08",
+      "tri4": "fait",
+      "libelles_inconnus": "pa"
     }
   },
   "AMRGjcvJkwo": {
@@ -15775,7 +15873,18 @@
     "pc_needed": true,
     "regles": 21,
     "pc": {
-      "tri2": "fait"
+      "tri2": "fait",
+      "decision_tri3": {
+        "video_min": 83.7,
+        "telechargement_s": 1093
+      },
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "hud_amont": [],
+      "date": "2026-12-08",
+      "essais": 1,
+      "tri3": "partiel"
     }
   },
   "F24nwx4hxC0": {
