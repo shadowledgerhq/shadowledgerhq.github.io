@@ -47,6 +47,7 @@ import elements
 import elements_hud
 import hunters_results
 import ordre_pc
+import pc_prioritaires
 import pc_builds_auto
 import pc_cache
 import pc_fin
@@ -2354,6 +2355,42 @@ if __name__ == "__main__":
             print(f"ERREUR git : {e}", file=sys.stderr)
             sys.exit(1)
         sys.exit(0)
+    prioritaires = []
+    if a.passage == "daily" and not a.video and not a.publier_essai:      # 08/12 : vidéos prioritaires lues d'office (verrou, jeton YouTube, anti-bot et barre « sûr » inchangés)
+        try:
+            if not a.no_git:
+                Git().tirer()
+            prioritaires = pc_prioritaires.a_lire(Donnees().lire(pc_prioritaires.LUES, {}))
+        except Exception as e:
+            print(f"Vidéos prioritaires ignorées : {e}", file=sys.stderr)
+    if prioritaires:
+        print(f"Vidéos prioritaires à lire d'abord : {', '.join(prioritaires)}", flush=True)
+        ancien = getattr(reseau, "toute_la_file", False) if reseau else False
+        if reseau:
+            reseau.toute_la_file = True
+        try:
+            lancer(a.passage, parse_iso(a.maintenant) if a.maintenant else maintenant(), config=config,
+                   git=None if a.no_git else Git(), maximum=a.max, seulement=set(prioritaires), refaire=True, relance=a.relance,
+                   planifie=a.planifie, ignorer_pause=a.ignorer_pause, reseau=reseau, journal=lambda m: print(m, flush=True),
+                   dormir=time.sleep, ocr_debug=RACINE / "logs" / "ocr")
+            d_ = Donnees()
+            faites = pc_prioritaires.terminees(prioritaires, d_.processed())
+            if faites:
+                version = pc_prioritaires.lire_config()[0]
+                lues = d_.lire(pc_prioritaires.LUES, {})
+                lues.update({v: version for v in faites})
+                d_.ecrire(pc_prioritaires.LUES, lues)
+                print(f"Vidéos prioritaires lues : {', '.join(faites)}", flush=True)
+                if not a.no_git:
+                    Git().pousser("priorité: vidéos prioritaires lues")
+            reste = [v for v in prioritaires if v not in faites]
+            if reste:
+                print(f"Vidéos prioritaires pas finies (anti-bot, autre PC…) : {', '.join(reste)} : reprises au prochain passage.", flush=True)
+        except Exception as e:      # jamais bloquant : le passage normal continue
+            print(f"Vidéos prioritaires : échec ({type(e).__name__} : {str(e)[:200]}), passage normal poursuivi.", file=sys.stderr)
+        finally:
+            if reseau:
+                reseau.toute_la_file = ancien
     if a.resolution:
         config["pc"]["images"]["format_video"] = f"bv*[height<={a.resolution}]/b[height<={a.resolution}]"
     try:
