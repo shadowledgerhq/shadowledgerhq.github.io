@@ -243,3 +243,67 @@ no
 - Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
 - Erreurs bloquantes : crash : TypeError : the JSON object must be str, bytes or bytearray, not NoneType
 - Lancement : planificateur
+
+<!-- passage-pc pc-daily 2026-12-07T23:00:53.476559+00:00 -->
+## Passage pc-daily — 2026-12-08 00:00 (Paris)
+
+- **Passage complet : non** (crash : AttributeError : 'NoneType' object has no attribute 'get')
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : crash : AttributeError : 'NoneType' object has no attribute 'get'
+- Lancement : planificateur
+
+<!-- passage-pc pc-daily 2026-12-08T07:00:28.579023+00:00 -->
+## Passage pc-daily — 2026-12-08 08:00 (Paris)
+
+- Top 10 couvert : non (10 vidéos candidates au top 10 restantes)
+- **Passage complet : non** (git : git push : the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.)
+- Vidéos traitées ce passage : 0 · en_cours restantes : 32 (dont 11 à traiter par le PC)
+- Erreurs bloquantes : git : git push : the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+- Lancement : planificateur
+- Durée du passage : 0 min
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
+- Sous-titres en attente : 11 avant la règle → 3 après (8 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Conflit git résolu automatiquement
+
+<!-- passage-pc pc-daily 2026-12-08T07:01:12.653503+00:00 -->
+## Passage pc-daily — 2026-12-08 08:01 (Paris)
+
+- **Passage complet : non** (git : git push : the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the )
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : git : git push : the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 
+- Lancement : planificateur
+
+<!-- passage-pc pc-daily 2026-12-08T15:00:42.363925+00:00 -->
+## Passage pc-daily — 2026-12-08 16:00 (Paris)
+
+- Top 10 couvert : non (3 vidéos candidates au top 10 restantes)
+- **Passage complet : non** (vidéos restantes à traiter)
+- Vidéos traitées ce passage : 0 · en_cours restantes : 28 (dont 4 à traiter par le PC)
+- Erreurs bloquantes : aucune
+- Lancement : planificateur
+- Durée du passage : 0 min
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : s2nM7A5_jXY 24.0 min → 56 s
+- Sous-titres en attente : 4 avant la règle → 3 après (2 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Conflit git résolu automatiquement
+- Résumé GB : ib33fX1kB_Q · Results lu (618-627 s) · pas classée
+- Résumé GB : zexSejrqnmM · INVINCIBLE_YT · Results lu (291-316 s) · 179 RC à vérifier · fire · bandes noires : zones recalées
+- Résumé GB : s2nM7A5_jXY · aucun Results lu · pas classée
+- Résumé GB : too8Trt963w · aucun Results lu · pas classée
