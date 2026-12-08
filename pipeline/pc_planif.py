@@ -26,8 +26,8 @@ def planifier_windows(quand, commande_bat, nom=NOM_TACHE_RELANCE):
           "$s = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries "
           "-MultipleInstances IgnoreNew -ExecutionTimeLimit (New-TimeSpan -Hours 6); "
           f"Register-ScheduledTask -TaskName '{nom}' -Force -Action $a -Trigger $t -Settings $s | Out-Null")
-    r = subprocess.run(["powershell", "-NoProfile", "-ExecutionPolicy", "Bypass", "-Command", ps], capture_output=True, text=True)
-    return None if r.returncode == 0 else (r.stderr or r.stdout).strip()[-300:]
+    r = subprocess.run(["powershell", "-NoProfile", "-ExecutionPolicy", "Bypass", "-Command", ps], capture_output=True, text=True, encoding="utf-8", errors="replace")
+    return None if r.returncode == 0 else (r.stderr or r.stdout or "").strip()[-300:]
 
 
 HORAIRES_PLANIFIES = ((0, 0), (8, 0), (16, 0))     # passages quotidiens du pc perso (05/12) ; mercredi 22:00 (au lieu de 00:00) non listé : une relance qui le croise est décalée par le verrou ; le weekly (jeudi 01:00) est à part

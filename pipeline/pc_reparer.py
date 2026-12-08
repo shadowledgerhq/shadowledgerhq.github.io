@@ -15,7 +15,7 @@ VARIABLE_RELANCE = "PC_CODE_REPARE"      # posée avant de relancer le passage :
 
 
 def _git(racine, *args):
-    return subprocess.run(["git", *args], cwd=racine, capture_output=True, text=True, timeout=300)
+    return subprocess.run(["git", *args], cwd=racine, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=300)
 
 
 def reparer(racine, cause, run=_git):

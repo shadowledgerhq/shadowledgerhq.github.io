@@ -86,11 +86,11 @@ class Reseau:
     # --- git ----------------------------------------------------------------------------
     def _git(self, *args, entree=None):
         try:
-            r = subprocess.run(["git", *args], cwd=self.racine, capture_output=True, text=True, input=entree,
+            r = subprocess.run(["git", *args], cwd=self.racine, capture_output=True, text=True, encoding="utf-8", errors="replace", input=entree,
                                stdin=None if entree is not None else subprocess.DEVNULL, timeout=self.delai_s, env={**os.environ, **ENV_GIT})
         except subprocess.TimeoutExpired:
             return 124, "", "sans réponse (réseau ?)"
-        return r.returncode, r.stdout, r.stderr
+        return r.returncode, r.stdout or "", r.stderr or ""
 
     def _commit(self, donnees):
         """Commit sans fichier (arbre vide) dont le message est le JSON `donnees`. Retourne le sha ou None."""
