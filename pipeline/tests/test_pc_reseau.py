@@ -263,3 +263,13 @@ def test_pc_muet_apres_passage_manque_est_absent():
     assert lycee and set(lycee) <= set(r.ordonner(vids))        # le perso reprend la part du lycée muet
     r.pcs["pc-lycee"]["vu"] = datetime(2026, 12, 8, 15, 0, 5, tzinfo=PARIS).timestamp()
     assert r.present("pc-lycee")           # lycée venu à 15h : présent (prochain 17h)
+
+
+def test_toute_la_file_garde_toutes_les_videos():
+    """08/12 : --toute-la-file : le boulot lit aussi la part des PC présents (verrous par vidéo contre les doublons)."""
+    r, h = _pc("pc-boulot")
+    r.pcs = {"pc-perso": {"role": "principal", "vu": h.t - 600}, "pc-lycee": {"role": "renfort", "vu": h.t - 600}}
+    vids = [f"v{i:03d}" for i in range(80)]
+    assert len(r.ordonner(vids)) < 80      # sans le mode : la part des autres PC présents est laissée
+    r.toute_la_file = True
+    assert r.ordonner(vids) == vids

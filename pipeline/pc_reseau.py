@@ -342,6 +342,9 @@ class Reseau:
         la part d'un PC présent est laissée. Sinon (ancien fonctionnement) : Principal : l'ordre normal (candidates top 10 d'abord). Renfort : par la fin si un PC qui lit avant lui est vivant
         (05/12 : boulot devant lycée ; le perso en secours ne compte pas : il ne lit pas tant qu'un renfort vit), sinon l'ordre normal (secours)."""
         videos = list(videos)
+        if getattr(self, "toute_la_file", False):     # 08/12 : lancé à la main (--toute-la-file) : toute la file, parts des autres PC comprises ; les verrous par vidéo évitent les doublons
+            self.laissees_part = 0
+            return videos
         if self.repartition:
             return self._ordonner_poids(videos)
         if self.role == "renfort" and self.meilleur_vivant():

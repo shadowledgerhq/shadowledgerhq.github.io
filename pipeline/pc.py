@@ -2162,6 +2162,7 @@ if __name__ == "__main__":
     ap.add_argument("--mode", choices=["poc", "bot", "gb", "hotm"], help="avec builds --video : mode de la vidéo (défaut bot)")
     ap.add_argument("--semaine", help="avec builds : semaine AAAA-MM-JJ (défaut : semaine courante)")
     ap.add_argument("--profil", help="avec ytdlp-profil : dossier du profil Chrome du compte secondaire (ex. \"Profile 1\")")
+    ap.add_argument("--toute-la-file", action="store_true", help="lit toute la file, y compris la part des autres PC (verrous par vidéo : pas de doublon ; jeton YouTube et anti-bot inchangés)")
     ap.add_argument("--no-git", action="store_true", help="pas de pull/push (essai local)")
     ap.add_argument("--relance", action="store_true", help="passage de relance (anti-bot) : pas de nouvelle relance programmée")
     ap.add_argument("--ignorer-pause", action="store_true", help="passe outre la pause anti-bot (pc_pause.py) : à n'utiliser que si l'adresse est libre")
@@ -2231,6 +2232,8 @@ if __name__ == "__main__":
     except ValueError as e:
         print(f"ERREUR pc_local.json : {e}", file=sys.stderr)
         sys.exit(1)
+    if reseau and a.toute_la_file:
+        reseau.toute_la_file = True
     if reseau and reseau.role == "renfort" and a.passage == "weekly":
         print(f"Ce PC est un PC de renfort ({reseau.nom}) : il ne fait que « daily » (lecture des vidéos). « {a.passage} » : PC principal seulement.")
         sys.exit(0)
