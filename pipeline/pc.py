@@ -601,13 +601,13 @@ class Git:
             self.assurer_identite()
         env = {**os.environ, "GIT_TERMINAL_PROMPT": "0", "GIT_EDITOR": "true"}
         try:
-            r = subprocess.run(["git", *args], cwd=self.racine, capture_output=True, text=True, stdin=subprocess.DEVNULL,
-                               timeout=self.delai_s, env=env)
+            r = subprocess.run(["git", *args], cwd=self.racine, capture_output=True, text=True, encoding="utf-8", errors="replace",
+                               stdin=subprocess.DEVNULL, timeout=self.delai_s, env=env)
         except subprocess.TimeoutExpired:
             raise GitErreur(f"git {args[0]} : sans réponse après {self.delai_s} s (réseau ?)") from None
         if r.returncode != 0:
             raise GitErreur(f"git {args[0]} : {(r.stderr or r.stdout)[-300:].strip()}")
-        return r.stdout
+        return r.stdout or ""   # Windows : stdout peut être None si le décodage échoue
 
     def verifier_json(self):
         """Lève GitErreur en nommant les fichiers data/**/*.json illisibles de l'arbre de travail."""
@@ -742,11 +742,11 @@ class Git:
             elif fusion_pc.fusion_json(chemin):
                 try:
                     distant = json.loads(self._run("show", f"origin/main:{chemin}"))
-                except (GitErreur, ValueError):
+                except (GitErreur, ValueError, TypeError):
                     distant = None
                 try:
                     local = json.loads(self._run("show", f"{locale}:{chemin}"))
-                except (GitErreur, ValueError):
+                except (GitErreur, ValueError, TypeError):
                     continue
                 fusion = fusion_pc.fusionner(chemin, distant, local)
                 if fusion is not None:
