@@ -15864,7 +15864,7 @@
     "channel_id": "UCVAjypOn3nXevAxc4d3welQ",
     "published_at": "2026-12-07T16:29:30Z",
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07",
+    "updated_at": "2026-12-08",
     "last_tri": 1,
     "status": "en_cours",
     "modes": [
@@ -15873,7 +15873,18 @@
     "pc_needed": true,
     "regles": 21,
     "pc": {
-      "tri2": "fait"
+      "tri2": "fait",
+      "decision_tri3": {
+        "video_min": 83.7,
+        "telechargement_s": 1093
+      },
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "hud_amont": [],
+      "date": "2026-12-08",
+      "essais": 1,
+      "tri3": "partiel"
     }
   }
 }
