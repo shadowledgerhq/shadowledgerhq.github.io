@@ -2,27 +2,27 @@
 
 **Tout va bien.**
 
-_Mis à jour le 08/12 09:36 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 08/12 10:00 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
-- Dernière activité : 08/12 08:00 (il y a 95 min)
+- Dernière activité : 08/12 08:00 (il y a 119 min)
 - Prochain passage attendu : 08/12 16:00 (Paris)
 - Dernier passage : début 06/12 13:34, fin 06/12 13:35 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 9 ; lues 0 ; laissées (PC en secours) 9 — rien lu : laissées aux renforts (ce PC ne lit qu'en secours)
 - Erreurs du dernier passage : aucune
 
 ## pc lycée (renfort)
-- Dernière activité : 08/12 09:00 (il y a 36 min)
+- Dernière activité : 08/12 09:00 (il y a 60 min)
 - Prochain passage attendu : 08/12 11:00 (Paris)
 - Dernier passage : début 08/12 09:00, fin 08/12 09:36 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 2 ; lues 2
 - Erreurs du dernier passage : aucune
 
 ## pc boulot (renfort)
-- Dernière activité : 08/12 08:00 (il y a 96 min)
-- Prochain passage attendu : 08/12 10:00 (Paris)
-- Dernier passage : début 08/12 08:00, fin 08/12 08:21 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 9 ; lues 2 ; écartées sans téléchargement 7
+- Dernière activité : 08/12 10:00 (il y a 0 min)
+- Prochain passage attendu : 08/12 12:00 (Paris)
+- Dernier passage : début 08/12 10:00, fin 08/12 10:00 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 1 ; lues 0 ; prises par un autre PC 1 — rien lu : 1 vidéo(s) déjà prises par un autre PC
 - Erreurs du dernier passage : aucune
 
 ## Verrous
