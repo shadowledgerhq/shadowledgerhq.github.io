@@ -1,6 +1,7 @@
 # Veille Netmarble : notes à traiter
 Ligne supprimée une fois la note intégrée à `patches.json`.
 
+- 2026-12-08 · **Notices** · date non lue (à vérifier), vue le 2026-12-08 · [12/8 (Tue) data Patch Notice [Terminé]](https://forum.netmarble.com/slv_en/view/32/111578) — à traiter (discussion 9)
 - 2026-12-07 · **Notices** · date non lue (à vérifier), vue le 2026-12-07 · [12/7 (Mon) Recommended Build Update Notice (PC Version Only) (Completed)](https://forum.netmarble.com/slv_en/view/32/111555) — à traiter (discussion 9)
 - 2026-12-07 · **Notices** · date non lue (à vérifier), vue le 2026-12-07 · [12/8 (Tue) Netmarble Launcher Update Notice](https://forum.netmarble.com/slv_en/view/32/111501) — à traiter (discussion 9)
 - 2026-12-07 · **Notices** · date non lue (à vérifier), vue le 2026-12-07 · [Notice on Price Adjustments and Payment Currency Changes in Certain Countries](https://forum.netmarble.com/slv_en/view/32/111498) — à traiter (discussion 9)
