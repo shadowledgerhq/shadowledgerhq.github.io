@@ -15586,12 +15586,15 @@
     "channel_id": "UCZdD_hZZGOctL2QuGrL0RPg",
     "published_at": "2026-12-07T09:07:28Z",
     "first_seen": "2026-12-07",
-    "updated_at": "2026-12-07",
+    "updated_at": "2026-12-08",
     "last_tri": 1,
-    "status": "en_cours",
+    "status": "rejete",
     "modes": [],
-    "pc_needed": true,
-    "regles": 21
+    "pc_needed": false,
+    "regles": 21,
+    "pc": {
+      "tri2": "fait"
+    }
   },
   "CIskDpPXkL4": {
     "week": "2026-12-03",
