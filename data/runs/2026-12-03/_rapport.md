@@ -1,19 +1,21 @@
-# Rapport — semaine 2026-12-03 — passage classement — 2026-12-08 14:20 (Paris)
+# Rapport — semaine 2026-12-03 — passage pc-daily — 2026-12-08 16:00 (Paris)
 
-- **Passage complet : non** (git : git push : the remote contains work that you do not
-hint: have locally. This is usually caused by another repository pushing to
-hint: the same ref. If you want to integrate the remote changes, use
-hint: 'git pull' before pushing again.
-hint: See the )
-- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
-- Erreurs bloquantes : git : git push : the remote contains work that you do not
-hint: have locally. This is usually caused by another repository pushing to
-hint: the same ref. If you want to integrate the remote changes, use
-hint: 'git pull' before pushing again.
-hint: See the 
+- Top 10 couvert : non (3 vidéos candidates au top 10 restantes)
+- **Passage complet : non** (vidéos restantes à traiter)
+- Vidéos traitées ce passage : 0 · en_cours restantes : 28 (dont 4 à traiter par le PC)
+- Erreurs bloquantes : aucune
 - Lancement : planificateur
+- Durée du passage : 0 min
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : s2nM7A5_jXY 24.0 min → 56 s
+- Sous-titres en attente : 4 avant la règle → 3 après (2 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Conflit git résolu automatiquement
+- Résumé GB : ib33fX1kB_Q · Results lu (618-627 s) · pas classée
+- Résumé GB : zexSejrqnmM · INVINCIBLE_YT · Results lu (291-316 s) · 179 RC à vérifier · fire · bandes noires : zones recalées
+- Résumé GB : s2nM7A5_jXY · aucun Results lu · pas classée
+- Résumé GB : too8Trt963w · aucun Results lu · pas classée
 
-- Semaine : 29 en cours (dont 5 pour le PC), 18 terminée(s), 139 rejetée(s)
+- Semaine : 28 en cours (dont 4 pour le PC), 18 terminée(s), 140 rejetée(s)
 - Classements : gb 13, poc 2
 
 ## À vérifier (10)
@@ -38,10 +40,6 @@ hint: See the
 - rien
 
 ## Erreurs et alertes
-- 12 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
-- 32 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
-- git : git push : the remote contains work that you do not
-hint: have locally. This is usually caused by another repository pushing to
-hint: the same ref. If you want to integrate the remote changes, use
-hint: 'git pull' before pushing again.
-hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+- 5 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
+- filtre avant téléchargement : 1 vidéo(s) sans mode ni score rejetée(s) sans téléchargement (R4bq9iBMwU4)
+- 28 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
