@@ -8,6 +8,7 @@ et `construire_build` (observations + règles -> JSON, statut, confiance ; pur, 
     python3 pipeline/builds.py [AAAA-MM-JJ] [--force]
 """
 import json
+import sous_processus  # noqa: F401  (décodage sûr des sorties d'outils, cf. sous_processus.py)
 import sys
 from collections import Counter
 from datetime import date

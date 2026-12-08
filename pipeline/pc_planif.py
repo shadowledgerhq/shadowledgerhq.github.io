@@ -1,6 +1,7 @@
 """Planification des relances du PC (Planificateur de tâches Windows) et veille — extrait de pc.py le 28/11 sans changement de comportement.
 `pc.py` ré-exporte ces noms (`pc.programmer_relance`, `pc.relance_manquee`, `pc.programmer_report`, `pc.empecher_veille`…)."""
 import json
+import sous_processus  # noqa: F401  (décodage sûr des sorties d'outils, cf. sous_processus.py)
 import os
 import subprocess
 import sys

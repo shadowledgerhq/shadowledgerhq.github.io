@@ -1,6 +1,7 @@
 """Lecture/écriture des fichiers de data/ (docs/SPEC_ETAPE1.md §5).
 N'écrit un fichier que si son contenu change (pas de commit inutile)."""
 import json
+import sous_processus  # noqa: F401  (décodage sûr des sorties d'outils, cf. sous_processus.py)
 import os
 from pathlib import Path
 

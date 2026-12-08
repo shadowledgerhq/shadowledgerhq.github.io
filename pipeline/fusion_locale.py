@@ -5,6 +5,7 @@ Lit `data/processed.json` et `data/runs/*/_lectures.json` de la branche donnée,
 (l'état d'origin/main est la base ; les entrées locales plus avancées ou absentes y sont ajoutées). Ne touche ni aux
 rapports (`_rapport.md`, régénérés au prochain passage) ni à git : le commit se fait ensuite à la main."""
 import json
+import sous_processus  # noqa: F401  (décodage sûr des sorties d'outils, cf. sous_processus.py)
 import subprocess
 import sys
 from pathlib import Path
@@ -44,7 +45,7 @@ def fusionner_lectures_locales(base, local):
 
 
 def git(racine, *a):
-    r = subprocess.run(["git", *a], cwd=racine, capture_output=True, text=True, encoding="utf-8", timeout=120)
+    r = subprocess.run(["git", *a], cwd=racine, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=120)
     return r.stdout if r.returncode == 0 else None
 
 

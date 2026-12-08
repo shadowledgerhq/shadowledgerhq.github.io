@@ -12,6 +12,7 @@ Tri 2 (miniatures) : recadrages OCR [EN ATTENTE], les vidéos restent en_cours a
 Le commit est fait par le workflow, pas par ce script.
 """
 import argparse
+import sous_processus  # noqa: F401  (décodage sûr des sorties d'outils, cf. sous_processus.py)
 import json
 import os
 

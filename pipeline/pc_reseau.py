@@ -18,6 +18,7 @@ Jeton YouTube (05/12, anti-bot) : les 3 PC utilisent le même compte YouTube (co
 (défaut 90) : les autres PC n'appellent plus YouTube d'ici là (sans attendre que data/pc_pause_antibot.json arrive sur main). Un PC qui attend
 le jeton plus de `attente_youtube_min` minutes (défaut 10) laisse ses vidéos restantes au passage suivant (rien n'est marqué)."""
 import hashlib
+import sous_processus  # noqa: F401  (décodage sûr des sorties d'outils, cf. sous_processus.py)
 import json
 import os
 import subprocess

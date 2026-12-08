@@ -1,5 +1,5 @@
 """Garde-fou (08/12) : sous Windows, subprocess `text=True` sans `encoding` décode en cp1252 et peut rendre stdout=None
-(crash « JSON … NoneType », PC muet). Tout appel de pipeline/*.py avec text=True doit fixer encoding."""
+(crash « JSON … NoneType », PC muet). Tout appel de pipeline/*.py avec text=True doit fixer encoding ET errors (sinon octet invalide = crash)."""
 import re
 from pathlib import Path
 
@@ -17,7 +17,7 @@ def test_text_true_toujours_avec_encoding():
                 depth += (txt[i] == "(") - (txt[i] == ")")
                 i += 1
             appel = txt[m.start():i]
-            if re.search(r"text=True|universal_newlines=True", appel) and "encoding=" not in appel:
+            if re.search(r"text=True|universal_newlines=True", appel) and ("encoding=" not in appel or "errors=" not in appel):
                 fautifs.append(f"{f.name}:{txt[:m.start()].count(chr(10)) + 1}")
     assert not fautifs, f"subprocess text=True sans encoding : {fautifs}"
 

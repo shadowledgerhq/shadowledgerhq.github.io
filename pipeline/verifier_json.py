@@ -1,6 +1,7 @@
 """Cherche les fichiers data/**/*.json illisibles, dans l'arbre de travail ET dans le dernier commit local (HEAD).
 Usage : py -3 pipeline\verifier_json.py   (lecture seule, ne modifie rien). Code de sortie 1 si un fichier est abîmé."""
 import json
+import sous_processus  # noqa: F401  (décodage sûr des sorties d'outils, cf. sous_processus.py)
 import subprocess
 import sys
 from pathlib import Path
@@ -9,7 +10,7 @@ RACINE = Path(__file__).resolve().parents[1]
 
 
 def git(*a):
-    r = subprocess.run(["git", *a], cwd=RACINE, capture_output=True, text=True, encoding="utf-8", timeout=120)
+    r = subprocess.run(["git", *a], cwd=RACINE, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=120)
     return r.stdout if r.returncode == 0 else ""
 
 

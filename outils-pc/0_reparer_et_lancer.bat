@@ -150,6 +150,7 @@ goto probleme
 
 :installer
 set PYTHONIOENCODING=utf-8
+set PYTHONUTF8=1
 py -3 -m pip install --quiet --disable-pip-version-check -r requirements-pc.txt
 set "RACC="
 for /f "delims=" %%p in ('powershell -NoProfile -Command "[Environment]::GetFolderPath('Desktop')"') do set "RACC=%%p\SLA - reparer et lancer.lnk"

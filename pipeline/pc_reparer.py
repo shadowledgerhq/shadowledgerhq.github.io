@@ -5,6 +5,7 @@ sont remis sur `origin/main` ; les données (`data/`) ne sont jamais touchées. 
 le passage suivant la reprend en tête de son rapport (`- Code réparé : …`) puis l'efface.
 Module sans dépendance au reste du pipeline : il doit s'importer même quand le reste est cassé."""
 import os
+import sous_processus  # noqa: F401  (décodage sûr des sorties d'outils, cf. sous_processus.py)
 import subprocess
 from datetime import datetime
 from pathlib import Path

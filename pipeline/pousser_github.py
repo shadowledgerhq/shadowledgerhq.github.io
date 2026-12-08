@@ -5,6 +5,7 @@ Sens inverse de `pc.Git._resoudre_conflit` : ici la version du passage GitHub (c
 `processed.json`, `_lectures.json` et `rejected/` qui sont fusionnés vidéo par vidéo (`fusion_pc.fusionner`).
 Usage : python3 pipeline/pousser_github.py   (après `git commit`). Code de sortie 1 si la poussée échoue (rien n'est perdu)."""
 import json
+import sous_processus  # noqa: F401  (décodage sûr des sorties d'outils, cf. sous_processus.py)
 import subprocess
 import sys
 import time

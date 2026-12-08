@@ -4,6 +4,7 @@ Sources : commits `données: <pc> lecture vidéo` (1 par vidéo ; « lue » = to
 historique de data/pcs/<pc>.json (un instantané par passage poussé), blocs `passage-pc` de data/runs/*/_rapport_pc.md (pc perso).
 Usage : python3 pipeline/activite_pc.py [--heures 24] [--maintenant ISO]   -> tableau markdown + limites de fiabilité."""
 import argparse
+import sous_processus  # noqa: F401  (décodage sûr des sorties d'outils, cf. sous_processus.py)
 import json
 import re
 import subprocess
@@ -20,7 +21,7 @@ ERR = re.compile(r"yt-dlp|ffmpeg|tesseract|anti-bot|429|git|erreur|introuvable|t
 
 
 def git(*a):
-    return subprocess.run(["git", "-C", str(R), *a], capture_output=True, text=True, encoding="utf-8").stdout
+    return subprocess.run(["git", "-C", str(R), *a], capture_output=True, text=True, encoding="utf-8", errors="replace").stdout
 
 
 def iso(s):
