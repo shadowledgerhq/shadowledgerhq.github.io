@@ -1,22 +1,21 @@
-# Rapport — semaine 2026-12-03 — passage classement — 2026-12-09 21:10 (Paris)
-
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
-
-## Passage pc-daily — 2026-12-09 00:01 (Paris)
+# Rapport — semaine 2026-12-03 — passage pc-daily — 2026-12-09 22:00 (Paris)
 
 - Top 10 couvert : non (3 vidéos candidates au top 10 restantes)
-- **Passage complet : non** (ib33fX1kB_Q : images : Command '['C:\\Users\\<utilisateur>\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.0.2-full_build\\bin\\ffmpeg.EXE', '-threads', '1', '-nostdin', '-v', 'error', '-y', '-i', 'C:\\Users\\<utilisateur>\\AppData\\Local\\Temp\\tmplx5kti3l\\f0_0001.png', '-vf', 'scale=1600:-2', 'C:\\Users\\<utilisateur>\\AppData\\Local\\Temp\\tmplx5kti3l\\f0_0001_p.png']' timed out after 60 seconds)
-- Vidéos traitées ce passage : 0 · en_cours restantes : 30 (dont 4 à traiter par le PC)
-- Erreurs bloquantes : ib33fX1kB_Q : images : Command '['C:\\Users\\<utilisateur>\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.0.2-full_build\\bin\\ffmpeg.EXE', '-threads', '1', '-nostdin', '-v', 'error', '-y', '-i', 'C:\\Users\\<utilisateur>\\AppData\\Local\\Temp\\tmplx5kti3l\\f0_0001.png', '-vf', 'scale=1600:-2', 'C:\\Users\\<utilisateur>\\AppData\\Local\\Temp\\tmplx5kti3l\\f0_0001_p.png']' timed out after 60 seconds
-- Lancement : planificateur
-- Durée du passage : 20 min
+- **Passage complet : non** (vidéos restantes à traiter)
+- Vidéos traitées ce passage : 0 · en_cours restantes : 31 (dont 3 à traiter par le PC)
+- Erreurs bloquantes : aucune
+- Lancement : manuel
+- Durée du passage : 0 min
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
-- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
-- Sous-titres en attente : 4 avant la règle → 3 après (1 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
-- Conflit git résolu automatiquement
-- Relectures posées (règles plus anciennes, top 10 provisoire sans Results lu) : ib33fX1kB_Q (manuelle)
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : kQ1z1WAz94w 83.7 min → 217 s ; HvB4XE1hZPE 24.3 min → 141 s ; 5zOY-Fwtalw 0.3 min → 18 s
+- Sous-titres en attente : 1 avant la règle → 1 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Résumé GB : ib33fX1kB_Q · Results lu (618-627 s) · pas classée
+- Résumé GB : jjufe8gDHZ0 · aucun Results lu · pas classée
+- Résumé GB : iveoZnBss6I · Results lu (234-252 s) · pas classée
+- Résumé GB : HvB4XE1hZPE · aucun Results lu · pas classée
+- Résumé GB : 5zOY-Fwtalw · aucun Results lu · pas classée
 
-- Semaine : 31 en cours (dont 2 pour le PC), 20 terminée(s), 174 rejetée(s)
+- Semaine : 31 en cours (dont 3 pour le PC), 20 terminée(s), 174 rejetée(s)
 - Classements : bot 1, gb 14, poc 3
 
 ## À vérifier (13)
@@ -45,4 +44,4 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- 31 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
