@@ -19,7 +19,14 @@
   ],
   "team": null,
   "element": null,
-  "rules": null,
+  "rules": {
+    "week": "2026-12-03",
+    "sjw": true,
+    "sjw_skills": null,
+    "blessings": null,
+    "shadows": true,
+    "successor": null
+  },
   "status": "build_partiel",
   "confidence": "a_verifier",
   "sjw": {
@@ -399,9 +406,9 @@
   "gems": null,
   "found": {
     "sjw": true,
-    "sjw_weapons": null,
-    "sjw_artifacts": null,
-    "sjw_cores": null,
+    "sjw_weapons": false,
+    "sjw_artifacts": false,
+    "sjw_cores": false,
     "sjw_stats": null,
     "sjw_skills": null,
     "blessings": null,
@@ -563,10 +570,10 @@
     }
   ],
   "attendus": {
-    "sjw": "fac",
-    "sjw_weapons": "fac",
-    "sjw_artifacts": "fac",
-    "sjw_cores": "fac",
+    "sjw": true,
+    "sjw_weapons": true,
+    "sjw_artifacts": true,
+    "sjw_cores": true,
     "sjw_stats": "fac",
     "sjw_skills": "fac",
     "blessings": "fac",
@@ -575,14 +582,12 @@
     "artifacts": true,
     "cores": true,
     "stats": "fac",
-    "shadows": "fac",
+    "shadows": true,
     "successor": "fac"
   },
-  "plafonds": [
-    "règles bot inconnues"
-  ],
+  "plafonds": [],
   "erreurs": [],
-  "notes": "ligne non classée (score provisoire); images bot/artefacts absentes; compétence skill_1 : famille the-commanders-touch: plusieurs icônes de même élément; hunter_1 reconnu par sa carte, icône lue : aucune (138 correspondances); hunter_2 reconnu par sa carte, icône lue : aucune (99 correspondances); arme de hunter_1 déduite de l'arme exclusive du chasseur : crimson-shadow (icône non lue); arme de hunter_2 déduite de l'arme exclusive du chasseur : la-famiglia (icône non lue); shadow_2 reconnu par sa carte, icône lue : aucune (55 correspondances); shadow_3 reconnu par sa carte, icône lue : aucune (38 correspondances); compétences de SJW non lues (méthode en cours); règles bot inconnues; conflit : cores; reconnaissance faible : sjw_skills; reconnaissance faible : weapons",
+  "notes": "ligne non classée (score provisoire); images bot/artefacts absentes; compétence skill_1 : famille the-commanders-touch: plusieurs icônes de même élément; hunter_1 reconnu par sa carte, icône lue : aucune (138 correspondances); hunter_2 reconnu par sa carte, icône lue : aucune (99 correspondances); arme de hunter_1 déduite de l'arme exclusive du chasseur : crimson-shadow (icône non lue); arme de hunter_2 déduite de l'arme exclusive du chasseur : la-famiglia (icône non lue); shadow_2 reconnu par sa carte, icône lue : aucune (55 correspondances); shadow_3 reconnu par sa carte, icône lue : aucune (38 correspondances); compétences de SJW non lues (méthode en cours); conflit : cores; reconnaissance faible : sjw_skills; reconnaissance faible : weapons",
   "sources": [
     {
       "type": "video",
