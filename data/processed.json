@@ -16340,46 +16340,16 @@
     "modes": [
       "gb"
     ],
-    "pc_needed": false,
+    "pc_needed": true,
     "regles": 21,
-    "pc": {
-      "tri2": "fait",
-      "hauteurs": [
-        144,
-        180,
-        240,
-        360,
-        480,
-        720,
-        1080
-      ],
-      "image_taille": [
-        1920,
-        1080
-      ],
-      "ecran_jeu": true,
-      "hud_suite": [
-        325
-      ],
-      "palier_suite": [],
-      "results_lus": [
-        [
-          333,
-          350
-        ],
-        [
-          325,
-          350
-        ]
-      ],
-      "hud_amont": [],
-      "tri3": "fait",
-      "date": "2026-12-09",
-      "tri4": "fait",
-      "fin_dense": true
-    },
     "relecture": "2026-12-09",
-    "relecture_manuelle": 15
+    "relecture_manuelle": 15,
+    "pc": {
+      "results_lus": [],
+      "palier_suite": [],
+      "tri3": "a_faire",
+      "tri4": "a_faire"
+    }
   },
   "jjufe8gDHZ0": {
     "week": "2026-12-03",
@@ -16616,7 +16586,7 @@
     "first_seen": "2026-12-09",
     "updated_at": "2026-12-09",
     "last_tri": 4,
-    "status": "en_cours",
+    "status": "termine",
     "modes": [
       "gb"
     ],
@@ -16634,7 +16604,12 @@
         234
       ],
       "palier_suite": [],
-      "results_lus": [],
+      "results_lus": [
+        [
+          250,
+          252
+        ]
+      ],
       "hud_amont": [],
       "tri3": "a_faire",
       "date": "2026-12-09",
@@ -16647,7 +16622,8 @@
         480,
         720,
         1080
-      ]
+      ],
+      "fin_dense": true
     },
     "relecture": "2026-12-09",
     "relecture_manuelle": 15
@@ -16971,7 +16947,8 @@
     "pc_needed": true,
     "regles": 21,
     "pc": {
-      "tri2": "fait"
+      "tri2": "fait",
+      "sous_titres": "inutile"
     }
   },
   "q0shDB8fJeY": {

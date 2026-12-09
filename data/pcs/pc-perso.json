@@ -1,18 +1,20 @@
 {
   "pc": "pc-perso",
   "role": "principal",
-  "passage": "2026-12-08T23:01:20Z",
+  "passage": "2026-12-09T21:00:50Z",
   "semaine": "2026-12-03",
-  "traitees": 0,
+  "traitees": 1,
   "alertes": [
-    "ib33fX1kB_Q : images : Command '['C:\\\\Users\\\\moniq\\\\AppData\\\\Local\\\\Microsoft\\\\WinGet\\\\Packages\\\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\\\ffmpeg-9.0.2-full_build\\\\bin\\\\ffmpeg.EXE', '-threads', '1', '-nostdin', '-v', 'error', '-y', '-i', 'C:\\\\Users\\\\moniq\\\\AppData\\\\Local\\\\Temp\\\\tmplx5kti3l\\\\f0_0001.png', '-vf', 'scale=1600:-2', 'C:\\\\Users\\\\moniq\\\\AppData\\\\Local\\\\Temp\\\\tmplx5kti3l\\\\f0_0001_p.png']' timed out after 60 seconds",
-    "30 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])"
+    "4 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
+    "31 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])",
+    "pause anti-bot levée (des vidéos ont été téléchargées)"
   ],
   "ecartees_sans_mode": 0,
-  "fin": "2026-12-08T23:17:20Z",
-  "passage_paris": "09/12 00:01",
-  "file_vue": 4,
-  "verrouillees": 3,
+  "uptime_h": 18.5,
+  "fin": "2026-12-09T21:05:18Z",
+  "passage_paris": "09/12 22:00",
+  "file_vue": 1,
+  "verrouillees": 0,
   "laissees": 0,
-  "raison_zero": "3 vidéo(s) déjà prises par un autre PC"
+  "raison_zero": null
 }

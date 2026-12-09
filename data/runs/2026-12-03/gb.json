@@ -237,6 +237,49 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-03-iveoZnBss6I",
+    "week": "2026-12-03",
+    "mode": "gb",
+    "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
+    "player": "HS Retro Gaming",
+    "channel": "HS Retro Gaming",
+    "video_id": "iveoZnBss6I",
+    "video_ids": [
+      "iveoZnBss6I"
+    ],
+    "published_at": "2026-12-09T07:00:35+01:00",
+    "lang": "en-US",
+    "score": {
+      "total": 24,
+      "runs": [
+        24
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 6,
+    "notes": "écart OCR zone/image : stage; écart OCR zone/image : player_score; RC lu par gabarits de chiffres (tesseract vide); RC rejeté du vote (inférieur au RC du HUD 16) : 2; somme exacte par gabarits de chiffres : Final Score 2367517943 (1 combinaison exacte); lecture fusionnée (6 images); une seule run",
+    "runs_detail": [
+      {
+        "video_id": "iveoZnBss6I",
+        "published_at": "2026-12-09T07:00:35+01:00",
+        "t": 250,
+        "stage": "Dargo the Horn of the Azure Sea",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 2367517943,
+        "damage_exact": true,
+        "damage_lu": false,
+        "element": "fire",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 16
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-03-wJ6zC6RxXow",
     "week": "2026-12-03",
     "mode": "gb",
@@ -667,50 +710,6 @@
         "damage_lu": false,
         "element": null,
         "element_source": null
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-03-ElBavHJE_zE",
-    "week": "2026-12-03",
-    "mode": "gb",
-    "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
-    "player": "HS Retro Gaming",
-    "channel": "HS Retro Gaming",
-    "video_id": "ElBavHJE_zE",
-    "video_ids": [
-      "ElBavHJE_zE"
-    ],
-    "published_at": "2026-12-05T14:00:03+01:00",
-    "lang": "en-US",
-    "score": {
-      "total": 30,
-      "runs": [
-        30
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "écart OCR zone/image : player_score; lecture fusionnée (6 images); conflit de lecture : hunter_rank_6; une seule run trouvée; écart improbable : à confirmer par l'écran",
-    "runs_detail": [
-      {
-        "video_id": "ElBavHJE_zE",
-        "published_at": "2026-12-05T14:00:03+01:00",
-        "t": 257.5,
-        "stage": "Dargo the Horn of the Azure Sea",
-        "team": null,
-        "score_source": "debut-fin",
-        "exact": false,
-        "damage": 4794011081,
-        "damage_exact": true,
-        "damage_lu": true,
-        "damage_images": 3,
-        "element": "fire",
-        "element_source": "ecran",
-        "hud_rage_count": 20
       }
     ]
   }
