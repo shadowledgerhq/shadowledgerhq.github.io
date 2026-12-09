@@ -57,7 +57,8 @@
   },
   "relectures_manuelles": {
     "_doc": "SPEC v39 §4 et v40 §8 : relectures demandées par la discussion 1, UNE FOIS par version (`processed[vid].relecture_manuelle`). `tris` : tris à refaire ; `forcer_tri4` : tri 4 complet même au-delà de `pc.images.max_minutes` et sans décision « actualités » ; `leve_rejet` : remise en_cours d'une vidéo rejetée (retirée de data/rejected) ; `dernier` : traitée après toutes les autres, jamais comptée dans « Top 10 couvert ».",
-    "version": 14,
+    "version": 15,
+    "_v15": "09/12 : Rage Count lu par gabarits quand tesseract ne le lit pas (ib33fX1kB_Q 195, DRrkqD-fOIw 171, iveoZnBss6I 24)",
     "_v14": "09/12 : iveoZnBss6I relue : « Player's Score » avec apostrophe n'était pas reconnu (Results sans Successor, 252 s)",
     "_v13": "09/12 : iveoZnBss6I (HS Retro Gaming, Results 234-252 s lu sans score) ajoutée avec ib33fX1kB_Q et DRrkqD-fOIw ; images gardées",
     "_v12": "09/12 : ib33fX1kB_Q (Results sous popup Rage Rewards, détection ajoutée) et DRrkqD-fOIw (Results 325-350 s sans lecture) relues ; images gardées",
@@ -67,6 +68,8 @@
     "_v8": "06/12 04h : lGiP2VegAQo (WERAD) relue : l'accueil Guild Boss coréen est maintenant reconnu (gb_record), sans Results ; v7 : dBlrS78-zmA déjà posée",
     "_v7": "06/12 03h30 : dBlrS78-zmA relue (Results russe écarté par le filtre rapide du tri 4, fin dense et balayage non refaits) ; v6 (G800ZYLetno, JypGHz1DBZg) déjà relue",
     "videos": [
+    {"id": "ib33fX1kB_Q", "semaine": "2026-12-03", "tris": [3, 4]},
+    {"id": "DRrkqD-fOIw", "semaine": "2026-12-03", "tris": [3, 4]},
     {"id": "iveoZnBss6I", "semaine": "2026-12-03", "tris": [3, 4]}
   ]
   },

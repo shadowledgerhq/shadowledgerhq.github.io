@@ -180,6 +180,12 @@ def _gabarits(sortie, png, config, type_ecran, layout, cadre=None, mode="bords")
         cand = {}
     if cand:
         sortie["_gabarits"] = cand
+    try:
+        rc = chiffres_gb.candidat_rage_count(png, config, cadre, mode)       # 09/12 : Rage Count court, lu par gabarits (tesseract le perd)
+    except Exception:
+        rc = None
+    if rc is not None:
+        sortie["_rage_gabarits"] = rc
 
 
 def _lire_zones(outils, png, zones, config, langues):

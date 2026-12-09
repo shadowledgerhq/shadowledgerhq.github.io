@@ -512,6 +512,11 @@ def _appliquer_zones(ecran, zones, config):
         if image is not None and image != z[champ] and (champ != "stage" or boss_connu(image, config)):
             notes.append(f"écart OCR zone/image : {champ}")
         ecran[champ] = z[champ]
+    if ecran.get("rage_count") is None and zones.get("_rage_gabarits") is not None:
+        # 09/12 : tesseract ne lit ni la zone ni le texte (LOST AJ ib33fX1kB_Q, INVINCIBLE DRrkqD-fOIw, HS Retro iveoZnBss6I) : le gabarit lit
+        # le compteur ; seul, il ne rend jamais la run « sûre » (somme exacte des scores exigée, RC confronté au HUD à la fusion)
+        ecran["rage_count"] = zones["_rage_gabarits"]
+        notes.append("RC lu par gabarits de chiffres (tesseract vide)")
     rangs = list(ecran.get("hunter_ranks") or [None] * 6)
     for k, v in enumerate(z["hunter_ranks"]):
         if v is None:

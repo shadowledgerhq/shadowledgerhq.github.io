@@ -187,6 +187,65 @@ def lire_nombre(crop_bgr, tpl=None):
         return []
 
 
+def _hauteurs_compteur(v):
+    """Hauteurs de chiffres d'un compteur court (1 à 3 chiffres : `_hauteurs` en exige 3 de même taille)."""
+    cv2, _ = _cv()
+    _, m = cv2.threshold(v, 0, 255, cv2.THRESH_BINARY + cv2.THRESH_OTSU)
+    n, _, st, _ = cv2.connectedComponentsWithStats(m, connectivity=8)
+    hs = [int(st[i][3]) for i in range(1, n) if st[i][4] > 15 and 0.25 * m.shape[0] < st[i][3] < 0.65 * m.shape[0]]
+    if not hs:
+        return []
+    poids = {h: sum(1 for x in hs if abs(x - h) <= 1) for h in set(hs)}
+    return [h for h in sorted(poids, key=lambda h: (-poids[h], -h))[:1] if poids[h] >= 1]
+
+
+def lire_compteur(crop_bgr, tpl=None):
+    """09/12 : compteur court du Results (`Rage Count`, 1 à 3 chiffres, chiffres turquoise, sans virgule) -> [valeurs candidates].
+    Deux vues (canal max, canal min(G, B) : la case claire fond le chiffre dans la 1re) ; chiffres jointifs de la police du jeu.
+    Un seul candidat accepté (désaccord entre vues : []). Jamais retenu seul par la fusion : voir `ocr_ecrans._appliquer_zones`."""
+    cv2, np = _cv()
+    tpl = gabarits() if tpl is None else tpl
+    if cv2 is None or not tpl or crop_bgr is None or getattr(crop_bgr, "size", 0) == 0 or crop_bgr.ndim != 3:
+        return []
+    try:
+        vues = (crop_bgr.max(axis=2), np.minimum(crop_bgr[:, :, 1], crop_bgr[:, :, 2]))
+        trouves = set()
+        for v in vues:
+            for h in _hauteurs_compteur(v):
+                f = HN / h
+                big = cv2.resize(v, None, fx=f, fy=f, interpolation=cv2.INTER_CUBIC)
+                chaine, _, _ = _chaine(big, tpl)
+                if not chaine or len(chaine) > 3:
+                    continue
+                if any(b[1] - (a[1] + a[3]) > 0.35 * HN for a, b in zip(chaine, chaine[1:])):
+                    continue                                   # chiffres éloignés : pas un même nombre
+                trouves.add(int("".join(a[2] for a in chaine)))
+        return sorted(trouves) if len(trouves) == 1 else []
+    except Exception:
+        return []
+
+
+def candidat_rage_count(png, config, cadre=None, mode="bords", tpl=None):
+    """Image Results GB -> valeur unique du Rage Count lue par gabarits, ou None."""
+    cv2, _ = _cv()
+    zone = ((config.get("gb") or {}).get("zones") or {}).get("rage")
+    if cv2 is None or not isinstance(zone, list):
+        return None
+    try:
+        img = cv2.imread(str(png))
+        if img is None:
+            return None
+        if cadre:
+            import bandes_noires
+            zone = bandes_noires.recaler(zone, cadre, "rage", mode)
+        H, W = img.shape[:2]
+        x, y, l, h = zone
+        vals = lire_compteur(img[max(0, int(y * H)):int((y + h) * H), max(0, int(x * W)):int((x + l) * W)], tpl)
+        return vals[0] if len(vals) == 1 else None
+    except Exception:
+        return None
+
+
 def zones_results(config, successeur=False, cadre=None, mode="bords"):
     """{nom de zone: [x, y, l, h]} du Results GB (fractions), recalées sur le cadre utile si bandes noires."""
     gb = config.get("gb") or {}
