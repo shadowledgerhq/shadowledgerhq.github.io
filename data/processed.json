@@ -15979,26 +15979,17 @@
     "first_seen": "2026-12-08",
     "updated_at": "2026-12-09",
     "last_tri": 4,
-    "status": "termine",
+    "status": "en_cours",
     "modes": [
       "gb"
     ],
-    "pc_needed": false,
+    "pc_needed": true,
     "regles": 21,
     "pc": {
-      "results_lus": [
-        [
-          618,
-          627
-        ],
-        [
-          606,
-          627
-        ]
-      ],
+      "results_lus": [],
       "palier_suite": [],
-      "tri3": "fait",
-      "tri4": "fait",
+      "tri3": "a_faire",
+      "tri4": "a_faire",
       "tri2": "fait",
       "hauteurs": [
         144,
@@ -16018,33 +16009,10 @@
         606
       ],
       "hud_amont": [],
-      "date": "2026-12-09",
-      "results_vides": [
-        [
-          166,
-          196
-        ],
-        [
-          211,
-          241
-        ],
-        [
-          243,
-          273
-        ],
-        [
-          274,
-          304
-        ],
-        [
-          365,
-          395
-        ]
-      ],
-      "fin_dense": true
+      "date": "2026-12-09"
     },
     "relecture": "2026-12-09",
-    "relecture_manuelle": 11
+    "relecture_manuelle": 13
   },
   "R4bq9iBMwU4": {
     "week": "2026-12-03",
@@ -16372,7 +16340,7 @@
     "modes": [
       "gb"
     ],
-    "pc_needed": false,
+    "pc_needed": true,
     "regles": 21,
     "pc": {
       "tri2": "fait",
@@ -16394,22 +16362,14 @@
         325
       ],
       "palier_suite": [],
-      "results_lus": [
-        [
-          333,
-          350
-        ],
-        [
-          325,
-          350
-        ]
-      ],
-      "fin_dense": true,
+      "results_lus": [],
       "hud_amont": [],
-      "tri3": "fait",
+      "tri3": "a_faire",
       "date": "2026-12-09",
-      "tri4": "fait"
-    }
+      "tri4": "a_faire"
+    },
+    "relecture": "2026-12-09",
+    "relecture_manuelle": 13
   },
   "jjufe8gDHZ0": {
     "week": "2026-12-03",
@@ -16650,7 +16610,7 @@
     "modes": [
       "gb"
     ],
-    "pc_needed": false,
+    "pc_needed": true,
     "regles": 21,
     "pc": {
       "tri2": "fait",
@@ -16664,19 +16624,14 @@
         234
       ],
       "palier_suite": [],
-      "results_lus": [
-        [
-          234,
-          252
-        ]
-      ],
-      "fin_dense": true,
-      "balayage": true,
+      "results_lus": [],
       "hud_amont": [],
-      "tri3": "fait",
+      "tri3": "a_faire",
       "date": "2026-12-09",
-      "tri4": "fait"
-    }
+      "tri4": "a_faire"
+    },
+    "relecture": "2026-12-09",
+    "relecture_manuelle": 13
   },
   "tRv03lQQJ6o": {
     "week": "2026-12-03",
@@ -16978,7 +16933,10 @@
       "gb"
     ],
     "pc_needed": true,
-    "regles": 21
+    "regles": 21,
+    "pc": {
+      "tri2": "fait"
+    }
   },
   "q0shDB8fJeY": {
     "week": "2026-12-03",
