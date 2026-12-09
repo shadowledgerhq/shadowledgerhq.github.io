@@ -16,7 +16,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Conflit git résolu automatiquement
 - Relectures posées (règles plus anciennes, top 10 provisoire sans Results lu) : ib33fX1kB_Q (manuelle)
 
-- Semaine : 42 en cours (dont 14 pour le PC), 19 terminée(s), 154 rejetée(s)
+- Semaine : 41 en cours (dont 13 pour le PC), 19 terminée(s), 155 rejetée(s)
 - Classements : bot 1, gb 13, poc 3
 
 ## À vérifier (12)
