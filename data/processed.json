@@ -15979,22 +15979,17 @@
     "first_seen": "2026-12-08",
     "updated_at": "2026-12-09",
     "last_tri": 4,
-    "status": "termine",
+    "status": "en_cours",
     "modes": [
       "gb"
     ],
-    "pc_needed": false,
+    "pc_needed": true,
     "regles": 21,
     "pc": {
-      "results_lus": [
-        [
-          618,
-          627
-        ]
-      ],
+      "results_lus": [],
       "palier_suite": [],
-      "tri3": "fait",
-      "tri4": "fait",
+      "tri3": "a_faire",
+      "tri4": "a_faire",
       "tri2": "fait",
       "hauteurs": [
         144,
@@ -16014,33 +16009,10 @@
         606
       ],
       "hud_amont": [],
-      "date": "2026-12-09",
-      "results_vides": [
-        [
-          166,
-          196
-        ],
-        [
-          211,
-          241
-        ],
-        [
-          243,
-          273
-        ],
-        [
-          274,
-          304
-        ],
-        [
-          365,
-          395
-        ]
-      ],
-      "fin_dense": true
+      "date": "2026-12-09"
     },
     "relecture": "2026-12-09",
-    "relecture_manuelle": 13
+    "relecture_manuelle": 15
   },
   "R4bq9iBMwU4": {
     "week": "2026-12-03",
@@ -16371,7 +16343,13 @@
     "pc_needed": true,
     "regles": 21,
     "relecture": "2026-12-09",
-    "relecture_manuelle": 13
+    "relecture_manuelle": 15,
+    "pc": {
+      "results_lus": [],
+      "palier_suite": [],
+      "tri3": "a_faire",
+      "tri4": "a_faire"
+    }
   },
   "jjufe8gDHZ0": {
     "week": "2026-12-03",
@@ -16608,7 +16586,7 @@
     "first_seen": "2026-12-09",
     "updated_at": "2026-12-09",
     "last_tri": 4,
-    "status": "en_cours",
+    "status": "termine",
     "modes": [
       "gb"
     ],
@@ -16628,7 +16606,7 @@
       "palier_suite": [],
       "results_lus": [
         [
-          234,
+          250,
           252
         ]
       ],
@@ -16645,11 +16623,10 @@
         720,
         1080
       ],
-      "fin_dense": true,
-      "balayage": true
+      "fin_dense": true
     },
     "relecture": "2026-12-09",
-    "relecture_manuelle": 13
+    "relecture_manuelle": 15
   },
   "tRv03lQQJ6o": {
     "week": "2026-12-03",
@@ -16970,7 +16947,8 @@
     "pc_needed": true,
     "regles": 21,
     "pc": {
-      "tri2": "fait"
+      "tri2": "fait",
+      "sous_titres": "inutile"
     }
   },
   "q0shDB8fJeY": {
