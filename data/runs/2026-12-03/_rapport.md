@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-03 — passage classement — 2026-12-09 00:21 (Paris)
+# Rapport — semaine 2026-12-03 — passage classement — 2026-12-09 08:10 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -16,7 +16,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Conflit git résolu automatiquement
 - Relectures posées (règles plus anciennes, top 10 provisoire sans Results lu) : ib33fX1kB_Q (manuelle)
 
-- Semaine : 30 en cours (dont 4 pour le PC), 18 terminée(s), 147 rejetée(s)
+- Semaine : 29 en cours (dont 3 pour le PC), 19 terminée(s), 147 rejetée(s)
 - Classements : bot 1, gb 13, poc 2
 
 ## À vérifier (11)
@@ -37,11 +37,10 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - poc : boss non contrôlé (< 3 vidéos)
 
 ## Personal Record seul (v30)
-- rien
+- ib33fX1kB_Q : Personal Record seul : aucune run filmée
 
 ## Semaine BOT (titre S<n>-<w>)
 - rien
 
 ## Erreurs et alertes
-- ib33fX1kB_Q : images : Command '['C:\\Users\\moniq\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.0.2-full_build\\bin\\ffmpeg.EXE', '-threads', '1', '-nostdin', '-v', 'error', '-y', '-i', 'C:\\Users\\moniq\\AppData\\Local\\Temp\\tmplx5kti3l\\f0_0001.png', '-vf', 'scale=1600:-2', 'C:\\Users\\moniq\\AppData\\Local\\Temp\\tmplx5kti3l\\f0_0001_p.png']' timed out after 60 seconds
-- 30 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- rien
