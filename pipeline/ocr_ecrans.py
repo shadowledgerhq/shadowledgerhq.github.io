@@ -252,6 +252,11 @@ def detecter(texte, config=None):
         # v37.2 : « Final Score » masqué par le bandeau « New Record Achieved! » (CnFBmHEzZww, nouveau boss Dargo, ligne
         # Successor Score) : Results reconnu par ses autres libellés, valeurs lues par zones (jamais `sûr` sans le Final Score).
         return "gb_results_partiel"
+    if "rage rewards" in bas and "hunter rank" in bas and ("rage count" in bas or "retry" in bas):
+        # 09/12 (LOST AJ ib33fX1kB_Q t=620) : popup « Rage Rewards » posé sur le Results ; « Player's Score », « Final Score » et
+        # « Tap the screen to continue » perdus par l'OCR de l'image entière. Même traitement que le Results partiel : valeurs lues
+        # par zones, `sûr` seulement si la somme des 8 valeurs tombe juste sur le Final Score.
+        return "gb_results_partiel"
     if "your points have been registered" in bas or ("rage rewards" in bas and "tap the screen to continue" in bas):
         return "gb_results_partiel"   # v12 : écran Results en animation ; « Rage Rewards » seul = bouton du salon (v14)
     if langue_hud(t):
