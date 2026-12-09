@@ -15979,17 +15979,26 @@
     "first_seen": "2026-12-08",
     "updated_at": "2026-12-09",
     "last_tri": 4,
-    "status": "en_cours",
+    "status": "termine",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "pc": {
-      "results_lus": [],
+      "results_lus": [
+        [
+          618,
+          627
+        ],
+        [
+          606,
+          627
+        ]
+      ],
       "palier_suite": [],
-      "tri3": "a_faire",
-      "tri4": "a_faire",
+      "tri3": "fait",
+      "tri4": "fait",
       "tri2": "fait",
       "hauteurs": [
         144,
@@ -16009,7 +16018,30 @@
         606
       ],
       "hud_amont": [],
-      "date": "2026-12-09"
+      "date": "2026-12-09",
+      "results_vides": [
+        [
+          166,
+          196
+        ],
+        [
+          211,
+          241
+        ],
+        [
+          243,
+          273
+        ],
+        [
+          274,
+          304
+        ],
+        [
+          365,
+          395
+        ]
+      ],
+      "fin_dense": true
     },
     "relecture": "2026-12-09",
     "relecture_manuelle": 11
