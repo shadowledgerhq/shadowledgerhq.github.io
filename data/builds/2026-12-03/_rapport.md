@@ -1,5 +1,20 @@
 # Rapport des builds — semaine 2026-12-03
 
+## bot — CLASSEMENT PROVISOIRE (lignes non classées, score provisoire)
+
+- build_complet : 0 · build_partiel : 1 · pas_de_build : 0
+- À vérifier : bot-2026-12-03-jjufe8gDHZ0-1 (ligne non classée (score provisoire); images bot/artefacts absentes; compétence skill_1 : famille the-commanders-touch: plusieurs icônes de même élément; hunter_1 reconnu par sa carte, icône lue : aucune (138 correspondances); hunter_2 reconnu par sa carte, icône lue : aucune (99 correspondances); arme de hunter_1 déduite de l'arme exclusive du chasseur : crimson-shadow (icône non lue); arme de hunter_2 déduite de l'arme exclusive du chasseur : la-famiglia (icône non lue); shadow_2 reconnu par sa carte, icône lue : aucune (55 correspondances); shadow_3 reconnu par sa carte, icône lue : aucune (38 correspondances); compétences de SJW non lues (méthode en cours); règles bot inconnues; conflit : cores; reconnaissance faible : sjw_skills; reconnaissance faible : weapons)
+- Icônes non reconnues : blessings ×8, hunters ×1, sjw_cores ×1, sjw_skills ×2, sjw_weapons ×2, successor ×1, weapons ×1
+  - blessings : data/builds/2026-12-03/bot/_crops/bot-2026-12-03-jjufe8gDHZ0-1_blessings_sjw_0.jpg, data/builds/2026-12-03/bot/_crops/bot-2026-12-03-jjufe8gDHZ0-1_blessings_sjw_1.jpg, data/builds/2026-12-03/bot/_crops/bot-2026-12-03-jjufe8gDHZ0-1_blessings_sjw_2.jpg, data/builds/2026-12-03/bot/_crops/bot-2026-12-03-jjufe8gDHZ0-1_blessings_sjw_3.jpg, data/builds/2026-12-03/bot/_crops/bot-2026-12-03-jjufe8gDHZ0-1_blessings_sjw_4.jpg, data/builds/2026-12-03/bot/_crops/bot-2026-12-03-jjufe8gDHZ0-1_blessings_sjw_5.jpg, data/builds/2026-12-03/bot/_crops/bot-2026-12-03-jjufe8gDHZ0-1_blessings_sjw_6.jpg, data/builds/2026-12-03/bot/_crops/bot-2026-12-03-jjufe8gDHZ0-1_blessings_sjw_7.jpg
+  - hunters : data/builds/2026-12-03/bot/_crops/bot-2026-12-03-jjufe8gDHZ0-1_hunters_hunter_3.jpg
+  - sjw_cores : data/builds/2026-12-03/bot/_crops/bot-2026-12-03-jjufe8gDHZ0-1_sjw_cores_sjw_mind.jpg
+  - sjw_skills : data/builds/2026-12-03/bot/_crops/bot-2026-12-03-jjufe8gDHZ0-1_sjw_skills_sjw_skill_1.jpg, data/builds/2026-12-03/bot/_crops/bot-2026-12-03-jjufe8gDHZ0-1_sjw_skills_sjw_qte_2.jpg
+  - sjw_weapons : data/builds/2026-12-03/bot/_crops/bot-2026-12-03-jjufe8gDHZ0-1_sjw_weapons_sjw_0.jpg, data/builds/2026-12-03/bot/_crops/bot-2026-12-03-jjufe8gDHZ0-1_sjw_weapons_sjw_1.jpg
+  - successor : data/builds/2026-12-03/bot/_crops/bot-2026-12-03-jjufe8gDHZ0-1_successor_successor.jpg
+  - weapons : data/builds/2026-12-03/bot/_crops/bot-2026-12-03-jjufe8gDHZ0-1_weapons_hunter_3.jpg
+- Éléments interdits détectés : aucun
+- **Erreurs (id introuvables)** : aucune
+
 ## gb — CLASSEMENT PROVISOIRE (lignes non classées, score provisoire)
 
 - build_complet : 0 · build_partiel : 12 · pas_de_build : 4
@@ -18,7 +33,7 @@
 ## poc — CLASSEMENT PROVISOIRE (lignes non classées, score provisoire)
 
 - build_complet : 0 · build_partiel : 1 · pas_de_build : 1
-- À vérifier : poc-2026-12-03-DXwhRATQRrM-1 (ligne non classée (score provisoire); images poc/personnages absentes; images poc/artefacts absentes; images poc/competences absentes; images poc/benedictions absentes; images poc/noyaux absentes; composition non filmée; équipe de la run inconnue; images de composition non disponibles), poc-2026-12-03-w-tQkCqCdhg-1 (ligne non classée (score provisoire); set complété par la colonne : earrings (hunter_3); set complété par la colonne : earrings (sjw); hunter_2 reconnu par sa carte, icône lue : aucune (115 correspondances); hunter_3 reconnu par sa carte, icône lue : aucune (70 correspondances); arme prankster écartée sur hunter_1 (arme exclusive de charlotte); arme prankster écartée sur hunter_2 (arme exclusive de charlotte); arme prankster écartée sur hunter_3 (arme exclusive de charlotte); arme de hunter_3 relue parmi les armes de yoo-soohyun : overdrive; shadow_1 reconnu par sa carte, icône lue : beste (254 correspondances); shadow_2 reconnu par sa carte, icône lue : brute (94 correspondances); shadow_3 reconnu par sa carte, icône lue : aucune (41 correspondances); pièce isolée : necklace (sjw); équipe de la run inconnue; compétences de SJW non lues (méthode en cours); conflit : cores; reconnaissance faible : shadows; reconnaissance faible : weapons; reconnaissance faible : sjw_artifacts; reconnaissance faible : artifacts; reconnaissance faible : sjw_skills; reconnaissance faible : blessings)
+- À vérifier : poc-2026-12-03-DXwhRATQRrM-1 (ligne non classée (score provisoire); images poc/personnages absentes; images poc/artefacts absentes; images poc/competences absentes; images poc/benedictions absentes; images poc/noyaux absentes; composition non filmée; équipe de la run inconnue; images de composition non disponibles), poc-2026-12-03-w-tQkCqCdhg-1 (ligne non classée (score provisoire); set complété par la colonne : earrings (sjw); set complété par la colonne : earrings (hunter_3); hunter_2 reconnu par sa carte, icône lue : aucune (115 correspondances); hunter_3 reconnu par sa carte, icône lue : aucune (70 correspondances); arme prankster écartée sur hunter_1 (arme exclusive de charlotte); arme prankster écartée sur hunter_2 (arme exclusive de charlotte); arme prankster écartée sur hunter_3 (arme exclusive de charlotte); arme de hunter_3 relue parmi les armes de yoo-soohyun : overdrive; shadow_1 reconnu par sa carte, icône lue : beste (254 correspondances); shadow_2 reconnu par sa carte, icône lue : brute (94 correspondances); shadow_3 reconnu par sa carte, icône lue : aucune (41 correspondances); pièce isolée : necklace (sjw); équipe de la run inconnue; compétences de SJW non lues (méthode en cours); conflit : cores; reconnaissance faible : shadows; reconnaissance faible : weapons; reconnaissance faible : sjw_artifacts; reconnaissance faible : artifacts; reconnaissance faible : sjw_skills; reconnaissance faible : blessings)
 - Icônes non reconnues : artifacts ×1, blessings ×1, hunters ×1, sjw_skills ×2, sjw_weapons ×2, successor ×1
   - artifacts : data/builds/2026-12-03/poc/_crops/poc-2026-12-03-w-tQkCqCdhg-1_artifacts_hunter_1_earrings.jpg
   - blessings : data/builds/2026-12-03/poc/_crops/poc-2026-12-03-w-tQkCqCdhg-1_blessings_sjw_1.jpg
@@ -31,6 +46,8 @@
 
 ## PowerPoint
 
+- exports\2026-12-03\builds\bot\p01-jjufe8gDHZ0-fr.pptx
+- exports\2026-12-03\builds\bot\p01-jjufe8gDHZ0-en.pptx
 - exports\2026-12-03\builds\gb\01-pqw3q_sOO9U-fr.pptx
 - exports\2026-12-03\builds\gb\01-pqw3q_sOO9U-en.pptx
 - exports\2026-12-03\builds\gb\01-xwvJCnBHrqU-fr.pptx
