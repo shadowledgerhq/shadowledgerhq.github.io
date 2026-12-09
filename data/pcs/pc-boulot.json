@@ -1,16 +1,19 @@
 {
   "pc": "pc-boulot",
   "role": "renfort",
-  "passage": "2026-12-09T19:00:21Z",
+  "passage": "2026-12-09T19:00:41Z",
   "semaine": "2026-12-03",
-  "traitees": 0,
-  "ecartees_sans_mode": 0,
-  "uptime_h": 155.4,
-  "fin": "2026-12-09T19:00:34Z",
+  "traitees": 3,
+  "ecartees_sans_mode": 8,
+  "uptime_h": 156.5,
+  "fin": "2026-12-09T20:10:19Z",
   "passage_paris": "09/12 20:00",
-  "alertes": [],
-  "file_vue": 0,
+  "alertes": [
+    "3RSKjFxcjAo : images : Command '['C:\\\\Users\\\\alexisweber\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\Scripts\\\\yt-dlp.EXE', '--impersonate', 'chrome', '--cookies-from-browser', 'firefox', '--socket-timeout', '60', '--sleep-requests', '1', '--retries', '3', '--fragment-retries', '3', '--extractor-retries', '1', '--retry-sleep', 'http:exp=10:60', '--retry-sleep', 'fragment:exp=10:60', '--retry-sleep', 'extractor:30', '-f', 'bv*[height<=1080]/b[height<=1080]', '-o', 'C:\\\\Users\\\\ALEXIS~1\\\\AppData\\\\Local\\\\Temp\\\\tmp87jvq5cy/3RSKjFxcjAo.%(ext)s', 'https://www.youtube.com/watch?v=3RSKjFxcjAo']' timed out after 1262 seconds",
+    "hfJrEy-6Ju4 : images : Command '['C:\\\\Users\\\\alexisweber\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\Scripts\\\\yt-dlp.EXE', '--impersonate', 'chrome', '--cookies-from-browser', 'firefox', '--socket-timeout', '60', '--sleep-requests', '1', '--retries', '3', '--fragment-retries', '3', '--extractor-retries', '1', '--retry-sleep', 'http:exp=10:60', '--retry-sleep', 'fragment:exp=10:60', '--retry-sleep', 'extractor:30', '-f', 'bv*[height<=1080]/b[height<=1080]', '-o', 'C:\\\\Users\\\\ALEXIS~1\\\\AppData\\\\Local\\\\Temp\\\\tmpbp43hmyz/hfJrEy-6Ju4.%(ext)s', 'https://www.youtube.com/watch?v=hfJrEy-6Ju4']' timed out after 756 seconds"
+  ],
+  "file_vue": 13,
   "verrouillees": 0,
   "laissees": 0,
-  "raison_zero": "file vide (aucune vidéo à lire)"
+  "raison_zero": null
 }
