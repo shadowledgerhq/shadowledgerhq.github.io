@@ -18,6 +18,7 @@ import json
 import os
 import re
 import shutil
+import signal
 import struct
 import subprocess
 import sys
@@ -173,8 +174,60 @@ def nature_blocage(e):
 # 05/12 : options « polies » ajoutées aux appels yt-dlp qui téléchargent ou lisent une page (pas aux tests ni à la sonde) :
 # 1 s entre requêtes de page/API et peu de nouvelles tentatives, espacées (yt-dlp réessaie 10 fois par défaut : sur un 429, chaque essai
 # prolonge la limite). Recommandation yt-dlp (wiki Extractors, « rate limit ») : 5-10 s entre téléchargements (pc.pause_s = 20 s ici).
-POLITESSE_DEFAUT = ["--sleep-requests", "1", "--retries", "3", "--fragment-retries", "3", "--extractor-retries", "1",
+POLITESSE_DEFAUT = ["--socket-timeout", "60", "--sleep-requests", "1", "--retries", "3", "--fragment-retries", "3", "--extractor-retries", "1",
                     "--retry-sleep", "http:exp=10:60", "--retry-sleep", "fragment:exp=10:60", "--retry-sleep", "extractor:30"]
+
+
+# 09/12 : `subprocess.run(timeout=…)` ne tue que le processus lancé, pas ses enfants (sous Windows, yt-dlp -> ffmpeg de fusion ;
+# `cmd /c` -> python). Un enfant resté en vie continue de manger CPU/RAM (perso : 4 Go) et fait expirer l'outil suivant : le
+# ffmpeg « scale » d'une seule image a dépassé 60 s au passage perso du 09/12 00:01. On tue donc l'arbre entier.
+def uptime_h():
+    """Heures depuis le démarrage de Windows (None si illisible). 09/12 : écrit dans la note du PC pour qu'un PC muet puis revenu
+    dise lui-même s'il a redémarré (mise à jour Windows : session fermée, tâches planifiées muettes jusqu'à la connexion)."""
+    try:
+        if os.name == "nt":
+            import ctypes
+            f = ctypes.windll.kernel32.GetTickCount64
+            f.restype = ctypes.c_ulonglong
+            return round(f() / 3_600_000, 1)
+        return round(float(Path("/proc/uptime").read_text().split()[0]) / 3600, 1)
+    except Exception:
+        return None
+
+
+def tuer_arbre(pid):
+    try:
+        if os.name == "nt":
+            subprocess.run(["taskkill", "/F", "/T", "/PID", str(pid)], capture_output=True, timeout=30)
+        else:
+            os.killpg(pid, signal.SIGKILL)
+    except Exception:
+        pass
+
+
+def lancer_arbre(cmd, timeout=None, env=None, **_):
+    """Comme `run` de subprocess (sortie capturée en texte, stdin fermé), mais un dépassement de délai tue aussi les
+    processus enfants. Même exception (`subprocess.TimeoutExpired`) et même résultat (`CompletedProcess`)."""
+    plus = {"creationflags": getattr(subprocess, "CREATE_NEW_PROCESS_GROUP", 0)} if os.name == "nt" else {"start_new_session": True}
+    p = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, stdin=subprocess.DEVNULL, text=True,
+                         encoding="utf-8", errors="replace", env=env, **plus)
+    try:
+        sortie, erreur = p.communicate(timeout=timeout)
+    except subprocess.TimeoutExpired:
+        tuer_arbre(p.pid)
+        try:
+            p.kill()
+        except OSError:
+            pass
+        try:
+            p.communicate(timeout=10)
+        except Exception:
+            pass
+        raise subprocess.TimeoutExpired(cmd, timeout)
+    except BaseException:
+        tuer_arbre(p.pid)
+        raise
+    return subprocess.CompletedProcess(cmd, p.returncode, sortie, erreur)
 
 
 # --- essai des réglages yt-dlp (anti-bot) ----------------------------------------------------
@@ -373,8 +426,9 @@ class Outils:
             if Path(cmd[0]).stem.lower() == "ffmpeg" and self.cfg.get("ffmpeg_threads"):       # PC faible : moins de threads (pc_local.json)
                 cmd = [cmd[0], "-threads", str(self.cfg["ffmpeg_threads"]), *cmd[1:]]
         # UTF-8 explicite : sous Windows, text=True seul décode en cp1252 et abîme le coréen lu par tesseract
+        executer = lancer_arbre if self.executer is subprocess.run else self.executer      # 09/12 : délai dépassé = arbre de processus tué
         with self._battement(cmd):
-            r = self.executer(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", stdin=subprocess.DEVNULL,
+            r = executer(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", stdin=subprocess.DEVNULL,
                               timeout=timeout, **({"env": env} if env else {}))
         if r.returncode != 0:
             raise RuntimeError(f"{cmd[0]} code {r.returncode} : {message_erreur(r.stderr)}")
@@ -408,7 +462,11 @@ class Outils:
             deja = self.cache.video(video_id, cfg["format_video"])
             if deja:
                 return deja
-        self._yt(["-f", cfg["format_video"], "-o", f"{dossier}/{video_id}.%(ext)s", f"https://www.youtube.com/watch?v={video_id}"], 1800)
+        # 09/12 (DRrkqD-fOIw, 5 min 51 s, pc-boulot : 1800 s perdues, jeton YouTube tenu 30 min pour tous les PC) : délai proportionnel
+        # à la durée (attribut `duree_min` posé par l'appelant), plafonné à 1800 s comme avant ; durée inconnue = 1800 s
+        duree = getattr(self, "duree_min", None)
+        delai = int(min(1800, max(600, 300 + 120 * duree))) if duree else 1800
+        self._yt(["-f", cfg["format_video"], "-o", f"{dossier}/{video_id}.%(ext)s", f"https://www.youtube.com/watch?v={video_id}"], delai)
         fichiers = [f for f in Path(dossier).glob(f"{video_id}.*") if f.suffix not in (".vtt", ".part", ".txt", ".mp3")]
         if not fichiers:
             raise RuntimeError("vidéo non téléchargée")
@@ -445,11 +503,20 @@ class Outils:
         sortie = self._yt(["-F", f"https://www.youtube.com/watch?v={video_id}"], 120)
         return sorted({int(h) for _, h in re.findall(r"\b(\d{3,4})x(\d{3,4})\b", sortie)}, key=int)
 
+    def _lancer_image(self, cmd, timeout=60):
+        """ffmpeg sur UNE image : 60 s suffisent d'habitude (< 1 s). Si le PC est saturé (09/12, pc-perso 4 Go : 60 s dépassées sur un
+        simple `scale`, vidéo ib33fX1kB_Q perdue pour tout le passage), un 2e essai à 3 × le délai plutôt que d'abandonner la vidéo."""
+        try:
+            return self._lancer(cmd, timeout)
+        except subprocess.TimeoutExpired:
+            self.journal(f"  ffmpeg > {timeout} s sur une image : 2e essai ({timeout * 3} s)")
+            return self._lancer(cmd, timeout * 3)
+
     def reduire(self, png, largeur):
         """Copie réduite de l'image (largeur en pixels) pour le passage OCR rapide."""
         sortie = Path(png).with_name(Path(png).stem + "_p.png")
-        self._lancer([self.cfg["images"]["ffmpeg"], "-nostdin", "-v", "error", "-y", "-i", str(png),
-                      "-vf", f"scale={int(largeur)}:-2", str(sortie)], 60)
+        self._lancer_image([self.cfg["images"]["ffmpeg"], "-nostdin", "-v", "error", "-y", "-i", str(png),
+                            "-vf", f"scale={int(largeur)}:-2", str(sortie)])
         return sortie
 
     def recadrer(self, png, zone, echelle=3, seuil=None):
@@ -460,8 +527,8 @@ class Outils:
         filtre = f"crop=iw*{l}:ih*{h}:iw*{x}:ih*{y},scale=iw*{echelle}:-1,format=gray"
         if seuil:
             filtre += f",lutyuv=y='if(gt(val,{int(seuil)}),255,0)',negate"
-        self._lancer([self.cfg["images"]["ffmpeg"], "-nostdin", "-v", "error", "-y", "-i", str(png), "-vf", filtre,
-                      "-frames:v", "1", str(sortie)], 60)
+        self._lancer_image([self.cfg["images"]["ffmpeg"], "-nostdin", "-v", "error", "-y", "-i", str(png), "-vf", filtre,
+                            "-frames:v", "1", str(sortie)])
         return sortie
 
     def recadrer_px(self, png, x, y, largeur, hauteur, echelle=3, seuil=None, normaliser=False):
@@ -476,8 +543,8 @@ class Outils:
             filtre += ",normalize=smoothing=0"
         if seuil:
             filtre += f",lutyuv=y='if(gt(val,{int(seuil)}),255,0)',negate"
-        self._lancer([self.cfg["images"]["ffmpeg"], "-nostdin", "-v", "error", "-y", "-i", str(png), "-vf", filtre,
-                      "-frames:v", "1", str(sortie)], 60)
+        self._lancer_image([self.cfg["images"]["ffmpeg"], "-nostdin", "-v", "error", "-y", "-i", str(png), "-vf", filtre,
+                            "-frames:v", "1", str(sortie)])
         return sortie
 
     def boites(self, png, langues="eng", timeout=90):
@@ -1052,7 +1119,11 @@ def traiter_images(vid, meta, outils, config, lectures, pc, jour, journal=lambda
                     journal(f"  formats non lus : {e}")
             journal("  téléchargement…")
             t_dl = horloge()
-            chemin = outils.telecharger(vid, tmp)
+            outils.duree_min = minutes
+            try:
+                chemin = outils.telecharger(vid, tmp)
+            finally:
+                outils.duree_min = None
             if decision:                              # v37.1 : durée réelle du téléchargement d'une vidéo décidée au tri 3 (bloc du rapport)
                 pc["decision_tri3"] = {"video_min": round(minutes, 1), "telechargement_s": int(horloge() - t_dl)}
             for tri in (3, 4):
@@ -1887,7 +1958,7 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
     if renfort:         # PC de renfort : pas de classement, de gel ni de rapport commun (le principal s'en charge) ; une note par PC, sans conflit possible
         note = {"pc": reseau.nom, "role": reseau.role, "passage": iso_utc(instant), "semaine": week, "traitees": sum(c["img"] for c in cpt.values()),
                 "ecartees_sans_mode": len(alertes_sans_mode),      # 05/12 : vidéos soldées sans téléchargement (verrou « fait » mais non comptées dans `traitees`)
-                "fin": iso_utc(maintenant()), "passage_paris": instant.astimezone(PARIS).strftime("%d/%m %H:%M"), "alertes": alertes, "file_vue": suivi_file["file"], "verrouillees": suivi_file["verrouillees"],
+                "uptime_h": uptime_h(), "fin": iso_utc(maintenant()), "passage_paris": instant.astimezone(PARIS).strftime("%d/%m %H:%M"), "alertes": alertes, "file_vue": suivi_file["file"], "verrouillees": suivi_file["verrouillees"],
                 "laissees": suivi_file["laissees"], "raison_zero": raison_zero(suivi_file, sum(c["img"] for c in cpt.values()), len(alertes_sans_mode), antibot, ctx)}
         d.ecrire(f"pcs/{reseau.nom}.json", note)
         if git:
@@ -1992,7 +2063,7 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
     if reseau:          # note de ce PC (page d'état docs/etat_pc.md) : un fichier par PC, jamais de conflit
         d.ecrire(f"pcs/{reseau.nom}.json", {"pc": reseau.nom, "role": reseau.role, "passage": iso_utc(instant), "semaine": week,
                                              "traitees": sum(c["img"] + c["st"] for c in cpt.values()), "alertes": alertes,
-                                             "ecartees_sans_mode": len(alertes_sans_mode), "fin": iso_utc(maintenant()), "passage_paris": instant.astimezone(PARIS).strftime("%d/%m %H:%M"), "file_vue": suivi_file["file"],
+                                             "ecartees_sans_mode": len(alertes_sans_mode), "uptime_h": uptime_h(), "fin": iso_utc(maintenant()), "passage_paris": instant.astimezone(PARIS).strftime("%d/%m %H:%M"), "file_vue": suivi_file["file"],
                                              "verrouillees": suivi_file["verrouillees"], "laissees": suivi_file["laissees"],
                                              "raison_zero": raison_zero(suivi_file, sum(c["img"] + c["st"] for c in cpt.values()), len(alertes_sans_mode), antibot, ctx)})
     rapport()
@@ -2176,7 +2247,7 @@ if __name__ == "__main__":
         except Exception:
             pass
     ap = argparse.ArgumentParser()
-    ap.add_argument("passage", choices=["daily", "weekly", "builds", "ytdlp-test", "ytdlp-profil", "reseau", "cookies", "identite"],
+    ap.add_argument("passage", choices=["daily", "weekly", "builds", "ytdlp-test", "ytdlp-profil", "reseau", "cookies", "identite", "diagnostic-arret"],
                     help="builds : étape 2 (images de composition, builds, PowerPoint) ; ytdlp-test : cherche les réglages yt-dlp qui passent l'anti-bot")
     ap.add_argument("--mode", choices=["poc", "bot", "gb", "hotm"], help="avec builds --video : mode de la vidéo (défaut bot)")
     ap.add_argument("--semaine", help="avec builds : semaine AAAA-MM-JJ (défaut : semaine courante)")
@@ -2203,6 +2274,22 @@ if __name__ == "__main__":
         lignes, tout_ok = pc_cookies.diagnostic(config["pc"])
         print("\n".join(lignes))
         print("=> YouTube : tout est en place." if tout_ok else "=> YouTube : il manque quelque chose (voir les lignes NON ci-dessus). Sans ça, YouTube bloque (429).")
+        sys.exit(0)
+    if a.passage == "diagnostic-arret":      # 09/12 : outils-pc\12_diagnostic_arret.bat envoie le diagnostic d'un PC muet au dépôt (aucun copier-coller)
+        src = RACINE / "logs" / "diagnostic_arret.txt"
+        if not src.exists():
+            print("logs\\diagnostic_arret.txt absent : lancer d'abord pipeline\\pc\\diagnostic_arret.ps1", file=sys.stderr)
+            sys.exit(1)
+        try:
+            r = pc_reseau.depuis_config(config["pc"], RACINE)
+        except ValueError:
+            r = None
+        nom = r.nom if r else "pc-inconnu"
+        dest = RACINE / "docs" / "essais" / "diagnostic" / f"{nom}-{maintenant().strftime('%Y%m%d-%H%M')}.txt"
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(src, dest)
+        envoye = Git().pousser_chemin(f"diagnostic: arrêt de {nom}", str(dest.relative_to(RACINE)).replace("\\", "/"))
+        print("Diagnostic envoyé au dépôt." if envoye else "Rien à envoyer.")
         sys.exit(0)
     if a.passage == "identite":       # identité git de ce PC : la pose si absente (0_demarrer.bat, 8_verifier_taches.bat)
         g = Git()

@@ -34,4 +34,11 @@ jobs:
           git add docs/etat_pc.md
           if git diff --cached --quiet; then echo "Rien à enregistrer."; exit 0; fi
           git commit -m "docs: état des PC"
-          git pull --rebase origin main && git push origin HEAD:main
+          # 09/12 : les PC poussent sur main en continu ; un seul « pull --rebase puis push » échouait quand un autre push passait
+          # entre les deux (échecs du 08/12 15:01, 23:01, 23:21) -> jusqu'à 5 essais, espacés
+          for essai in 1 2 3 4 5; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            echo "Poussée refusée (essai $essai/5), nouvel essai."
+            sleep $((essai * 4))
+          done
+          exit 1
