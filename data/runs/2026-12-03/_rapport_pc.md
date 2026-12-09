@@ -367,3 +367,22 @@ hint: See the
 - Résumé GB : iveoZnBss6I · Results lu (234-252 s) · pas classée
 - Résumé GB : HvB4XE1hZPE · aucun Results lu · pas classée
 - Résumé GB : 5zOY-Fwtalw · aucun Results lu · pas classée
+
+<!-- passage-pc pc-daily 2026-12-09T21:00:50.581653+00:00 -->
+## Passage pc-daily — 2026-12-09 22:00 (Paris)
+
+- Top 10 couvert : non (4 vidéos candidates au top 10 restantes)
+- **Passage complet : non** (vidéos restantes à traiter)
+- Vidéos traitées ce passage : 1 · en_cours restantes : 31 (dont 4 à traiter par le PC)
+- Erreurs bloquantes : aucune
+- Lancement : planificateur
+- Durée du passage : 4 min
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : kQ1z1WAz94w 83.7 min → 217 s ; HvB4XE1hZPE 24.3 min → 141 s ; 5zOY-Fwtalw 0.3 min → 18 s
+- Sous-titres en attente : 5 avant la règle → 4 après (1 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Relectures posées (règles plus anciennes, top 10 provisoire sans Results lu) : ib33fX1kB_Q (manuelle), DRrkqD-fOIw (manuelle), iveoZnBss6I (manuelle)
+- Résumé GB : ib33fX1kB_Q · aucun Results lu · pas classée
+- Résumé GB : jjufe8gDHZ0 · aucun Results lu · pas classée
+- Résumé GB : iveoZnBss6I · HS Retro Gaming · Results lu (250-252 s) · 24 RC sûr · fire
+- Résumé GB : HvB4XE1hZPE · aucun Results lu · pas classée
+- Résumé GB : 5zOY-Fwtalw · aucun Results lu · pas classée
