@@ -290,6 +290,13 @@ hint: 'git pull' before pushing again.
 hint: See the 
 - Lancement : planificateur
 
+<!-- passage-pc pc-daily 2026-12-08T12:00:10.027399+00:00 -->
+## Passage pc-daily — 2026-12-08 13:00 (Paris)
+
+- **Passage complet : non** (passage interrompu (PC éteint, fenêtre fermée ou processus tué : aucune erreur enregistrée))
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : passage interrompu (PC éteint, fenêtre fermée ou processus tué : aucune erreur enregistrée)
+
 <!-- passage-pc pc-daily 2026-12-08T15:00:42.363925+00:00 -->
 ## Passage pc-daily — 2026-12-08 16:00 (Paris)
 

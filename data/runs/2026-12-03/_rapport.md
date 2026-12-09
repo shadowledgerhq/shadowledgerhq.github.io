@@ -1,4 +1,8 @@
-# Rapport — semaine 2026-12-03 — passage classement — 2026-12-09 08:47 (Paris)
+# Rapport — semaine 2026-12-03 — passage pc-daily — 2026-12-08 13:00 (Paris)
+
+- **Passage complet : non** (passage interrompu (PC éteint, fenêtre fermée ou processus tué : aucune erreur enregistrée))
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : passage interrompu (PC éteint, fenêtre fermée ou processus tué : aucune erreur enregistrée)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
