@@ -16,7 +16,7 @@ _Mis à jour le 09/12 09:01 (Paris). Page automatique : ne pas modifier. Guide :
 ## pc lycée (renfort)
 - Dernière activité : 09/12 09:01 (il y a 0 min)
 - Prochain passage attendu : 09/12 11:00 (Paris)
-- Dernier passage : début 09/12 09:00, fin 09/12 09:01 (Paris) ; poussé sur GitHub : oui
+- Dernier passage : début 09/12 09:01, fin 09/12 09:01 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 0 ; lues 0 — rien lu : file vide (aucune vidéo à lire)
 - Erreurs du dernier passage : aucune
 
