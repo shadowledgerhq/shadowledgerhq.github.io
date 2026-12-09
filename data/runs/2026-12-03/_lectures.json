@@ -8266,121 +8266,6 @@
     ]
   },
   {
-    "video_id": "iveoZnBss6I",
-    "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
-    "channel_title": "HS Retro Gaming",
-    "published_at": "2026-12-09T06:00:35Z",
-    "lang": "en-US",
-    "mode": "gb",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 180,
-    "stage": null,
-    "team": null,
-    "score": null,
-    "score_source": null,
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "ecran": "combat_sans_chrono",
-      "hud_points": 1862144564,
-      "hud_rage_count": 15,
-      "separateur_perdu": false,
-      "elements_hud": [
-        "fire",
-        "wind",
-        null
-      ]
-    },
-    "notes": []
-  },
-  {
-    "video_id": "iveoZnBss6I",
-    "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
-    "channel_title": "HS Retro Gaming",
-    "published_at": "2026-12-09T06:00:35Z",
-    "lang": "en-US",
-    "mode": "gb",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": 2363376756,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 234,
-    "stage": null,
-    "team": null,
-    "score": null,
-    "score_source": null,
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "ecran": "combat",
-      "hud_points": 2363376756,
-      "chrono_hud": 0.91,
-      "separateur_perdu": true,
-      "hud_rage_count": 16,
-      "elements_hud": [
-        "dark",
-        null,
-        "fire"
-      ],
-      "t_debut": 50,
-      "t_fin": 234,
-      "elements_hud_par_t": {
-        "50": [
-          "fire",
-          "wind",
-          null
-        ],
-        "60": [
-          "fire",
-          "wind",
-          null
-        ],
-        "70": [
-          "fire",
-          "wind",
-          null
-        ],
-        "150": [
-          "fire",
-          "wind",
-          null
-        ],
-        "170": [
-          "fire",
-          "wind",
-          null
-        ],
-        "200": [
-          "dark",
-          null,
-          "fire"
-        ],
-        "232": [
-          "dark",
-          null,
-          "fire"
-        ],
-        "234": [
-          "dark",
-          null,
-          "fire"
-        ]
-      },
-      "damage_exact": false,
-      "damage_source": "hud"
-    },
-    "notes": [
-      "HUD : Boss Rage Count x16, chrono 0.91"
-    ]
-  },
-  {
     "video_id": "3RSKjFxcjAo",
     "channel_id": "UCXeHUviylBa-oaWln1cGBXQ",
     "channel_title": "The Phoenix Domain",
@@ -8518,6 +8403,121 @@
     },
     "notes": [
       "HUD : Boss Rage Count x149, chrono 3.5"
+    ]
+  },
+  {
+    "video_id": "iveoZnBss6I",
+    "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
+    "channel_title": "HS Retro Gaming",
+    "published_at": "2026-12-09T06:00:35Z",
+    "lang": "en-US",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 180,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat_sans_chrono",
+      "hud_points": 1862144564,
+      "hud_rage_count": 15,
+      "separateur_perdu": false,
+      "elements_hud": [
+        "fire",
+        "wind",
+        null
+      ]
+    },
+    "notes": []
+  },
+  {
+    "video_id": "iveoZnBss6I",
+    "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
+    "channel_title": "HS Retro Gaming",
+    "published_at": "2026-12-09T06:00:35Z",
+    "lang": "en-US",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 2363376756,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 234,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat",
+      "hud_points": 2363376756,
+      "chrono_hud": 0.91,
+      "separateur_perdu": true,
+      "hud_rage_count": 16,
+      "elements_hud": [
+        "dark",
+        null,
+        "fire"
+      ],
+      "t_debut": 50,
+      "t_fin": 234,
+      "elements_hud_par_t": {
+        "50": [
+          "fire",
+          "wind",
+          null
+        ],
+        "60": [
+          "fire",
+          "wind",
+          null
+        ],
+        "70": [
+          "fire",
+          "wind",
+          null
+        ],
+        "150": [
+          "fire",
+          "wind",
+          null
+        ],
+        "170": [
+          "fire",
+          "wind",
+          null
+        ],
+        "200": [
+          "dark",
+          null,
+          "fire"
+        ],
+        "232": [
+          "dark",
+          null,
+          "fire"
+        ],
+        "234": [
+          "dark",
+          null,
+          "fire"
+        ]
+      },
+      "damage_exact": false,
+      "damage_source": "hud"
+    },
+    "notes": [
+      "HUD : Boss Rage Count x16, chrono 0.91"
     ]
   }
 ]

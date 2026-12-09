@@ -16620,7 +16620,7 @@
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "pc": {
       "tri2": "fait",
@@ -16634,11 +16634,27 @@
         234
       ],
       "palier_suite": [],
-      "results_lus": [],
+      "results_lus": [
+        [
+          234,
+          252
+        ]
+      ],
       "hud_amont": [],
-      "tri3": "a_faire",
+      "tri3": "fait",
       "date": "2026-12-09",
-      "tri4": "a_faire"
+      "tri4": "fait",
+      "hauteurs": [
+        144,
+        180,
+        240,
+        360,
+        480,
+        720,
+        1080
+      ],
+      "fin_dense": true,
+      "balayage": true
     },
     "relecture": "2026-12-09",
     "relecture_manuelle": 13
