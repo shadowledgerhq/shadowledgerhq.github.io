@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-03 — passage classement — 2026-12-09 16:01 (Paris)
+# Rapport — semaine 2026-12-03 — passage daily — 2026-12-09 18:19 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -16,10 +16,12 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Conflit git résolu automatiquement
 - Relectures posées (règles plus anciennes, top 10 provisoire sans Results lu) : ib33fX1kB_Q (manuelle)
 
-- Semaine : 29 en cours (dont 0 pour le PC), 20 terminée(s), 166 rejetée(s)
-- Classements : bot 1, gb 13, poc 3
+- Quota : 1553 unités
+- Ce passage : 10 vidéo(s) nouvelle(s), 0 rejetée(s), 1 score(s) provisoire(s)
+- Semaine : 39 en cours (dont 10 pour le PC), 20 terminée(s), 166 rejetée(s)
+- Classements : bot 1, gb 14, poc 3
 
-## À vérifier (12)
+## À vérifier (13)
 - gb · Willian · 407 · wJ6zC6RxXow · contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); contrôle sans Hunter Rank : Player's Score illisible; RC cohérent avec les dégâts (attendu ≈ 205); run 1/2 (RC 205) : promu sûr (preuves convergentes v54) : RC 205 = titre/description + RC lu à l'écran (1 image(s)) + courbe RC/dégâts (attendu ≈ 205) ; ligne à vérifier car l'autre run n'est pas confirmée; écart OCR zone/image : rage_count; lecture fusionnée (2 images); contrôle sans Hunter Rank : Final Score 83390098061180 hors de [Points HUD 78971027846451 ; × 1.02]; RC cohérent avec les dégâts (attendu ≈ 202); run 2/2 (RC 202) : promu sûr (preuves convergentes v54) : RC 202 = titre/description + RC lu à l'écran (2 image(s)) + courbe RC/dégâts (attendu ≈ 202) ; ligne à vérifier car l'autre run n'est pas confirmée; élément associé titre + chasseurs; à vérifier : dégâts exacts manquants run 1/2 (RC 205) : Final Score lu (1 image) sans somme de contrôle (Player's Score illisible); run 2/2 (RC 202) : exact : Final Score lu sur 2 images
 - gb · ZORO · 389 · tpH_Im-EsZc · RC du titre seul : aucune lecture exploitable de l'écran Results (à vérifier, jamais sûr); format non standard; RC rejeté du vote (inférieur au RC du HUD 26) : 4; lecture fusionnée (3 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); contrôle sans Hunter Rank : Player's Score illisible; RC cohérent avec les dégâts (attendu ≈ 191); groupes distingués par le titre (Dark / Fire)
 - gb · SNG · 386 · rKg3N0mbB1s · Final Score implausible écarté : 90696962246; dégâts run 1 inconnus : Final Score lu tronqué (…90 696 962 246, 11 chiffres), HUD à 0,94 s = 52 453 301 289 950 donc Final Score ≥ 52,45 T ; ne pas additionner; lecture fusionnée (5 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score illisible; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; run 1/2 (RC 195) : promu sûr (preuves convergentes v54) : RC 195 sur 4 images + RC 195 + RC 191 de l'autre run = 386 du titre/description + dégâts du HUD de fin ≥ 52.45 T compatibles avec la courbe RC/dégâts ; ligne à vérifier car l'autre run n'est pas confirmée; écart OCR zone/image : rage_count; lecture fusionnée (10 images); conflit de lecture : hunter_rank_6; RC cohérent avec les dégâts (attendu ≈ 191); run 2/2 (RC 191) : promu sûr (preuves convergentes v54) : RC 191 sur 10 images + Final Score sur 10 images + courbe RC/dégâts (attendu ≈ 191) ; ligne à vérifier car l'autre run n'est pas confirmée; élément associé titre + chasseurs; à vérifier : dégâts exacts manquants run 1/2 (RC 195) : dégâts non lus; run 2/2 (RC 191) : exact : Final Score lu sur 10 images
@@ -27,6 +29,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - gb · Eden(이든) · 351 · JFo8vlAR5ac · lecture fusionnée (3 images); contrôle GB : somme 21176041262288 ≠ Final Score 21276041261888; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Hunter Rank lus non décroissants; RC cohérent avec les dégâts (attendu ≈ 178); run 1/2 (RC 178) : promu sûr (preuves convergentes v54) : RC 178 = titre/description + RC lu à l'écran (2 image(s)) + courbe RC/dégâts (attendu ≈ 178) + Final Score sur 2 images, somme GB discordante de 0.47 % ; ligne à vérifier car l'autre run n'est pas confirmée; écart OCR zone/image : rage_count; somme exacte par gabarits de chiffres : Final Score 16123960962213 (1 combinaison exacte) ; 4 image(s) gardée(s); RC cohérent avec les dégâts (attendu ≈ 173); élément associé titre + chasseurs; à vérifier : dégâts exacts manquants run 1/2 (RC 178) : somme Player's Score + Hunter Rank ≠ Final Score
 - gb · Black Thunder X · 189 · CKnyudAGR8w · format non standard; dégâts inconnus : Final Score illisible ; HUD déduit à t=195 (chrono 0,33) = 40 047 997 691 312, donc ≥ 40,05 T (non exact); lecture fusionnée (3 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score illisible; contrôle sans Hunter Rank : Play Time illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); une seule run trouvée; écart improbable : à confirmer par l'écran
 - gb · INVINCIBLE_YT · 179 · zexSejrqnmM · bandes noires : zones recalées; écart OCR zone/image : player_score; écart OCR zone/image : final_score; écart OCR zone/image : rage_count; écart OCR zone/image : stage; RC rejeté du vote (inférieur au RC du HUD 154) : 2; RC rejeté du vote (inférieur au RC du HUD 154) : 51; lecture fusionnée (8 images); conflit de lecture : hunter_rank_5; RC cohérent avec les dégâts (attendu ≈ 179); une seule run trouvée; écart improbable : à confirmer par l'écran
+- gb · The Phoenix Domain · 120 · 3RSKjFxcjAo · score provisoire (titre) : 120 RC; autres candidats : 113 RC; description : 113 RC; une seule run trouvée; écart improbable : à confirmer par l'écran
 - gb · HS Retro Gaming · 30 · ElBavHJE_zE · écart OCR zone/image : player_score; lecture fusionnée (6 images); conflit de lecture : hunter_rank_6; une seule run trouvée; écart improbable : à confirmer par l'écran
 - poc · SNG · 16800000 · w-tQkCqCdhg · palier et % du titre
 - poc · LATOYA Gaming · 16000000 · CBmiOAp2mo0 · palier du titre : rang prudent
@@ -44,4 +47,4 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- semaine 2026-11-26 en attente de gel (passage PC hebdomadaire)
