@@ -54,3 +54,7 @@ Page automatique (ne pas modifier), mise à jour 2 fois par jour et à chaque no
 - **Erreurs du dernier passage** : « aucune » attendu.
 - **Verrous** : vidéos en cours de lecture ; un verrou bloqué (PC éteint en route) se libère seul après 90 min.
 - **Jeton YouTube** : libre ou pris (un seul PC télécharge à la fois ; voir anti-bot).
+
+## PC resté muet (09/12)
+
+Double-clic sur `outils-pc\12_diagnostic_arret.bat` : rassemble les arrêts/redémarrages Windows, les tâches planifiées et la fin de `logs\pc.log`, puis l'envoie au dépôt (`docs/essais/diagnostic/`). Rien à copier. Les notes `data/pcs/pc-*.json` portent aussi `uptime_h` (heures depuis le démarrage de Windows : une valeur petite après un silence = redémarrage, souvent une mise à jour).
