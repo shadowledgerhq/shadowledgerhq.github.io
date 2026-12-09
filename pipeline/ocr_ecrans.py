@@ -247,7 +247,7 @@ def detecter(texte, config=None):
         return "gb_results_partiel"
     if "final score" in bas and ("hunter rank" in bas or "your points have been registered" in bas):
         return "gb_results"
-    cp0 = compact(t)
+    cp0 = compact(t).replace("'", "").replace("’", "").replace("‘", "")      # 09/12 : « Player's Score » avec apostrophe (iveoZnBss6I t=252, Results sans Successor jamais reconnu)
     if "hunterrank" in cp0 and ("playersscore" in cp0 or "successorscore" in cp0):
         # v37.2 : « Final Score » masqué par le bandeau « New Record Achieved! » (CnFBmHEzZww, nouveau boss Dargo, ligne
         # Successor Score) : Results reconnu par ses autres libellés, valeurs lues par zones (jamais `sûr` sans le Final Score).

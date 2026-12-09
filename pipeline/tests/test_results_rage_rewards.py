@@ -13,3 +13,9 @@ def test_results_sous_popup_rage_rewards():
 
 def test_rage_rewards_seul_inchange():
     assert ocr_ecrans.detecter("Rage Rewards") is None
+
+
+def test_results_player_s_score_avec_apostrophe():
+    """iveoZnBss6I t=252 : « Player's Score » (apostrophe) + « Hunter Rank » ; Results sans ligne Successor."""
+    t = open(Path(__file__).resolve().parents[2] / "docs/essais/ocr/iveoZnBss6I_tri3_252.txt", encoding="utf-8").read()
+    assert ocr_ecrans.detecter(t) == "gb_results_partiel"
