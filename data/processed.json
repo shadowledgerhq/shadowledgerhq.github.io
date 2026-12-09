@@ -15972,26 +15972,17 @@
     "first_seen": "2026-12-08",
     "updated_at": "2026-12-09",
     "last_tri": 4,
-    "status": "termine",
+    "status": "en_cours",
     "modes": [
       "gb"
     ],
-    "pc_needed": false,
+    "pc_needed": true,
     "regles": 21,
     "pc": {
-      "results_lus": [
-        [
-          618,
-          627
-        ],
-        [
-          606,
-          627
-        ]
-      ],
+      "results_lus": [],
       "palier_suite": [],
-      "tri3": "fait",
-      "tri4": "fait",
+      "tri3": "a_faire",
+      "tri4": "a_faire",
       "tri2": "fait",
       "hauteurs": [
         144,
@@ -16010,32 +16001,11 @@
       "hud_suite": [
         606
       ],
-      "results_vides": [
-        [
-          166,
-          196
-        ],
-        [
-          211,
-          241
-        ],
-        [
-          243,
-          273
-        ],
-        [
-          274,
-          304
-        ],
-        [
-          365,
-          395
-        ]
-      ],
-      "fin_dense": true,
       "hud_amont": [],
       "date": "2026-12-09"
-    }
+    },
+    "relecture": "2026-12-09",
+    "relecture_manuelle": 11
   },
   "R4bq9iBMwU4": {
     "week": "2026-12-03",
@@ -16407,14 +16377,14 @@
     "channel_id": "UCrQKC1beb8P4R9OQuoEcQyA",
     "published_at": "2026-12-08T13:19:05Z",
     "first_seen": "2026-12-08",
-    "updated_at": "2026-12-08",
-    "last_tri": 1,
+    "updated_at": "2026-12-09",
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "bot",
       "gb"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "pc": {
       "tri2": "fait",
@@ -16422,10 +16392,39 @@
       "palier_suite": [],
       "results_lus": [],
       "hud_amont": [],
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "essais": 1,
-      "tri3": "partiel",
-      "sous_titres": "inutile"
+      "tri3": "fait",
+      "sous_titres": "inutile",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "ecran_jeu": true,
+      "results_vides": [
+        [
+          348,
+          378
+        ],
+        [
+          402,
+          432
+        ],
+        [
+          724,
+          754
+        ],
+        [
+          762,
+          792
+        ]
+      ],
+      "fin_dense": true,
+      "balayage": true,
+      "tri4": "fait",
+      "rotation": "fait",
+      "rotation_version": 11,
+      "libelles_inconnus": "ko"
     }
   },
   "XN-mF81ZMOU": {
