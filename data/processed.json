@@ -15986,10 +15986,15 @@
     "pc_needed": true,
     "regles": 21,
     "pc": {
-      "results_lus": [],
+      "results_lus": [
+        [
+          618,
+          627
+        ]
+      ],
       "palier_suite": [],
-      "tri3": "a_faire",
-      "tri4": "a_faire",
+      "tri3": "fait",
+      "tri4": "partiel",
       "tri2": "fait",
       "hauteurs": [
         144,
@@ -16009,7 +16014,32 @@
         606
       ],
       "hud_amont": [],
-      "date": "2026-12-09"
+      "date": "2026-12-09",
+      "libelles_inconnus_t": [],
+      "results_vides": [
+        [
+          166,
+          196
+        ],
+        [
+          211,
+          241
+        ],
+        [
+          243,
+          273
+        ],
+        [
+          274,
+          304
+        ],
+        [
+          365,
+          395
+        ]
+      ],
+      "fin_dense": true,
+      "essais": 1
     },
     "relecture": "2026-12-09",
     "relecture_manuelle": 15
