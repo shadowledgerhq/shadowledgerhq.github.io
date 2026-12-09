@@ -386,3 +386,11 @@ hint: See the
 - Résumé GB : iveoZnBss6I · HS Retro Gaming · Results lu (250-252 s) · 24 RC sûr · fire
 - Résumé GB : HvB4XE1hZPE · aucun Results lu · pas classée
 - Résumé GB : 5zOY-Fwtalw · aucun Results lu · pas classée
+
+<!-- passage-pc pc-daily 2026-12-09T21:13:43.163398+00:00 -->
+## Passage pc-daily — 2026-12-09 22:13 (Paris)
+
+- **Passage complet : non** (crash : AttributeError : 'NoneType' object has no attribute 'get')
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : crash : AttributeError : 'NoneType' object has no attribute 'get'
+- Lancement : planificateur
