@@ -14,7 +14,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
 - Sous-titres en attente : 0 avant la règle → 0 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 
-- Semaine : 55 en cours (dont 55 pour le PC), 0 terminée(s), 8 rejetée(s)
+- Semaine : 54 en cours (dont 54 pour le PC), 0 terminée(s), 9 rejetée(s)
 - Classements : gb 5
 
 ## À vérifier (5)
