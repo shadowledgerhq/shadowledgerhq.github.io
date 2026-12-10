@@ -17173,12 +17173,12 @@
     "published_at": "2026-12-10T02:31:52Z",
     "first_seen": "2026-12-10",
     "updated_at": "2026-12-10",
-    "last_tri": 1,
+    "last_tri": 4,
     "status": "termine",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "pc": {
       "tri2": "fait",
@@ -18131,39 +18131,6 @@
     "published_at": "2026-12-10T03:30:06Z",
     "first_seen": "2026-12-10",
     "updated_at": "2026-12-10",
-    "last_tri": 3,
-    "status": "en_cours",
-    "modes": [
-      "gb"
-    ],
-    "pc_needed": true,
-    "regles": 21,
-    "pc": {
-      "tri2": "fait",
-      "image_taille": [
-        1920,
-        1080
-      ],
-      "libelles_inconnus_t": [],
-      "ecran_jeu": true,
-      "hud_suite": [],
-      "palier_suite": [],
-      "results_lus": [],
-      "hud_amont": [],
-      "tri3": "a_faire",
-      "date": "2026-12-10",
-      "essais": 1,
-      "tri4": "a_faire"
-    },
-    "relecture": "2026-12-10",
-    "relecture_manuelle": 16
-  },
-  "Z3_sgTPYl8Q": {
-    "week": "2026-12-10",
-    "channel_id": "UCSx0SlRx3qV3ubhPnEY4cqA",
-    "published_at": "2026-12-10T00:12:46Z",
-    "first_seen": "2026-12-10",
-    "updated_at": "2026-12-10",
     "last_tri": 4,
     "status": "termine",
     "modes": [
@@ -18179,18 +18146,40 @@
       ],
       "ecran_jeu": true,
       "hud_suite": [
-        344
+        543,
+        1050
       ],
       "palier_suite": [],
-      "results_lus": [],
-      "fin_dense": true,
-      "balayage": true,
+      "results_lus": [
+        [
+          1070,
+          1129
+        ]
+      ],
       "hud_amont": [
-        360
+        562
       ],
       "tri3": "fait",
       "date": "2026-12-10",
-      "tri4": "fait"
-    }
+      "essais": 1,
+      "tri4": "fait",
+      "fin_dense": true
+    },
+    "relecture": "2026-12-10",
+    "relecture_manuelle": 16
+  },
+  "Z3_sgTPYl8Q": {
+    "week": "2026-12-10",
+    "channel_id": "UCSx0SlRx3qV3ubhPnEY4cqA",
+    "published_at": "2026-12-10T00:12:46Z",
+    "first_seen": "2026-12-10",
+    "updated_at": "2026-12-10",
+    "last_tri": 1,
+    "status": "en_cours",
+    "modes": [
+      "gb"
+    ],
+    "pc_needed": true,
+    "regles": 21
   }
 }

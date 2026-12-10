@@ -50,272 +50,6 @@
     ]
   },
   {
-    "video_id": "Z3_sgTPYl8Q",
-    "channel_id": "UCSx0SlRx3qV3ubhPnEY4cqA",
-    "channel_title": "Free Player",
-    "published_at": "2026-12-10T00:12:46Z",
-    "lang": "en",
-    "mode": "gb",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 290,
-    "stage": null,
-    "team": null,
-    "score": null,
-    "score_source": null,
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "ecran": "combat_sans_chrono",
-      "hud_points": 33702535673,
-      "hud_rage_count": null,
-      "separateur_perdu": false,
-      "elements_hud": [
-        null,
-        null,
-        null
-      ]
-    },
-    "notes": []
-  },
-  {
-    "video_id": "Z3_sgTPYl8Q",
-    "channel_id": "UCSx0SlRx3qV3ubhPnEY4cqA",
-    "channel_title": "Free Player",
-    "published_at": "2026-12-10T00:12:46Z",
-    "lang": "en",
-    "mode": "gb",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": 2867785880810,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 344,
-    "stage": null,
-    "team": null,
-    "score": null,
-    "score_source": null,
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "ecran": "combat",
-      "hud_points": 2867785880810,
-      "chrono_hud": 0,
-      "separateur_perdu": false,
-      "hud_rage_count": 98,
-      "elements_hud": [
-        null,
-        null,
-        null
-      ],
-      "t_debut": 40,
-      "t_fin": 344,
-      "elements_hud_par_t": {
-        "40": [
-          null,
-          null,
-          null
-        ],
-        "60": [
-          null,
-          null,
-          null
-        ],
-        "110": [
-          null,
-          null,
-          null
-        ],
-        "120": [
-          null,
-          null,
-          null
-        ],
-        "140": [
-          null,
-          null,
-          null
-        ],
-        "220": [
-          null,
-          null,
-          null
-        ],
-        "260": [
-          null,
-          null,
-          null
-        ],
-        "300": [
-          null,
-          null,
-          null
-        ],
-        "344": [
-          null,
-          null,
-          null
-        ]
-      },
-      "damage_exact": false,
-      "damage_source": "hud"
-    },
-    "notes": [
-      "HUD : Boss Rage Count x98, chrono 0"
-    ]
-  },
-  {
-    "video_id": "Z3_sgTPYl8Q",
-    "channel_id": "UCSx0SlRx3qV3ubhPnEY4cqA",
-    "channel_title": "Free Player",
-    "published_at": "2026-12-10T00:12:46Z",
-    "lang": "en",
-    "mode": "gb",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 360,
-    "stage": null,
-    "team": null,
-    "score": 1,
-    "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "damage_exact": true,
-      "play_time": null,
-      "new_record": true,
-      "player_score": null,
-      "hunter_ranks": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "hunter_ranks_lus": 0,
-      "n_images": 2,
-      "successor_score": null,
-      "successeur_present": false,
-      "gabarits": {
-        "hunter_rank_6": [
-          5948484441
-        ]
-      },
-      "duree_video_s": 395,
-      "votes": {
-        "rage_count": [
-          [
-            1,
-            1
-          ]
-        ]
-      },
-      "rc_images": 1,
-      "final_images": 0,
-      "rc_t": {
-        "1": 360
-      },
-      "sequence": {
-        "rage_count": [
-          [
-            360,
-            1
-          ]
-        ],
-        "final_score": []
-      },
-      "par_t": [
-        [
-          358,
-          {}
-        ],
-        [
-          360,
-          {
-            "rage_count": 1
-          }
-        ]
-      ],
-      "t_debut": 358,
-      "t_fin": 360,
-      "elements_hud_images": [
-        [
-          null,
-          null,
-          null
-        ],
-        [
-          null,
-          null,
-          null
-        ],
-        [
-          null,
-          null,
-          null
-        ],
-        [
-          null,
-          null,
-          null
-        ],
-        [
-          null,
-          null,
-          null
-        ],
-        [
-          null,
-          null,
-          null
-        ],
-        [
-          null,
-          null,
-          null
-        ],
-        [
-          null,
-          null,
-          null
-        ],
-        [
-          null,
-          null,
-          null
-        ],
-        [
-          null,
-          null,
-          null
-        ]
-      ],
-      "elements_hud": [],
-      "hud_rage_count": 98
-    },
-    "notes": [
-      "publiée juste après le reset : semaine précédente ?",
-      "bandes noires : zones recalées",
-      "RC lu par gabarits de chiffres (tesseract vide)",
-      "lecture fusionnée (2 images)",
-      "contrôle sans Hunter Rank : boss illisible",
-      "contrôle sans Hunter Rank : Final Score illisible",
-      "contrôle sans Hunter Rank : Play Time illisible",
-      "contrôle sans Hunter Rank : Rage Count lu sur une seule image",
-      "contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run"
-    ]
-  },
-  {
     "video_id": "415fGv9R0uE",
     "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
     "channel_title": "SNG",
@@ -742,535 +476,6 @@
     ]
   },
   {
-    "video_id": "jmCWHGC3sPs",
-    "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
-    "channel_title": "Debom - Guide King",
-    "published_at": "2026-12-10T03:30:06Z",
-    "lang": "hi",
-    "mode": "gb",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": 17666457294060,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 562,
-    "stage": "Dargo the Horn of the Azure Sea",
-    "team": null,
-    "score": 175,
-    "score_source": "debut-fin",
-    "exact": true,
-    "confidence": "sur",
-    "detail": {
-      "damage_exact": true,
-      "play_time": "03:00",
-      "new_record": false,
-      "player_score": 13585236530216,
-      "hunter_ranks": [
-        2831975756879,
-        728056249966,
-        342925895580,
-        158978940218,
-        13242480562,
-        6041440639
-      ],
-      "hunter_ranks_lus": 6,
-      "n_images": 9,
-      "successor_score": null,
-      "successeur_present": false,
-      "gabarits": {
-        "player_score": [
-          30216,
-          5236530216,
-          13585236530216
-        ],
-        "hunter_rank_1": [
-          2831975756879
-        ],
-        "hunter_rank_2": [
-          249966,
-          728056249966
-        ],
-        "hunter_rank_3": [
-          925895580,
-          342925895580
-        ],
-        "hunter_rank_4": [
-          158978940218
-        ],
-        "hunter_rank_5": [
-          13242480562
-        ],
-        "hunter_rank_6": [
-          6041440639
-        ],
-        "final_score": [
-          17666457294060
-        ]
-      },
-      "duree_video_s": 1187,
-      "votes": {
-        "stage": [
-          [
-            "Dargo the Horn of the Azure Sea",
-            8
-          ]
-        ],
-        "player_score": [
-          [
-            13585236530216,
-            8
-          ]
-        ],
-        "final_score": [
-          [
-            17666457294060,
-            9
-          ]
-        ],
-        "play_time": [
-          [
-            "03:00",
-            9
-          ]
-        ],
-        "hunter_rank_1": [
-          [
-            2831975756879,
-            7
-          ]
-        ],
-        "hunter_rank_2": [
-          [
-            728056243966,
-            3
-          ],
-          [
-            728056249966,
-            1
-          ],
-          [
-            728056243366,
-            1
-          ],
-          [
-            728056245966,
-            1
-          ]
-        ],
-        "hunter_rank_3": [
-          [
-            342925895580,
-            2
-          ],
-          [
-            942925895580,
-            2
-          ],
-          [
-            362925895580,
-            1
-          ]
-        ],
-        "hunter_rank_4": [
-          [
-            158978940218,
-            8
-          ]
-        ],
-        "hunter_rank_5": [
-          [
-            13242480562,
-            9
-          ]
-        ],
-        "hunter_rank_6": [
-          [
-            6041440639,
-            9
-          ]
-        ],
-        "rage_count": [
-          [
-            175,
-            7
-          ]
-        ]
-      },
-      "rc_images": 7,
-      "final_images": 9,
-      "rc_t": {
-        "175": 562
-      },
-      "sequence": {
-        "rage_count": [
-          [
-            562,
-            175
-          ],
-          [
-            563,
-            175
-          ],
-          [
-            564,
-            175
-          ],
-          [
-            567,
-            175
-          ],
-          [
-            568,
-            175
-          ],
-          [
-            569,
-            175
-          ],
-          [
-            571,
-            175
-          ]
-        ],
-        "final_score": [
-          [
-            561,
-            17666457294060
-          ],
-          [
-            562,
-            17666457294060
-          ],
-          [
-            563,
-            17666457294060
-          ],
-          [
-            564,
-            17666457294060
-          ],
-          [
-            567,
-            17666457294060
-          ],
-          [
-            568,
-            17666457294060
-          ],
-          [
-            569,
-            17666457294060
-          ],
-          [
-            570,
-            17666457294060
-          ],
-          [
-            571,
-            17666457294060
-          ]
-        ]
-      },
-      "par_t": [
-        [
-          561,
-          {
-            "stage": "Dargo the Horn of the Azure Sea",
-            "player_score": 13585236530216,
-            "final_score": 17666457294060,
-            "play_time": "03:00",
-            "hunter_rank_1": 2831975756879,
-            "hunter_rank_2": 728056243966,
-            "hunter_rank_3": 342925895580,
-            "hunter_rank_4": 158978940218,
-            "hunter_rank_5": 13242480562,
-            "hunter_rank_6": 6041440639
-          }
-        ],
-        [
-          562,
-          {
-            "stage": "Dargo the Horn of the Azure Sea",
-            "player_score": 13585236530216,
-            "final_score": 17666457294060,
-            "rage_count": 175,
-            "play_time": "03:00",
-            "hunter_rank_1": 2831975756879,
-            "hunter_rank_2": 728056243966,
-            "hunter_rank_3": 942925895580,
-            "hunter_rank_4": 158978940218,
-            "hunter_rank_5": 13242480562,
-            "hunter_rank_6": 6041440639
-          }
-        ],
-        [
-          563,
-          {
-            "stage": "Dargo the Horn of the Azure Sea",
-            "player_score": 13585236530216,
-            "final_score": 17666457294060,
-            "rage_count": 175,
-            "play_time": "03:00",
-            "hunter_rank_5": 13242480562,
-            "hunter_rank_6": 6041440639
-          }
-        ],
-        [
-          564,
-          {
-            "player_score": 13585236530216,
-            "final_score": 17666457294060,
-            "rage_count": 175,
-            "play_time": "03:00",
-            "hunter_rank_4": 158978940218,
-            "hunter_rank_5": 13242480562,
-            "hunter_rank_6": 6041440639
-          }
-        ],
-        [
-          567,
-          {
-            "stage": "Dargo the Horn of the Azure Sea",
-            "player_score": 13585236530216,
-            "final_score": 17666457294060,
-            "rage_count": 175,
-            "play_time": "03:00",
-            "hunter_rank_1": 2831975756879,
-            "hunter_rank_2": 728056243966,
-            "hunter_rank_3": 942925895580,
-            "hunter_rank_4": 158978940218,
-            "hunter_rank_5": 13242480562,
-            "hunter_rank_6": 6041440639
-          }
-        ],
-        [
-          568,
-          {
-            "stage": "Dargo the Horn of the Azure Sea",
-            "player_score": 13585236530216,
-            "final_score": 17666457294060,
-            "rage_count": 175,
-            "play_time": "03:00",
-            "hunter_rank_1": 2831975756879,
-            "hunter_rank_3": 342925895580,
-            "hunter_rank_4": 158978940218,
-            "hunter_rank_5": 13242480562,
-            "hunter_rank_6": 6041440639
-          }
-        ],
-        [
-          569,
-          {
-            "stage": "Dargo the Horn of the Azure Sea",
-            "final_score": 17666457294060,
-            "rage_count": 175,
-            "play_time": "03:00",
-            "hunter_rank_1": 2831975756879,
-            "hunter_rank_2": 728056249966,
-            "hunter_rank_4": 158978940218,
-            "hunter_rank_5": 13242480562,
-            "hunter_rank_6": 6041440639
-          }
-        ],
-        [
-          570,
-          {
-            "stage": "Dargo the Horn of the Azure Sea",
-            "player_score": 13585236530216,
-            "final_score": 17666457294060,
-            "play_time": "03:00",
-            "hunter_rank_1": 2831975756879,
-            "hunter_rank_2": 728056243366,
-            "hunter_rank_4": 158978940218,
-            "hunter_rank_5": 13242480562,
-            "hunter_rank_6": 6041440639
-          }
-        ],
-        [
-          571,
-          {
-            "stage": "Dargo the Horn of the Azure Sea",
-            "player_score": 13585236530216,
-            "final_score": 17666457294060,
-            "rage_count": 175,
-            "play_time": "03:00",
-            "hunter_rank_1": 2831975756879,
-            "hunter_rank_2": 728056245966,
-            "hunter_rank_3": 362925895580,
-            "hunter_rank_4": 158978940218,
-            "hunter_rank_5": 13242480562,
-            "hunter_rank_6": 6041440639
-          }
-        ]
-      ],
-      "t_debut": 561,
-      "t_fin": 571
-    },
-    "notes": [
-      "écart OCR zone/image : player_score",
-      "écart OCR zone/image : final_score",
-      "RC rejeté du vote (hors courbe dégâts, attendu ≈ 174) : 75",
-      "RC de la zone amputé du 1er chiffre : texte entier retenu",
-      "écart OCR zone/image : stage",
-      "somme exacte par gabarits de chiffres : Final Score 17666457294060 (1 combinaison exacte)",
-      "lecture fusionnée (9 images)"
-    ]
-  },
-  {
-    "video_id": "jmCWHGC3sPs",
-    "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
-    "channel_title": "Debom - Guide King",
-    "published_at": "2026-12-10T03:30:06Z",
-    "lang": "hi",
-    "mode": "gb",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": 17666457294060,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 590,
-    "stage": null,
-    "team": 2,
-    "score": 175,
-    "score_source": "record",
-    "exact": true,
-    "confidence": "sur",
-    "detail": {
-      "damage_exact": true,
-      "damage_step": null,
-      "total_score": 17666457294060,
-      "total_rage_count": 175,
-      "challenge_count": 1,
-      "time_left": "4d 8h",
-      "damage_source": "record"
-    },
-    "notes": []
-  },
-  {
-    "video_id": "jmCWHGC3sPs",
-    "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
-    "channel_title": "Debom - Guide King",
-    "published_at": "2026-12-10T03:30:06Z",
-    "lang": "hi",
-    "mode": "gb",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 591,
-    "stage": null,
-    "team": 2,
-    "score": 75,
-    "score_source": "record",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "damage_exact": false,
-      "damage_step": null,
-      "total_score": 17666457294060,
-      "total_rage_count": 175,
-      "challenge_count": 1,
-      "time_left": "4d 8h"
-    },
-    "notes": [
-      "contrôle Personal Record : Total Rage Count ≠ somme des RC des groupes joués (ou illisible)"
-    ]
-  },
-  {
-    "video_id": "jmCWHGC3sPs",
-    "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
-    "channel_title": "Debom - Guide King",
-    "published_at": "2026-12-10T03:30:06Z",
-    "lang": "hi",
-    "mode": "gb",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 1165,
-    "stage": null,
-    "team": 1,
-    "score": 182,
-    "score_source": "record",
-    "exact": true,
-    "confidence": "sur",
-    "detail": {
-      "damage_exact": false,
-      "damage_step": null,
-      "total_score": 45240014172059,
-      "total_rage_count": 357,
-      "challenge_count": 2,
-      "time_left": "4d 8h"
-    },
-    "notes": []
-  },
-  {
-    "video_id": "jmCWHGC3sPs",
-    "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
-    "channel_title": "Debom - Guide King",
-    "published_at": "2026-12-10T03:30:06Z",
-    "lang": "hi",
-    "mode": "gb",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": 17660000000000,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 1165,
-    "stage": null,
-    "team": 2,
-    "score": 175,
-    "score_source": "record",
-    "exact": true,
-    "confidence": "sur",
-    "detail": {
-      "damage_exact": false,
-      "damage_step": 10000000000.0,
-      "total_score": 45240014172059,
-      "total_rage_count": 357,
-      "challenge_count": 2,
-      "time_left": "4d 8h"
-    },
-    "notes": []
-  },
-  {
-    "video_id": "jmCWHGC3sPs",
-    "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
-    "channel_title": "Debom - Guide King",
-    "published_at": "2026-12-10T03:30:06Z",
-    "lang": "hi",
-    "mode": "gb",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 1167,
-    "stage": null,
-    "team": 2,
-    "score": 175,
-    "score_source": "record",
-    "exact": true,
-    "confidence": "sur",
-    "detail": {
-      "damage_exact": false,
-      "damage_step": null,
-      "total_score": null,
-      "total_rage_count": 357,
-      "challenge_count": 2,
-      "time_left": "4d 8h"
-    },
-    "notes": []
-  },
-  {
     "video_id": "ueaC--L7nHk",
     "channel_id": "UCWGRUXbXOCgmX1BnHlvCs8A",
     "channel_title": "Raju Bhai  777",
@@ -1542,6 +747,16 @@
       "t_debut": 258.0,
       "t_fin": 263.0,
       "elements_hud_images": [
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
         [
           null,
           null,
@@ -2703,9 +1918,17 @@
           "wind",
           "wind",
           "wind"
+        ],
+        [
+          "wind",
+          "wind",
+          "wind"
         ]
       ],
       "elements_hud": [
+        "wind",
+        "wind",
+        "wind",
         "wind",
         "wind",
         "wind",
@@ -3431,9 +2654,25 @@
           "fire",
           "fire",
           "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
         ]
       ],
       "elements_hud": [
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
         "fire",
         "fire",
         "fire",
@@ -3457,5 +2696,1125 @@
       "somme exacte par gabarits de chiffres : Final Score 21726412162808 (1 combinaison exacte)",
       "lecture fusionnée (3 images)"
     ]
+  },
+  {
+    "video_id": "jmCWHGC3sPs",
+    "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
+    "channel_title": "Debom - Guide King",
+    "published_at": "2026-12-10T03:30:06Z",
+    "lang": "hi",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 350,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat_sans_chrono",
+      "hud_points": 3124620021417,
+      "hud_rage_count": 87,
+      "separateur_perdu": false,
+      "elements_hud": [
+        null,
+        null,
+        null
+      ]
+    },
+    "notes": []
+  },
+  {
+    "video_id": "jmCWHGC3sPs",
+    "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
+    "channel_title": "Debom - Guide King",
+    "published_at": "2026-12-10T03:30:06Z",
+    "lang": "hi",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 543,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat",
+      "hud_points": null,
+      "chrono_hud": 0.52,
+      "separateur_perdu": false,
+      "hud_rage_count": 156,
+      "elements_hud": [
+        null,
+        null,
+        null
+      ],
+      "t_debut": 290,
+      "t_fin": 1052,
+      "elements_hud_par_t": {
+        "290": [
+          null,
+          null,
+          null
+        ],
+        "340": [
+          null,
+          null,
+          null
+        ],
+        "400": [
+          null,
+          null,
+          null
+        ],
+        "410": [
+          null,
+          null,
+          null
+        ],
+        "440": [
+          null,
+          null,
+          null
+        ],
+        "470": [
+          null,
+          null,
+          null
+        ],
+        "510": [
+          null,
+          null,
+          null
+        ],
+        "537": [
+          null,
+          null,
+          null
+        ],
+        "543": [
+          null,
+          null,
+          null
+        ],
+        "830": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "900": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "970": [
+          "fire",
+          "fire",
+          null
+        ],
+        "990": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "1050": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "1051": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "1052": [
+          "fire",
+          "fire",
+          "fire"
+        ]
+      }
+    },
+    "notes": [
+      "HUD : Boss Rage Count x156, chrono 0.52"
+    ]
+  },
+  {
+    "video_id": "jmCWHGC3sPs",
+    "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
+    "channel_title": "Debom - Guide King",
+    "published_at": "2026-12-10T03:30:06Z",
+    "lang": "hi",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 17666457294060,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 562,
+    "stage": "Dargo the Horn of the Azure Sea",
+    "team": null,
+    "score": 175,
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": true,
+      "play_time": "03:00",
+      "new_record": false,
+      "player_score": 13585236530216,
+      "hunter_ranks": [
+        2831975756879,
+        728056249966,
+        342925895580,
+        158978940218,
+        13242480562,
+        6041440639
+      ],
+      "hunter_ranks_lus": 6,
+      "n_images": 9,
+      "successor_score": null,
+      "successeur_present": false,
+      "gabarits": {
+        "player_score": [
+          30216,
+          5236530216,
+          13585236530216
+        ],
+        "hunter_rank_1": [
+          2831975756879
+        ],
+        "hunter_rank_2": [
+          249966,
+          728056249966
+        ],
+        "hunter_rank_3": [
+          925895580,
+          342925895580
+        ],
+        "hunter_rank_4": [
+          158978940218
+        ],
+        "hunter_rank_5": [
+          13242480562
+        ],
+        "hunter_rank_6": [
+          6041440639
+        ],
+        "final_score": [
+          17666457294060
+        ]
+      },
+      "duree_video_s": 1187,
+      "votes": {
+        "stage": [
+          [
+            "Dargo the Horn of the Azure Sea",
+            8
+          ]
+        ],
+        "player_score": [
+          [
+            13585236530216,
+            8
+          ]
+        ],
+        "final_score": [
+          [
+            17666457294060,
+            9
+          ]
+        ],
+        "play_time": [
+          [
+            "03:00",
+            9
+          ]
+        ],
+        "hunter_rank_1": [
+          [
+            2831975756879,
+            7
+          ]
+        ],
+        "hunter_rank_2": [
+          [
+            728056243966,
+            3
+          ],
+          [
+            728056249966,
+            1
+          ],
+          [
+            728056243366,
+            1
+          ],
+          [
+            728056245966,
+            1
+          ]
+        ],
+        "hunter_rank_3": [
+          [
+            342925895580,
+            2
+          ],
+          [
+            942925895580,
+            2
+          ],
+          [
+            362925895580,
+            1
+          ]
+        ],
+        "hunter_rank_4": [
+          [
+            158978940218,
+            8
+          ]
+        ],
+        "hunter_rank_5": [
+          [
+            13242480562,
+            9
+          ]
+        ],
+        "hunter_rank_6": [
+          [
+            6041440639,
+            9
+          ]
+        ],
+        "rage_count": [
+          [
+            175,
+            7
+          ]
+        ]
+      },
+      "rc_images": 7,
+      "final_images": 9,
+      "rc_t": {
+        "175": 562
+      },
+      "sequence": {
+        "rage_count": [
+          [
+            562,
+            175
+          ],
+          [
+            563,
+            175
+          ],
+          [
+            564,
+            175
+          ],
+          [
+            567,
+            175
+          ],
+          [
+            568,
+            175
+          ],
+          [
+            569,
+            175
+          ],
+          [
+            571,
+            175
+          ]
+        ],
+        "final_score": [
+          [
+            561,
+            17666457294060
+          ],
+          [
+            562,
+            17666457294060
+          ],
+          [
+            563,
+            17666457294060
+          ],
+          [
+            564,
+            17666457294060
+          ],
+          [
+            567,
+            17666457294060
+          ],
+          [
+            568,
+            17666457294060
+          ],
+          [
+            569,
+            17666457294060
+          ],
+          [
+            570,
+            17666457294060
+          ],
+          [
+            571,
+            17666457294060
+          ]
+        ]
+      },
+      "par_t": [
+        [
+          561,
+          {
+            "stage": "Dargo the Horn of the Azure Sea",
+            "player_score": 13585236530216,
+            "final_score": 17666457294060,
+            "play_time": "03:00",
+            "hunter_rank_1": 2831975756879,
+            "hunter_rank_2": 728056243966,
+            "hunter_rank_3": 342925895580,
+            "hunter_rank_4": 158978940218,
+            "hunter_rank_5": 13242480562,
+            "hunter_rank_6": 6041440639
+          }
+        ],
+        [
+          562,
+          {
+            "stage": "Dargo the Horn of the Azure Sea",
+            "player_score": 13585236530216,
+            "final_score": 17666457294060,
+            "rage_count": 175,
+            "play_time": "03:00",
+            "hunter_rank_1": 2831975756879,
+            "hunter_rank_2": 728056243966,
+            "hunter_rank_3": 942925895580,
+            "hunter_rank_4": 158978940218,
+            "hunter_rank_5": 13242480562,
+            "hunter_rank_6": 6041440639
+          }
+        ],
+        [
+          563,
+          {
+            "stage": "Dargo the Horn of the Azure Sea",
+            "player_score": 13585236530216,
+            "final_score": 17666457294060,
+            "rage_count": 175,
+            "play_time": "03:00",
+            "hunter_rank_5": 13242480562,
+            "hunter_rank_6": 6041440639
+          }
+        ],
+        [
+          564,
+          {
+            "player_score": 13585236530216,
+            "final_score": 17666457294060,
+            "rage_count": 175,
+            "play_time": "03:00",
+            "hunter_rank_4": 158978940218,
+            "hunter_rank_5": 13242480562,
+            "hunter_rank_6": 6041440639
+          }
+        ],
+        [
+          567,
+          {
+            "stage": "Dargo the Horn of the Azure Sea",
+            "player_score": 13585236530216,
+            "final_score": 17666457294060,
+            "rage_count": 175,
+            "play_time": "03:00",
+            "hunter_rank_1": 2831975756879,
+            "hunter_rank_2": 728056243966,
+            "hunter_rank_3": 942925895580,
+            "hunter_rank_4": 158978940218,
+            "hunter_rank_5": 13242480562,
+            "hunter_rank_6": 6041440639
+          }
+        ],
+        [
+          568,
+          {
+            "stage": "Dargo the Horn of the Azure Sea",
+            "player_score": 13585236530216,
+            "final_score": 17666457294060,
+            "rage_count": 175,
+            "play_time": "03:00",
+            "hunter_rank_1": 2831975756879,
+            "hunter_rank_3": 342925895580,
+            "hunter_rank_4": 158978940218,
+            "hunter_rank_5": 13242480562,
+            "hunter_rank_6": 6041440639
+          }
+        ],
+        [
+          569,
+          {
+            "stage": "Dargo the Horn of the Azure Sea",
+            "final_score": 17666457294060,
+            "rage_count": 175,
+            "play_time": "03:00",
+            "hunter_rank_1": 2831975756879,
+            "hunter_rank_2": 728056249966,
+            "hunter_rank_4": 158978940218,
+            "hunter_rank_5": 13242480562,
+            "hunter_rank_6": 6041440639
+          }
+        ],
+        [
+          570,
+          {
+            "stage": "Dargo the Horn of the Azure Sea",
+            "player_score": 13585236530216,
+            "final_score": 17666457294060,
+            "play_time": "03:00",
+            "hunter_rank_1": 2831975756879,
+            "hunter_rank_2": 728056243366,
+            "hunter_rank_4": 158978940218,
+            "hunter_rank_5": 13242480562,
+            "hunter_rank_6": 6041440639
+          }
+        ],
+        [
+          571,
+          {
+            "stage": "Dargo the Horn of the Azure Sea",
+            "player_score": 13585236530216,
+            "final_score": 17666457294060,
+            "rage_count": 175,
+            "play_time": "03:00",
+            "hunter_rank_1": 2831975756879,
+            "hunter_rank_2": 728056245966,
+            "hunter_rank_3": 362925895580,
+            "hunter_rank_4": 158978940218,
+            "hunter_rank_5": 13242480562,
+            "hunter_rank_6": 6041440639
+          }
+        ]
+      ],
+      "t_debut": 561,
+      "t_fin": 571,
+      "elements_hud_images": [
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ]
+      ],
+      "elements_hud": [],
+      "hud_rage_count": 156
+    },
+    "notes": [
+      "écart OCR zone/image : player_score",
+      "écart OCR zone/image : final_score",
+      "RC rejeté du vote (hors courbe dégâts, attendu ≈ 174) : 75",
+      "RC de la zone amputé du 1er chiffre : texte entier retenu",
+      "écart OCR zone/image : stage",
+      "somme exacte par gabarits de chiffres : Final Score 17666457294060 (1 combinaison exacte)",
+      "lecture fusionnée (9 images)"
+    ]
+  },
+  {
+    "video_id": "jmCWHGC3sPs",
+    "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
+    "channel_title": "Debom - Guide King",
+    "published_at": "2026-12-10T03:30:06Z",
+    "lang": "hi",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 17666457294060,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 590,
+    "stage": null,
+    "team": 2,
+    "score": 175,
+    "score_source": "record",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": true,
+      "damage_step": null,
+      "total_score": 17666457294060,
+      "total_rage_count": 175,
+      "challenge_count": 1,
+      "time_left": "4d 8h",
+      "damage_source": "record"
+    },
+    "notes": []
+  },
+  {
+    "video_id": "jmCWHGC3sPs",
+    "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
+    "channel_title": "Debom - Guide King",
+    "published_at": "2026-12-10T03:30:06Z",
+    "lang": "hi",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 591,
+    "stage": null,
+    "team": 2,
+    "score": 75,
+    "score_source": "record",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "damage_exact": false,
+      "damage_step": null,
+      "total_score": 17666457294060,
+      "total_rage_count": 175,
+      "challenge_count": 1,
+      "time_left": "4d 8h"
+    },
+    "notes": [
+      "contrôle Personal Record : Total Rage Count ≠ somme des RC des groupes joués (ou illisible)"
+    ]
+  },
+  {
+    "video_id": "jmCWHGC3sPs",
+    "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
+    "channel_title": "Debom - Guide King",
+    "published_at": "2026-12-10T03:30:06Z",
+    "lang": "hi",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 27573556877999,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 1070,
+    "stage": "Dargo the Horn of the Azure Sea",
+    "team": null,
+    "score": 182,
+    "score_source": "video-complete",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": true,
+      "play_time": "03:00",
+      "new_record": false,
+      "player_score": 8232983036873,
+      "hunter_ranks": [
+        14494372435995,
+        2498011371123,
+        732073573550,
+        627780247509,
+        518659997608,
+        403858400770
+      ],
+      "hunter_ranks_lus": 6,
+      "n_images": 6,
+      "successor_score": 65817814571,
+      "successeur_present": true,
+      "gabarits": {
+        "hunter_rank_5": [
+          247509,
+          627780247,
+          518659997608
+        ],
+        "successor_score": [
+          65817814571
+        ],
+        "player_score": [
+          8232983036873
+        ],
+        "hunter_rank_1": [
+          435995,
+          65817814571,
+          494372435995,
+          14494372435995
+        ],
+        "hunter_rank_2": [
+          2498011371123
+        ],
+        "hunter_rank_3": [
+          732073573550
+        ],
+        "hunter_rank_4": [
+          5091,
+          627780247509
+        ],
+        "final_score": [
+          27573556877999
+        ],
+        "hunter_rank_6": [
+          403858400770
+        ]
+      },
+      "duree_video_s": 1187,
+      "votes": {
+        "successor_score": [
+          [
+            65817814571,
+            3
+          ]
+        ],
+        "rage_count": [
+          [
+            182,
+            5
+          ]
+        ],
+        "play_time": [
+          [
+            "03:00",
+            6
+          ]
+        ],
+        "hunter_rank_4": [
+          [
+            3043000,
+            1
+          ],
+          [
+            627780247509,
+            3
+          ]
+        ],
+        "hunter_rank_5": [
+          [
+            10247509,
+            1
+          ],
+          [
+            518659997608,
+            3
+          ],
+          [
+            627780247,
+            1
+          ]
+        ],
+        "stage": [
+          [
+            "Dargo the Horn of the Azure Sea",
+            2
+          ]
+        ],
+        "player_score": [
+          [
+            8232983036873,
+            4
+          ]
+        ],
+        "final_score": [
+          [
+            27973996877999,
+            1
+          ],
+          [
+            27573996877999,
+            2
+          ],
+          [
+            27573956877999,
+            1
+          ]
+        ],
+        "hunter_rank_1": [
+          [
+            14494372435995,
+            1
+          ],
+          [
+            14496972495955,
+            1
+          ],
+          [
+            65817814571,
+            1
+          ]
+        ],
+        "hunter_rank_2": [
+          [
+            2498011371123,
+            3
+          ]
+        ],
+        "hunter_rank_3": [
+          [
+            132073573550,
+            1
+          ],
+          [
+            732073573550,
+            2
+          ],
+          [
+            14494372435995,
+            1
+          ]
+        ],
+        "hunter_rank_6": [
+          [
+            403858400770,
+            3
+          ],
+          [
+            519659997,
+            1
+          ]
+        ]
+      },
+      "rc_images": 5,
+      "final_images": 0,
+      "rc_t": {
+        "182": 1070
+      },
+      "sequence": {
+        "rage_count": [
+          [
+            1070,
+            182
+          ],
+          [
+            1071,
+            182
+          ],
+          [
+            1073,
+            182
+          ],
+          [
+            1074,
+            182
+          ],
+          [
+            1076,
+            182
+          ]
+        ],
+        "final_score": [
+          [
+            1071,
+            27973996877999
+          ],
+          [
+            1073,
+            27573996877999
+          ],
+          [
+            1074,
+            27573996877999
+          ],
+          [
+            1076,
+            27573956877999
+          ]
+        ]
+      },
+      "par_t": [
+        [
+          1070,
+          {
+            "successor_score": 65817814571,
+            "rage_count": 182,
+            "play_time": "03:00",
+            "hunter_rank_4": 3043000,
+            "hunter_rank_5": 10247509
+          }
+        ],
+        [
+          1071,
+          {
+            "stage": "Dargo the Horn of the Azure Sea",
+            "player_score": 8232983036873,
+            "successor_score": 65817814571,
+            "final_score": 27973996877999,
+            "rage_count": 182,
+            "play_time": "03:00",
+            "hunter_rank_1": 14494372435995,
+            "hunter_rank_2": 2498011371123,
+            "hunter_rank_3": 132073573550,
+            "hunter_rank_4": 627780247509,
+            "hunter_rank_5": 518659997608,
+            "hunter_rank_6": 403858400770
+          }
+        ],
+        [
+          1072,
+          {
+            "play_time": "03:00",
+            "hunter_rank_5": 627780247,
+            "hunter_rank_6": 519659997
+          }
+        ],
+        [
+          1073,
+          {
+            "player_score": 8232983036873,
+            "successor_score": 65817814571,
+            "final_score": 27573996877999,
+            "rage_count": 182,
+            "play_time": "03:00",
+            "hunter_rank_2": 2498011371123,
+            "hunter_rank_3": 732073573550,
+            "hunter_rank_4": 627780247509,
+            "hunter_rank_5": 518659997608,
+            "hunter_rank_6": 403858400770
+          }
+        ],
+        [
+          1074,
+          {
+            "player_score": 8232983036873,
+            "final_score": 27573996877999,
+            "rage_count": 182,
+            "play_time": "03:00",
+            "hunter_rank_1": 14496972495955,
+            "hunter_rank_2": 2498011371123,
+            "hunter_rank_3": 732073573550,
+            "hunter_rank_4": 627780247509,
+            "hunter_rank_5": 518659997608,
+            "hunter_rank_6": 403858400770
+          }
+        ],
+        [
+          1076,
+          {
+            "stage": "Dargo the Horn of the Azure Sea",
+            "player_score": 8232983036873,
+            "final_score": 27573956877999,
+            "rage_count": 182,
+            "play_time": "03:00",
+            "hunter_rank_1": 65817814571,
+            "hunter_rank_3": 14494372435995
+          }
+        ]
+      ],
+      "t_debut": 1070,
+      "t_fin": 1076,
+      "elements_hud_images": [
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          null
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ]
+      ],
+      "elements_hud": [
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire"
+      ],
+      "hud_rage_count": 156
+    },
+    "notes": [
+      "bandes noires : zones recalées",
+      "écart OCR zone/image : player_score",
+      "écart OCR zone/image : rage_count",
+      "somme exacte par gabarits de chiffres : Final Score 27573556877999 (1 combinaison exacte)",
+      "lecture fusionnée (6 images)"
+    ]
+  },
+  {
+    "video_id": "jmCWHGC3sPs",
+    "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
+    "channel_title": "Debom - Guide King",
+    "published_at": "2026-12-10T03:30:06Z",
+    "lang": "hi",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 1165,
+    "stage": null,
+    "team": 1,
+    "score": 182,
+    "score_source": "record",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": false,
+      "damage_step": null,
+      "total_score": 45240014172059,
+      "total_rage_count": 357,
+      "challenge_count": 2,
+      "time_left": "4d 8h"
+    },
+    "notes": []
+  },
+  {
+    "video_id": "jmCWHGC3sPs",
+    "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
+    "channel_title": "Debom - Guide King",
+    "published_at": "2026-12-10T03:30:06Z",
+    "lang": "hi",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 17660000000000,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 1165,
+    "stage": null,
+    "team": 2,
+    "score": 175,
+    "score_source": "record",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": false,
+      "damage_step": 10000000000.0,
+      "total_score": 45240014172059,
+      "total_rage_count": 357,
+      "challenge_count": 2,
+      "time_left": "4d 8h"
+    },
+    "notes": []
+  },
+  {
+    "video_id": "jmCWHGC3sPs",
+    "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
+    "channel_title": "Debom - Guide King",
+    "published_at": "2026-12-10T03:30:06Z",
+    "lang": "hi",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 1167,
+    "stage": null,
+    "team": 2,
+    "score": 175,
+    "score_source": "record",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": false,
+      "damage_step": null,
+      "total_score": null,
+      "total_rage_count": 357,
+      "challenge_count": 2,
+      "time_left": "4d 8h"
+    },
+    "notes": []
   }
 ]
