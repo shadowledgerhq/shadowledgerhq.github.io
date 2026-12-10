@@ -74,3 +74,20 @@ Un bloc par passage PC, le plus récent en bas, jamais effacé. Le passage GitHu
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
 - Sous-titres en attente : 0 avant la règle → 0 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+
+<!-- passage-pc pc-daily 2026-12-10T23:01:13.956741+00:00 -->
+## Passage pc-daily — 2026-12-11 00:01 (Paris)
+
+- Top 10 couvert : non (3 vidéos candidates au top 10 restantes)
+- **Passage complet : non** (TqxUu0mjH88 : images : invalid literal for int() with base 10: '390.0')
+- Vidéos traitées ce passage : 4 · en_cours restantes : 5 (dont 3 à traiter par le PC)
+- Erreurs bloquantes : TqxUu0mjH88 : images : invalid literal for int() with base 10: '390.0'
+- Lancement : planificateur
+- Durée du passage : 47 min
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
+- Sous-titres en attente : 10 avant la règle → 5 après (5 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Résumé GB : ESCfpSiU20Y · SlayOnLow · Results lu (295-314 s) · 184 RC sûr · wind
+- Résumé GB : mQb2iDORUmM · Eden(이든) · aucun Results lu · 351 RC à vérifier · fire · somme exacte par gabarits de chiffres : Final Score 21235705069627 (1 combinaison exacte)
+- Résumé GB : 415fGv9R0uE · SNG · Results lu (220-279 s) · 378 RC sûr · fire
+- Résumé GB : AP9GtfuOp10 · aucun Results lu · pas classée
