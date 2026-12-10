@@ -1,33 +1,5 @@
 [
   {
-    "video_id": "zjcfxzxQ6bM",
-    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
-    "channel_title": "RaidenShadow",
-    "published_at": "2026-12-10T02:31:52Z",
-    "lang": "pt-BR",
-    "mode": "gb",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": 21700000000000,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 178,
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "damage_exact": false
-    },
-    "notes": [
-      "publiée juste après le reset : semaine précédente ?",
-      "score provisoire (titre) : Rage: 178"
-    ]
-  },
-  {
     "video_id": "mQb2iDORUmM",
     "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
     "channel_title": "Eden(이든)",
@@ -2859,6 +2831,399 @@
       "contrôle sans Hunter Rank : Final Score illisible",
       "contrôle sans Hunter Rank : Rage Count lu sur une seule image",
       "contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run"
+    ]
+  },
+  {
+    "video_id": "zjcfxzxQ6bM",
+    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
+    "channel_title": "RaidenShadow",
+    "published_at": "2026-12-10T02:31:52Z",
+    "lang": "pt-BR",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 70,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat_sans_chrono",
+      "hud_points": 5594724942071,
+      "hud_rage_count": 114,
+      "separateur_perdu": true,
+      "elements_hud": [
+        "fire",
+        "fire",
+        "fire"
+      ]
+    },
+    "notes": []
+  },
+  {
+    "video_id": "zjcfxzxQ6bM",
+    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
+    "channel_title": "RaidenShadow",
+    "published_at": "2026-12-10T02:31:52Z",
+    "lang": "pt-BR",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 198,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat",
+      "hud_points": 21627808290627,
+      "chrono_hud": 5.65,
+      "separateur_perdu": false,
+      "hud_rage_count": 151,
+      "elements_hud": [
+        "fire",
+        "fire",
+        "fire"
+      ],
+      "t_debut": 8,
+      "t_fin": 198,
+      "elements_hud_par_t": {
+        "160": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "170": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "8": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "198": [
+          "fire",
+          "fire",
+          "fire"
+        ]
+      }
+    },
+    "notes": [
+      "HUD : Boss Rage Count x151, chrono 5.65"
+    ]
+  },
+  {
+    "video_id": "zjcfxzxQ6bM",
+    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
+    "channel_title": "RaidenShadow",
+    "published_at": "2026-12-10T02:31:52Z",
+    "lang": "pt-BR",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 21726412162808,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 213,
+    "stage": "Dargo o Chifre do Mar Azul",
+    "team": null,
+    "score": 178,
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": true,
+      "play_time": "03:00",
+      "new_record": false,
+      "player_score": 8005646494657,
+      "hunter_ranks": [
+        11289527315897,
+        1044281759535,
+        470310267504,
+        452085705626,
+        357143973325,
+        107416646264
+      ],
+      "hunter_ranks_lus": 6,
+      "n_images": 3,
+      "successor_score": null,
+      "successeur_present": false,
+      "gabarits": {
+        "player_score": [
+          5646494657,
+          8005646494657
+        ],
+        "hunter_rank_1": [
+          11289527315897
+        ],
+        "hunter_rank_2": [
+          4281759535,
+          1044281759535
+        ],
+        "hunter_rank_3": [
+          267504,
+          470310267504
+        ],
+        "hunter_rank_4": [
+          452085705626
+        ],
+        "hunter_rank_5": [
+          357143973325
+        ],
+        "hunter_rank_6": [
+          7416646264
+        ],
+        "final_score": [
+          21726412162808
+        ]
+      },
+      "degats_texte": [
+        21700000000000
+      ],
+      "rc_texte": [
+        178
+      ],
+      "duree_video_s": 270,
+      "votes": {
+        "stage": [
+          [
+            "Dargo o Chifre do Mar Azul",
+            3
+          ]
+        ],
+        "player_score": [
+          [
+            8005646494657,
+            3
+          ]
+        ],
+        "final_score": [
+          [
+            21726412162808,
+            3
+          ]
+        ],
+        "rage_count": [
+          [
+            178,
+            3
+          ]
+        ],
+        "play_time": [
+          [
+            "03:00",
+            3
+          ]
+        ],
+        "hunter_rank_1": [
+          [
+            11289527315897,
+            3
+          ]
+        ],
+        "hunter_rank_2": [
+          [
+            1044281759595,
+            1
+          ],
+          [
+            1044281759535,
+            2
+          ]
+        ],
+        "hunter_rank_3": [
+          [
+            470310267504,
+            3
+          ]
+        ],
+        "hunter_rank_4": [
+          [
+            452085705626,
+            3
+          ]
+        ],
+        "hunter_rank_5": [
+          [
+            397143973925,
+            3
+          ]
+        ],
+        "hunter_rank_6": [
+          [
+            107416646264,
+            3
+          ]
+        ]
+      },
+      "rc_images": 3,
+      "final_images": 3,
+      "rc_t": {
+        "178": 213
+      },
+      "sequence": {
+        "rage_count": [
+          [
+            213,
+            178
+          ],
+          [
+            214,
+            178
+          ],
+          [
+            215,
+            178
+          ]
+        ],
+        "final_score": [
+          [
+            213,
+            21726412162808
+          ],
+          [
+            214,
+            21726412162808
+          ],
+          [
+            215,
+            21726412162808
+          ]
+        ]
+      },
+      "par_t": [
+        [
+          213,
+          {
+            "stage": "Dargo o Chifre do Mar Azul",
+            "player_score": 8005646494657,
+            "final_score": 21726412162808,
+            "rage_count": 178,
+            "play_time": "03:00",
+            "hunter_rank_1": 11289527315897,
+            "hunter_rank_2": 1044281759595,
+            "hunter_rank_3": 470310267504,
+            "hunter_rank_4": 452085705626,
+            "hunter_rank_5": 397143973925,
+            "hunter_rank_6": 107416646264
+          }
+        ],
+        [
+          214,
+          {
+            "stage": "Dargo o Chifre do Mar Azul",
+            "player_score": 8005646494657,
+            "final_score": 21726412162808,
+            "rage_count": 178,
+            "play_time": "03:00",
+            "hunter_rank_1": 11289527315897,
+            "hunter_rank_2": 1044281759535,
+            "hunter_rank_3": 470310267504,
+            "hunter_rank_4": 452085705626,
+            "hunter_rank_5": 397143973925,
+            "hunter_rank_6": 107416646264
+          }
+        ],
+        [
+          215,
+          {
+            "stage": "Dargo o Chifre do Mar Azul",
+            "player_score": 8005646494657,
+            "final_score": 21726412162808,
+            "rage_count": 178,
+            "play_time": "03:00",
+            "hunter_rank_1": 11289527315897,
+            "hunter_rank_2": 1044281759535,
+            "hunter_rank_3": 470310267504,
+            "hunter_rank_4": 452085705626,
+            "hunter_rank_5": 397143973925,
+            "hunter_rank_6": 107416646264
+          }
+        ]
+      ],
+      "t_debut": 213,
+      "t_fin": 215,
+      "elements_hud_images": [
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ]
+      ],
+      "elements_hud": [
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire"
+      ],
+      "hud_rage_count": 151
+    },
+    "notes": [
+      "publiée juste après le reset : semaine précédente ?",
+      "somme exacte par gabarits de chiffres : Final Score 21726412162808 (1 combinaison exacte)",
+      "lecture fusionnée (3 images)"
     ]
   }
 ]
