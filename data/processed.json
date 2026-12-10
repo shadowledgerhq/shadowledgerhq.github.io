@@ -17616,10 +17616,13 @@
     "first_seen": "2026-12-10",
     "updated_at": "2026-12-10",
     "last_tri": 1,
-    "status": "en_cours",
+    "status": "rejete",
     "modes": [],
-    "pc_needed": true,
-    "regles": 21
+    "pc_needed": false,
+    "regles": 21,
+    "pc": {
+      "tri2": "fait"
+    }
   },
   "J_T3Ljhre8Y": {
     "week": "2026-12-10",
