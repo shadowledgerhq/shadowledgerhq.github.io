@@ -1,4 +1,8 @@
-# Rapport — semaine 2026-12-10 — passage pc-daily — 2026-12-10 16:00 (Paris)
+# Rapport — semaine 2026-12-10 — passage classement — 2026-12-10 16:01 (Paris)
+
+Dernier passage du PC (`_rapport_pc.md`, recopié) :
+
+## Passage pc-daily — 2026-12-10 16:00 (Paris)
 
 - Top 10 couvert : semaine vide (aucune vidéo candidate)
 - **Passage complet : oui**
