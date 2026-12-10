@@ -1,19 +1,16 @@
 {
  "semaine": "2026-12-10",
  "alertes": [
-  "35 vidéo(s) reportée(s) au prochain passage (limite 25)",
-  "27 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
-  "8 vidéo(s) reportée(s) pour les images (limite 25)",
-  "415fGv9R0uE : images tri 4 partielles (budget 15 min), reprises au prochain passage",
-  "jmCWHGC3sPs : images tri 4 partielles (budget 15 min), reprises au prochain passage",
-  "1oldRAy4fs8 : actualités : aucun écran de jeu, vidéo rejetée"
+  "12 vidéo(s) reportée(s) au prochain passage (limite 25)",
+  "12 vidéo(s) reportée(s) pour les images (limite 25)",
+  "0EfX6y_4l28 : images : invalid literal for int() with base 10: '882.0'"
  ],
  "lectures": [
   {
-   "video_id": "415fGv9R0uE",
-   "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
-   "channel_title": "SNG",
-   "published_at": "2026-12-10T11:47:27Z",
+   "video_id": "uFWycNAo25c",
+   "channel_id": "UCuKvtm3f62VN1_katl-WtsA",
+   "channel_title": "Ahmad1195",
+   "published_at": "2026-12-10T09:36:48Z",
    "lang": "en",
    "mode": "gb",
    "regles": 21,
@@ -22,7 +19,7 @@
    "damage": null,
    "gate": null,
    "hunter_mode": null,
-   "t": 213,
+   "t": 180,
    "stage": null,
    "team": null,
    "score": null,
@@ -31,986 +28,31 @@
    "confidence": "a_verifier",
    "detail": {
     "ecran": "combat_sans_chrono",
-    "hud_points": 43037201852258,
-    "hud_rage_count": 164,
-    "separateur_perdu": false,
-    "elements_hud": [
-     "fire",
-     "fire",
-     "fire"
-    ]
-   },
-   "notes": []
-  },
-  {
-   "video_id": "415fGv9R0uE",
-   "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
-   "channel_title": "SNG",
-   "published_at": "2026-12-10T11:47:27Z",
-   "lang": "en",
-   "mode": "gb",
-   "regles": 21,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": 43780454784216,
-   "gate": null,
-   "hunter_mode": null,
-   "t": 217,
-   "stage": "Dargo the Horn of the Azure Sea",
-   "team": null,
-   "score": 190,
-   "score_source": "debut-fin",
-   "exact": true,
-   "confidence": "sur",
-   "detail": {
-    "damage_exact": true,
-    "play_time": "03:00",
-    "new_record": true,
-    "player_score": 20613305153175,
-    "hunter_ranks": [
-     14887580072571,
-     3706315515289,
-     1438647187079,
-     743940213546,
-     672620276704,
-     618955289651
-    ],
-    "hunter_ranks_lus": 6,
-    "n_images": 8,
-    "successor_score": 1099091076201,
-    "successeur_present": true,
-    "gabarits": {
-     "player_score": [
-      20613305153175
-     ],
-     "hunter_rank_1": [
-      72571,
-      1099091076201,
-      14887580072571
-     ],
-     "hunter_rank_4": [
-      743940213546,
-      3706315515289
-     ],
-     "hunter_rank_5": [
-      8647187079,
-      672620276704
-     ],
-     "final_score": [
-      43780454784216
-     ],
-     "hunter_rank_2": [
-      3706315515289
-     ],
-     "hunter_rank_3": [
-      187079,
-      1438647187079
-     ],
-     "hunter_rank_6": [
-      618955289651
-     ],
-     "successor_score": [
-      1099091076201
-     ]
-    },
-    "rc_texte": [
-     378
-    ],
-    "duree_video_s": 581,
-    "votes": {
-     "stage": [
-      [
-       "Dargo the Horn of the Azure Sea",
-       8
-      ]
-     ],
-     "final_score": [
-      [
-       43780494784216,
-       4
-      ],
-      [
-       43780454784216,
-       4
-      ]
-     ],
-     "rage_count": [
-      [
-       190,
-       8
-      ]
-     ],
-     "play_time": [
-      [
-       "03:00",
-       8
-      ]
-     ],
-     "hunter_rank_3": [
-      [
-       14887580072371,
-       1
-      ],
-      [
-       1438647187079,
-       7
-      ]
-     ],
-     "hunter_rank_4": [
-      [
-       3706315515289,
-       1
-      ],
-      [
-       743940213546,
-       7
-      ]
-     ],
-     "player_score": [
-      [
-       20613305153175,
-       7
-      ]
-     ],
-     "successor_score": [
-      [
-       99091076201,
-       2
-      ]
-     ],
-     "hunter_rank_1": [
-      [
-       14887580072571,
-       3
-      ],
-      [
-       14887580072,
-       1
-      ],
-      [
-       44887580072571,
-       1
-      ]
-     ],
-     "hunter_rank_2": [
-      [
-       3706315515289,
-       7
-      ]
-     ],
-     "hunter_rank_5": [
-      [
-       672620276704,
-       7
-      ]
-     ],
-     "hunter_rank_6": [
-      [
-       618955289651,
-       7
-      ]
-     ]
-    },
-    "rc_images": 8,
-    "final_images": 4,
-    "rc_t": {
-     "190": 217
-    },
-    "sequence": {
-     "rage_count": [
-      [
-       217,
-       190
-      ],
-      [
-       218,
-       190
-      ],
-      [
-       219,
-       190
-      ],
-      [
-       220,
-       190
-      ],
-      [
-       221,
-       190
-      ],
-      [
-       222,
-       190
-      ],
-      [
-       223,
-       190
-      ],
-      [
-       224,
-       190
-      ]
-     ],
-     "final_score": [
-      [
-       217,
-       43780494784216
-      ],
-      [
-       218,
-       43780454784216
-      ],
-      [
-       219,
-       43780454784216
-      ],
-      [
-       220,
-       43780454784216
-      ],
-      [
-       221,
-       43780494784216
-      ],
-      [
-       222,
-       43780494784216
-      ],
-      [
-       223,
-       43780454784216
-      ],
-      [
-       224,
-       43780494784216
-      ]
-     ]
-    },
-    "par_t": [
-     [
-      217,
-      {
-       "stage": "Dargo the Horn of the Azure Sea",
-       "final_score": 43780494784216,
-       "rage_count": 190,
-       "play_time": "03:00",
-       "hunter_rank_3": 14887580072371,
-       "hunter_rank_4": 3706315515289
-      }
-     ],
-     [
-      218,
-      {
-       "stage": "Dargo the Horn of the Azure Sea",
-       "player_score": 20613305153175,
-       "successor_score": 99091076201,
-       "final_score": 43780454784216,
-       "rage_count": 190,
-       "play_time": "03:00",
-       "hunter_rank_1": 14887580072571,
-       "hunter_rank_2": 3706315515289,
-       "hunter_rank_3": 1438647187079,
-       "hunter_rank_4": 743940213546,
-       "hunter_rank_5": 672620276704,
-       "hunter_rank_6": 618955289651
-      }
-     ],
-     [
-      219,
-      {
-       "stage": "Dargo the Horn of the Azure Sea",
-       "player_score": 20613305153175,
-       "final_score": 43780454784216,
-       "rage_count": 190,
-       "play_time": "03:00",
-       "hunter_rank_1": 14887580072571,
-       "hunter_rank_2": 3706315515289,
-       "hunter_rank_3": 1438647187079,
-       "hunter_rank_4": 743940213546,
-       "hunter_rank_5": 672620276704,
-       "hunter_rank_6": 618955289651
-      }
-     ],
-     [
-      220,
-      {
-       "stage": "Dargo the Horn of the Azure Sea",
-       "player_score": 20613305153175,
-       "successor_score": 99091076201,
-       "final_score": 43780454784216,
-       "rage_count": 190,
-       "play_time": "03:00",
-       "hunter_rank_1": 14887580072571,
-       "hunter_rank_2": 3706315515289,
-       "hunter_rank_3": 1438647187079,
-       "hunter_rank_4": 743940213546,
-       "hunter_rank_5": 672620276704,
-       "hunter_rank_6": 618955289651
-      }
-     ],
-     [
-      221,
-      {
-       "stage": "Dargo the Horn of the Azure Sea",
-       "player_score": 20613305153175,
-       "final_score": 43780494784216,
-       "rage_count": 190,
-       "play_time": "03:00",
-       "hunter_rank_1": 14887580072,
-       "hunter_rank_2": 3706315515289,
-       "hunter_rank_3": 1438647187079,
-       "hunter_rank_4": 743940213546,
-       "hunter_rank_5": 672620276704,
-       "hunter_rank_6": 618955289651
-      }
-     ],
-     [
-      222,
-      {
-       "stage": "Dargo the Horn of the Azure Sea",
-       "player_score": 20613305153175,
-       "final_score": 43780494784216,
-       "rage_count": 190,
-       "play_time": "03:00",
-       "hunter_rank_2": 3706315515289,
-       "hunter_rank_3": 1438647187079,
-       "hunter_rank_4": 743940213546,
-       "hunter_rank_5": 672620276704,
-       "hunter_rank_6": 618955289651
-      }
-     ],
-     [
-      223,
-      {
-       "stage": "Dargo the Horn of the Azure Sea",
-       "player_score": 20613305153175,
-       "final_score": 43780454784216,
-       "rage_count": 190,
-       "play_time": "03:00",
-       "hunter_rank_1": 44887580072571,
-       "hunter_rank_2": 3706315515289,
-       "hunter_rank_3": 1438647187079,
-       "hunter_rank_4": 743940213546,
-       "hunter_rank_5": 672620276704,
-       "hunter_rank_6": 618955289651
-      }
-     ],
-     [
-      224,
-      {
-       "stage": "Dargo the Horn of the Azure Sea",
-       "player_score": 20613305153175,
-       "final_score": 43780494784216,
-       "rage_count": 190,
-       "play_time": "03:00",
-       "hunter_rank_2": 3706315515289,
-       "hunter_rank_3": 1438647187079,
-       "hunter_rank_4": 743940213546,
-       "hunter_rank_5": 672620276704,
-       "hunter_rank_6": 618955289651
-      }
-     ]
-    ],
-    "t_debut": 217,
-    "t_fin": 224,
-    "elements_hud_images": [
-     [
-      "fire",
-      "fire",
-      "fire"
-     ]
-    ],
-    "elements_hud": [
-     "fire",
-     "fire",
-     "fire"
-    ]
-   },
-   "notes": [
-    "écart OCR zone/image : final_score",
-    "écart OCR zone/image : rage_count",
-    "écart OCR zone/image : player_score",
-    "écart titre/écran : titre 378",
-    "somme exacte par gabarits de chiffres : Final Score 43780454784216 (1 combinaison exacte)",
-    "lecture fusionnée (8 images)"
-   ]
-  },
-  {
-   "video_id": "jmCWHGC3sPs",
-   "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
-   "channel_title": "Debom - Guide King",
-   "published_at": "2026-12-10T03:30:06Z",
-   "lang": "hi",
-   "mode": "gb",
-   "regles": 21,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": 17666457294060,
-   "gate": null,
-   "hunter_mode": null,
-   "t": 562,
-   "stage": "Dargo the Horn of the Azure Sea",
-   "team": null,
-   "score": 175,
-   "score_source": "debut-fin",
-   "exact": true,
-   "confidence": "sur",
-   "detail": {
-    "damage_exact": true,
-    "play_time": "03:00",
-    "new_record": false,
-    "player_score": 13585236530216,
-    "hunter_ranks": [
-     2831975756879,
-     728056249966,
-     342925895580,
-     158978940218,
-     13242480562,
-     6041440639
-    ],
-    "hunter_ranks_lus": 6,
-    "n_images": 9,
-    "successor_score": null,
-    "successeur_present": false,
-    "gabarits": {
-     "player_score": [
-      30216,
-      5236530216,
-      13585236530216
-     ],
-     "hunter_rank_1": [
-      2831975756879
-     ],
-     "hunter_rank_2": [
-      249966,
-      728056249966
-     ],
-     "hunter_rank_3": [
-      925895580,
-      342925895580
-     ],
-     "hunter_rank_4": [
-      158978940218
-     ],
-     "hunter_rank_5": [
-      13242480562
-     ],
-     "hunter_rank_6": [
-      6041440639
-     ],
-     "final_score": [
-      17666457294060
-     ]
-    },
-    "duree_video_s": 1187,
-    "votes": {
-     "stage": [
-      [
-       "Dargo the Horn of the Azure Sea",
-       8
-      ]
-     ],
-     "player_score": [
-      [
-       13585236530216,
-       8
-      ]
-     ],
-     "final_score": [
-      [
-       17666457294060,
-       9
-      ]
-     ],
-     "play_time": [
-      [
-       "03:00",
-       9
-      ]
-     ],
-     "hunter_rank_1": [
-      [
-       2831975756879,
-       7
-      ]
-     ],
-     "hunter_rank_2": [
-      [
-       728056243966,
-       3
-      ],
-      [
-       728056249966,
-       1
-      ],
-      [
-       728056243366,
-       1
-      ],
-      [
-       728056245966,
-       1
-      ]
-     ],
-     "hunter_rank_3": [
-      [
-       342925895580,
-       2
-      ],
-      [
-       942925895580,
-       2
-      ],
-      [
-       362925895580,
-       1
-      ]
-     ],
-     "hunter_rank_4": [
-      [
-       158978940218,
-       8
-      ]
-     ],
-     "hunter_rank_5": [
-      [
-       13242480562,
-       9
-      ]
-     ],
-     "hunter_rank_6": [
-      [
-       6041440639,
-       9
-      ]
-     ],
-     "rage_count": [
-      [
-       175,
-       7
-      ]
-     ]
-    },
-    "rc_images": 7,
-    "final_images": 9,
-    "rc_t": {
-     "175": 562
-    },
-    "sequence": {
-     "rage_count": [
-      [
-       562,
-       175
-      ],
-      [
-       563,
-       175
-      ],
-      [
-       564,
-       175
-      ],
-      [
-       567,
-       175
-      ],
-      [
-       568,
-       175
-      ],
-      [
-       569,
-       175
-      ],
-      [
-       571,
-       175
-      ]
-     ],
-     "final_score": [
-      [
-       561,
-       17666457294060
-      ],
-      [
-       562,
-       17666457294060
-      ],
-      [
-       563,
-       17666457294060
-      ],
-      [
-       564,
-       17666457294060
-      ],
-      [
-       567,
-       17666457294060
-      ],
-      [
-       568,
-       17666457294060
-      ],
-      [
-       569,
-       17666457294060
-      ],
-      [
-       570,
-       17666457294060
-      ],
-      [
-       571,
-       17666457294060
-      ]
-     ]
-    },
-    "par_t": [
-     [
-      561,
-      {
-       "stage": "Dargo the Horn of the Azure Sea",
-       "player_score": 13585236530216,
-       "final_score": 17666457294060,
-       "play_time": "03:00",
-       "hunter_rank_1": 2831975756879,
-       "hunter_rank_2": 728056243966,
-       "hunter_rank_3": 342925895580,
-       "hunter_rank_4": 158978940218,
-       "hunter_rank_5": 13242480562,
-       "hunter_rank_6": 6041440639
-      }
-     ],
-     [
-      562,
-      {
-       "stage": "Dargo the Horn of the Azure Sea",
-       "player_score": 13585236530216,
-       "final_score": 17666457294060,
-       "rage_count": 175,
-       "play_time": "03:00",
-       "hunter_rank_1": 2831975756879,
-       "hunter_rank_2": 728056243966,
-       "hunter_rank_3": 942925895580,
-       "hunter_rank_4": 158978940218,
-       "hunter_rank_5": 13242480562,
-       "hunter_rank_6": 6041440639
-      }
-     ],
-     [
-      563,
-      {
-       "stage": "Dargo the Horn of the Azure Sea",
-       "player_score": 13585236530216,
-       "final_score": 17666457294060,
-       "rage_count": 175,
-       "play_time": "03:00",
-       "hunter_rank_5": 13242480562,
-       "hunter_rank_6": 6041440639
-      }
-     ],
-     [
-      564,
-      {
-       "player_score": 13585236530216,
-       "final_score": 17666457294060,
-       "rage_count": 175,
-       "play_time": "03:00",
-       "hunter_rank_4": 158978940218,
-       "hunter_rank_5": 13242480562,
-       "hunter_rank_6": 6041440639
-      }
-     ],
-     [
-      567,
-      {
-       "stage": "Dargo the Horn of the Azure Sea",
-       "player_score": 13585236530216,
-       "final_score": 17666457294060,
-       "rage_count": 175,
-       "play_time": "03:00",
-       "hunter_rank_1": 2831975756879,
-       "hunter_rank_2": 728056243966,
-       "hunter_rank_3": 942925895580,
-       "hunter_rank_4": 158978940218,
-       "hunter_rank_5": 13242480562,
-       "hunter_rank_6": 6041440639
-      }
-     ],
-     [
-      568,
-      {
-       "stage": "Dargo the Horn of the Azure Sea",
-       "player_score": 13585236530216,
-       "final_score": 17666457294060,
-       "rage_count": 175,
-       "play_time": "03:00",
-       "hunter_rank_1": 2831975756879,
-       "hunter_rank_3": 342925895580,
-       "hunter_rank_4": 158978940218,
-       "hunter_rank_5": 13242480562,
-       "hunter_rank_6": 6041440639
-      }
-     ],
-     [
-      569,
-      {
-       "stage": "Dargo the Horn of the Azure Sea",
-       "final_score": 17666457294060,
-       "rage_count": 175,
-       "play_time": "03:00",
-       "hunter_rank_1": 2831975756879,
-       "hunter_rank_2": 728056249966,
-       "hunter_rank_4": 158978940218,
-       "hunter_rank_5": 13242480562,
-       "hunter_rank_6": 6041440639
-      }
-     ],
-     [
-      570,
-      {
-       "stage": "Dargo the Horn of the Azure Sea",
-       "player_score": 13585236530216,
-       "final_score": 17666457294060,
-       "play_time": "03:00",
-       "hunter_rank_1": 2831975756879,
-       "hunter_rank_2": 728056243366,
-       "hunter_rank_4": 158978940218,
-       "hunter_rank_5": 13242480562,
-       "hunter_rank_6": 6041440639
-      }
-     ],
-     [
-      571,
-      {
-       "stage": "Dargo the Horn of the Azure Sea",
-       "player_score": 13585236530216,
-       "final_score": 17666457294060,
-       "rage_count": 175,
-       "play_time": "03:00",
-       "hunter_rank_1": 2831975756879,
-       "hunter_rank_2": 728056245966,
-       "hunter_rank_3": 362925895580,
-       "hunter_rank_4": 158978940218,
-       "hunter_rank_5": 13242480562,
-       "hunter_rank_6": 6041440639
-      }
-     ]
-    ],
-    "t_debut": 561,
-    "t_fin": 571
-   },
-   "notes": [
-    "écart OCR zone/image : player_score",
-    "écart OCR zone/image : final_score",
-    "RC rejeté du vote (hors courbe dégâts, attendu ≈ 174) : 75",
-    "RC de la zone amputé du 1er chiffre : texte entier retenu",
-    "écart OCR zone/image : stage",
-    "somme exacte par gabarits de chiffres : Final Score 17666457294060 (1 combinaison exacte)",
-    "lecture fusionnée (9 images)"
-   ]
-  },
-  {
-   "video_id": "jmCWHGC3sPs",
-   "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
-   "channel_title": "Debom - Guide King",
-   "published_at": "2026-12-10T03:30:06Z",
-   "lang": "hi",
-   "mode": "gb",
-   "regles": 21,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": 17666457294060,
-   "gate": null,
-   "hunter_mode": null,
-   "t": 590,
-   "stage": null,
-   "team": 2,
-   "score": 175,
-   "score_source": "record",
-   "exact": true,
-   "confidence": "sur",
-   "detail": {
-    "damage_exact": true,
-    "damage_step": null,
-    "total_score": 17666457294060,
-    "total_rage_count": 175,
-    "challenge_count": 1,
-    "time_left": "4d 8h",
-    "damage_source": "record"
-   },
-   "notes": []
-  },
-  {
-   "video_id": "jmCWHGC3sPs",
-   "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
-   "channel_title": "Debom - Guide King",
-   "published_at": "2026-12-10T03:30:06Z",
-   "lang": "hi",
-   "mode": "gb",
-   "regles": 21,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": null,
-   "gate": null,
-   "hunter_mode": null,
-   "t": 591,
-   "stage": null,
-   "team": 2,
-   "score": 75,
-   "score_source": "record",
-   "exact": false,
-   "confidence": "a_verifier",
-   "detail": {
-    "damage_exact": false,
-    "damage_step": null,
-    "total_score": 17666457294060,
-    "total_rage_count": 175,
-    "challenge_count": 1,
-    "time_left": "4d 8h"
-   },
-   "notes": [
-    "contrôle Personal Record : Total Rage Count ≠ somme des RC des groupes joués (ou illisible)"
-   ]
-  },
-  {
-   "video_id": "jmCWHGC3sPs",
-   "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
-   "channel_title": "Debom - Guide King",
-   "published_at": "2026-12-10T03:30:06Z",
-   "lang": "hi",
-   "mode": "gb",
-   "regles": 21,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": null,
-   "gate": null,
-   "hunter_mode": null,
-   "t": 1165,
-   "stage": null,
-   "team": 1,
-   "score": 182,
-   "score_source": "record",
-   "exact": true,
-   "confidence": "sur",
-   "detail": {
-    "damage_exact": false,
-    "damage_step": null,
-    "total_score": 45240014172059,
-    "total_rage_count": 357,
-    "challenge_count": 2,
-    "time_left": "4d 8h"
-   },
-   "notes": []
-  },
-  {
-   "video_id": "jmCWHGC3sPs",
-   "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
-   "channel_title": "Debom - Guide King",
-   "published_at": "2026-12-10T03:30:06Z",
-   "lang": "hi",
-   "mode": "gb",
-   "regles": 21,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": 17660000000000,
-   "gate": null,
-   "hunter_mode": null,
-   "t": 1165,
-   "stage": null,
-   "team": 2,
-   "score": 175,
-   "score_source": "record",
-   "exact": true,
-   "confidence": "sur",
-   "detail": {
-    "damage_exact": false,
-    "damage_step": 10000000000.0,
-    "total_score": 45240014172059,
-    "total_rage_count": 357,
-    "challenge_count": 2,
-    "time_left": "4d 8h"
-   },
-   "notes": []
-  },
-  {
-   "video_id": "jmCWHGC3sPs",
-   "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
-   "channel_title": "Debom - Guide King",
-   "published_at": "2026-12-10T03:30:06Z",
-   "lang": "hi",
-   "mode": "gb",
-   "regles": 21,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": null,
-   "gate": null,
-   "hunter_mode": null,
-   "t": 1167,
-   "stage": null,
-   "team": 2,
-   "score": 175,
-   "score_source": "record",
-   "exact": true,
-   "confidence": "sur",
-   "detail": {
-    "damage_exact": false,
-    "damage_step": null,
-    "total_score": null,
-    "total_rage_count": 357,
-    "challenge_count": 2,
-    "time_left": "4d 8h"
-   },
-   "notes": []
-  },
-  {
-   "video_id": "ueaC--L7nHk",
-   "channel_id": "UCWGRUXbXOCgmX1BnHlvCs8A",
-   "channel_title": "Raju Bhai  777",
-   "published_at": "2026-12-10T14:28:18Z",
-   "lang": "zxx",
-   "mode": "gb",
-   "regles": 21,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": null,
-   "gate": null,
-   "hunter_mode": null,
-   "t": 90,
-   "stage": null,
-   "team": null,
-   "score": null,
-   "score_source": null,
-   "exact": false,
-   "confidence": "a_verifier",
-   "detail": {
-    "ecran": "combat_sans_chrono",
-    "hud_points": 236096434978,
-    "hud_rage_count": 59,
+    "hud_points": 51257812096538,
+    "hud_rage_count": 167,
     "separateur_perdu": true,
     "elements_hud": [
-     null,
-     null,
-     null
+     "wind",
+     "dark",
+     "wind"
     ]
    },
    "notes": []
   },
   {
-   "video_id": "ueaC--L7nHk",
-   "channel_id": "UCWGRUXbXOCgmX1BnHlvCs8A",
-   "channel_title": "Raju Bhai  777",
-   "published_at": "2026-12-10T14:28:18Z",
-   "lang": "zxx",
+   "video_id": "uFWycNAo25c",
+   "channel_id": "UCuKvtm3f62VN1_katl-WtsA",
+   "channel_title": "Ahmad1195",
+   "published_at": "2026-12-10T09:36:48Z",
+   "lang": "en",
    "mode": "gb",
    "regles": 21,
    "bot_season_week": null,
    "player_ingame": null,
-   "damage": null,
+   "damage": 58070588912991,
    "gate": null,
    "hunter_mode": null,
-   "t": 243,
+   "t": 199,
    "stage": null,
    "team": null,
    "score": null,
@@ -1019,18 +61,1517 @@
    "confidence": "a_verifier",
    "detail": {
     "ecran": "combat",
-    "hud_points": null,
-    "chrono_hud": 3.1,
+    "hud_points": 58070588912991,
+    "chrono_hud": 2.25,
     "separateur_perdu": false,
-    "hud_rage_count": 84,
+    "hud_rage_count": 169,
+    "elements_hud": [
+     "wind",
+     "dark",
+     "wind"
+    ],
+    "t_debut": 4,
+    "t_fin": 199,
+    "elements_hud_par_t": {
+     "20": [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     "70": [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     "150": [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     "160": [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     "170": [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     "4": [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     "183": [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     "185": [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     "186": [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     "187": [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     "188": [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     "191": [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     "198": [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     "199": [
+      "wind",
+      "dark",
+      "wind"
+     ]
+    },
+    "damage_exact": false,
+    "damage_source": "hud"
+   },
+   "notes": [
+    "HUD : Boss Rage Count x169, chrono 2.25"
+   ]
+  },
+  {
+   "video_id": "uFWycNAo25c",
+   "channel_id": "UCuKvtm3f62VN1_katl-WtsA",
+   "channel_title": "Ahmad1195",
+   "published_at": "2026-12-10T09:36:48Z",
+   "lang": "en",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": 61436085094198,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 213,
+   "stage": "Dargo the Horn of the Azure Sea",
+   "team": null,
+   "score": 196,
+   "score_source": "debut-fin",
+   "exact": true,
+   "confidence": "sur",
+   "detail": {
+    "damage_exact": true,
+    "play_time": "03:00",
+    "new_record": true,
+    "player_score": 27866784754876,
+    "hunter_ranks": [
+     23399067363756,
+     4871100917414,
+     1290041581616,
+     751411067576,
+     270816889451,
+     41151619527
+    ],
+    "hunter_ranks_lus": 6,
+    "n_images": 12,
+    "successor_score": 2945710899982,
+    "successeur_present": true,
+    "gabarits": {
+     "player_score": [
+      7866784754876,
+      27866784754876
+     ],
+     "hunter_rank_1": [
+      363756,
+      899982,
+      2945710899982,
+      23399067363756
+     ],
+     "hunter_rank_3": [
+      363756,
+      1581616,
+      41581616,
+      911041581616,
+      1290041581616,
+      23399067363756
+     ],
+     "final_score": [
+      61436085094198
+     ],
+     "hunter_rank_2": [
+      17414,
+      871100917414,
+      4871100917414
+     ],
+     "hunter_rank_4": [
+      1067576,
+      751411067576
+     ],
+     "hunter_rank_5": [
+      9451,
+      270816889451
+     ],
+     "hunter_rank_6": [
+      9527,
+      4151619527,
+      41151619527
+     ],
+     "successor_score": [
+      899982,
+      2945710899982
+     ]
+    },
+    "degats_texte": [
+     61400000000000
+    ],
+    "rc_texte": [
+     196
+    ],
+    "duree_video_s": 314,
+    "votes": {
+     "stage": [
+      [
+       "Dargo the Horn of the Azure Sea",
+       11
+      ]
+     ],
+     "player_score": [
+      [
+       27866784754876,
+       12
+      ]
+     ],
+     "final_score": [
+      [
+       61436085094198,
+       12
+      ]
+     ],
+     "rage_count": [
+      [
+       196,
+       12
+      ]
+     ],
+     "play_time": [
+      [
+       "03:00",
+       11
+      ],
+      [
+       "9:00",
+       1
+      ]
+     ],
+     "hunter_rank_1": [
+      [
+       945710899982,
+       1
+      ],
+      [
+       23399067363756,
+       7
+      ],
+      [
+       23399067,
+       1
+      ],
+      [
+       23399067389756,
+       1
+      ]
+     ],
+     "hunter_rank_2": [
+      [
+       4871100917414,
+       9
+      ],
+      [
+       4871100517414,
+       1
+      ]
+     ],
+     "hunter_rank_3": [
+      [
+       1290041581616,
+       11
+      ]
+     ],
+     "hunter_rank_4": [
+      [
+       751411067576,
+       11
+      ]
+     ],
+     "hunter_rank_5": [
+      [
+       270816889451,
+       10
+      ],
+      [
+       270816089451,
+       1
+      ]
+     ],
+     "hunter_rank_6": [
+      [
+       41151619527,
+       11
+      ]
+     ]
+    },
+    "rc_images": 12,
+    "final_images": 12,
+    "rc_t": {
+     "196": 213
+    },
+    "sequence": {
+     "rage_count": [
+      [
+       213,
+       196
+      ],
+      [
+       215,
+       196
+      ],
+      [
+       217,
+       196
+      ],
+      [
+       218,
+       196
+      ],
+      [
+       220,
+       196
+      ],
+      [
+       221,
+       196
+      ],
+      [
+       222,
+       196
+      ],
+      [
+       223,
+       196
+      ],
+      [
+       225,
+       196
+      ],
+      [
+       226,
+       196
+      ],
+      [
+       227,
+       196
+      ],
+      [
+       228,
+       196
+      ]
+     ],
+     "final_score": [
+      [
+       213,
+       61436085094198
+      ],
+      [
+       215,
+       61436085094198
+      ],
+      [
+       217,
+       61436085094198
+      ],
+      [
+       218,
+       61436085094198
+      ],
+      [
+       220,
+       61436085094198
+      ],
+      [
+       221,
+       61436085094198
+      ],
+      [
+       222,
+       61436085094198
+      ],
+      [
+       223,
+       61436085094198
+      ],
+      [
+       225,
+       61436085094198
+      ],
+      [
+       226,
+       61436085094198
+      ],
+      [
+       227,
+       61436085094198
+      ],
+      [
+       228,
+       61436085094198
+      ]
+     ]
+    },
+    "par_t": [
+     [
+      213,
+      {
+       "stage": "Dargo the Horn of the Azure Sea",
+       "player_score": 27866784754876,
+       "final_score": 61436085094198,
+       "rage_count": 196,
+       "play_time": "03:00",
+       "hunter_rank_1": 945710899982
+      }
+     ],
+     [
+      215,
+      {
+       "stage": "Dargo the Horn of the Azure Sea",
+       "player_score": 27866784754876,
+       "final_score": 61436085094198,
+       "rage_count": 196,
+       "play_time": "03:00",
+       "hunter_rank_2": 4871100917414,
+       "hunter_rank_3": 1290041581616,
+       "hunter_rank_4": 751411067576,
+       "hunter_rank_5": 270816889451,
+       "hunter_rank_6": 41151619527
+      }
+     ],
+     [
+      217,
+      {
+       "stage": "Dargo the Horn of the Azure Sea",
+       "player_score": 27866784754876,
+       "final_score": 61436085094198,
+       "rage_count": 196,
+       "play_time": "03:00",
+       "hunter_rank_1": 23399067363756,
+       "hunter_rank_2": 4871100917414,
+       "hunter_rank_3": 1290041581616,
+       "hunter_rank_4": 751411067576,
+       "hunter_rank_5": 270816889451,
+       "hunter_rank_6": 41151619527
+      }
+     ],
+     [
+      218,
+      {
+       "stage": "Dargo the Horn of the Azure Sea",
+       "player_score": 27866784754876,
+       "final_score": 61436085094198,
+       "rage_count": 196,
+       "play_time": "03:00",
+       "hunter_rank_1": 23399067363756,
+       "hunter_rank_2": 4871100917414,
+       "hunter_rank_3": 1290041581616,
+       "hunter_rank_4": 751411067576,
+       "hunter_rank_5": 270816889451,
+       "hunter_rank_6": 41151619527
+      }
+     ],
+     [
+      220,
+      {
+       "stage": "Dargo the Horn of the Azure Sea",
+       "player_score": 27866784754876,
+       "final_score": 61436085094198,
+       "rage_count": 196,
+       "play_time": "03:00",
+       "hunter_rank_1": 23399067363756,
+       "hunter_rank_2": 4871100917414,
+       "hunter_rank_3": 1290041581616,
+       "hunter_rank_4": 751411067576,
+       "hunter_rank_5": 270816889451,
+       "hunter_rank_6": 41151619527
+      }
+     ],
+     [
+      221,
+      {
+       "stage": "Dargo the Horn of the Azure Sea",
+       "player_score": 27866784754876,
+       "final_score": 61436085094198,
+       "rage_count": 196,
+       "play_time": "03:00",
+       "hunter_rank_1": 23399067363756,
+       "hunter_rank_2": 4871100917414,
+       "hunter_rank_3": 1290041581616,
+       "hunter_rank_4": 751411067576,
+       "hunter_rank_5": 270816889451,
+       "hunter_rank_6": 41151619527
+      }
+     ],
+     [
+      222,
+      {
+       "stage": "Dargo the Horn of the Azure Sea",
+       "player_score": 27866784754876,
+       "final_score": 61436085094198,
+       "rage_count": 196,
+       "play_time": "03:00",
+       "hunter_rank_1": 23399067363756,
+       "hunter_rank_2": 4871100517414,
+       "hunter_rank_3": 1290041581616,
+       "hunter_rank_4": 751411067576,
+       "hunter_rank_5": 270816889451,
+       "hunter_rank_6": 41151619527
+      }
+     ],
+     [
+      223,
+      {
+       "stage": "Dargo the Horn of the Azure Sea",
+       "player_score": 27866784754876,
+       "final_score": 61436085094198,
+       "rage_count": 196,
+       "play_time": "03:00",
+       "hunter_rank_1": 23399067363756,
+       "hunter_rank_2": 4871100917414,
+       "hunter_rank_3": 1290041581616,
+       "hunter_rank_4": 751411067576,
+       "hunter_rank_5": 270816889451,
+       "hunter_rank_6": 41151619527
+      }
+     ],
+     [
+      225,
+      {
+       "stage": "Dargo the Horn of the Azure Sea",
+       "player_score": 27866784754876,
+       "final_score": 61436085094198,
+       "rage_count": 196,
+       "play_time": "03:00",
+       "hunter_rank_1": 23399067363756,
+       "hunter_rank_2": 4871100917414,
+       "hunter_rank_3": 1290041581616,
+       "hunter_rank_4": 751411067576,
+       "hunter_rank_5": 270816889451,
+       "hunter_rank_6": 41151619527
+      }
+     ],
+     [
+      226,
+      {
+       "stage": "Dargo the Horn of the Azure Sea",
+       "player_score": 27866784754876,
+       "final_score": 61436085094198,
+       "rage_count": 196,
+       "play_time": "03:00",
+       "hunter_rank_1": 23399067,
+       "hunter_rank_2": 4871100917414,
+       "hunter_rank_3": 1290041581616,
+       "hunter_rank_4": 751411067576,
+       "hunter_rank_5": 270816889451,
+       "hunter_rank_6": 41151619527
+      }
+     ],
+     [
+      227,
+      {
+       "stage": "Dargo the Horn of the Azure Sea",
+       "player_score": 27866784754876,
+       "final_score": 61436085094198,
+       "rage_count": 196,
+       "play_time": "03:00",
+       "hunter_rank_2": 4871100917414,
+       "hunter_rank_3": 1290041581616,
+       "hunter_rank_4": 751411067576,
+       "hunter_rank_5": 270816889451,
+       "hunter_rank_6": 41151619527
+      }
+     ],
+     [
+      228,
+      {
+       "player_score": 27866784754876,
+       "final_score": 61436085094198,
+       "rage_count": 196,
+       "play_time": "9:00",
+       "hunter_rank_1": 23399067389756,
+       "hunter_rank_3": 1290041581616,
+       "hunter_rank_4": 751411067576,
+       "hunter_rank_5": 270816089451,
+       "hunter_rank_6": 41151619527
+      }
+     ]
+    ],
+    "t_debut": 213,
+    "t_fin": 228,
+    "elements_hud_images": [
+     [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     [
+      "wind",
+      "dark",
+      "wind"
+     ]
+    ],
+    "elements_hud": [
+     "wind",
+     "dark",
+     "wind",
+     "wind",
+     "dark",
+     "wind",
+     "wind",
+     "dark",
+     "wind",
+     "wind",
+     "dark",
+     "wind",
+     "wind",
+     "dark",
+     "wind",
+     "wind",
+     "dark",
+     "wind",
+     "wind",
+     "dark",
+     "wind",
+     "wind",
+     "dark",
+     "wind",
+     "wind",
+     "dark",
+     "wind",
+     "wind",
+     "dark",
+     "wind",
+     "wind",
+     "dark",
+     "wind",
+     "wind",
+     "dark",
+     "wind",
+     "wind",
+     "dark",
+     "wind",
+     "wind",
+     "dark",
+     "wind",
+     "wind",
+     "dark",
+     "wind"
+    ],
+    "hud_rage_count": 169
+   },
+   "notes": [
+    "écart OCR zone/image : rage_count",
+    "écart OCR zone/image : player_score",
+    "lecture fusionnée (12 images)"
+   ]
+  },
+  {
+   "video_id": "uFWycNAo25c",
+   "channel_id": "UCuKvtm3f62VN1_katl-WtsA",
+   "channel_title": "Ahmad1195",
+   "published_at": "2026-12-10T09:36:48Z",
+   "lang": "en",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": 61430000000000,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 236,
+   "stage": null,
+   "team": 1,
+   "score": 196,
+   "score_source": "record",
+   "exact": false,
+   "confidence": "a_verifier",
+   "detail": {
+    "damage_exact": false,
+    "damage_step": 10000000000.0,
+    "total_score": null,
+    "total_rage_count": null,
+    "challenge_count": 1,
+    "time_left": null
+   },
+   "notes": [
+    "contrôle Personal Record : Total Rage Count ≠ somme des RC des groupes joués (ou illisible)"
+   ]
+  },
+  {
+   "video_id": "uFWycNAo25c",
+   "channel_id": "UCuKvtm3f62VN1_katl-WtsA",
+   "channel_title": "Ahmad1195",
+   "published_at": "2026-12-10T09:36:48Z",
+   "lang": "en",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": 61436085094198,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 236,
+   "stage": null,
+   "team": 1,
+   "score": 196,
+   "score_source": "record",
+   "exact": true,
+   "confidence": "sur",
+   "detail": {
+    "damage_exact": true,
+    "damage_step": null,
+    "total_score": 61436085094198,
+    "total_rage_count": 196,
+    "challenge_count": 1,
+    "time_left": "6d 14h",
+    "damage_source": "record"
+   },
+   "notes": []
+  },
+  {
+   "video_id": "uFWycNAo25c",
+   "channel_id": "UCuKvtm3f62VN1_katl-WtsA",
+   "channel_title": "Ahmad1195",
+   "published_at": "2026-12-10T09:36:48Z",
+   "lang": "en",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": 1430000000000,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 237,
+   "stage": null,
+   "team": 1,
+   "score": 196,
+   "score_source": "record",
+   "exact": true,
+   "confidence": "sur",
+   "detail": {
+    "damage_exact": false,
+    "damage_step": 10000000000.0,
+    "total_score": null,
+    "total_rage_count": 196,
+    "challenge_count": 1,
+    "time_left": "6d 14h"
+   },
+   "notes": [
+    "contrôle Personal Record : Total Score 61436085094198 incohérent avec les dégâts des groupes"
+   ]
+  },
+  {
+   "video_id": "Z5UsZ--QYZg",
+   "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
+   "channel_title": "RaidenShadow",
+   "published_at": "2026-12-10T13:54:59Z",
+   "lang": "pt-BR",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": null,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 4,
+   "stage": null,
+   "team": null,
+   "score": null,
+   "score_source": null,
+   "exact": false,
+   "confidence": "a_verifier",
+   "detail": {
+    "ecran": "combat",
+    "hud_points": 6267985303,
+    "chrono_hud": 176,
+    "separateur_perdu": false,
+    "hud_rage_count": null,
+    "elements_hud": [
+     "wind",
+     "wind",
+     "wind"
+    ],
+    "t_debut": 4,
+    "t_fin": 4,
+    "elements_hud_par_t": {
+     "4": [
+      "wind",
+      "wind",
+      "wind"
+     ]
+    }
+   },
+   "notes": [
+    "HUD : Boss Rage Count xNone, chrono 176"
+   ]
+  },
+  {
+   "video_id": "Z5UsZ--QYZg",
+   "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
+   "channel_title": "RaidenShadow",
+   "published_at": "2026-12-10T13:54:59Z",
+   "lang": "pt-BR",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": null,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 130,
+   "stage": null,
+   "team": null,
+   "score": null,
+   "score_source": null,
+   "exact": false,
+   "confidence": "a_verifier",
+   "detail": {
+    "ecran": "combat_sans_chrono",
+    "hud_points": 6891520573159,
+    "hud_rage_count": 129,
+    "separateur_perdu": false,
+    "elements_hud": [
+     "wind",
+     "wind",
+     "wind"
+    ]
+   },
+   "notes": []
+  },
+  {
+   "video_id": "Z5UsZ--QYZg",
+   "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
+   "channel_title": "RaidenShadow",
+   "published_at": "2026-12-10T13:54:59Z",
+   "lang": "pt-BR",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": 11596206823703,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 220,
+   "stage": "Dargo o Chifre do Mar Azul",
+   "team": null,
+   "score": 168,
+   "score_source": "debut-fin",
+   "exact": false,
+   "confidence": "a_verifier",
+   "detail": {
+    "damage_exact": true,
+    "play_time": "03:00",
+    "new_record": false,
+    "player_score": 6943840345982,
+    "hunter_ranks": [
+     941042477527,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "hunter_ranks_lus": 1,
+    "n_images": 3,
+    "successor_score": null,
+    "successeur_present": false,
+    "gabarits": {
+     "player_score": [
+      6943840345982
+     ],
+     "hunter_rank_1": [
+      7527,
+      941042477527
+     ],
+     "hunter_rank_3": [
+      1320954036248
+     ],
+     "final_score": [
+      11596206823703
+     ]
+    },
+    "degats_texte": [
+     11500000000000
+    ],
+    "rc_texte": [
+     168
+    ],
+    "duree_video_s": 273,
+    "votes": {
+     "stage": [
+      [
+       "Dargo o Chifre do Mar Azul",
+       3
+      ]
+     ],
+     "player_score": [
+      [
+       6943840345982,
+       3
+      ]
+     ],
+     "rage_count": [
+      [
+       168,
+       3
+      ]
+     ],
+     "play_time": [
+      [
+       "03:00",
+       3
+      ]
+     ],
+     "hunter_rank_1": [
+      [
+       841042477527,
+       1
+      ],
+      [
+       941042477527,
+       2
+      ]
+     ],
+     "final_score": [
+      [
+       11596206823703,
+       2
+      ]
+     ]
+    },
+    "rc_images": 3,
+    "final_images": 2,
+    "rc_t": {
+     "168": 220
+    },
+    "sequence": {
+     "rage_count": [
+      [
+       220,
+       168
+      ],
+      [
+       221,
+       168
+      ],
+      [
+       222,
+       168
+      ]
+     ],
+     "final_score": [
+      [
+       221,
+       11596206823703
+      ],
+      [
+       222,
+       11596206823703
+      ]
+     ]
+    },
+    "par_t": [
+     [
+      220,
+      {
+       "stage": "Dargo o Chifre do Mar Azul",
+       "player_score": 6943840345982,
+       "rage_count": 168,
+       "play_time": "03:00",
+       "hunter_rank_1": 841042477527
+      }
+     ],
+     [
+      221,
+      {
+       "stage": "Dargo o Chifre do Mar Azul",
+       "player_score": 6943840345982,
+       "final_score": 11596206823703,
+       "rage_count": 168,
+       "play_time": "03:00",
+       "hunter_rank_1": 941042477527
+      }
+     ],
+     [
+      222,
+      {
+       "stage": "Dargo o Chifre do Mar Azul",
+       "player_score": 6943840345982,
+       "final_score": 11596206823703,
+       "rage_count": 168,
+       "play_time": "03:00",
+       "hunter_rank_1": 941042477527
+      }
+     ]
+    ],
+    "t_debut": 220,
+    "t_fin": 222,
+    "elements_hud_images": [
+     [
+      "wind",
+      "wind",
+      "wind"
+     ],
+     [
+      "wind",
+      "wind",
+      "wind"
+     ],
+     [
+      "wind",
+      "wind",
+      "wind"
+     ]
+    ],
+    "elements_hud": [
+     "wind",
+     "wind",
+     "wind",
+     "wind",
+     "wind",
+     "wind",
+     "wind",
+     "wind",
+     "wind"
+    ]
+   },
+   "notes": [
+    "écart OCR zone/image : rage_count",
+    "lecture fusionnée (3 images)",
+    "contrôle sans Hunter Rank : 1 Hunter Rank lu(s) (3 au moins sans HUD de fin de run)"
+   ]
+  },
+  {
+   "video_id": "0EfX6y_4l28",
+   "channel_id": "UC0-FmfncaRF6ma6XeHuQIxw",
+   "channel_title": "LOST AJ",
+   "published_at": "2026-12-10T18:24:57Z",
+   "lang": "hi",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": 45080000000000,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 45,
+   "stage": null,
+   "team": 1,
+   "score": 191,
+   "score_source": "record",
+   "exact": true,
+   "confidence": "sur",
+   "detail": {
+    "damage_exact": false,
+    "damage_step": 10000000000.0,
+    "total_score": 85885028822366,
+    "total_rage_count": 380,
+    "challenge_count": 2,
+    "time_left": "6d 7h"
+   },
+   "notes": []
+  },
+  {
+   "video_id": "0EfX6y_4l28",
+   "channel_id": "UC0-FmfncaRF6ma6XeHuQIxw",
+   "channel_title": "LOST AJ",
+   "published_at": "2026-12-10T18:24:57Z",
+   "lang": "hi",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": null,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 45,
+   "stage": null,
+   "team": 2,
+   "score": 189,
+   "score_source": "record",
+   "exact": true,
+   "confidence": "sur",
+   "detail": {
+    "damage_exact": false,
+    "damage_step": null,
+    "total_score": 85885028822366,
+    "total_rage_count": 380,
+    "challenge_count": 2,
+    "time_left": "6d 7h"
+   },
+   "notes": []
+  },
+  {
+   "video_id": "0EfX6y_4l28",
+   "channel_id": "UC0-FmfncaRF6ma6XeHuQIxw",
+   "channel_title": "LOST AJ",
+   "published_at": "2026-12-10T18:24:57Z",
+   "lang": "hi",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": null,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 656,
+   "stage": null,
+   "team": null,
+   "score": null,
+   "score_source": null,
+   "exact": false,
+   "confidence": "a_verifier",
+   "detail": {
+    "ecran": "combat_sans_chrono",
+    "hud_points": 35983521147711,
+    "hud_rage_count": 16,
+    "separateur_perdu": false,
+    "elements_hud": [
+     "wind",
+     "dark",
+     "wind"
+    ]
+   },
+   "notes": []
+  },
+  {
+   "video_id": "0EfX6y_4l28",
+   "channel_id": "UC0-FmfncaRF6ma6XeHuQIxw",
+   "channel_title": "LOST AJ",
+   "published_at": "2026-12-10T18:24:57Z",
+   "lang": "hi",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": 40797843065723,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 887,
+   "stage": null,
+   "team": null,
+   "score": null,
+   "score_source": null,
+   "exact": false,
+   "confidence": "a_verifier",
+   "detail": {
+    "ecran": "combat",
+    "hud_points": 40797843065723,
+    "chrono_hud": 1,
+    "separateur_perdu": false,
+    "hud_rage_count": 163,
+    "elements_hud": [
+     "wind",
+     "dark",
+     "wind"
+    ],
+    "t_debut": 863,
+    "t_fin": 887,
+    "elements_hud_par_t": {
+     "863": [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     "865": [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     "879": [
+      "wind",
+      null,
+      "wind"
+     ],
+     "883": [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     "887": [
+      "wind",
+      "dark",
+      "wind"
+     ]
+    },
+    "points_deduits": {
+     "t": 885,
+     "points": 40746941395169,
+     "separateur_perdu": false
+    },
+    "damage_exact": false,
+    "damage_source": "hud"
+   },
+   "notes": [
+    "HUD : Boss Rage Count x163, chrono 1"
+   ]
+  },
+  {
+   "video_id": "0EfX6y_4l28",
+   "channel_id": "UC0-FmfncaRF6ma6XeHuQIxw",
+   "channel_title": "LOST AJ",
+   "published_at": "2026-12-10T18:24:57Z",
+   "lang": "hi",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": null,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 891,
+   "stage": "Dargo the Horn of the Azure Sea",
+   "team": null,
+   "score": 189,
+   "score_source": "debut-fin",
+   "exact": false,
+   "confidence": "a_verifier",
+   "detail": {
+    "damage_exact": true,
+    "play_time": "03:00",
+    "new_record": true,
+    "player_score": 14885,
+    "hunter_ranks": [
+     null,
+     null,
+     null,
+     809193705225,
+     null,
+     93512875482
+    ],
+    "hunter_ranks_lus": 2,
+    "n_images": 1,
+    "successor_score": null,
+    "successeur_present": true,
+    "gabarits": {
+     "player_score": [
+      478,
+      14885211000478
+     ],
+     "hunter_rank_1": [
+      137181,
+      713741883,
+      17647713741883
+     ],
+     "hunter_rank_3": [
+      1024285394712
+     ],
+     "hunter_rank_4": [
+      609193705225
+     ],
+     "hunter_rank_5": [
+      8431877,
+      148118431877
+     ],
+     "hunter_rank_6": [
+      33512875482
+     ],
+     "final_score": [
+      40797643065723
+     ],
+     "successor_score": [
+      3697035281319
+     ]
+    },
+    "duree_video_s": 893,
+    "votes": {
+     "stage": [
+      [
+       "Dargo the Horn of the Azure Sea",
+       1
+      ]
+     ],
+     "player_score": [
+      [
+       14885,
+       1
+      ]
+     ],
+     "rage_count": [
+      [
+       189,
+       1
+      ]
+     ],
+     "play_time": [
+      [
+       "03:00",
+       1
+      ]
+     ],
+     "hunter_rank_4": [
+      [
+       809193705225,
+       1
+      ]
+     ],
+     "hunter_rank_6": [
+      [
+       93512875482,
+       1
+      ]
+     ]
+    },
+    "rc_images": 1,
+    "final_images": 0,
+    "rc_t": {
+     "189": 891
+    },
+    "sequence": {
+     "rage_count": [
+      [
+       891,
+       189
+      ]
+     ],
+     "final_score": []
+    },
+    "par_t": [
+     [
+      891,
+      {
+       "stage": "Dargo the Horn of the Azure Sea",
+       "player_score": 14885,
+       "rage_count": 189,
+       "play_time": "03:00",
+       "hunter_rank_4": 809193705225,
+       "hunter_rank_6": 93512875482
+      }
+     ]
+    ],
+    "t_debut": 891,
+    "t_fin": 891,
+    "elements_hud_images": [
+     [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     [
+      "wind",
+      null,
+      "wind"
+     ],
+     [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     [
+      "wind",
+      "dark",
+      "wind"
+     ]
+    ],
+    "elements_hud": [
+     "wind",
+     "dark",
+     "wind",
+     "wind",
+     "dark",
+     "wind",
+     "wind",
+     "dark",
+     "wind",
+     "wind",
+     "wind",
+     "wind",
+     "dark",
+     "wind",
+     "wind",
+     "dark",
+     "wind"
+    ],
+    "hud_rage_count": 163
+   },
+   "notes": [
+    "écart OCR zone/image : stage",
+    "écart OCR zone/image : rage_count",
+    "contrôle sans Hunter Rank : Final Score illisible",
+    "contrôle sans Hunter Rank : Rage Count lu sur une seule image",
+    "contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run"
+   ]
+  },
+  {
+   "video_id": "Z3_sgTPYl8Q",
+   "channel_id": "UCSx0SlRx3qV3ubhPnEY4cqA",
+   "channel_title": "Free Player",
+   "published_at": "2026-12-10T00:12:46Z",
+   "lang": "en",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": null,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 290,
+   "stage": null,
+   "team": null,
+   "score": null,
+   "score_source": null,
+   "exact": false,
+   "confidence": "a_verifier",
+   "detail": {
+    "ecran": "combat_sans_chrono",
+    "hud_points": 33702535673,
+    "hud_rage_count": null,
+    "separateur_perdu": false,
+    "elements_hud": [
+     null,
+     null,
+     null
+    ]
+   },
+   "notes": []
+  },
+  {
+   "video_id": "Z3_sgTPYl8Q",
+   "channel_id": "UCSx0SlRx3qV3ubhPnEY4cqA",
+   "channel_title": "Free Player",
+   "published_at": "2026-12-10T00:12:46Z",
+   "lang": "en",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": 2867785880810,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 344,
+   "stage": null,
+   "team": null,
+   "score": null,
+   "score_source": null,
+   "exact": false,
+   "confidence": "a_verifier",
+   "detail": {
+    "ecran": "combat",
+    "hud_points": 2867785880810,
+    "chrono_hud": 0,
+    "separateur_perdu": false,
+    "hud_rage_count": 98,
     "elements_hud": [
      null,
      null,
      null
     ],
-    "t_debut": 110,
-    "t_fin": 243,
+    "t_debut": 40,
+    "t_fin": 344,
     "elements_hud_par_t": {
+     "40": [
+      null,
+      null,
+      null
+     ],
+     "60": [
+      null,
+      null,
+      null
+     ],
      "110": [
       null,
       null,
@@ -1041,48 +1582,45 @@
       null,
       null
      ],
-     "150": [
+     "140": [
       null,
       null,
       null
      ],
-     "180": [
+     "220": [
       null,
       null,
       null
      ],
-     "236": [
+     "260": [
       null,
       null,
       null
      ],
-     "239": [
+     "300": [
       null,
       null,
       null
      ],
-     "240": [
-      null,
-      null,
-      null
-     ],
-     "243": [
+     "344": [
       null,
       null,
       null
      ]
-    }
+    },
+    "damage_exact": false,
+    "damage_source": "hud"
    },
    "notes": [
-    "HUD : Boss Rage Count x84, chrono 3.1"
+    "HUD : Boss Rage Count x98, chrono 0"
    ]
   },
   {
-   "video_id": "ueaC--L7nHk",
-   "channel_id": "UCWGRUXbXOCgmX1BnHlvCs8A",
-   "channel_title": "Raju Bhai  777",
-   "published_at": "2026-12-10T14:28:18Z",
-   "lang": "zxx",
+   "video_id": "Z3_sgTPYl8Q",
+   "channel_id": "UCSx0SlRx3qV3ubhPnEY4cqA",
+   "channel_title": "Free Player",
+   "published_at": "2026-12-10T00:12:46Z",
+   "lang": "en",
    "mode": "gb",
    "regles": 21,
    "bot_season_week": null,
@@ -1090,18 +1628,18 @@
    "damage": null,
    "gate": null,
    "hunter_mode": null,
-   "t": 262.0,
+   "t": 360,
    "stage": null,
    "team": null,
-   "score": 126,
+   "score": 1,
    "score_source": "debut-fin",
    "exact": false,
    "confidence": "a_verifier",
    "detail": {
     "damage_exact": true,
-    "play_time": "03:00",
-    "new_record": false,
-    "player_score": 607481648444,
+    "play_time": null,
+    "new_record": true,
+    "player_score": null,
     "hunter_ranks": [
      null,
      null,
@@ -1111,136 +1649,52 @@
      null
     ],
     "hunter_ranks_lus": 0,
-    "n_images": 11,
+    "n_images": 2,
     "successor_score": null,
     "successeur_present": false,
-    "duree_video_s": 264,
+    "gabarits": {
+     "hunter_rank_6": [
+      5948484441
+     ]
+    },
+    "duree_video_s": 395,
     "votes": {
-     "player_score": [
-      [
-       607481648444,
-       1
-      ],
-      [
-       807481848444,
-       1
-      ]
-     ],
      "rage_count": [
       [
-       126,
-       2
-      ]
-     ],
-     "play_time": [
-      [
-       "03:00",
-       7
+       1,
+       1
       ]
      ]
     },
-    "rc_images": 2,
+    "rc_images": 1,
     "final_images": 0,
     "rc_t": {
-     "126": 262.0,
-     "2": 258.0
+     "1": 360
     },
     "sequence": {
      "rage_count": [
       [
-       258.0,
-       2
-      ],
-      [
-       262.0,
-       126
-      ],
-      [
-       263.0,
-       126
+       360,
+       1
       ]
      ],
-     "final_score": [
-      [
-       258.0,
-       1417557465
-      ]
-     ]
+     "final_score": []
     },
     "par_t": [
      [
-      258.0,
-      {
-       "player_score": 607481648444,
-       "final_score": 1417557465,
-       "rage_count": 2,
-       "play_time": "03:00"
-      }
-     ],
-     [
-      258.5,
+      358,
       {}
      ],
      [
-      259.0,
-      {}
-     ],
-     [
-      259.5,
-      {}
-     ],
-     [
-      260.0,
-      {}
-     ],
-     [
-      260.5,
+      360,
       {
-       "play_time": "03:00"
-      }
-     ],
-     [
-      261.0,
-      {
-       "player_score": 807481848444,
-       "play_time": "03:00"
-      }
-     ],
-     [
-      261.5,
-      {
-       "play_time": "03:00"
-      }
-     ],
-     [
-      262.0,
-      {
-       "rage_count": 126,
-       "play_time": "03:00"
-      }
-     ],
-     [
-      262.5,
-      {
-       "play_time": "03:00"
-      }
-     ],
-     [
-      263.0,
-      {
-       "rage_count": 126,
-       "play_time": "03:00"
+       "rage_count": 1
       }
      ]
     ],
-    "t_debut": 258.0,
-    "t_fin": 263.0,
+    "t_debut": 358,
+    "t_fin": 360,
     "elements_hud_images": [
-     [
-      null,
-      null,
-      null
-     ],
      [
       null,
       null,
@@ -1293,66 +1747,26 @@
      ]
     ],
     "elements_hud": [],
-    "hud_rage_count": 84
+    "hud_rage_count": 98
    },
    "notes": [
-    "format non standard",
-    "Final Score implausible écarté : 1417557465",
-    "lecture fusionnée (11 images)",
-    "compteur animé",
-    "Final Score implausible écarté : 1417557465",
-    "conflit de lecture : player_score"
+    "publiée juste après le reset : semaine précédente ?",
+    "bandes noires : zones recalées",
+    "RC lu par gabarits de chiffres (tesseract vide)",
+    "lecture fusionnée (2 images)",
+    "contrôle sans Hunter Rank : boss illisible",
+    "contrôle sans Hunter Rank : Final Score illisible",
+    "contrôle sans Hunter Rank : Play Time illisible",
+    "contrôle sans Hunter Rank : Rage Count lu sur une seule image",
+    "contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run"
    ]
   }
  ],
  "processed": {
-  "415fGv9R0uE": {
+  "uFWycNAo25c": {
    "week": "2026-12-10",
-   "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
-   "published_at": "2026-12-10T11:47:27Z",
-   "first_seen": "2026-12-10",
-   "updated_at": "2026-12-10",
-   "last_tri": 3,
-   "status": "en_cours",
-   "modes": [
-    "gb"
-   ],
-   "pc_needed": true,
-   "regles": 21,
-   "pc": {
-    "tri2": "fait",
-    "image_taille": [
-     1920,
-     1080
-    ],
-    "libelles_inconnus_t": [],
-    "ecran_jeu": true,
-    "hud_suite": [],
-    "palier_suite": [],
-    "results_lus": [],
-    "results_vides": [
-     [
-      249,
-      279
-     ],
-     [
-      518,
-      548
-     ]
-    ],
-    "fin_dense": true,
-    "balayage": true,
-    "hud_amont": [],
-    "tri3": "fait",
-    "date": "2026-12-10",
-    "essais": 1,
-    "tri4": "partiel"
-   }
-  },
-  "ueaC--L7nHk": {
-   "week": "2026-12-10",
-   "channel_id": "UCWGRUXbXOCgmX1BnHlvCs8A",
-   "published_at": "2026-12-10T14:28:18Z",
+   "channel_id": "UCuKvtm3f62VN1_katl-WtsA",
+   "published_at": "2026-12-10T09:36:48Z",
    "first_seen": "2026-12-10",
    "updated_at": "2026-12-10",
    "last_tri": 4,
@@ -1365,40 +1779,88 @@
    "pc": {
     "tri2": "fait",
     "image_taille": [
-     2408,
+     1920,
+     1080
+    ],
+    "ecran_jeu": true,
+    "hud_suite": [
+     199
+    ],
+    "palier_suite": [],
+    "results_lus": [
+     [
+      220,
+      279
+     ]
+    ],
+    "results_vides": [
+     [
+      178,
+      208
+     ],
+     [
+      257,
+      287
+     ]
+    ],
+    "fin_dense": true,
+    "balayage": true,
+    "hud_amont": [
+     213
+    ],
+    "tri3": "fait",
+    "date": "2026-12-10",
+    "tri4": "fait",
+    "rotation": "fait",
+    "rotation_version": 11
+   }
+  },
+  "Z5UsZ--QYZg": {
+   "week": "2026-12-10",
+   "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
+   "published_at": "2026-12-10T13:54:59Z",
+   "first_seen": "2026-12-10",
+   "updated_at": "2026-12-10",
+   "last_tri": 4,
+   "status": "termine",
+   "modes": [
+    "gb"
+   ],
+   "pc_needed": false,
+   "regles": 21,
+   "pc": {
+    "tri2": "fait",
+    "image_taille": [
+     1920,
      1080
     ],
     "ecran_jeu": true,
     "hud_suite": [],
     "palier_suite": [],
-    "results_lus": [
+    "results_lus": [],
+    "results_vides": [
      [
-      258,
-      263
+      177,
+      207
      ]
     ],
     "fin_dense": true,
+    "balayage": true,
     "hud_amont": [
-     262
+     220
     ],
     "tri3": "fait",
     "date": "2026-12-10",
-    "results_vides": [
-     [
-      164,
-      194
-     ]
-    ],
     "tri4": "fait"
    }
   },
-  "jmCWHGC3sPs": {
+  "0EfX6y_4l28": {
    "week": "2026-12-10",
-   "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
-   "published_at": "2026-12-10T03:30:06Z",
+   "channel_id": "UC0-FmfncaRF6ma6XeHuQIxw",
+   "published_at": "2026-12-10T18:24:57Z",
    "first_seen": "2026-12-10",
    "updated_at": "2026-12-10",
-   "last_tri": 3,
+   "last_tri": 1,
    "status": "en_cours",
    "modes": [
     "gb"
@@ -1413,195 +1875,330 @@
     ],
     "libelles_inconnus_t": [],
     "ecran_jeu": true,
-    "hud_suite": [],
+    "hud_suite": [
+     887
+    ],
+    "palier_suite": [],
+    "results_lus": [
+     [
+      891,
+      892
+     ]
+    ],
+    "results_vides": [
+     [
+      39,
+      69
+     ],
+     [
+      336,
+      366
+     ],
+     [
+      389,
+      419
+     ],
+     [
+      440,
+      470
+     ],
+     [
+      497,
+      527
+     ],
+     [
+      646,
+      676
+     ]
+    ],
+    "fin_dense": true
+   }
+  },
+  "Z3_sgTPYl8Q": {
+   "week": "2026-12-10",
+   "channel_id": "UCSx0SlRx3qV3ubhPnEY4cqA",
+   "published_at": "2026-12-10T00:12:46Z",
+   "first_seen": "2026-12-10",
+   "updated_at": "2026-12-10",
+   "last_tri": 4,
+   "status": "termine",
+   "modes": [
+    "gb"
+   ],
+   "pc_needed": false,
+   "regles": 21,
+   "pc": {
+    "tri2": "fait",
+    "image_taille": [
+     1920,
+     1080
+    ],
+    "ecran_jeu": true,
+    "hud_suite": [
+     344
+    ],
     "palier_suite": [],
     "results_lus": [],
     "fin_dense": true,
     "balayage": true,
-    "hud_amont": [],
+    "hud_amont": [
+     360
+    ],
     "tri3": "fait",
     "date": "2026-12-10",
-    "essais": 1,
-    "tri4": "partiel"
+    "tri4": "fait"
    }
   }
  },
  "fichiers_logs_ocr": [
-  "415fGv9R0uE_balayage_105_gb_combat_incertain.txt",
-  "415fGv9R0uE_balayage_111_gb_combat_incertain.txt",
-  "415fGv9R0uE_balayage_114_gb_combat_incertain.txt",
-  "415fGv9R0uE_balayage_117_gb_combat_incertain.txt",
-  "415fGv9R0uE_balayage_129_gb_combat_incertain.txt",
-  "415fGv9R0uE_balayage_12_gb_combat_incertain.txt",
-  "415fGv9R0uE_balayage_132_gb_combat_incertain.txt",
-  "415fGv9R0uE_balayage_138_gb_combat_incertain.txt",
-  "415fGv9R0uE_balayage_153_gb_combat_incertain.txt",
-  "415fGv9R0uE_balayage_162_gb_combat_incertain.txt",
-  "415fGv9R0uE_balayage_195_gb_combat_incertain.txt",
-  "415fGv9R0uE_balayage_198_gb_combat_incertain.txt",
-  "415fGv9R0uE_balayage_213_gb_combat_incertain.txt",
-  "415fGv9R0uE_balayage_216_gb_results.txt",
-  "415fGv9R0uE_balayage_24_gb_combat_incertain.txt",
-  "415fGv9R0uE_balayage_48_gb_combat_incertain.txt",
-  "415fGv9R0uE_balayage_54_gb_combat_incertain.txt",
-  "415fGv9R0uE_balayage_6_gb_combat_incertain.txt",
-  "415fGv9R0uE_balayage_75_gb_combat_incertain.txt",
-  "415fGv9R0uE_balayage_78_gb_combat_incertain.txt",
-  "415fGv9R0uE_balayage_81_gb_combat_incertain.txt",
-  "415fGv9R0uE_balayage_90_gb_combat_incertain.txt",
-  "415fGv9R0uE_recherche_213_gb_combat_incertain.txt",
-  "415fGv9R0uE_recherche_214_gb_combat_incertain.txt",
-  "415fGv9R0uE_recherche_215_gb_combat_incertain.txt",
-  "415fGv9R0uE_recherche_217_gb_results.txt",
-  "415fGv9R0uE_recherche_218_gb_results.txt",
-  "415fGv9R0uE_recherche_219_gb_results.txt",
-  "415fGv9R0uE_recherche_220_gb_results_partiel.txt",
-  "415fGv9R0uE_recherche_221_gb_results_partiel.txt",
-  "415fGv9R0uE_recherche_222_gb_results_partiel.txt",
-  "415fGv9R0uE_recherche_223_gb_results_partiel.txt",
-  "415fGv9R0uE_recherche_224_gb_results_partiel.txt",
-  "jmCWHGC3sPs_balayage_303_gb_combat_incertain.txt",
-  "jmCWHGC3sPs_balayage_321_gb_combat_incertain.txt",
-  "jmCWHGC3sPs_balayage_324_gb_combat_incertain.txt",
-  "jmCWHGC3sPs_balayage_336_gb_combat_incertain.txt",
-  "jmCWHGC3sPs_balayage_342_gb_combat_incertain.txt",
-  "jmCWHGC3sPs_balayage_354_gb_combat_incertain.txt",
-  "jmCWHGC3sPs_balayage_357_gb_combat_incertain.txt",
-  "jmCWHGC3sPs_balayage_360_gb_combat_incertain.txt",
-  "jmCWHGC3sPs_balayage_381_gb_combat_incertain.txt",
-  "jmCWHGC3sPs_balayage_384_gb_combat_incertain.txt",
-  "jmCWHGC3sPs_balayage_387_gb_combat_incertain.txt",
-  "jmCWHGC3sPs_balayage_390_gb_combat_incertain.txt",
-  "jmCWHGC3sPs_balayage_402_gb_combat_incertain.txt",
-  "jmCWHGC3sPs_balayage_423_gb_combat_incertain.txt",
-  "jmCWHGC3sPs_balayage_426_gb_combat_incertain.txt",
-  "jmCWHGC3sPs_balayage_438_gb_combat_incertain.txt",
-  "jmCWHGC3sPs_balayage_444_gb_combat_incertain.txt",
-  "jmCWHGC3sPs_balayage_453_gb_combat_incertain.txt",
-  "jmCWHGC3sPs_balayage_456_gb_combat_incertain.txt",
-  "jmCWHGC3sPs_balayage_459_gb_combat_incertain.txt",
-  "jmCWHGC3sPs_balayage_462_gb_combat_incertain.txt",
-  "jmCWHGC3sPs_balayage_489_gb_combat_incertain.txt",
-  "jmCWHGC3sPs_balayage_507_gb_combat_incertain.txt",
-  "jmCWHGC3sPs_balayage_513_gb_combat_incertain.txt",
-  "jmCWHGC3sPs_balayage_519_gb_combat_incertain.txt",
-  "jmCWHGC3sPs_balayage_528_gb_combat_incertain.txt",
-  "jmCWHGC3sPs_balayage_534_gb_combat_incertain.txt",
-  "jmCWHGC3sPs_balayage_537_gb_combat_incertain.txt",
-  "jmCWHGC3sPs_balayage_561_gb_results_partiel.txt",
-  "jmCWHGC3sPs_balayage_93_gb_record.txt",
-  "jmCWHGC3sPs_recherche_561_gb_results.txt",
-  "jmCWHGC3sPs_recherche_562_gb_results_partiel.txt",
-  "jmCWHGC3sPs_recherche_563_gb_results_partiel.txt",
-  "jmCWHGC3sPs_recherche_564_gb_results_partiel.txt",
-  "jmCWHGC3sPs_recherche_567_gb_results.txt",
-  "jmCWHGC3sPs_recherche_568_gb_results.txt",
-  "jmCWHGC3sPs_recherche_569_gb_results.txt",
-  "jmCWHGC3sPs_recherche_570_gb_results_partiel.txt",
-  "jmCWHGC3sPs_recherche_571_gb_results_partiel.txt",
-  "jmCWHGC3sPs_recherche_590_gb_record.txt",
-  "jmCWHGC3sPs_recherche_591_gb_record.txt",
-  "jmCWHGC3sPs_recherche_592_gb_record.txt",
-  "jmCWHGC3sPs_recherche_593_gb_record.txt",
-  "jmCWHGC3sPs_recherche_595_gb_record.txt",
-  "jmCWHGC3sPs_recherche_598_gb_record.txt",
-  "jmCWHGC3sPs_recherche_608_gb_record.txt",
-  "jmCWHGC3sPs_recherche_609_gb_record.txt",
-  "jmCWHGC3sPs_recherche_610_gb_record.txt",
-  "jmCWHGC3sPs_recherche_611_gb_record.txt",
-  "jmCWHGC3sPs_recherche_612_gb_record.txt",
-  "jmCWHGC3sPs_recherche_613_gb_record.txt",
-  "jmCWHGC3sPs_recherche_614_gb_record.txt",
-  "jmCWHGC3sPs_tri3_1165_gb_record.txt",
-  "jmCWHGC3sPs_tri3_1167_gb_record.txt",
-  "jmCWHGC3sPs_tri3_1169_gb_record.txt",
-  "jmCWHGC3sPs_tri3_1171_gb_record.txt",
-  "jmCWHGC3sPs_tri3_1173_gb_record.txt",
-  "ueaC--L7nHk_hud_amont_232_gb_combat_incertain.txt",
-  "ueaC--L7nHk_hud_amont_234_gb_combat_incertain.txt",
-  "ueaC--L7nHk_hud_amont_238_gb_combat_incertain.txt",
-  "ueaC--L7nHk_hud_amont_244_gb_combat_incertain.txt",
-  "ueaC--L7nHk_hud_amont_246_gb_combat_incertain.txt",
-  "ueaC--L7nHk_hud_amont_259_gb_results_partiel.txt",
-  "ueaC--L7nHk_hud_amont_261_gb_results_partiel.txt",
-  "ueaC--L7nHk_recherche_170_gb_combat_incertain.txt",
-  "ueaC--L7nHk_recherche_171_gb_combat_incertain.txt",
-  "ueaC--L7nHk_recherche_172_gb_combat_incertain.txt",
-  "ueaC--L7nHk_recherche_177_gb_combat_incertain.txt",
-  "ueaC--L7nHk_recherche_179_gb_combat_incertain.txt",
-  "ueaC--L7nHk_recherche_181_gb_combat_incertain.txt",
-  "ueaC--L7nHk_recherche_182_gb_combat_incertain.txt",
-  "ueaC--L7nHk_recherche_258.txt",
-  "ueaC--L7nHk_recherche_259.txt",
-  "ueaC--L7nHk_recherche_259_gb_results_partiel.txt",
-  "ueaC--L7nHk_recherche_260.txt",
-  "ueaC--L7nHk_recherche_261.txt",
-  "ueaC--L7nHk_recherche_261_gb_results_partiel.txt",
-  "ueaC--L7nHk_recherche_262.txt",
-  "ueaC--L7nHk_recherche_262_gb_results_partiel.txt",
-  "ueaC--L7nHk_recherche_263.txt",
-  "ueaC--L7nHk_recherche_263_gb_results_partiel.txt",
-  "ueaC--L7nHk_tri3_238_gb_combat_incertain.txt",
-  "ueaC--L7nHk_tri3_244_gb_combat_incertain.txt",
-  "ueaC--L7nHk_tri3_258_gb_results_partiel.txt",
-  "ueaC--L7nHk_tri3_262_gb_results_partiel.txt",
-  "ueaC--L7nHk_tri4_100_gb_combat_incertain.txt",
-  "ueaC--L7nHk_tri4_190_gb_combat_incertain.txt",
-  "ueaC--L7nHk_tri4_200_gb_combat_incertain.txt",
-  "ueaC--L7nHk_tri4_240_gb_combat_incertain.txt",
-  "ueaC--L7nHk_tri4_40_gb_combat_incertain.txt",
-  "ueaC--L7nHk_tri4_90_gb_combat_incertain.txt"
+  "0EfX6y_4l28_recherche_45_gb_record.txt",
+  "0EfX6y_4l28_recherche_46_gb_record.txt",
+  "0EfX6y_4l28_recherche_47_gb_record.txt",
+  "0EfX6y_4l28_recherche_48_gb_record.txt",
+  "0EfX6y_4l28_recherche_50_gb_record.txt",
+  "0EfX6y_4l28_recherche_652_gb_combat_incertain.txt",
+  "0EfX6y_4l28_recherche_655_gb_combat_incertain.txt",
+  "0EfX6y_4l28_recherche_656_gb_combat_incertain.txt",
+  "0EfX6y_4l28_recherche_657_gb_combat_incertain.txt",
+  "0EfX6y_4l28_recherche_658_gb_combat_incertain.txt",
+  "0EfX6y_4l28_recherche_660_gb_combat_incertain.txt",
+  "0EfX6y_4l28_recherche_662_gb_combat_incertain.txt",
+  "0EfX6y_4l28_recherche_663_gb_combat_incertain.txt",
+  "0EfX6y_4l28_recherche_665_gb_combat_incertain.txt",
+  "0EfX6y_4l28_recherche_672_gb_combat_incertain.txt",
+  "0EfX6y_4l28_recherche_881.txt",
+  "0EfX6y_4l28_recherche_882.txt",
+  "0EfX6y_4l28_recherche_883.txt",
+  "0EfX6y_4l28_recherche_884.txt",
+  "0EfX6y_4l28_recherche_885.txt",
+  "0EfX6y_4l28_recherche_886.txt",
+  "0EfX6y_4l28_recherche_890.txt",
+  "0EfX6y_4l28_recherche_891.txt",
+  "0EfX6y_4l28_recherche_891_gb_results_partiel.txt",
+  "0EfX6y_4l28_recherche_892.txt",
+  "0EfX6y_4l28_tri3_863_gb_combat_incertain.txt",
+  "0EfX6y_4l28_tri3_865_gb_combat_incertain.txt",
+  "0EfX6y_4l28_tri3_867_gb_combat_incertain.txt",
+  "0EfX6y_4l28_tri3_877_gb_combat_incertain.txt",
+  "0EfX6y_4l28_tri3_879_gb_combat_incertain.txt",
+  "0EfX6y_4l28_tri3_881_gb_combat_incertain.txt",
+  "0EfX6y_4l28_tri3_885_gb_combat_incertain.txt",
+  "0EfX6y_4l28_tri3_887_gb_combat_incertain.txt",
+  "0EfX6y_4l28_tri3_891_gb_results.txt",
+  "Z3_sgTPYl8Q_balayage_0_gb_record.txt",
+  "Z3_sgTPYl8Q_balayage_102_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_balayage_111_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_balayage_120_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_balayage_126_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_balayage_153_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_balayage_159_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_balayage_162_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_balayage_180_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_balayage_186_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_balayage_189_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_balayage_204_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_balayage_222_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_balayage_225_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_balayage_234_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_balayage_246_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_balayage_252_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_balayage_258_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_balayage_270_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_balayage_294_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_balayage_300_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_balayage_303_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_balayage_306_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_balayage_309_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_balayage_315_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_balayage_318_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_balayage_324_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_balayage_327_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_balayage_333_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_balayage_336_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_balayage_339_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_balayage_342_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_balayage_357_gb_results_partiel.txt",
+  "Z3_sgTPYl8Q_balayage_57_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_balayage_6_gb_record.txt",
+  "Z3_sgTPYl8Q_hud_amont_330_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_hud_amont_332_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_hud_amont_333_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_hud_amont_334_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_hud_amont_335_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_hud_amont_336_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_hud_amont_337_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_hud_amont_338_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_hud_amont_339_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_hud_amont_340_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_hud_amont_342_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_hud_amont_343_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_hud_amont_358_gb_results_partiel.txt",
+  "Z3_sgTPYl8Q_recherche_358_gb_results_partiel.txt",
+  "Z3_sgTPYl8Q_recherche_360_gb_results_partiel.txt",
+  "Z3_sgTPYl8Q_tri3_0_gb_record.txt",
+  "Z3_sgTPYl8Q_tri3_2_gb_record.txt",
+  "Z3_sgTPYl8Q_tri3_6_gb_record.txt",
+  "Z3_sgTPYl8Q_tri4_0_gb_record.txt",
+  "Z3_sgTPYl8Q_tri4_230_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_tri4_290_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_tri4_300_gb_combat_incertain.txt",
+  "Z3_sgTPYl8Q_tri4_70_gb_combat_incertain.txt",
+  "Z5UsZ--QYZg_balayage_117_gb_combat_incertain.txt",
+  "Z5UsZ--QYZg_balayage_147_gb_combat_incertain.txt",
+  "Z5UsZ--QYZg_balayage_159_gb_combat_incertain.txt",
+  "Z5UsZ--QYZg_balayage_15_gb_combat_incertain.txt",
+  "Z5UsZ--QYZg_balayage_168_gb_combat_incertain.txt",
+  "Z5UsZ--QYZg_balayage_180_gb_combat_incertain.txt",
+  "Z5UsZ--QYZg_balayage_183_gb_combat_incertain.txt",
+  "Z5UsZ--QYZg_balayage_186_gb_combat_incertain.txt",
+  "Z5UsZ--QYZg_balayage_189_gb_combat_incertain.txt",
+  "Z5UsZ--QYZg_balayage_219_gb_results_partiel.txt",
+  "Z5UsZ--QYZg_balayage_3_gb_combat_incertain.txt",
+  "Z5UsZ--QYZg_balayage_42_gb_combat_incertain.txt",
+  "Z5UsZ--QYZg_balayage_72_gb_combat_incertain.txt",
+  "Z5UsZ--QYZg_balayage_90_gb_combat_incertain.txt",
+  "Z5UsZ--QYZg_hud_amont_190_gb_combat_incertain.txt",
+  "Z5UsZ--QYZg_hud_amont_204_gb_combat_incertain.txt",
+  "Z5UsZ--QYZg_hud_amont_209_gb_combat_incertain.txt",
+  "Z5UsZ--QYZg_recherche_179_gb_combat_incertain.txt",
+  "Z5UsZ--QYZg_recherche_181_gb_combat_incertain.txt",
+  "Z5UsZ--QYZg_recherche_182_gb_combat_incertain.txt",
+  "Z5UsZ--QYZg_recherche_184_gb_combat_incertain.txt",
+  "Z5UsZ--QYZg_recherche_185_gb_combat_incertain.txt",
+  "Z5UsZ--QYZg_recherche_186_gb_combat_incertain.txt",
+  "Z5UsZ--QYZg_recherche_187_gb_combat_incertain.txt",
+  "Z5UsZ--QYZg_recherche_188_gb_combat_incertain.txt",
+  "Z5UsZ--QYZg_recherche_190_gb_combat_incertain.txt",
+  "Z5UsZ--QYZg_recherche_204_gb_combat_incertain.txt",
+  "Z5UsZ--QYZg_recherche_220_gb_results_partiel.txt",
+  "Z5UsZ--QYZg_recherche_221_gb_results_partiel.txt",
+  "Z5UsZ--QYZg_recherche_222_gb_results_partiel.txt",
+  "Z5UsZ--QYZg_tri3_8_gb_combat_incertain.txt",
+  "Z5UsZ--QYZg_tri4_0_gb_combat_incertain.txt",
+  "Z5UsZ--QYZg_tri4_10_gb_combat_incertain.txt",
+  "Z5UsZ--QYZg_tri4_130_gb_combat_incertain.txt",
+  "uFWycNAo25c_balayage_102_gb_combat_incertain.txt",
+  "uFWycNAo25c_balayage_105_gb_combat_incertain.txt",
+  "uFWycNAo25c_balayage_114_gb_combat_incertain.txt",
+  "uFWycNAo25c_balayage_117_gb_combat_incertain.txt",
+  "uFWycNAo25c_balayage_120_gb_combat_incertain.txt",
+  "uFWycNAo25c_balayage_135_gb_combat_incertain.txt",
+  "uFWycNAo25c_balayage_138_gb_combat_incertain.txt",
+  "uFWycNAo25c_balayage_141_gb_combat_incertain.txt",
+  "uFWycNAo25c_balayage_156_gb_combat_incertain.txt",
+  "uFWycNAo25c_balayage_15_gb_combat_incertain.txt",
+  "uFWycNAo25c_balayage_180_gb_combat_incertain.txt",
+  "uFWycNAo25c_balayage_183_gb_combat_incertain.txt",
+  "uFWycNAo25c_balayage_189_gb_combat_incertain.txt",
+  "uFWycNAo25c_balayage_216_gb_results_partiel.txt",
+  "uFWycNAo25c_balayage_33_gb_combat_incertain.txt",
+  "uFWycNAo25c_balayage_48_gb_combat_incertain.txt",
+  "uFWycNAo25c_balayage_60_gb_combat_incertain.txt",
+  "uFWycNAo25c_balayage_69_gb_combat_incertain.txt",
+  "uFWycNAo25c_balayage_72_gb_combat_incertain.txt",
+  "uFWycNAo25c_balayage_75_gb_combat_incertain.txt",
+  "uFWycNAo25c_balayage_81_gb_combat_incertain.txt",
+  "uFWycNAo25c_balayage_87_gb_combat_incertain.txt",
+  "uFWycNAo25c_balayage_90_gb_combat_incertain.txt",
+  "uFWycNAo25c_hud_amont_184_gb_combat_incertain.txt",
+  "uFWycNAo25c_hud_amont_190_gb_combat_incertain.txt",
+  "uFWycNAo25c_hud_amont_192_gb_combat_incertain.txt",
+  "uFWycNAo25c_hud_amont_197_gb_combat_incertain.txt",
+  "uFWycNAo25c_hud_amont_210_gb_combat_incertain.txt",
+  "uFWycNAo25c_recherche_179_gb_combat_incertain.txt",
+  "uFWycNAo25c_recherche_181_gb_combat_incertain.txt",
+  "uFWycNAo25c_recherche_182_gb_combat_incertain.txt",
+  "uFWycNAo25c_recherche_184_gb_combat_incertain.txt",
+  "uFWycNAo25c_recherche_190_gb_combat_incertain.txt",
+  "uFWycNAo25c_recherche_192_gb_combat_incertain.txt",
+  "uFWycNAo25c_recherche_197_gb_combat_incertain.txt",
+  "uFWycNAo25c_recherche_213_gb_results.txt",
+  "uFWycNAo25c_recherche_215_gb_results_partiel.txt",
+  "uFWycNAo25c_recherche_217_gb_results_partiel.txt",
+  "uFWycNAo25c_recherche_218_gb_results_partiel.txt",
+  "uFWycNAo25c_recherche_220_gb_results_partiel.txt",
+  "uFWycNAo25c_recherche_221_gb_results_partiel.txt",
+  "uFWycNAo25c_recherche_222_gb_results_partiel.txt",
+  "uFWycNAo25c_recherche_223_gb_results_partiel.txt",
+  "uFWycNAo25c_recherche_225_gb_results_partiel.txt",
+  "uFWycNAo25c_recherche_226_gb_results_partiel.txt",
+  "uFWycNAo25c_recherche_227_gb_results_partiel.txt",
+  "uFWycNAo25c_recherche_228_gb_results_partiel.txt",
+  "uFWycNAo25c_recherche_236_gb_record.txt",
+  "uFWycNAo25c_recherche_237_gb_record.txt",
+  "uFWycNAo25c_recherche_238_gb_record.txt",
+  "uFWycNAo25c_recherche_239_gb_record.txt",
+  "uFWycNAo25c_tri3_2_gb_combat_incertain.txt",
+  "uFWycNAo25c_tri4_170_gb_combat_incertain.txt",
+  "uFWycNAo25c_tri4_180_gb_combat_incertain.txt",
+  "uFWycNAo25c_tri4_220_gb_results_partiel.txt",
+  "uFWycNAo25c_tri4_30_gb_combat_incertain.txt",
+  "uFWycNAo25c_tri4_50_gb_combat_incertain.txt",
+  "uFWycNAo25c_tri4_90_gb_combat_incertain.txt"
  ],
  "textes_recherche": {
-  "415fGv9R0uE_recherche_213_gb_combat_incertain.txt": "LV, 150 Dargo, the Horn of the Azure Sea a ’ — 5 —\ncoe Kon Se mess |) lu\nPoints 43,037.201,852.258 F SS EP NE ey) g Qe) + re) oar\nBoss Rage Count x164 i K WARNING 5 4\n\n. Z The boss monster refus#s to'die and becomes enraged!\n4 PF;  — _Team A\n16 nits TF, on va Te: a\nA aX _ <a\n‘gx é “\\¢ Pie =\nES % Sali |\na ‘ 4 = ’ ! a oe\nJ —\n\nih) 2 es ON a ar 4 ey SS\n\noe Khe aQy»\n\nCPSU AAS ML» WRG Geen\n\n1v.170 262067/270170 | ba ? 7,\nee ey 4) (ee\nSee “AUI5/6123 Q E © SPACE\n",
-  "415fGv9R0uE_recherche_214_gb_combat_incertain.txt": "oe a Fe we a i ss G . ve [: it}\nPoints anaemia cS ye ee (ax Ales g £°9) i 73 Pg ‘\n= . ) ' o he\nBoss Rage Count x164 : & aK WAR G NS 7. Y /\n. ‘ \\, The boss monster refuses to die and becomes enraged! P , -\naabel ™ ¥) Na i gy Team a\nae : Vee\nsy 3 Pr socal a -_ —\naaa (a Ae | aly >\nPAS Ti =e Ny f\n( ; Pa ae 4 Te oe =n jj a TAB\n¥* tS) J = 4 ~ a) Formation Tito\nSil sry} I < {? ai i —\n— =\n- i ; ase ol »\nTan) or. or a. i x) Si\nOperas 1 TF Ol. kA\nUY LKSALSLX unm fe\nee = — “Se ¥ rN\nwv.170 287469/27070 oy.-8) 2 7,\neS ws . y\n, 4146/6123 F z es % Sy\na } (a) SPACE\n",
-  "415fGv9R0uE_recherche_215_gb_combat_incertain.txt": "———-  —— ~~ = a ]\npea) reer SR ann ac cs wee) aul iT\nPoints ———_— ome OU) bs cc) i (J + (9) 2 a\nBoss Rage Count ‘ & F WARNING ot\n\nThe boss monster refuses to die and becomes enraged!\n= Sl c _TeamA_\nG5 nts x a\n= | al\n« Weer EM Bo)\nb aa} : ‘ ws =\n= =\n- = is ¥ Qi\n4 Pr | 3\n~ ae = a al ay\n>= . 4 * Sa 4\n- ~— —=\nra Or ot cl a Ul) ca ar i S CG\nBini! ae £ oO BY »\na w Fe eB AK Ce i ea R  LEFTSHIFT =F c\n= = SES Se Ss ee mA ——~ —~\nWwv.170 270i70/270170 * 4 p\neT B | 6 ) if | %\n. ; 4017/6123 . Q E (a) SPACE\n",
-  "415fGv9R0uE_recherche_217_gb_results.txt": "Dacuitc © Play Tima.03:00\ncover orn Ort ie Azure Sea F n\n\n| Th &\n\n| - }61a/405,153,175\n\nHunter Rank 2 \\ x\n\nB Alps *\n\nr — —— 4\n\n. |\nme IN ‘\neS) Reb20 276708 | Final Score Rage Count ()\n518.955.289.651 “=\nia 43780454784216 (190\n",
-  "415fGv9R0uE_recherche_218_gb_results.txt": "N q .\nDacwitc ; © Play Time 03:00\nING OUTS :\ngo, the Horn of the Azure Sea © ib. '\n-\nPlayer's Score.\naN, Tm\nSuccessor Score . _ A =\ni ae ~~ a |\nLC 2 a ~ —- TS Bis }\nHunter Rank be — qi PAS\nd 14,887,580,072,571 | 2 < Py\nWAIN\nJO) 3260.213508\nx “New Record Achieved!\n® RA 672,620,276,704 Final Score Rage Count (2) Ge\n& Wh siegsszeg6s1 r i 5G LJ\no Ww 43,780,454,784,216 190\nRetry Exit\n",
-  "415fGv9R0uE_recherche_219_gb_results.txt": "> acl! t ‘ () Play Time 03:00\nINS OUTIL 7\nargo, the Horn of the Azure Sea ; '\nPlayer's Score\nmY ; Ye b\n( i IN A Ve\nSuccessor Score x\nHunter Rank & ee WS L 4 <\n& JO) vasconass6 La = & »\n— ew RecondAchieved!\n& nA 872.620.276.704 \"Final Score tA” Rage Count ®, | ie .\nWH 510.955.209.651 Cash atte Jon 5G\n© or 780,454,784,216 190\nRetry Exit\n",
-  "415fGv9R0uE_recherche_220_gb_results_partiel.txt": "°) asuits : ' © Play Time 03:00\nLO td :\nargo, the Horn of the Azure Sea ji ;\n: = .\nPlayer's Score ° ;\n7 ; Te\nD. 7 bo\nSuccessor Score <<) x\nHunter Rank A S »<\ncr i, am\n< aI < <\\ ‘i = (4\n[ 4 Ne — |\nSo\nRG) rascora548 S rN . a = ie )\n672,620.276,106 (a ——— GS Ba »\\\nWW 618,955,289,651 1970 » mw 4 — 5g | r\n© 43, B0,454,784,216 90° —= <\nRetry Exit\n",
-  "415fGv9R0uE_recherche_221_gb_results_partiel.txt": "PAC ec ; © Play Time 03:00\ngo, the Horn of the Azure Sea . ,\nPlayer's Score ;\nWy one13.305153175 Mts 4\nSuccessor Score oN a\nHunter Rank . Ws ~ AV\na Sao\n4 6,315,515,289\n| 743940213546 CN : Xx a\n& W@H sisssz06 780454784216 190 — 6G |\nRetry Exit\n",
-  "415fGv9R0uE_recherche_222_gb_results_partiel.txt": "nReSU t: 5. \" © Play Time 03:00\nargo, the Horn of the Azure Sea ~ ; , i\nPlayer's Score :\nmy ] Nees b\na aN é a\nSuccessor Score —N Q\\\nHunter Rank ( . a WS B\\\n— — a ‘a J 4\n<a> PA 1438.647,187,073 <>\nVEZ IS), S '\nJO) vasconss6 eN oa 4 )\nWH sia9s5 209651 a attic —— Ape (4\n® ~43,780,454,784216 1909 =. ~~ Y &\nRetry Exit\n",
-  "415fGv9R0uE_recherche_223_gb_results_partiel.txt": "_ °) Ac] \" be 7 @ Play Time 03:00\nAw wu Su . 5\ngo, the Horn of the Azure Sea ; A\nPlayer's Score\nSuccessor Score X\\\nHunter Rank “ SS 7: a) <\nI) rascorass eN = ‘ <)\n& German |... cA SBS\n& WH sio955 209651 minsutins a ee -\nRetry Exit\n",
-  "415fGv9R0uE_recherche_224_gb_results_partiel.txt": "4 ASL | ts 7 © Play Time 03:00\na go, the Horn of the Azure Sea ; , :\nPlayer's Score ‘\n\n( a= ’ Z Ni\nSuccessor Score =) Q\\\n\n(AH) 1039.081076.20 FES N, oe | ee\nHunter Rank ——. M4 % 4\nr ye = yy on : 4\n‘> & iP), 1,438,647,187,073 Aor fe '\n763,940,213,546 KR : 4 )\n© Nh seman 43780454784216 190 = — / a\nRetry Exit\n",
-  "jmCWHGC3sPs_recherche_561_gb_results.txt": "3) Play Time 03:00\nhe Azure Sea — ; A\nPlayer's Score\n1358523653015 ) \\¢\nHunter Rank ‘ 5)\n7 925,695,580 \\. 7 .\n\nA : “ Gg '\n& a as on ad i FP. & 1 ~ md\nLO 4 2 80,562 Fm\nSy 6.041440.639 a | \\ P »\n\nNiscorel ; \\e* a\nFinal Score Rage Count\n917/666)457:294,060\" 75\" == Se\n",
-  "jmCWHGC3sPs_recherche_562_gb_results_partiel.txt": "© Play Time 03:00\n1 e Sea ; ;\nPlayer's Score\nHunter Rank . Ea\ni ay + a\n= iS ~ \\ a ~ ~ tie |\n8 pe .13242.400,582 a) —~\nBye 6.041.440.6839 A a AN 4 )\n17,666,457,294,060 175 = = - ~ 9G\nRetry Exit\n",
-  "jmCWHGC3sPs_recherche_563_gb_results_partiel.txt": "wi\n6.530.216 Rage Rewards\na 4\n\nd f\ncf A bef rs 2.\n\n‘ ‘ |\n\n‘ x! é)\n158 TAN ..\n13,242,480,562 j\n\nA : ; Tap the screen to continue.\n",
-  "jmCWHGC3sPs_recherche_564_gb_results_partiel.txt": "Dargo, the Horn of the Azure Sea\nWy\n13585.236530.216 ) Rage Rewards\nL/a/e “\n‘i 0 20) | \\Ao0s} | Ssog00\n‘ Se 6 041.440.8639 Tap the screen to continue.\nC4 [. BI\n",
-  "jmCWHGC3sPs_recherche_567_gb_results.txt": "Results © Play Time 03:00\n1rgo, the torn of the Azure Sea ' ;\nPlayer's Score\né mo ¢ Te:\nHunter Rank ‘ 3\ns\nsi “Sse = 7 \\\nVE Sr fp >\n© y 6041440639 ~N SS <)\nFinal Score Mea. RAGeICOEN (\n666,457,294060 175 = == ~~\nRetry Exit\n",
-  "jmCWHGC3sPs_recherche_568_gb_results.txt": "os 5 : © Play Time 03:00\nPlayer's Score\nid a Fy G Me. <\n| 1358523653021 | KS\nHunter Rank \\ 4\non AT — 4\nGDS 199 anes p x\n®& aw 6,041,440,639 ae wn _- \\ y )\npy Achieved! ~\n= A\nFinal Score = “Rage Co unt ia\n6” rn\n666,457,294060 175 => ~\nRetry Exit\n",
-  "jmCWHGC3sPs_recherche_569_gb_results.txt": "© Play Time 03:00\nmiesults the Azure Sea : ‘ .\nPlayer's Score\ni y —naseszaceaon6 | i\nHunter Rank 7 = es r\n> Semen J o xy A\n- Final Score a Rage Count |\n7668457294060 175 is S$ B\nRetry Exit\n",
-  "jmCWHGC3sPs_recherche_570_gb_results_partiel.txt": "AND ! _\nDargo, the Horn of the Azure Sea . ; A\nPlayer's Score\nom )\\ he\nHunter Rank ; 7 X c q ~s Ws x\n4 Bes 24020\nSoe .13262.480 562 eg\n6 yp sos40839 I a »)\np ved me —\nFi al Score “ee Rage Count ® |\n~-97866,457294.060 175 a gS wD\nRetry Exit\n",
-  "jmCWHGC3sPs_recherche_571_gb_results_partiel.txt": ": © Play Time 03:00\nre Sea : :\nPlayer's Score\nHunter Rank \\ ; \\ :\n. ; - E - By ia\n& AS Py 158,978,940,218 y . yj 4 “a\nOr a n 20 yx inom ee\n<P 6001440699 x SS .>\n; chieved! = »\n~d So lS Ps ee Rage Count — SP F\nmoa eo ©\n17,666,457,294,060 175 = = - -  &\nRetry Exit\n",
-  "jmCWHGC3sPs_recherche_590_gb_record.txt": "an\n< Guild Boss 2 <& . (x = &\n@ timerettin season 4d 8h : i sd _ Personal Record 2\na“\n~~ TotalScore Challenge Count 1\n2 GF Boss info i 17,886,457,294,060 | Tottragecoune 175\ne ) 7, DD ADT\n. ais All-OGt War as f a ve \\ a \\ Group 1 No history\n; if Ce oe «\nPA Oh oe\nif ‘\\ , ry 2) Q— > |= —\n; . 4 RO. ria Se 4\n\\ X md + ip it A Group2, 2.175 1.68T®\nYt > Ye fe ee = E\nA a Gee? sessas\nails | Guild Member Rank Parkes: quoMniof the AzUre\\sea~ & *\\— :\nef Sy, a NG\n(if) Rage Rewards Say. = 70 0000 ~ Oda Sas ‘ - - ,\n",
-  "jmCWHGC3sPs_recherche_591_gb_record.txt": "i > ew\n€ Guild Boss ? & | ‘ 7 5)\n‘ we ; \\\n© timetettinseason 4d 8h ; 4 Personal Record .2)\n~~,\n} Total Score Challenge Count 1\nom Boss Info ') Ad 17,666,457,294,060 | totaragecount 175\n.° °) a pl, * PF zz =\n© gi, All-Ott War 7 \\ ’ ~ Bi\nais 2 | Group 1 No history\n7 \" Su. FE ~\nye “Kegs? No [oe |\nht ' \"\nAN Fs PVN et i—\ni S pW e °F ae =\nNY A 9A ys ¢ Z ry\nWweala ye ; a ne O gore S15 17.66T ®\nng Sere ee 7 EER ES\n= ni a * = ome Sees\nOTe ae e Hornvof the 7 ireyseas” # \"aN x. y =\nle QA = Aah, 1\nDeke ete OL\na Rage Rewards | Soy Salt 0-000 oa: +— —— ;\n— = 3 ~— — ? > =\na ——?, MSN ~~ > ee — a\n",
-  "jmCWHGC3sPs_recherche_592_gb_record.txt": "€ Guild Boss 2 & ‘ = 8\no \\ a . \\- ei\n\n© time tefeinseason 4d 8h . if . Personal Record p\n\n* Ni ) b - Total Score Challenge Count 1\n\n2 Ff Boss Info : ) , d | 17,886,457,294,060 Towtrogecount 175\n~ % . ~\n\nbad ° z d (4 - a . \\Ke 6 . aR é ™\n* alle All-Out War / ; } (7 Ry Group 1 No history\n/ | 4 SI Zs >\n2) AY ) , —Y ( 4 :\nINE ta egeee 7)\nA of Slow? 8 EOF am :\nj (dS) ny / 1 Oe .\n“ \\e Ve =\n\ngy ‘ Wao 1, q Group2 2175 17.661 ©\n\nSx? le EEAGOiIGIBOSs Cy OMER Geen Or Ges OM\n\nas) <a Member Ran __ easeeete 9 the cus ea | 7\n\nook he te Oe\n(a) Rage Rewards pra. = 8 . : A\n\n=~. — ; = <a\n",
-  "jmCWHGC3sPs_recherche_593_gb_record.txt": "7 Be\n€ Guild Boss 2 & ‘ = B)\nY \\ i \\ , _— ae\n@ timerettinseason 4d 8h ; / Personal Record P\n** ~ a ¥ Total.Score Challenge Count 1\nOn| Boss Info ; \\S ( . y 17,666,457,294,060 | Totatragecount 175\nRy Pen 7, Re OY 5\n* alle All-Out War > ( y ~ | Group 1 No history\naf 7 ix ean\nWX | ony > :\nBAe Che oe es\noh if Pee * ‘ = 7\nm \\ me pDL9 |\nNN 4 > \\ x ay\n\\ “i 48 He ; Group 2 2.175 17.66T @\n(at) Guild Member Ran >: aig the Aguteseas” £ “| -\na Sy: ee We\n(a) Rage Rewards ) =) ra 0,000 3. = an!\n",
-  "jmCWHGC3sPs_recherche_595_gb_record.txt": "Guild Boss ? Ha\n< & \\ , : (ee =z B)\n© Time Left in Season 4d 8h ‘ ‘ : Personal Record Dp\n7\n. + Total Score Challenge Count |\n0) B Inf\n© Gf Boss info : 17,886,457,294,080 tottnage count 175\n@ yp yy iy = y -\n© gle All-Out War NY j N 0% >\nals y ey @\\ FF) \" Group 1 No history\n‘ / % \\ eer et\nWh 4 *. MAYS ne\nay , oh 7 . fa (Oo\n« \\*hy a se > m/e | ae i.\nWwe MAN By oa GIG) Sor2_ Bus 17.861 ®\n(a) Guild Member snk Dargogthe Honnve spe AZUTESea fs ’\niy Vea . ~s i y = =\n(@) Rage Rewards » 7s i/ =m po.go0 =\" = ———— [ aD | :\n7 y ; a < Ne — =— = = = — :\n",
-  "jmCWHGC3sPs_recherche_598_gb_record.txt": "an\n< GuildBoss 7 & i = 8\n5 P .”~ ei\n@ timeteftin season 4d 8h ; 4 ¢ . Personal Record P\n* ~ ¥ Y - Total Score Challenge Count 1\n2 GF Boss info ; ) , d |, 17,886,457,294,060 rotatragecount 175\n\\ Oye 4 =P — =\n* i a ; (4 “gl le Baas?\n* gfe All-OUt War / a a = ! Group 1 No history\nOe) \\ { ‘e iW? ,' Sy 7p vu J Paes\n- fenos * | 7h ous :\n\\ , Ke — (oe ss 7 UE gy \\| Group 2 2175 17.66T ®\nSed Wee * sarees\n(a) Guild er o® ack CER OO | Ape mes 5) + y al\nLh Oe cee ~ meg\n(@) Rage Rewards 2 = Sal 2000 urs : a\n",
-  "jmCWHGC3sPs_recherche_608_gb_record.txt": "< Guild Boss 2 & & = B\n. SY ~~ i: a\n@ time tettin season 4d 8h ’ i Personal Record 2\nVe J\nJ » } : TotalScore Challenge Count 1\n© Ff 80s info y ri J > 17.666,457294,060 rasinogecoo 175\n* ‘sa \\\\ Ze - =<\n* alle All-Ot War ON \" ad | Group 1 No history\neS pa FS OT\noN ESS ZN\n4 \\y fT | :\n\" J 4 5 y, : ‘\n\\. 0 Wes ae 3 aa 17.661 ®\nWe ar eS . 2 Guildie ) v ™ \"9 yy Eg @ Q bof\nA A el? saxsce\nams, eile y\\ lie (| EE ES,\noe tes\na) RageRewiigs SNe Sib 0,000 oo : ~@ : a\n",
-  "jmCWHGC3sPs_recherche_609_gb_record.txt": "- 4 Fa\n€ Guild Boss ? & ' s =D B)\n\\ \\ . aes\n@ time tettin season 4d 8h r Personal Record £\nq™\nj he y TotalScore Challenge Count 1\noy Boss Info ') d. 17,666,457,294,060 | totairage count 175\n3 = Fo - =\n© gifs All-OUt War 7 S , OL wt\naie iA 2 | Group 1 No history\nway NW \"» Nhe wy Fay (7\nx or re im ¢ Zo\nN TP \\ #9 7, Som y M4 Group 2 2.175 17.66T ®\nVt: 2 a eae\ncurate y > yc the Horrof the Azureiseas” # = \\ :\n= IE | aay Aa oe NY 7 a\nje al \\ = 7 P J j\na) Rage Rewar 3 =) Asi 0,000 Oat yg _—— © —_ 2\n",
-  "jmCWHGC3sPs_recherche_610_gb_record.txt": "' o oe\n€ Guild Boss ? &B (« y = EB\n| ra CE\n@ timeeftin season 4d 8h 4 4 7 ’ -_ Personal Record P\nSa 2 ¥ y - Total Score Challenge Count 1\naf Boss Info aN. A  17,686,457,294,060 | rotlnagecount 175\n>. = =\n7. All-out W. ’ Up. ns A Zeer . vS a ~~\n* alle Geter , ge. ? om Group 1 No history\n: LM Se bi se 5\nAG i }\nVQ” ty ay ee\ni“ POT eh ad\n. mY =e \\ | eae\nA\\ $ i UA ae oF Ny\nWal ia PG Group2 2.175 17.66T®\nee AV pa eae\n(@) Guild Member ‘ani _ Paigetrelnens 4 Ape AZUTEISEa 7 ’ =\nDe aia OC\na Rage Rewards , 1) — yes Lat a\n",
-  "jmCWHGC3sPs_recherche_611_gb_record.txt": "A os BB\n< Guild Boss ? & ’ fin gD BE)\ni\" Ss i ’ | [jz\n© time Left in season 4d 8h 4 4 ‘ . ) \"Personal Record 2\n~% \\ OE\n, *  & )s TotaliScore Challenge Count 1\n© 1 Boss Info : — ) © 17,B66,457,294,060 | totarage count 175\n: | 3) A J a\n7 aha Al cee y X SPO Y)) / . @Os ‘ Group 1 No history\n. A) / ‘ CH ll GS S\nA Ny Sr ee Oreo” 24) 57 ]\nwes . x 4 ay ey Ce >. e\\_ il\nAe. ae : Yeo, © er ;\nWee | NS , ee Ye Group2 175 | 17.861 ®\n= Se Uwe Guile os a Cer & Se ee\nme? SSSA Ei < Geet 1 be GZ we, see j\nGuildM of ber Ti aa aligoathelhornye Azureseas” # * S ma =\ny a Sd. \\ SS — j\ny™ >, Otal! Power: )yRecommended Elemen 3 y \\ (0)\n(a) Rage Rewards > Sinn 000 “ a> — Lata i one Xe |\ny /, os = = . 4\nee ae OS FF — ~\n",
-  "jmCWHGC3sPs_recherche_612_gb_record.txt": "< Guild Boss 2 & 4 = 8\noo \\ res\n© time teft in season 4d 8h + 4 ‘ . . Personal Record p\n, Re \\ \\ TotaliScore Challenge Count 1\now Boss Info | — ) ® 17,B66,457,294,060 | totarage count 175\n* . i. \\ NX WT, xe) a —\n* alle All-Q&t War % — Le Te Or ).) ey” @Os 4 Group 1 No history\ny “So | hey\n( , >. iy. sae ess\n(@. } er ia . ;\n; O NW vo) \". cd paste i) Z x (~ | ee . |\nGN ‘ Y ROO & ee Se\n\\ Yer\\ | . y ms | Aa Group2 8175| —sT.BBT@\nWN a — Je M% Y (GINO) r ;\neg OS SC, ieee? V2 = &\nGuild Member ta i! 924 Dalig onthe) Hornyo \\Azureiseas & * = ate i\nA ae es\n(@) Rage Rewards > =) enn 000 “ > — = : pencil\n7 y = ON = N 4\nSU a Se, See .\n",
-  "jmCWHGC3sPs_recherche_613_gb_record.txt": ": p Bo\n<€ Guild Boss ? & , ba =D B)\n\\ uote soe\n(©) Time Left inSeason 4d 8h 4 4 . Fr P « : Personal Record (2\n: ‘ ~ fod \\ hs y - Total Score Challenge Count 1\n2 I Boss info baw y, Pe 17,888,457,294,060 | orsinagecount 175\n* gf, All-Out War y CGrw”’ x)”. 5 B,\nale y | . i me € 7.) Y, 2 / Group 1 No history\nHe i j <= . —_— v 7\nYy NW yy i\". 2 ert ‘ i) PA . / 7A) |\"\nom Ay ; ‘ 4 4 P») i 1 2 [& i ~ mae % ain od\na \\ ) G er DA ¥ 1) \\)-_ a\nWE eS ' ” a = Aue\nSwe, ON F ee A We Group2 2.175 | 17.66T ©\nGuild Member Rant are ke), wr e) Blorayer the’ Actin Seas ZN k, aes =\noe ee Oe\nRage Rewards Z ==// 40,000 oS ~ \\ a\nP Se Qs SS S ta = ———\n",
-  "jmCWHGC3sPs_recherche_614_gb_record.txt": "F p Bo\n<€ Guild Boss ? & , ba =D B)\n\\ uote 47\n© time teft in season 4d 8h 4 4 . Fr P 8 : Personal Record (2\n. P \\ y 4 7\n\n: ‘ ~~ fod \\ hs y - Total Score Challenge Count 1\n2 If Boss info baw y, Pe —17,888,457,294,060 orsinage count 175\n\n* gf, All-Out War Y Cy\" x)”. 5 5\nale y | . i me € 7) Yi 2 / Group 1 No history\nWG i ~ 7. al _— A. a\n\nYy a) yy i\" 2 ert ‘ i) PA . / A) |\" Os:\nom Ay \\ ‘ A 4 D») is Ye 2 [& i ~ mae % ans od\na \\ ) G Wer a ¥ mS 2 2 ae  _\nWE yceN a a SZ Ae\nSwe, EPS 5 j ee A We Group2 2.175 | 17.661 ©\n~~ ; & SS Me aes. oS Fa en a Z2 amass Goa 4\n(42) cua Member Rant are ke), thelilerayet the Aztine Seay ZN kh, aes —\noe ee Oe\nRage Rewards Z 2a) 3100;000 ‘OG: aa : \\ ee\nSe SE SS eS\n",
-  "ueaC--L7nHk_recherche_170_gb_combat_incertain.txt": "M sem YY auto SS OB\n\" points 877.378.588.923 Tere &) GP SS te — m 3 \\ 7 ;\nBoss Rage Count x16 . a a\n| The boss monster refuses to die and becomes enraged! i i ) _ v\nS } | a\nah >» 4\n=~ s =i ¥% >, )\n482 uITs 5 ow nh ~ ea,\nm | ~\n5 9 P| a at 4 \" WG\na —— , = . .\n— ‘7 3aB” nod a feo 6 —\n- GG = i : e\n— eee\n—S et\n",
-  "ueaC--L7nHk_recherche_171_gb_combat_incertain.txt": ", Vv. 150 Dargo, the Houilolithe Azure Sea .\na Coe % rr in ©0108\n| points 899,840,481,983 \\ \\ a ~ Sea , Oe) Les es ‘ Fy if 7\n__ Boss Rage Count x77 | , y om San ey “es 7 = E\nthe boss monster refusesito die andbecorites enraged “Wy\n| 4G HTS ~ (- P' ) a erres\n\na ~ an A —\n— 7. pies * OW 8G Ve\n' Ww A,\n; Rio ar xh tA if) rh)\nAB BH LOK\nWv.170 186678 /186678\n",
-  "ueaC--L7nHk_recherche_172_gb_combat_incertain.txt": "— LV.150 Dargo, omen of the Azure Sea | oe a ©orog 0\n| points 912.418.003.087 - ee ee ee — Ys 7 P :\n, mre Team\n__ Boss Rage Count x77 i ee | | — i, os ,\n] The boss monster refuses rods and becomes enraged! a ~~ iw\nA 4 rn way\n497 nits A <> vt asi ea\n= es y oe yoo Ors Qa)?\nwie OGIO\nrel =~\na ee oy (4 Ks iy\nBLIP pA we A, 38) &\n==\n",
-  "ueaC--L7nHk_recherche_177_gb_combat_incertain.txt": "WIBMDargo, the Horn of the Azure Sea @\nMK seur BY auto ‘ =a — on ©0L0l wu\nPoints i Y P38 Ts OE ee ry A “Team A\nBoss Rage Count ¢, BIB = 4 si 7\ny a ai 7¥ FT 1e boss monster refuses to die and becomes enraged! : e\\ =\nWER = O  <'~\n\nSITS RN OS oh Ss eres\n\n4 wi \"4 ry We. a\n\nie —— a o/s (\nPaw A Rg)\nOR xe 19 ARO -\ni =__—_—\n",
-  "ueaC--L7nHk_recherche_179_gb_combat_incertain.txt": "LV. 150 Dargo, the Horn of the Azure Sea Peers\nM sem $Y auto as “tt 4 idl\nPoints 962,370,966.280 =>) 4 OR wt ARIE Wy —\nBoss Rage Count x78 ae 2 z\nThe boss monster refuses to die and becomes enraged! 4 7 iw\na Gv. ss a7 < a)\n\\ >, “ =\nB Ms Onwaeny\nHITS SZ «eo a\nsit aA te ro\nfe Fey . > =\n- > wal Al a a) Ly 4 j ns f Cis\n. > kes c.\n= ede “10.695 we\nae io ‘ o »\\ }\nBPA VOR I ® & AH ay a \\\nOX Tye tee o\nW.170 186678 /186678\n———————\n: San ;\n",
-  "ueaC--L7nHk_recherche_181_gb_combat_incertain.txt": "| points 567951967 659 'S) or OA wha aie : ;\n9 AT 7 Team A\nBoss Rage Count 8 7 1%\nJ b J ; ' >\n§ sp is =\n. SOA eA\n518 nts a, ~ Hi rn\n~ > os ? »\nAOR Nw EAH vy\nORL XS 1 Ou ©\nW.170 186678 /186678\n",
-  "ueaC--L7nHk_recherche_182_gb_combat_incertain.txt": "Points 70515777608 ‘ { SOEs OA sa — 4\\s\\\\2 Teama\nBoss Rage Count x78 y 13%) alan )\nbf 4\n‘522 nts ts a, SB >\nCi) F as\n- } F . — &\n“ — > \" ie nhies \"oF SL oF 4 > =\nVOL -< VA +7 ~~\nSyme % Pee I) —\n170 186678/186678\n‘ a ae\n",
-  "ueaC--L7nHk_recherche_258.txt": "G\nRage Rewards\n:) 200,\n.\nGRO 7 P\n46,692,147,519 ‘\nen - Tap the screen to continue.\n",
-  "ueaC--L7nHk_recherche_259.txt": "Rod\nws\nRage Rewards\nRy ()\nTap the screen to continue.\n",
-  "ueaC--L7nHk_recherche_259_gb_results_partiel.txt": "Pod\nws\nRage Rewards\nTap the screen to continue.\n",
-  "ueaC--L7nHk_recherche_260.txt": "— . : @ Play Time 03:00\nPlayer's Score y\nHunter Rank no .. i q 4\n© Mga\n6 sons Le mg »\nir WAI 557469327 2B ; -\n",
-  "ueaC--L7nHk_recherche_261.txt": "' : @ Play Time 03:00\nf re Sea - .\nPlayer's Score q\nHunter Rank BR\nCS Fe Zoe SY) lf\na . mA -— (\n6 gyp5.009.554731 q ‘ ‘\n. y — 7 =e J\nRetry Exit\n",
-  "ueaC--L7nHk_recherche_261_gb_results_partiel.txt": "as © Play Time 03:00\nire Sea ? 7 S f\nPlayer's Score 3\nHunter Rank . \" A) i\n6 SM 500955471 ( ‘ ;\nGa ved!\n7 po he ge count\n3 ~7ai7557.4693277 126 # 6 FF\nRetry Exit\n",
-  "ueaC--L7nHk_recherche_262.txt": "mee: - : @ Play Time 03:00\nPlayer's Score . a\nEy : BUT ALB48 44, hs hs\nHunter Rank ‘ = , z Y\nlong 777:844986820 4 a ¥ XN % La +t\ncr. re SS\n—_ - S5~ ip A\nY “Warssr4eas7 We Sn\n",
-  "ueaC--L7nHk_recherche_262_gb_results_partiel.txt": ": © Play Time 03:00\ne Sea . ;\nPlayer's Score ‘.\nHunter Rank \\ : 4 ¥\nus Nyp5.003 5547510 TN oN A )\nee PP GE\n: y —_ AS ae J\n. 917557469327 Wee L\nRetry Exit\n",
-  "ueaC--L7nHk_recherche_263.txt": "eas... : : © Play Time 03:00\nre Sea 7:\nPlayer's Score : . ‘\nEy : sur aenscEee Me\nHunter Rank a . hs eh\nf \"(417.557.469.327 126 y of\n",
-  "ueaC--L7nHk_recherche_263_gb_results_partiel.txt": ". @ Play Time 03:00\n» Azure Sea 7 - Ae\nPlayer's Score A\n‘Hunter Rank ‘ \\ oe y\n6 sms Wa :\nTe ool x he ag ade kz y a\n“- “\"A17/557469.327 126 FF ow\n"
+  "0EfX6y_4l28_recherche_45_gb_record.txt": "f =a\n<€ Guild Boss ? & - Cain) BD J\n. 4 \\ ‘ J * soe | ee\n@ time teftinseason 6d 7h , 6. 4 4 Personal Record P\nxa P 4 oy .\ns Mg a » Total Score Challenge Count 2\nom Boss Info ‘ ) ¢ 4 P-, 85,885,528,822,366 | Totalragecount 380\n2) > WwW x -\nsie All-obt War ! ee Qe 2 SM Group S11) 45.08T\n) GSES sasees\nDae eo eer et\nA hes i 4 Niemehd A ke Ne =\nce ae SEBS 20\nof VS fey. a ! -\n‘ a \\ Oe ji. Dae Mt SAE\nA sla '’ ia fax A \\G Gi Group 2 2.189 40.79T ©\nca a\\. Ves eee\n(at) Guill Membee aan pa ioathesonmor the'Azuneseas” £ *—) SS\ncee WE\n(Gi) nase near » = xS100;000 tS = “a\neS a\n7 ) Se Ne =” 9 __—— y\n",
+  "0EfX6y_4l28_recherche_46_gb_record.txt": "P =a\n<€ Guild Boss ? & (« , =D B)\n1 ‘ — ee\n@ time teft inseason 6d 7h , 4 - Personal Record 5)\nee ¢ ~\n5 a. >. i Total.Score Challenge Count 2\n1 ’ y 4 4 85,885,528,822,366 | Totalrage count 980\n. a Pe || Ni Ale ye\n° B } ; ( . o) Psy\nalle ary | ‘ \\ ge. ( Group1 - &191 45.081 ©\nOY) SSS sa ees\nI Sle Rr) Tay =\nPA Si oe Sao\nBO \\ . 4 pu yun Yj | mai\nJ . e HOD? % 1S _ .\n. \\2 ®) bs VO ee\n‘ eG\n\\ AN ai by a A yao Group 2 189 40.781 ©\ny Se fa A will IB OSs —_ \\ | <a ewe. oat a df\nOs REY, vd aM 2 ee ee oe.\n(at) Guild MemberRaniyy Dg Kg oathe|dorn*of the AzUreseas” Z ‘gly 7\n/4 Sy, cage AWG eee\n(a) Rage Rewards » Eve 10/000 4 = =\n",
+  "0EfX6y_4l28_recherche_47_gb_record.txt": ", 9 * ; Z ae\n< Guild Boss ? & \\ ; os = Bg)\nyw Oo? aia\n© time Left in season 6d 7h , \\ Personal Record P\na\n— Total!Score Challenge Count 2\nD Boss Inf .\n© Il Boss Info NS B5,885,528)822,968 tetatrage count 380\ni x) 3 OW '\n° All-Out W Yi : WN 4 x\nals i *7 AW Group1 2191 45.081 @\n. . MCA\n) ° SS ees\nnl NW LU. %» 4 ee > PLN\nVi“ iS FOCN\n: f i gah Deak od! Ve ea y=\nNY A\\\\< ‘ y @ a 2\nWala laps an VG Group2 2.189 40.781 ®\nFrat 4 ge) Se 7 4 a, alt, a\nE 4 > rao. the'Horn-of the Avurelse < 3 y 5\n(at) Guild Member Ra Ms 0, t neg UKe;seas~ . a\n=F yp Stal Power Recommended Element - v : (c) [_ngater_ |\n(GB) nase near VS) 00,000 De Sa a ee |\n",
+  "0EfX6y_4l28_recherche_48_gb_record.txt": "< Guild Boss 2 w mz OB)\n@ time teftinseason 6d 7h , t - Personal Record ro)\n~A 4\n* ~~ e } TotallScore Challenge Count 2\noa *f Boss Info ‘ ) : * 85,885,528,822,366 | Totarragecount 380\ny)\\ ~ 1) AS ) Ve\n* ‘. / : ; ¢ \\) \\ULgZé q x\nails Al-OBt War 7 RCN Pe Og croup: sim) 45.0870\n: SEE S\nle o c= DRONE Na _\nEO b 7 ©)\nWHOS - > Z\n~e 2S ’ | Group2 2189 | y 40.78T@\nWw YSN Ye 4 1 We g :\ny S2 WK 0 A ‘Guile Boss > yo ~ é 4 7\n= ON ROW Agee NZ Ce we OR.\n(a) cui Member ta Sah aigenth ellornte Fhe AZULEISE OA 7 Ea\n/% i me \\ 2 ‘predammand d Elemery 4 i\n(a) Rage Rewards > VE 100,000 \" y =\n",
+  "0EfX6y_4l28_recherche_50_gb_record.txt": "A 7 ; ; Be\n< Guild Boss ? & \\ = K \" ' =D L]\n© Time teft in season 6d 7h 5 p . 7 Personal Record P\nae\n,) — Total/Score Challenge Count V)\n2 Kf Boss Info my  S5.BB5S28822366 wriresecoune 380\n. j tee , hd iE i\n7 ala All er Ns *7 os »4 Group1 19] 45.081 ®\n. \\ 4 Os | ‘\nLys f —~— . We \\\\ — : E =\nai wt Oars\n& Wi e \\ » a ae 3 Lhe\nAY a . Py “ : 2\nWY a AG pe we) i Ca: Wol@ geup2 189 ce ale\nON ROO, gm \\ a | Dae apa ake\na) Guild oe REPr | slic ‘ thesglorm piithe Azuresea ~_/ : —\n| | eee SS\n& a B = \\ | a Ad\n(a) Rage Rey , =Vé Ss100,000 =~ = ‘hy 0\nf — ee No ee Ee . > —z\ny, —— . ee = tt\n",
+  "0EfX6y_4l28_recherche_652_gb_combat_incertain.txt": ". \\ gps LV. 150 Dargo, the Horn of the AzureSea . — , we\nDyes wana awa gm eae sn i (¥) 22. ll\n] Points 35/445,849,838,284 CoVe x io) rs % 2\nBoss Rage Count x16] @) we 16.8s\nThe boss monster refuses toidiefand becomes enraged!\n¢ f a SN “Team A_\nAe) mS: 7 +.) hele\neA Ze.\nTus WN aN W. —l\nWilet= wese CS 2 CZ\n— f ey PN. =\na 5 ‘ ( 3\na e pei se \\< .\nMoe Deneace Formation Info\neee Op.\n- PL ema y th @* e™\nau a i) a1 a forwardButtor’kButton sm\nWv.170 391784 /391784 <4 G) Sax t)\n: : 5054/5209 ; - es © SPACE\n",
+  "0EfX6y_4l28_recherche_655_gb_combat_incertain.txt": "A LVQ\\150 Dargo, th: Norn of the Azure Sea =\nLd MANUAL b 4 Sy ae : ‘ = BODY, ~ xT148976 (y) | B ul\nPoints 35,590,677,241,815 Co Sy e) iss (ei) ele CG\nBoss Rage Count xl61 ag pbs\n/ forwX\n4 We -arvZ\n‘4 \\ “Team A_\nas’ 4) WY > . Te u\n25 HITS MOS 4 > a) a\n\nOS RRR : ) “ae 2\n\nMaa Gaara °® oy) FoameeeSoue pie Wes VO Da * 3\n\" \\F 2 SS away, cacenesisteulsee i = ‘ VN GAS\nFR TT = — = z . rmnatiohinta\neae se Decréase — -\nTe a Ole 5 Oy) = 2 “é SS\nCUS Hho\" ver €\nx, 4 & x i) ea CB eB3 (f) ye ‘LEFT SHIFS-wardButton'kButton\n\n* So h, * es, a4 um\nwa aeren7 a) os 4) lig\n. = 5054/5209 4 ao Bo 5 ee\n",
+  "0EfX6y_4l28_recherche_656_gb_combat_incertain.txt": "A LV. 150 Dargo, the Horn of thezure Sea = 9 =\nPE wanua, YX Manvat $s MANUAL SSS OIG (¥) 20% A Il\njl ry) { sas.) A ae.) (op) A =\nPoints 35,983,521,147.711 Caos QUSaDg ra\nBoss Rage Count x16] 9) 145s\ntre” ive,\n'‘ ~ oD N , a “Team A_\nens ee DP) : ma?\n© oie ah) lr —\na Mae ae AS < ney 2\n: a> See eee 7. Ds Gian \\ ==\nGate Ne ON COM ee ge\n( SF a x, thy “Soi eS TAB\n= a > > Si fas — we View\né Prise ») i, ae a, —— ©) Formation info\n= — 4 = ———\ner. Oy\neae Sen ant ee\nt, Bef A ean & a) (Seeenaeasereoen\nLV.170 391784/391784 @ 5 ost t) “f KR\n_— 5209/5209 Q E (3) ‘SPACE\n",
+  "0EfX6y_4l28_recherche_657_gb_combat_incertain.txt": "LV. 190 Dajijo, -the Horn.of the-Azure Sea =\nPoints 36,120,72,70.113 Cory ele gfe @\nBoss Rage Count x161 g el 13.8s\nif 2 -—>\n\nYi\" a ~ “Team A_\n\n\\ \"PMD a wy ,\nPuss ~ BA oa\" ;\n\nGuts Cd MSS) ~~, e., besa\n\nIN be Ye S fs ici AN yen \\ OE\n\nhy, WY) ens ad) * ond|Dance] > a ae y =——\n\nA Sd ys AD a meee RE / p Texorci AW A ‘i =\nae et a ne j % : Se, se Z B F ition Inf\n¥ ; y = EE — ormation Info\n= — a SS - — — ~—_— — — —%\n— —S— SS a\nBp. %\n\nRGBIKSL A YL ay x [Lecishtraiwarceutton Button)\n\nLv.170 387867/391784 Pf) PL 7,\nSO a & a x\na Wz XZ\n5 5054/5709 : 4 - ® Gis\n",
+  "0EfX6y_4l28_recherche_658_gb_combat_incertain.txt": "A LV. 150 Dajjo, the Horn.of the-Azure Sea =\npee wana 4 sedutas LA MANUAL - IEE SSD x778977 (®) 19 95 ll\nPoints 36,120,72,170113 COs V0 hoe ir @\nBoss Rage Count x161 CHES \\ 13.8s\nPY, A ia\nYi\" tg) / a “Team A_\n\\ “Des > 4 “Ba L J\n} _ 3 ic x 1\n| Aduits CK Sm A\naot se SS ‘ ‘ . Zz\nSS sSs <>) vs > . nes 2\n/ / ay. , So 4 Ps Jy & TO ON \\ oe”\nhi (m) ial / * ord|Dance} > a oe oe\n= = a = ——— - = = por ai Seautlanti\nveratnch Taracerc te. %,\n@oFMa etx @@ic™\nPo) Mh) aSratraxr i ees ereee tan)\nv.70 387867/391784 o) a te) (A ~\n; 5054/5209 3 3 Z oe ese\n",
+  "0EfX6y_4l28_recherche_660_gb_combat_incertain.txt": "LY. 150 7 = 0 q ll\nMANURE 4 meng ER 4005 © 8 =\nPoints peer 4 WS e r\nBoss Rage Count xI6]} \\ J i / 113s\n\\\\ a\nF|\n\\ \\ A 5 “Team A_\n_ . ERE Piss ; i 4\nGOVAITS See EM =\n- a ‘) .\n‘ ma \\ mae 7 4 x) tee y a x\n6 Muyuieane) Feuer ~ ‘i a\neH PIRecovenyy e a View\nL - Formation Info\n\\ tv =\nans A] — “ .\n—_— — a fa,\nIo? eer ae bd\nJ e) 05 Ph ry re) x, & Mh A . LEFTsSHIFTrwardButton: wan\nLV.170 987867/391784 ‘ Me) OSL te) KR\n; : 5209/5209 4 a 5 ® SPACE\n",
+  "0EfX6y_4l28_recherche_662_gb_combat_incertain.txt": "7 a ; x \\. ye S0Darqo the Horn of thé@aeupelse aia A j : Ty id WE\npa wana 4 sauce LA Manual 7 SS EWA 263593 € 15. iil ll\nPoints 36,855.820,690583 @ ene = ¢, » yeahs a! So) ia @ g ¥ > fe) { 4 “2\nRee SS =< — ag Foe 2g A A\nBoss Rage Count XIB1 Sy >i J SRLS a = Sash, e \" a\nae 7, ad = . , Hy\noy y iN! Gas g- : tad “Team A (\nhe / WE @ : sy 7\n‘ a e <n Aa aoe te\nHITS = B) 1M Fioritura >= \"a , ~ ie a\n: y Ng E Novia Fes = SS < “ «\ni \\ ss age. \\ 4 a ae eee S\n‘a Aye N % GN =— = ~ oo -— —\n= aN SS forittral at \\ 2 aN hi , «* “aE” 3\nSe 5 peace 7 , =—y - Floritura— _——\"4\n= ol xjNobleltleshy we Ax 5y > '.\\Gloryi ie 9\n. Son — Formation Info\n— € = ———\n, — is -\n——— ~_ —\ne— \" s ‘ ZS\nP< - 2 2, ~\na eT ee a> Dety + 2 7 S&S iS\n— Gea 8 sys @D *& fs)\nAMT MRE Se F fon kBUt\n—— Pol EA Cf) EARS o & ey rt cc) iy ae ae a\n= — ee v.70 987867/391784 £04) ay ix.\nSe eee »_ YA\n‘ 4949/5209 : Q E a) space\n",
+  "0EfX6y_4l28_recherche_663_gb_combat_incertain.txt": "WaS0iD argo, the Honpjo fit eames i = |\npam manual — YX manuat OY ie a xIB1403 © W454. j Il\n| points 36.973.030,278,084 = (POPPA Lan QF D, eS) Oo\nBoss Rage Count xl6] Se _ . oo. 85s\n“aN ay\n‘ bx —_ “Team AL\n= “ Sa oe | We 2 ~={ ip 1\n. } =, _ 2 Mi\n| * a x Senet | ieioritura) i) oe ‘ —\nmM a Ty Xs a. one ison Ac)\n- . << —\n— 4 — — — — .\n: —— a : I oan O\nBao. sty ™ ¢. ‘@ Oe\nBx tf he 4 4 is) ye rs LEFTMOST\nLV.170 988769/391784 . Gs ee LS\n: 4740/5203 + Q E 9 ‘SPACE\n",
+  "0EfX6y_4l28_recherche_665_gb_combat_incertain.txt": "LV2450 Dargo, the Horn oft hUaaeeiieise a =~ 4\nes Tut me Nn SA ; EMA xald08 (y) 12 32 w\nPoints 37,157,998,286,678 i es Oe ota OR, fo @\na Lae\nBoss Rage Count x16] QAa®q . f ~ wes\n| hg 7\n‘ a\n5 s |\n\\ ggaac | or\n|S nrs ape | TR eA ==\na yy fcc) ~ eZ\nyy a . ios <onéa a 2\nf RAT SO ‘ ARN D\\ ft ) Ne r | 3\nANE \\ | tea ee 7 io 5S Py i\nTs | 7 Ska ics ey scam Sincrease} > ce\n—== meinen hPeaincrense ~ z —\n———————e ee\n<< ep. o~\nx Os & ae ft 4) t) ay 6 Q) LEFT SHifsrwardButton kButton\nLV.170 991784/391784 ae oon t) lige\nee i | | Cs\nI S rr yy \\ 4\n- 5086/5209 : Q E (a) ‘SPACE\n",
+  "0EfX6y_4l28_recherche_672_gb_combat_incertain.txt": "LV, 150 Dargo, the Hi f the-Azure Sea z = :\n; Points 97.849.576.665.000 eo Dey, CA LC efe @ . =\nBoss Rage Count X162 43s\n| = =\n_Team A_\na - = aD tf = i (‘4 “a ‘ ele | ee Formation Info\n‘= Se ye mY = sae AS) a\n~ = a ag Ste e_ E * <a Ko) eee O% >\n— = eat,  @ el) % f, sa [6 ) 8G me\ne SrLAASL LET 5 (ser sue ee\nLv. 170 988769/391784 mali OSS té) fog)\nST * a a ie wey\n‘ 5209/5209 ; 5 Se (ee\n",
+  "0EfX6y_4l28_recherche_881.txt": "A . J \" =\ne LV. 150 Dargo, thellosp. sfitheawucesea  « -\nevn Kee 9s = 96 a aun © 6 2 MN\nj : rs rs ™ . ae i &\nPoints 30,391,719,356,628 Cone) Real te qa cn nr\n| Boss Rage Count x162 @ SS) WAR si Ye | Jj i\n“ - —\np Cen26 / 4\n:  ! > Ohi deine gieam A\n4Guits y “= S Ai * Os\n{ y ( 27-48 2\nwd aed | we, 2)\n- =\nCc - aa > (aon ' 3\nfinite \\— sutiha Fess settee : .\n¥ y= Wels Fisst , - TAB \\N\nZ ‘ i ——s - a . iow\n-_ pe ‘ 4 See) Bi, ‘ — \\G ~— t ition I ~\nSs = — | ae fy te \\ .\n= GE hE\nTE OSPF RAO) Om WN os MCOMBh? Sar\nie Bs fae py ™ ca Pe (yn Pe a\n~~ Lv.170 AM oecraaiae ¥ oEN' oO Z,\n: — ' e¥ 12>} O78 5)\nen = re ae es eK,\n",
+  "0EfX6y_4l28_recherche_882.txt": "Pag Ae 4\npe wana mau 9S aN 1 1719504 ©5,26/ il\n‘ PAY a . Le! lt\nPoints 38 400.505.987.030 stg? Pep t3 g @ @-(4) s ry we 4 ~~,\n. ¥ a sath A —~<\nBoss Rage Count x162 { a aa VARNING Sup 4), ; Uy, ~~\ny Ry 4 /y\nc =: j\n\\E ff “Nos >\n\\ of : h 4 > a 4 “Team A_\n‘ 1B. P > ~ -\na * * { = RAG\noe 53 HITS y ~ Wes b> ; Ms 4 —\n- ; ' i Mh ‘4 by t A > 33 a\nN bj Tas ie Fix | x 4 >) A oN bl\n4 . ot ~~ Fee oe : is f ——_=_—\n= fF. AR sets Oe a | | SE tty é [=\n= . pats cst SES oe: 4 =e,\nvs _% goTircline yp Wiitette tat Ate esa TAB $\n2 _—— eur Deus FR vette Gach es ee : View :\n- . 4 2 @uiitiine . . ae - Foupitiontnto\na / a SoD —- av r\nSN 2 - 1 = Qs a P ,\n6 eS 3 . i) =\n= F 5 Tor oo = 2 i & ,\n. goenvueuag. CO) ete\naa Et odes A B ES eA) S 6 LEFT SHIRI'wardButton kButton\n— AVATZO} SOIBOUASITACA s ?\nEAEVAZLIE) <a WF ()\nRV SVE Q io a) SPACE\n",
+  "0EfX6y_4l28_recherche_883.txt": "My X wana, ¢ a : ite mp x701368 © Ly 4 by — ll\n>, = . ee = a\ng@ Points 38,417,952.458,782 ‘ “¢, ® y OF Ue Ce) ry [| lak “\nBoss Rage Count x16) f. ‘ ic! . WARNING: RP . ave ~~\n‘ - . & —a ) hes e my Team A\n| > = —— re S : % = 3 ve) 9\nTire 4 ¢ ye oe ‘ ea. —\n~ | ‘Lisle q Osten a cS Pre Noble Fiesh 7 — “a <= 3\nea 4 A‘ ae r a ico, ne Lifeline : 1 4 SS\n(me Me © jLifeline 7 4 Oisettio Has » Shield ; TAB\n4 . q a7 — - ee ™ on a | pratt taro:\na = i yr? a ee ee CP \"\nale } a {oe ' —\nra ,' , x, w. 4 (A 2 Pa. x o Se 9° e Ou,\na Si olelapied: > ety NS ) oe a\na + ( © EAE Tee ap) & en 5 Ce SPARED: Ss81n\n= \\ a b- WU 387867/391784 — D ye. ie | ) rig\n= er N\n",
+  "0EfX6y_4l28_recherche_884.txt": "= mann 4 MANUAL $s MANUAL . 2 a - og g8% (ate * fuasos3es a./6 o\n| Points 401890,698,093.969 ( 4 wy BY 7280 (3) n ry\nBoss Rage Count x163 7 v8 We k i I i : an\nThe aes monster refuses 'to die and becomes enraged! ~~ .\nmusty ae Ss By B sve | bes”\n* Ra Ss “ Zs\n3G HITs ; SOF TRE ae\n'p; d.'. ie < eZee\n2 yy = ye ——_—\n¢ y a 4 =\nOS iciroroenc) ae | _\nVY I) — YvOourensagnap @) ® a B\nwy \\ Vo Jette fort tt STIS\n: \\ . vo aB7867/39178% am a5 | )\nAS : ui &0e\n; i\" Md l -2 520975209 i a : AOS\n",
+  "0EfX6y_4l28_recherche_885.txt": "= (Semue b 4 Cand oz Sa _« 5 = EMI 41596803 (¥) 2: ] ] ll\nPoints 40,708,610,542,599 Cow) oy @ 7) aay & aio We\nBoss Rage Count x163 GY wo : oe\nThe boss monster refuses to die and becomes enraged!\nt a “Team A.\n~ A Va\nSa N 1\n~ iw\n«G0 whi , 4 a ——\n: < * Bl 2\n, ==\n| oe eH RRs Gata rem ares <a, rome was\non Ny ae 1 e —— ae J z, a ” = Se Formation Info\nj ~ a a\n= _ Heat ok. — 4 obs al\n= f G ¥ ie. I , ‘ ES, Ra.\nA 8 Beas 8 wy Boke\n{ = ) eg \\ 4 a oe ey ga by Pas ET yardButtonkButton\nhed Lv.170 387867/391784 ee $: ey)\nSS _— WISH) Orley Le\n, i mas 2219/5208 i Q bo (a) SPACE\n",
+  "0EfX6y_4l28_recherche_886.txt": "on Lvs) PBscys, Wine Higgs if fee are Sie, = |\nDED MANUAL 4 manuat 9 manuat , SSeS : x1564731 (®) 1 Il\nPoints 40.756,399,599,745 ye ye Y fii) @ Gi eS els z\n=e : Ne ss (\nBoss Rage Count x163 ( & RNING d\nH els vA\nThe boss monster refuses'todie and becomes enraged!\n——o_ - “Team A_\n3 4 oD 1\n, eT\nG2uits Wiki ——\n\"A bac:\n~ iu ai < ay 2\nere\nPIoetensiveloivinationtcicte =\n— @ Oxtancive Divination Gixdta ee = wD 7\n—_—, ——— Demonia SoullationiGincle] “ view, sf\n¢ Formation Info\ntafe Btimnars Mak\ni —\\~ Gi Fronchambe =\nASF BY — oN # ° +\n: A ei 4 mM = ; 1 42\n- 5 KOPF Oli a OS ath 2 ce) an\nst es ‘pare fay ER 7 yy Fae ? Kt A Key eB )__ LEFT SHIFTrwardButton:kButton\n«a eae ere Ten 2a a\n4 . ‘ ya , 5209/5209 5 Q oe {space\na , | J 7” .\n",
+  "0EfX6y_4l28_recherche_890.txt": ">\n\"Sa\nYour points have been registered.\n",
+  "0EfX6y_4l28_recherche_891.txt": "Py ave, © Play Time 03:00\nKESUITS — Nill .\nDargo, the Horn of the Azure Sea \\\nms . E \\\nPlayer's Score\na ae 7s ‘\\\n14,885,211,000, ,\n: e ie Rage Rewards ;\nSuccessor Score .\nee | 22) —— ——_,_\nHunter Rank ve | a =~; \\.. |\nr | 2 Se <¢>-\n‘oe = |\naa\n> @ mcasomy, ?\n= Vhs ‘ Tap the screen to continue.\n&> og Sp) '903.193,705.225\n] 3 ‘New Record Achieved! 2\nY KP) vanssa.a7 Final Score Rage Count\nFaia \\ = —\n620% See  93,512,875,482\nPORES 40,797,643,065723 |189\n",
+  "0EfX6y_4l28_recherche_891_gb_results_partiel.txt": "KeESU Its ' © Play Tj © 03:00\nDargo, the Horn of the Azure Sea\nPlayer's Score =\nHY ’\nBe 14,885 /211'000/478 Nae b\nSuccessor Score . \\\nHunter Rank Sh ' |\nas i tn Za NS\n\nD> WG 78\n\n© Bs ' ,\n\n[u ¢ 4 “4/04 1Z \\\n\n© & vorazesaea «\n\na) a , Tap the screen to continue.\n\n4 og Nap) 03193705225\n\n8) an8431877 PE 5 a\n\nGa, \\ — =\n8%, Ser, 99,512,875,482 ; — -\nPOMES LO7SPEGa0es23 189 a\n",
+  "0EfX6y_4l28_recherche_892.txt": "Result o © Play Time 03:00\nING OWMILD\nDargo, the Horn of the Azure Sea\nn<>1\nPlayer's Score\n| J ¥4,885,.211000478 Rage Rewards\nL AR ai A z\nSuccessor Score\n| ABS VG —— —\nHunter Rank lca se | =>\n= « { <a | .\n<> j ( 10) = (5400)\n| <> P 4 1024285394712 |\nnF “ 4 Tap the screen to continue.\n&> 2g Wap 'G09.193,705,225\nNG i ; New Record Achieved!\nJ i” vw {oa ln eal Final Score Rage Count G4\n6 0% Ser (33,512,875,482 5 a , (J\nPONTE 40,797,643,065723 189 Y\nRetry Exit\n",
+  "uFWycNAo25c_recherche_179_gb_combat_incertain.txt": "a LV. 150 Dargo, the Horn of the Azure Sea =\nios we ee SD 1824571 (®) 22.2] ll\nPoints 51131.874,061,801 CXFOAQW le ia ©) efolla\nBoss Rage Count x167 BHVK £ y) Fe 27%\n_ Thesboss monster refuses to die and becomes enraged!\n: 4 . — : jf\" ‘x \\, “Team A_\n44 niTsé aa EY \\ E> exo —— 4\nAR ae < >\n7  mwraan lan nib)\nA ‘i Pee | _——_—+\n\\ Le } I\n/ Se ©\n‘4 © af\news wo st » poe\nTian) Te nia a ICS °\n+ Re MG“e a AAR es 5\ncs Lv.170 422823/422823 ® 5] ls is K\nVT s\nView Formation Info : aT : S O- a r Sy y)\n",
+  "uFWycNAo25c_recherche_181_gb_combat_incertain.txt": "Ve150 Dargo, the ofthe Azure Se =\nYK manvar es MANUAL = et me oS = x3781026 (®) J ll\nac BT oy ty\nPoints 51,153,166,890,603 yiased Ae g, _ isl) ts) tie 3] |\nBoss Rage Count x167 j28 ©) \\ 33%\n1 iS (| ] apes be (\n. 7 ¥ 4 + aoa =“ “Team A. *\n\\ \\ 46h, 4 ° 6) ) 2\n49 HITS bs Cae \\ . =\n: 11) Fa \\ & °. ge | 0\ne. ae \\ Ge r JV, ; -\nay —— 7 : T/ ro Sine (et hd y \" we a\n— a B —s 4 4\nP . ¥. rs ; € ~ b 4 m Werf\nxz i. , a2\n| — = “fe Cay\ni¢ ee : Cs a\nOasis yaat\n+ SCRE ak!\nView Formation Info : —_ mat PG yp Oo Cy\n= a §\n",
+  "uFWycNAo25c_recherche_182_gb_combat_incertain.txt": "LV 1iSODARIONh: Horgeere sco Za - >\nDee CT aA a Sees 13745000 (®) 19 23 i) Il\nPoints 51,188,298.588.035 Cree Ay nl é (e) olf |\nStee b) ty\nBoss Rage Count xl67 ke SJ ad , 2%\nwry Se 4\nv ; , B _Team A_\n. . ,\na 50 nts = == serait ‘Oi . oo >. =\nwre GN an <<,\n‘ fox fh an Wn oI —--\n= Ny ON Dik 7} \\\no>. Z f f - aaA~ Wi\ni :\n. . 7 Se\na ea a) Wee\n+ JF ROA Zenoss Be. 8h °o\nUS) i Lv. 170 418595/422823 ) 28), | s as —\nView Formation Info el Se Sa VS )\nF 3 4889/4889 : (is) —\n",
+  "uFWycNAo25c_recherche_184_gb_combat_incertain.txt": "= LV, 150 Dargo, th fof \\ — 5\n| points 51270,573.413.780 Tea ae a) wO, Esk) r, —\nBoss Rage Count x167 7) a5) Cue > ee | “ite\n. Psa 8\n~ = of é t\n; —<-~ . +, ye —— * a “Team A4\n4 ) \\ ee ae fh aes —/ 75)\neX. 55. HITS = é ay vi ’ . fo sd G bY . _— \\ ‘ 4\n— = <a . . a) ao = Tie 6 id gu A ge\nPsy a Wes it fps _ — ..\nA ~ i\n> : ~ o.\n, ‘ De\n~ } mm\nat SACHA ALK OS SP\n. Wo 4N1897/422823 cy) “4 i) 4 | K\nFormation Info : . an . = Se ms SJ\n",
+  "uFWycNAo25c_recherche_190_gb_combat_incertain.txt": "J wie =\nry LV. 150,0argq. the Hof nigf the/Azure Sea\n+4 an GE manvar {SAY a x23676 © 1] 25 Il\n. ——— air /5s = a .\nPoints 52.171,785.384,883 CFS fed i) Te “We $ oO\nBoss Rage Count xl67 ae ae a | é « » Ws of\nly oo ~ oe ») ee oS. a ae ~ “Team A_ 9\n- i dG ~~ ae 3 \\! K ae >. 7) iD)\nal - : VE FF < me’ e) %,) = Oh ae\n‘- rs sitini a Be) = ys = Oo”\npe C00, 84 SF:\n: y Gr every im Ss\nA: « af . &.\nPP, Na\nw= }@\n% . ll\nBoBFeURxSDS 6 Im,\n>i + ; 2 ee & $e OK eh ; ° , a - r\n: _ 4700/4889 , © Tis ;\nin {+ >< ee\n",
+  "uFWycNAo25c_recherche_192_gb_combat_incertain.txt": ">, he F thy esea/. - i =\na oy $s ser Di ss EVEL — xloces3 Pp © 976 ll\nPoints 53,802,428.897.810 SS ow Aa g fh ads 0,\nposelflige Count x168 &] io) &) @ Nas ane Oy ies 95,\nThe boss monster refuses to die and becomes enraged!\n' “4 = . “ er ss 7 i) Team AL\n1 - = . 0 a <4 7 _——4\n— We Te x = < o a5, et\nGeis 1 a\n- This a hi | el - Oy a\n- 7 - ey:\n> 2 2. = SS | P_. “a.\n> ‘a\nOm) 4a yo a\n+ eR R79 t AeA CS aw\nx Ww.70 418595/422823 ; , ‘\n> View Formation Info ———————\"7 & (#) OFS n\n: . 4365/4889 | © Tr Tis} —\nrr ~}« 4q »~\n",
+  "uFWycNAo25c_recherche_197_gb_combat_incertain.txt": "= oa Oe . he Ari = —\nmaliuar — PS QNUREO 2 Sort cg  Qoac 25 IT\nPoints : 6360.450.870 810 Y ey ow ANS) Pelé Tio o e) . .\nBoss Rage Count  xi69 : Sy 19 IN) IRNING : 4s 4 ” . S\n\\ : ' The boss monster refuses 'to die and becomes enraged! v . zz\n\\ 7 4 , Le a a a Team A\n- ss | Py - 7. F 0%\nBias ye - \\ ey y ——_\n4 ® Sharp Breat! . - ’\nr a “\\ 4 [Glory] 4 fie ‘ HM) 4 I _\n. Z “e Nobie Flesh t [Glory], ID a - ly «\nof) Nob@}rlest{NVOble Flesh , N08 Flesh) | Bo _—#\niS wie > ofp * © Hurpicaneliever > ” Re r J\n= war GS Sawa. 2\n— ~~ m y se a,\ni | » 10\na SETS DC oR ea .\n: Seivirieee 479873/4008 & <0) Rag”\n> é — J ‘es .\nView erraaticd Info ) J kat @ ris) 3 S \"\n",
+  "uFWycNAo25c_recherche_213_gb_results.txt": "- @ Play Time 03:00\ne Azure Sea . .\nJ 4 * ”\nPlayer's Score\nSuc essor Score a\nSRE. ,\nHunter Rank E <\n. » . |\n6 @jrs4n.o87576 >. }\n£ (HP270.216009451 Final Score Rage Count 2\naN - ==\noo”, 151,619,\npe AISISISS] 75 1.,36,085,094,198 196\n",
+  "uFWycNAo25c_recherche_215_gb_results_partiel.txt": ": . @ Play Time 03:00\nSea . \\\n\nPlayer's Score .\nSuccessor Score .\nHunter Rank K . ms _ <\nri San > an\n\nOG, |. 23399.08 1\n\n(\n9 sos Cs\n\n_ 2\noor We s)\n© @e SMS oe ogsog,igas 9B 2382\nRetry Exit\n",
+  "uFWycNAo25c_recherche_217_gb_results_partiel.txt": "; © Play Time 03:00\nDargo, the orn of the Azure Sea ; \"\nPlayer's Score\nSuccessor Score N = 4 a 2\nae A ew 4\n| ; eee\nHunter Rank — i —,/ = %- < ;\na? a\n© GF smal Fe |\nOF mum) |\nor ~ “New Record Achieved! [= e 4\n& > hg NEE GQ. On og ®\nye Causes) F736 995094198 196 i Y\nRetry Exit\n",
+  "uFWycNAo25c_recherche_218_gb_results_partiel.txt": "@ Play Time 03:00\ni ure Sea _ 6 y\nPlayer's Score\n\\ ‘ Ae\nSuccessor Score . 3\nLMA { « oT\nHunter Rank > A —, 5 ; ‘\nWH rsvan.087; \\\na RE ie ONE yi\nS (PPro i score Qo “ |\nWenn Re ee |) gg\n8 je Sasi81957 aie aneatMee- ea = L\nRetry Exit\n",
+  "uFWycNAo25c_recherche_220_gb_results_partiel.txt": "@ Play Time 03:00\nhe Azure Sea | ‘ F F :\nPlayer's Score\na : €\n\nSuccessor Score \\ 3\n\nHunter Rank SF =, yz i ‘\n\n& GH rsvan067576 Qwsr} : )\n\n87M S41151,819,527 1,436,085094199 196 L\nRetry Exit\n",
+  "uFWycNAo25c_recherche_221_gb_results_partiel.txt": "= © Play Time 03:00\norn of the Azure Sea : ; a8 ;\nPlayer's Score\nSuccessor Score . =- Wi, 4\nHunter Rank Sa uf $y ‘\nig = ee ee.\n| “= 4“ ew Record Achieve ~ |\n> RPpemmccneasi Pi ial score \"tec a io So\nog ass yaeoe5og4i98 ISB $B\nRetry Exit\n",
+  "uFWycNAo25c_recherche_222_gb_results_partiel.txt": "j @ Play Time 03:00\nrhe Horn of the Azure Sea ; ; ; j\nPlayer's Score\nSuccessor Score ‘ os A Ss. x\nHunter Rank = AG; Dine: ‘\nAY  ~-a 4\nhme oh, |\n&  Brvanoes6 See OE )\na | ve \"New Record Achieved! % eC ij we |\n& Rima © Fina score “Rage Count ® \\ S E\nOe Comms Ei7aeoesogaie8 1B 7’\nRetry Exit\n",
+  "uFWycNAo25c_recherche_223_gb_results_partiel.txt": "@ Play Time 03:00\nhe Azure Sea 7 A call\nPlayer's Score\nN : ¥\nSuccessor Score . x\nHunter Rank > : yz ae Fs\nPZ, =\n\nS Qimmma Remeron\n\n87 eo 4151819,527 57 1.4 erect no= 1)) 5\nRetry Exit\n",
+  "uFWycNAo25c_recherche_225_gb_results_partiel.txt": "© Play Time 03:00\nhe Azure Sea , .\nPlayer's Score\nSuccessor Score \\ x\\\n—. ~ we\nLMA! & A 4 iq SER\nHunter Rank Ne_Lea 5 <\nay <x ee | ’ —_\nGH sanwosva a ey\n- ___ 7 >a\n4 )TS1411,067,576  _ X a —\nee PE SB\nOp aie sas Sag 085,094198 G6 ie\nRetry Exit\n",
+  "uFWycNAo25c_recherche_226_gb_results_partiel.txt": "7 : @ Play Time 03:00\n\nDargo, the Horn of the Azure Sea _ ; ‘\nPlayer's Score\nSuccessor Score r~ \\ ~4 3\nHunter Rank 7 —= uf i= ‘\n\n4 GY ossnosrsr ~ 7 SS = ~~ | ,»~\n\n$ (P20 262009, as nat Palscore ‘ ee, Ragecatnt ® \\ ,\n\ney ae Cassa 1736 085,094198 196 a Y\n\nRetry Exit\n",
+  "uFWycNAo25c_recherche_227_gb_results_partiel.txt": ": . © Play Time 03:00\n|\nDargo orn of the Azure Sea : :\nPlayer's Score\nSuccessor Score \\ ‘ A I ‘\n— - ~ wea SS\nHunter Rank 7 Lf = le ‘\n& V fp 23,399,06 ; z 5 am.\n© GF mann, Se |\na a aS hd .\n&  @orsanoe7s Sa %& a)\nSs | oT as 2cOl eved! , 44\n° Pinan a man | @) ow\n7 ON —— ae ou yD\nOw, 151,619, } aa. ——e <\n87 eS AUI5L 819577 Wer cesses WOE P y\nRetry Exit\n",
+  "uFWycNAo25c_recherche_228_gb_results_partiel.txt": "© Play Time (9:00\nI re Sea\nPlayer's Score ,\nwy y —-77,866.784.754,078\nSuccessor Score a\nHunter Rank a — f i\n‘> i ay | 73,399,06 rena7si\n| Ae a>\nME i | ; .\n6 Bi rsvanos7576 ,, h >\n5 PPeenseans 81 nat sen _— 9 .\nRetry Exit\n",
+  "uFWycNAo25c_recherche_236_gb_record.txt": "< Guild Boss 2 & \\ . | os\ny ~ a\n@ Time teft inseason 6d 14h ’ \\ ~ Personal Record pS)\na .\n> Total,Score Challenge Count 1\noy Boss Info ; y 61,436,085,094,198 | totatrage count 196\n© gi, All-oltWar @ ¢ : > > =\na ¥ re ) ) Group1 196 61.43T ©\n° ‘4 _ u . & ;\n4 : = ™ ‘ i\nTA a Obs oe ae\n: P., E “ky cy J] Sy Lo Jk\n| E> L 7S a te oe »\nNe ~ an | \\ I. fi = \\ Fy(C | Sroup2 No history\nals Guile ember Ra BPr Darigostheilonnre fhey zurelseas” # *\\ 9\n. 4 , al), ‘>= = . { |\n(BB) nase rewards = /- yea, 000 ~ be ‘ = a i\n=< © — | “\n",
+  "uFWycNAo25c_recherche_237_gb_record.txt": "uild Boss ? : ‘ aD\n<6 ss? & ; w = B)\n, » >» ™ . _\n@ Mime tettin season 6d 14h \\ P \"Personal Record Se\na~\n— Total. Score Challenge Count 1\nBoss Inf ;\n2 FH Boss info w 61496,085,094,198 | totairage count 196\n. N “4 7 AP =\n© aie All-OUt War 9p < aw 6s\nals I , ¥ PF Group 1 2.196 61.43T ©\n. y M a J - 7\nGo \\SEEERE\nPWS Mle) CAS 7 6 ed\nN ¢ K VV ;. - 4 Zs ; me\nVat a ' GG) Hr\"? —\n; So Ki \\ SUIGEBOSS ‘| =\ng SS aN Sh y : &. aS N\naie Guild Member Ra Ye DarG o the Ho Bf the Azureseas” Z * ae =\nia ‘ ac. ¥ Power t nalle ae ne Ve <f\nRage Rewards | == // ~ 810 0/000 OB =< 4 7 ——\n",
+  "uFWycNAo25c_recherche_238_gb_record.txt": "€ Guild Boss ? & = & Hi B)\nie Re a\n@ time tetein season 6d 14h \\ 4 . \"Personal Record 2\nwee\nRy ea Total,Score Challenge Count 1\n2 80s Info \\ B1436,085)094,198 Yoxatnage count 196\ns . x) a A PP. z\ne of y . >>) s\naba All-Obt War 7) ha *] Ww \\ rs Group1 2196 B143T ©\n. J =\n: | eae SESE\nwh ' a 8 ents at AN _ :\n\\ @ a |! ’ q ,) ms s “gholp 2 No history\nWee V8 wr: ’ Gg\nCane = Chee” !\nPa 6 LY XS he, a the Hommes: Cg S\nio SO NE Ess\na) Rage Rewards | SMe a0 p,000 oe t= r | =a a\n",
+  "uFWycNAo25c_recherche_239_gb_record.txt": "\" eS oo\n€ Guild Boss ? & w =D B\n4 ee . ——— ss. eee\n@ time tetein season 6d 14h \\ 4 ‘ ) Personal Record p\nme ~ x ¥ J TotaliScore Challenge Count 1\nDa | Boss Info \" y ; ( Bee © 61,436,085,094,198 | totairage count 196\n9 ) : i\n’ s \"may a\noan |. * “a . 4 6 2 é\nals All-OUt War / \\, FH ON we WI Group1 = 2 196 61.43T ©\n| GEASS ws 8 wee\nVX fi y\nia ee, ie ee\nOF \\ ; ; ae ye ts plas « Rntery\nGE y, ] HO nots s Lf :\nN > \\\\ 4 A | < i\n; Ww i . bs “ , * = Nc ) ae group2 No history\n(48) cuts wei zanky, -gDaligeathelilornve the Viz Ae an =\n} Sly) \\- Saat = ow\na) Rage Rewe ids =//- 000 ~ = y\nIH ——— — =.” —_ 7 N\n",
+  "Z3_sgTPYl8Q_recherche_358_gb_results_partiel.txt": "Your points have been registered.\nee > \\ tm . qt\ny . Ly a Go ,\nFREEIPPAYER\nfSolo)leveling:Arise}\n",
+  "Z3_sgTPYl8Q_recherche_360_gb_results_partiel.txt": "esu ts © Play Time\nti Di 0, the Horn of the Azure Sea\n<>\nwi\n© | |\new 420,907,636:222 ) Rage Rewards\n> £ ’\n+\nd NF! 6:\n; ys) | Vio) es\n2 iz 7 Tap the screen to continue.\n4 [NY y983.457.279,472 A\n(NEW REcord Achieved!\n6 ip 26,313,601412 OO BB7T7ESERDGIO IGE\nFREE}PUAYER\nfSolojlfeveling:Arise\n",
+  "Z5UsZ--QYZg_recherche_179_gb_combat_incertain.txt": "ee Xt SS  §=8© 2450 1\nPontos 9/2775 898.06 ow Peo atcia. fe] — 1a} Fg Y\n\n- % A, wy 1 4 Equipe A. Equipe B_ ane\n: ~/ » f o. = =\n, 2 em 7 a LP io ae\n“ =< ¢ A 4 Peed aalravinagae\n\nBeas 4 oO VARA @ R LEFTSHIFT —F = iG =\n\n— . a —— preseiaase j Q E a) SPACE\n",
+  "Z5UsZ--QYZg_recherche_181_gb_combat_incertain.txt": "Or eT ne * a ,\nin Oe = NV.150 Dargp, o Ghifredo Mai =\nSen = MM Sass € iy = - pe = x95447 (®) 2? 32 Il\nPontos =. gaaaiearsca ON ey, 84 (CIR) 3) & Pista) ry\n: pamela Furiasido 139 de RL = ; \\y. f ASEAN N\nSee \\ i  y ~ = *\\ Rima bomen a _\nne thee % RC \\ \\ N “ee -- Equipe A ‘Equipe B_\ny \\. m 4 P 2 dj Pa Ve\n“ Cer a oe\n- 7 p>» Te /\\i 7 > 7 ita\nct (wa OT] \\¢) | LL ed io Ee ees\n= ; SS \\ rs I / ¥ £ rey ~ \\\ns “ ay ow rd — F\nGranto\n- > a\n: j\n. = Sh * S); Wo By) Pac\n© ela it a EW wee 17 Vale Bes\nNVLI70 952492/952492 4 > Q eh) CX\n——————— “.\" ~ F\n; rz 7698/7638 : Pe iE) a SPACE\n",
+  "Z5UsZ--QYZg_recherche_182_gb_combat_incertain.txt": "| Pontos 9505121578927 4 raed a) GE @ *\nWw >) OP A A f ™~s =.\nu edad ye! j Equipe AP Equipe &-\n. = eens a 2 a @\na a Ls \" 1 he y 3] -\nCin | - : cn \\ r | ak io\nas Ppt 4 » > a\n¥ - 4 - AY. Spy -— Cae 4a ‘ —_\n4 e = - ve ‘s Satie —\niB: | Ne os cota eh SG aR t@)\na 4 0) aly, AK ya ~ MR LeFTSHIFT) Foc\n| NV.170 ~ 7 352492/352492 os rie ey An\n. a ses J wk\neo ‘ 7 9 Ee ; Q E on SPACE\n",
+  "Z5UsZ--QYZg_recherche_184_gb_combat_incertain.txt": "= > P- INV 150 Dardoeo ari ames = ——\na SEQUEL > 4 cae es MANUAL - SILAS 32863 @© Wf ll\nPontos 9718,321577,436 ty EF FAD @ & aK m3 Nie, EB “a :\n| Numero de Farias do 140 S | la 3 . me r 2 |\n|_ chefao > 2 >\" . = ss a \\ =\nO monstro chefao se recusa a morrer e torna-se enfurecido! yy\no = . mF, \"a 7 7\" \"DD, Equipe “Equipe B «\nAC y X it ! 7 wc?\n/ wale =a? Taki Li 7 Te\n229 HITS / i 44 \"90g 4 se\n= _-= . > 7 = By j ] 2 x “ i - \\ —\na \"Dp SS 4 de PV P Ver tnformagoes\nPa ae.\nfh? <— = he ya She (lly (Zia eR ° f\n| aI oy z Py » ( oan Ay R LEFTSHIFT FC\nNVA70 352492/352492 ow | o Wsa9\\ ( *\na : r 7838/7638 . Q E © space\n",
+  "Z5UsZ--QYZg_recherche_185_gb_combat_incertain.txt": "ee : See - ima SW Aen. - ¢\n- waNuaL 4 Be AUAE $y manuat =\" TT 1113 Ea : ll\nF = ss a ee S| vo ¢\n| 5 > i PAOaeo \\\nPontos §,892966,042722 y, hy rl xa)! @) o iss) me te & i Ly ~~\ni 4 3 i ' s & = o\nNumero de Fuirias do j {| 7 Sa es\nLAS es +\nO monstro chefao se recusa a morrere torna-se enfurecido! = uae >\n- 7 —_—\n1 = a ee = <= Equipe A Equipe B = ay\nSS. Seat! — o = ay\npaige ¥, ay: — a=\nae p Za I f ~ > wy) 21? @.\nJ \\ a . > ” = | S\nait Sn | = Ss. - Srey ” 2 4 , ,\n— » a ~~ 33 . TAB\n—— \\ NY = Eaigp As 3s]da]Uberdade) ReanCenerse?\n- A ) PZ 5) a fe a da Formagao\nite \\ Sat 6) ix “ - 2\nwa « 7 >» .\n— a” 7 * “ss ae w , >\n7 al SS Sih A OR safe ce Gy \\ 1a\nf i) -— i) ha CFS ae At AY . R LEFTSHIFT —F €\nNie 2 oe cna Ne.) esa WS\n; ; : SaaS 63/7638 . q 5 5 Baw\n",
+  "Z5UsZ--QYZg_recherche_186_gb_combat_incertain.txt": "adi, a. wee ab ee SSS fan.) © y e. ll\n| Pontos 10.015.668749)77 2 AEF E ND @, & is) ae ie ae? . ' < ze - 4\njamero de Furias do inp. . a) d >\nEa 141 ( yf ¥ ge ( me= \\\n| © monstro chefao se recusa a morrer etorna-se enfurecido! ==> >) ey ™\nfi nN Ye yy SF, a J Equipea TEquipe By —\n, po\\ = Bae a: Lo == wy SP oa ,, y a\nia or (Aes RAC > alll ae ; a\n14 HITS age — _— ff 8 dae) NSD | . _ —,_ Hoa a\nS @ 5 go te, ee S&S i yg Ae’, » ep) 2 ° a)\n“ ~ ‘7 <= = - =? be > VA ¥/ ho =\" A pat\nan | ——- ar ~ lhe ~ = = —\"s —\n\\ = Bee Acasid dit: racer : j : ae\n(WV 4 ” = 7) ae :\ni) =a\nTe ees Ce Shh we @ FY) ) (@)\n; é ae eG) DA z g4ey a R LEFTSHIFT. FC\nvA NVLI70 952492/352492)_ ow > Ss 4 ) 7s\na FN : — See 7G 8 Ee\nao\n",
+  "Z5UsZ--QYZg_recherche_187_gb_combat_incertain.txt": "—_ on > Rm = .— 1: 43 . a “sg\nPontos) 01298/.30%28 692 4 me BR Qyis) [elk BS - e) a\n| chefao y => ! : 2 is Sas alia .. a ’\n* es 4 -£- —\nx ymonstro chefao se recusa a morrer e torna-se enfurecido! 3 tet i\n“i = ie (nem —\" oe Bey Equipe Ay Equipe By :\nA “ y 5 Vl r =\nVAD - St) 4 & ¥,\n¢ apis ‘ ay ke a\nmm \\ ieee Eas fe\n- - k ( Waa \\\nsc . SY) _4 -£ <> a |E wi N\na : aol =\n. ‘ TT OF TAB\n3 \\ ae ~. ‘— ~ >\nJ) aoa ee <6 :OIO\n\\ : 7 \\ oy acy t, v1 cng et B e) R 4 a van\n. NV.170 352802/352492 WLS y |\n<i : 7510/7638 : @ a: ssrace\n- — ~\n",
+  "Z5UsZ--QYZg_recherche_188_gb_combat_incertain.txt": "S i) aol ll\ney or 2 ONS 50037 « 1: a ~ 1!\nee , 03s O Noe enag - PO\" PG) r\n(Pontos aiyarustarsre! oF ge) = oO wD Te )\n7 ornare co 142 Zs © he a —— =\nle mons! hochétio se recusa a morrer e torna-se enfurecido! 3\neae = = = = i. a x ‘EquipeA_—EquipeB. mm\n“ “ =r ews\n; — « Pye e\n\\ id Asas da Ventania ~\na}Reducao de Dano Recebida Yer iMformagbes\n-\nA js wu Nn\n> > —\n. —— =. ie =\nea O as nmr as Ree\nom a Sieh a cA Uk) A B “R_LEFTSHIFT oF ¢\ni ee 357607/950 owe i \\ TF\ntl 22482350602 \\ ci ial ; | is\n: 7626/7638 a) <a\n— el y Be _\n",
+  "Z5UsZ--QYZg_recherche_190_gb_combat_incertain.txt": "AD ev. Binge, © chtive do war Ant NN ,\nRa BvoRE Wa . \\ |\nPontos JO5476B55b ~ KS S (ic) Si \\\nNumero de Furias dopabammme “ae - = é Ns BN % ? - fe} . f ,\n| ne ee Pe be ’ ’ be 7 a Pnye't Ss bod\nr Omonstro chefao se recusa a morrer e torna-se enfurecido! a \"\na\na 7 = » bi RF} yy f Equipe A |Equipe B\ny oe > = Be a0\n; =~ “a 750 | ——— —— PS\ni) d = ——— . 4 K\n2. — v Escudo\nieee\ns st P i\n; j :\nrua Beas dafliberdade =\n587. Pee rae row Ty 7 a\nFein Es aed) OW)e\nWe we wane ayo ~ S Gea & G Sg\n) nvev7a Was 2A92 7352000 » A ¢ : i.\n; = : 7568/7638 : q E & space\n—_——\n",
+  "Z5UsZ--QYZg_recherche_204_gb_combat_incertain.txt": "/ we : IY 150 Corp. ql aOMIE I A nail —\npe anal a Vo eee = 38/969 Keb //AI © ll\nPontos 11428582115582 Bp eRe | Lae g zs\nPig estirots 145 =” WARNING ae\n° Fy, rc ate 4. ¥ ; - -\\ rar 7 i194) A. ‘EquipeA Equipe B\nVA we P a WY 7 (Or Ff - t\no 5” tia — (RNP acae a\nee + “= &) » aes a a N / 14 3 ie\n; ~@ y ‘ < + [Saivacso 3 5 “4 Rs a \\ TAB\n7 Osoomiet _—\n. aD we 4 Ai ga Gs ~ Roe G @ .\nOX Sip tilled he ae ee\n, TRATES j Q ; @ ae\n",
+  "Z5UsZ--QYZg_recherche_220_gb_results_partiel.txt": "R aS U ita O Oo. © Tempo de Progresso (13:00\nDargo, o Chifre do Mar Azul ;\nPontuacao do Jogador . i 4\ny € 6,943,840,345,982\n| ; Hh yi nee 7 a, *.. Furia is \\y\nPontuac¢ao do Sucessor 2\n[== SG a \\\nRank do Cacador V4 _ 7 aN\n= -<> J . >\n¥ 7 NX y 5 a\nG UR 4\n> fie\n“4 Toque na te a/P um botao para continuar.\n4 ava? 301007600614 & - eS 71 }\n@) 254109769258 Pontuacdo Final Vg imero de Farias ® 4\n5 75,413,740,955 Grea ms LJ\nA 11596,206,823703 168 Y\nTentar de Novo Sair\n",
+  "Z5UsZ--QYZg_recherche_221_gb_results_partiel.txt": "Dac - =Yole © Tempo de Progresso 03:00\nPontuagao do Jogador ;\nr us IN }\nA eM, y's lg\nPontuagao do Sucessor if 2\naA t 4 A h x = ee j\nRank do Cagador / “Sa z > x\nY j 120.9540 =p ox y a“ ‘A\n7 = 4 \\ ‘\n.317,948,196,643 4\n2 wh i, wy q 7 —— |\n& pay noo7s008 oe <p\n| om : et ado  ™\n5 | QB 254109769258 Fn Pe bi\n\\ _t > rontuacga al Numero de Urias ] GS\n6 75,413,740,955 8 89 a eo fs L]\nIY (96,206,823,703 IBB = Y\nTentar de Novo Sair\n",
+  "Z5UsZ--QYZg_recherche_222_gb_results_partiel.txt": "_— : : iOirempotelpragresse 03:00\nResultado\nDargo, o Chifre do Mar Azul ; A\nPontuacao do Jogador\n— i\nZ a \\ € ¥\nPontuacao do Sucessor - < I Hy 2\nRank do Cagador f — S . f ‘\nD> | ) 442,410,858.476/) <a \\\nN = 5 — e: 2\n4 ay 301007800614 4 a = & )\n8 | BP 256109769259 |p cnuacao Final Namem@cerirns | ag GZ\n> 75,413,740,955 Ries tea mS LJ\nke 11596,206,823,703 168 ; Y\nTentar de Novo Sair\n"
  }
 }
