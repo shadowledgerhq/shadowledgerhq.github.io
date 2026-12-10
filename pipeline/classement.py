@@ -595,6 +595,7 @@ def calculer(week, d=None, config=None, horloge=None):
     lectures_semaine = coherence_gb.appliquer(lectures_semaine, config)   # v53 : RC <-> dégâts (conflit résolu, lecture hors courbe signalée)
     lectures_semaine = preuves_gb.appliquer(preuves_gb.enrichir_titres(lectures_semaine, d.videos(week), config), config)     # v54 (+ v56 : titres) : Results GB aux preuves convergentes (titre/images + courbe) : `sur`
     lectures_semaine = verifications.appliquer(lectures_semaine, verifications.charger())      # v54 : relevés manuels d'Alexis (datés)
+    lectures_semaine = verifications.ajouter_images(lectures_semaine, verifications.charger_images(), d.videos(week))      # 10/12 : lignes « à vérifier » relevées sur images gardées (data/lectures_images.json)
     for lec in gb.appliquer_hud(lectures_semaine):  # v12 : dégâts provisoires du HUD attachés aux lectures GB
         if lec["video_id"] in rejetes or lec.get("score") is None or lec["mode"] not in modes_classes or (lec.get("detail") or {}).get("sans_score"):
             continue

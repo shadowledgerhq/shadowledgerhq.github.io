@@ -45,3 +45,13 @@ def test_appliquer_zones_rc_gabarit_seulement_si_tesseract_vide():
     e2 = {"rage_count": 171}
     ocr_ecrans._appliquer_zones(e2, {"format_ok": True, "_rage_gabarits": 195}, CONFIG)
     assert e2["rage_count"] == 171
+
+
+def test_lignes_a_verifier_images_jamais_sures():
+    import verifications
+    e = [{"video_id": "V", "mode": "gb", "score": 171, "final_score": 14667795754398, "damage_exact": True, "source": "image", "date": "2026-12-10"}]
+    l = verifications.ajouter_images([], e, {"V": {"channel_id": "C", "channel_title": "T", "published_at": "2026-12-08T17:30:13Z"}})
+    assert l[0]["confidence"] == "a_verifier" and l[0]["exact"] is False and l[0]["published_at"] == "2026-12-08T17:30:13Z"
+    assert "relevé sur image par Claude" in l[0]["notes"][0]
+    # la lecture du pipeline prime : pas de doublon
+    assert len(verifications.ajouter_images([{"video_id": "V", "score": 5, "score_source": "video-complete"}], e)) == 1

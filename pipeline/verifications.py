@@ -30,3 +30,38 @@ def appliquer(lectures, verifs):
             d["damage_exact"] = True
         sortie.append(l2)
     return sortie
+
+
+# --- 10/12 : lignes « à vérifier » relevées sur les images gardées (jamais « sûr ») ------------------------------------------------
+CHEMIN_IMAGES = Path(__file__).resolve().parents[1] / "data" / "lectures_images.json"
+
+
+def charger_images(chemin=None):
+    p = Path(chemin or CHEMIN_IMAGES)
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else []
+
+
+def ajouter_images(lectures, entrees, videos=None):
+    """Ajoute, pour chaque entrée de `data/lectures_images.json`, une lecture GB `a_verifier` (jamais `sur`, `exact` faux) relevée À LA MAIN
+    sur une image gardée (docs/essais/ocr) quand le pipeline n'a pas pu la lire. Une entrée : {video_id, mode, score (RC), final_score,
+    damage_exact (bool), team (optionnel), source, date, manque}. Sans effet si la vidéo a déjà une lecture à RC (la lecture du pipeline prime).
+    Chaque ligne porte une note « relevé sur image par Claude (source, date) ; manque : … »."""
+    sortie = list(lectures)
+    for e in entrees:
+        if any(l.get("video_id") == e["video_id"] and l.get("score") is not None and l.get("score_source") != "record" for l in lectures):
+            continue
+        base = next((l for l in lectures if l.get("video_id") == e["video_id"]), {})
+        m = (videos or {}).get(e["video_id"]) or {}      # métadonnées de la vidéo (_videos.json) si aucune lecture ne les porte
+        base = {**{"channel_id": m.get("channel_id"), "channel_title": m.get("channel_title"), "published_at": m.get("published_at"), "lang": m.get("lang")}, **{k: v for k, v in base.items() if v is not None}}
+        if not base.get("published_at"):
+            continue                                  # vidéo inconnue de cette semaine : aucune ligne inventée
+        sortie.append({
+            "video_id": e["video_id"], "channel_id": base.get("channel_id"), "channel_title": base.get("channel_title"),
+            "published_at": base.get("published_at"), "lang": base.get("lang"), "mode": e.get("mode", "gb"),
+            "regles": base.get("regles"), "bot_season_week": None, "player_ingame": None, "damage": e.get("final_score"),
+            "gate": None, "hunter_mode": None, "t": e.get("t"), "stage": e.get("boss"), "team": e.get("team"),
+            "score": e["score"], "score_source": "image-claude", "exact": False, "confidence": "a_verifier",
+            "detail": {"damage_exact": bool(e.get("damage_exact")), "releve_image": e["date"]},
+            "notes": [f"relevé sur image par Claude ({e['source']}, {e['date']}) : à vérifier ; manque : {e.get('manque', 'lecture complète du pipeline')}"],
+        })
+    return sortie

@@ -1,0 +1,40 @@
+[
+ {
+  "video_id": "ib33fX1kB_Q",
+  "mode": "gb",
+  "team": 1,
+  "score": 189,
+  "final_score": 68000000000000,
+  "damage_exact": false,
+  "boss": "Dargo",
+  "t": 394,
+  "source": "Personal Record lu à 394 s (docs/essais/ocr/ib33fX1kB_Q_recherche_394_gb_record) : team 1, 189 RC, dégâts arrondis au millier de milliards",
+  "date": "2026-12-10",
+  "manque": "Results de la run 1 non trouvé dans la vidéo : dégâts arrondis (≈ 68T), pas exacts ; RC du Personal Record seul"
+ },
+ {
+  "video_id": "ib33fX1kB_Q",
+  "mode": "gb",
+  "team": 2,
+  "score": 195,
+  "final_score": 56033272495403,
+  "damage_exact": true,
+  "boss": "Dargo",
+  "t": 627,
+  "source": "Results lu sur l'image docs/essais/ocr/ib33fX1kB_Q_recherche_627 : Final Score exact, somme Player+Successor+6 Hunter Rank exacte ; correspond à la team 2 du Personal Record (195 RC, 56,03T)",
+  "date": "2026-12-10",
+  "manque": "run 1 (team 1 : 189 RC, environ 68T, Personal Record arrondi) sans Results lu ; RC lu par gabarits (tesseract vide) ; run non filmée en entier (vidéo guide)"
+ },
+ {
+  "video_id": "DRrkqD-fOIw",
+  "mode": "gb",
+  "score": 171,
+  "final_score": 14667795754398,
+  "damage_exact": true,
+  "boss": "Dargo",
+  "t": 340,
+  "source": "Results lu sur l'image docs/essais/ocr/DRrkqD-fOIw_recherche_340 : Final Score exact, somme Player+Successor+6 Hunter Rank exacte",
+  "date": "2026-12-10",
+  "manque": "lecture complète du pipeline (RC lu par gabarits, tesseract vide) ; HUD de fin non recoupé"
+ }
+]

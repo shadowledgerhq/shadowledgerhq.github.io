@@ -461,6 +461,63 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-03-ib33fX1kB_Q",
+    "week": "2026-12-03",
+    "mode": "gb",
+    "channel_id": "UC0-FmfncaRF6ma6XeHuQIxw",
+    "player": "LOST AJ",
+    "channel": "LOST AJ",
+    "video_id": "ib33fX1kB_Q",
+    "video_ids": [
+      "ib33fX1kB_Q"
+    ],
+    "published_at": "2026-12-08T06:35:30+01:00",
+    "lang": "hi",
+    "score": {
+      "total": 384,
+      "runs": [
+        189,
+        195
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "image-claude",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "relevé sur image par Claude (Personal Record lu à 394 s (docs/essais/ocr/ib33fX1kB_Q_recherche_394_gb_record) : team 1, 189 RC, dégâts arrondis au millier de milliards, 2026-12-10) : à vérifier ; manque : Results de la run 1 non trouvé dans la vidéo : dégâts arrondis (≈ 68T), pas exacts ; RC du Personal Record seul; relevé sur image par Claude (Results lu sur l'image docs/essais/ocr/ib33fX1kB_Q_recherche_627 : Final Score exact, somme Player+Successor+6 Hunter Rank exacte ; correspond à la team 2 du Personal Record (195 RC, 56,03T), 2026-12-10) : à vérifier ; manque : run 1 (team 1 : 189 RC, environ 68T, Personal Record arrondi) sans Results lu ; RC lu par gabarits (tesseract vide) ; run non filmée en entier (vidéo guide); non vérifié",
+    "runs_detail": [
+      {
+        "video_id": "ib33fX1kB_Q",
+        "published_at": "2026-12-08T06:35:30+01:00",
+        "t": 394,
+        "stage": "Dargo",
+        "team": 1,
+        "score_source": "image-claude",
+        "exact": false,
+        "damage": 68000000000000,
+        "damage_exact": false,
+        "damage_lu": false,
+        "element": null,
+        "element_source": null
+      },
+      {
+        "video_id": "ib33fX1kB_Q",
+        "published_at": "2026-12-08T06:35:30+01:00",
+        "t": 627,
+        "stage": "Dargo",
+        "team": 2,
+        "score_source": "image-claude",
+        "exact": false,
+        "damage": 56033272495403,
+        "damage_exact": false,
+        "damage_lu": false,
+        "element": null,
+        "element_source": null
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-03-UupIGpEoHG4",
     "week": "2026-12-03",
     "mode": "gb",
@@ -585,6 +642,66 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-03-zexSejrqnmM",
+    "week": "2026-12-03",
+    "mode": "gb",
+    "channel_id": "UCgt9PtN0OSu4jlRWEPXwnsw",
+    "player": "INVINCIBLE_YT",
+    "channel": "INVINCIBLE_YT",
+    "video_id": "zexSejrqnmM",
+    "video_ids": [
+      "zexSejrqnmM",
+      "DRrkqD-fOIw"
+    ],
+    "published_at": "2026-12-07T19:15:58+01:00",
+    "lang": "hi",
+    "score": {
+      "total": 350,
+      "runs": [
+        179,
+        171
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "bandes noires : zones recalées; écart OCR zone/image : player_score; écart OCR zone/image : final_score; écart OCR zone/image : rage_count; écart OCR zone/image : stage; RC rejeté du vote (inférieur au RC du HUD 154) : 2; RC rejeté du vote (inférieur au RC du HUD 154) : 51; lecture fusionnée (8 images); conflit de lecture : hunter_rank_5; RC cohérent avec les dégâts (attendu ≈ 179); relevé sur image par Claude (Results lu sur l'image docs/essais/ocr/DRrkqD-fOIw_recherche_340 : Final Score exact, somme Player+Successor+6 Hunter Rank exacte, 2026-12-10) : à vérifier ; manque : lecture complète du pipeline (RC lu par gabarits, tesseract vide) ; HUD de fin non recoupé; groupes distingués par le titre (Fire / Dark); non vérifié",
+    "runs_detail": [
+      {
+        "video_id": "zexSejrqnmM",
+        "published_at": "2026-12-07T19:15:58+01:00",
+        "t": 291,
+        "stage": "Dargo the Horn of the Azure Sea",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": false,
+        "damage": 22287734591151,
+        "damage_exact": false,
+        "damage_lu": true,
+        "damage_images": 5,
+        "element": "fire",
+        "element_source": "titre",
+        "hud_rage_count": 154
+      },
+      {
+        "video_id": "DRrkqD-fOIw",
+        "published_at": "2026-12-08T18:30:13+01:00",
+        "t": 340,
+        "stage": "Dargo",
+        "team": null,
+        "score_source": "image-claude",
+        "exact": false,
+        "damage": 14667795754398,
+        "damage_exact": false,
+        "damage_lu": false,
+        "element": "dark",
+        "element_source": "titre"
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-03-CKnyudAGR8w",
     "week": "2026-12-03",
     "mode": "gb",
@@ -624,50 +741,6 @@
         "element": "fire",
         "element_source": "titre",
         "hud_rage_count": 164
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-03-zexSejrqnmM",
-    "week": "2026-12-03",
-    "mode": "gb",
-    "channel_id": "UCgt9PtN0OSu4jlRWEPXwnsw",
-    "player": "INVINCIBLE_YT",
-    "channel": "INVINCIBLE_YT",
-    "video_id": "zexSejrqnmM",
-    "video_ids": [
-      "zexSejrqnmM"
-    ],
-    "published_at": "2026-12-07T19:15:58+01:00",
-    "lang": "hi",
-    "score": {
-      "total": 179,
-      "runs": [
-        179
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "bandes noires : zones recalées; écart OCR zone/image : player_score; écart OCR zone/image : final_score; écart OCR zone/image : rage_count; écart OCR zone/image : stage; RC rejeté du vote (inférieur au RC du HUD 154) : 2; RC rejeté du vote (inférieur au RC du HUD 154) : 51; lecture fusionnée (8 images); conflit de lecture : hunter_rank_5; RC cohérent avec les dégâts (attendu ≈ 179); une seule run trouvée; écart improbable : à confirmer par l'écran; non vérifié",
-    "runs_detail": [
-      {
-        "video_id": "zexSejrqnmM",
-        "published_at": "2026-12-07T19:15:58+01:00",
-        "t": 291,
-        "stage": "Dargo the Horn of the Azure Sea",
-        "team": null,
-        "score_source": "debut-fin",
-        "exact": false,
-        "damage": 22287734591151,
-        "damage_exact": false,
-        "damage_lu": true,
-        "damage_images": 5,
-        "element": "fire",
-        "element_source": "titre",
-        "hud_rage_count": 154
       }
     ]
   },
