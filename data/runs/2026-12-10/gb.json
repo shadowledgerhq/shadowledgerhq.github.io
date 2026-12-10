@@ -192,6 +192,68 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-10-mQb2iDORUmM",
+    "week": "2026-12-10",
+    "mode": "gb",
+    "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
+    "player": "Eden(이든)",
+    "channel": "Eden(이든)",
+    "video_id": "mQb2iDORUmM",
+    "video_ids": [
+      "mQb2iDORUmM",
+      "TqxUu0mjH88"
+    ],
+    "published_at": "2026-12-10T09:56:05+01:00",
+    "lang": "ko",
+    "score": {
+      "total": 351,
+      "runs": [
+        178,
+        173
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "somme exacte par gabarits de chiffres : Final Score 21235705069627 (1 combinaison exacte); lecture fusionnée (3 images); contrôle GB : Successor Score illisible; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; RC cohérent avec les dégâts (attendu ≈ 178); RC rejeté du vote (hors courbe dégâts, attendu ≈ 170) : 173; somme exacte par gabarits de chiffres : Final Score 15842806437629 (1 combinaison exacte); lecture fusionnée (2 images); conflit final_score départagé par le HUD (13842806437629); somme corrigée : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Rage Count lu sur une seule image; RC cohérent avec les dégâts (attendu ≈ 172); élément associé titre + chasseurs",
+    "runs_detail": [
+      {
+        "video_id": "mQb2iDORUmM",
+        "published_at": "2026-12-10T09:56:05+01:00",
+        "t": 219,
+        "stage": null,
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": false,
+        "damage": 21235705069627,
+        "damage_exact": false,
+        "damage_lu": true,
+        "damage_images": 1,
+        "element": "fire",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 153
+      },
+      {
+        "video_id": "TqxUu0mjH88",
+        "published_at": "2026-12-10T09:48:57+01:00",
+        "t": 397,
+        "stage": null,
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": false,
+        "damage": 15842806437629,
+        "damage_exact": false,
+        "damage_lu": true,
+        "damage_images": 1,
+        "element": "wind",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 10
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-10-415fGv9R0uE",
     "week": "2026-12-10",
     "mode": "gb",
@@ -274,50 +336,6 @@
         "element": "wind",
         "element_source": "titre+ecran",
         "hud_rage_count": 163
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-10-mQb2iDORUmM",
-    "week": "2026-12-10",
-    "mode": "gb",
-    "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
-    "player": "Eden(이든)",
-    "channel": "Eden(이든)",
-    "video_id": "mQb2iDORUmM",
-    "video_ids": [
-      "mQb2iDORUmM"
-    ],
-    "published_at": "2026-12-10T09:56:05+01:00",
-    "lang": "ko",
-    "score": {
-      "total": 178,
-      "runs": [
-        178
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "somme exacte par gabarits de chiffres : Final Score 21235705069627 (1 combinaison exacte); lecture fusionnée (3 images); contrôle GB : Successor Score illisible; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; RC cohérent avec les dégâts (attendu ≈ 178); une seule run trouvée",
-    "runs_detail": [
-      {
-        "video_id": "mQb2iDORUmM",
-        "published_at": "2026-12-10T09:56:05+01:00",
-        "t": 219,
-        "stage": null,
-        "team": null,
-        "score_source": "debut-fin",
-        "exact": false,
-        "damage": 21235705069627,
-        "damage_exact": false,
-        "damage_lu": true,
-        "damage_images": 1,
-        "element": "fire",
-        "element_source": "titre+ecran",
-        "hud_rage_count": 153
       }
     ]
   },
