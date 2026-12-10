@@ -64,7 +64,7 @@ from tri1 import lectures_texte
 from pc_planif import (FICHIER_RELANCE, FICHIER_REPORT, NOM_TACHE_RELANCE, empecher_veille, planifier_windows,  # noqa: F401  (ré-exports)
                        programmer_relance, programmer_report, relance_manquee, reporter_relance_verrou)
 from pc_rejets import (annoter_non_verifies, regle_sous_titres, rejeter_actualites, rejeter_sans_score, rejeter_titre)  # noqa: F401  (ré-exports)
-from pc_lecture import (OcrTropLent, langue_video, SOURCES_RESULTATS, MARQUEURS_ECRAN, ZONES_TEXTE, RESULTATS_TYPES, ZONES_TYPES, _elements_hud, _chasseurs_results, _est_results_gb, langues_ocr, ressemble_ecran, _ocr_image, lire_zones_results, zone_armes_bot, _bot_texte_complet, recadrer_bot, lire_zones_bot, _garder, palier_confirme, lire_palier, lire_palier_suite, lire_results_gb, departs_guides, departs_chapitres, balayer_results, GARDER_VIDE)  # noqa: F401  (ré-exports)
+from pc_lecture import (ARCHIVE_RESULTATS, OcrTropLent, langue_video, SOURCES_RESULTATS, MARQUEURS_ECRAN, ZONES_TEXTE, RESULTATS_TYPES, ZONES_TYPES, _elements_hud, _chasseurs_results, _est_results_gb, langues_ocr, ressemble_ecran, _ocr_image, lire_zones_results, zone_armes_bot, _bot_texte_complet, recadrer_bot, lire_zones_bot, _garder, palier_confirme, lire_palier, lire_palier_suite, lire_results_gb, departs_guides, departs_chapitres, balayer_results, GARDER_VIDE)  # noqa: F401  (ré-exports)
 from pc_rapport import (raison_zero, bloquante, entete_etat, lignes_exports_deplaces, resume_gb, semaine_du_passage, signaler_crash, signaler_echec)  # noqa: F401  (ré-exports)
 
 
@@ -1086,6 +1086,9 @@ def traiter_images(vid, meta, outils, config, lectures, pc, jour, journal=lambda
     if vid in diagnostic_auto_ids(config) and ocr_debug is None:      # v54 : diagnostic automatique (images + textes publiés après le passage)
         ocr_debug = DOSSIER_DIAG
         GARDER_VIDE.add(vid)
+    elif ocr_debug is None and archive_results_actif(config):     # 10/12 : écrans Results GB de TOUTE vidéo archivés (relecture hors ligne possible)
+        ocr_debug = DOSSIER_DIAG
+        ARCHIVE_RESULTATS.add(vid)
     minutes = duree_minutes(meta.get("duration"))
     # v37 §3 : décision sur l'image pour une vidéo marquée hors sujet ou longue, SANS score dans le texte (jamais si un écran de jeu a déjà été vu)
     sans_texte = not tri1.score_dans_le_texte(lectures, vid)
@@ -1107,7 +1110,7 @@ def traiter_images(vid, meta, outils, config, lectures, pc, jour, journal=lambda
         try:
             # diagnostic : résolutions proposées par YouTube (`yt-dlp -F`). 05/12 (qXP0zbsJjxw, pc-lycee) : sonde sautée si déjà
             # connue (une requête YouTube de moins) ; un anti-bot sur la sonde arrête la vidéo comme au téléchargement (plus « avalé »)
-            if ocr_debug and not pc.get("hauteurs"):
+            if ocr_debug and vid not in ARCHIVE_RESULTATS and not pc.get("hauteurs"):
                 try:
                     pc["hauteurs"] = outils.hauteurs(vid)
                     journal(f"  formats disponibles : {', '.join(str(h) + 'p' for h in pc['hauteurs']) or 'inconnus'}")
@@ -2112,10 +2115,16 @@ def diagnostic_auto_ids(config):
     return set(((config.get("pc") or {}).get("diagnostic_auto") or {}).get("videos") or [])
 
 
+def archive_results_actif(config):
+    """10/12 : `pc.archive_results.actif` : les images des écrans Results/record GB lus sont publiées (docs/essais/ocr) pour toute vidéo, afin
+    de pouvoir relire les chiffres hors ligne quand l'OCR s'améliore (sans re-télécharger YouTube, donc sans anti-bot)."""
+    return bool((((config.get("pc") or {}).get("archive_results")) or {}).get("actif"))
+
+
 def publier_diagnostic_auto(config, resume_fn, git=None, journal=print):
     """v54 : après un passage, publie (docs/essais/ocr) les pièces des vidéos de `diagnostic_auto` présentes dans logs/ocr_diag, puis vide ce
     dossier (une seule publication par lecture). Ne lève jamais : un échec est journalisé, le passage reste valide."""
-    ids = sorted(v for v in diagnostic_auto_ids(config) if list(DOSSIER_DIAG.glob(f"{v}_*")))
+    ids = sorted(v for v in diagnostic_auto_ids(config) | ARCHIVE_RESULTATS if list(DOSSIER_DIAG.glob(f"{v}_*")))
     if not ids:
         return []
     try:
@@ -2123,6 +2132,7 @@ def publier_diagnostic_auto(config, resume_fn, git=None, journal=print):
                              resume=resume_fn(ids), nom_resume="_resume_diag.json")
         for f in DOSSIER_DIAG.glob("*"):
             f.unlink(missing_ok=True)
+        ARCHIVE_RESULTATS.clear()
         journal(f"Diagnostic automatique publié dans docs/essais/ocr : {len(noms)} fichier(s) ({', '.join(ids)}).")
         return noms
     except Exception as e:      # noqa: BLE001
@@ -2140,7 +2150,7 @@ def publier_essai(outils, source, destination, git=None, maximum=8, resume=None,
     types = {f: (re.search(r"_(gb_\w+|bot|hotm|poc)$", f.stem) or [None, None])[1] for f in textes}
     par_video = {}
     for f in textes:
-        m = re.match(r"(.+?)_(?:tri[34]|recherche)_", f.stem)
+        m = re.match(r"(.+?)_(?:tri[34]|recherche|balayage|suite_hud)_", f.stem)
         par_video.setdefault(m.group(1) if m else f.stem, []).append(f)
     destination.mkdir(parents=True, exist_ok=True)
     ecrits = []
@@ -2150,11 +2160,11 @@ def publier_essai(outils, source, destination, git=None, maximum=8, resume=None,
                                                                                for f in sorted(source.glob("*_recherche_*.txt"))}},
                                                          ensure_ascii=False, indent=1), encoding="utf-8")
         ecrits.append(nom_resume)
-    t_de = lambda f: int((re.search(r"_(?:tri[34]|recherche)_(\d+)", f.stem) or [0, 0])[1])
+    t_de = lambda f: int((re.search(r"_(?:tri[34]|recherche|balayage|suite_hud)_(\d+)", f.stem) or [0, 0])[1])
     for fichiers in par_video.values():
         reconnus = sorted((f for f in fichiers if types[f] in ("gb_results", "gb_results_partiel", "gb_record")), key=t_de)
-        if len(reconnus) > 4:                                    # écrans Results / record : répartis du début à la fin
-            reconnus = [reconnus[round(k * (len(reconnus) - 1) / 3)] for k in range(4)]
+        if len(reconnus) > 6:                                    # écrans Results / record : répartis du début à la fin (6 : 2 runs x 3 images)
+            reconnus = [reconnus[round(k * (len(reconnus) - 1) / 5)] for k in range(6)]
         combats = sorted((f for f in fichiers if types[f] == "gb_combat"), key=t_de)
         choisis = list(dict.fromkeys(reconnus + combats[:1] + combats[-1:]))
         if combats:       # images juste après le dernier HUD de la vidéo : l'écran Results, dans une langue peut-être inconnue
