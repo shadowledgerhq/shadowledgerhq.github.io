@@ -73,9 +73,10 @@ jobs:
           git add -A data/veille   # slagate.json peut manquer si l'étape slagate échoue
           if git diff --cached --quiet; then echo "Rien à enregistrer."; exit 0; fi
           git commit -m "veille: notes Netmarble $(date -u +%Y-%m-%d)"
-          for essai in 1 2 3; do      # un autre workflow (midi, PC) peut pousser au même moment : on réessaie
+          for essai in 1 2 3 4 5; do      # un autre workflow (midi, PC) peut pousser au même moment : on réessaie (5 essais, comme etat-pc.yml)
             git pull --rebase origin main && git push origin HEAD:main && exit 0
-            sleep 20
+            git rebase --abort 2>/dev/null || true
+            sleep $((essai * 7))
           done
           exit 1
       - name: Signaler un échec de slagate
