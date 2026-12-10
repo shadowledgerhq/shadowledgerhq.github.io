@@ -104,6 +104,50 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-10-ESCfpSiU20Y",
+    "week": "2026-12-10",
+    "mode": "gb",
+    "channel_id": "UCNe8_0XrSUudDCXWSxJk2VQ",
+    "player": "SlayOnLow",
+    "channel": "SlayOnLow",
+    "video_id": "ESCfpSiU20Y",
+    "video_ids": [
+      "ESCfpSiU20Y"
+    ],
+    "published_at": "2026-12-10T17:14:44+01:00",
+    "lang": "en",
+    "score": {
+      "total": 184,
+      "runs": [
+        184
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 3,
+    "notes": "écart OCR zone/image : player_score; écart OCR zone/image : stage; écart OCR zone/image : play_time; écart OCR zone/image : final_score; écart OCR zone/image : rage_count; somme exacte par gabarits de chiffres : Final Score 30909217392234 (1 combinaison exacte); lecture fusionnée (11 images); RC cohérent avec les dégâts (attendu ≈ 184); une seule run",
+    "runs_detail": [
+      {
+        "video_id": "ESCfpSiU20Y",
+        "published_at": "2026-12-10T17:14:44+01:00",
+        "t": 297,
+        "stage": "Dargo the Horn of the Azure Sea",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 30909217392234,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 10,
+        "element": "wind",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 159
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-10-zjcfxzxQ6bM",
     "week": "2026-12-10",
     "mode": "gb",
@@ -126,7 +170,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 3,
+    "rank": 4,
     "notes": "publiée juste après le reset : semaine précédente ?; somme exacte par gabarits de chiffres : Final Score 21726412162808 (1 combinaison exacte); lecture fusionnée (3 images); RC cohérent avec les dégâts (attendu ≈ 178); une seule run",
     "runs_detail": [
       {

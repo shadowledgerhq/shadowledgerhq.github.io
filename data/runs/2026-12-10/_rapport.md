@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-10 — passage classement — 2026-12-11 00:12 (Paris)
+# Rapport — semaine 2026-12-10 — passage classement — 2026-12-11 00:20 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -14,8 +14,8 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
 - Sous-titres en attente : 0 avant la règle → 0 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 
-- Semaine : 10 en cours (dont 9 pour le PC), 6 terminée(s), 47 rejetée(s)
-- Classements : gb 7
+- Semaine : 9 en cours (dont 8 pour le PC), 7 terminée(s), 47 rejetée(s)
+- Classements : gb 8
 
 ## À vérifier (4)
 - gb · SNG · 190 · 415fGv9R0uE · écart OCR zone/image : final_score; écart OCR zone/image : rage_count; écart OCR zone/image : player_score; écart titre/écran : titre 378; somme exacte par gabarits de chiffres : Final Score 43780454784216 (1 combinaison exacte); lecture fusionnée (8 images); RC cohérent avec les dégâts (attendu ≈ 190); une seule run; à vérifier : élément de la run non identifié
