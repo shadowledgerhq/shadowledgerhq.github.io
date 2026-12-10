@@ -183,6 +183,28 @@ ANTI_ETRANGLEMENT = ["--throttled-rate", "100K", "--http-chunk-size", "10M"]    
 # 09/12 : `subprocess.run(timeout=…)` ne tue que le processus lancé, pas ses enfants (sous Windows, yt-dlp -> ffmpeg de fusion ;
 # `cmd /c` -> python). Un enfant resté en vie continue de manger CPU/RAM (perso : 4 Go) et fait expirer l'outil suivant : le
 # ffmpeg « scale » d'une seule image a dépassé 60 s au passage perso du 09/12 00:01. On tue donc l'arbre entier.
+def diag_file(d, week, suivi_file, git=None):
+    """10/12 : un passage qui dit « file vide » alors que processed.json (sur le disque du PC, après pull) a des vidéos `en_cours` à lire est
+    contradictoire (lycée 20:17 : file 0 alors que 12 GB étaient en file depuis 20:09). Retourne (nb en attente sur disque, tête git courte, raison ou None)."""
+    try:
+        n = len(en_attente_pc(d.processed(), week))
+    except Exception:
+        n = None
+    try:
+        tete = git._run("rev-parse", "--short", "HEAD").strip() if git else None
+    except Exception:
+        tete = None
+    raison = None
+    if n and not suivi_file.get("file") and not suivi_file.get("laissees"):
+        raison = f"INCOHÉRENT : file vue 0 mais {n} vidéo(s) en attente sur le disque du PC (dépôt pas à jour, passage arrêté tôt ou règle de file ?)"
+    return n, tete, raison
+
+
+def en_attente_pc(processed, week):
+    return [v for v, p in processed.items() if p.get("week") == week and p.get("status") == "en_cours" and p.get("pc_needed")
+            and (p.get("pc") or {}).get("tri4") not in ("fait", "inutile")]
+
+
 def uptime_h():
     """Heures depuis le démarrage de Windows (None si illisible). 09/12 : écrit dans la note du PC pour qu'un PC muet puis revenu
     dise lui-même s'il a redémarré (mise à jour Windows : session fermée, tâches planifiées muettes jusqu'à la connexion)."""
@@ -1969,6 +1991,10 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
                 "ecartees_sans_mode": len(alertes_sans_mode),      # 05/12 : vidéos soldées sans téléchargement (verrou « fait » mais non comptées dans `traitees`)
                 "uptime_h": uptime_h(), "fin": iso_utc(maintenant()), "passage_paris": instant.astimezone(PARIS).strftime("%d/%m %H:%M"), "alertes": alertes, "file_vue": suivi_file["file"], "verrouillees": suivi_file["verrouillees"],
                 "laissees": suivi_file["laissees"], "raison_zero": raison_zero(suivi_file, sum(c["img"] for c in cpt.values()), len(alertes_sans_mode), antibot, ctx)}
+        note["en_attente_disque"], note["head"], incoherent = diag_file(d, week, suivi_file, git)
+        if incoherent:
+            note["raison_zero"] = incoherent
+            note["alertes"] = [*note["alertes"], incoherent]
         d.ecrire(f"pcs/{reseau.nom}.json", note)
         if git:
             git.pousser(f"données: renfort {reseau.nom} {jour}")
