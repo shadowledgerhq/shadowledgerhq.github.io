@@ -7,7 +7,7 @@ _Mis à jour le 10/12 08:01 (Paris). Page automatique : ne pas modifier. Guide :
 ## pc perso (principal)
 - Dernière activité : 10/12 08:01 (il y a 0 min)
 - Prochain passage attendu : 10/12 16:00 (Paris)
-- Dernier passage : début 10/12 08:00, fin 10/12 08:00 (Paris) ; poussé sur GitHub : oui
+- Dernier passage : début 10/12 08:00, fin 10/12 08:01 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 0 ; lues 0 — rien lu : file vide (aucune vidéo à lire)
 - Erreurs du dernier passage : aucune
 
