@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-10 — passage classement — 2026-12-11 00:25 (Paris)
+# Rapport — semaine 2026-12-10 — passage classement — 2026-12-11 00:34 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -14,7 +14,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
 - Sous-titres en attente : 0 avant la règle → 0 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 
-- Semaine : 9 en cours (dont 8 pour le PC), 7 terminée(s), 47 rejetée(s)
+- Semaine : 9 en cours (dont 7 pour le PC), 7 terminée(s), 47 rejetée(s)
 - Classements : gb 8
 
 ## À vérifier (4)
