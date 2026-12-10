@@ -1,16 +1,20 @@
 {
   "pc": "pc-boulot",
   "role": "renfort",
-  "passage": "2026-12-10T19:00:37Z",
+  "passage": "2026-12-10T21:00:13Z",
   "semaine": "2026-12-10",
   "traitees": 0,
   "ecartees_sans_mode": 0,
-  "uptime_h": 19.6,
-  "fin": "2026-12-10T19:00:50Z",
-  "passage_paris": "10/12 20:00",
-  "alertes": [],
+  "uptime_h": 21.6,
+  "fin": "2026-12-10T21:00:23Z",
+  "passage_paris": "10/12 22:00",
+  "alertes": [
+    "INCOHÉRENT : file vue 0 mais 37 vidéo(s) en attente sur le disque du PC (dépôt pas à jour, passage arrêté tôt ou règle de file ?)"
+  ],
   "file_vue": 0,
   "verrouillees": 0,
   "laissees": 0,
-  "raison_zero": "file vide (aucune vidéo à lire)"
+  "raison_zero": "INCOHÉRENT : file vue 0 mais 37 vidéo(s) en attente sur le disque du PC (dépôt pas à jour, passage arrêté tôt ou règle de file ?)",
+  "en_attente_disque": 37,
+  "head": "f72e11b0"
 }
