@@ -1,20 +1,20 @@
 {
   "pc": "pc-lycee",
   "role": "renfort",
-  "passage": "2026-12-10T22:00:34Z",
+  "passage": "2026-12-10T22:01:01Z",
   "semaine": "2026-12-10",
-  "traitees": 0,
-  "ecartees_sans_mode": 0,
-  "uptime_h": 2.9,
-  "fin": "2026-12-10T22:00:49Z",
-  "passage_paris": "10/12 23:00",
+  "traitees": 2,
+  "ecartees_sans_mode": 2,
+  "uptime_h": 3.4,
+  "fin": "2026-12-10T22:30:02Z",
+  "passage_paris": "10/12 23:01",
   "alertes": [
-    "INCOHÉRENT : file vue 0 mais 14 vidéo(s) en attente sur le disque du PC (dépôt pas à jour, passage arrêté tôt ou règle de file ?)"
+    "8 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)"
   ],
-  "file_vue": 0,
-  "verrouillees": 0,
+  "file_vue": 6,
+  "verrouillees": 2,
   "laissees": 0,
-  "raison_zero": "INCOHÉRENT : file vue 0 mais 14 vidéo(s) en attente sur le disque du PC (dépôt pas à jour, passage arrêté tôt ou règle de file ?)",
-  "en_attente_disque": 14,
-  "head": "0794b4a4"
+  "raison_zero": null,
+  "en_attente_disque": 10,
+  "head": "10b8ff02"
 }
