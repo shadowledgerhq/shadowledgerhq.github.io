@@ -21,7 +21,7 @@ _Mis à jour le 10/12 16:01 (Paris). Page automatique : ne pas modifier. Guide :
 - Erreurs du dernier passage : aucune
 
 ## pc boulot (renfort)
-- Dernière activité : 10/12 16:00 (il y a 0 min)
+- Dernière activité : 10/12 16:00 (il y a 1 min)
 - Prochain passage attendu : 10/12 18:00 (Paris)
 - Dernier passage : début 10/12 16:00, fin 10/12 16:00 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 0 ; lues 0 — rien lu : file vide (aucune vidéo à lire)
