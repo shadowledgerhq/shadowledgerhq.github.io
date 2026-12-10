@@ -44,6 +44,50 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-10-zjcfxzxQ6bM",
+    "week": "2026-12-10",
+    "mode": "gb",
+    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
+    "player": "RaidenShadow",
+    "channel": "RaidenShadow",
+    "video_id": "zjcfxzxQ6bM",
+    "video_ids": [
+      "zjcfxzxQ6bM"
+    ],
+    "published_at": "2026-12-10T03:31:52+01:00",
+    "lang": "pt-BR",
+    "score": {
+      "total": 178,
+      "runs": [
+        178
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 2,
+    "notes": "publiée juste après le reset : semaine précédente ?; somme exacte par gabarits de chiffres : Final Score 21726412162808 (1 combinaison exacte); lecture fusionnée (3 images); RC cohérent avec les dégâts (attendu ≈ 178); une seule run",
+    "runs_detail": [
+      {
+        "video_id": "zjcfxzxQ6bM",
+        "published_at": "2026-12-10T03:31:52+01:00",
+        "t": 213,
+        "stage": "Dargo o Chifre do Mar Azul",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 21726412162808,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 3,
+        "element": "fire",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 151
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-10-415fGv9R0uE",
     "week": "2026-12-10",
     "mode": "gb",
@@ -126,48 +170,6 @@
         "element": "wind",
         "element_source": "titre+ecran",
         "hud_rage_count": 163
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-10-zjcfxzxQ6bM",
-    "week": "2026-12-10",
-    "mode": "gb",
-    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
-    "player": "RaidenShadow",
-    "channel": "RaidenShadow",
-    "video_id": "zjcfxzxQ6bM",
-    "video_ids": [
-      "zjcfxzxQ6bM"
-    ],
-    "published_at": "2026-12-10T03:31:52+01:00",
-    "lang": "pt-BR",
-    "score": {
-      "total": 178,
-      "runs": [
-        178
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "publiée juste après le reset : semaine précédente ?; score provisoire (titre) : Rage: 178; RC cohérent avec les dégâts (attendu ≈ 178); une seule run trouvée",
-    "runs_detail": [
-      {
-        "video_id": "zjcfxzxQ6bM",
-        "published_at": "2026-12-10T03:31:52+01:00",
-        "t": null,
-        "stage": null,
-        "team": null,
-        "score_source": "titre",
-        "exact": false,
-        "damage": 21700000000000,
-        "damage_exact": false,
-        "damage_lu": false,
-        "element": null,
-        "element_source": null
       }
     ]
   },
