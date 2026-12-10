@@ -17082,13 +17082,51 @@
     "published_at": "2026-12-10T09:36:48Z",
     "first_seen": "2026-12-10",
     "updated_at": "2026-12-10",
-    "last_tri": 1,
-    "status": "en_cours",
+    "last_tri": 4,
+    "status": "termine",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
-    "regles": 21
+    "pc_needed": false,
+    "regles": 21,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "ecran_jeu": true,
+      "hud_suite": [
+        199
+      ],
+      "palier_suite": [],
+      "results_lus": [
+        [
+          220,
+          279
+        ]
+      ],
+      "results_vides": [
+        [
+          178,
+          208
+        ],
+        [
+          257,
+          287
+        ]
+      ],
+      "fin_dense": true,
+      "balayage": true,
+      "hud_amont": [
+        213
+      ],
+      "tri3": "fait",
+      "date": "2026-12-10",
+      "tri4": "fait",
+      "rotation": "fait",
+      "rotation_version": 11
+    }
   },
   "Z5UsZ--QYZg": {
     "week": "2026-12-10",
@@ -17241,24 +17279,14 @@
       "hud_suite": [],
       "palier_suite": [],
       "results_lus": [],
-      "results_vides": [
-        [
-          249,
-          279
-        ],
-        [
-          518,
-          548
-        ]
-      ],
-      "fin_dense": true,
-      "balayage": true,
       "hud_amont": [],
-      "tri3": "fait",
+      "tri3": "a_faire",
       "date": "2026-12-10",
       "essais": 1,
-      "tri4": "partiel"
-    }
+      "tri4": "a_faire"
+    },
+    "relecture": "2026-12-10",
+    "relecture_manuelle": 16
   },
   "AP9GtfuOp10": {
     "week": "2026-12-10",
@@ -17951,14 +17979,14 @@
       "hud_suite": [],
       "palier_suite": [],
       "results_lus": [],
-      "fin_dense": true,
-      "balayage": true,
       "hud_amont": [],
-      "tri3": "fait",
+      "tri3": "a_faire",
       "date": "2026-12-10",
       "essais": 1,
-      "tri4": "partiel"
-    }
+      "tri4": "a_faire"
+    },
+    "relecture": "2026-12-10",
+    "relecture_manuelle": 16
   },
   "Z3_sgTPYl8Q": {
     "week": "2026-12-10",
