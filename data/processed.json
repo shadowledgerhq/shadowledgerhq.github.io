@@ -17454,14 +17454,34 @@
     "channel_id": "UCpO5zo-sI9gOFRN-kva5NmQ",
     "published_at": "2026-12-10T07:23:20Z",
     "first_seen": "2026-12-10",
-    "updated_at": "2026-12-10",
-    "last_tri": 1,
+    "updated_at": "2026-12-11",
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
-    "regles": 21
+    "pc_needed": false,
+    "regles": 21,
+    "pc": {
+      "tri2": "fait",
+      "ocr_absentes": [
+        "rus"
+      ],
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "fin_dense": true,
+      "balayage": true,
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-11",
+      "tri4": "fait",
+      "libelles_inconnus": "ru"
+    }
   },
   "8VNTs4RcbtA": {
     "week": "2026-12-10",
