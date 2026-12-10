@@ -5,6 +5,8 @@ on:
   schedule:
     - cron: "0 10 * * *"
     - cron: "0 11 * * *"
+    # 10/12 : le cron de 11:00Z n'a pas tourné (GitHub abandonne parfois des planifications) -> reprises ; le script sort si le passage du jour est fait
+    - cron: "30 11,12,13,14 * * *"
   workflow_dispatch:
     inputs:
       force:
