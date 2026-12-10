@@ -144,16 +144,417 @@
     "damage": null,
     "gate": null,
     "hunter_mode": null,
-    "t": null,
+    "t": 213,
     "stage": null,
     "team": null,
-    "score": 378,
-    "score_source": "titre",
+    "score": null,
+    "score_source": null,
     "exact": false,
     "confidence": "a_verifier",
-    "detail": {},
+    "detail": {
+      "ecran": "combat_sans_chrono",
+      "hud_points": 43037201852258,
+      "hud_rage_count": 164,
+      "separateur_perdu": false,
+      "elements_hud": [
+        "fire",
+        "fire",
+        "fire"
+      ]
+    },
+    "notes": []
+  },
+  {
+    "video_id": "415fGv9R0uE",
+    "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
+    "channel_title": "SNG",
+    "published_at": "2026-12-10T11:47:27Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 43780454784216,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 217,
+    "stage": "Dargo the Horn of the Azure Sea",
+    "team": null,
+    "score": 190,
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": true,
+      "play_time": "03:00",
+      "new_record": true,
+      "player_score": 20613305153175,
+      "hunter_ranks": [
+        14887580072571,
+        3706315515289,
+        1438647187079,
+        743940213546,
+        672620276704,
+        618955289651
+      ],
+      "hunter_ranks_lus": 6,
+      "n_images": 8,
+      "successor_score": 1099091076201,
+      "successeur_present": true,
+      "gabarits": {
+        "player_score": [
+          20613305153175
+        ],
+        "hunter_rank_1": [
+          72571,
+          1099091076201,
+          14887580072571
+        ],
+        "hunter_rank_4": [
+          743940213546,
+          3706315515289
+        ],
+        "hunter_rank_5": [
+          8647187079,
+          672620276704
+        ],
+        "final_score": [
+          43780454784216
+        ],
+        "hunter_rank_2": [
+          3706315515289
+        ],
+        "hunter_rank_3": [
+          187079,
+          1438647187079
+        ],
+        "hunter_rank_6": [
+          618955289651
+        ],
+        "successor_score": [
+          1099091076201
+        ]
+      },
+      "rc_texte": [
+        378
+      ],
+      "duree_video_s": 581,
+      "votes": {
+        "stage": [
+          [
+            "Dargo the Horn of the Azure Sea",
+            8
+          ]
+        ],
+        "final_score": [
+          [
+            43780494784216,
+            4
+          ],
+          [
+            43780454784216,
+            4
+          ]
+        ],
+        "rage_count": [
+          [
+            190,
+            8
+          ]
+        ],
+        "play_time": [
+          [
+            "03:00",
+            8
+          ]
+        ],
+        "hunter_rank_3": [
+          [
+            14887580072371,
+            1
+          ],
+          [
+            1438647187079,
+            7
+          ]
+        ],
+        "hunter_rank_4": [
+          [
+            3706315515289,
+            1
+          ],
+          [
+            743940213546,
+            7
+          ]
+        ],
+        "player_score": [
+          [
+            20613305153175,
+            7
+          ]
+        ],
+        "successor_score": [
+          [
+            99091076201,
+            2
+          ]
+        ],
+        "hunter_rank_1": [
+          [
+            14887580072571,
+            3
+          ],
+          [
+            14887580072,
+            1
+          ],
+          [
+            44887580072571,
+            1
+          ]
+        ],
+        "hunter_rank_2": [
+          [
+            3706315515289,
+            7
+          ]
+        ],
+        "hunter_rank_5": [
+          [
+            672620276704,
+            7
+          ]
+        ],
+        "hunter_rank_6": [
+          [
+            618955289651,
+            7
+          ]
+        ]
+      },
+      "rc_images": 8,
+      "final_images": 4,
+      "rc_t": {
+        "190": 217
+      },
+      "sequence": {
+        "rage_count": [
+          [
+            217,
+            190
+          ],
+          [
+            218,
+            190
+          ],
+          [
+            219,
+            190
+          ],
+          [
+            220,
+            190
+          ],
+          [
+            221,
+            190
+          ],
+          [
+            222,
+            190
+          ],
+          [
+            223,
+            190
+          ],
+          [
+            224,
+            190
+          ]
+        ],
+        "final_score": [
+          [
+            217,
+            43780494784216
+          ],
+          [
+            218,
+            43780454784216
+          ],
+          [
+            219,
+            43780454784216
+          ],
+          [
+            220,
+            43780454784216
+          ],
+          [
+            221,
+            43780494784216
+          ],
+          [
+            222,
+            43780494784216
+          ],
+          [
+            223,
+            43780454784216
+          ],
+          [
+            224,
+            43780494784216
+          ]
+        ]
+      },
+      "par_t": [
+        [
+          217,
+          {
+            "stage": "Dargo the Horn of the Azure Sea",
+            "final_score": 43780494784216,
+            "rage_count": 190,
+            "play_time": "03:00",
+            "hunter_rank_3": 14887580072371,
+            "hunter_rank_4": 3706315515289
+          }
+        ],
+        [
+          218,
+          {
+            "stage": "Dargo the Horn of the Azure Sea",
+            "player_score": 20613305153175,
+            "successor_score": 99091076201,
+            "final_score": 43780454784216,
+            "rage_count": 190,
+            "play_time": "03:00",
+            "hunter_rank_1": 14887580072571,
+            "hunter_rank_2": 3706315515289,
+            "hunter_rank_3": 1438647187079,
+            "hunter_rank_4": 743940213546,
+            "hunter_rank_5": 672620276704,
+            "hunter_rank_6": 618955289651
+          }
+        ],
+        [
+          219,
+          {
+            "stage": "Dargo the Horn of the Azure Sea",
+            "player_score": 20613305153175,
+            "final_score": 43780454784216,
+            "rage_count": 190,
+            "play_time": "03:00",
+            "hunter_rank_1": 14887580072571,
+            "hunter_rank_2": 3706315515289,
+            "hunter_rank_3": 1438647187079,
+            "hunter_rank_4": 743940213546,
+            "hunter_rank_5": 672620276704,
+            "hunter_rank_6": 618955289651
+          }
+        ],
+        [
+          220,
+          {
+            "stage": "Dargo the Horn of the Azure Sea",
+            "player_score": 20613305153175,
+            "successor_score": 99091076201,
+            "final_score": 43780454784216,
+            "rage_count": 190,
+            "play_time": "03:00",
+            "hunter_rank_1": 14887580072571,
+            "hunter_rank_2": 3706315515289,
+            "hunter_rank_3": 1438647187079,
+            "hunter_rank_4": 743940213546,
+            "hunter_rank_5": 672620276704,
+            "hunter_rank_6": 618955289651
+          }
+        ],
+        [
+          221,
+          {
+            "stage": "Dargo the Horn of the Azure Sea",
+            "player_score": 20613305153175,
+            "final_score": 43780494784216,
+            "rage_count": 190,
+            "play_time": "03:00",
+            "hunter_rank_1": 14887580072,
+            "hunter_rank_2": 3706315515289,
+            "hunter_rank_3": 1438647187079,
+            "hunter_rank_4": 743940213546,
+            "hunter_rank_5": 672620276704,
+            "hunter_rank_6": 618955289651
+          }
+        ],
+        [
+          222,
+          {
+            "stage": "Dargo the Horn of the Azure Sea",
+            "player_score": 20613305153175,
+            "final_score": 43780494784216,
+            "rage_count": 190,
+            "play_time": "03:00",
+            "hunter_rank_2": 3706315515289,
+            "hunter_rank_3": 1438647187079,
+            "hunter_rank_4": 743940213546,
+            "hunter_rank_5": 672620276704,
+            "hunter_rank_6": 618955289651
+          }
+        ],
+        [
+          223,
+          {
+            "stage": "Dargo the Horn of the Azure Sea",
+            "player_score": 20613305153175,
+            "final_score": 43780454784216,
+            "rage_count": 190,
+            "play_time": "03:00",
+            "hunter_rank_1": 44887580072571,
+            "hunter_rank_2": 3706315515289,
+            "hunter_rank_3": 1438647187079,
+            "hunter_rank_4": 743940213546,
+            "hunter_rank_5": 672620276704,
+            "hunter_rank_6": 618955289651
+          }
+        ],
+        [
+          224,
+          {
+            "stage": "Dargo the Horn of the Azure Sea",
+            "player_score": 20613305153175,
+            "final_score": 43780494784216,
+            "rage_count": 190,
+            "play_time": "03:00",
+            "hunter_rank_2": 3706315515289,
+            "hunter_rank_3": 1438647187079,
+            "hunter_rank_4": 743940213546,
+            "hunter_rank_5": 672620276704,
+            "hunter_rank_6": 618955289651
+          }
+        ]
+      ],
+      "t_debut": 217,
+      "t_fin": 224,
+      "elements_hud_images": [
+        [
+          "fire",
+          "fire",
+          "fire"
+        ]
+      ],
+      "elements_hud": [
+        "fire",
+        "fire",
+        "fire"
+      ]
+    },
     "notes": [
-      "score provisoire (titre) : RC: 378"
+      "écart OCR zone/image : final_score",
+      "écart OCR zone/image : rage_count",
+      "écart OCR zone/image : player_score",
+      "écart titre/écran : titre 378",
+      "somme exacte par gabarits de chiffres : Final Score 43780454784216 (1 combinaison exacte)",
+      "lecture fusionnée (8 images)"
     ]
   }
 ]
