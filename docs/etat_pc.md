@@ -2,7 +2,7 @@
 
 **Tout va bien.**
 
-_Mis à jour le 10/12 23:02 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 10/12 23:30 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
 - Dernière activité : 10/12 16:01 (il y a 7 h)
@@ -12,20 +12,20 @@ _Mis à jour le 10/12 23:02 (Paris). Page automatique : ne pas modifier. Guide :
 - Erreurs du dernier passage : aucune
 
 ## pc lycée (renfort)
-- Dernière activité : 10/12 23:01 (il y a 0 min)
+- Dernière activité : 10/12 23:01 (il y a 29 min)
 - Prochain passage attendu : 11/12 09:00 (Paris)
-- Dernier passage : début 10/12 23:00, fin 10/12 23:00 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 0 ; lues 0 — rien lu : INCOHÉRENT : file vue 0 mais 14 vidéo(s) en attente sur le disque du PC (dépôt pas à jour, passage arrêté tôt ou règle de file ?)
+- Dernier passage : début 10/12 23:01, fin 10/12 23:30 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 6 ; lues 2 ; écartées sans téléchargement 2 ; prises par un autre PC 2
 - Erreurs du dernier passage : aucune
 
 ## pc boulot (renfort)
-- Dernière activité : 10/12 22:00 (il y a 61 min)
+- Dernière activité : 10/12 22:00 (il y a 90 min)
 - Prochain passage attendu : 11/12 08:00 (Paris)
 - Dernier passage : début 10/12 22:00, fin 10/12 23:01 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 37 ; lues 4 ; écartées sans téléchargement 20
 - Erreurs du dernier passage : aucune
 
 ## Verrous
-- Vidéos en cours de lecture maintenant : 1
+- Vidéos en cours de lecture maintenant : 0
 - Verrous bloqués (PC éteint en route) : 0
-- Jeton YouTube : pc-lycee (en_cours)
+- Jeton YouTube : libre
