@@ -210,5 +210,48 @@
         "element_source": null
       }
     ]
+  },
+  {
+    "run_id": "gb-2026-12-10-ueaC--L7nHk",
+    "week": "2026-12-10",
+    "mode": "gb",
+    "channel_id": "UCWGRUXbXOCgmX1BnHlvCs8A",
+    "player": "Raju Bhai  777",
+    "channel": "Raju Bhai  777",
+    "video_id": "ueaC--L7nHk",
+    "video_ids": [
+      "ueaC--L7nHk"
+    ],
+    "published_at": "2026-12-10T15:28:18+01:00",
+    "lang": "zxx",
+    "score": {
+      "total": 126,
+      "runs": [
+        126
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "format non standard; Final Score implausible écarté : 1417557465; lecture fusionnée (11 images); compteur animé; conflit de lecture : player_score; une seule run trouvée; boss non contrôlé",
+    "runs_detail": [
+      {
+        "video_id": "ueaC--L7nHk",
+        "published_at": "2026-12-10T15:28:18+01:00",
+        "t": 262.0,
+        "stage": null,
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": false,
+        "damage": null,
+        "damage_exact": null,
+        "damage_lu": false,
+        "element": "fire",
+        "element_source": "titre",
+        "hud_rage_count": 84
+      }
+    ]
   }
 ]
