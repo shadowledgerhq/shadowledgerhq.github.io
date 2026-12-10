@@ -87,6 +87,49 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-10-0EfX6y_4l28",
+    "week": "2026-12-10",
+    "mode": "gb",
+    "channel_id": "UC0-FmfncaRF6ma6XeHuQIxw",
+    "player": "LOST AJ",
+    "channel": "LOST AJ",
+    "video_id": "0EfX6y_4l28",
+    "video_ids": [
+      "0EfX6y_4l28"
+    ],
+    "published_at": "2026-12-10T19:24:57+01:00",
+    "lang": "hi",
+    "score": {
+      "total": 189,
+      "runs": [
+        189
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "écart OCR zone/image : stage; écart OCR zone/image : rage_count; contrôle sans Hunter Rank : Final Score illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; groupe 2 d'après le Personal Record (RC égal); une seule run trouvée",
+    "runs_detail": [
+      {
+        "video_id": "0EfX6y_4l28",
+        "published_at": "2026-12-10T19:24:57+01:00",
+        "t": 891,
+        "stage": "Dargo the Horn of the Azure Sea",
+        "team": 2,
+        "score_source": "debut-fin",
+        "exact": false,
+        "damage": null,
+        "damage_exact": null,
+        "damage_lu": false,
+        "element": "wind",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 163
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-10-zjcfxzxQ6bM",
     "week": "2026-12-10",
     "mode": "gb",
