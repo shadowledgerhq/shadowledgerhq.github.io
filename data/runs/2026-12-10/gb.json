@@ -23,7 +23,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "score provisoire (titre) : 196 rc; RC cohérent avec les dégâts (attendu ≈ 196); une seule run trouvée; boss non contrôlé",
+    "notes": "score provisoire (titre) : 196 rc; RC cohérent avec les dégâts (attendu ≈ 197); une seule run trouvée; boss non contrôlé",
     "runs_detail": [
       {
         "video_id": "uFWycNAo25c",
@@ -65,7 +65,7 @@
     "exact": true,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "écart OCR zone/image : final_score; écart OCR zone/image : rage_count; écart OCR zone/image : player_score; écart titre/écran : titre 378; somme exacte par gabarits de chiffres : Final Score 43780454784216 (1 combinaison exacte); lecture fusionnée (8 images); RC cohérent avec les dégâts (attendu ≈ 190); une seule run; à vérifier : élément de la run non identifié; boss non contrôlé",
+    "notes": "écart OCR zone/image : final_score; écart OCR zone/image : rage_count; écart OCR zone/image : player_score; écart titre/écran : titre 378; somme exacte par gabarits de chiffres : Final Score 43780454784216 (1 combinaison exacte); lecture fusionnée (8 images); RC cohérent avec les dégâts (attendu ≈ 191); une seule run; à vérifier : élément de la run non identifié; boss non contrôlé",
     "runs_detail": [
       {
         "video_id": "415fGv9R0uE",
@@ -108,7 +108,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "publiée juste après le reset : semaine précédente ?; score provisoire (titre) : Rage: 178; RC cohérent avec les dégâts (attendu ≈ 178); une seule run trouvée; boss non contrôlé",
+    "notes": "publiée juste après le reset : semaine précédente ?; score provisoire (titre) : Rage: 178; RC cohérent avec les dégâts (attendu ≈ 179); une seule run trouvée; boss non contrôlé",
     "runs_detail": [
       {
         "video_id": "zjcfxzxQ6bM",
@@ -163,6 +163,49 @@
         "damage": null,
         "damage_exact": null,
         "damage_lu": false,
+        "element": null,
+        "element_source": null
+      }
+    ]
+  },
+  {
+    "run_id": "gb-2026-12-10-jmCWHGC3sPs",
+    "week": "2026-12-10",
+    "mode": "gb",
+    "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
+    "player": "Debom - Guide King",
+    "channel": "Debom - Guide King",
+    "video_id": "jmCWHGC3sPs",
+    "video_ids": [
+      "jmCWHGC3sPs"
+    ],
+    "published_at": "2026-12-10T04:30:06+01:00",
+    "lang": "hi",
+    "score": {
+      "total": 175,
+      "runs": [
+        175
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "écart OCR zone/image : player_score; écart OCR zone/image : final_score; RC rejeté du vote (hors courbe dégâts, attendu ≈ 174) : 75; RC de la zone amputé du 1er chiffre : texte entier retenu; écart OCR zone/image : stage; somme exacte par gabarits de chiffres : Final Score 17666457294060 (1 combinaison exacte); lecture fusionnée (9 images); RC cohérent avec les dégâts (attendu ≈ 175); une seule run; à vérifier : élément de la run non identifié; boss non contrôlé",
+    "runs_detail": [
+      {
+        "video_id": "jmCWHGC3sPs",
+        "published_at": "2026-12-10T04:30:06+01:00",
+        "t": 562,
+        "stage": "Dargo the Horn of the Azure Sea",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 17666457294060,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 9,
         "element": null,
         "element_source": null
       }

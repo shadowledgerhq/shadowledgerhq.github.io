@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-10 — passage classement — 2026-12-10 20:44 (Paris)
+# Rapport — semaine 2026-12-10 — passage classement — 2026-12-10 21:03 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -15,13 +15,14 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Sous-titres en attente : 0 avant la règle → 0 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 
 - Semaine : 55 en cours (dont 55 pour le PC), 0 terminée(s), 8 rejetée(s)
-- Classements : gb 4
+- Classements : gb 5
 
-## À vérifier (4)
-- gb · Ahmad1195 · 196 · uFWycNAo25c · score provisoire (titre) : 196 rc; RC cohérent avec les dégâts (attendu ≈ 196); une seule run trouvée; boss non contrôlé
-- gb · SNG · 190 · 415fGv9R0uE · écart OCR zone/image : final_score; écart OCR zone/image : rage_count; écart OCR zone/image : player_score; écart titre/écran : titre 378; somme exacte par gabarits de chiffres : Final Score 43780454784216 (1 combinaison exacte); lecture fusionnée (8 images); RC cohérent avec les dégâts (attendu ≈ 190); une seule run; à vérifier : élément de la run non identifié; boss non contrôlé
-- gb · RaidenShadow · 178 · zjcfxzxQ6bM · publiée juste après le reset : semaine précédente ?; score provisoire (titre) : Rage: 178; RC cohérent avec les dégâts (attendu ≈ 178); une seule run trouvée; boss non contrôlé
+## À vérifier (5)
+- gb · Ahmad1195 · 196 · uFWycNAo25c · score provisoire (titre) : 196 rc; RC cohérent avec les dégâts (attendu ≈ 197); une seule run trouvée; boss non contrôlé
+- gb · SNG · 190 · 415fGv9R0uE · écart OCR zone/image : final_score; écart OCR zone/image : rage_count; écart OCR zone/image : player_score; écart titre/écran : titre 378; somme exacte par gabarits de chiffres : Final Score 43780454784216 (1 combinaison exacte); lecture fusionnée (8 images); RC cohérent avec les dégâts (attendu ≈ 191); une seule run; à vérifier : élément de la run non identifié; boss non contrôlé
+- gb · RaidenShadow · 178 · zjcfxzxQ6bM · publiée juste après le reset : semaine précédente ?; score provisoire (titre) : Rage: 178; RC cohérent avec les dégâts (attendu ≈ 179); une seule run trouvée; boss non contrôlé
 - gb · Eden(이든) · 178 · mQb2iDORUmM · score provisoire (titre) : Rage 178; une seule run trouvée; boss non contrôlé
+- gb · Debom - Guide King · 175 · jmCWHGC3sPs · écart OCR zone/image : player_score; écart OCR zone/image : final_score; RC rejeté du vote (hors courbe dégâts, attendu ≈ 174) : 75; RC de la zone amputé du 1er chiffre : texte entier retenu; écart OCR zone/image : stage; somme exacte par gabarits de chiffres : Final Score 17666457294060 (1 combinaison exacte); lecture fusionnée (9 images); RC cohérent avec les dégâts (attendu ≈ 175); une seule run; à vérifier : élément de la run non identifié; boss non contrôlé
 
 ## Alertes boss
 - gb : boss non contrôlé (< 3 vidéos)
