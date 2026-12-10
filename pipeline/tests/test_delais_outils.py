@@ -73,6 +73,18 @@ class TestDelaiTelechargement(unittest.TestCase):
         self.assertEqual(self.delai(120), 1800)
         self.assertEqual(self.delai(None), 1800)
 
+    def test_anti_etranglement_dans_le_telechargement(self):
+        run = FauxRun()
+        o = pc.Outils({"yt_dlp": "yt-dlp", "images": {"format_video": "b", "ffmpeg": "ffmpeg"}}, executer=run)
+        with tempfile.TemporaryDirectory() as d:
+            try:
+                o.telecharger("abc", d)
+            except RuntimeError:
+                pass
+        cmd = run.appels[0][0]
+        self.assertIn("--throttled-rate", cmd)
+        self.assertIn("--http-chunk-size", cmd)
+
     def test_socket_timeout_dans_politesse(self):
         self.assertIn("--socket-timeout", pc.POLITESSE_DEFAUT)
 

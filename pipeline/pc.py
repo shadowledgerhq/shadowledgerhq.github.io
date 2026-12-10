@@ -178,6 +178,8 @@ POLITESSE_DEFAUT = ["--socket-timeout", "60", "--sleep-requests", "1", "--retrie
                     "--retry-sleep", "http:exp=10:60", "--retry-sleep", "fragment:exp=10:60", "--retry-sleep", "extractor:30"]
 
 
+ANTI_ETRANGLEMENT = ["--throttled-rate", "100K", "--http-chunk-size", "10M"]       # téléchargements de vidéos seulement (cf. Outils.telecharger)
+
 # 09/12 : `subprocess.run(timeout=…)` ne tue que le processus lancé, pas ses enfants (sous Windows, yt-dlp -> ffmpeg de fusion ;
 # `cmd /c` -> python). Un enfant resté en vie continue de manger CPU/RAM (perso : 4 Go) et fait expirer l'outil suivant : le
 # ffmpeg « scale » d'une seule image a dépassé 60 s au passage perso du 09/12 00:01. On tue donc l'arbre entier.
@@ -466,7 +468,10 @@ class Outils:
         # à la durée (attribut `duree_min` posé par l'appelant), plafonné à 1800 s comme avant ; durée inconnue = 1800 s
         duree = getattr(self, "duree_min", None)
         delai = int(min(1800, max(600, 300 + 120 * duree))) if duree else 1800
-        self._yt(["-f", cfg["format_video"], "-o", f"{dossier}/{video_id}.%(ext)s", f"https://www.youtube.com/watch?v={video_id}"], delai)
+        # 10/12 (3RSKjFxcjAo, ~8 min, pc-boulot : 1262 s écoulées, hfJrEy-6Ju4 : 756 s) : `--socket-timeout` ne coupe pas un flux vivant mais
+        # étranglé (YouTube limite le débit, la connexion ne tombe jamais). `--throttled-rate` : sous ce débit, yt-dlp refait l'extraction
+        # (nouvelle URL, non étranglée) ; `--http-chunk-size` : téléchargement par blocs de 10 Mo, contournement documenté de l'étranglement.
+        self._yt([*ANTI_ETRANGLEMENT, "-f", cfg["format_video"], "-o", f"{dossier}/{video_id}.%(ext)s", f"https://www.youtube.com/watch?v={video_id}"], delai)
         fichiers = [f for f in Path(dossier).glob(f"{video_id}.*") if f.suffix not in (".vtt", ".part", ".txt", ".mp3")]
         if not fichiers:
             raise RuntimeError("vidéo non téléchargée")

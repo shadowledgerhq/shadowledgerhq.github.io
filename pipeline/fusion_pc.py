@@ -71,6 +71,8 @@ def fusionner_lectures(distant, local, config=None):
     """Lectures distantes, plus les lectures d'écran (images) du PC : pour chaque vidéo, `pc.fusionner_ecrans` les range comme
     au passage normal (l'écran contrôlé prime sur le titre, doublons retirés)."""
     import pc
+    from donnees import charger_config
+    config = config or charger_config()       # 10/12 : config None faisait planter le workflow « Classement après lectures » (09/12 21:00 UTC)
     res = list(distant or [])
     par_video = {}
     for l in local or []:
