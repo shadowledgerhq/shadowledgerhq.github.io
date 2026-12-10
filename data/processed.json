@@ -16340,8 +16340,10 @@
     "modes": [
       "gb"
     ],
-    "pc_needed": false,
+    "pc_needed": true,
     "regles": 21,
+    "relecture": "2026-12-09",
+    "relecture_manuelle": 15,
     "pc": {
       "tri2": "fait",
       "hauteurs": [
@@ -16377,9 +16379,7 @@
       "date": "2026-12-09",
       "tri4": "fait",
       "fin_dense": true
-    },
-    "relecture": "2026-12-09",
-    "relecture_manuelle": 15
+    }
   },
   "jjufe8gDHZ0": {
     "week": "2026-12-03",
@@ -16616,11 +16616,11 @@
     "first_seen": "2026-12-09",
     "updated_at": "2026-12-09",
     "last_tri": 4,
-    "status": "en_cours",
+    "status": "termine",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "pc": {
       "tri2": "fait",
