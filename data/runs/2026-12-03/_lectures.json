@@ -8133,7 +8133,7 @@
     "damage": null,
     "gate": null,
     "hunter_mode": null,
-    "t": 180,
+    "t": 230,
     "stage": null,
     "team": null,
     "score": null,
@@ -8142,31 +8142,31 @@
     "confidence": "a_verifier",
     "detail": {
       "ecran": "combat_sans_chrono",
-      "hud_points": 1862144564,
-      "hud_rage_count": 15,
+      "hud_points": 1431937850058,
+      "hud_rage_count": 13,
       "separateur_perdu": false,
       "elements_hud": [
-        "fire",
-        "wind",
+        null,
+        null,
         null
       ]
     },
     "notes": []
   },
   {
-    "video_id": "iveoZnBss6I",
-    "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
-    "channel_title": "HS Retro Gaming",
-    "published_at": "2026-12-09T06:00:35Z",
-    "lang": "en-US",
+    "video_id": "DRrkqD-fOIw",
+    "channel_id": "UCgt9PtN0OSu4jlRWEPXwnsw",
+    "channel_title": "INVINCIBLE_YT",
+    "published_at": "2026-12-08T17:30:13Z",
+    "lang": "hi",
     "mode": "gb",
     "regles": 21,
     "bot_season_week": null,
     "player_ingame": null,
-    "damage": 2363376756,
+    "damage": null,
     "gate": null,
     "hunter_mode": null,
-    "t": 234,
+    "t": 325,
     "stage": null,
     "team": null,
     "score": null,
@@ -8175,64 +8175,62 @@
     "confidence": "a_verifier",
     "detail": {
       "ecran": "combat",
-      "hud_points": 2363376756,
-      "chrono_hud": 0.91,
-      "separateur_perdu": true,
-      "hud_rage_count": 16,
+      "hud_points": null,
+      "chrono_hud": 3.5,
+      "separateur_perdu": false,
+      "hud_rage_count": 149,
       "elements_hud": [
-        "dark",
         null,
-        "fire"
+        null,
+        null
       ],
-      "t_debut": 50,
-      "t_fin": 234,
+      "t_debut": 130,
+      "t_fin": 325,
       "elements_hud_par_t": {
-        "50": [
-          "fire",
-          "wind",
-          null
-        ],
-        "60": [
-          "fire",
-          "wind",
-          null
-        ],
-        "70": [
-          "fire",
-          "wind",
+        "130": [
+          null,
+          null,
           null
         ],
         "150": [
-          "fire",
-          "wind",
+          null,
+          null,
           null
         ],
-        "170": [
-          "fire",
-          "wind",
+        "210": [
+          null,
+          null,
           null
         ],
-        "200": [
-          "dark",
+        "220": [
           null,
-          "fire"
+          null,
+          null
         ],
-        "232": [
-          "dark",
+        "260": [
           null,
-          "fire"
+          null,
+          null
         ],
-        "234": [
-          "dark",
+        "321": [
           null,
-          "fire"
+          null,
+          null
+        ],
+        "323": [
+          null,
+          null,
+          null
+        ],
+        "325": [
+          null,
+          null,
+          null
         ]
-      },
-      "damage_exact": false,
-      "damage_source": "hud"
+      }
     },
     "notes": [
-      "HUD : Boss Rage Count x16, chrono 0.91"
+      "HUD : Boss Rage Count x149, chrono 3.5"
     ]
   },
   {
@@ -8405,119 +8403,6 @@
     },
     "notes": [
       "HUD : Boss Rage Count x166, chrono 2.76"
-    ]
-  },
-  {
-    "video_id": "DRrkqD-fOIw",
-    "channel_id": "UCgt9PtN0OSu4jlRWEPXwnsw",
-    "channel_title": "INVINCIBLE_YT",
-    "published_at": "2026-12-08T17:30:13Z",
-    "lang": "hi",
-    "mode": "gb",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 230,
-    "stage": null,
-    "team": null,
-    "score": null,
-    "score_source": null,
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "ecran": "combat_sans_chrono",
-      "hud_points": 1431937850058,
-      "hud_rage_count": 13,
-      "separateur_perdu": false,
-      "elements_hud": [
-        null,
-        null,
-        null
-      ]
-    },
-    "notes": []
-  },
-  {
-    "video_id": "DRrkqD-fOIw",
-    "channel_id": "UCgt9PtN0OSu4jlRWEPXwnsw",
-    "channel_title": "INVINCIBLE_YT",
-    "published_at": "2026-12-08T17:30:13Z",
-    "lang": "hi",
-    "mode": "gb",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 325,
-    "stage": null,
-    "team": null,
-    "score": null,
-    "score_source": null,
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "ecran": "combat",
-      "hud_points": null,
-      "chrono_hud": 3.5,
-      "separateur_perdu": false,
-      "hud_rage_count": 149,
-      "elements_hud": [
-        null,
-        null,
-        null
-      ],
-      "t_debut": 130,
-      "t_fin": 325,
-      "elements_hud_par_t": {
-        "130": [
-          null,
-          null,
-          null
-        ],
-        "150": [
-          null,
-          null,
-          null
-        ],
-        "210": [
-          null,
-          null,
-          null
-        ],
-        "220": [
-          null,
-          null,
-          null
-        ],
-        "260": [
-          null,
-          null,
-          null
-        ],
-        "321": [
-          null,
-          null,
-          null
-        ],
-        "323": [
-          null,
-          null,
-          null
-        ],
-        "325": [
-          null,
-          null,
-          null
-        ]
-      }
-    },
-    "notes": [
-      "HUD : Boss Rage Count x149, chrono 3.5"
     ]
   }
 ]

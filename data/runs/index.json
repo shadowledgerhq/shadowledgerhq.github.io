@@ -30,13 +30,19 @@
     },
     {
       "week": "2026-12-03",
-      "frozen": false,
-      "frozen_at": null,
+      "frozen": true,
+      "frozen_at": "2026-12-10T00:00:17Z",
       "boards": [
         "bot",
         "gb",
         "poc"
       ]
+    },
+    {
+      "week": "2026-12-10",
+      "frozen": false,
+      "frozen_at": null,
+      "boards": []
     }
   ]
 }

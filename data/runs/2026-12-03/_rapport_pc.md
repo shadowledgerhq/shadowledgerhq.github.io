@@ -387,10 +387,15 @@ hint: See the
 - Résumé GB : HvB4XE1hZPE · aucun Results lu · pas classée
 - Résumé GB : 5zOY-Fwtalw · aucun Results lu · pas classée
 
-<!-- passage-pc pc-daily 2026-12-09T21:13:43.163398+00:00 -->
-## Passage pc-daily — 2026-12-09 22:13 (Paris)
+<!-- passage-pc pc-weekly 2026-12-10T00:00:17.425115+00:00 -->
+## Passage pc-weekly — 2026-12-10 01:00 (Paris)
 
-- **Passage complet : non** (crash : AttributeError : 'NoneType' object has no attribute 'get')
-- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
-- Erreurs bloquantes : crash : AttributeError : 'NoneType' object has no attribute 'get'
+- Top 10 couvert : non (4 vidéos candidates au top 10 restantes)
+- **Passage complet : non** (vidéos restantes à traiter)
+- Vidéos traitées ce passage : 0 · en_cours restantes : 9 (dont 4 à traiter par le PC)
+- Erreurs bloquantes : aucune
 - Lancement : planificateur
+- Durée du passage : 0 min
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
+- Sous-titres en attente : 3 avant la règle → 3 après (1 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
