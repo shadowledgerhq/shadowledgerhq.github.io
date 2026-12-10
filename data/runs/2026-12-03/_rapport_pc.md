@@ -386,3 +386,16 @@ hint: See the
 - Résumé GB : iveoZnBss6I · HS Retro Gaming · Results lu (250-252 s) · 24 RC sûr · fire
 - Résumé GB : HvB4XE1hZPE · aucun Results lu · pas classée
 - Résumé GB : 5zOY-Fwtalw · aucun Results lu · pas classée
+
+<!-- passage-pc pc-weekly 2026-12-10T00:00:17.425115+00:00 -->
+## Passage pc-weekly — 2026-12-10 01:00 (Paris)
+
+- Top 10 couvert : non (4 vidéos candidates au top 10 restantes)
+- **Passage complet : non** (vidéos restantes à traiter)
+- Vidéos traitées ce passage : 0 · en_cours restantes : 9 (dont 4 à traiter par le PC)
+- Erreurs bloquantes : aucune
+- Lancement : planificateur
+- Durée du passage : 0 min
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
+- Sous-titres en attente : 3 avant la règle → 3 après (1 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
