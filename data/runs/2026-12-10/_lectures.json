@@ -1,32 +1,5 @@
 [
   {
-    "video_id": "Z5UsZ--QYZg",
-    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
-    "channel_title": "RaidenShadow",
-    "published_at": "2026-12-10T13:54:59Z",
-    "lang": "pt-BR",
-    "mode": "gb",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": 11500000000000,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 168,
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "damage_exact": false
-    },
-    "notes": [
-      "score provisoire (titre) : Rage: 168"
-    ]
-  },
-  {
     "video_id": "zjcfxzxQ6bM",
     "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
     "channel_title": "RaidenShadow",
@@ -2244,6 +2217,287 @@
     },
     "notes": [
       "contrôle Personal Record : Total Score 61436085094198 incohérent avec les dégâts des groupes"
+    ]
+  },
+  {
+    "video_id": "Z5UsZ--QYZg",
+    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
+    "channel_title": "RaidenShadow",
+    "published_at": "2026-12-10T13:54:59Z",
+    "lang": "pt-BR",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 4,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat",
+      "hud_points": 6267985303,
+      "chrono_hud": 176,
+      "separateur_perdu": false,
+      "hud_rage_count": null,
+      "elements_hud": [
+        "wind",
+        "wind",
+        "wind"
+      ],
+      "t_debut": 4,
+      "t_fin": 4,
+      "elements_hud_par_t": {
+        "4": [
+          "wind",
+          "wind",
+          "wind"
+        ]
+      }
+    },
+    "notes": [
+      "HUD : Boss Rage Count xNone, chrono 176"
+    ]
+  },
+  {
+    "video_id": "Z5UsZ--QYZg",
+    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
+    "channel_title": "RaidenShadow",
+    "published_at": "2026-12-10T13:54:59Z",
+    "lang": "pt-BR",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 130,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat_sans_chrono",
+      "hud_points": 6891520573159,
+      "hud_rage_count": 129,
+      "separateur_perdu": false,
+      "elements_hud": [
+        "wind",
+        "wind",
+        "wind"
+      ]
+    },
+    "notes": []
+  },
+  {
+    "video_id": "Z5UsZ--QYZg",
+    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
+    "channel_title": "RaidenShadow",
+    "published_at": "2026-12-10T13:54:59Z",
+    "lang": "pt-BR",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 11596206823703,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 220,
+    "stage": "Dargo o Chifre do Mar Azul",
+    "team": null,
+    "score": 168,
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "damage_exact": true,
+      "play_time": "03:00",
+      "new_record": false,
+      "player_score": 6943840345982,
+      "hunter_ranks": [
+        941042477527,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "hunter_ranks_lus": 1,
+      "n_images": 3,
+      "successor_score": null,
+      "successeur_present": false,
+      "gabarits": {
+        "player_score": [
+          6943840345982
+        ],
+        "hunter_rank_1": [
+          7527,
+          941042477527
+        ],
+        "hunter_rank_3": [
+          1320954036248
+        ],
+        "final_score": [
+          11596206823703
+        ]
+      },
+      "degats_texte": [
+        11500000000000
+      ],
+      "rc_texte": [
+        168
+      ],
+      "duree_video_s": 273,
+      "votes": {
+        "stage": [
+          [
+            "Dargo o Chifre do Mar Azul",
+            3
+          ]
+        ],
+        "player_score": [
+          [
+            6943840345982,
+            3
+          ]
+        ],
+        "rage_count": [
+          [
+            168,
+            3
+          ]
+        ],
+        "play_time": [
+          [
+            "03:00",
+            3
+          ]
+        ],
+        "hunter_rank_1": [
+          [
+            841042477527,
+            1
+          ],
+          [
+            941042477527,
+            2
+          ]
+        ],
+        "final_score": [
+          [
+            11596206823703,
+            2
+          ]
+        ]
+      },
+      "rc_images": 3,
+      "final_images": 2,
+      "rc_t": {
+        "168": 220
+      },
+      "sequence": {
+        "rage_count": [
+          [
+            220,
+            168
+          ],
+          [
+            221,
+            168
+          ],
+          [
+            222,
+            168
+          ]
+        ],
+        "final_score": [
+          [
+            221,
+            11596206823703
+          ],
+          [
+            222,
+            11596206823703
+          ]
+        ]
+      },
+      "par_t": [
+        [
+          220,
+          {
+            "stage": "Dargo o Chifre do Mar Azul",
+            "player_score": 6943840345982,
+            "rage_count": 168,
+            "play_time": "03:00",
+            "hunter_rank_1": 841042477527
+          }
+        ],
+        [
+          221,
+          {
+            "stage": "Dargo o Chifre do Mar Azul",
+            "player_score": 6943840345982,
+            "final_score": 11596206823703,
+            "rage_count": 168,
+            "play_time": "03:00",
+            "hunter_rank_1": 941042477527
+          }
+        ],
+        [
+          222,
+          {
+            "stage": "Dargo o Chifre do Mar Azul",
+            "player_score": 6943840345982,
+            "final_score": 11596206823703,
+            "rage_count": 168,
+            "play_time": "03:00",
+            "hunter_rank_1": 941042477527
+          }
+        ]
+      ],
+      "t_debut": 220,
+      "t_fin": 222,
+      "elements_hud_images": [
+        [
+          "wind",
+          "wind",
+          "wind"
+        ],
+        [
+          "wind",
+          "wind",
+          "wind"
+        ],
+        [
+          "wind",
+          "wind",
+          "wind"
+        ]
+      ],
+      "elements_hud": [
+        "wind",
+        "wind",
+        "wind",
+        "wind",
+        "wind",
+        "wind",
+        "wind",
+        "wind",
+        "wind"
+      ]
+    },
+    "notes": [
+      "écart OCR zone/image : rage_count",
+      "lecture fusionnée (3 images)",
+      "contrôle sans Hunter Rank : 1 Hunter Rank lu(s) (3 au moins sans HUD de fin de run)"
     ]
   }
 ]
