@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-03 — passage weekly — 2026-12-10 02:09 (Paris)
+# Rapport — semaine 2026-12-03 — passage classement — 2026-12-10 12:00 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -14,8 +14,6 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
 - Sous-titres en attente : 3 avant la règle → 3 après (1 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 
-- Quota : 1553 unités
-- Ce passage : 0 vidéo(s) nouvelle(s), 5 rejetée(s), 0 score(s) provisoire(s)
 - Semaine : 9 en cours (dont 4 pour le PC), 20 terminée(s), 201 rejetée(s)
 - Semaine gelée : classement non recalculé.
 
