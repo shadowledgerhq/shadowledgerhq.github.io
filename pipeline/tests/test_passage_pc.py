@@ -87,6 +87,23 @@ def test_scripts_windows():
     assert "%1 %2" in lanceur
 
 
+def test_redemarrage_et_reparation_automatiques():
+    """10/12 : un PC redémarré rouvre la session et repasse seul ; le dépôt se répare sans double-clic."""
+    pc_dir = Path(__file__).resolve().parents[1] / "pc"
+    lanceur = (pc_dir / "lancer_pc.bat").read_text(encoding="utf-8")
+    assert lanceur.index("reparer_depot.bat") < lanceur.index("mettre_a_jour_code.bat")
+    assert "diagnostic-%COMPUTERNAME%" in lanceur
+    rep = (pc_dir / "reparer_depot.bat").read_text(encoding="utf-8")
+    for m in ("index.lock", "merge --abort", "rebase --abort", "sauvegarde/avant-reparation"):
+        assert m in rep, m
+    assert "pause" not in rep.lower().split()
+    for nom in ("installer_taches.ps1", "installer_reseau.ps1"):
+        t = (pc_dir / nom).read_text(encoding="utf-8")
+        assert "-WakeToRun" in t and "-RestartCount" in t, nom
+    assert "-AtLogOn" in (pc_dir / "installer_taches.ps1").read_text(encoding="utf-8")
+    assert "-AtLogOn" in (pc_dir / "installer_reseau.ps1").read_text(encoding="utf-8")
+
+
 def test_json_abime_nomme_le_fichier_et_ecriture_atomique():
     import subprocess
     from donnees import JsonAbime

@@ -9,7 +9,7 @@
 #   - hebdomadaire : jeudi 01:00 (il attend lui-meme le passage GitHub de 01:00, jusqu'a 60 min, avant de geler)
 $ErrorActionPreference = "Stop"
 $bat = Join-Path $PSScriptRoot "lancer_pc.bat"
-$reglages = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries `
+$reglages = New-ScheduledTaskSettingsSet -StartWhenAvailable -WakeToRun -RestartCount 3 -RestartInterval (New-TimeSpan -Minutes 10) -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries `
   -MultipleInstances IgnoreNew -ExecutionTimeLimit (New-TimeSpan -Hours 3)
 
 # Autres anciennes taches ShadowLedger : retirees. « quotidien » et « hebdomadaire » sont mises a jour sur place (-Force) : un passage
@@ -18,12 +18,15 @@ Get-ScheduledTask -TaskName "ShadowLedger PC*" -ErrorAction SilentlyContinue |
   Where-Object { @("ShadowLedger PC relance", "ShadowLedger PC quotidien", "ShadowLedger PC hebdomadaire") -notcontains $_.TaskName } |
   ForEach-Object { Unregister-ScheduledTask -TaskName $_.TaskName -Confirm:$false }
 
+$ouverture = New-ScheduledTaskTrigger -AtLogOn -User "$env:USERDOMAIN\$env:USERNAME"
+$ouverture.Delay = "PT3M"
 $sauf_jeudi = @("Monday", "Tuesday", "Wednesday", "Friday", "Saturday", "Sunday")
 $declencheurs = @(
   (New-ScheduledTaskTrigger -Daily -At 08:00),
   (New-ScheduledTaskTrigger -Daily -At 16:00),
   (New-ScheduledTaskTrigger -Weekly -DaysOfWeek $sauf_jeudi -At 00:00),
-  (New-ScheduledTaskTrigger -Weekly -DaysOfWeek Wednesday -At 22:00)
+  (New-ScheduledTaskTrigger -Weekly -DaysOfWeek Wednesday -At 22:00),
+  $ouverture        # 10/12 : un passage ~3 min apres chaque ouverture de session (PC redemarre, session rouverte : plus de silence jusqu'a la prochaine heure)
 )
 Register-ScheduledTask -TaskName "ShadowLedger PC quotidien" -Force -Settings $reglages `
   -Action (New-ScheduledTaskAction -Execute "cmd.exe" -Argument "/c `"$bat`" daily") `

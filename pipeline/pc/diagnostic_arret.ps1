@@ -1,7 +1,8 @@
 # 09/12 : pourquoi ce PC est-il resté muet ? Lecture seule. Écrit logs\diagnostic_arret.txt (démarrages/arrêts/mises à jour de Windows
 # des 3 derniers jours, dernier résultat des tâches planifiées, fin du journal pc.log, verrou) ; outils-pc\12_diagnostic_arret.bat le pousse.
+param([string]$Sortie = "")
 $racine = Resolve-Path (Join-Path $PSScriptRoot "..\..")
-$sortie = Join-Path $racine "logs\diagnostic_arret.txt"
+$sortie = if ($Sortie) { Join-Path $racine $Sortie } else { Join-Path $racine "logs\diagnostic_arret.txt" }
 New-Item -ItemType Directory -Force (Split-Path $sortie) | Out-Null
 $l = New-Object System.Collections.Generic.List[string]
 $l.Add("Diagnostic arrêt — $env:COMPUTERNAME — $(Get-Date -Format 'yyyy-MM-dd HH:mm') (heure locale)")

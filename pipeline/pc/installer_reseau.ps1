@@ -41,7 +41,7 @@ if ($role -eq "principal" -and -not $cfg.ContainsKey("pc_lecture")) {
 }
 Write-Host "Ce PC s'appelle $nom ($role)."
 # Horaires des taches (05/12/2026). Augmenter $version_taches a chaque changement d'horaire : 0_demarrer.bat les reapplique alors une fois.
-$version_taches = 3
+$version_taches = 4
 if (($cfg["taches_version"] -eq $version_taches) -and -not $Forcer) {
   Write-Host "Taches planifiees deja a jour (version $version_taches) : rien a refaire."
   exit 0
@@ -54,11 +54,13 @@ if ($role -eq "renfort") {
     Where-Object { @("ShadowLedger PC relance", "ShadowLedger PC renfort") -notcontains $_.TaskName } |
     ForEach-Object { Unregister-ScheduledTask -TaskName $_.TaskName -Confirm:$false }
   $bat = Join-Path $racine "pipeline\pc\lancer_pc.bat"
-  $reglages = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -MultipleInstances IgnoreNew -ExecutionTimeLimit (New-TimeSpan -Hours 3)
+  $reglages = New-ScheduledTaskSettingsSet -StartWhenAvailable -WakeToRun -RestartCount 3 -RestartInterval (New-TimeSpan -Minutes 10) -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -MultipleInstances IgnoreNew -ExecutionTimeLimit (New-TimeSpan -Hours 3)
   $decl = New-ScheduledTaskTrigger -Daily -At $heure
   $decl.Repetition = (New-ScheduledTaskTrigger -Once -At $heure -RepetitionInterval (New-TimeSpan -Hours $pas) -RepetitionDuration (New-TimeSpan -Hours $duree)).Repetition
+  $ouverture = New-ScheduledTaskTrigger -AtLogOn -User "$env:USERDOMAIN\$env:USERNAME"     # 10/12 : passage ~3 min apres chaque ouverture de session
+  $ouverture.Delay = "PT3M"
   Register-ScheduledTask -TaskName "ShadowLedger PC renfort" -Force -Settings $reglages `
-    -Action (New-ScheduledTaskAction -Execute "cmd.exe" -Argument "/c `"$bat`" daily") -Trigger $decl | Out-Null
+    -Action (New-ScheduledTaskAction -Execute "cmd.exe" -Argument "/c `"$bat`" daily") -Trigger @($decl, $ouverture) | Out-Null
   Write-Host "Tache planifiee du renfort : un passage toutes les $pas h a partir de $heure (PC allume, session ouverte)."
 } else {
   & (Join-Path $PSScriptRoot "installer_taches.ps1")
