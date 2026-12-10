@@ -1083,6 +1083,7 @@ def traiter_images(vid, meta, outils, config, lectures, pc, jour, journal=lambda
     suivant (`essais_max` fois, puis considérée faite).
     v33 : `apres(chemin, tmp)` est appelée une fois les tris faits, sur la vidéo DÉJÀ téléchargée (relevé de rotation, SPEC_ROTATION §1)."""
     cfg = config["pc"]["images"]
+    ARCHIVE_RESULTATS.discard(vid)       # état propre à chaque lecture (variable de module)
     if vid in diagnostic_auto_ids(config) and ocr_debug is None:      # v54 : diagnostic automatique (images + textes publiés après le passage)
         ocr_debug = DOSSIER_DIAG
         GARDER_VIDE.add(vid)
