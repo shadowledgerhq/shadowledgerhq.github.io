@@ -1313,9 +1313,10 @@ def traiter_images(vid, meta, outils, config, lectures, pc, jour, journal=lambda
                 # une fois (1 img/s) : un HUD à chrono ≤ 5 s ou à Points récents confirme le Final Score (SPEC v19/v21)
                 amont, amont_s = pc.setdefault("hud_amont", []), config.get("gb", {}).get("hud_amont_s", 30)
                 for r in [x for x in lectures if x["video_id"] == vid and x["mode"] == "gb" and x.get("score") is not None
-                          and x["score_source"] in SOURCES_RESULTATS and x.get("confidence") != "sur" and x.get("t") is not None]:
+                          and x["score_source"] in SOURCES_RESULTATS and x.get("t") is not None
+                          and (x.get("confidence") != "sur" or not hud_elements_suffisants(lectures, vid, x["t"], amont_s))]:
                     t_r = int(r["t"])
-                    a_hud = any(h["video_id"] == vid and (h.get("detail") or {}).get("ecran") in ("combat", "combat_sans_chrono")
+                    a_hud = hud_elements_suffisants(lectures, vid, t_r, amont_s) and any(h["video_id"] == vid and (h.get("detail") or {}).get("ecran") in ("combat", "combat_sans_chrono")
                                 and 0 <= t_r - h["t"] <= amont_s and (h["detail"].get("hud_points") is not None
                                                                       or (h["detail"].get("chrono_hud") or 99) <= 5)
                                 for h in lectures if h["t"] is not None)
@@ -2145,6 +2146,21 @@ DOSSIER_DIAG = RACINE / "logs" / "ocr_diag"
 def diagnostic_auto_ids(config):
     """v54 : `config.pc.diagnostic_auto.videos` : vidéos dont les images et textes OCR sont gardés puis publiés (docs/essais/ocr) par le passage."""
     return set(((config.get("pc") or {}).get("diagnostic_auto") or {}).get("videos") or [])
+
+
+def hud_elements_suffisants(lectures, vid, t_r, amont_s=30, mini_images=2):
+    """10/12 (objectif 100 % sûr) : l'élément d'une run se lit sur >= 2 images de HUD (3 losanges chacune) avant son Results ; une seule
+    image (SNG 415fGv9R0uE) ou aucune (Debom jmCWHGC3sPs) laissait « élément non identifié ». Vrai si >= `mini_images` instants de HUD
+    avec au moins un losange lu tombent dans les `amont_s` s qui précèdent `t_r`."""
+    instants = set()
+    for h in lectures:
+        d = h.get("detail") or {}
+        if h.get("video_id") != vid or d.get("ecran") not in ("combat", "combat_sans_chrono") or h.get("t") is None:
+            continue
+        for t_i, els in (d.get("elements_hud_par_t") or ({str(h["t"]): d.get("elements_hud")} if d.get("elements_hud") else {})).items():
+            if any(els or []) and 0 <= t_r - int(t_i) <= amont_s:
+                instants.add(int(t_i))
+    return len(instants) >= mini_images
 
 
 def archive_results_actif(config):
