@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-10 — passage classement — 2026-12-11 20:59 (Paris)
+# Rapport — semaine 2026-12-10 — passage classement — 2026-12-11 21:09 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -20,8 +20,8 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : 415fGv9R0uE · SNG · Results lu (220-279 s) · 378 RC sûr · fire
 - Résumé GB : … et 2 autre(s) vidéo(s)
 
-- Semaine : 10 en cours (dont 4 pour le PC), 14 terminée(s), 70 rejetée(s)
-- Classements : gb 11, poc 2
+- Semaine : 9 en cours (dont 3 pour le PC), 15 terminée(s), 70 rejetée(s)
+- Classements : gb 12, poc 2
 
 ## À vérifier (7)
 - gb · Eden(이든) · 351 · mQb2iDORUmM · somme exacte par gabarits de chiffres : Final Score 21235705069627 (1 combinaison exacte); lecture fusionnée (3 images); contrôle GB : Successor Score illisible; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; RC cohérent avec les dégâts (attendu ≈ 178); RC rejeté du vote (hors courbe dégâts, attendu ≈ 170) : 173; conflit final_score départagé par le HUD (13842806437629); somme exacte par gabarits de chiffres : Final Score 15842806437629 (1 combinaison exacte); lecture fusionnée (2 images); somme corrigée : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Rage Count lu sur une seule image; RC cohérent avec les dégâts (attendu ≈ 173); élément associé titre + chasseurs

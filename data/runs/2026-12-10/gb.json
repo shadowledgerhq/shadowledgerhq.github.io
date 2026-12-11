@@ -280,6 +280,50 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-10-8KHcadl2B-U",
+    "week": "2026-12-10",
+    "mode": "gb",
+    "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
+    "player": "HS Retro Gaming",
+    "channel": "HS Retro Gaming",
+    "video_id": "8KHcadl2B-U",
+    "video_ids": [
+      "8KHcadl2B-U"
+    ],
+    "published_at": "2026-12-11T14:00:30+01:00",
+    "lang": "en-US",
+    "score": {
+      "total": 33,
+      "runs": [
+        33
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 7,
+    "notes": "écart OCR zone/image : player_score; écart OCR zone/image : final_score; lecture fusionnée (5 images); contrôle sans Hunter Rank; chrono HUD déduit (t=236); une seule run",
+    "runs_detail": [
+      {
+        "video_id": "8KHcadl2B-U",
+        "published_at": "2026-12-11T14:00:30+01:00",
+        "t": 249.0,
+        "stage": "Dargo the Horn of the Azure Sea",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 6917008408,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 3,
+        "element": "fire",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 22
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-10-mQb2iDORUmM",
     "week": "2026-12-10",
     "mode": "gb",
