@@ -1028,8 +1028,8 @@ def fusionner_results(lectures, config=None):
             if h["video_id"] != vid_g or dh.get("ecran") not in ("combat", "combat_sans_chrono"):
                 continue
             for t_i, els in (dh.get("elements_hud_par_t") or ({str(h["t"]): dh["elements_hud"]} if dh.get("elements_hud") else {})).items():
-                if prec_g < int(t_i) < deb_g:
-                    images_hud[int(t_i)] = els
+                if prec_g < int(float(t_i)) < deb_g:
+                    images_hud[int(float(t_i))] = els
         if images_hud:
             d["elements_hud_images"] = [images_hud[t_i] for t_i in sorted(images_hud)]
             d["elements_hud"] = [e for t_i in sorted(images_hud) for e in images_hud[t_i] if e]

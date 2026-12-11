@@ -2158,8 +2158,8 @@ def hud_elements_suffisants(lectures, vid, t_r, amont_s=30, mini_images=2):
         if h.get("video_id") != vid or d.get("ecran") not in ("combat", "combat_sans_chrono") or h.get("t") is None:
             continue
         for t_i, els in (d.get("elements_hud_par_t") or ({str(h["t"]): d.get("elements_hud")} if d.get("elements_hud") else {})).items():
-            if any(els or []) and 0 <= t_r - int(t_i) <= amont_s:
-                instants.add(int(t_i))
+            if any(els or []) and 0 <= t_r - int(float(t_i)) <= amont_s:
+                instants.add(int(float(t_i)))
     return len(instants) >= mini_images
 
 
