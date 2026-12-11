@@ -6909,5 +6909,362 @@
     "notes": [
       "contrôle Personal Record : Total Rage Count ≠ somme des RC des groupes joués (ou illisible)"
     ]
+  },
+  {
+    "video_id": "jX52ynANtJE",
+    "channel_id": "UCyTU8kbUMk8QjPdQjPhMD9w",
+    "channel_title": "not rimuru play",
+    "published_at": "2026-12-11T10:30:14Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 90,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat_sans_chrono",
+      "hud_points": 6713094919399,
+      "hud_rage_count": 15,
+      "separateur_perdu": true,
+      "elements_hud": [
+        null,
+        null,
+        null
+      ]
+    },
+    "notes": []
+  },
+  {
+    "video_id": "jX52ynANtJE",
+    "channel_id": "UCyTU8kbUMk8QjPdQjPhMD9w",
+    "channel_title": "not rimuru play",
+    "published_at": "2026-12-11T10:30:14Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 26473760862998,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 226,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat",
+      "hud_points": 26473760862998,
+      "chrono_hud": 0,
+      "separateur_perdu": false,
+      "hud_rage_count": 155,
+      "elements_hud": [
+        null,
+        null,
+        null
+      ],
+      "t_debut": 110,
+      "t_fin": 226,
+      "elements_hud_par_t": {
+        "110": [
+          null,
+          null,
+          null
+        ],
+        "120": [
+          null,
+          null,
+          null
+        ],
+        "150": [
+          null,
+          null,
+          null
+        ],
+        "180": [
+          null,
+          null,
+          null
+        ],
+        "220": [
+          null,
+          null,
+          null
+        ],
+        "201": [
+          null,
+          null,
+          null
+        ],
+        "218": [
+          null,
+          null,
+          null
+        ],
+        "219": [
+          null,
+          null,
+          null
+        ],
+        "221": [
+          null,
+          null,
+          null
+        ],
+        "223": [
+          null,
+          null,
+          null
+        ],
+        "226": [
+          null,
+          null,
+          null
+        ]
+      },
+      "points_deduits": {
+        "t": 224.0,
+        "points": 24457772234128,
+        "separateur_perdu": false
+      },
+      "damage_exact": false,
+      "damage_source": "hud"
+    },
+    "notes": [
+      "HUD : Boss Rage Count x155, chrono 0"
+    ]
+  },
+  {
+    "video_id": "jX52ynANtJE",
+    "channel_id": "UCyTU8kbUMk8QjPdQjPhMD9w",
+    "channel_title": "not rimuru play",
+    "published_at": "2026-12-11T10:30:14Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 24473760862998,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 231.0,
+    "stage": null,
+    "team": null,
+    "score": 180,
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "damage_exact": true,
+      "play_time": "03:00",
+      "new_record": true,
+      "player_score": 715414,
+      "hunter_ranks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "hunter_ranks_lus": 0,
+      "n_images": 9,
+      "successor_score": null,
+      "successeur_present": false,
+      "duree_video_s": 235,
+      "votes": {
+        "final_score": [
+          [
+            24473760862998,
+            1
+          ]
+        ],
+        "play_time": [
+          [
+            "03:00",
+            8
+          ]
+        ],
+        "rage_count": [
+          [
+            180,
+            1
+          ]
+        ],
+        "player_score": [
+          [
+            715414,
+            1
+          ]
+        ]
+      },
+      "rc_images": 1,
+      "final_images": 1,
+      "rc_t": {
+        "180": 231.0
+      },
+      "sequence": {
+        "rage_count": [
+          [
+            231.0,
+            180
+          ]
+        ],
+        "final_score": [
+          [
+            229.5,
+            24473760862998
+          ],
+          [
+            230.5,
+            24473
+          ]
+        ]
+      },
+      "par_t": [
+        [
+          229.0,
+          {}
+        ],
+        [
+          229.5,
+          {
+            "final_score": 24473760862998,
+            "play_time": "03:00"
+          }
+        ],
+        [
+          230.5,
+          {
+            "final_score": 24473,
+            "play_time": "03:00"
+          }
+        ],
+        [
+          231.0,
+          {
+            "rage_count": 180,
+            "play_time": "03:00"
+          }
+        ],
+        [
+          231.5,
+          {
+            "player_score": 715414,
+            "play_time": "03:00"
+          }
+        ],
+        [
+          232.0,
+          {
+            "play_time": "03:00"
+          }
+        ],
+        [
+          232.5,
+          {
+            "play_time": "03:00"
+          }
+        ],
+        [
+          233.0,
+          {
+            "play_time": "03:00"
+          }
+        ],
+        [
+          234.0,
+          {
+            "play_time": "03:00"
+          }
+        ]
+      ],
+      "t_debut": 229.0,
+      "t_fin": 234.0,
+      "elements_hud_images": [
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ]
+      ],
+      "elements_hud": [],
+      "hud_rage_count": 155
+    },
+    "notes": [
+      "format non standard",
+      "RC rejeté du vote (inférieur au RC du HUD 155) : 2",
+      "Final Score implausible écarté : 24473",
+      "lecture fusionnée (9 images)",
+      "Final Score implausible écarté : 24473",
+      "contrôle sans Hunter Rank : boss illisible",
+      "contrôle sans Hunter Rank : Rage Count lu sur une seule image"
+    ]
   }
 ]
