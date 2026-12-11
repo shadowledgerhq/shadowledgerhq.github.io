@@ -115,6 +115,8 @@ class Reseau:
                 d = json.loads(sujet)
             except ValueError:
                 d = {}
+            if not isinstance(d, dict):      # 11/12 : sujet « null » / nombre / liste = JSON valide mais pas un verrou (`None.get` : crash perso 10/12 10:00)
+                d = {}
             if nom.startswith("pc-"):
                 self.pcs[nom[3:]] = {"role": d.get("role"), "vu": d.get("vu", 0), "lecture": d.get("lecture", "toujours")}
             else:

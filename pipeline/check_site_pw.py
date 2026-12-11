@@ -138,6 +138,13 @@ def controler(racine=RACINE, largeur=360, chromium=None):
     return rap
 
 
+def repli_valide(boards, onglets, actif):
+    """Board demandé absent de la semaine : l'onglet actif doit être un board existant, et aucun onglet en trop."""
+    if not boards:
+        return not actif
+    return len(actif) == 1 and actif[0] in boards and all(o in boards for o in onglets)
+
+
 def _controle_index(rap, browser, base, largeur, racine, sem):
     boards = [b for b in sem["boards"] if b in MODES]
     for lang in ("fr", "en"):
@@ -178,8 +185,14 @@ def _controle_index(rap, browser, base, largeur, racine, sem):
                     sans = [i + 1 for i, l in enumerate(lignes) if not l.query_selector("a[href*='youtube.com/channel/']") or not l.query_selector("a[href*='youtube.com/watch?v=']")]
                     rap.ok(tag, "chaque ligne : lien chaîne et lien vidéo") if not sans else rap.ko(tag, f"lignes sans lien chaîne ou vidéo : {sans}")
                 stats[mode] = len(page.query_selector_all("#board tr"))
-            elif page.query_selector("#board .empty") is None and page.query_selector("#board tbody tr"):
-                rap.ko(tag, "board absent de la semaine mais des lignes sont affichées")
+            else:
+                # Board absent de la semaine : le site se replie sur le 1er board existant (index.html, `boards`) ;
+                # les lignes affichées sont alors celles de ce board, jamais d'un board absent.
+                actif = page.eval_on_selector_all("#modes button[aria-pressed='true']", "els => els.map(e => e.textContent.trim().toLowerCase())")
+                if repli_valide(boards, onglets, actif):
+                    rap.ok(tag, f"board absent de la semaine : repli sur {actif[0].upper() if actif else '—'}")
+                else:
+                    rap.ko(tag, f"board absent de la semaine mais l'onglet actif est {actif} (boards : {boards})")
             rap.ok(tag, "sans erreur JavaScript ni 404") if not err else rap.ko(tag, "; ".join(sorted(set(err))[:4]))
             ctx.close()
 

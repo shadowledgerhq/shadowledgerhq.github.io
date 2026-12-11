@@ -35,3 +35,10 @@ def test_rapport_echec_et_ok():
         c.ecrire_rapport(rap, f, 360)
         t = f.read_text(encoding="utf-8")
         assert "**ÉCHEC**" in t and "build.html : y" in t
+
+
+def test_repli_board_absent():
+    assert c.repli_valide(["gb"], ["gb"], ["gb"])          # POC demandé, semaine GB seul : repli sur GB
+    assert not c.repli_valide(["gb"], ["gb"], ["poc"])     # onglet actif absent de la semaine
+    assert not c.repli_valide(["gb"], ["gb", "poc"], ["gb"])  # onglet en trop
+    assert not c.repli_valide(["gb"], ["gb"], [])          # aucun onglet actif

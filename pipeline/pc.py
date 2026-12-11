@@ -2562,7 +2562,10 @@ if __name__ == "__main__":
                 sys.stdout.flush()
                 verrou.liberer()                   # le passage relancé reprend le verrou
                 sys.exit(subprocess.call([sys.executable, *sys.argv]))
-        _echec_bloc(a, f"crash : {type(e).__name__} : {str(e)[:200]}")
+        # 11/12 : la cause du crash du 10/12 10:00 n'a laissé aucune trace dans le dépôt (logs\\pc.log est local) : on ajoute l'endroit du plantage
+        _fin = traceback.extract_tb(e.__traceback__)[-1:] if e.__traceback__ else []
+        _ou = f" [{Path(_fin[0].filename).name}:{_fin[0].lineno} {_fin[0].name}]" if _fin else ""
+        _echec_bloc(a, f"crash : {type(e).__name__} : {str(e)[:200]}{_ou}")
         sys.exit(2)
     if a.publier_essai:
         try:
