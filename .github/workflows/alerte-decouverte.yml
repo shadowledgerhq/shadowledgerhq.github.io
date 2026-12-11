@@ -1,0 +1,45 @@
+# Alerte visible si la découverte YouTube n'a pas tourné depuis plus de 6 h (11/12 : crons midi et 18h abandonnés par GitHub).
+# Ouvre une issue « Découverte YouTube muette » (mail à Alexis) ; la referme dès que la découverte repart. Interne : rien de public.
+# Minute décalée (:37) : les crons pile à l'heure sont les plus souvent retardés ou abandonnés.
+name: Alerte découverte
+on:
+  schedule:
+    - cron: "37 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: alerte-decouverte
+  cancel-in-progress: false
+jobs:
+  alerte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Contrôle
+        id: ctl
+        run: |
+          set +e
+          python3 pipeline/alerte_decouverte.py --heures 6 | tee /tmp/etat.txt
+          echo "code=${PIPESTATUS[0]}" >> "$GITHUB_OUTPUT"
+      - name: Issue d'alerte
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CODE: ${{ steps.ctl.outputs.code }}
+        run: |
+          TITRE="Découverte YouTube muette"
+          N=$(gh issue list --state open --search "\"$TITRE\" in:title" --json number --jq '.[0].number // empty')
+          if [ "$CODE" != "0" ]; then
+            CORPS="$(cat /tmp/etat.txt). Relance : Actions, Passage quotidien, Run workflow (le rattrapage horaire repart aussi seul). Un run success hors créneau ne prouve rien : vérifier derniere_decouverte dans data/runs/SEMAINE/_meta.json."
+            if [ -z "$N" ]; then gh issue create --title "$TITRE" --body "$CORPS"
+            else gh issue comment "$N" --body "$CORPS"; fi
+          elif [ -n "$N" ]; then
+            gh issue close "$N" --comment "Découverte repartie : $(cat /tmp/etat.txt)"
+          fi

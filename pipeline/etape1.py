@@ -30,6 +30,19 @@ from youtube import ApiYouTube, deviner_modes, recherche, retirer_faux_bot
 JEUDI = 3
 
 
+def rattrapage_du(meta, config, instant):
+    """11/12 : crons GitHub abandonnés ou retardés de plusieurs heures (runs « success » arrivés hors créneau = sorties à vide).
+    Vrai si la dernière découverte date de plus de `rattrapage_heures` (config) et que la semaine n'est pas gelée."""
+    h = config.get("rattrapage_heures")
+    if not h or meta.get("frozen"):
+        return False
+    local = instant.astimezone(PARIS)
+    if local.weekday() == JEUDI and "01:00" <= local.strftime("%H:%M") <= "04:59":
+        return False                         # fenêtre du passage hebdomadaire (gel)
+    der = meta.get("derniere_decouverte")
+    return not der or (instant - parse_iso(der)).total_seconds() > h * 3600
+
+
 def ouvrir_semaine(d, week):
     meta = d.meta(week)
     if meta is None:
@@ -232,14 +245,17 @@ def lancer(passage, instant, force=False, semaine=None, d=None, config=None):
     if passage in ("daily", "midi", "weekly"):
         cr = config["creneaux"][passage]
         jour = JEUDI if passage == "weekly" else None
+        rattrapage = False
         if not force and not dans_creneau(instant, cr["debut"], cr["fin"], jour):
-            print(f"{passage} : hors créneau, rien à faire.")
-            return
+            if passage == "weekly" or not rattrapage_du(ouvrir_semaine(d, id_semaine(instant)), config, instant):
+                print(f"{passage} : hors créneau, rien à faire.")
+                return
+            rattrapage = True                # recherche faite hors créneau ; ne marque aucun passage (garde-fou du PC intact)
         courante = id_semaine(instant)
         week = courante if passage != "weekly" else semaine_precedente(courante)
         meta = ouvrir_semaine(d, week)
         aujourd_hui = instant.astimezone(PARIS).date().isoformat()
-        if not force and meta.get("passages", {}).get(passage) == aujourd_hui:
+        if not force and not rattrapage and meta.get("passages", {}).get(passage) == aujourd_hui:
             print(f"{passage} : déjà fait aujourd'hui.")
             return
         debut, fin_semaine = bornes(week)
@@ -257,7 +273,10 @@ def lancer(passage, instant, force=False, semaine=None, d=None, config=None):
             if prec and not prec.get("frozen"):
                 alertes.append(f"semaine {prec['week']} en attente de gel (passage PC hebdomadaire)")
         meta = d.meta(week)
-        meta.setdefault("passages", {})[passage] = aujourd_hui
+        if not rattrapage:
+            meta.setdefault("passages", {})[passage] = aujourd_hui
+        if os.environ.get("YOUTUBE_API_KEY"):        # sans clé la recherche n'a pas eu lieu : ne compte pas
+            meta["derniere_decouverte"] = iso_utc(instant)
         d.ecrire(f"runs/{week}/_meta.json", meta)
     else:
         week = semaine or id_semaine(instant)
