@@ -18393,9 +18393,6 @@
     "modes": [],
     "pc_needed": false,
     "regles": 21,
-    "notes": [
-      "actualités probables (titre)"
-    ],
     "pc": {
       "tri2": "fait"
     }
@@ -18420,14 +18417,38 @@
     "channel_id": "UCkLBHBaIjBkSPu2M45s0LsA",
     "published_at": "2026-12-11T13:34:47Z",
     "first_seen": "2026-12-11",
-    "updated_at": "2026-12-11",
-    "last_tri": 1,
+    "updated_at": "2026-12-12",
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
-    "regles": 21
+    "pc_needed": false,
+    "regles": 21,
+    "pc": {
+      "sous_titres": "inutile",
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "results_vides": [
+        [
+          200,
+          230
+        ]
+      ],
+      "fin_dense": true,
+      "balayage": true,
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-12",
+      "tri4": "fait",
+      "libelles_inconnus": "en"
+    }
   },
   "NMwiWHpZmgw": {
     "week": "2026-12-10",
@@ -18783,9 +18804,6 @@
     "modes": [],
     "pc_needed": false,
     "regles": 21,
-    "notes": [
-      "actualités probables (titre)"
-    ],
     "pc": {
       "tri2": "fait"
     }
