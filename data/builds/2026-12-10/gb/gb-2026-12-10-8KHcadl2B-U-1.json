@@ -1,0 +1,820 @@
+{
+  "spec": 20,
+  "run_id": "gb-2026-12-10-8KHcadl2B-U",
+  "run_index": 1,
+  "week": "2026-12-10",
+  "mode": "gb",
+  "gate": null,
+  "hunter_mode": null,
+  "rank": 7,
+  "line_provisional": false,
+  "provisional_rank": null,
+  "player": "HS Retro Gaming",
+  "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
+  "video_id": "8KHcadl2B-U",
+  "t_result": 249.0,
+  "t_composition": [
+    0,
+    6
+  ],
+  "team": null,
+  "element": "fire",
+  "rules": {
+    "week": "2026-12-10",
+    "sjw": true,
+    "sjw_skills": null,
+    "blessings": null,
+    "shadows": null,
+    "successor": true
+  },
+  "status": "build_partiel",
+  "confidence": "a_verifier",
+  "sjw": {
+    "weapons": [
+      {
+        "id": "demon-kings-longsword",
+        "level": null
+      },
+      {
+        "id": null,
+        "level": null
+      }
+    ],
+    "artifacts": [
+      {
+        "slot": "helmet",
+        "set_id": "set-of-kamishs-obession",
+        "level": null
+      },
+      {
+        "slot": "chestplate",
+        "set_id": "set-of-chaotic-wish",
+        "level": null
+      },
+      {
+        "slot": "gloves",
+        "set_id": "set-of-the-architects-blue-poison",
+        "level": null
+      },
+      {
+        "slot": "boots",
+        "set_id": null,
+        "level": null
+      },
+      {
+        "slot": "necklace",
+        "set_id": null,
+        "level": null
+      },
+      {
+        "slot": "bracelet",
+        "set_id": null,
+        "level": null
+      },
+      {
+        "slot": "ring",
+        "set_id": "set-of-the-architects-blue-poison",
+        "level": null
+      },
+      {
+        "slot": "earrings",
+        "set_id": null,
+        "level": null
+      }
+    ],
+    "cores": [
+      {
+        "slot": "mind",
+        "id": null,
+        "level": null
+      },
+      {
+        "slot": "body",
+        "id": null,
+        "level": null
+      },
+      {
+        "slot": "spirit",
+        "id": null,
+        "level": null
+      }
+    ],
+    "stats": {},
+    "skills": [
+      {
+        "slot": "skill_1",
+        "id": null,
+        "level": null
+      },
+      {
+        "slot": "skill_2",
+        "id": "crushing-blow--ascension-break",
+        "level": null
+      },
+      {
+        "slot": "ultimate",
+        "id": "rune--heaven-annihilation",
+        "level": null
+      },
+      {
+        "slot": "qte_1",
+        "id": "qte--foulee-de-lombre",
+        "level": null
+      },
+      {
+        "slot": "qte_2",
+        "id": "qte--frappe-de-glace",
+        "level": null
+      },
+      {
+        "slot": "qte_3",
+        "id": "qte--frappe-de-glace",
+        "level": null
+      }
+    ],
+    "blessings": [
+      {
+        "id": "do-or-die",
+        "level": null
+      },
+      {
+        "id": "garde-double",
+        "level": null
+      },
+      {
+        "id": "reawakening",
+        "level": null
+      },
+      {
+        "id": "r-sonance-darme",
+        "level": null
+      },
+      {
+        "id": "finisher-touch",
+        "level": null
+      },
+      {
+        "id": null,
+        "level": null
+      },
+      {
+        "id": "sharp-perception",
+        "level": null
+      },
+      {
+        "id": null,
+        "level": null
+      }
+    ]
+  },
+  "hunters": [
+    {
+      "position": 1,
+      "team_slot": "A1",
+      "id": "tawata-kanae",
+      "weapon": {
+        "id": "the-path-a-hero-must-take",
+        "level": null
+      },
+      "artifacts": [
+        {
+          "slot": "helmet",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "chestplate",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "gloves",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "boots",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "necklace",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "bracelet",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "ring",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "earrings",
+          "set_id": null,
+          "level": null
+        }
+      ],
+      "cores": [
+        {
+          "slot": "mind",
+          "id": null,
+          "level": null
+        },
+        {
+          "slot": "body",
+          "id": null,
+          "level": null
+        },
+        {
+          "slot": "spirit",
+          "id": null,
+          "level": null
+        }
+      ],
+      "stats": {}
+    },
+    {
+      "position": 2,
+      "team_slot": "A2",
+      "id": "lennart-niermann",
+      "weapon": {
+        "id": "the-weight-of-responsibility",
+        "level": null
+      },
+      "artifacts": [
+        {
+          "slot": "helmet",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "chestplate",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "gloves",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "boots",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "necklace",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "bracelet",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "ring",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "earrings",
+          "set_id": null,
+          "level": null
+        }
+      ],
+      "cores": [
+        {
+          "slot": "mind",
+          "id": null,
+          "level": null
+        },
+        {
+          "slot": "body",
+          "id": null,
+          "level": null
+        },
+        {
+          "slot": "spirit",
+          "id": null,
+          "level": null
+        }
+      ],
+      "stats": {}
+    },
+    {
+      "position": 3,
+      "team_slot": "A3",
+      "id": null,
+      "weapon": {
+        "id": null,
+        "level": null
+      },
+      "artifacts": [
+        {
+          "slot": "helmet",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "chestplate",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "gloves",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "boots",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "necklace",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "bracelet",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "ring",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "earrings",
+          "set_id": null,
+          "level": null
+        }
+      ],
+      "cores": [
+        {
+          "slot": "mind",
+          "id": null,
+          "level": null
+        },
+        {
+          "slot": "body",
+          "id": null,
+          "level": null
+        },
+        {
+          "slot": "spirit",
+          "id": null,
+          "level": null
+        }
+      ],
+      "stats": {}
+    },
+    {
+      "position": 4,
+      "team_slot": "B1",
+      "id": "goto-ryuji",
+      "weapon": {
+        "id": "distorted-dreams",
+        "level": null
+      },
+      "artifacts": [
+        {
+          "slot": "helmet",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "chestplate",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "gloves",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "boots",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "necklace",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "bracelet",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "ring",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "earrings",
+          "set_id": null,
+          "level": null
+        }
+      ],
+      "cores": [
+        {
+          "slot": "mind",
+          "id": null,
+          "level": null
+        },
+        {
+          "slot": "body",
+          "id": null,
+          "level": null
+        },
+        {
+          "slot": "spirit",
+          "id": null,
+          "level": null
+        }
+      ],
+      "stats": {}
+    },
+    {
+      "position": 5,
+      "team_slot": "B2",
+      "id": null,
+      "weapon": {
+        "id": null,
+        "level": null
+      },
+      "artifacts": [
+        {
+          "slot": "helmet",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "chestplate",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "gloves",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "boots",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "necklace",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "bracelet",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "ring",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "earrings",
+          "set_id": null,
+          "level": null
+        }
+      ],
+      "cores": [
+        {
+          "slot": "mind",
+          "id": null,
+          "level": null
+        },
+        {
+          "slot": "body",
+          "id": null,
+          "level": null
+        },
+        {
+          "slot": "spirit",
+          "id": null,
+          "level": null
+        }
+      ],
+      "stats": {}
+    },
+    {
+      "position": 6,
+      "team_slot": "B3",
+      "id": null,
+      "weapon": {
+        "id": null,
+        "level": null
+      },
+      "artifacts": [
+        {
+          "slot": "helmet",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "chestplate",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "gloves",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "boots",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "necklace",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "bracelet",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "ring",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "earrings",
+          "set_id": null,
+          "level": null
+        }
+      ],
+      "cores": [
+        {
+          "slot": "mind",
+          "id": null,
+          "level": null
+        },
+        {
+          "slot": "body",
+          "id": null,
+          "level": null
+        },
+        {
+          "slot": "spirit",
+          "id": null,
+          "level": null
+        }
+      ],
+      "stats": {}
+    }
+  ],
+  "set_bonuses": {
+    "sjw": [
+      {
+        "set_id": "set-of-chaotic-wish",
+        "pieces": 1,
+        "tiers": []
+      },
+      {
+        "set_id": "set-of-kamishs-obession",
+        "pieces": 1,
+        "tiers": []
+      },
+      {
+        "set_id": "set-of-the-architects-blue-poison",
+        "pieces": 2,
+        "tiers": []
+      }
+    ],
+    "hunter_1": [],
+    "hunter_2": [],
+    "hunter_3": [],
+    "hunter_4": [],
+    "hunter_5": [],
+    "hunter_6": []
+  },
+  "shadows": [
+    {
+      "position": 1,
+      "id": null
+    },
+    {
+      "position": 2,
+      "id": null
+    },
+    {
+      "position": 3,
+      "id": null
+    }
+  ],
+  "successor": {
+    "id": null,
+    "level": null,
+    "stats": {}
+  },
+  "subjugation_support": null,
+  "statues": null,
+  "gems": null,
+  "found": {
+    "sjw": true,
+    "sjw_weapons": false,
+    "sjw_artifacts": false,
+    "sjw_cores": false,
+    "sjw_stats": null,
+    "sjw_skills": true,
+    "blessings": null,
+    "hunters": false,
+    "weapons": false,
+    "artifacts": false,
+    "cores": false,
+    "stats": null,
+    "shadows": null,
+    "successor": false,
+    "subjugation_support": null,
+    "successor_stats": null,
+    "statues": null,
+    "gems": null
+  },
+  "counts": {
+    "sjw_weapons": "1/2",
+    "sjw_artifacts": "4/8",
+    "sjw_cores": "0/3",
+    "sjw_stats": "0/15",
+    "sjw_skills": "5/6",
+    "blessings": "6/8",
+    "hunters": "3/6",
+    "weapons": "3/6",
+    "artifacts": "0/48",
+    "cores": "0/18",
+    "stats": "0/90",
+    "shadows": "0/3"
+  },
+  "found_at": {},
+  "unmatched": [
+    {
+      "element": "sjw_weapons",
+      "owner": "sjw",
+      "slot": 1,
+      "best_id": "divine-quarterstaff",
+      "score": 0.572,
+      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-8KHcadl2B-U-1_sjw_weapons_sjw_1.jpg"
+    },
+    {
+      "element": "successor",
+      "owner": "successor",
+      "slot": null,
+      "best_id": "myro",
+      "score": 0.212,
+      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-8KHcadl2B-U-1_successor_successor.jpg"
+    },
+    {
+      "element": "hunters",
+      "owner": "hunter_5",
+      "slot": null,
+      "best_id": "cha-hae-in",
+      "score": 0.644,
+      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-8KHcadl2B-U-1_hunters_hunter_5.jpg"
+    },
+    {
+      "element": "weapons",
+      "owner": "hunter_5",
+      "slot": null,
+      "best_id": "prankster",
+      "score": 0.583,
+      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-8KHcadl2B-U-1_weapons_hunter_5.jpg"
+    },
+    {
+      "element": "hunters",
+      "owner": "hunter_3",
+      "slot": null,
+      "best_id": "yoo-soohyun",
+      "score": 0.595,
+      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-8KHcadl2B-U-1_hunters_hunter_3.jpg"
+    },
+    {
+      "element": "weapons",
+      "owner": "hunter_3",
+      "slot": null,
+      "best_id": "prankster",
+      "score": 0.563,
+      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-8KHcadl2B-U-1_weapons_hunter_3.jpg"
+    },
+    {
+      "element": "hunters",
+      "owner": "hunter_6",
+      "slot": null,
+      "best_id": "sian-halat",
+      "score": 0.586,
+      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-8KHcadl2B-U-1_hunters_hunter_6.jpg"
+    },
+    {
+      "element": "weapons",
+      "owner": "hunter_6",
+      "slot": null,
+      "best_id": "prankster",
+      "score": 0.582,
+      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-8KHcadl2B-U-1_weapons_hunter_6.jpg"
+    },
+    {
+      "element": "sjw_artifacts",
+      "owner": "sjw",
+      "slot": "boots",
+      "best_id": "set-of-the-architects-blue-poison--boots",
+      "score": 0.435,
+      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-8KHcadl2B-U-1_sjw_artifacts_sjw_boots.jpg"
+    },
+    {
+      "element": "sjw_artifacts",
+      "owner": "sjw",
+      "slot": "necklace",
+      "best_id": "set-of-glorious-arrogance--necklace",
+      "score": 0.493,
+      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-8KHcadl2B-U-1_sjw_artifacts_sjw_necklace.jpg"
+    },
+    {
+      "element": "sjw_artifacts",
+      "owner": "sjw",
+      "slot": "bracelet",
+      "best_id": "behemoth-set--bracelet",
+      "score": 0.447,
+      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-8KHcadl2B-U-1_sjw_artifacts_sjw_bracelet.jpg"
+    },
+    {
+      "element": "sjw_artifacts",
+      "owner": "sjw",
+      "slot": "earrings",
+      "best_id": "set-of-the-architects-blue-poison--earrings",
+      "score": 0.544,
+      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-8KHcadl2B-U-1_sjw_artifacts_sjw_earrings.jpg"
+    },
+    {
+      "element": "sjw_skills",
+      "owner": "sjw",
+      "slot": "skill_1",
+      "best_id": "armor-break--iceberg",
+      "score": 3.684,
+      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-8KHcadl2B-U-1_sjw_skills_sjw_skill_1.jpg"
+    },
+    {
+      "element": "blessings",
+      "owner": "sjw",
+      "slot": 5,
+      "best_id": "life",
+      "score": 0.319,
+      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-8KHcadl2B-U-1_blessings_sjw_5.jpg"
+    },
+    {
+      "element": "blessings",
+      "owner": "sjw",
+      "slot": 7,
+      "best_id": "kasakas-steel-scales",
+      "score": 0.308,
+      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-8KHcadl2B-U-1_blessings_sjw_7.jpg"
+    }
+  ],
+  "attendus": {
+    "sjw": true,
+    "sjw_weapons": true,
+    "sjw_artifacts": true,
+    "sjw_cores": true,
+    "sjw_stats": "fac",
+    "sjw_skills": "fac",
+    "blessings": "fac",
+    "hunters": true,
+    "weapons": true,
+    "artifacts": true,
+    "cores": true,
+    "stats": "fac",
+    "shadows": "fac",
+    "successor": true
+  },
+  "plafonds": [],
+  "erreurs": [],
+  "notes": "zones gb/noyaux non définies; compétence ultimate : lue surtout par l'élément; hunter_1 reconnu par sa carte, icône lue : aucune (78 correspondances); hunter_2 reconnu par sa carte, icône lue : aucune (81 correspondances); hunter_4 reconnu par sa carte, icône lue : aucune (89 correspondances); arme de hunter_1 déduite de l'arme exclusive du chasseur : the-path-a-hero-must-take (icône non lue); arme de hunter_4 déduite de l'arme exclusive du chasseur : distorted-dreams (icône non lue); pièce isolée : helmet (sjw); pièce isolée : chestplate (sjw); compétences de SJW non lues (méthode en cours); élément de la run incohérent; reconnaissance faible : sjw_weapons; reconnaissance faible : weapons; reconnaissance faible : sjw_skills; reconnaissance faible : blessings",
+  "sources": [
+    {
+      "type": "video",
+      "video_id": "8KHcadl2B-U",
+      "t": [
+        0,
+        6
+      ]
+    }
+  ],
+  "dossier": "gb"
+}
