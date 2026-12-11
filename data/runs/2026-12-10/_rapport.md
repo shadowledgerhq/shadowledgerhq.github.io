@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-10 — passage classement — 2026-12-11 18:27 (Paris)
+# Rapport — semaine 2026-12-10 — passage daily — 2026-12-11 19:29 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -20,16 +20,22 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : 415fGv9R0uE · SNG · Results lu (220-279 s) · 378 RC sûr · fire
 - Résumé GB : … et 2 autre(s) vidéo(s)
 
-- Semaine : 2 en cours (dont 0 pour le PC), 9 terminée(s), 52 rejetée(s)
-- Classements : gb 7
+- Quota : 1556 unités
+- Ce passage : 26 vidéo(s) nouvelle(s), 5 rejetée(s), 4 score(s) provisoire(s)
+- Semaine : 28 en cours (dont 26 pour le PC), 9 terminée(s), 57 rejetée(s)
+- Classements : gb 9, poc 2
 
-## À vérifier (3)
+## À vérifier (7)
 - gb · Eden(이든) · 351 · mQb2iDORUmM · somme exacte par gabarits de chiffres : Final Score 21235705069627 (1 combinaison exacte); lecture fusionnée (3 images); contrôle GB : Successor Score illisible; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; RC cohérent avec les dégâts (attendu ≈ 178); RC rejeté du vote (hors courbe dégâts, attendu ≈ 170) : 173; conflit final_score départagé par le HUD (13842806437629); somme exacte par gabarits de chiffres : Final Score 15842806437629 (1 combinaison exacte); lecture fusionnée (2 images); somme corrigée : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Rage Count lu sur une seule image; RC cohérent avec les dégâts (attendu ≈ 172); élément associé titre + chasseurs
+- gb · WERAD · 203 · 2mlQbq6zdrg · score provisoire (titre) : 203RC; une seule run trouvée
+- gb · Willian · 196 · uuP7rEmoVok · score provisoire (titre) : 196RC; description : 198RC; RC cohérent avec les dégâts (attendu ≈ 196); une seule run trouvée
 - gb · LOST AJ · 189 · 0EfX6y_4l28 · écart OCR zone/image : stage; écart OCR zone/image : rage_count; contrôle GB : Successor Score illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; RC cohérent avec les dégâts (attendu ≈ 189); groupe 2 d'après le Personal Record (RC égal); une seule run trouvée
-- gb · Raju Bhai  777 · 126 · ueaC--L7nHk · format non standard; Final Score implausible écarté : 1417557465; lecture fusionnée (11 images); compteur animé; conflit de lecture : player_score; une seule run trouvée
+- gb · Raju Bhai  777 · 126 · ueaC--L7nHk · format non standard; Final Score implausible écarté : 1417557465; lecture fusionnée (11 images); compteur animé; conflit de lecture : player_score; une seule run trouvée; écart improbable : à confirmer par l'écran
+- poc · SNG · 16910000 · 67kcsl2I3A8 · palier et % du titre
+- poc · Solo Player  · 2000000 · 1uCqMZRiCi0 · palier du titre : rang prudent
 
 ## Alertes boss
-- rien
+- poc : boss non contrôlé (< 3 vidéos)
 
 ## Personal Record seul (v30)
 - rien

@@ -255,6 +255,90 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-10-2mlQbq6zdrg",
+    "week": "2026-12-10",
+    "mode": "gb",
+    "channel_id": "UCQtYfW7nKdHB0GIVUfVhx4A",
+    "player": "WERAD",
+    "channel": "WERAD",
+    "video_id": "2mlQbq6zdrg",
+    "video_ids": [
+      "2mlQbq6zdrg"
+    ],
+    "published_at": "2026-12-11T15:57:24+01:00",
+    "lang": "ko",
+    "score": {
+      "total": 203,
+      "runs": [
+        203
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "titre",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "score provisoire (titre) : 203RC; une seule run trouvée",
+    "runs_detail": [
+      {
+        "video_id": "2mlQbq6zdrg",
+        "published_at": "2026-12-11T15:57:24+01:00",
+        "t": null,
+        "stage": null,
+        "team": null,
+        "score_source": "titre",
+        "exact": false,
+        "damage": null,
+        "damage_exact": null,
+        "damage_lu": false,
+        "element": null,
+        "element_source": null
+      }
+    ]
+  },
+  {
+    "run_id": "gb-2026-12-10-uuP7rEmoVok",
+    "week": "2026-12-10",
+    "mode": "gb",
+    "channel_id": "UCkLBHBaIjBkSPu2M45s0LsA",
+    "player": "Willian",
+    "channel": "Willian",
+    "video_id": "uuP7rEmoVok",
+    "video_ids": [
+      "uuP7rEmoVok"
+    ],
+    "published_at": "2026-12-11T14:34:47+01:00",
+    "lang": "en",
+    "score": {
+      "total": 196,
+      "runs": [
+        196
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "titre",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "score provisoire (titre) : 196RC; description : 198RC; RC cohérent avec les dégâts (attendu ≈ 196); une seule run trouvée",
+    "runs_detail": [
+      {
+        "video_id": "uuP7rEmoVok",
+        "published_at": "2026-12-11T14:34:47+01:00",
+        "t": null,
+        "stage": null,
+        "team": null,
+        "score_source": "titre",
+        "exact": false,
+        "damage": 61200000000000,
+        "damage_exact": false,
+        "damage_lu": false,
+        "element": null,
+        "element_source": null
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-10-0EfX6y_4l28",
     "week": "2026-12-10",
     "mode": "gb",
@@ -322,7 +406,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "format non standard; Final Score implausible écarté : 1417557465; lecture fusionnée (11 images); compteur animé; conflit de lecture : player_score; une seule run trouvée",
+    "notes": "format non standard; Final Score implausible écarté : 1417557465; lecture fusionnée (11 images); compteur animé; conflit de lecture : player_score; une seule run trouvée; écart improbable : à confirmer par l'écran",
     "runs_detail": [
       {
         "video_id": "ueaC--L7nHk",
