@@ -20,7 +20,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : 415fGv9R0uE · SNG · Results lu (220-279 s) · 378 RC sûr · fire
 - Résumé GB : … et 2 autre(s) vidéo(s)
 
-- Semaine : 12 en cours (dont 6 pour le PC), 14 terminée(s), 68 rejetée(s)
+- Semaine : 11 en cours (dont 5 pour le PC), 14 terminée(s), 69 rejetée(s)
 - Classements : gb 11, poc 2
 
 ## À vérifier (7)
