@@ -24,7 +24,7 @@
     "exact": true,
     "confidence": "sur",
     "rank": 1,
-    "notes": "écart OCR zone/image : final_score; écart OCR zone/image : rage_count; écart OCR zone/image : player_score; écart titre/écran : titre 378; somme exacte par gabarits de chiffres : Final Score 43780454784216 (1 combinaison exacte); lecture fusionnée (8 images); RC cohérent avec les dégâts (attendu ≈ 190); lecture fusionnée (2 images); contrôle sans Hunter Rank; RC cohérent avec les dégâts (attendu ≈ 188); élément associé titre + chasseurs",
+    "notes": "écart OCR zone/image : final_score; écart OCR zone/image : rage_count; écart OCR zone/image : player_score; écart titre/écran : titre 378; somme exacte par gabarits de chiffres : Final Score 43780454784216 (1 combinaison exacte); lecture fusionnée (8 images); RC cohérent avec les dégâts (attendu ≈ 191); lecture fusionnée (2 images); contrôle sans Hunter Rank; RC cohérent avec les dégâts (attendu ≈ 188); élément associé titre + chasseurs",
     "runs_detail": [
       {
         "video_id": "415fGv9R0uE",
@@ -61,6 +61,50 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-10-2mlQbq6zdrg",
+    "week": "2026-12-10",
+    "mode": "gb",
+    "channel_id": "UCQtYfW7nKdHB0GIVUfVhx4A",
+    "player": "WERAD",
+    "channel": "WERAD",
+    "video_id": "2mlQbq6zdrg",
+    "video_ids": [
+      "2mlQbq6zdrg"
+    ],
+    "published_at": "2026-12-11T15:57:24+01:00",
+    "lang": "ko",
+    "score": {
+      "total": 203,
+      "runs": [
+        203
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 2,
+    "notes": "somme exacte par gabarits de chiffres : Final Score 85229925316287 (1 combinaison exacte); lecture fusionnée (6 images); boss non contrôlé; RC cohérent avec les dégâts (attendu ≈ 202); une seule run",
+    "runs_detail": [
+      {
+        "video_id": "2mlQbq6zdrg",
+        "published_at": "2026-12-11T15:57:24+01:00",
+        "t": 225,
+        "stage": null,
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 85229925316287,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 4,
+        "element": "fire",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 156
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-10-uFWycNAo25c",
     "week": "2026-12-10",
     "mode": "gb",
@@ -83,8 +127,8 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 2,
-    "notes": "écart OCR zone/image : rage_count; écart OCR zone/image : player_score; lecture fusionnée (12 images); RC cohérent avec les dégâts (attendu ≈ 196); groupe 1 d'après le Personal Record (RC égal); une seule run",
+    "rank": 3,
+    "notes": "écart OCR zone/image : rage_count; écart OCR zone/image : player_score; lecture fusionnée (12 images); RC cohérent avec les dégâts (attendu ≈ 197); groupe 1 d'après le Personal Record (RC égal); une seule run",
     "runs_detail": [
       {
         "video_id": "uFWycNAo25c",
@@ -127,7 +171,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 3,
+    "rank": 4,
     "notes": "écart OCR zone/image : player_score; écart OCR zone/image : stage; écart OCR zone/image : play_time; écart OCR zone/image : final_score; écart OCR zone/image : rage_count; somme exacte par gabarits de chiffres : Final Score 30909217392234 (1 combinaison exacte); lecture fusionnée (11 images); RC cohérent avec les dégâts (attendu ≈ 184); une seule run",
     "runs_detail": [
       {
@@ -171,7 +215,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 4,
+    "rank": 5,
     "notes": "publiée juste après le reset : semaine précédente ?; somme exacte par gabarits de chiffres : Final Score 21726412162808 (1 combinaison exacte); lecture fusionnée (3 images); RC cohérent avec les dégâts (attendu ≈ 178); une seule run",
     "runs_detail": [
       {
@@ -218,7 +262,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "somme exacte par gabarits de chiffres : Final Score 21235705069627 (1 combinaison exacte); lecture fusionnée (3 images); contrôle GB : Successor Score illisible; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; RC cohérent avec les dégâts (attendu ≈ 178); RC rejeté du vote (hors courbe dégâts, attendu ≈ 170) : 173; conflit final_score départagé par le HUD (13842806437629); somme exacte par gabarits de chiffres : Final Score 15842806437629 (1 combinaison exacte); lecture fusionnée (2 images); somme corrigée : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Rage Count lu sur une seule image; RC cohérent avec les dégâts (attendu ≈ 172); élément associé titre + chasseurs",
+    "notes": "somme exacte par gabarits de chiffres : Final Score 21235705069627 (1 combinaison exacte); lecture fusionnée (3 images); contrôle GB : Successor Score illisible; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; RC cohérent avec les dégâts (attendu ≈ 178); RC rejeté du vote (hors courbe dégâts, attendu ≈ 170) : 173; conflit final_score départagé par le HUD (13842806437629); somme exacte par gabarits de chiffres : Final Score 15842806437629 (1 combinaison exacte); lecture fusionnée (2 images); somme corrigée : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Rage Count lu sur une seule image; RC cohérent avec les dégâts (attendu ≈ 173); élément associé titre + chasseurs",
     "runs_detail": [
       {
         "video_id": "mQb2iDORUmM",
@@ -255,48 +299,6 @@
     ]
   },
   {
-    "run_id": "gb-2026-12-10-2mlQbq6zdrg",
-    "week": "2026-12-10",
-    "mode": "gb",
-    "channel_id": "UCQtYfW7nKdHB0GIVUfVhx4A",
-    "player": "WERAD",
-    "channel": "WERAD",
-    "video_id": "2mlQbq6zdrg",
-    "video_ids": [
-      "2mlQbq6zdrg"
-    ],
-    "published_at": "2026-12-11T15:57:24+01:00",
-    "lang": "ko",
-    "score": {
-      "total": 203,
-      "runs": [
-        203
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "score provisoire (titre) : 203RC; une seule run trouvée",
-    "runs_detail": [
-      {
-        "video_id": "2mlQbq6zdrg",
-        "published_at": "2026-12-11T15:57:24+01:00",
-        "t": null,
-        "stage": null,
-        "team": null,
-        "score_source": "titre",
-        "exact": false,
-        "damage": null,
-        "damage_exact": null,
-        "damage_lu": false,
-        "element": null,
-        "element_source": null
-      }
-    ]
-  },
-  {
     "run_id": "gb-2026-12-10-uuP7rEmoVok",
     "week": "2026-12-10",
     "mode": "gb",
@@ -320,7 +322,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "score provisoire (titre) : 196RC; description : 198RC; RC cohérent avec les dégâts (attendu ≈ 196); une seule run trouvée",
+    "notes": "score provisoire (titre) : 196RC; description : 198RC; RC cohérent avec les dégâts (attendu ≈ 197); une seule run trouvée",
     "runs_detail": [
       {
         "video_id": "uuP7rEmoVok",
@@ -406,7 +408,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "format non standard; Final Score implausible écarté : 1417557465; lecture fusionnée (11 images); compteur animé; conflit de lecture : player_score; une seule run trouvée; écart improbable : à confirmer par l'écran",
+    "notes": "format non standard; Final Score implausible écarté : 1417557465; lecture fusionnée (11 images); compteur animé; conflit de lecture : player_score; une seule run trouvée",
     "runs_detail": [
       {
         "video_id": "ueaC--L7nHk",
