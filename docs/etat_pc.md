@@ -1,28 +1,28 @@
 # État des 3 PC (interne)
 
-**À corriger :** pc lycée muet : passage de 19:00 manqué (dernier signe 11/12 13:00 (Paris)) ; sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat
+**À corriger :** pc lycée muet : passage de 23:00 manqué (dernier signe 11/12 13:00 (Paris)) ; sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat
 
-_Mis à jour le 11/12 21:17 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 12/12 00:09 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
-- Dernière activité : 11/12 18:26 (il y a 2 h)
-- Prochain passage attendu : 12/12 00:00 (Paris)
-- Dernier passage : début 11/12 18:26, fin 11/12 18:26 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 0 ; lues 0 — rien lu : file vide (aucune vidéo à lire)
+- Dernière activité : 12/12 00:00 (il y a 8 min)
+- Prochain passage attendu : 12/12 08:00 (Paris)
+- Dernier passage : début 12/12 00:00, fin 12/12 00:08 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 3 ; lues 1 ; prises par un autre PC 2
 - Erreurs du dernier passage : aucune
 
 ## pc lycée (renfort)
-- Dernière activité : 11/12 13:00 (il y a 8 h)
-- Prochain passage attendu : 11/12 23:00 (Paris)
-- **Muet** : 3 passage(s) attendu(s) sans signe (dernier attendu 11/12 19:00) ; dernier signe 11/12 13:00 (Paris).
+- Dernière activité : 11/12 13:00 (il y a 11 h)
+- Prochain passage attendu : 12/12 09:00 (Paris)
+- **Muet** : 5 passage(s) attendu(s) sans signe (dernier attendu 11/12 23:00) ; dernier signe 11/12 13:00 (Paris).
 - À faire sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat.
 - Dernier passage : début 11/12 13:00, fin 11/12 13:00 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 0 ; lues 0 — rien lu : file vide (aucune vidéo à lire)
 - Erreurs du dernier passage : aucune
 
 ## pc boulot (renfort)
-- Dernière activité : 11/12 20:00 (il y a 77 min)
-- Prochain passage attendu : 11/12 22:00 (Paris)
+- Dernière activité : 11/12 20:00 (il y a 4 h)
+- Prochain passage attendu : 12/12 08:00 (Paris)
 - Dernier passage : début 11/12 20:00, fin 11/12 21:16 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 26 ; lues 11 ; écartées sans téléchargement 14
 - Erreurs du dernier passage : aucune
