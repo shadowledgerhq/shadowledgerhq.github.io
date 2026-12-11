@@ -10,6 +10,10 @@ on:
     - cron: "0 17 * * *"
     # 10/12 : le cron de 17:00Z n'a pas tourné (planification abandonnée par GitHub) -> reprises ; le script sort si le passage du jour est fait
     - cron: "30 17,18,19,20,21,22 * * *"
+    # 11/12 : GitHub retarde ou abandonne les crons (runs du 10/12 arrivés le 11/12 à 08h, hors créneau = sortie à vide).
+    # Rattrapage horaire (minute :17) : hors créneau, le script relance la découverte si la dernière a plus de
+    # `rattrapage_heures` (config/etape1.json) ; sans marquer passages.daily. Garde-fou : alerte-decouverte.yml (> 6 h).
+    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
       force:

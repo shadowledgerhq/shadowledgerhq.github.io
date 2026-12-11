@@ -25,6 +25,7 @@
   "fuseau": "Europe/Paris",
   "reset": {"jour_semaine": 3, "heure": 1, "_doc": "jour_semaine : lundi = 0, jeudi = 3"},
   "quota_max_units": 6000,
+  "rattrapage_heures": 5,
   "pages_max_par_requete": 2,
   "queries": {
     "poc": [
