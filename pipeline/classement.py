@@ -12,6 +12,7 @@ import unicodedata
 import sys
 from collections import defaultdict
 from datetime import timezone
+from pathlib import Path
 
 import chaines
 import chrono_bot
@@ -547,6 +548,32 @@ def controler_saison_record(runs, week, config):
     return gardees, precedentes
 
 
+def controler_elements_recommandes(runs, week, config, dossier=None):
+    """10/12 (Alexis, vidéo Debom jmCWHGC3sPs) : « Recommended Element » = les 2 éléments de faiblesse du boss de la semaine
+    (`config.gb.faiblesses_boss[semaine]`). Lus par gabarits de forme sur >= 2 images archivées de l'écran Guild Boss de la vidéo
+    (jamais sur la couleur d'un élément d'équipe) : si le couple lu est toujours le même et diffère de celui de la semaine, la vidéo est
+    d'une autre semaine (rejet `semaine_precedente`, preuve d'écran citée). Retourne (runs gardés, [(run, détail)] écartés)."""
+    import elements_recommandes
+    attendus = ((((config or {}).get("gb") or {}).get("faiblesses_boss") or {}).get(week) or {}).get("elements")
+    if not attendus:
+        return runs, []
+    dossier = dossier or Path(__file__).resolve().parents[1] / "docs" / "essais" / "ocr"
+    ecartees, rejet = [], {}
+    for vid in sorted({r["video_id"] for r in runs if r.get("mode") == "gb"}):
+        ok, lus, prv = elements_recommandes.verdict_video(elements_recommandes.preuves(dossier, vid), attendus)
+        if ok is False:
+            imgs = ", ".join(f"{n} (t={t:g} s)" for t, _, n in prv[:3])
+            rejet[vid] = (f"Recommended Element lus {' + '.join(lus)} ≠ {' + '.join(sorted(attendus))} de la semaine {week} "
+                          f"(preuve d'écran : {imgs}) : vidéo d'une autre semaine")
+    gardes = []
+    for r in runs:
+        if r["video_id"] in rejet and r.get("mode") == "gb":
+            ecartees.append((r, rejet[r["video_id"]]))
+        else:
+            gardes.append(r)
+    return gardes, ecartees
+
+
 # --- passage complet -----------------------------------------------------------
 
 def _runs_titre_gb(runs, lectures, videos, rejetes, modes_classes, config):
@@ -614,6 +641,7 @@ def calculer(week, d=None, config=None, horloge=None):
     runs = chrono_bot.reconcilier(runs)               # v34 : chronos BOT incomplets, lectures de plusieurs sources
     chrono_bot.appliquer_bornes_basses(runs, lectures_semaine)      # v36 : borne basse = contrôle des lectures provisoires, jamais un remplacement
     runs, saisons_prec = controler_saison_record(runs, week, config)
+    runs, elements_autre_semaine = controler_elements_recommandes(runs, week, config)      # 10/12 : Recommended Element ≠ semaine = autre semaine
     runs, records_seuls = gb.attribuer_groupes(runs, {v: m.get('title', '') for v, m in d.videos(week).items()})      # v30 : le Personal Record ne classe plus aucune run
     runs, semaines_prec, alertes_semaine_bot = controler_semaine_bot(runs, week, config)
     runs, doublons = dedoublonner(runs, config)
@@ -642,6 +670,8 @@ def calculer(week, d=None, config=None, horloge=None):
         motifs.setdefault(r["video_id"], ("semaine_precedente", r["stage"], r))
     for r in semaines_prec:  # v9 : titre S<n>-<w> de la semaine précédente
         motifs.setdefault(r["video_id"], ("semaine_precedente", r["bot_season_week"], r))
+    for r, detail_el in elements_autre_semaine:
+        motifs.setdefault(r["video_id"], ("semaine_precedente", detail_el, r))
     for r in saisons_prec:
         motifs.setdefault(r["video_id"], ("semaine_precedente",
                                           f"Time Left in Season : {r['detail'].get('time_left')}", r))
