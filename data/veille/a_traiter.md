@@ -1,6 +1,9 @@
 # Veille Netmarble : notes à traiter
 Ligne supprimée une fois la note intégrée à `patches.json`.
 
+- 2026-12-11 · **Developer Notes** · date non lue (à vérifier), vue le 2026-12-11 · [Developer Note: The 2026 Finale, and a New Beginning (Updated on 12/11 05:47 (UTC+0))](https://forum.netmarble.com/slv_en/view/13/111629) — à traiter (discussion 9)
+- 2026-12-11 · **Notices** · date non lue (à vérifier), vue le 2026-12-11 · [Advance Notice: Google Play Games Launcher Changes After the December Update](https://forum.netmarble.com/slv_en/view/32/111647) — à traiter (discussion 9)
+- 2026-12-11 · **Notices** · date non lue (à vérifier), vue le 2026-12-11 · [Advance Notice on Class and Weapon Effect Adjustments for Select SR Hunters](https://forum.netmarble.com/slv_en/view/32/111622) — à traiter (discussion 9)
 - 2026-12-08 · **Notices** · date non lue (à vérifier), vue le 2026-12-08 · [12/8 (Tue) data Patch Notice [Terminé]](https://forum.netmarble.com/slv_en/view/32/111578) — à traiter (discussion 9)
 - 2026-12-07 · **Notices** · date non lue (à vérifier), vue le 2026-12-07 · [12/7 (Mon) Recommended Build Update Notice (PC Version Only) (Completed)](https://forum.netmarble.com/slv_en/view/32/111555) — à traiter (discussion 9)
 - 2026-12-07 · **Notices** · date non lue (à vérifier), vue le 2026-12-07 · [12/8 (Tue) Netmarble Launcher Update Notice](https://forum.netmarble.com/slv_en/view/32/111501) — à traiter (discussion 9)
