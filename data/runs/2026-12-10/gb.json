@@ -340,5 +340,48 @@
         "hud_rage_count": 84
       }
     ]
+  },
+  {
+    "run_id": "gb-2026-12-10-Z3_sgTPYl8Q",
+    "week": "2026-12-10",
+    "mode": "gb",
+    "channel_id": "UCSx0SlRx3qV3ubhPnEY4cqA",
+    "player": "Free Player",
+    "channel": "Free Player",
+    "video_id": "Z3_sgTPYl8Q",
+    "video_ids": [
+      "Z3_sgTPYl8Q"
+    ],
+    "published_at": "2026-12-10T01:12:46+01:00",
+    "lang": "en",
+    "score": {
+      "total": 1,
+      "runs": [
+        1
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "publiée juste après le reset : semaine précédente ?; bandes noires : zones recalées; RC lu par gabarits de chiffres (tesseract vide); lecture fusionnée (2 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score illisible; contrôle sans Hunter Rank : Play Time illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; une seule run trouvée",
+    "runs_detail": [
+      {
+        "video_id": "Z3_sgTPYl8Q",
+        "published_at": "2026-12-10T01:12:46+01:00",
+        "t": 360,
+        "stage": null,
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": false,
+        "damage": null,
+        "damage_exact": null,
+        "damage_lu": false,
+        "element": null,
+        "element_source": null,
+        "hud_rage_count": 98
+      }
+    ]
   }
 ]
