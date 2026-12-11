@@ -1,26 +1,17 @@
-# Rapport — semaine 2026-12-10 — passage classement — 2026-12-11 21:17 (Paris)
-
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
-
-## Passage pc-daily — 2026-12-11 18:26 (Paris)
+# Rapport — semaine 2026-12-10 — passage pc-daily — 2026-12-12 00:00 (Paris)
 
 - Top 10 couvert : oui (0 vidéo candidate au top 10 restante)
 - **Passage complet : oui**
-- Vidéos traitées ce passage : 0 · en_cours restantes : 2 (dont 0 à traiter par le PC)
+- Vidéos traitées ce passage : 1 · en_cours restantes : 7 (dont 0 à traiter par le PC)
 - Erreurs bloquantes : aucune
 - Lancement : planificateur
-- Durée du passage : 0 min
-- Critère de gel n° 3 : 1/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Durée du passage : 7 min
+- Critère de gel n° 3 : 2/2 passage(s) planifié(s) de suite avec top 10 couvert — atteint (reste à décider `pc.geler`)
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
-- Sous-titres en attente : 0 avant la règle → 0 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
-- Résumé GB : ESCfpSiU20Y · SlayOnLow · Results lu (295-314 s) · 184 RC sûr · wind
-- Résumé GB : mQb2iDORUmM · Eden(이든) · aucun Results lu · 351 RC à vérifier · fire · somme exacte par gabarits de chiffres : Final Score 21235705069627 (1 combinaison exacte)
-- Résumé GB : TqxUu0mjH88 · Eden(이든) · Results lu (397-399 s) · 351 RC à vérifier · fire · somme exacte par gabarits de chiffres : Final Score 21235705069627 (1 combinaison exacte)
-- Résumé GB : 0EfX6y_4l28 · LOST AJ · Results lu (891-892 s) · 189 RC à vérifier · groupe 2 · wind · contrôle GB : Successor Score illisible
-- Résumé GB : 415fGv9R0uE · SNG · Results lu (220-279 s) · 378 RC sûr · fire
-- Résumé GB : … et 2 autre(s) vidéo(s)
+- Sous-titres en attente : 1 avant la règle → 0 après (1 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Résumé GB : uuP7rEmoVok · Willian · aucun Results lu · 196 RC à vérifier · score provisoire (titre) : 196RC
 
-- Semaine : 7 en cours (dont 1 pour le PC), 16 terminée(s), 71 rejetée(s)
+- Semaine : 7 en cours (dont 0 pour le PC), 16 terminée(s), 71 rejetée(s)
 - Classements : gb 12, poc 2
 
 ## À vérifier (7)
@@ -43,4 +34,5 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- uuP7rEmoVok : libellés en inconnus ou écran Results absent (langue en gérée) (aucun écran GB reconnu)
+- 7 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
