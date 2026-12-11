@@ -18863,13 +18863,55 @@
     "published_at": "2026-12-10T15:06:30Z",
     "first_seen": "2026-12-11",
     "updated_at": "2026-12-11",
-    "last_tri": 1,
-    "status": "en_cours",
+    "last_tri": 4,
+    "status": "termine",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
-    "regles": 21
+    "pc_needed": false,
+    "regles": 21,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "ecran_jeu": true,
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [
+        [
+          654,
+          682
+        ],
+        [
+          630,
+          682
+        ]
+      ],
+      "results_vides": [
+        [
+          82,
+          112
+        ],
+        [
+          165,
+          195
+        ],
+        [
+          352,
+          382
+        ]
+      ],
+      "fin_dense": true,
+      "hud_amont": [
+        654,
+        636
+      ],
+      "tri3": "fait",
+      "date": "2026-12-11",
+      "tri4": "fait"
+    }
   },
   "Wo60XtzLtbo": {
     "week": "2026-12-10",
