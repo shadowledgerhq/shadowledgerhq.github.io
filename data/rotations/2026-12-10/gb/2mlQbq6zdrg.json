@@ -1,0 +1,61 @@
+{
+  "spec": 1,
+  "video_id": "2mlQbq6zdrg",
+  "week": "2026-12-10",
+  "mode": "gb",
+  "gate": null,
+  "run_id": "gb-2026-12-10-2mlQbq6zdrg",
+  "runs": [
+    {
+      "run_index": 1,
+      "run_start_t": 216.0,
+      "run_end_t": 223.0,
+      "duration_s": 7.0,
+      "events": [
+        {
+          "t": 216.5,
+          "t_run": 0.5,
+          "hunter": "inconnu",
+          "slot": "tag",
+          "skill_id": null,
+          "trigger": "inconnu",
+          "cooldown_read": null,
+          "t_game": null,
+          "source": "portrait",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 220.5,
+          "t_run": 4.5,
+          "hunter": "inconnu",
+          "slot": "skill_1",
+          "skill_id": null,
+          "trigger": null,
+          "cooldown_read": 3.0,
+          "t_game": null,
+          "source": "hud-recharge",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 221.0,
+          "t_run": 5.0,
+          "hunter": "inconnu",
+          "slot": "tag",
+          "skill_id": null,
+          "trigger": "inconnu",
+          "cooldown_read": null,
+          "t_game": null,
+          "source": "portrait",
+          "confidence": "a_verifier"
+        }
+      ],
+      "limites": [
+        "bornes-incertaines",
+        "essais-precedents",
+        "chasseurs-inconnus"
+      ],
+      "sans_hud_s": 0,
+      "recharges_entamees": 1
+    }
+  ]
+}
