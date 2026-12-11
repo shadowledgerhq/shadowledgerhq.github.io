@@ -1,14 +1,13 @@
-# Veille des notes officielles Netmarble (Developer Notes + Updates) et de slagate.com, 2 fois par jour : 11:45 et 23:45 heure de Paris
-# (choix d'Alexis 05/12 : « vers 12h et 00h » ; 15 min avant le passage de midi pour ne pas pousser en même temps). Gratuit : Playwright.
-# Actions tourne en UTC : crons d'hiver (10:45Z, 22:45Z) et d'été (9:45Z, 21:45Z) ; l'étape « Créneau » ne garde que celui qui
-# correspond à l'heure de Paris du jour (une seule veille par créneau, même si Actions part en retard).
+# Veille des notes officielles Netmarble (Developer Notes + Updates + Notices) et de slagate.com.
+# 11/12 : la note du 17/12 (board 13, id 111629) n'a pas été enregistrée : GitHub abandonne des crons (aucun run le 09/12, ni le 11/12 à 10:45Z),
+# et il n'y avait qu'un créneau par demi-journée. Désormais : toutes les 2 h (cron « 15 */2 »), sans filtre de créneau ; la veille est idempotente
+# (elle ne compare que les identifiants de notes), donc un cron sauté est rattrapé 2 h plus tard. Gratuit : Playwright.
 # Une nouvelle note s'inscrit dans data/veille/a_traiter.md ; la discussion 9 la lit à la reprise.
 name: Veille Netmarble
 
 on:
   schedule:
-    - cron: "45 10,22 * * *"
-    - cron: "45 9,21 * * *"
+    - cron: "15 */2 * * *"
   workflow_dispatch:
 
 permissions:
@@ -23,37 +22,23 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - name: Créneau (heure d'hiver ou d'été)
-        id: creneau
-        env:
-          CRON: ${{ github.event.schedule }}
-        run: |
-          decalage=$(TZ=Europe/Paris date +%z)
-          if [ -z "$CRON" ] || { [ "$CRON" = "45 10,22 * * *" ] && [ "$decalage" = "+0100" ]; } || { [ "$CRON" = "45 9,21 * * *" ] && [ "$decalage" = "+0200" ]; }
-          then echo "ok=true" >> "$GITHUB_OUTPUT"; else echo "Cron de l'autre saison : rien à faire."; echo "ok=false" >> "$GITHUB_OUTPUT"; fi
       - uses: actions/checkout@v4
-        if: steps.creneau.outputs.ok == 'true'
         with:
           ref: main
       - uses: actions/setup-python@v5
-        if: steps.creneau.outputs.ok == 'true'
         with:
           python-version: "3.12"
       - name: Installer Playwright
-        if: steps.creneau.outputs.ok == 'true'
         run: |
           pip install playwright
           playwright install --with-deps chromium
       - name: Lire le forum
-        if: steps.creneau.outputs.ok == 'true'
         run: python3 tools/veille_netmarble.py
       - name: Lire slagate.com
         id: slagate
-        if: steps.creneau.outputs.ok == 'true'
         continue-on-error: true      # le forum est quand même enregistré ; l'échec est noté dans data/veille/etat.json et la veille finit en rouge
         run: python3 tools/veille_slagate.py
       - name: Noter l'état de la veille
-        if: steps.creneau.outputs.ok == 'true'
         env:
           SLAGATE: ${{ steps.slagate.outcome }}
         run: |
@@ -66,7 +51,6 @@ jobs:
           print(etat)
           PY
       - name: Commit et push
-        if: steps.creneau.outputs.ok == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -80,7 +64,7 @@ jobs:
           done
           exit 1
       - name: Signaler un échec de slagate
-        if: steps.creneau.outputs.ok == 'true' && steps.slagate.outcome != 'success'
+        if: steps.slagate.outcome != 'success'
         run: |
           echo "::error::Lecture de slagate.com en échec (voir l'étape « Lire slagate.com »). Le forum Netmarble est enregistré."
           exit 1
