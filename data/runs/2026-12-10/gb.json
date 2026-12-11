@@ -61,6 +61,67 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-10-zjcfxzxQ6bM",
+    "week": "2026-12-10",
+    "mode": "gb",
+    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
+    "player": "RaidenShadow",
+    "channel": "RaidenShadow",
+    "video_id": "zjcfxzxQ6bM",
+    "video_ids": [
+      "zjcfxzxQ6bM",
+      "Z5UsZ--QYZg"
+    ],
+    "published_at": "2026-12-10T03:31:52+01:00",
+    "lang": "pt-BR",
+    "score": {
+      "total": 346,
+      "runs": [
+        178,
+        168
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "sur",
+    "rank": 2,
+    "notes": "publiée juste après le reset : semaine précédente ?; somme exacte par gabarits de chiffres : Final Score 21726412162808 (1 combinaison exacte); lecture fusionnée (3 images); RC cohérent avec les dégâts (attendu ≈ 178); écart OCR zone/image : rage_count; contrôle sans Hunter Rank : 1 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); RC cohérent avec les dégâts (attendu ≈ 167); run 2/2 (RC 168) : promu sûr (preuves convergentes v54) : RC 168 = titre/description + RC lu à l'écran (3 image(s)) + courbe RC/dégâts (attendu ≈ 167); élément associé titre + chasseurs; run 2/2 (RC 168) : exact : Final Score lu sur 2 images",
+    "runs_detail": [
+      {
+        "video_id": "zjcfxzxQ6bM",
+        "published_at": "2026-12-10T03:31:52+01:00",
+        "t": 213,
+        "stage": "Dargo o Chifre do Mar Azul",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 21726412162808,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 3,
+        "element": "fire",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 151
+      },
+      {
+        "video_id": "Z5UsZ--QYZg",
+        "published_at": "2026-12-10T14:54:59+01:00",
+        "t": 220,
+        "stage": "Dargo o Chifre do Mar Azul",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": false,
+        "damage": 11596206823703,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 2,
+        "element": "wind",
+        "element_source": "titre+ecran"
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-10-2mlQbq6zdrg",
     "week": "2026-12-10",
     "mode": "gb",
@@ -83,7 +144,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 2,
+    "rank": 3,
     "notes": "somme exacte par gabarits de chiffres : Final Score 85229925316287 (1 combinaison exacte); lecture fusionnée (6 images); boss non contrôlé; RC cohérent avec les dégâts (attendu ≈ 202); une seule run",
     "runs_detail": [
       {
@@ -127,7 +188,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 3,
+    "rank": 4,
     "notes": "écart OCR zone/image : rage_count; écart OCR zone/image : player_score; lecture fusionnée (12 images); RC cohérent avec les dégâts (attendu ≈ 197); groupe 1 d'après le Personal Record (RC égal); une seule run",
     "runs_detail": [
       {
@@ -171,7 +232,7 @@
     "score_source": "video-complete",
     "exact": true,
     "confidence": "sur",
-    "rank": 4,
+    "rank": 5,
     "notes": "RC rejeté du vote (inférieur au RC du HUD 158) : 8; somme exacte par gabarits de chiffres : Final Score 39581615025013 (1 combinaison exacte); lecture fusionnée (16 images); RC cohérent avec les dégâts (attendu ≈ 189); une seule run",
     "runs_detail": [
       {
@@ -214,7 +275,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 5,
+    "rank": 6,
     "notes": "écart OCR zone/image : player_score; écart OCR zone/image : stage; écart OCR zone/image : play_time; écart OCR zone/image : final_score; écart OCR zone/image : rage_count; somme exacte par gabarits de chiffres : Final Score 30909217392234 (1 combinaison exacte); lecture fusionnée (11 images); RC cohérent avec les dégâts (attendu ≈ 184); une seule run",
     "runs_detail": [
       {
@@ -232,50 +293,6 @@
         "element": "wind",
         "element_source": "titre+ecran",
         "hud_rage_count": 159
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-10-zjcfxzxQ6bM",
-    "week": "2026-12-10",
-    "mode": "gb",
-    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
-    "player": "RaidenShadow",
-    "channel": "RaidenShadow",
-    "video_id": "zjcfxzxQ6bM",
-    "video_ids": [
-      "zjcfxzxQ6bM"
-    ],
-    "published_at": "2026-12-10T03:31:52+01:00",
-    "lang": "pt-BR",
-    "score": {
-      "total": 178,
-      "runs": [
-        178
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "debut-fin",
-    "exact": true,
-    "confidence": "sur",
-    "rank": 6,
-    "notes": "publiée juste après le reset : semaine précédente ?; somme exacte par gabarits de chiffres : Final Score 21726412162808 (1 combinaison exacte); lecture fusionnée (3 images); RC cohérent avec les dégâts (attendu ≈ 178); une seule run",
-    "runs_detail": [
-      {
-        "video_id": "zjcfxzxQ6bM",
-        "published_at": "2026-12-10T03:31:52+01:00",
-        "t": 213,
-        "stage": "Dargo o Chifre do Mar Azul",
-        "team": null,
-        "score_source": "debut-fin",
-        "exact": true,
-        "damage": 21726412162808,
-        "damage_exact": true,
-        "damage_lu": true,
-        "damage_images": 3,
-        "element": "fire",
-        "element_source": "titre+ecran",
-        "hud_rage_count": 151
       }
     ]
   },
@@ -320,6 +337,68 @@
         "element": "fire",
         "element_source": "titre+ecran",
         "hud_rage_count": 22
+      }
+    ]
+  },
+  {
+    "run_id": "gb-2026-12-10-NMwiWHpZmgw",
+    "week": "2026-12-10",
+    "mode": "gb",
+    "channel_id": "UCyTU8kbUMk8QjPdQjPhMD9w",
+    "player": "not rimuru play",
+    "channel": "not rimuru play",
+    "video_id": "NMwiWHpZmgw",
+    "video_ids": [
+      "NMwiWHpZmgw",
+      "jX52ynANtJE"
+    ],
+    "published_at": "2026-12-11T11:30:18+01:00",
+    "lang": "en",
+    "score": {
+      "total": 361,
+      "runs": [
+        181,
+        180
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "format non standard; RC rejeté du vote (inférieur au RC du HUD 157) : 4; lecture fusionnée (12 images); conflit de lecture : player_score; RC cohérent avec les dégâts (attendu ≈ 181); boss différent : the Horn c E ‘ : ’ F; RC rejeté du vote (inférieur au RC du HUD 155) : 2; Final Score implausible écarté : 24473; lecture fusionnée (9 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; RC cohérent avec les dégâts (attendu ≈ 180); groupes distingués par le titre (Wind / Fire)",
+    "runs_detail": [
+      {
+        "video_id": "NMwiWHpZmgw",
+        "published_at": "2026-12-11T11:30:18+01:00",
+        "t": 270.5,
+        "stage": "the Horn c E ‘ : ’ F",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": false,
+        "damage": 25008299410557,
+        "damage_exact": false,
+        "damage_lu": true,
+        "damage_images": 1,
+        "element": "wind",
+        "element_source": "titre",
+        "hud_rage_count": 157
+      },
+      {
+        "video_id": "jX52ynANtJE",
+        "published_at": "2026-12-11T11:30:14+01:00",
+        "t": 231.0,
+        "stage": null,
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": false,
+        "damage": 24473760862998,
+        "damage_exact": false,
+        "damage_lu": true,
+        "damage_images": 1,
+        "element": "fire",
+        "element_source": "titre",
+        "hud_rage_count": 155
       }
     ]
   },
@@ -468,50 +547,6 @@
         "element": "wind",
         "element_source": "titre+ecran",
         "hud_rage_count": 163
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-10-jX52ynANtJE",
-    "week": "2026-12-10",
-    "mode": "gb",
-    "channel_id": "UCyTU8kbUMk8QjPdQjPhMD9w",
-    "player": "not rimuru play",
-    "channel": "not rimuru play",
-    "video_id": "jX52ynANtJE",
-    "video_ids": [
-      "jX52ynANtJE"
-    ],
-    "published_at": "2026-12-11T11:30:14+01:00",
-    "lang": "en",
-    "score": {
-      "total": 180,
-      "runs": [
-        180
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "format non standard; RC rejeté du vote (inférieur au RC du HUD 155) : 2; Final Score implausible écarté : 24473; lecture fusionnée (9 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; RC cohérent avec les dégâts (attendu ≈ 180); une seule run trouvée",
-    "runs_detail": [
-      {
-        "video_id": "jX52ynANtJE",
-        "published_at": "2026-12-11T11:30:14+01:00",
-        "t": 231.0,
-        "stage": null,
-        "team": null,
-        "score_source": "debut-fin",
-        "exact": false,
-        "damage": 24473760862998,
-        "damage_exact": false,
-        "damage_lu": true,
-        "damage_images": 1,
-        "element": "fire",
-        "element_source": "titre",
-        "hud_rage_count": 155
       }
     ]
   },
