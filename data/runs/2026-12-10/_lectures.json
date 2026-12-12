@@ -9243,5 +9243,110 @@
       "écart OCR zone/image : total_score",
       "contrôle Personal Record : Total Rage Count ≠ somme des RC des groupes joués (ou illisible)"
     ]
+  },
+  {
+    "video_id": "yk7_o-t811I",
+    "channel_id": "UCxldiYWaZHULXjH0MBqZBKQ",
+    "channel_title": "mitchell leveling",
+    "published_at": "2026-12-12T14:38:40Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 180,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat",
+      "hud_points": null,
+      "chrono_hud": 4.09,
+      "separateur_perdu": false,
+      "hud_rage_count": 164,
+      "elements_hud": [
+        "fire",
+        "fire",
+        "fire"
+      ],
+      "t_debut": 50,
+      "t_fin": 180,
+      "elements_hud_par_t": {
+        "50": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "60": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "70": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "180": [
+          "fire",
+          "fire",
+          "fire"
+        ]
+      }
+    },
+    "notes": [
+      "HUD : Boss Rage Count x164, chrono 4.09"
+    ]
+  },
+  {
+    "video_id": "yk7_o-t811I",
+    "channel_id": "UCxldiYWaZHULXjH0MBqZBKQ",
+    "channel_title": "mitchell leveling",
+    "published_at": "2026-12-12T14:38:40Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 182,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat",
+      "hud_points": 43071612942787,
+      "chrono_hud": 25.81,
+      "separateur_perdu": true,
+      "hud_rage_count": 164,
+      "elements_hud": [
+        "fire",
+        "fire",
+        "fire"
+      ],
+      "t_debut": 182,
+      "t_fin": 182,
+      "elements_hud_par_t": {
+        "182": [
+          "fire",
+          "fire",
+          "fire"
+        ]
+      }
+    },
+    "notes": [
+      "HUD : Boss Rage Count x164, chrono 25.81"
+    ]
   }
 ]
