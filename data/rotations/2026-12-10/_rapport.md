@@ -1,6 +1,7 @@
 # Rapport des rotations — semaine 2026-12-10
 
 - gb · 2mlQbq6zdrg · run 1 : 3 événement(s), 3 à vérifier, durée 7.0 s, limites : bornes-incertaines, essais-precedents, chasseurs-inconnus, recharges-entamees : 1
+- gb · jX52ynANtJE · run 2 : 0 événement(s), 0 à vérifier, durée None s, limites : format
 - gb · mQb2iDORUmM · run 1 : 84 événement(s), 84 à vérifier, durée 209.0 s, limites : chasseurs-inconnus, recharges-entamees : 88
 - gb · NMwiWHpZmgw · run 1 : 0 événement(s), 0 à vérifier, durée None s, limites : format
 - gb · TqxUu0mjH88 · run 2 : 5 événement(s), 5 à vérifier, durée 19.0 s, limites : essais-precedents, chasseurs-inconnus, recharges-entamees : 6
