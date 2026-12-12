@@ -1,27 +1,26 @@
 {
  "semaine": "2026-12-10",
  "alertes": [
-  "uuP7rEmoVok : libellés en inconnus ou écran Results absent (langue en gérée) (aucun écran GB reconnu)",
-  "7 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])"
+  "OTjP-hhNj6U : langue zh non supportée : libellés zh inconnus (aucun écran GB reconnu)"
  ],
  "lectures": [
   {
-   "video_id": "uuP7rEmoVok",
-   "channel_id": "UCkLBHBaIjBkSPu2M45s0LsA",
-   "channel_title": "Willian",
-   "published_at": "2026-12-11T13:34:47Z",
-   "lang": "en",
+   "video_id": "OTjP-hhNj6U",
+   "channel_id": "UCpumN785NVCPhvCN-l_3FiA",
+   "channel_title": "𐐂露依Rui ルイ 𐐚",
+   "published_at": "2026-12-12T02:20:12Z",
+   "lang": "zh",
    "mode": "gb",
    "regles": 21,
    "bot_season_week": null,
    "player_ingame": null,
-   "damage": 61200000000000,
+   "damage": 55780000000000,
    "gate": null,
    "hunter_mode": null,
    "t": null,
    "stage": null,
    "team": null,
-   "score": 196,
+   "score": 195,
    "score_source": "titre",
    "exact": false,
    "confidence": "a_verifier",
@@ -29,16 +28,15 @@
     "damage_exact": false
    },
    "notes": [
-    "score provisoire (titre) : 196RC",
-    "description : 198RC"
+    "score provisoire (titre) : 195 RC"
    ]
   },
   {
-   "video_id": "uuP7rEmoVok",
-   "channel_id": "UCkLBHBaIjBkSPu2M45s0LsA",
-   "channel_title": "Willian",
-   "published_at": "2026-12-11T13:34:47Z",
-   "lang": "en",
+   "video_id": "OTjP-hhNj6U",
+   "channel_id": "UCpumN785NVCPhvCN-l_3FiA",
+   "channel_title": "𐐂露依Rui ルイ 𐐚",
+   "published_at": "2026-12-12T02:20:12Z",
+   "lang": "zh",
    "mode": "gb",
    "regles": 21,
    "bot_season_week": null,
@@ -46,7 +44,7 @@
    "damage": null,
    "gate": null,
    "hunter_mode": null,
-   "t": 206,
+   "t": 187,
    "stage": null,
    "team": null,
    "score": null,
@@ -55,12 +53,12 @@
    "confidence": "a_verifier",
    "detail": {
     "ecran": "combat_sans_chrono",
-    "hud_points": 51728539647228,
-    "hud_rage_count": 167,
+    "hud_points": 47070030838635,
+    "hud_rage_count": 165,
     "separateur_perdu": false,
     "elements_hud": [
      "wind",
-     null,
+     "dark",
      "wind"
     ]
    },
@@ -68,11 +66,11 @@
   }
  ],
  "processed": {
-  "uuP7rEmoVok": {
+  "OTjP-hhNj6U": {
    "week": "2026-12-10",
-   "channel_id": "UCkLBHBaIjBkSPu2M45s0LsA",
-   "published_at": "2026-12-11T13:34:47Z",
-   "first_seen": "2026-12-11",
+   "channel_id": "UCpumN785NVCPhvCN-l_3FiA",
+   "published_at": "2026-12-12T02:20:12Z",
+   "first_seen": "2026-12-12",
    "updated_at": "2026-12-12",
    "last_tri": 4,
    "status": "en_cours",
@@ -82,19 +80,19 @@
    "pc_needed": false,
    "regles": 21,
    "pc": {
-    "sous_titres": "inutile",
     "tri2": "fait",
     "image_taille": [
      1920,
      1080
     ],
+    "ecran_jeu": true,
     "hud_suite": [],
     "palier_suite": [],
     "results_lus": [],
     "results_vides": [
      [
-      200,
-      230
+      186,
+      216
      ]
     ],
     "fin_dense": true,
@@ -103,23 +101,32 @@
     "tri3": "fait",
     "date": "2026-12-12",
     "tri4": "fait",
-    "libelles_inconnus": "en"
+    "libelles_inconnus": "zh"
    }
   }
  },
  "fichiers_logs_ocr": [
-  "uuP7rEmoVok_balayage_132_gb_combat_incertain.txt",
-  "uuP7rEmoVok_balayage_192_gb_combat_incertain.txt",
-  "uuP7rEmoVok_balayage_210_gb_combat_incertain.txt",
-  "uuP7rEmoVok_balayage_81_gb_combat_incertain.txt",
-  "uuP7rEmoVok_balayage_87_gb_combat_incertain.txt",
-  "uuP7rEmoVok_recherche_206_gb_combat_incertain.txt",
-  "uuP7rEmoVok_recherche_211_gb_combat_incertain.txt",
-  "uuP7rEmoVok_recherche_213_gb_combat_incertain.txt"
+  "OTjP-hhNj6U_balayage_102_gb_combat_incertain.txt",
+  "OTjP-hhNj6U_balayage_117_gb_combat_incertain.txt",
+  "OTjP-hhNj6U_balayage_129_gb_combat_incertain.txt",
+  "OTjP-hhNj6U_balayage_132_gb_combat_incertain.txt",
+  "OTjP-hhNj6U_balayage_135_gb_combat_incertain.txt",
+  "OTjP-hhNj6U_balayage_141_gb_combat_incertain.txt",
+  "OTjP-hhNj6U_balayage_150_gb_combat_incertain.txt",
+  "OTjP-hhNj6U_balayage_174_gb_combat_incertain.txt",
+  "OTjP-hhNj6U_balayage_177_gb_combat_incertain.txt",
+  "OTjP-hhNj6U_balayage_180_gb_combat_incertain.txt",
+  "OTjP-hhNj6U_balayage_183_gb_combat_incertain.txt",
+  "OTjP-hhNj6U_balayage_186_gb_combat_incertain.txt",
+  "OTjP-hhNj6U_balayage_48_gb_combat_incertain.txt",
+  "OTjP-hhNj6U_balayage_63_gb_combat_incertain.txt",
+  "OTjP-hhNj6U_balayage_75_gb_combat_incertain.txt",
+  "OTjP-hhNj6U_balayage_9_gb_combat_incertain.txt",
+  "OTjP-hhNj6U_recherche_187_gb_combat_incertain.txt",
+  "OTjP-hhNj6U_recherche_198_gb_combat_incertain.txt"
  ],
  "textes_recherche": {
-  "uuP7rEmoVok_recherche_206_gb_combat_incertain.txt": "be CSO) < 7 = 4\npew mavuar — K manuat es manuat TRE 2714899 (®) 12 0 65> Il\n. . FR i —) r . J a |\nPOINT 51729.539,647.228 y 4 EAC g XK & po t ?) ;\nBA le S14 x67 @ Ss ee ' co ;\neves Pax D 4 R\n1 ‘ y 7 ) : i ° “Ry \\d\n: <7) i Sle\n: ae a = Bo @an0:\nee BME CN SA oc oe\n= eo \\e CS Fe f a hes 7H\n106 xITs , \\ (esd a aS °\nv— Soop rf i\nirc 7 a, 2\nr ¢ i Wry 2\n, | Ae Agi 3a y =— 4\nSR _— ry m, ¢ y y t\nCe ee A elon * j TOTAL # 3\n3 Cy Shi, 2 i ; — Ww\nGq Lae - _—=—\n1 = ee * ee 74083 TAB\n‘a ~<a ) RS _ ¢ yi a Bo ge w7)\n% q A EN ~ & 2\n» — . ~a\n== (05 fe ite aot we o ‘\nasutuo-93s) OY erxx,\nRURSSLRAA ie\nLv.170 444858/444658 » AAA > 4 %; sz\n- Z 4486/4951 ° Q E (a) SPACE\n",
-  "uuP7rEmoVok_recherche_211_gb_combat_incertain.txt": "AY Tf a 7 -\n| POINT S5S338005)3656 : .. M283 a ea aie iS} a 10)\nS| HA Zk SIe _ x1BB =< ~ te WARNING \\ : Bos\nSe 2S\nSS BA BAR} SSS HSSIO Ate €IL Ic}\ni 7 - Ag\nSE Se > 2, i\n== G7 Hs — i = 4 YE 4. gs Py Z =\n= ~ _smerrse — Tene Ke a [Eel ——\n—— ———— ey Jeu ee Gy” | (3\n: T= > = (fim 7 + we FP atR =\n~ JA 8a i - - Bot aa 3)\nee ‘-_ ms\n] “\n/ Qo => se 7Gr = ») = oe 4 “Sy\n/ emmenoy > ey ANTE) Se\nuy eds] y- Q Me P| re] H T RR LECLSBIET F c Pell\n| ~— Lvi70 MI 20650 404658 Gin me ( a\n4 (SS oo —\n- . 4738/4951 Q E SPACE\n",
-  "uuP7rEmoVok_recherche_213_gb_combat_incertain.txt": "a |: ; — rT\neT di aw Vee errr TECE! 53720685, . q® ‘oF | 8 |\n| poInt 56.616.499 691305 . 4! 2923 Gy ees BH op 0 7h\nA 2le BI x169 2S So : 7% as a\n| Ak 3+ \\ ) —\" =\n> wa eAci aes asso ace 7 | aS\né - : ao 6\n18] Hits Lo Ls wa =.\n. eo F} . cy ’\non a ” a =f\n\" » Sa\n‘ : 6)\n: , » <a Z : s\n. a, 4 / 4 .\nsurubeen se Bao s\nrao ray & at Ae y A T RO LEFT SHIFT © F Cc\n"
+  "OTjP-hhNj6U_recherche_187_gb_combat_incertain.txt": "ie ot tv. we =\n\\- mane maak SM lf minnie RN 11812470 (®) iT)\nPOINT». 47,070.090.836,55,. 4 Oe a Ch JG (ole\nBOSSRBRR XI65 a) e) |g Z f; 973 _\n| $\nooh > = __ ARE\nf i + Be r) ‘ No pe 7 v - = Pm]\nIg Hits LAY) : = 3 ae ae ——\\\n{¢ Se t { e ¢ oar f2\n' AN — ects =“ 2 ae\n\n7 | Z I ‘ Csi ei - — | da Z\n\nLi , te J 3 é ; Be icd he SY TAB\n\n= \\ > a : ¥ e _ 4\n\neee a0 Me ‘\na ' >\na = ps\n~ ~ G {f >We ay? eS :\n\nA es 2 NS se Bel! io) Ss\n\n<a ’ 4 A | : os Kes, > { Py G w aa\" 2 aa c\n\n® a me eS en g SS g if S\n",
+  "OTjP-hhNj6U_recherche_198_gb_combat_incertain.txt": "= 1 2 = ‘ - =\nL- “mes ‘peer OSS ay 7181022 © rt il\nPOINT 52928.995.210.328 ¢, oF e wy) ® m @ Srey = fe) 4%\n_ BOSSE x167 WARNING Es 1 a w ,\n\\ ay >. f\nBOSS(EV3BE CEA RU\n= —— < | AR |\nA i 7 ¢ ry; ff a —_— = = 7 a)\nx . 4 oe\n. | 7 = A = * TAB\n\\( Vie 1 oP wo : ——e Pet\n(if ry\" las srt ine al\nta} at .\n] wi Ries ay 25\" ® %) 1 MB ice\n: / 2S ES & CS re A ea 4 u Ro LEFTSHIFT F) =\n. . ain aranT Ta ° \"] Gel ) <<\n> ; ‘ 4585/4900 : a i) Bal Eze\n, <= r | a.\n"
  }
 }
