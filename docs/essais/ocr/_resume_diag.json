@@ -1,42 +1,15 @@
 {
  "semaine": "2026-12-10",
  "alertes": [
-  "OTjP-hhNj6U : langue zh non supportée : libellés zh inconnus (aucun écran GB reconnu)"
+  "MvDNlrurjq8 : libellés pt inconnus ou écran Results absent (langue pt gérée) (aucun écran GB reconnu)"
  ],
  "lectures": [
   {
-   "video_id": "OTjP-hhNj6U",
-   "channel_id": "UCpumN785NVCPhvCN-l_3FiA",
-   "channel_title": "𐐂露依Rui ルイ 𐐚",
-   "published_at": "2026-12-12T02:20:12Z",
-   "lang": "zh",
-   "mode": "gb",
-   "regles": 21,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": 55780000000000,
-   "gate": null,
-   "hunter_mode": null,
-   "t": null,
-   "stage": null,
-   "team": null,
-   "score": 195,
-   "score_source": "titre",
-   "exact": false,
-   "confidence": "a_verifier",
-   "detail": {
-    "damage_exact": false
-   },
-   "notes": [
-    "score provisoire (titre) : 195 RC"
-   ]
-  },
-  {
-   "video_id": "OTjP-hhNj6U",
-   "channel_id": "UCpumN785NVCPhvCN-l_3FiA",
-   "channel_title": "𐐂露依Rui ルイ 𐐚",
-   "published_at": "2026-12-12T02:20:12Z",
-   "lang": "zh",
+   "video_id": "sLWfgJY5cpw",
+   "channel_id": "UCQtYfW7nKdHB0GIVUfVhx4A",
+   "channel_title": "WERAD",
+   "published_at": "2026-12-12T14:13:35Z",
+   "lang": "ko",
    "mode": "gb",
    "regles": 21,
    "bot_season_week": null,
@@ -44,7 +17,7 @@
    "damage": null,
    "gate": null,
    "hunter_mode": null,
-   "t": 187,
+   "t": 90,
    "stage": null,
    "team": null,
    "score": null,
@@ -53,8 +26,8 @@
    "confidence": "a_verifier",
    "detail": {
     "ecran": "combat_sans_chrono",
-    "hud_points": 47070030838635,
-    "hud_rage_count": 165,
+    "hud_points": 22429849357801,
+    "hud_rage_count": 155,
     "separateur_perdu": false,
     "elements_hud": [
      "wind",
@@ -63,17 +36,512 @@
     ]
    },
    "notes": []
+  },
+  {
+   "video_id": "sLWfgJY5cpw",
+   "channel_id": "UCQtYfW7nKdHB0GIVUfVhx4A",
+   "channel_title": "WERAD",
+   "published_at": "2026-12-12T14:13:35Z",
+   "lang": "ko",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": 7911895199158,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 201,
+   "stage": null,
+   "team": null,
+   "score": null,
+   "score_source": null,
+   "exact": false,
+   "confidence": "a_verifier",
+   "detail": {
+    "ecran": "combat",
+    "hud_points": 7911895199158,
+    "chrono_hud": 2.95,
+    "separateur_perdu": false,
+    "hud_rage_count": null,
+    "elements_hud": [
+     "wind",
+     null,
+     "wind"
+    ],
+    "t_debut": 140,
+    "t_fin": 201,
+    "elements_hud_par_t": {
+     "140": [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     "180": [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     "187": [
+      "wind",
+      null,
+      "wind"
+     ],
+     "198": [
+      "wind",
+      null,
+      "wind"
+     ],
+     "201": [
+      "wind",
+      null,
+      "wind"
+     ]
+    },
+    "damage_exact": false,
+    "damage_source": "hud"
+   },
+   "notes": [
+    "HUD : Boss Rage Count xNone, chrono 2.95"
+   ]
+  },
+  {
+   "video_id": "sLWfgJY5cpw",
+   "channel_id": "UCQtYfW7nKdHB0GIVUfVhx4A",
+   "channel_title": "WERAD",
+   "published_at": "2026-12-12T14:13:35Z",
+   "lang": "ko",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": 61020339205247,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 216,
+   "stage": null,
+   "team": null,
+   "score": 196,
+   "score_source": "debut-fin",
+   "exact": true,
+   "confidence": "sur",
+   "detail": {
+    "damage_exact": true,
+    "play_time": "03:00",
+    "new_record": false,
+    "player_score": 31256219419800,
+    "hunter_ranks": [
+     20145403940640,
+     4319075283715,
+     1344009411279,
+     737815530472,
+     257871714362,
+     39666609622
+    ],
+    "hunter_ranks_lus": 6,
+    "n_images": 2,
+    "successor_score": 2920277295357,
+    "successeur_present": true,
+    "gabarits": {
+     "player_score": [
+      31256219419800
+     ],
+     "hunter_rank_1": [
+      20145403940640
+     ],
+     "hunter_rank_2": [
+      319075283715,
+      4319075283715
+     ],
+     "hunter_rank_3": [
+      1344009411279
+     ],
+     "hunter_rank_5": [
+      257871714362
+     ],
+     "hunter_rank_6": [
+      39666609622
+     ],
+     "final_score": [
+      61020339205247
+     ],
+     "successor_score": [
+      2920277295357
+     ],
+     "hunter_rank_4": [
+      737815530472
+     ]
+    },
+    "rc_texte": [
+     196,
+     198
+    ],
+    "duree_video_s": 291,
+    "votes": {
+     "player_score": [
+      [
+       31256219419800,
+       2
+      ]
+     ],
+     "final_score": [
+      [
+       61020339205247,
+       2
+      ]
+     ],
+     "rage_count": [
+      [
+       196,
+       2
+      ]
+     ],
+     "play_time": [
+      [
+       "03:00",
+       2
+      ]
+     ],
+     "hunter_rank_1": [
+      [
+       20145403940640,
+       1
+      ],
+      [
+       20145409940640,
+       1
+      ]
+     ],
+     "hunter_rank_2": [
+      [
+       4319075283715,
+       2
+      ]
+     ],
+     "hunter_rank_3": [
+      [
+       1344009411279,
+       2
+      ]
+     ],
+     "hunter_rank_4": [
+      [
+       737815530472,
+       2
+      ]
+     ],
+     "hunter_rank_5": [
+      [
+       257871714362,
+       2
+      ]
+     ],
+     "hunter_rank_6": [
+      [
+       739666605622,
+       2
+      ]
+     ]
+    },
+    "rc_images": 2,
+    "final_images": 2,
+    "rc_t": {
+     "196": 216
+    },
+    "sequence": {
+     "rage_count": [
+      [
+       216,
+       196
+      ],
+      [
+       217,
+       196
+      ]
+     ],
+     "final_score": [
+      [
+       216,
+       61020339205247
+      ],
+      [
+       217,
+       61020339205247
+      ]
+     ]
+    },
+    "par_t": [
+     [
+      216,
+      {
+       "player_score": 31256219419800,
+       "final_score": 61020339205247,
+       "rage_count": 196,
+       "play_time": "03:00",
+       "hunter_rank_1": 20145403940640,
+       "hunter_rank_2": 4319075283715,
+       "hunter_rank_3": 1344009411279,
+       "hunter_rank_4": 737815530472,
+       "hunter_rank_5": 257871714362,
+       "hunter_rank_6": 739666605622
+      }
+     ],
+     [
+      217,
+      {
+       "player_score": 31256219419800,
+       "final_score": 61020339205247,
+       "rage_count": 196,
+       "play_time": "03:00",
+       "hunter_rank_1": 20145409940640,
+       "hunter_rank_2": 4319075283715,
+       "hunter_rank_3": 1344009411279,
+       "hunter_rank_4": 737815530472,
+       "hunter_rank_5": 257871714362,
+       "hunter_rank_6": 739666605622
+      }
+     ]
+    ],
+    "t_debut": 216,
+    "t_fin": 217,
+    "elements_hud_images": [
+     [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     [
+      "wind",
+      "dark",
+      "wind"
+     ],
+     [
+      "wind",
+      null,
+      "wind"
+     ],
+     [
+      "wind",
+      null,
+      "wind"
+     ],
+     [
+      "wind",
+      null,
+      "wind"
+     ]
+    ],
+    "elements_hud": [
+     "wind",
+     "dark",
+     "wind",
+     "wind",
+     "dark",
+     "wind",
+     "wind",
+     "dark",
+     "wind",
+     "wind",
+     "wind",
+     "wind",
+     "wind",
+     "wind",
+     "wind"
+    ],
+    "hud_rage_count": null
+   },
+   "notes": [
+    "écart OCR zone/image : rage_count",
+    "somme exacte par gabarits de chiffres : Final Score 61020339205247 (1 combinaison exacte)",
+    "lecture fusionnée (2 images)",
+    "boss non contrôlé"
+   ]
+  },
+  {
+   "video_id": "sLWfgJY5cpw",
+   "channel_id": "UCQtYfW7nKdHB0GIVUfVhx4A",
+   "channel_title": "WERAD",
+   "published_at": "2026-12-12T14:13:35Z",
+   "lang": "ko",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": null,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 224,
+   "stage": null,
+   "team": 1,
+   "score": 203,
+   "score_source": "record",
+   "exact": false,
+   "confidence": "a_verifier",
+   "detail": {
+    "damage_exact": false,
+    "damage_step": null,
+    "total_score": 146250284521534,
+    "total_rage_count": 999,
+    "challenge_count": 2,
+    "time_left": "4d"
+   },
+   "notes": [
+    "écart OCR zone/image : total_score",
+    "contrôle Personal Record : Total Rage Count ≠ somme des RC des groupes joués (ou illisible)"
+   ]
+  },
+  {
+   "video_id": "sLWfgJY5cpw",
+   "channel_id": "UCQtYfW7nKdHB0GIVUfVhx4A",
+   "channel_title": "WERAD",
+   "published_at": "2026-12-12T14:13:35Z",
+   "lang": "ko",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": null,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 224,
+   "stage": null,
+   "team": 2,
+   "score": 196,
+   "score_source": "record",
+   "exact": false,
+   "confidence": "a_verifier",
+   "detail": {
+    "damage_exact": false,
+    "damage_step": null,
+    "total_score": 146250284521534,
+    "total_rage_count": 999,
+    "challenge_count": 2,
+    "time_left": "4d"
+   },
+   "notes": [
+    "écart OCR zone/image : total_score",
+    "contrôle Personal Record : Total Rage Count ≠ somme des RC des groupes joués (ou illisible)"
+   ]
+  },
+  {
+   "video_id": "yk7_o-t811I",
+   "channel_id": "UCxldiYWaZHULXjH0MBqZBKQ",
+   "channel_title": "mitchell leveling",
+   "published_at": "2026-12-12T14:38:40Z",
+   "lang": "en",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": null,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 180,
+   "stage": null,
+   "team": null,
+   "score": null,
+   "score_source": null,
+   "exact": false,
+   "confidence": "a_verifier",
+   "detail": {
+    "ecran": "combat",
+    "hud_points": null,
+    "chrono_hud": 4.09,
+    "separateur_perdu": false,
+    "hud_rage_count": 164,
+    "elements_hud": [
+     "fire",
+     "fire",
+     "fire"
+    ],
+    "t_debut": 50,
+    "t_fin": 180,
+    "elements_hud_par_t": {
+     "50": [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     "60": [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     "70": [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     "180": [
+      "fire",
+      "fire",
+      "fire"
+     ]
+    }
+   },
+   "notes": [
+    "HUD : Boss Rage Count x164, chrono 4.09"
+   ]
+  },
+  {
+   "video_id": "yk7_o-t811I",
+   "channel_id": "UCxldiYWaZHULXjH0MBqZBKQ",
+   "channel_title": "mitchell leveling",
+   "published_at": "2026-12-12T14:38:40Z",
+   "lang": "en",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": null,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 182,
+   "stage": null,
+   "team": null,
+   "score": null,
+   "score_source": null,
+   "exact": false,
+   "confidence": "a_verifier",
+   "detail": {
+    "ecran": "combat",
+    "hud_points": 43071612942787,
+    "chrono_hud": 25.81,
+    "separateur_perdu": true,
+    "hud_rage_count": 164,
+    "elements_hud": [
+     "fire",
+     "fire",
+     "fire"
+    ],
+    "t_debut": 182,
+    "t_fin": 182,
+    "elements_hud_par_t": {
+     "182": [
+      "fire",
+      "fire",
+      "fire"
+     ]
+    }
+   },
+   "notes": [
+    "HUD : Boss Rage Count x164, chrono 25.81"
+   ]
   }
  ],
  "processed": {
-  "OTjP-hhNj6U": {
+  "sLWfgJY5cpw": {
    "week": "2026-12-10",
-   "channel_id": "UCpumN785NVCPhvCN-l_3FiA",
-   "published_at": "2026-12-12T02:20:12Z",
+   "channel_id": "UCQtYfW7nKdHB0GIVUfVhx4A",
+   "published_at": "2026-12-12T14:13:35Z",
    "first_seen": "2026-12-12",
    "updated_at": "2026-12-12",
    "last_tri": 4,
-   "status": "en_cours",
+   "status": "termine",
    "modes": [
     "gb"
    ],
@@ -86,47 +554,147 @@
      1080
     ],
     "ecran_jeu": true,
-    "hud_suite": [],
+    "hud_suite": [
+     201
+    ],
     "palier_suite": [],
     "results_lus": [],
-    "results_vides": [
-     [
-      186,
-      216
-     ]
+    "fin_dense": true,
+    "balayage": true,
+    "hud_amont": [
+     216
     ],
+    "tri3": "fait",
+    "date": "2026-12-12",
+    "tri4": "fait"
+   }
+  },
+  "yk7_o-t811I": {
+   "week": "2026-12-10",
+   "channel_id": "UCxldiYWaZHULXjH0MBqZBKQ",
+   "published_at": "2026-12-12T14:38:40Z",
+   "first_seen": "2026-12-12",
+   "updated_at": "2026-12-12",
+   "last_tri": 4,
+   "status": "en_cours",
+   "modes": [
+    "gb"
+   ],
+   "pc_needed": false,
+   "regles": 21,
+   "pc": {
+    "tri2": "fait",
+    "image_taille": [
+     1280,
+     714
+    ],
+    "hud_suite": [
+     180
+    ],
+    "palier_suite": [],
+    "results_lus": [],
     "fin_dense": true,
     "balayage": true,
     "hud_amont": [],
     "tri3": "fait",
     "date": "2026-12-12",
-    "tri4": "fait",
-    "libelles_inconnus": "zh"
+    "ecran_jeu": true,
+    "results_vides": [
+     [
+      180,
+      210
+     ]
+    ],
+    "tri4": "fait"
    }
   }
  },
  "fichiers_logs_ocr": [
-  "OTjP-hhNj6U_balayage_102_gb_combat_incertain.txt",
-  "OTjP-hhNj6U_balayage_117_gb_combat_incertain.txt",
-  "OTjP-hhNj6U_balayage_129_gb_combat_incertain.txt",
-  "OTjP-hhNj6U_balayage_132_gb_combat_incertain.txt",
-  "OTjP-hhNj6U_balayage_135_gb_combat_incertain.txt",
-  "OTjP-hhNj6U_balayage_141_gb_combat_incertain.txt",
-  "OTjP-hhNj6U_balayage_150_gb_combat_incertain.txt",
-  "OTjP-hhNj6U_balayage_174_gb_combat_incertain.txt",
-  "OTjP-hhNj6U_balayage_177_gb_combat_incertain.txt",
-  "OTjP-hhNj6U_balayage_180_gb_combat_incertain.txt",
-  "OTjP-hhNj6U_balayage_183_gb_combat_incertain.txt",
-  "OTjP-hhNj6U_balayage_186_gb_combat_incertain.txt",
-  "OTjP-hhNj6U_balayage_48_gb_combat_incertain.txt",
-  "OTjP-hhNj6U_balayage_63_gb_combat_incertain.txt",
-  "OTjP-hhNj6U_balayage_75_gb_combat_incertain.txt",
-  "OTjP-hhNj6U_balayage_9_gb_combat_incertain.txt",
-  "OTjP-hhNj6U_recherche_187_gb_combat_incertain.txt",
-  "OTjP-hhNj6U_recherche_198_gb_combat_incertain.txt"
+  "sLWfgJY5cpw_balayage_120_gb_combat_incertain.txt",
+  "sLWfgJY5cpw_balayage_123_gb_combat_incertain.txt",
+  "sLWfgJY5cpw_balayage_129_gb_combat_incertain.txt",
+  "sLWfgJY5cpw_balayage_138_gb_combat_incertain.txt",
+  "sLWfgJY5cpw_balayage_144_gb_combat_incertain.txt",
+  "sLWfgJY5cpw_balayage_153_gb_combat_incertain.txt",
+  "sLWfgJY5cpw_balayage_165_gb_combat_incertain.txt",
+  "sLWfgJY5cpw_balayage_180_gb_combat_incertain.txt",
+  "sLWfgJY5cpw_balayage_183_gb_combat_incertain.txt",
+  "sLWfgJY5cpw_balayage_189_gb_combat_incertain.txt",
+  "sLWfgJY5cpw_balayage_192_gb_combat_incertain.txt",
+  "sLWfgJY5cpw_balayage_198_gb_combat_incertain.txt",
+  "sLWfgJY5cpw_balayage_201_gb_combat_incertain.txt",
+  "sLWfgJY5cpw_balayage_216_gb_results_partiel.txt",
+  "sLWfgJY5cpw_balayage_27_gb_combat_incertain.txt",
+  "sLWfgJY5cpw_balayage_30_gb_combat_incertain.txt",
+  "sLWfgJY5cpw_balayage_39_gb_combat_incertain.txt",
+  "sLWfgJY5cpw_balayage_69_gb_combat_incertain.txt",
+  "sLWfgJY5cpw_balayage_75_gb_combat_incertain.txt",
+  "sLWfgJY5cpw_balayage_90_gb_combat_incertain.txt",
+  "sLWfgJY5cpw_balayage_93_gb_combat_incertain.txt",
+  "sLWfgJY5cpw_hud_amont_186_gb_combat_incertain.txt",
+  "sLWfgJY5cpw_hud_amont_188_gb_combat_incertain.txt",
+  "sLWfgJY5cpw_hud_amont_189_gb_combat_incertain.txt",
+  "sLWfgJY5cpw_hud_amont_190_gb_combat_incertain.txt",
+  "sLWfgJY5cpw_hud_amont_193_gb_combat_incertain.txt",
+  "sLWfgJY5cpw_hud_amont_194_gb_combat_incertain.txt",
+  "sLWfgJY5cpw_hud_amont_195_gb_combat_incertain.txt",
+  "sLWfgJY5cpw_hud_amont_197_gb_combat_incertain.txt",
+  "sLWfgJY5cpw_hud_amont_199_gb_combat_incertain.txt",
+  "sLWfgJY5cpw_hud_amont_200_gb_combat_incertain.txt",
+  "sLWfgJY5cpw_hud_amont_202_gb_combat_incertain.txt",
+  "sLWfgJY5cpw_recherche_216_gb_results_partiel.txt",
+  "sLWfgJY5cpw_recherche_217_gb_results_partiel.txt",
+  "sLWfgJY5cpw_recherche_224_gb_record.txt",
+  "sLWfgJY5cpw_suite_hud_202_gb_combat_incertain.txt",
+  "sLWfgJY5cpw_tri3_8_gb_combat_incertain.txt",
+  "sLWfgJY5cpw_tri4_150_gb_combat_incertain.txt",
+  "sLWfgJY5cpw_tri4_90_gb_combat_incertain.txt",
+  "yk7_o-t811I_balayage_102_gb_combat_incertain.txt",
+  "yk7_o-t811I_balayage_105_gb_combat_incertain.txt",
+  "yk7_o-t811I_balayage_108_gb_combat_incertain.txt",
+  "yk7_o-t811I_balayage_126_gb_combat_incertain.txt",
+  "yk7_o-t811I_balayage_129_gb_combat_incertain.txt",
+  "yk7_o-t811I_balayage_141_gb_combat_incertain.txt",
+  "yk7_o-t811I_balayage_144_gb_combat_incertain.txt",
+  "yk7_o-t811I_balayage_147_gb_combat_incertain.txt",
+  "yk7_o-t811I_balayage_150_gb_combat_incertain.txt",
+  "yk7_o-t811I_balayage_156_gb_combat_incertain.txt",
+  "yk7_o-t811I_balayage_165_gb_combat_incertain.txt",
+  "yk7_o-t811I_balayage_168_gb_combat_incertain.txt",
+  "yk7_o-t811I_balayage_171_gb_combat_incertain.txt",
+  "yk7_o-t811I_balayage_174_gb_combat_incertain.txt",
+  "yk7_o-t811I_balayage_186_gb_combat_incertain.txt",
+  "yk7_o-t811I_balayage_18_gb_combat_incertain.txt",
+  "yk7_o-t811I_balayage_195_gb_combat_incertain.txt",
+  "yk7_o-t811I_balayage_21_gb_combat_incertain.txt",
+  "yk7_o-t811I_balayage_237_gb_record.txt",
+  "yk7_o-t811I_balayage_240_gb_record.txt",
+  "yk7_o-t811I_balayage_51_gb_combat_incertain.txt",
+  "yk7_o-t811I_balayage_63_gb_combat_incertain.txt",
+  "yk7_o-t811I_balayage_84_gb_combat_incertain.txt",
+  "yk7_o-t811I_balayage_90_gb_combat_incertain.txt",
+  "yk7_o-t811I_balayage_93_gb_combat_incertain.txt",
+  "yk7_o-t811I_balayage_99_gb_combat_incertain.txt",
+  "yk7_o-t811I_recherche_186_gb_combat_incertain.txt",
+  "yk7_o-t811I_recherche_187_gb_combat_incertain.txt",
+  "yk7_o-t811I_recherche_196_gb_combat_incertain.txt",
+  "yk7_o-t811I_recherche_197_gb_combat_incertain.txt",
+  "yk7_o-t811I_recherche_209_gb_combat_incertain.txt",
+  "yk7_o-t811I_tri4_100_gb_combat_incertain.txt",
+  "yk7_o-t811I_tri4_130_gb_combat_incertain.txt",
+  "yk7_o-t811I_tri4_140_gb_combat_incertain.txt",
+  "yk7_o-t811I_tri4_150_gb_combat_incertain.txt",
+  "yk7_o-t811I_tri4_210_gb_combat_incertain.txt",
+  "yk7_o-t811I_tri4_60_gb_combat_incertain.txt"
  ],
  "textes_recherche": {
-  "OTjP-hhNj6U_recherche_187_gb_combat_incertain.txt": "ie ot tv. we =\n\\- mane maak SM lf minnie RN 11812470 (®) iT)\nPOINT». 47,070.090.836,55,. 4 Oe a Ch JG (ole\nBOSSRBRR XI65 a) e) |g Z f; 973 _\n| $\nooh > = __ ARE\nf i + Be r) ‘ No pe 7 v - = Pm]\nIg Hits LAY) : = 3 ae ae ——\\\n{¢ Se t { e ¢ oar f2\n' AN — ects =“ 2 ae\n\n7 | Z I ‘ Csi ei - — | da Z\n\nLi , te J 3 é ; Be icd he SY TAB\n\n= \\ > a : ¥ e _ 4\n\neee a0 Me ‘\na ' >\na = ps\n~ ~ G {f >We ay? eS :\n\nA es 2 NS se Bel! io) Ss\n\n<a ’ 4 A | : os Kes, > { Py G w aa\" 2 aa c\n\n® a me eS en g SS g if S\n",
-  "OTjP-hhNj6U_recherche_198_gb_combat_incertain.txt": "= 1 2 = ‘ - =\nL- “mes ‘peer OSS ay 7181022 © rt il\nPOINT 52928.995.210.328 ¢, oF e wy) ® m @ Srey = fe) 4%\n_ BOSSE x167 WARNING Es 1 a w ,\n\\ ay >. f\nBOSS(EV3BE CEA RU\n= —— < | AR |\nA i 7 ¢ ry; ff a —_— = = 7 a)\nx . 4 oe\n. | 7 = A = * TAB\n\\( Vie 1 oP wo : ——e Pet\n(if ry\" las srt ine al\nta} at .\n] wi Ries ay 25\" ® %) 1 MB ice\n: / 2S ES & CS re A ea 4 u Ro LEFTSHIFT F) =\n. . ain aranT Ta ° \"] Gel ) <<\n> ; ‘ 4585/4900 : a i) Bal Eze\n, <= r | a.\n"
+  "sLWfgJY5cpw_recherche_216_gb_results_partiel.txt": "ee , EE\n1 ㆍ\n플레이어 스코어 , ： |\n『 bie >\nob\n계승자 스코어 _ . 해\n현 터 순 위 걱 도 호\ni> ^ 20,145,403,940,640 5 4 ㆍ\n^ ~ J\n6 wy 4.319,075,283,715\n> ㅣ po sesougan2a ,\nad & Qi rsraissa0.472 로\n' 신기록 aes\n5 aS Al eee 최종 스코어 격노 횟수 (9) ^\n. (글 h = =\n6 \\ S//39.686,609,622 J\nn Bi 61,020,339,205,247 196 Y\n= 다 시 하기 、。 나가기\n",
+  "sLWfgJY5cpw_recherche_217_gb_results_partiel.txt": "플레이어 스코어\nF ele > '\n계승자 스코어 것\nwn 티 { ㅣ Se\n\n헌터 순위 ' > <\n= = >\n\n: ? OE f = 2 y | ~\n737815530472 ae »\n5  , ~ 자오 기수 그 es g\n(Wb Lesoenens72 G19. 339.205.247 만 Y L]\n\n다 시 하기 나가기\n",
+  "sLWfgJY5cpw_recherche_224_gb_record.txt": "< 길 드 보스 ? & = B\n도 」 - 0 - ㅡ\n@ 시 즌 남 은 시 간 4 일 9 시 간 \\ ' 2 개인 기록 2\n. . Dy\na 대 J 총 점 수 도전 횟수 2\nof 보스 정보 \\ ey © 145,250.264,521534 SAL a+ 999\n* alle 》 CN 0 ~ i 181 203 85.227 2\n) SSeS stzese\n에 ： 에거 > ’\nWw 한 7 고) » Wee\n4 0  '% 내 ~ ：\n‘ Py cy gr\n| 새글 re\n1 려 해 「 = =\n… 겨 나 | 182 196 00409\nOe 20 PY See eee\n(aie) uc 0 Peete ja Ne\nyy Nae: 추천 속 섬 ( (oa) | aa\"\n| yA WL) 2 e°\nAB) 격노 보상 x - a 0 = 0 ㆍ\nq SS 1 == _F\n",
+  "yk7_o-t811I_recherche_186_gb_combat_incertain.txt": "> mann. GE wo coon —_ — xB238 BY ) 71 82 ll\n‘| la ge — ’ .\nPoints esmmmanaes OBREE. € Bw @, LES ar.\nBoss Rage Count x165 i Pur aA\nThe boss monster refuses to die and becomes enraged!\n\\ = = bins “Team A_\nof ete SEE ©\n—‘(W3] urs \\ j e. ii, > wei,\n3 i . Fe “w * 7\n—— = = 1 , >t we\n- bd v 4\nif ry nf Sr\nee: OD\nCate BtY -\nbf faa) m\nC7) 2 Sy eae os 3 ~e\nDE TENER RSS! ey 6-0 | ale\n+ Sie ctra2s 2 Nera\nwa Ww.170 264084/266751 S a7) 0)\nWiew Forsih Info ———————— ) KS)\n- 3 1935/6438 - ® rer iB —\n",
+  "yk7_o-t811I_recherche_187_gb_combat_incertain.txt": "LV_ 150. Dargo, the Harn of the Azure Sea =\nae ee | ees © 720.83\nPoints 4527277 6.978 Peo AKI Gl os 6) OEE *@O>\n| Boss Rage Count x165 — = a\nThe boss monster refuses to die and becomes enraged!\n. = o “Team A_\n‘ our)\nGy Was ©\n192 u11s fe ¥ der,\ny/ P Y A ae)\nNd p= C6\n— J a a c \") ~~\nPCRS See 127 ye ) Fy\nSS oe eo ene ® ©} 16\ncP shu@2A7to te No eo\n= Ww.170 261417/266751 a) oI)\new Formation te ———————— “! KS\n- : 1864/6438 - & te S—7\n",
+  "yk7_o-t811I_recherche_196_gb_combat_incertain.txt": "4 want SE wv Ss > 5 G4 * il}\n: re _——— .\nPoints aremseNa eS Wes A wa SSS on * fol an\n| Boss Rage Count x166 1 , ae\n2 The boss monster refuses to die and becomes enraged!\nWwe a ——g GS | a _Team A_\nee wg i rs Ao\nAW | tp: fpf —* < ay ®\nHd) ake a ii o e GR” a\nt @ — 27 Ph a I ag ee), \"@\ny ~e 592956/592956 ’ e -\nwa =e an ‘Fini }\nView Formation Info 2 2508/3700 = salen Ww) e_\n",
+  "yk7_o-t811I_recherche_197_gb_combat_incertain.txt": "Points pms Ts ( Sr a fe) a Bry rs Of\n|_Boss Rage Count) ee oA Mii \\ | Ce\neC __The boss monster refuses to die and becomes efiraged!\nBT P a 8 wa SW em\na SSxLAAQSX L 6c, Ws\n_ vf _582956/592956 0) Coss o)\n",
+  "yk7_o-t811I_recherche_209_gb_combat_incertain.txt": "vo ach eet ier d —_ —\nx mt Sm : vl oe EE3Z7¢ 4 © ' 14 We\n. be = = - = .\nPoints 51050 ma *SOuUnRga , OB F ! y\nBoss Rage Count Ze WARNING ; kt eee ® velit\nThe boss monster refuS#3 0 die and becomes enraged! ~ ow VX \"\nae > sere a tema”\nGuts . A ee a ea Py,\nmae \"a +) f : oo\n7 un, Se\n[Nee lS, \\ .\n\\ mm “ J ud he, & Defense Decrease ay £\n+) weistiaceo, ae wo°W2\na Ww. = 26i217/26675) 10, <)> <\nView Formation Info q “ = — ~ \\ ~~ w / &\n"
  }
 }
