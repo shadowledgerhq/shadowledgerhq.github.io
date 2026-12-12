@@ -2,7 +2,7 @@
 
 **À corriger :** pc perso muet : passage de 08:00 manqué (dernier signe 12/12 00:00 (Paris)) ; sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat ; pc lycée muet : passage de 11:00 manqué (dernier signe 11/12 13:00 (Paris)) ; sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat
 
-_Mis à jour le 12/12 12:08 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 12/12 12:55 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
 - Dernière activité : 12/12 00:00 (il y a 12 h)
@@ -23,9 +23,9 @@ _Mis à jour le 12/12 12:08 (Paris). Page automatique : ne pas modifier. Guide :
 - Erreurs du dernier passage : aucune
 
 ## pc boulot (renfort)
-- Dernière activité : 12/12 12:01 (il y a 6 min)
+- Dernière activité : 12/12 12:55 (il y a 0 min)
 - Prochain passage attendu : 12/12 14:00 (Paris)
-- Dernier passage : début 12/12 12:01, fin 12/12 12:04 (Paris) ; poussé sur GitHub : oui
+- Dernier passage : début 12/12 12:55, fin 12/12 12:55 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 0 ; lues 0 — rien lu : file vide (aucune vidéo à lire)
 - Erreurs du dernier passage : aucune
 
