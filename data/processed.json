@@ -19544,13 +19544,30 @@
     "published_at": "2026-12-12T13:10:16Z",
     "first_seen": "2026-12-12",
     "updated_at": "2026-12-12",
-    "last_tri": 1,
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
-    "regles": 21
+    "pc_needed": false,
+    "regles": 21,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        608,
+        1080
+      ],
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "fin_dense": true,
+      "balayage": true,
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-12",
+      "tri4": "fait",
+      "libelles_inconnus": "pt"
+    }
   },
   "vqdX6s2D_cc": {
     "week": "2026-12-10",
