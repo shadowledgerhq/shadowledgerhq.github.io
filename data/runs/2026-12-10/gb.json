@@ -276,7 +276,7 @@
     "exact": true,
     "confidence": "sur",
     "rank": 6,
-    "notes": "écart OCR zone/image : player_score; écart OCR zone/image : stage; écart OCR zone/image : play_time; écart OCR zone/image : final_score; écart OCR zone/image : rage_count; somme exacte par gabarits de chiffres : Final Score 30909217392234 (1 combinaison exacte); lecture fusionnée (11 images); RC cohérent avec les dégâts (attendu ≈ 184); une seule run",
+    "notes": "écart OCR zone/image : player_score; écart OCR zone/image : stage; écart OCR zone/image : play_time; écart OCR zone/image : final_score; écart OCR zone/image : rage_count; somme exacte par gabarits de chiffres : Final Score 30909217392234 (1 combinaison exacte); lecture fusionnée (11 images); RC cohérent avec les dégâts (attendu ≈ 185); une seule run",
     "runs_detail": [
       {
         "video_id": "ESCfpSiU20Y",
@@ -499,6 +499,48 @@
         "score_source": "titre",
         "exact": false,
         "damage": 61200000000000,
+        "damage_exact": false,
+        "damage_lu": false,
+        "element": null,
+        "element_source": null
+      }
+    ]
+  },
+  {
+    "run_id": "gb-2026-12-10-OTjP-hhNj6U",
+    "week": "2026-12-10",
+    "mode": "gb",
+    "channel_id": "UCpumN785NVCPhvCN-l_3FiA",
+    "player": "𐐂露依Rui ルイ 𐐚",
+    "channel": "𐐂露依Rui ルイ 𐐚",
+    "video_id": "OTjP-hhNj6U",
+    "video_ids": [
+      "OTjP-hhNj6U"
+    ],
+    "published_at": "2026-12-12T03:20:12+01:00",
+    "lang": "zh",
+    "score": {
+      "total": 195,
+      "runs": [
+        195
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "titre",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "score provisoire (titre) : 195 RC; RC cohérent avec les dégâts (attendu ≈ 195); une seule run trouvée",
+    "runs_detail": [
+      {
+        "video_id": "OTjP-hhNj6U",
+        "published_at": "2026-12-12T03:20:12+01:00",
+        "t": null,
+        "stage": null,
+        "team": null,
+        "score_source": "titre",
+        "exact": false,
+        "damage": 55780000000000,
         "damage_exact": false,
         "damage_lu": false,
         "element": null,

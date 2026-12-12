@@ -1,8 +1,8 @@
-# Rapport — semaine 2026-12-10 — passage classement — 2026-12-12 00:08 (Paris)
+# Rapport — semaine 2026-12-10 — passage midi — 2026-12-12 03:57 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
-## Passage pc-daily — 2026-12-11 18:26 (Paris)
+## Passage pc-daily — 2026-12-12 00:00 (Paris)
 
 - Top 10 couvert : oui (0 vidéo candidate au top 10 restante)
 - **Passage complet : oui**
@@ -15,13 +15,16 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Sous-titres en attente : 1 avant la règle → 0 après (1 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : uuP7rEmoVok · Willian · aucun Results lu · 196 RC à vérifier · score provisoire (titre) : 196RC
 
-- Semaine : 7 en cours (dont 0 pour le PC), 16 terminée(s), 71 rejetée(s)
-- Classements : gb 12, poc 2
+- Quota : 1558 unités
+- Ce passage : 18 vidéo(s) nouvelle(s), 2 rejetée(s), 1 score(s) provisoire(s)
+- Semaine : 25 en cours (dont 18 pour le PC), 16 terminée(s), 73 rejetée(s)
+- Classements : gb 13, poc 2
 
-## À vérifier (7)
+## À vérifier (8)
 - gb · not rimuru play · 361 · NMwiWHpZmgw · format non standard; RC rejeté du vote (inférieur au RC du HUD 157) : 4; lecture fusionnée (12 images); conflit de lecture : player_score; RC cohérent avec les dégâts (attendu ≈ 181); boss différent : the Horn c E ‘ : ’ F; RC rejeté du vote (inférieur au RC du HUD 155) : 2; Final Score implausible écarté : 24473; lecture fusionnée (9 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; RC cohérent avec les dégâts (attendu ≈ 180); groupes distingués par le titre (Wind / Fire)
 - gb · Eden(이든) · 351 · mQb2iDORUmM · somme exacte par gabarits de chiffres : Final Score 21235705069627 (1 combinaison exacte); lecture fusionnée (3 images); contrôle GB : Successor Score illisible; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; RC cohérent avec les dégâts (attendu ≈ 178); RC rejeté du vote (hors courbe dégâts, attendu ≈ 170) : 173; conflit final_score départagé par le HUD (13842806437629); somme exacte par gabarits de chiffres : Final Score 15842806437629 (1 combinaison exacte); lecture fusionnée (2 images); somme corrigée : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Rage Count lu sur une seule image; RC cohérent avec les dégâts (attendu ≈ 173); élément associé titre + chasseurs
 - gb · Willian · 196 · uuP7rEmoVok · score provisoire (titre) : 196RC; description : 198RC; RC cohérent avec les dégâts (attendu ≈ 197); une seule run trouvée
+- gb · 𐐂露依Rui ルイ 𐐚 · 195 · OTjP-hhNj6U · score provisoire (titre) : 195 RC; RC cohérent avec les dégâts (attendu ≈ 195); une seule run trouvée
 - gb · LOST AJ · 189 · 0EfX6y_4l28 · écart OCR zone/image : stage; écart OCR zone/image : rage_count; contrôle GB : Successor Score illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; RC cohérent avec les dégâts (attendu ≈ 189); groupe 2 d'après le Personal Record (RC égal); une seule run trouvée
 - gb · Raju Bhai  777 · 126 · ueaC--L7nHk · format non standard; Final Score implausible écarté : 1417557465; lecture fusionnée (11 images); compteur animé; conflit de lecture : player_score; une seule run trouvée; écart improbable : à confirmer par l'écran
 - poc · SNG · 16910000 · 67kcsl2I3A8 · palier et % du titre
@@ -38,5 +41,4 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- uuP7rEmoVok : libellés en inconnus ou écran Results absent (langue en gérée) (aucun écran GB reconnu)
-- 7 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- rien
