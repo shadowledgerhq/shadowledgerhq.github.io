@@ -19437,17 +19437,32 @@
     "published_at": "2026-12-12T03:00:38Z",
     "first_seen": "2026-12-12",
     "updated_at": "2026-12-12",
-    "last_tri": 1,
-    "status": "en_cours",
+    "last_tri": 3,
+    "status": "rejete",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
-    "hors_sujet_probable": true,
     "notes": [
       "actualités probables (titre)"
-    ]
+    ],
+    "pc": {
+      "tri2": "fait",
+      "decision_tri3": {
+        "video_min": 15.3,
+        "telechargement_s": 35
+      },
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "libelles_inconnus_t": [],
+      "rejet": "actualites",
+      "tri3": "fait",
+      "tri4": "inutile",
+      "date": "2026-12-12"
+    }
   },
   "JxmAC8N-xDU": {
     "week": "2026-12-10",
