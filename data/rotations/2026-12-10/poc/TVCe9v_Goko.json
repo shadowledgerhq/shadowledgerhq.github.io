@@ -1,0 +1,61 @@
+{
+  "spec": 1,
+  "video_id": "TVCe9v_Goko",
+  "week": "2026-12-10",
+  "mode": "poc",
+  "gate": null,
+  "run_id": "poc-2026-12-10-TVCe9v_Goko",
+  "runs": [
+    {
+      "run_index": 1,
+      "run_start_t": 344.5,
+      "run_end_t": 357.0,
+      "duration_s": 12.5,
+      "events": [
+        {
+          "t": 345.0,
+          "t_run": 0.5,
+          "hunter": "inconnu",
+          "slot": "tag",
+          "skill_id": null,
+          "trigger": "inconnu",
+          "cooldown_read": null,
+          "t_game": null,
+          "source": "portrait",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 353.0,
+          "t_run": 8.5,
+          "hunter": "inconnu",
+          "slot": "tag",
+          "skill_id": null,
+          "trigger": "inconnu",
+          "cooldown_read": null,
+          "t_game": null,
+          "source": "portrait",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 355.5,
+          "t_run": 11.0,
+          "hunter": "sjw",
+          "slot": "sjw_skill_2",
+          "skill_id": null,
+          "trigger": null,
+          "cooldown_read": 9.0,
+          "t_game": null,
+          "source": "hud-recharge",
+          "confidence": "a_verifier"
+        }
+      ],
+      "limites": [
+        "bornes-incertaines",
+        "essais-precedents",
+        "chasseurs-inconnus"
+      ],
+      "sans_hud_s": 6.5,
+      "recharges_entamees": 1
+    }
+  ]
+}
