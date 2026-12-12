@@ -2,17 +2,17 @@
 
 **À corriger :** pc lycée muet : passage de 23:00 manqué (dernier signe 11/12 13:00 (Paris)) ; sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat
 
-_Mis à jour le 12/12 00:09 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 12/12 08:12 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
-- Dernière activité : 12/12 00:00 (il y a 8 min)
-- Prochain passage attendu : 12/12 08:00 (Paris)
+- Dernière activité : 12/12 00:00 (il y a 8 h)
+- Prochain passage attendu : 12/12 16:00 (Paris)
 - Dernier passage : début 12/12 00:00, fin 12/12 00:08 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 3 ; lues 1 ; prises par un autre PC 2
 - Erreurs du dernier passage : aucune
 
 ## pc lycée (renfort)
-- Dernière activité : 11/12 13:00 (il y a 11 h)
+- Dernière activité : 11/12 13:00 (il y a 19 h)
 - Prochain passage attendu : 12/12 09:00 (Paris)
 - **Muet** : 5 passage(s) attendu(s) sans signe (dernier attendu 11/12 23:00) ; dernier signe 11/12 13:00 (Paris).
 - À faire sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat.
@@ -21,10 +21,10 @@ _Mis à jour le 12/12 00:09 (Paris). Page automatique : ne pas modifier. Guide :
 - Erreurs du dernier passage : aucune
 
 ## pc boulot (renfort)
-- Dernière activité : 11/12 20:00 (il y a 4 h)
-- Prochain passage attendu : 12/12 08:00 (Paris)
-- Dernier passage : début 11/12 20:00, fin 11/12 21:16 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 26 ; lues 11 ; écartées sans téléchargement 14
+- Dernière activité : 12/12 08:00 (il y a 12 min)
+- Prochain passage attendu : 12/12 10:00 (Paris)
+- Dernier passage : début 12/12 08:00, fin 12/12 08:11 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 20 ; lues 3 ; écartées sans téléchargement 17
 - Erreurs du dernier passage : aucune
 
 ## Verrous
