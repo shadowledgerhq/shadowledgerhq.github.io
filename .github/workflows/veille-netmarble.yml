@@ -3,11 +3,21 @@
 # et il n'y avait qu'un créneau par demi-journée. Désormais : toutes les 2 h (cron « 15 */2 »), sans filtre de créneau ; la veille est idempotente
 # (elle ne compare que les identifiants de notes), donc un cron sauté est rattrapé 2 h plus tard. Gratuit : Playwright.
 # Une nouvelle note s'inscrit dans data/veille/a_traiter.md ; la discussion 9 la lit à la reprise.
+# 12/12 : cause racine du 2e échec (aucun run planifié entre le 11/12 18:35Z et le 12/12 07:34Z, alors que le cron 2 h était mergé) : GitHub
+# n'a lancé AUCUN cron de ce dépôt pendant ~13 h (ni veille, ni daily « 17 * * * * », ni alerte « 37 * * * * » ; seuls 3 « midi » arrivés avec 15 h de retard).
+# Le cron seul n'est donc pas fiable. Déclencheurs de secours, sans cron : fin d'un workflow qui tourne souvent (fusion auto des passages PC,
+# midi, daily) + push sur main. Une étape « Garde » sort aussitôt si etat.json a moins de 100 min : pas de surcoût quand les crons marchent.
 name: Veille Netmarble
 
 on:
   schedule:
     - cron: "15 */2 * * *"
+  workflow_run:
+    workflows: ["Fusion automatique des branches Claude", "Passage de midi", "Passage quotidien"]
+    types: [completed]
+  push:
+    branches: [main]
+    paths: ["data/runs/**", "data/lectures_images.json"]
   workflow_dispatch:
 
 permissions:
@@ -25,20 +35,40 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+      - name: Garde (veille faite il y a moins de 100 min ?)
+        id: garde
+        run: |
+          python3 - <<'PY'
+          import json, os, datetime
+          frais = False
+          if os.environ.get("GITHUB_EVENT_NAME") in ("workflow_run", "push"):
+              try:
+                  t = datetime.datetime.fromisoformat(json.load(open("data/veille/etat.json"))["verifie_le"])
+                  frais = (datetime.datetime.now(datetime.timezone.utc) - t) < datetime.timedelta(minutes=100)
+              except Exception:
+                  pass
+          open(os.environ["GITHUB_OUTPUT"], "a").write("passer=%s\n" % ("oui" if frais else "non"))
+          print("passer =", frais)
+          PY
       - uses: actions/setup-python@v5
+        if: steps.garde.outputs.passer != 'oui'
         with:
           python-version: "3.12"
       - name: Installer Playwright
+        if: steps.garde.outputs.passer != 'oui'
         run: |
           pip install playwright
           playwright install --with-deps chromium
       - name: Lire le forum
+        if: steps.garde.outputs.passer != 'oui'
         run: python3 tools/veille_netmarble.py
       - name: Lire slagate.com
+        if: steps.garde.outputs.passer != 'oui'
         id: slagate
         continue-on-error: true      # le forum est quand même enregistré ; l'échec est noté dans data/veille/etat.json et la veille finit en rouge
         run: python3 tools/veille_slagate.py
       - name: Noter l'état de la veille
+        if: steps.garde.outputs.passer != 'oui'
         env:
           SLAGATE: ${{ steps.slagate.outcome }}
         run: |
@@ -51,6 +81,7 @@ jobs:
           print(etat)
           PY
       - name: Commit et push
+        if: steps.garde.outputs.passer != 'oui'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -64,7 +95,7 @@ jobs:
           done
           exit 1
       - name: Signaler un échec de slagate
-        if: steps.slagate.outcome != 'success'
+        if: steps.garde.outputs.passer != 'oui' && steps.slagate.outcome != 'success'
         run: |
           echo "::error::Lecture de slagate.com en échec (voir l'étape « Lire slagate.com »). Le forum Netmarble est enregistré."
           exit 1
