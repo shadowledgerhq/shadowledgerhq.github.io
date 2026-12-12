@@ -8834,17 +8834,414 @@
     "damage": null,
     "gate": null,
     "hunter_mode": null,
-    "t": null,
+    "t": 90,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat_sans_chrono",
+      "hud_points": 22429849357801,
+      "hud_rage_count": 155,
+      "separateur_perdu": false,
+      "elements_hud": [
+        "wind",
+        "dark",
+        "wind"
+      ]
+    },
+    "notes": []
+  },
+  {
+    "video_id": "sLWfgJY5cpw",
+    "channel_id": "UCQtYfW7nKdHB0GIVUfVhx4A",
+    "channel_title": "WERAD",
+    "published_at": "2026-12-12T14:13:35Z",
+    "lang": "ko",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 7911895199158,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 201,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat",
+      "hud_points": 7911895199158,
+      "chrono_hud": 2.95,
+      "separateur_perdu": false,
+      "hud_rage_count": null,
+      "elements_hud": [
+        "wind",
+        null,
+        "wind"
+      ],
+      "t_debut": 140,
+      "t_fin": 201,
+      "elements_hud_par_t": {
+        "140": [
+          "wind",
+          "dark",
+          "wind"
+        ],
+        "180": [
+          "wind",
+          "dark",
+          "wind"
+        ],
+        "187": [
+          "wind",
+          null,
+          "wind"
+        ],
+        "198": [
+          "wind",
+          null,
+          "wind"
+        ],
+        "201": [
+          "wind",
+          null,
+          "wind"
+        ]
+      },
+      "damage_exact": false,
+      "damage_source": "hud"
+    },
+    "notes": [
+      "HUD : Boss Rage Count xNone, chrono 2.95"
+    ]
+  },
+  {
+    "video_id": "sLWfgJY5cpw",
+    "channel_id": "UCQtYfW7nKdHB0GIVUfVhx4A",
+    "channel_title": "WERAD",
+    "published_at": "2026-12-12T14:13:35Z",
+    "lang": "ko",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 61020339205247,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 216,
     "stage": null,
     "team": null,
     "score": 196,
-    "score_source": "titre",
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": true,
+      "play_time": "03:00",
+      "new_record": false,
+      "player_score": 31256219419800,
+      "hunter_ranks": [
+        20145403940640,
+        4319075283715,
+        1344009411279,
+        737815530472,
+        257871714362,
+        39666609622
+      ],
+      "hunter_ranks_lus": 6,
+      "n_images": 2,
+      "successor_score": 2920277295357,
+      "successeur_present": true,
+      "gabarits": {
+        "player_score": [
+          31256219419800
+        ],
+        "hunter_rank_1": [
+          20145403940640
+        ],
+        "hunter_rank_2": [
+          319075283715,
+          4319075283715
+        ],
+        "hunter_rank_3": [
+          1344009411279
+        ],
+        "hunter_rank_5": [
+          257871714362
+        ],
+        "hunter_rank_6": [
+          39666609622
+        ],
+        "final_score": [
+          61020339205247
+        ],
+        "successor_score": [
+          2920277295357
+        ],
+        "hunter_rank_4": [
+          737815530472
+        ]
+      },
+      "rc_texte": [
+        196,
+        198
+      ],
+      "duree_video_s": 291,
+      "votes": {
+        "player_score": [
+          [
+            31256219419800,
+            2
+          ]
+        ],
+        "final_score": [
+          [
+            61020339205247,
+            2
+          ]
+        ],
+        "rage_count": [
+          [
+            196,
+            2
+          ]
+        ],
+        "play_time": [
+          [
+            "03:00",
+            2
+          ]
+        ],
+        "hunter_rank_1": [
+          [
+            20145403940640,
+            1
+          ],
+          [
+            20145409940640,
+            1
+          ]
+        ],
+        "hunter_rank_2": [
+          [
+            4319075283715,
+            2
+          ]
+        ],
+        "hunter_rank_3": [
+          [
+            1344009411279,
+            2
+          ]
+        ],
+        "hunter_rank_4": [
+          [
+            737815530472,
+            2
+          ]
+        ],
+        "hunter_rank_5": [
+          [
+            257871714362,
+            2
+          ]
+        ],
+        "hunter_rank_6": [
+          [
+            739666605622,
+            2
+          ]
+        ]
+      },
+      "rc_images": 2,
+      "final_images": 2,
+      "rc_t": {
+        "196": 216
+      },
+      "sequence": {
+        "rage_count": [
+          [
+            216,
+            196
+          ],
+          [
+            217,
+            196
+          ]
+        ],
+        "final_score": [
+          [
+            216,
+            61020339205247
+          ],
+          [
+            217,
+            61020339205247
+          ]
+        ]
+      },
+      "par_t": [
+        [
+          216,
+          {
+            "player_score": 31256219419800,
+            "final_score": 61020339205247,
+            "rage_count": 196,
+            "play_time": "03:00",
+            "hunter_rank_1": 20145403940640,
+            "hunter_rank_2": 4319075283715,
+            "hunter_rank_3": 1344009411279,
+            "hunter_rank_4": 737815530472,
+            "hunter_rank_5": 257871714362,
+            "hunter_rank_6": 739666605622
+          }
+        ],
+        [
+          217,
+          {
+            "player_score": 31256219419800,
+            "final_score": 61020339205247,
+            "rage_count": 196,
+            "play_time": "03:00",
+            "hunter_rank_1": 20145409940640,
+            "hunter_rank_2": 4319075283715,
+            "hunter_rank_3": 1344009411279,
+            "hunter_rank_4": 737815530472,
+            "hunter_rank_5": 257871714362,
+            "hunter_rank_6": 739666605622
+          }
+        ]
+      ],
+      "t_debut": 216,
+      "t_fin": 217,
+      "elements_hud_images": [
+        [
+          "wind",
+          "dark",
+          "wind"
+        ],
+        [
+          "wind",
+          "dark",
+          "wind"
+        ],
+        [
+          "wind",
+          "dark",
+          "wind"
+        ],
+        [
+          "wind",
+          null,
+          "wind"
+        ],
+        [
+          "wind",
+          null,
+          "wind"
+        ],
+        [
+          "wind",
+          null,
+          "wind"
+        ]
+      ],
+      "elements_hud": [
+        "wind",
+        "dark",
+        "wind",
+        "wind",
+        "dark",
+        "wind",
+        "wind",
+        "dark",
+        "wind",
+        "wind",
+        "wind",
+        "wind",
+        "wind",
+        "wind",
+        "wind"
+      ],
+      "hud_rage_count": null
+    },
+    "notes": [
+      "écart OCR zone/image : rage_count",
+      "somme exacte par gabarits de chiffres : Final Score 61020339205247 (1 combinaison exacte)",
+      "lecture fusionnée (2 images)",
+      "boss non contrôlé"
+    ]
+  },
+  {
+    "video_id": "sLWfgJY5cpw",
+    "channel_id": "UCQtYfW7nKdHB0GIVUfVhx4A",
+    "channel_title": "WERAD",
+    "published_at": "2026-12-12T14:13:35Z",
+    "lang": "ko",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 224,
+    "stage": null,
+    "team": 1,
+    "score": 203,
+    "score_source": "record",
     "exact": false,
     "confidence": "a_verifier",
-    "detail": {},
+    "detail": {
+      "damage_exact": false,
+      "damage_step": null,
+      "total_score": 146250284521534,
+      "total_rage_count": 999,
+      "challenge_count": 2,
+      "time_left": "4d"
+    },
     "notes": [
-      "score provisoire (titre) : 196RC",
-      "description : 198 RC"
+      "écart OCR zone/image : total_score",
+      "contrôle Personal Record : Total Rage Count ≠ somme des RC des groupes joués (ou illisible)"
+    ]
+  },
+  {
+    "video_id": "sLWfgJY5cpw",
+    "channel_id": "UCQtYfW7nKdHB0GIVUfVhx4A",
+    "channel_title": "WERAD",
+    "published_at": "2026-12-12T14:13:35Z",
+    "lang": "ko",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 224,
+    "stage": null,
+    "team": 2,
+    "score": 196,
+    "score_source": "record",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "damage_exact": false,
+      "damage_step": null,
+      "total_score": 146250284521534,
+      "total_rage_count": 999,
+      "challenge_count": 2,
+      "time_left": "4d"
+    },
+    "notes": [
+      "écart OCR zone/image : total_score",
+      "contrôle Personal Record : Total Rage Count ≠ somme des RC des groupes joués (ou illisible)"
     ]
   }
 ]
