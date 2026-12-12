@@ -19,7 +19,14 @@
   ],
   "team": null,
   "element": null,
-  "rules": null,
+  "rules": {
+    "week": "2026-12-10",
+    "sjw": null,
+    "sjw_skills": null,
+    "blessings": null,
+    "shadows": true,
+    "successor": null
+  },
   "status": "build_partiel",
   "confidence": "a_verifier",
   "sjw": {
@@ -530,15 +537,13 @@
     "artifacts": true,
     "cores": true,
     "stats": "fac",
-    "shadows": "fac",
+    "shadows": true,
     "successor": "fac",
     "subjugation_support": "fac"
   },
-  "plafonds": [
-    "règles poc inconnues"
-  ],
+  "plafonds": [],
   "erreurs": [],
-  "notes": "ligne non classée (score provisoire); set complété par la colonne : earrings (sjw); hunter_2 reconnu par sa carte, icône lue : aucune (118 correspondances); hunter_3 reconnu par sa carte, icône lue : aucune (84 correspondances); arme prankster écartée sur hunter_1 (arme exclusive de charlotte); arme prankster écartée sur hunter_2 (arme exclusive de charlotte); arme prankster écartée sur hunter_3 (arme exclusive de charlotte); arme de hunter_3 relue parmi les armes de yoo-soohyun : overdrive; shadow_1 reconnu par sa carte, icône lue : aucune (272 correspondances); shadow_2 reconnu par sa carte, icône lue : kaisel (51 correspondances); shadow_3 reconnu par sa carte, icône lue : aucune (75 correspondances); pièce isolée : necklace (sjw); pièce isolée : earrings (hunter_3); équipe de la run inconnue; règles poc inconnues; conflit : shadows; conflit : blessings; reconnaissance faible : sjw_weapons; reconnaissance faible : shadows; reconnaissance faible : sjw_artifacts; reconnaissance faible : artifacts; reconnaissance faible : sjw_skills; reconnaissance faible : blessings",
+  "notes": "ligne non classée (score provisoire); set complété par la colonne : earrings (sjw); hunter_2 reconnu par sa carte, icône lue : aucune (118 correspondances); hunter_3 reconnu par sa carte, icône lue : aucune (84 correspondances); arme prankster écartée sur hunter_1 (arme exclusive de charlotte); arme prankster écartée sur hunter_2 (arme exclusive de charlotte); arme prankster écartée sur hunter_3 (arme exclusive de charlotte); arme de hunter_3 relue parmi les armes de yoo-soohyun : overdrive; shadow_1 reconnu par sa carte, icône lue : aucune (272 correspondances); shadow_2 reconnu par sa carte, icône lue : kaisel (51 correspondances); shadow_3 reconnu par sa carte, icône lue : aucune (75 correspondances); pièce isolée : necklace (sjw); pièce isolée : earrings (hunter_3); équipe de la run inconnue; conflit : shadows; conflit : blessings; reconnaissance faible : sjw_weapons; reconnaissance faible : shadows; reconnaissance faible : sjw_artifacts; reconnaissance faible : artifacts; reconnaissance faible : sjw_skills; reconnaissance faible : blessings",
   "sources": [
     {
       "type": "video",
