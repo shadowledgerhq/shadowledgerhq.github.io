@@ -14,6 +14,12 @@ on:
     # Rattrapage horaire (minute :17) : hors créneau, le script relance la découverte si la dernière a plus de
     # `rattrapage_heures` (config/etape1.json) ; sans marquer passages.daily. Garde-fou : alerte-decouverte.yml (> 6 h).
     - cron: "17 * * * *"
+  # 12/12 : le cron :17 a aussi été abandonné (aucune découverte de 10h34 à 15h50 Paris). Déclencheur sans cron :
+  # chaque poussée d'une note de PC (data/pcs/, toutes les ~2 h) relance la découverte si la dernière a plus de
+  # `rattrapage_heures` ; sinon le script sort aussitôt.
+  push:
+    branches: [main]
+    paths: ["data/pcs/**"]
   workflow_dispatch:
     inputs:
       force:
