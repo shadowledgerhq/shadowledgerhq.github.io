@@ -204,6 +204,8 @@ def _controle_builds(rap, browser, base, largeur, racine, sem):
             tag = f"build.html {mode.upper()} #{r['rank']} {r['run_id']}"
             ctx, page = ouvrir(browser, base, largeur, "fr", err, "build.html", f"#week={sem['week']}&board={mode}&run={r['run_id']}&lang=fr")
             page.wait_for_timeout(400)
+            # build.html essaie run-1.json et run-2.json : le 2e est facultatif (run unique), son 404 est normal
+            err[:] = [e for e in err if not (e.startswith("HTTP 404 : /data/builds/") and e.endswith("-2.json"))]
             if page.query_selector("#body .grid .card"):
                 rap.ok(tag, "build affiché")
             elif page.query_selector("#body .empty"):
