@@ -1,15 +1,16 @@
 {
  "semaine": "2026-12-10",
  "alertes": [
-  "MvDNlrurjq8 : libellés pt inconnus ou écran Results absent (langue pt gérée) (aucun écran GB reconnu)"
+  "WloWjb6txjM : libellés pt inconnus ou écran Results absent (langue pt gérée) (aucun écran GB reconnu)",
+  "NB29gMTRK3s : durée PT45M7S hors limite (30 min), images non traitées"
  ],
  "lectures": [
   {
-   "video_id": "sLWfgJY5cpw",
-   "channel_id": "UCQtYfW7nKdHB0GIVUfVhx4A",
-   "channel_title": "WERAD",
-   "published_at": "2026-12-12T14:13:35Z",
-   "lang": "ko",
+   "video_id": "fcckmS10DdI",
+   "channel_id": "UCVcEI6tmNRqGw3AQpFk9YxA",
+   "channel_title": "IaMsZ",
+   "published_at": "2026-12-11T21:15:25Z",
+   "lang": "es-ES",
    "mode": "gb",
    "regles": 21,
    "bot_season_week": null,
@@ -17,533 +18,207 @@
    "damage": null,
    "gate": null,
    "hunter_mode": null,
-   "t": 90,
+   "t": 440,
    "stage": null,
    "team": null,
-   "score": null,
-   "score_source": null,
+   "score": 7,
+   "score_source": "video-complete",
    "exact": false,
    "confidence": "a_verifier",
-   "detail": {
-    "ecran": "combat_sans_chrono",
-    "hud_points": 22429849357801,
-    "hud_rage_count": 155,
-    "separateur_perdu": false,
-    "elements_hud": [
-     "wind",
-     "dark",
-     "wind"
-    ]
-   },
-   "notes": []
-  },
-  {
-   "video_id": "sLWfgJY5cpw",
-   "channel_id": "UCQtYfW7nKdHB0GIVUfVhx4A",
-   "channel_title": "WERAD",
-   "published_at": "2026-12-12T14:13:35Z",
-   "lang": "ko",
-   "mode": "gb",
-   "regles": 21,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": 7911895199158,
-   "gate": null,
-   "hunter_mode": null,
-   "t": 201,
-   "stage": null,
-   "team": null,
-   "score": null,
-   "score_source": null,
-   "exact": false,
-   "confidence": "a_verifier",
-   "detail": {
-    "ecran": "combat",
-    "hud_points": 7911895199158,
-    "chrono_hud": 2.95,
-    "separateur_perdu": false,
-    "hud_rage_count": null,
-    "elements_hud": [
-     "wind",
-     null,
-     "wind"
-    ],
-    "t_debut": 140,
-    "t_fin": 201,
-    "elements_hud_par_t": {
-     "140": [
-      "wind",
-      "dark",
-      "wind"
-     ],
-     "180": [
-      "wind",
-      "dark",
-      "wind"
-     ],
-     "187": [
-      "wind",
-      null,
-      "wind"
-     ],
-     "198": [
-      "wind",
-      null,
-      "wind"
-     ],
-     "201": [
-      "wind",
-      null,
-      "wind"
-     ]
-    },
-    "damage_exact": false,
-    "damage_source": "hud"
-   },
-   "notes": [
-    "HUD : Boss Rage Count xNone, chrono 2.95"
-   ]
-  },
-  {
-   "video_id": "sLWfgJY5cpw",
-   "channel_id": "UCQtYfW7nKdHB0GIVUfVhx4A",
-   "channel_title": "WERAD",
-   "published_at": "2026-12-12T14:13:35Z",
-   "lang": "ko",
-   "mode": "gb",
-   "regles": 21,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": 61020339205247,
-   "gate": null,
-   "hunter_mode": null,
-   "t": 216,
-   "stage": null,
-   "team": null,
-   "score": 196,
-   "score_source": "debut-fin",
-   "exact": true,
-   "confidence": "sur",
    "detail": {
     "damage_exact": true,
-    "play_time": "03:00",
+    "play_time": null,
     "new_record": false,
-    "player_score": 31256219419800,
+    "player_score": null,
     "hunter_ranks": [
-     20145403940640,
-     4319075283715,
-     1344009411279,
-     737815530472,
-     257871714362,
-     39666609622
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
     ],
-    "hunter_ranks_lus": 6,
-    "n_images": 2,
-    "successor_score": 2920277295357,
-    "successeur_present": true,
-    "gabarits": {
-     "player_score": [
-      31256219419800
-     ],
-     "hunter_rank_1": [
-      20145403940640
-     ],
-     "hunter_rank_2": [
-      319075283715,
-      4319075283715
-     ],
-     "hunter_rank_3": [
-      1344009411279
-     ],
-     "hunter_rank_5": [
-      257871714362
-     ],
-     "hunter_rank_6": [
-      39666609622
-     ],
-     "final_score": [
-      61020339205247
-     ],
-     "successor_score": [
-      2920277295357
-     ],
-     "hunter_rank_4": [
-      737815530472
-     ]
-    },
-    "rc_texte": [
-     196,
-     198
-    ],
-    "duree_video_s": 291,
+    "hunter_ranks_lus": 0,
+    "n_images": 15,
+    "successor_score": null,
+    "successeur_present": false,
+    "duree_video_s": 593,
     "votes": {
-     "player_score": [
-      [
-       31256219419800,
-       2
-      ]
-     ],
-     "final_score": [
-      [
-       61020339205247,
-       2
-      ]
-     ],
      "rage_count": [
       [
-       196,
-       2
-      ]
-     ],
-     "play_time": [
-      [
-       "03:00",
-       2
-      ]
-     ],
-     "hunter_rank_1": [
-      [
-       20145403940640,
-       1
-      ],
-      [
-       20145409940640,
-       1
-      ]
-     ],
-     "hunter_rank_2": [
-      [
-       4319075283715,
-       2
-      ]
-     ],
-     "hunter_rank_3": [
-      [
-       1344009411279,
-       2
-      ]
-     ],
-     "hunter_rank_4": [
-      [
-       737815530472,
-       2
-      ]
-     ],
-     "hunter_rank_5": [
-      [
-       257871714362,
-       2
-      ]
-     ],
-     "hunter_rank_6": [
-      [
-       739666605622,
-       2
+       7,
+       12
       ]
      ]
     },
-    "rc_images": 2,
-    "final_images": 2,
+    "rc_images": 12,
+    "final_images": 0,
     "rc_t": {
-     "196": 216
+     "7": 440
     },
     "sequence": {
      "rage_count": [
       [
-       216,
-       196
+       440,
+       7
       ],
       [
-       217,
-       196
+       441,
+       7
+      ],
+      [
+       442,
+       7
+      ],
+      [
+       443,
+       7
+      ],
+      [
+       444,
+       7
+      ],
+      [
+       445,
+       7
+      ],
+      [
+       446,
+       7
+      ],
+      [
+       447,
+       7
+      ],
+      [
+       448,
+       7
+      ],
+      [
+       449,
+       7
+      ],
+      [
+       451,
+       7
+      ],
+      [
+       452,
+       7
       ]
      ],
-     "final_score": [
-      [
-       216,
-       61020339205247
-      ],
-      [
-       217,
-       61020339205247
-      ]
-     ]
+     "final_score": []
     },
     "par_t": [
      [
-      216,
+      440,
       {
-       "player_score": 31256219419800,
-       "final_score": 61020339205247,
-       "rage_count": 196,
-       "play_time": "03:00",
-       "hunter_rank_1": 20145403940640,
-       "hunter_rank_2": 4319075283715,
-       "hunter_rank_3": 1344009411279,
-       "hunter_rank_4": 737815530472,
-       "hunter_rank_5": 257871714362,
-       "hunter_rank_6": 739666605622
+       "rage_count": 7
       }
      ],
      [
-      217,
+      441,
       {
-       "player_score": 31256219419800,
-       "final_score": 61020339205247,
-       "rage_count": 196,
-       "play_time": "03:00",
-       "hunter_rank_1": 20145409940640,
-       "hunter_rank_2": 4319075283715,
-       "hunter_rank_3": 1344009411279,
-       "hunter_rank_4": 737815530472,
-       "hunter_rank_5": 257871714362,
-       "hunter_rank_6": 739666605622
+       "rage_count": 7
       }
+     ],
+     [
+      442,
+      {
+       "rage_count": 7
+      }
+     ],
+     [
+      443,
+      {
+       "rage_count": 7
+      }
+     ],
+     [
+      444,
+      {
+       "rage_count": 7
+      }
+     ],
+     [
+      445,
+      {
+       "rage_count": 7
+      }
+     ],
+     [
+      446,
+      {
+       "rage_count": 7
+      }
+     ],
+     [
+      447,
+      {
+       "rage_count": 7
+      }
+     ],
+     [
+      448,
+      {
+       "rage_count": 7
+      }
+     ],
+     [
+      449,
+      {
+       "rage_count": 7
+      }
+     ],
+     [
+      451,
+      {
+       "rage_count": 7
+      }
+     ],
+     [
+      452,
+      {
+       "rage_count": 7
+      }
+     ],
+     [
+      453,
+      {}
+     ],
+     [
+      454,
+      {}
+     ],
+     [
+      455,
+      {}
      ]
     ],
-    "t_debut": 216,
-    "t_fin": 217,
-    "elements_hud_images": [
-     [
-      "wind",
-      "dark",
-      "wind"
-     ],
-     [
-      "wind",
-      "dark",
-      "wind"
-     ],
-     [
-      "wind",
-      "dark",
-      "wind"
-     ],
-     [
-      "wind",
-      null,
-      "wind"
-     ],
-     [
-      "wind",
-      null,
-      "wind"
-     ],
-     [
-      "wind",
-      null,
-      "wind"
-     ]
-    ],
-    "elements_hud": [
-     "wind",
-     "dark",
-     "wind",
-     "wind",
-     "dark",
-     "wind",
-     "wind",
-     "dark",
-     "wind",
-     "wind",
-     "wind",
-     "wind",
-     "wind",
-     "wind",
-     "wind"
-    ],
-    "hud_rage_count": null
+    "t_debut": 440,
+    "t_fin": 455
    },
    "notes": [
-    "écart OCR zone/image : rage_count",
-    "somme exacte par gabarits de chiffres : Final Score 61020339205247 (1 combinaison exacte)",
-    "lecture fusionnée (2 images)",
-    "boss non contrôlé"
-   ]
-  },
-  {
-   "video_id": "sLWfgJY5cpw",
-   "channel_id": "UCQtYfW7nKdHB0GIVUfVhx4A",
-   "channel_title": "WERAD",
-   "published_at": "2026-12-12T14:13:35Z",
-   "lang": "ko",
-   "mode": "gb",
-   "regles": 21,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": null,
-   "gate": null,
-   "hunter_mode": null,
-   "t": 224,
-   "stage": null,
-   "team": 1,
-   "score": 203,
-   "score_source": "record",
-   "exact": false,
-   "confidence": "a_verifier",
-   "detail": {
-    "damage_exact": false,
-    "damage_step": null,
-    "total_score": 146250284521534,
-    "total_rage_count": 999,
-    "challenge_count": 2,
-    "time_left": "4d"
-   },
-   "notes": [
-    "écart OCR zone/image : total_score",
-    "contrôle Personal Record : Total Rage Count ≠ somme des RC des groupes joués (ou illisible)"
-   ]
-  },
-  {
-   "video_id": "sLWfgJY5cpw",
-   "channel_id": "UCQtYfW7nKdHB0GIVUfVhx4A",
-   "channel_title": "WERAD",
-   "published_at": "2026-12-12T14:13:35Z",
-   "lang": "ko",
-   "mode": "gb",
-   "regles": 21,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": null,
-   "gate": null,
-   "hunter_mode": null,
-   "t": 224,
-   "stage": null,
-   "team": 2,
-   "score": 196,
-   "score_source": "record",
-   "exact": false,
-   "confidence": "a_verifier",
-   "detail": {
-    "damage_exact": false,
-    "damage_step": null,
-    "total_score": 146250284521534,
-    "total_rage_count": 999,
-    "challenge_count": 2,
-    "time_left": "4d"
-   },
-   "notes": [
-    "écart OCR zone/image : total_score",
-    "contrôle Personal Record : Total Rage Count ≠ somme des RC des groupes joués (ou illisible)"
-   ]
-  },
-  {
-   "video_id": "yk7_o-t811I",
-   "channel_id": "UCxldiYWaZHULXjH0MBqZBKQ",
-   "channel_title": "mitchell leveling",
-   "published_at": "2026-12-12T14:38:40Z",
-   "lang": "en",
-   "mode": "gb",
-   "regles": 21,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": null,
-   "gate": null,
-   "hunter_mode": null,
-   "t": 180,
-   "stage": null,
-   "team": null,
-   "score": null,
-   "score_source": null,
-   "exact": false,
-   "confidence": "a_verifier",
-   "detail": {
-    "ecran": "combat",
-    "hud_points": null,
-    "chrono_hud": 4.09,
-    "separateur_perdu": false,
-    "hud_rage_count": 164,
-    "elements_hud": [
-     "fire",
-     "fire",
-     "fire"
-    ],
-    "t_debut": 50,
-    "t_fin": 180,
-    "elements_hud_par_t": {
-     "50": [
-      "fire",
-      "fire",
-      "fire"
-     ],
-     "60": [
-      "fire",
-      "fire",
-      "fire"
-     ],
-     "70": [
-      "fire",
-      "fire",
-      "fire"
-     ],
-     "180": [
-      "fire",
-      "fire",
-      "fire"
-     ]
-    }
-   },
-   "notes": [
-    "HUD : Boss Rage Count x164, chrono 4.09"
-   ]
-  },
-  {
-   "video_id": "yk7_o-t811I",
-   "channel_id": "UCxldiYWaZHULXjH0MBqZBKQ",
-   "channel_title": "mitchell leveling",
-   "published_at": "2026-12-12T14:38:40Z",
-   "lang": "en",
-   "mode": "gb",
-   "regles": 21,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": null,
-   "gate": null,
-   "hunter_mode": null,
-   "t": 182,
-   "stage": null,
-   "team": null,
-   "score": null,
-   "score_source": null,
-   "exact": false,
-   "confidence": "a_verifier",
-   "detail": {
-    "ecran": "combat",
-    "hud_points": 43071612942787,
-    "chrono_hud": 25.81,
-    "separateur_perdu": true,
-    "hud_rage_count": 164,
-    "elements_hud": [
-     "fire",
-     "fire",
-     "fire"
-    ],
-    "t_debut": 182,
-    "t_fin": 182,
-    "elements_hud_par_t": {
-     "182": [
-      "fire",
-      "fire",
-      "fire"
-     ]
-    }
-   },
-   "notes": [
-    "HUD : Boss Rage Count x164, chrono 25.81"
+    "lecture fusionnée (15 images)",
+    "contrôle sans Hunter Rank : boss illisible",
+    "contrôle sans Hunter Rank : Final Score illisible",
+    "contrôle sans Hunter Rank : Play Time illisible",
+    "contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run",
+    "contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run)"
    ]
   }
  ],
  "processed": {
-  "sLWfgJY5cpw": {
+  "fcckmS10DdI": {
    "week": "2026-12-10",
-   "channel_id": "UCQtYfW7nKdHB0GIVUfVhx4A",
-   "published_at": "2026-12-12T14:13:35Z",
-   "first_seen": "2026-12-12",
-   "updated_at": "2026-12-12",
+   "channel_id": "UCVcEI6tmNRqGw3AQpFk9YxA",
+   "published_at": "2026-12-11T21:15:25Z",
+   "first_seen": "2026-12-13",
+   "updated_at": "2026-12-13",
    "last_tri": 4,
    "status": "termine",
    "modes": [
-    "gb"
+    "poc"
    ],
    "pc_needed": false,
    "regles": 21,
@@ -554,147 +229,401 @@
      1080
     ],
     "ecran_jeu": true,
-    "hud_suite": [
-     201
-    ],
+    "hud_suite": [],
     "palier_suite": [],
-    "results_lus": [],
-    "fin_dense": true,
-    "balayage": true,
-    "hud_amont": [
-     216
-    ],
-    "tri3": "fait",
-    "date": "2026-12-12",
-    "tri4": "fait"
-   }
-  },
-  "yk7_o-t811I": {
-   "week": "2026-12-10",
-   "channel_id": "UCxldiYWaZHULXjH0MBqZBKQ",
-   "published_at": "2026-12-12T14:38:40Z",
-   "first_seen": "2026-12-12",
-   "updated_at": "2026-12-12",
-   "last_tri": 4,
-   "status": "en_cours",
-   "modes": [
-    "gb"
-   ],
-   "pc_needed": false,
-   "regles": 21,
-   "pc": {
-    "tri2": "fait",
-    "image_taille": [
-     1280,
-     714
-    ],
-    "hud_suite": [
-     180
-    ],
-    "palier_suite": [],
-    "results_lus": [],
-    "fin_dense": true,
-    "balayage": true,
-    "hud_amont": [],
-    "tri3": "fait",
-    "date": "2026-12-12",
-    "ecran_jeu": true,
-    "results_vides": [
+    "results_lus": [
      [
-      180,
-      210
+      563,
+      591
+     ],
+     [
+      440,
+      499
+     ],
+     [
+      500,
+      559
+     ],
+     [
+      560,
+      591
      ]
     ],
+    "hud_amont": [
+     563,
+     440
+    ],
+    "tri3": "fait",
+    "date": "2026-12-13",
     "tri4": "fait"
    }
   }
  },
  "fichiers_logs_ocr": [
-  "sLWfgJY5cpw_balayage_120_gb_combat_incertain.txt",
-  "sLWfgJY5cpw_balayage_123_gb_combat_incertain.txt",
-  "sLWfgJY5cpw_balayage_129_gb_combat_incertain.txt",
-  "sLWfgJY5cpw_balayage_138_gb_combat_incertain.txt",
-  "sLWfgJY5cpw_balayage_144_gb_combat_incertain.txt",
-  "sLWfgJY5cpw_balayage_153_gb_combat_incertain.txt",
-  "sLWfgJY5cpw_balayage_165_gb_combat_incertain.txt",
-  "sLWfgJY5cpw_balayage_180_gb_combat_incertain.txt",
-  "sLWfgJY5cpw_balayage_183_gb_combat_incertain.txt",
-  "sLWfgJY5cpw_balayage_189_gb_combat_incertain.txt",
-  "sLWfgJY5cpw_balayage_192_gb_combat_incertain.txt",
-  "sLWfgJY5cpw_balayage_198_gb_combat_incertain.txt",
-  "sLWfgJY5cpw_balayage_201_gb_combat_incertain.txt",
-  "sLWfgJY5cpw_balayage_216_gb_results_partiel.txt",
-  "sLWfgJY5cpw_balayage_27_gb_combat_incertain.txt",
-  "sLWfgJY5cpw_balayage_30_gb_combat_incertain.txt",
-  "sLWfgJY5cpw_balayage_39_gb_combat_incertain.txt",
-  "sLWfgJY5cpw_balayage_69_gb_combat_incertain.txt",
-  "sLWfgJY5cpw_balayage_75_gb_combat_incertain.txt",
-  "sLWfgJY5cpw_balayage_90_gb_combat_incertain.txt",
-  "sLWfgJY5cpw_balayage_93_gb_combat_incertain.txt",
-  "sLWfgJY5cpw_hud_amont_186_gb_combat_incertain.txt",
-  "sLWfgJY5cpw_hud_amont_188_gb_combat_incertain.txt",
-  "sLWfgJY5cpw_hud_amont_189_gb_combat_incertain.txt",
-  "sLWfgJY5cpw_hud_amont_190_gb_combat_incertain.txt",
-  "sLWfgJY5cpw_hud_amont_193_gb_combat_incertain.txt",
-  "sLWfgJY5cpw_hud_amont_194_gb_combat_incertain.txt",
-  "sLWfgJY5cpw_hud_amont_195_gb_combat_incertain.txt",
-  "sLWfgJY5cpw_hud_amont_197_gb_combat_incertain.txt",
-  "sLWfgJY5cpw_hud_amont_199_gb_combat_incertain.txt",
-  "sLWfgJY5cpw_hud_amont_200_gb_combat_incertain.txt",
-  "sLWfgJY5cpw_hud_amont_202_gb_combat_incertain.txt",
-  "sLWfgJY5cpw_recherche_216_gb_results_partiel.txt",
-  "sLWfgJY5cpw_recherche_217_gb_results_partiel.txt",
-  "sLWfgJY5cpw_recherche_224_gb_record.txt",
-  "sLWfgJY5cpw_suite_hud_202_gb_combat_incertain.txt",
-  "sLWfgJY5cpw_tri3_8_gb_combat_incertain.txt",
-  "sLWfgJY5cpw_tri4_150_gb_combat_incertain.txt",
-  "sLWfgJY5cpw_tri4_90_gb_combat_incertain.txt",
-  "yk7_o-t811I_balayage_102_gb_combat_incertain.txt",
-  "yk7_o-t811I_balayage_105_gb_combat_incertain.txt",
-  "yk7_o-t811I_balayage_108_gb_combat_incertain.txt",
-  "yk7_o-t811I_balayage_126_gb_combat_incertain.txt",
-  "yk7_o-t811I_balayage_129_gb_combat_incertain.txt",
-  "yk7_o-t811I_balayage_141_gb_combat_incertain.txt",
-  "yk7_o-t811I_balayage_144_gb_combat_incertain.txt",
-  "yk7_o-t811I_balayage_147_gb_combat_incertain.txt",
-  "yk7_o-t811I_balayage_150_gb_combat_incertain.txt",
-  "yk7_o-t811I_balayage_156_gb_combat_incertain.txt",
-  "yk7_o-t811I_balayage_165_gb_combat_incertain.txt",
-  "yk7_o-t811I_balayage_168_gb_combat_incertain.txt",
-  "yk7_o-t811I_balayage_171_gb_combat_incertain.txt",
-  "yk7_o-t811I_balayage_174_gb_combat_incertain.txt",
-  "yk7_o-t811I_balayage_186_gb_combat_incertain.txt",
-  "yk7_o-t811I_balayage_18_gb_combat_incertain.txt",
-  "yk7_o-t811I_balayage_195_gb_combat_incertain.txt",
-  "yk7_o-t811I_balayage_21_gb_combat_incertain.txt",
-  "yk7_o-t811I_balayage_237_gb_record.txt",
-  "yk7_o-t811I_balayage_240_gb_record.txt",
-  "yk7_o-t811I_balayage_51_gb_combat_incertain.txt",
-  "yk7_o-t811I_balayage_63_gb_combat_incertain.txt",
-  "yk7_o-t811I_balayage_84_gb_combat_incertain.txt",
-  "yk7_o-t811I_balayage_90_gb_combat_incertain.txt",
-  "yk7_o-t811I_balayage_93_gb_combat_incertain.txt",
-  "yk7_o-t811I_balayage_99_gb_combat_incertain.txt",
-  "yk7_o-t811I_recherche_186_gb_combat_incertain.txt",
-  "yk7_o-t811I_recherche_187_gb_combat_incertain.txt",
-  "yk7_o-t811I_recherche_196_gb_combat_incertain.txt",
-  "yk7_o-t811I_recherche_197_gb_combat_incertain.txt",
-  "yk7_o-t811I_recherche_209_gb_combat_incertain.txt",
-  "yk7_o-t811I_tri4_100_gb_combat_incertain.txt",
-  "yk7_o-t811I_tri4_130_gb_combat_incertain.txt",
-  "yk7_o-t811I_tri4_140_gb_combat_incertain.txt",
-  "yk7_o-t811I_tri4_150_gb_combat_incertain.txt",
-  "yk7_o-t811I_tri4_210_gb_combat_incertain.txt",
-  "yk7_o-t811I_tri4_60_gb_combat_incertain.txt"
+  "fcckmS10DdI_hud_amont_437_gb_results_partiel.txt",
+  "fcckmS10DdI_hud_amont_438_gb_results_partiel.txt",
+  "fcckmS10DdI_hud_amont_439_gb_results_partiel.txt",
+  "fcckmS10DdI_hud_amont_533_gb_results_partiel.txt",
+  "fcckmS10DdI_hud_amont_534_gb_results_partiel.txt",
+  "fcckmS10DdI_hud_amont_535_gb_results_partiel.txt",
+  "fcckmS10DdI_hud_amont_536_gb_results_partiel.txt",
+  "fcckmS10DdI_hud_amont_537_gb_results_partiel.txt",
+  "fcckmS10DdI_hud_amont_538_gb_results_partiel.txt",
+  "fcckmS10DdI_hud_amont_539_gb_results_partiel.txt",
+  "fcckmS10DdI_hud_amont_540_gb_results_partiel.txt",
+  "fcckmS10DdI_hud_amont_541_gb_results_partiel.txt",
+  "fcckmS10DdI_hud_amont_542_gb_results_partiel.txt",
+  "fcckmS10DdI_hud_amont_543_gb_results_partiel.txt",
+  "fcckmS10DdI_hud_amont_544_gb_results_partiel.txt",
+  "fcckmS10DdI_hud_amont_545_gb_results_partiel.txt",
+  "fcckmS10DdI_hud_amont_546_gb_results_partiel.txt",
+  "fcckmS10DdI_hud_amont_547_gb_results_partiel.txt",
+  "fcckmS10DdI_hud_amont_548_gb_results_partiel.txt",
+  "fcckmS10DdI_hud_amont_549_gb_results_partiel.txt",
+  "fcckmS10DdI_hud_amont_550_gb_results_partiel.txt",
+  "fcckmS10DdI_hud_amont_551_gb_results_partiel.txt",
+  "fcckmS10DdI_hud_amont_552_gb_results_partiel.txt",
+  "fcckmS10DdI_hud_amont_553_gb_results_partiel.txt",
+  "fcckmS10DdI_hud_amont_554_gb_results_partiel.txt",
+  "fcckmS10DdI_hud_amont_555_gb_results_partiel.txt",
+  "fcckmS10DdI_hud_amont_556_gb_results_partiel.txt",
+  "fcckmS10DdI_hud_amont_557_gb_results_partiel.txt",
+  "fcckmS10DdI_hud_amont_558_gb_results_partiel.txt",
+  "fcckmS10DdI_hud_amont_559_gb_results_partiel.txt",
+  "fcckmS10DdI_hud_amont_560_gb_results_partiel.txt",
+  "fcckmS10DdI_hud_amont_561_gb_results_partiel.txt",
+  "fcckmS10DdI_hud_amont_562_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_440_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_441_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_442_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_443_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_444_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_445_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_446_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_447_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_448_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_449_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_451_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_452_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_453_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_454_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_455_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_456_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_457_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_458_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_459_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_460_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_461_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_462_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_463_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_464_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_465_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_466_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_467_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_468_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_469_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_470_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_471_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_472_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_473_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_474_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_475_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_476_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_477_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_478_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_479_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_480_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_481_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_482_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_483_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_484_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_485_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_486_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_487_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_488_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_489_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_490_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_491_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_492_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_493_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_494_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_495_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_496_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_497_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_498_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_499_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_500_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_501_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_502_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_503_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_504_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_505_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_506_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_507_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_508_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_509_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_510_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_511_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_512_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_513_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_514_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_515_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_516_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_517_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_518_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_519_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_520_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_521_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_522_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_523_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_524_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_525_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_526_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_527_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_528_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_529_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_530_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_531_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_532_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_533_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_534_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_535_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_536_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_537_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_538_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_539_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_540_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_541_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_542_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_543_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_544_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_545_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_546_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_547_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_548_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_549_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_550_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_551_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_552_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_553_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_554_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_555_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_556_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_557_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_558_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_559_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_560_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_561_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_562_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_563_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_564_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_565_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_566_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_567_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_568_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_569_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_570_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_571_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_572_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_573_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_574_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_575_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_576_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_577_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_578_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_579_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_580_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_581_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_582_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_583_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_584_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_585_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_586_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_587_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_588_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_589_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_591_gb_results_partiel.txt",
+  "fcckmS10DdI_tri3_563_gb_results_partiel.txt",
+  "fcckmS10DdI_tri3_565_gb_results_partiel.txt",
+  "fcckmS10DdI_tri3_567_gb_results_partiel.txt",
+  "fcckmS10DdI_tri3_569_gb_results_partiel.txt",
+  "fcckmS10DdI_tri3_571_gb_results_partiel.txt",
+  "fcckmS10DdI_tri3_573_gb_results_partiel.txt",
+  "fcckmS10DdI_tri3_575_gb_results_partiel.txt",
+  "fcckmS10DdI_tri3_577_gb_results_partiel.txt",
+  "fcckmS10DdI_tri3_579_gb_results_partiel.txt",
+  "fcckmS10DdI_tri3_581_gb_results_partiel.txt",
+  "fcckmS10DdI_tri3_583_gb_results_partiel.txt",
+  "fcckmS10DdI_tri3_585_gb_results_partiel.txt",
+  "fcckmS10DdI_tri3_587_gb_results_partiel.txt",
+  "fcckmS10DdI_tri3_589_gb_results_partiel.txt",
+  "fcckmS10DdI_tri3_591_gb_results_partiel.txt",
+  "fcckmS10DdI_tri4_440_gb_results_partiel.txt",
+  "fcckmS10DdI_tri4_450_gb_results_partiel.txt",
+  "fcckmS10DdI_tri4_460_gb_results_partiel.txt",
+  "fcckmS10DdI_tri4_470_gb_results_partiel.txt",
+  "fcckmS10DdI_tri4_480_gb_results_partiel.txt",
+  "fcckmS10DdI_tri4_490_gb_results_partiel.txt",
+  "fcckmS10DdI_tri4_500_gb_results_partiel.txt",
+  "fcckmS10DdI_tri4_510_gb_results_partiel.txt",
+  "fcckmS10DdI_tri4_520_gb_results_partiel.txt",
+  "fcckmS10DdI_tri4_530_gb_results_partiel.txt",
+  "fcckmS10DdI_tri4_540_gb_results_partiel.txt",
+  "fcckmS10DdI_tri4_550_gb_results_partiel.txt",
+  "fcckmS10DdI_tri4_560_gb_results_partiel.txt",
+  "fcckmS10DdI_tri4_570_gb_results_partiel.txt",
+  "fcckmS10DdI_tri4_580_gb_results_partiel.txt"
  ],
  "textes_recherche": {
-  "sLWfgJY5cpw_recherche_216_gb_results_partiel.txt": "ee , EE\n1 ㆍ\n플레이어 스코어 , ： |\n『 bie >\nob\n계승자 스코어 _ . 해\n현 터 순 위 걱 도 호\ni> ^ 20,145,403,940,640 5 4 ㆍ\n^ ~ J\n6 wy 4.319,075,283,715\n> ㅣ po sesougan2a ,\nad & Qi rsraissa0.472 로\n' 신기록 aes\n5 aS Al eee 최종 스코어 격노 횟수 (9) ^\n. (글 h = =\n6 \\ S//39.686,609,622 J\nn Bi 61,020,339,205,247 196 Y\n= 다 시 하기 、。 나가기\n",
-  "sLWfgJY5cpw_recherche_217_gb_results_partiel.txt": "플레이어 스코어\nF ele > '\n계승자 스코어 것\nwn 티 { ㅣ Se\n\n헌터 순위 ' > <\n= = >\n\n: ? OE f = 2 y | ~\n737815530472 ae »\n5  , ~ 자오 기수 그 es g\n(Wb Lesoenens72 G19. 339.205.247 만 Y L]\n\n다 시 하기 나가기\n",
-  "sLWfgJY5cpw_recherche_224_gb_record.txt": "< 길 드 보스 ? & = B\n도 」 - 0 - ㅡ\n@ 시 즌 남 은 시 간 4 일 9 시 간 \\ ' 2 개인 기록 2\n. . Dy\na 대 J 총 점 수 도전 횟수 2\nof 보스 정보 \\ ey © 145,250.264,521534 SAL a+ 999\n* alle 》 CN 0 ~ i 181 203 85.227 2\n) SSeS stzese\n에 ： 에거 > ’\nWw 한 7 고) » Wee\n4 0  '% 내 ~ ：\n‘ Py cy gr\n| 새글 re\n1 려 해 「 = =\n… 겨 나 | 182 196 00409\nOe 20 PY See eee\n(aie) uc 0 Peete ja Ne\nyy Nae: 추천 속 섬 ( (oa) | aa\"\n| yA WL) 2 e°\nAB) 격노 보상 x - a 0 = 0 ㆍ\nq SS 1 == _F\n",
-  "yk7_o-t811I_recherche_186_gb_combat_incertain.txt": "> mann. GE wo coon —_ — xB238 BY ) 71 82 ll\n‘| la ge — ’ .\nPoints esmmmanaes OBREE. € Bw @, LES ar.\nBoss Rage Count x165 i Pur aA\nThe boss monster refuses to die and becomes enraged!\n\\ = = bins “Team A_\nof ete SEE ©\n—‘(W3] urs \\ j e. ii, > wei,\n3 i . Fe “w * 7\n—— = = 1 , >t we\n- bd v 4\nif ry nf Sr\nee: OD\nCate BtY -\nbf faa) m\nC7) 2 Sy eae os 3 ~e\nDE TENER RSS! ey 6-0 | ale\n+ Sie ctra2s 2 Nera\nwa Ww.170 264084/266751 S a7) 0)\nWiew Forsih Info ———————— ) KS)\n- 3 1935/6438 - ® rer iB —\n",
-  "yk7_o-t811I_recherche_187_gb_combat_incertain.txt": "LV_ 150. Dargo, the Harn of the Azure Sea =\nae ee | ees © 720.83\nPoints 4527277 6.978 Peo AKI Gl os 6) OEE *@O>\n| Boss Rage Count x165 — = a\nThe boss monster refuses to die and becomes enraged!\n. = o “Team A_\n‘ our)\nGy Was ©\n192 u11s fe ¥ der,\ny/ P Y A ae)\nNd p= C6\n— J a a c \") ~~\nPCRS See 127 ye ) Fy\nSS oe eo ene ® ©} 16\ncP shu@2A7to te No eo\n= Ww.170 261417/266751 a) oI)\new Formation te ———————— “! KS\n- : 1864/6438 - & te S—7\n",
-  "yk7_o-t811I_recherche_196_gb_combat_incertain.txt": "4 want SE wv Ss > 5 G4 * il}\n: re _——— .\nPoints aremseNa eS Wes A wa SSS on * fol an\n| Boss Rage Count x166 1 , ae\n2 The boss monster refuses to die and becomes enraged!\nWwe a ——g GS | a _Team A_\nee wg i rs Ao\nAW | tp: fpf —* < ay ®\nHd) ake a ii o e GR” a\nt @ — 27 Ph a I ag ee), \"@\ny ~e 592956/592956 ’ e -\nwa =e an ‘Fini }\nView Formation Info 2 2508/3700 = salen Ww) e_\n",
-  "yk7_o-t811I_recherche_197_gb_combat_incertain.txt": "Points pms Ts ( Sr a fe) a Bry rs Of\n|_Boss Rage Count) ee oA Mii \\ | Ce\neC __The boss monster refuses to die and becomes efiraged!\nBT P a 8 wa SW em\na SSxLAAQSX L 6c, Ws\n_ vf _582956/592956 0) Coss o)\n",
-  "yk7_o-t811I_recherche_209_gb_combat_incertain.txt": "vo ach eet ier d —_ —\nx mt Sm : vl oe EE3Z7¢ 4 © ' 14 We\n. be = = - = .\nPoints 51050 ma *SOuUnRga , OB F ! y\nBoss Rage Count Ze WARNING ; kt eee ® velit\nThe boss monster refuS#3 0 die and becomes enraged! ~ ow VX \"\nae > sere a tema”\nGuts . A ee a ea Py,\nmae \"a +) f : oo\n7 un, Se\n[Nee lS, \\ .\n\\ mm “ J ud he, & Defense Decrease ay £\n+) weistiaceo, ae wo°W2\na Ww. = 26i217/26675) 10, <)> <\nView Formation Info q “ = — ~ \\ ~~ w / &\n"
+  "fcckmS10DdI_recherche_440_gb_results_partiel.txt": "ae. >                                               RESULT                                                    1\n05:22.45                                                           Zona central de la isla de Jeju\nt            0 000\nes                    Recompensas\n|                                  »   fh\nㆍ                 ㅣ                         To 2             key\n¢            Lento       ey                  ve\n\\ Puntos de accion’s | , 2000\n4                 Puntos d                  |\n다이어리                   1400\nㅣ\nd\nge                     tonifeactén                     10\n.     , TOTAL >                    4180                          YYW   7\n-                            > ㅋ\n»   Recompensas   <                                         a \\   Z\n때                                     ~Y               w\nReintentar                                         r    f\n            4\nMapa del mundo\n^     해\n나지\n|                                                          Vestibulo                                                          『「\n*\nMover curs >|\n",
+  "fcckmS10DdI_recherche_441_gb_results_partiel.txt": "an                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\nt            ————           5\nSS             i       ~\n=      =                       Recompensas\n4                                           Q        (7\na  …  Hleisie\nPe ¢      A                 y\n《 Vira) |  설 a\n/         8                       \\\neipervivencia                   1900\n1                                 i                   y\nwee                fonifcacion I              ty\ny, | tora >                    4180                                          J\n\\                                                                   ’        :      J\n본        »   Recompensas   <     「\"                          ~ NE 4\n}               Reintentar                                             /        ,\nMapa del mundo                                                                             '                         |\n^     “>\n|                                                          Vestibulo                                                        ;\n『\nMover curs = >              “\n",
+  "fcckmS10DdI_recherche_442_gb_results_partiel.txt": "FINAL TIME\nwn                                            RESULT                                                        |\ni       bd                                                                         Zona central de la isla de Jeju\n주             0000\nq               ot]\nＬ.                                 기              >                    Becompensas\n(7) “ove. Giese\nN Puntosdeacciénis\\ 26005          -\n\\    '                     . /22을\n;                        8                    |\nBe araivencll                |     1400\nㅣ\nd\npict              cate             io\nx    , TOTAL >                    4180                          ~    Aa   4\n기        »   Recompensas   «      7                         ~ \"2 - a\nf                Reintentar                                                 7\nMapa del mundo                                                                             ㅣ\n^         EN\n|                                                               Vestibulo                                                             동\nMover curs 07             0\n",
+  "fcckmS10DdI_recherche_443_gb_results_partiel.txt": "FINAL TIME\n                               ,RESULT |\n          x            fi     ~.           4\nfon\nJ, vm\nRecompensas\n:      YA @lé lala\n.                                            y/\nG) 686\n¢ \\ Puntos de acciéms      i> bp 2005,          :\nwa                   et                   i\n\\    | TOTAL >                     4180                                        7)       ;\n»       Recompensas       «              r                                                  a %\nReintentar                                         v\nMapa del mundo                                                                              \\\n|                                                     Vestibulo                                          N       b\n<R Mover curs >           he\n",
+  "fcckmS10DdI_recherche_444_gb_results_partiel.txt": "FINAL TIME\nRecompensas 0       빼\nㅣ         이02000\n|     Vy. laisiz\n|                )          ( \\ Puntos de accion”      2 BB 200          v\n:                       0              |    1400\ni                내 |             100\nN    | TOTAL >                    4180                         +   ren   ;\nx        >>  Recompensas <      .                        =~ /—pisz— { >\nReintentar                                             /\nMapa del mundo                                                             4           배\n“       x\nT                                                          Vestibulo                                                        본\n® Mover 4               <\n",
+  "fcckmS10DdI_recherche_445_gb_results_partiel.txt": "qe. >                                                   RESULT\nQ5:22.45                                                                   Zona central de la isla de Jeju\n\nB             00000             2\n\nN         i.        Z,\nuN\nQ\n 08090\n~        }\nRecompensas\n|     ll A Lali,\n,                                                    ~\n~ ~      I                        r       (       (\n(7) 4%. Giese\n¢ | Puntos de accién’s |     「   B 2680)          ~\nd\nae parviventi                |    1400\nㅣ\n2                       at                       io\nS| torat >                       4180                                                    /\n»    Recompensas    «       7                                      DE 위  주\n2)             Reintentar                                             1           .\nMapa del mundo                                                                              ,\n|                                                               Vestibulo                                                             ;\n%\n® Mover curs 1                  freee\n",
+  "fcckmS10DdI_recherche_446_gb_results_partiel.txt": "FINAL TIME\n                                 ,RESULT\n§             <i                  Recompensas\n:   V4 ss (@lA lala\n   스키\n《 Wr ete      i- 은           ：\ni!          () =              rau\nX    , TOTAL >                    4180                                ~\"  7\n세 SS         »   Recompensas   <       「                         a  2 —   >\nReintentar                                             7                ㆍ\nMapa del mundo                                                                         |     4\n|                                                          Vestibulo                                                      5\n<® Mover curs ~~                 p<\n",
+  "fcckmS10DdI_recherche_447_gb_results_partiel.txt": "ie                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\n:            ㅡ=\n\\        ~ “제       /\n,.\nV4   =    {a\n/     =                      6669000600595         00698\n+0                                    월 |      『                       te         ~ 18\n^                   『,  4                                     4\n「                                            M7,\n/                                         ~ ot                             é      :      .\n     wm | | |\n\\                                  \\N 50059 20068       ) 2    5 By,            ae\ny             『    Puntos d\nSrpavitierie             /     Yon\n\"                                 1\nP    de\nwin                a |             io\n\\\\\nQQe ; TOTAL >                    4180                                          7 7\n\\)                                         x       na\n%      »  Recompensas  «     7                       — ase = >\nRB         Reintentar                             6   y\nMapa del mundo                                                                 ~       '                  7\nvant 4\n|                                                          Vestibulo                                                       .\n/\né\nMover curs >|               am\n",
+  "fcckmS10DdI_recherche_448_gb_results_partiel.txt": "=                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\n「            0 00            5\na\nN              a                  Recompensas\nq          y\n/                    Ln       ~         때 re}   fe\n\\                         Puntos de accién’.     7    . 208          :\n|              Wa     | Se gee\ny             4         d\nEB araiveicia                   1400\nㅣ                                 a\nd    7\nw/in                 priate               io\n\\\nS| rota >                    4180                              ‘            OF\n\\                                                          .     7      y\n3        »   Recompensas   «                              ~   -ㅡ2 때\n|               Reintentar   f        .\nMapa del mundo                                                                             \\\na   _s~{    i\nWe\n|                                                          Vestibulo\nMover curs ~~            =?\n",
+  "fcckmS10DdI_recherche_449_gb_results_partiel.txt": "ie                                           RESULT                                                |\n@5:22.45                                                         Zona central de la isla de Jeju\n「           ~\nN        -    빈       /\nJA Rango\na ,\n7                    Recompensas 전\n:      |“ 0\"\n4                     /           . fy) 4\n/                                      py                           r      r      r\n|     4. 제 [1\n[그                  a                                                            %\n\\                           N Bier 00006 !     0  실 20006          .\n;            ‘         d\npipervivenclal                 1400\nㅣ                              |                  5\nw/in                 a |              io\n\\\nX     ; TOTAL >                      4180                                개            a 7\n\\        >» | Recompensas <                              노  -22-ㅡ- 4”\n시!          Reintentar                               \"   /\nMapa del mundo                                                                              Vy         y\n67        x ¥\n|                                                     Vestibulo                                                   ;\n’\nMover curs >|           hy\n",
+  "fcckmS10DdI_recherche_451_gb_results_partiel.txt": "=                                                   RESULT                                                        |\n@5:22.45                                                                   Zona central de la isla de Jeju\n2             ㅡ=            리\n\\                i.         것\n수\n~\noh      i\n      ry =\n/                                             ~                            r       ef\nnat Om Gleisie\n\\                            《 \\ Bp de accion {6 / ™  fl 25005,\n\\                ]                        4         |\na iperaivencia               」     1900\nㅣ                                    2                     기\nee                Bontfeacion 밸              in\nWy. | tora >                    4180                         ~   Aa  2\nx           »    Recompensas    <        -                              >,  / — JamZ -   >\n|          Reintentar                                  f\nMapa del mundo                                                                               x\n|                                                               Vestibulo                                                   '         5\n<® Mover curs  “>                  ~\n",
+  "fcckmS10DdI_recherche_452_gb_results_partiel.txt": "FINAL TIME\n               RESULT |\n「      - =\n~ AFR\n:              |\n쓰케 1\n:           supervivencia         va\n‘  , TOTAL >          4180                 en   2\n»     Recompensas     «          ,                                     는 ~ y\nReintentar                     v\nMapa del mundo                  !  | 4\n|                           Vestibulo                      ”   나\nMover curs >         he\n",
+  "fcckmS10DdI_recherche_453_gb_results_partiel.txt": "FINAL TIME\n                               RESULT\n‘       rN      4\n|  yd     ll A Lali,\n        y=. blalsie\n\\                                   《 \\ ST de acci6n'y, |      ) 을   B 26805,              :\nwre                Ponicocon 밸              ron\nN    , TOTAL >                    4180                          ~    ~\"   ;\nyl       >>  Recompensas <     r                     4 ^-제- 》\nReintentar                                          1\nMapa del mundo                                  A    '   i\n|                                                     Vestibulo                                          |       때\nMover curs ~        3    .\n",
+  "fcckmS10DdI_recherche_454_gb_results_partiel.txt": "가버                                                   RESULT\nQ5:22.45                                                                   Zona central de la isla de Jeju\nc              =             5\nf                                               /                                            3\nNat       l@lA Lali,\now                                            :        as      \"\n:  ;   Ye.  Lulalele.\n Puntosdeaccioy 00000 2600)\nPuntos d                   」\n다이어리               「     1400\nㅣ\n2                       St ae                       mo\n\\     , TOTAL >                      4180                                                  3\n‘             $\n»    Recompensas    <       「                                      개 “개  hy\nReintentar                                          '        '  is          ,\nMapa del mundo                                                                               ,         .\n|                                                               Vestibulo                                                             ,\n<R Mover curs 00      :\n",
+  "fcckmS10DdI_recherche_455_gb_results_partiel.txt": "FINAL TIME\n00                                      RESULT                                                |\n님        *                                                                                     Zona central de la isla de Jeju\nt           —           5\nN        ee.       ^\n2\n,    <                     Recompensas\n월                 AN wt ^              ‘e     더\na em Gleisie\n( \\ Puntos de accion»      LD 4 Fy          ~\na\nd\noe             a\nL                              =\nd\n10000        00 =            io\nX 기 ) TOTAL >                  4180                      x  “Ta  2\n7        »   Recompensas   «      7                        =“ /— pee — % 4\n!            Reintentar                                       pj\nMapa del mundo                                                                 ’              N\n|                                                     Vestibulo                                                   .  £\nMover curs 0\n",
+  "fcckmS10DdI_recherche_456_gb_results_partiel.txt": "=                 RESULT                   |\n@5:22.45                                                                   Zona central de la isla de Jeju\nt               ———              5\nFr cango®\nAf            >».\nbs               +                      Recompensas\n\n+0                                     «              yy Jn                          (e          . Ke\n)     ey   lelA labia\n\n( \\ os deacon      ~.           .\n\nsipevenci                 ao\nL\nw/in                         Call                       io\n‘| TOTAL >                    4180                         &             ay 7\n»     Recompensas     «          1\"                                             도 = -ㅋ    4%\n}                  Reintentar                                                 :    7\n\"                     -\nMapa del mundo                                                             \"               '            rs\n|                                                                     Vestibulo                                                                  >\nZ\nMover curs                      7\n",
+  "fcckmS10DdI_recherche_457_gb_results_partiel.txt": "FINAL TIME\n00                                         RESULT                                                    |\n님        *                                                                                     Zona central de la isla de Jeju\n.            ㅡ=\nN             본       /\n6 「     >\n^  )\n=     a                 Recompensas =       |\n“J                            놀지  ae      y                       ia         6\n1                          TAN    ;\nf                                         fe   Y  hg                             7      1      \"\n( \\ aaa      E>  (~ FM           ~\nPuntos d                  |\naupemivencis                   1400\n1                                 | `\n미    d                        이\nwee                 bonificacion k               100\nWe. 7 TOTAL >                    4180                                          PE,\n\\                                               7    \\Z     ”\n        »   Recompensas   <      「“                      ~   — Jas — \\ <\n|               Reintentar                                             y        '\nMapa del mundo                                                                            \\\n고      =\n|                                                          Vestibulo                                                              -\n® Mover curs 이             3\n",
+  "fcckmS10DdI_recherche_458_gb_results_partiel.txt": "FINAL TIME\nae                                      RESULT                                                |\n*        느                                                                                     Zona central de la isla de Jeju\n.           ee           7\n           ath\n~                              Recompensas\ny\n© Puntos de accins 0 ^혈 , 200),\n:                9506.             |    1400\nㅣ                              a\n10400                나              io\nX    ) TOTAL >                      4180                            SS      :     va    4\n> | Recompensas <      =                       ~  - Jam — ‘ 2\nReintentar                                      J   y            ,\nMapa del mundo                                                                            '               ‘\nro\nㅣ                                                     Vestibulo\n4\nMover curs\n",
+  "fcckmS10DdI_recherche_459_gb_results_partiel.txt": "=                                     RESULT                                         |\n@5:22.45                                                           Zona central de la isla de Jeju\nt          a         a\na          tq      <\n~\nVY  aN\nRecompensas\n+0                            A         J                  te       16\n|                                『/              l@lA Lali,\n4                                 . 0\"     A\n>, 4a                  — 00 해\nem | | |\n{ \\ Pps deaccinte o BB 20006          ~\ny         Puntos d          |\neapervivencle               1400\nㅣ\nPuntos di\n080              bonificacion if             100\nX     | TOTAL >                    4180                                          FT,\n> | Recompensas <                                ~ mse — \\ ㆍ\nReintentar                                    y\nMapa del mundo                                                                            \\\n-      시난\n{                                              Vestibulo\nMover curs | ,               .\n",
+  "fcckmS10DdI_recherche_460_gb_results_partiel.txt": "ie                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\n는            -            2\n.             Y                   Recompensas\n|     4 ,   lel Lakes\nit               ]         { | 개    4 ~ 2005,        [3   laisse.\nif                 Sore 06    1400\nㅣ\nWY. | 707. >                    4180                          ~    Ao   2\n> | Recompensas <       \"                           ~ ”- IZ —   수\nReintentar                                             4  ,\nMapa del mundo                                                                             \\         '\noe\n|                                                          Vestibulo\nMover curs —                    <,\n",
+  "fcckmS10DdI_recherche_461_gb_results_partiel.txt": "=r                 RESULT                   |\n@5:22.45                                                                   Zona central de la isla de Jeju\n는               —              =\n원                .         개\nJ,    자\n1:        /            .                     Recompensas\n4\n;                                                          OF\n= - leis\n{ \\ Epntos delacciongg) \\     J \"   BB 20006           ;\n7                           d                      |\n0605.06.                       1400\nㅣ\nw/in                         ae,                         io\nX     | TOTAL >                       4180                                                    ,\n\\                                                                                         i)\n»    Recompensas    «        r                                         DE ”   >\n|           Reintentar                                      「\nMapa del mundo                                                                            ‘\nㄷ6.\n{                                                                     Vestibulo\nMover curs ,                          ;\n",
+  "fcckmS10DdI_recherche_462_gb_results_partiel.txt": "ir                                                   RESULT                                                        |\n@5:22.45                                                                   Zona central de la isla de Jeju\n는             -             2\nC         »,\n~                    Recompensas\n:         Nur      ILA lank\n《 Faience 에     0   } «, 2880;           ~\ny                        d                    11\npirarsivencla                    400\nㅣ                                                          \\\n\\     , TOTAL >                    4180                          ~    대   ;\n*                                         대                                 /       4\n> | Recompensas <                         a - 2 — >\nReintentar                                                 7\nMapa del mundo                                                                       \\\n|                                                               Vestibulo                                                            x  .\nR Mover curs»                     4,\n",
+  "fcckmS10DdI_recherche_463_gb_results_partiel.txt": "ae                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\n;            a            '\n\\            _        7\n~\nho\nWa         제\n           a.                    Recompensas\n                                               ^\n+ iNepst      Ss                      :      2      .\nVE. Gilelsie\nON Puntos de accion =, 28805          ~\nd                  「\n0000빼              an\nㅣ\n해     , TOTAL >                     4180                                                2\n~                       재용\n>» | Recompensas <                                                    et\nReintentar                             ’    y 5       .\nMapa del mundo                                                                              \\              ^\nwoe,\n|                                                          Vestibulo\n® Mover curs >                   £\n",
+  "fcckmS10DdI_recherche_464_gb_results_partiel.txt": "FINAL TIME\n7         a,\n「                                    Recompensas\n(37) (CFP ales\n{ \\ ~ 제     0 Bie            ：\n-                         are esas                |    1400\n년    , TOTAL >                    4180                          . 에   ~  『「\n»    Recompensas    «       ~                            ~  £ Tams —   >\nReintentar                                              「   /\nMapa del mundo                                                                            ㅣ         세\n|                                                               Vestibulo                                          .                 <\nMover curs                『    홈\n",
+  "fcckmS10DdI_recherche_465_gb_results_partiel.txt": "=                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\nt            00           5\n\\        i     \\       >\n/ <\n<”       「  NN\n에       Se                 Recompensas             ：\nZ                                                    ~ 4\n;                                         ~                             y      2      .\n  4 2: | | '\n0       /                 w\n¢ Witenes Ly bore”\nd                  「\n드디어              |    1900\nㅣ                                                     개\nbgt                Bontfeacion |              ay\n\\\\\n“| TOTAL >                  4180                      %,           ep 7\n시         »   Recompensas   «       '                                -ㅡ202 —  >\nReintentar\nMapa del mundo\nKS\n|                                                          Vestibulo\np\nMover curs\n",
+  "fcckmS10DdI_recherche_466_gb_results_partiel.txt": "FINAL TIME\n0                                      RESULT                                                |\n-        bd                                                                                     Zona central de la isla de Jeju\n°           a           z\nA     =i\n&\ni            4                 Recompensas\n+0                            쪽           28               = To        nk:\n{                )          ¢ \\ a 20      SH , 26808,          ~\n4/qars\n0506             |    1400\nㅣ\nical               aaa             io\nX    , TOTAL >                    4180                          ~~ We  g\n\\                                                  >    Z\n°        »   Recompensas   «      =                       Soe  — Pas — \\ >\nReintent:                                                 ’\neintentar                                         =              y\nMapa del mundo                                                           \\ [\nㅋ           as,\n|                                                     Vestibulo\n® Mover curs 이               2\n",
+  "fcckmS10DdI_recherche_467_gb_results_partiel.txt": "ae.                                               RESULT\nQ5:22.45                                                         Zona central de la isla de Jeju\n.            i\nN           adie.         /\n을\nE           7                  Recompensas\n+0                                   y     S  Ry of                 —   ie         . 6\nJY). Gleisie\n《  Bpajor ie nel      PY   Js, 206            ~\n                      d        1          |\n가              |    1400\nL\nd\n\"a                niet |               io\n\\\\\nX     , TOTAL >                      4180                                [해            se,\n»   Recompensas   <      \"                          :    — Lage — \\ 4%\nReintentar                                         일    y\nMapa del mundo              “\na\nㅣ                                                          Vestibulo\n‘                     “\nMover curs 0\n",
+  "fcckmS10DdI_recherche_468_gb_results_partiel.txt": "=                 RESULT                   |\n@5:22.45                                                                   Zona central de la isla de Jeju\n\\ (im /\nF wango ©\n^              ay\n.                       Recompensas\nWy. leisie\n( \\Puntosdeacciof® 00000 26005,         -\nd                      |       f\nBe arsivaicla                 |     1400\nㅣ\nw/in                         een                         io\nXY    ; TOTAL >                    4180                                      ,    OF,\n»    Recompensas    «        =                                      xy Lm —   4%\nReintentar                                                      f\nMapa del mundo                                                                             ‘\n=\nㅣ                                                                     Vestibulo\nMover curs | ,                          :\n",
+  "fcckmS10DdI_recherche_469_gb_results_partiel.txt": "=                                           RESULT                                                |\n@5:22.45                                                         Zona central de la isla de Jeju\ne           00\n\\             So        ㆍ\n~ Wes\nY, vans\n월                          Ni  as fF               =o        . “6\n           iy, 4     l@lA Lali,\nb  ~\n                            a ^\n \\ Bee de 00060      J 을  「 % 들           로\nd\n60500             |    1400\nL                              in\n베비      00890 탤              10\nWe, | tora >                    4180                          ~   Aa   ;\n|      >  666001060525 <     「                  ~ if ~ ME —* >\nReintentar                                          7\nMapa del mundo                                                                            \\\noe,    P\nㅣ                                                     Vestibulo\nMover curs            Ls\n",
+  "fcckmS10DdI_recherche_470_gb_results_partiel.txt": "ae                                      RESULT                                           |\n@5:22.45                                                         Zona central de la isla de Jeju\n.            =            5\n^         그\n+0                              &              2                      te         FO\n.                                \\ 4                    OLA la les,\n스페 0\nSN 22    i pe          ~\n|         ay\nladle                                          「             1400\nㅣ\n87010                     Sain                     io\n\\     , TOTAL >                    4180                         x ; sD       2\n°         »   Recom|                 「                                  5 개   :\npensas <                                                    A\nReintentar                                            ww\nMapa del mundo                                                                              Ms\n제\nㅣ                                                          Vestibulo\nMover curs - ,                   \"i  .\n",
+  "fcckmS10DdI_recherche_471_gb_results_partiel.txt": "FINAL TIME\n                      RESULT\naS\nLE ~             —_\n+0                       ^               2      대오\n7                       V5 4            OLA lal,\n|     Vim, | |:\n\\ a) ]       \\ pipes ce accigre    + 2600),       q\n                aan          ao\nne        |      ponifescton              i00\n~    | TOTAL >                    100                          ~    A   ;\n>»  Recompensas «    =                 | /— wiz 4\n)         Reintentar                              /\nMapa del mundo                         t   「  c\nT                                      Vestibulo                                    a ：\nMover curs >             “\n",
+  "fcckmS10DdI_recherche_472_gb_results_partiel.txt": "FINAL TIME                                                                                RESULT                                                                                         4\n@5:22.45                                                                   Zona central de la isla de Jeju\n;                 00000                기\nN                  »\n~ ffm\n+0                                        ‘,        |     J    「                             6\n         Ww     l@lA Lali,\noY { 삐     /                                                         ,\n(7) QC: leis:\nSN 미들     FY i «, 26805,          -\n사바나                   |      1400\nㅣ\nX     | TOTAL >                     4180                                        ~        ;\n;              »     Recompensas     <         벽                                              20 =   iy\nReintentar                                                                3\nMapa del mundo                                                           \\        a,\nAe,\n{                                                                             Vestibulo\n",
+  "fcckmS10DdI_recherche_473_gb_results_partiel.txt": "FINAL TIME\n0                        RESULT                               |\n©        ©:                                                                                     Zona central de la isla de Jeju\nE          -          :\nS          ».      A\n-\n^ Rango\n| 해       -                  Recompensas\nca Vem Gleisie\n( \\ oe  |     J 2   B 2680),          .\nd\neee            a\nㅣ                             =)                 \"\n18700        !       eae             1\nA ^\nWY. | Torat >                    4180                          ~   way  }\n,                                ;                          (— pase %\n»   Recompensas   «                             >             \\ ㆍ\n}            Reintentar                                       J\nMapa del mundo                                                                            \\\n—\n{                                                 Vestibulo\nMover curs ,\n",
+  "fcckmS10DdI_recherche_474_gb_results_partiel.txt": "05:2                                                   RESULT                                                        |\nORE EA                                                               Zona central de la isla de Jeju\nㆍ             00009             이\n일                                 \\        >                            ‘e         이\n{ \\ 00005 de 에     J 9  「 6 2680)            에\nPuntos d                   i/\neevee                    1400\nㅣ\n미     d\n\\     ) TOTAL >                    4180                                          =\n>>  Recompensas <        =                                    - JamZ —   수\nReintentar                                             F    해\n~\nMapa del mundo                                                                                    :\n>\nㅣ                                                               Vestibulo\nMover curs 김 r                .\n",
+  "fcckmS10DdI_recherche_475_gb_results_partiel.txt": "ie                                           RESULT                                                |\n@5:22.45                                                         Zona central de la isla de Jeju\n=           —           =\n\\         pe       기\n/\n/\nJJ) Re oN\n^ i\nra        = 별                Recompensas\n+0                          a i_f   g                 a      - |\n|  :  ay Wa | | '\n¢ \\ Bp de acc      i> 2006           -\n이        |         |\n60606             |    1400\nㅣ\nd\nwre                  ,             honifieacion                               10\nXY 이 , TOTAL >               4180                   WARES  7\n> | Recompensas <      =                      ~ 개  ae * >\nReintentar                                         ]       ‘\nMapa del mundo                                                                           \\\n|                                                     Vestibulo                                           :            겼\n® Mover curs ,\n",
+  "fcckmS10DdI_recherche_476_gb_results_partiel.txt": "me                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\ng           “2                  Recompensas\n-           Ww      latA lal,\n(7) 4?) 6868\n( | Puntos de accion 00000  「 < FB          :\nsupervivenci                   wo\nㅣ                                                     ㄴ\nw/in            |         0000                     io\nAX | Torat >                     4180                           SWS   J\n=                             > a       그   」\n»   Recompensas   «                                                   \\    y\n~ eat\nReintentar                                         … 7\nMapa del mundo                                                        , 본           “\n|                                                          Vestibulo                                             /  위\nMover curs ㆍ,                  6,\n",
+  "fcckmS10DdI_recherche_477_gb_results_partiel.txt": "ae. >                                                        RESULT\n@5:22.45                                                                   Zona central de la isla de Jeju\n「               la              「\n\\              sen          7\nF iN\n터\nVA    — ,\n님     =     +     ‘                   Recompensas\n‘cae Wim le Isie\nT                    7             é              vw                                    bi\n\\ Eprgos de 20000 |     J f 7, % Peanh\n미     d                     |\n가                       1400\nㅣ\n미     d\nbe                         tonineacion                         100\n’ 도    | TOTAL >                    4180                                          7\n»    Recompensas    <        7                                  Y = DamSZ -   4\nReintentar                                                      y\nMapa del mundo                                                                            '\n|                                                                     Vestibulo                                                                  Dn\nMover curs |.                          ：\n",
+  "fcckmS10DdI_recherche_478_gb_results_partiel.txt": "nr                              RESULT                                  |\n                                                                   Zona central de la isla de Jeju\n.          =         a\n|        %              Recompensas\n    VA (@lélala\n쓰케\n(:)          SN oy cola    > Bb 26005,        ~\n87010                 6 aa                 10\n, TOTAL >                    4180                         ~    대기   7\n>> Recompensas «      '                     =~ (— wE—  >\nReintentar                                    9\nMapa del mundo                                                                           '         '\n",
+  "fcckmS10DdI_recherche_479_gb_results_partiel.txt": "FINAL TIME\ni        i                                                                                     Zona central de la isla de Jeju\n「          000\n년          커      7\nTiN\n 0090\n2     0\ng         A\n7%    츠             Recompensas\nVie Pe    foe\n년             Bh ,\n|  )  co 0 - | | 1 1\n© Puntos deaccisri®\\ 2600,           -\nPuntos d          /\ner Renivenes               1400\nㅣ\nd\n, TOTAL >                    4180                                              더\nMy\n»    Recompensas    <        「                                         개 - 개   “2\nReintentar                                    「 』\nMapa del mundo                                                                           \\\n|                                              Vestibulo\n",
+  "fcckmS10DdI_recherche_480_gb_results_partiel.txt": "가버                                                              RESULT\nQ5:22.45                                                               Zona central de la isla de Jeju\n「                 000\nrs           »\ni                     터                               Recompensas\n+0                                                                 5                      .       a           .     나\n&\n   Ye  Luletsle,\n( \\ rp     4 £ 26805,           -\noe voici                         1400\nㅣ\nwee                            Bontfeacion                            10\n\\     | TOTAL >                    4180                          ~   00\"   4\n> | Recompensas <       ;                          트게  “2 -   4\nReintentar                                                            |\nMapa del mundo                                                                           ‘\ni)        1.\n|                                                                             Vestibulo\n",
+  "fcckmS10DdI_recherche_481_gb_results_partiel.txt": "아버                                           RESULT\n@5:22.45                                                         Zona central de la isla de Jeju\n「           i           :\n\\         gen       제\nee\n* Rang\nA      \"aN\n|          i=                    Recompensas\ni   >\nNe       Ss                    5      xx     .\ncy. Gleisie\n(\\ puntosdeaccisis\\ 00000 2800         -\nd\n주                 1400\nㅣ\n, TOTAL >                    4180                                              7\n»  Reco!           '                     개 i. 4\nmpensas <<                                                et\nReintentar                                    ‘     |\nMapa del mundo                                                                  .         \\         a    P\n]                                                     Vestibulo                                                  \"~\n『\n>                 5\n",
+  "fcckmS10DdI_recherche_482_gb_results_partiel.txt": "30              RESULT                |\n@5:22.45                                                                   Zona central de la isla de Jeju\n「               =              2\n+0                                                    =     「                           7          를\n,        Ny     latA lal,\n(7) 4 CV alee\n《 \\ Puntos de accibrioW     ) is | % 26605           케\n아바                       1400\nㅣ\n     , TOTAL >                    4180                         ~   Aan  ,\n»   Recompensas   <      -  /-ㅡ= — { 수\nReintentar                                                   F   A\nMapa del mundo\nhs       i       =\nㅣ                                                                     Vestibulo\n",
+  "fcckmS10DdI_recherche_483_gb_results_partiel.txt": "05:2                                                   RESULT                                                        |\nEBC                                                                   Zona central de la isla de Jeju\n-              wee             .\nN             i         2\nAr\n Rango\n22   개\n|.                         Recompensas\n:     \\ 4 alas\n2                                      4                           「\n~ 개                                               잃\n4 \\ Puntos de acciémrs |     「 ^   zB 2600,          v\n8                    「\n아나               」    1400\nㅣ\n—                       다이                       woo\n\\     , TOTAL >                      4180                            개               oy\n>>  Recompensas <         '                                         — 개 1 2\nReintentar                                             『\nMapa del mundo                                         | \\          * 4\n\nㅣ                                                               Vestibulo                                                             \"\n",
+  "fcckmS10DdI_recherche_484_gb_results_partiel.txt": "이                                               RESULT\n@5:22.45                                                         Zona central de la isla de Jeju\n=            —            5\n@HEI! hy\n1)               \"                   Recompensas\n0            . 에 >       lal-| lus\n                                         Mile’ od\n|  ;    4. 0 - | 11!\nCN 개    ^, 2         =\nd                  |\nPinarsivericie                   1400\nㅣ\na                     Bontfeacion                     100\nX     | TOTAL >                    4180                         SYS  4\n\\                                                                    a     eZ\n»   Recompensas   <      .                      te  — pms — 4 2\nReintentar                                             v        .\nMapa del mundo                                                                           \\\n.     a\nI                                                          Vestibulo\n",
+  "fcckmS10DdI_recherche_485_gb_results_partiel.txt": "=                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\n=            =            5\n나            ar        제\nFN\n~\n0                4\n4. 제 Gilaisie\n《 \\ Puntos de acci6n's |     0 pe          로.\n4                      d                  | =\n내              ttn\nㅣ\nwe                     Bontfeacion                     10\n\\     , TOTAL >                      4180            고\n> | Recompensas <                        기  -2“%2- \\ 주\n}             Reintentar                                         ¥    4\nMapa del mundo                                                                             (         ]     «\n분     oes\nI                                                          Vestibulo\n¢\n",
+  "fcckmS10DdI_recherche_486_gb_results_partiel.txt": "=                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\niN             디                  Recompensas\n+0                               제                                       P             1\n|                                에          f                          「         | 《\n개       i                                     ,\n;                                         We\n( 7 );   YY. Gleisie\n《 ' puntos de acco \\    PF | «, 7800),          :\ny                      d                  |\n60506                   400\nㅣ\n87010                     a                     m0\n| TOTAL >                    4180                                      ~    Uy,\n»  Recompensas  «     「                    「  -재> — \\ 4\n}             Reintentar                                             y\nMapa del mundo                                                                           |\"\nI                                                                     Vestibulo                                                                   >\n",
+  "fcckmS10DdI_recherche_487_gb_results_partiel.txt": "FINAL TIME\nce                        RESULT                               |\n*        i                                                                                     Zona central de la isla de Jeju\n대          0000\n\\       7 에      ~\nJaw\nSs                              Recompensas\n+0                                 i    oy                   (        대\n1                                          2 i                                   ¥                4)\n「                                                ~\ni                                    ep    ;                   ,     |\n4      일 0 …             iD       [     \"\n|                          이 000095060000050000007 ~ 2000\ny               Puntos d\n다이어리            y    1400\nㅣ\n미    d\nwie                bonificacién |               100\nX    ; TOTAL >                    4180                         ~   ~”   7\n.        »   Recompensas   «      -                      >   ~ JmsZ — \\ yy\nRl           Reintentar                                    『\nMapa del mundo                                                                           \\\n^    0\nI                                                 Vestibulo                                     ‘           는\n",
+  "fcckmS10DdI_recherche_488_gb_results_partiel.txt": "FINAL TIME\n                                 ,RESULT |\n            ——            z\n|          :                  Recompensas\n| (:) ]          4 sane \\  7 2680)        alate. le,\n\\                       Sas 3    Ss\n      ^                 9500              ~\nw/a                     i                     io\n, TOTAL >                    4180                            ㆍ        “/       2\n>> | Recompensas <       r                         YO,\nReintentar                                            4\nMapa del mundo                                                                          \\\nㅣ                                                          Vestibulo                                              ,\n",
+  "fcckmS10DdI_recherche_489_gb_results_partiel.txt": "0512                                        RESULT                                            |\nDEBE ®                                                           Zona central de la isla de Jeju\n;          =          .\nN        개      y\ny ay\nJ Rang\niy      =                              Recompensas\n+0                              ae     ~               ~       oe\n\\ Puntos de accion» |    1 26005,\n/               Soe ceria                1400\nF                             4                 4\ni               bonifescion fl             100\n\\\\\n\\    ; TOTAL >                    4180                          \"개    ~   y\n»   Recompensas   «     '                      “i / — pas — A 7\nReintentar                                       P]\nMapa del mundo                                                                 t          ㅣ\n1                                                                             Vestibulo                                                   Q                      기\n",
+  "fcckmS10DdI_recherche_490_gb_results_partiel.txt": "FINAL TIME\n                        ,RESULT |\n6         ae        .\nVAS\n기\n“0                                                  기      Ky\n|                          \\ /              lalA lal,\n   스 < alaisie\nAN romps acco    PS | 2001         -\nw/a               hy               io\n, TOTAL >                    4180                7\n>  Recompensas <     =                 는 20\nReintentar                                   \\      | \"        ，\nMapa del mundo                               \\\n|                                         Vestibulo                                      1\n%        4 1\n",
+  "fcckmS10DdI_recherche_491_gb_results_partiel.txt": "때                                      RESULT                                           |\n@5:22.45                                                         Zona central de la isla de Jeju\n¢            $$$            z\nN            ~        /\nJ dp\n3                             Recompensas\n+0                   AN  yf _| ~~ os                te      a\n4\n”          Sw,     latA lal,\n{ \\ 00000, 을 , 0          ~\noer ceria               |    1400\nㅣ\niat                     000                     io\n년\nN \\    ; TOTAL >                     4180                           ~~   Awa   4\n         »   Recompensas   «      =                      —» (pm —  >\nReintentar                                          ：  g\nMapa del mundo                                                                           \\\nㅣ                                                          Vestibulo                                                      a,\n",
+  "fcckmS10DdI_recherche_492_gb_results_partiel.txt": "FINAL TIME\n;            ~            :\n    NA = @iélaiza\n™).. alaisis\n\\ (:) ]           《 에     J ' ; 20004           hi\n:                       사아              100\nS| TOTAL >                   4180                        &      :     =\n>>  Recompensas <        ,                               Ye’ 7\nReintentar                                             12\nMapa del mundo                                ’    A     } ^  al\n1                                                                                                                                          Vestibulo                                                                                                            0                 ~                /\n",
+  "fcckmS10DdI_recherche_493_gb_results_partiel.txt": "=                                                   RESULT                                                        |\n@5:22.45                                                                   Zona central de la isla de Jeju\n「             00000             5\nN             \"         /\n2\n“< Rango\n【                    =y                                         Recompensas\n{/ _\nci Wm l@iste\n< lies ce ecto     FS   ). < ay\nPuntos d                    !\neaserivencls                |     1400\nㅣ\nd\n\\     , TOTAL >                    4180        a . /\n                                                                                  :      1\n»   Recompensas   «      7                         ~   WE ae ‘ 수\n}               Reintentar                                                 14        .\nMapa del mundo                                                                           .\n\n|                                                               Vestibulo\n",
+  "fcckmS10DdI_recherche_494_gb_results_partiel.txt": "=                 RESULT                   |\n@5:22.45                                                               Zona central de la isla de Jeju\n「               00000              5\n배          Z\n\\ {fm\n일              노치   wi            i    |“\n|  ~ 4 200! | | | )\n. Puntos 060006090튼    ) 9 7. % Paid\n05066                 |     400\nㅣ\n\\     | TOTAL >                      4180                            WA            “OF,\n»    Recompensas    «        「                                ~y    | 제 —    수\n7 [~                                                '\nReintentar                                                 ‘     j\nMapa del mundo                                                                                            *\n|                                                                     Vestibulo                                                        }\n",
+  "fcckmS10DdI_recherche_495_gb_results_partiel.txt": "FINAL TIME\n00                                      RESULT                                                |\ni        *                                                                                     Zona central de la isla de Jeju\n.           00000\n            1       /\n\"~.\ni               .                Recompensas\nQ       ~\nVN  y                    >    제\n《 | Punosdeaccions\\ 7, 2888,         .\nd                W\n06050                 1400\nㅣ\nd\n때                   tonifeactén                   10\nX     , TOTAL >                    4180                                     a -\n》 oR                   =                              -재= 튼 A\necompensas   «                                                ㆍ\nReintentar                                          f\nMapa del mundo\n“ip     ox\n\n|                                                     Vestibulo                                    [\n",
+  "fcckmS10DdI_recherche_496_gb_results_partiel.txt": "05:22.45                                                         Zona central de la isla de Jeju\nㅣ            00000            도\nXS      oe    y\n세           hy\n.                  Recompensas\n. ff\n06860\n \\ a RN     0 /자그\nSoros 06 |                       |       1400\nㅣ\nw/a eal             io\nY    | TOTAL >                     4180                           ~   AN   ;\n,        > | Recompensas <     -                    = \"-재2 - \\ 수\nReintentar                                             Wy\nMapa del mundo                                                                           \\\n4      atom,\n|                                                          Vestibulo                                             v\n",
+  "fcckmS10DdI_recherche_497_gb_results_partiel.txt": "=                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\n.            i            =\n\\        ~     분       ~\n   »\n^ 62090 ~\n2: :， IN\n을 호    도제 -              Recompensas\n에   <,\n®       A,                             y      M      y\n|  ;  ule |: | |:\n¢ | 00060500000085 |     ~ be 20           .\nd                 il    |\n소바                   1900\nㅣ\n87010              나다\n\\     | TOTAL >                    4180                                           /\n\\                                                                         + 7)\n°         »   Recompensas   «       「                                  DE (개   %\n시)         Reintentar                               v\nMapa del mundo                                                                            ㅣ\n        “ion\n|                                                          Vestibulo\n",
+  "fcckmS10DdI_recherche_498_gb_results_partiel.txt": "=                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\n는            00            5\nLo  »\niy                 '               Recompensas\n+0                               K.                                      te         ek:\ni                                   Ry         7                                               ZL\n|                      Ww,           LOLA Lal\n내 00060500000005      ix 4 200           :\nPuntos 0                  」      f\neipervivencis                   1400\nㅣ\n87010               ton             io\nX    ) TOTAL >                    4180                          4   avn   ,\n»  Recompensas  «     『                   ~ “제 — \\ 4\nReintentar                                              /\n7\nMapa del mundo                                                                              i\n|                                                          Vestibulo\n",
+  "fcckmS10DdI_recherche_499_gb_results_partiel.txt": "아버                                   RESULT\n@5:22.45                                                         Zona central de la isla de Jeju\n.         a         =\n~         ta      4\nTN\nYo nse\nee in\n22       IN\n»_ &        J,                 ‘          (\n7         더      (OA a Lis\noN                                            (o\n‘cate Wim = Ens e\n님             3        \"         \"                         %\n가 2020    J 》  B 20006\nPuntos d         |\nBrperivencis              1400\nㅣ\nd\nwe                tonifeacién                10\n\\     , TOTAL >                      4180                                                  /\n>  Recompensas  <   -                 2 게 >\nReintentar                                   7\nMapa del mundo                                  \\    q  4\n「 7   LS\n|                                           Vestibulo\n¥\n",
+  "fcckmS10DdI_recherche_500_gb_results_partiel.txt": "ge. >:                                        RESULT\n@5:22.45                                                           Zona central de la isla de Jeju\nE          —          3\n‘a       [기\n4           |                Recompensas\n\\ /   l@lA Lali,\niy                                Sy fF\nin ke       7   」               y\n( View Dee, Lee\n/                   d               Pai\nEishaivsncia            |    1400\n-\ni                개              10\nX      TOTAL >                     4180                                                2\n트는!                  는 해 40\" ”\n      »  Recompensas  <                      ~ - JmsZ —* ㆍ\nReintentar                                       v\nMapa del mundo                                                                 9         ”\n|                                                 Vestibulo                                                 ，\n",
+  "fcckmS10DdI_recherche_501_gb_results_partiel.txt": "05:2:                                           RESULT\n@5:22.45                                                         Zona central de la isla de Jeju\n\nE           a           3\n\nN        een       /\n2\n=,                         Recompensas\ni,        ~\n/                                      ey                    「      “:      .\n  col ey Gleisie\nAN Puntos de acciénis |    J 2  zB 20\ny                     d\n보가             |    1400\nㅣ\nae                bonifeacion 밸              10\nX    가노 글.                    4180                         y,     y     7\ni           > | Recompensas <         책                                    나 — masz ㅡ쿠 2\n}            Reintentar\nMapa del mund                                    노노  4          a 4\nJapa del mundo\n~     ~\n|                                                     Vestibulo\n'                    ’\n",
+  "fcckmS10DdI_recherche_502_gb_results_partiel.txt": "300                                               RESULT\n@5:22.45                                                         Zona central de la isla de Jeju\n개                                                                 Recompensas\n    i ae ear\n&              제                       「      「      ;\n(\\ Puntos de acciéris      KS B 260           :\nd\nㅣ\nile                Conieacién 개              100\nNY    | TOTAL >                    4180                                          ‘or\n맑,        >   Recompensas   «      「                        '릿   -ㅡ= | 주\n)             Reintentar                                             y       .\nMapa del mundo                                                                            \\\n|                                                          Vestibulo\n",
+  "fcckmS10DdI_recherche_503_gb_results_partiel.txt": "FINAL TIME\n00                                      RESULT                                                |\n*        i                                                                                     Zona central de la isla de Jeju\nE           00000\n\\           ye         ^\nFN\n~ Rai\nA            ‘\n=                        >)                                           Recompensas\n「                                                                        \"~\n/                            ~ 가                    「    \"\n… 4. | 11\n코어     7               y\n《 \\ Mamtesdeaccifs |, 2000.\nd\n이 .                                                       1400\n                               :                  5\nwe                Bonifieacion |              100\n\\   ) TOTAL >                    4180                          ~~        me    2\n\\                                                                   AY\ny        »   Recompensas   «      .                       a   — Lae — \\ ~\n'\n|            Reintentar                                      J   y            .  ;\nMapa del mundo                                                                           \\               “\ny     a\n|                                                     Vestibulo\n",
+  "fcckmS10DdI_recherche_504_gb_results_partiel.txt": "=                                                   RESULT                                                        |\n@5:22.45                                                                   Zona central de la isla de Jeju\n기             00000             9\n^     =P\n&                    Recompensas\n’                                            qj    [\nYH\n|  ;  2”  …  Hlelsie\n{ \\ Pynos de accion     ^   4 By,           ~\nPuntos d                    「\npanerviventle                |     1400\nㅣ\n사브                       00890 개                     10\n6\nXY     | TOTAL >                      4180                                                  7\n>» | Recompensas <       r                                   — Ime —   ㆍ\nReintentar                                                 9        .\nMapa del mundo                                                                           \\\n|                                                               Vestibulo                                                              ：\n",
+  "fcckmS10DdI_recherche_505_gb_results_partiel.txt": "on                                        RESULT                                            |\n@5:22.45                                                           Zona central de la isla de Jeju\n「          =          5\nN         =     개\n=                   Recompensas\n+0                        AN ' 월 |      7                _   a       ~ 19\nㅣ                                 i\n|      i  LOLA La Lis,\n1. ViNep?     -     ㆍ\n…… 4 0 | | |\nin       7                 yy\n{ | 00000 78\n;                   di               |\n0608.06.            |    1400\nㅣ                            ire                 A\nwr etag                 fonifeacion i               10\n\\\\\nSA TotAL >                  4180                       ~~   AN  7\n\\       »  Recompensas  <     호                  = 4p -ㅡ >\nReintentar                                       7,\nMapa del mundo                                                                            \\          ：\n|         a,\n|                                                 Vestibulo\n",
+  "fcckmS10DdI_recherche_506_gb_results_partiel.txt": "=                                           RESULT                                                |\n@5:22.45                                                         Zona central de la isla de Jeju\n「           -\nNN     a.\n고         hy\nif           4                 CoE\n“0                            Xn      ar                       7        =\n-      ^   lel Lakes\n|  ：   ㄴㄴ wv. leisie\n{ ' 해    ㅋㅋ           ~\n|\nCaan                 1400\nㅣ\nQe ; 707. >                     4180        ;\n»   Recompensas   «      『                                째= 개   >\nReintentar                                         iY]\nMapa del mundo                                                                            \\\n0    ~\n|                                                     Vestibulo\n",
+  "fcckmS10DdI_recherche_507_gb_results_partiel.txt": "on                                                   RESULT                                                        |\n@5:22.45                                                                   Zona central de la isla de Jeju\n「             —             5\nN             _         /\n~ My\na  \\\n;     ~                   Recompensas\n+0                                                            a   a Ss         7                              =      te               .     10\n:                                           \\N       4\n|  ;  2 | |!\n《 \\ Byns de acciony 7)  ~ 28005,           ：\né                        d                        7\n0608.06                    1400\nㅣ                                     기\n87010                a              io\nX    , TOTAL >                    4180                           .   ~   f\n»    Recompensas    «       =                             =  & 5 개   4\nB)               Reintentar                                                 7\nMapa del mundo                                                                 *           \\\n~      개\n|                                                               Vestibulo\n",
+  "fcckmS10DdI_recherche_508_gb_results_partiel.txt": "ne                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\ne            -ㅡ|\n\\        ms\n~ 2\n^. Gleisie\n《 | 그    4  ㅋㅋ          ~\n|\n0506              |     1400\nㅣ\nX    | TOTAL >                    4180                                              ;\n           »   Recot                  .                                  DE 개  if\nmpensas <<                                                    tf\nReintentar                                                 7\nMapa del mundo                                                                           \\\n7      nos,\n|                                                          Vestibulo\n*\n",
+  "fcckmS10DdI_recherche_509_gb_results_partiel.txt": "FINAL TIME\n                                        ,RESULT\n|         N               =         >         |\nip    »>\n2   더 aN\n'      QA   el Lala\n4                                                          “  A\nYY. leisia,\nㅣ                   ]             ( \\ 마뜨 de 00060       J 9   / % 나 )            이\n;                            aipereWanera                 |     1400\nfe                         Bontfeacion                         10\nx    | TOTAL >                    4180                          a   ~  7\n         »   Recompensas   <      「                       a 4 대  수\n;                Reintentar                                                      /\nMapa del mundo                                                             -            ‘          -\ni                                                                     Vestibulo                                              5         :         ~<\n",
+  "fcckmS10DdI_recherche_510_gb_results_partiel.txt": "05:2                 RESULT                   |\nERE                                                                   Zona central de la isla de Jeju\nㆍ               —              :\n6         ’\n들                                                                 Recompensas\n( \\ Puntos de accioris       「 >   B 2800)           v\n바바                 |     1400\n-                                        =\n4                 해               100\nAN Yow BED                         4180                                4           =       고\n제           >» | Recompensas <        '                                      — pm —   ~\n}                Reintentar                                                 .     7\nMapa del mundo                                                         *       \\                q\nwe ey\nㅣ                                                                     Vestibulo\n.                            1\n",
+  "fcckmS10DdI_recherche_511_gb_results_partiel.txt": "=                                     RESULT                                         |\n@5:22.45                                                           Zona central de la isla de Jeju\n이         -         5\n\\          \"      ~\n~ \"\n< as\n/    =                 Recompensas 0          5\na                A  a 8 개 ~             ia     FO\n|     NO.  lalA lal,\n)         4      Ws            >       fo     6\n0 6006950620000050 00007  fs 25805,\n「       d\n60505 개 .                                         |             1400\nㅣ\n|\nw/in                a              io\nAN    , TOTAL >                    4180                              .            ‘UE,\n7        »   Recompensas   «      .                       we   -ㅡ2 < \"\nReintentar                                  「  di      .\nMapa del mundo                                                                            \\\nㅣ                                              Vestibulo\n",
+  "fcckmS10DdI_recherche_512_gb_results_partiel.txt": "FINAL TIME                                                                 °                                          T                                                                                         !\nBEEZ OS                                                           JRESULT\ne                … =                .\n^\nid                .                        Recompensas\ny:. Glaisie\n|                                     ( \\ Bpnyes de 에      ) ~   , % ST               v\nSiparaWancs                                 |          1400\n\\      TOTAL »                     4180                           해             sof    r\n.      1                                                                                    개       [\n기          >  Recompensas <       r                          os 4%\n\nBy                  Reintentar                                                       4     J                 ：\n\nMapa del mundo                                                            |        |\n\n동        해\n1                                                                             Vestibulo                                                                                    |\n",
+  "fcckmS10DdI_recherche_513_gb_results_partiel.txt": "=                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\n「            =           5\n\\    개       개\n2\n~     09\n'  =       =< F                  Recompensas\n+0                         AN   ae    ”                    te        1d\n/                                   ~                         '     F     \"'\n     ca vem Gleisie\n.                           ( | eer      2 i a         =\n4             ,         d\nE peraivencia                   1900\nㅣ                                 기                   h\nwre                 Bontfeacion               비\nx    | TOTAL >                    4180                                          ay 7\n‘         > | Recompensas <      「                       a     — Lae — of\ni            Reintentar                                           !       |\nf                                                                    v\nMapa del mundo\ny     기백\n{                                                          Vestibulo                                                         『\n",
+  "fcckmS10DdI_recherche_514_gb_results_partiel.txt": "Aare) CE                                         RESULT\ni              Zona central de la isla de Jeju              ：\n~\ni            .                  ee\n/                                  A   tu”                    lalé      ls,      le,\n(7) … 0 666\n(\\ Puntos de acciéris )     J >   Ki 20006          =\n/             「    Eo oscil              |    1400\n‘\nWN   , TOTAL >                    4180                         Ｌ 해   ~\"   2\n곡 내             »     Recom                        -                                           ‘ 때 개 —    i\njpensas   «                                  ~                ㆍ\n|               Reintentar                                             4\nMapa del mundo                                                                           \\\n“{     tee\nㅣ                                                          Vestibulo\n",
+  "fcckmS10DdI_recherche_515_gb_results_partiel.txt": "ap                                                   RESULT                                                        |\n@5:22.45                                                                   Zona central de la isla de Jeju\n「             - =\n\\             6        /\nTN\n^\n       ’                              Recompensas\n+0                        AN   _fn_|    ,                    (       . 6\n4\n^         는                   As                      기             |         …\n그                  =            &              P                       y\n에 Puntos de accion \\     ) 「  BB rats id\nd                    /\nse paraivencia                    1900\nㅣ\nwee                       Bontfeacion                     10\n\\     ; TOTAL >                     4180                                                ;\n\\                                                                                tJ)\n»    Recompensas    «       r                                      DE *   >\n「                Reintentar                                                ”\nMapa del mundo\n\nㅣ                                                               Vestibulo\n",
+  "fcckmS10DdI_recherche_516_gb_results_partiel.txt": "BB:                                               RESULT\n@5:22.45                                                         Zona central de la isla de Jeju\n「            - =\n해\n4           |\na                    ¥                           Recompensas\n로                                       \"             \"\n+0                               \\         yy!                           a         \"Ts\n「                                        a    >\n- ae\n(7),   ?.. ilaisie,\nYrs      ×                 q\n( | Puntos de acion®      6, 2a,\n4                      d\n수부              |    1400\n                                                     h\noa                ict              io\nNS   ; TOTAL >                      4180                             x    mam     「\n»   Recompensas   «                                   ~~ /  ^  >\n|               Reintentar                                             7\nMapa del mundo                                                                 ‘            0        y\nㅣ                                                          Vestibulo\n",
+  "fcckmS10DdI_recherche_517_gb_results_partiel.txt": "=                 RESULT                   |\n@5:22.45                                                                   Zona central de la isla de Jeju\n「              000              z\n\\           7         ^\n oe\n=      -                           Recompensas\n“                                  NN  ae     P Ly                           //          6\n            /     l@lA Lali\n1    ^                                :        :        :\n5        ~                                            (o       6\n!  ;  wy Wn Gleisie\n(\\ Bpnzos de acclorgg) '     ) > BB 20006\nPuntos d                      「\na pervivencla                 |      1400\nㅣ\n87010                         0000                         io\nS| total >                       4180                                                    2\n»    Recompensas    «        -                                         DME i   4\n}                  Reintentar                                                         fi           .\n}                                                                                  /        5\nMapa del mundo                                                                             \\)\n^.          “Vom, |\n|                                                                     Vestibulo\nfo\n*                       본\n",
+  "fcckmS10DdI_recherche_518_gb_results_partiel.txt": "an                                                   RESULT                                                        |\n@5:22.45                                                                   Zona central de la isla de Jeju\n「             000\nRecompensas\n《 Vr      0 pe            :\n4                   Puntos d\nSTEER               |    400\nㅣ\nPr     d    들                     \"\nY  | TOTAL >               4180                   x , “Ta /\n         »   Recompensas   «       「                           >»   — aE -、  ㆍ\n)               Reintentar                                              my\n7\nMapa del mundo                                                                              ,         y\nee a\n|                                                               Vestibulo\n",
+  "fcckmS10DdI_recherche_519_gb_results_partiel.txt": "an                            RESULT                               |\n@5:22.45                                                         Zona central de la isla de Jeju\n「       000       z\nS       \"때    >\nTN\n~\nRango IN\nFs\nRecompensas\n「                         Jf\n《    _\n. Yup”                  5    PE   \"\n…… wim, | |\n(\\ puntos de accion, 2880),          ~\nㅣ                    7           \\\n87010                 ate               mo\n®    | TOTAL >                    4180                         에             TE,\nS    »  Recompensas  «   -              — ME “제 2\n|         Reintentar                         4  |\nMapa del mundo                       개   \\      * 4\n|                                   Vestibulo\n",
+  "fcckmS10DdI_recherche_520_gb_results_partiel.txt": "0512                 RESULT                   |\nBEEBE GS                                                               Zona central de la isla de Jeju\nㆍ                000               7\ni                              = 4                                    Recompensas\nfe 별         려        기\n\\   ㄴㄴ Va leis\n( Puntos de 에      ^) | , 20001              %\nd                        q\nsupervivencia                         1400\n1\n\\     i TOTAL >                     4180                           WES  y\n|                                                                                           >       v4\n>» | Recompensas <         \"                                   ~ 202 —  \\  >\nReintentar                                                              ;          `\nMapa del mundo                                                                            4\n,      al\n1                                                                             Vestibulo\n",
+  "fcckmS10DdI_recherche_521_gb_results_partiel.txt": "05:2:                                           RESULT                                                |\n05:22.45                                                         Zona central de la isla de Jeju\nt           -\n년                   4\n4   ~\nJf Rang”\n2   _ 0\n=     =                Recompensas\nP                          가   y                     ia        때\n「                                             :    yy /                     le [Fa Ld,\nAN Pag \\     ^,  1~ za          ke\nd\neipercivencig                 1400\nF                                                 5\n때                 bontfcacion |               100\nNA | tora »                    41800                         WEN  J\n»   Recompensas   <                                       개   ‘   y\ny rena                                  “i              we\nReintentar   J\nMapa del mundo                                                                            -                『\n|!                                                     Vestibulo\n%\n",
+  "fcckmS10DdI_recherche_522_gb_results_partiel.txt": "=n                                      RESULT ~                                           |\n@5:22.45                                                         Zona central de la isla de Jeju\n&            ——            5\nN        “     .\nSx               세\n“s         »\n|\ni              글               Recompensas\n(3) QC 626\n{ | Puntosde acc 5, 2000          ~\n|       오고\n내              an\nㅣ\n87010              aia             io\n\\   | TOTAL >               4180                  x ,  0\"  ;\n                                                                            Z|\n»   Recompensas   «       r                                a DOE “개   >\nReintentar                                              iy       |\nMapa del mundo  1\n~     om\n|!                                                          Vestibulo\n",
+  "fcckmS10DdI_recherche_523_gb_results_partiel.txt": "mr                                                   RESULT                                                        |\n@5:22.45                                                                   Zona central de la isla de Jeju\n.             ————            5\n\\         ym        Z\nJN\n『,…\n<,\nRecompensas\n+0       는      ~                   대 7         . “6\n     ff  lalA Lala\n'                                         … 기  %                            ,       「       「\n|     wy. leita,\nAN 대망 de secant {| /  설 을\"           ~\n9500                |     1400\nㅣ\nFr                     \\\nw/in                0000              io\niN    , TOTAL >                    4180                          ~   AN   7\nx           > | Recompensas <       =                             —  = IME   수\nReintentar                                                 9\nMapa del mundo                                                                           ‘\nee      es,\n|!                                                               Vestibulo\n",
+  "fcckmS10DdI_recherche_524_gb_results_partiel.txt": "a                                           RESULT                                                |\n@5:22.45                                                         Zona central de la isla de Jeju\n는           —$———           5\n\\        -           /\n~ . WA\n=\n‘                               Recompensas\n,                                   ~ A                  l@lA Lali,\nhe                 Ea\n\\ Puntos de accion® 0    ) ^) 7 < 2680),\nd                |\nsupervivencia                 w\nㅣ                                                 he\nwee                   Bontfieacion                   10\n     , TOTAL >                   4180                                 4       ,\n»   Recompensas   «      ;                                > %  \"해   주\nReintentar                                         「\n~                                                             니시\n7”      =\n\n|!                                                     Vestibulo\n",
+  "fcckmS10DdI_recherche_525_gb_results_partiel.txt": "FINAL TIME\n@5:22.45                                                 RESULT                                                              |\n*       너                                                                         Zona central de la isla de Jeju\n.              =\nAS             내나        4\n~ «ia\n(4 Rango \\\nye\n-                          Recompensas\n\nity                                   KY     S      7                      ~         FO\n:                             % WN   ^\n\nAN eyes de accién’s      「 2   B 2000            v\n\nd          '                 4\nse reraivencia                 |     1400\nx                                        기\n때                         밴2090 밸                      10\n년    i TOTAL >                       4180                              ~    >   F\n{        >   Recompensas   «      r                      a (— pmSZ— x 4\n|                  Reintentar                                                        )\nMapa del mundo                                                               ; ‘\nㅣ                                                                     Vestibulo\n",
+  "fcckmS10DdI_recherche_526_gb_results_partiel.txt": "=                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\n「            00000            5\nA =>\n|                              ㅣ             <   7               Recompensas\n+                                *         |                                           -\nte §                        a      ~ 19\n:         if     lalA Lali,\n( | Pumtosdeacciéns 00000 7.   B 2000.         [3    lalste.\nSaree 00              |    1400\nㅣ\n     , TOTAL >                    4180                         기 ; rs   7\n»   Recompensas   «       「                                  DME “개  >\nReintentar                                              1         .\nMapa del mundo                                                             ded\n7      SS\nㅣ                                                          Vestibulo\n",
+  "fcckmS10DdI_recherche_527_gb_results_partiel.txt": "FINAL TIME\ncare                                         RESULT                                                    |\n*        너                                                                                     Zona central de la isla de Jeju\nE            00000            5\n\\            ~       시\n~    자\n^\n=      =                      Recompensas\n+0                                    /   |        oy                  0         을 6,\n~ We      =                       ㆍ      .\n!  )  vim Gleisie\n{ \\ a de accion®  |     ) *)   }. % HEE ©            “\ny                 Puntos d\nSIpaTETeE              |    1400\nㅣ                                 기\na 호\nwan                ot Ea              10\n\\    , TOTAL >                    4180                         ~   Aa  4\n»   Recompensas   «      7                        ~ /—WisZ —   >\n시)          Reintentar                                「   7\nMapa del mundo                                                                 ’           ‘\n.\nㅣ                                                          Vestibulo\n",
+  "fcckmS10DdI_recherche_528_gb_results_partiel.txt": "@8:2:                                               RESULT\n@5:22.45                                                         Zona central de la isla de Jeju\nE            -            5\n~     at\n《 \\ pos deacon        i” By 80 \"\n/             「    사소              「    1400\nㅣ                                  개\n느               bontficacion fl             100\nX \\ |) TOTAL >                    4180                         & '            아이 J\n‘          »   Recompensas   <       1“                                — Jam =   >\nmi          Reintentar                               일   4\n&   y              개\nMapa del mundo                                              ™     4      f\n…\n{                                                          Vestibulo\n",
+  "fcckmS10DdI_recherche_529_gb_results_partiel.txt": "=                                           RESULT                                                |\n@5:22.45                                                         Zona central de la isla de Jeju\n「           i           :\n\\            \\       ^\n     =                     Recompensas\n0              aN While   4         ~ = To\n/\n|  :  4 208 | | | '\n《 \\ eee | / o BB 2000          -\n4                     d                     1\nDiperrivencial                                y           by\nfl                              ‘                  N\nw/in                ate              io\ns     TOTAL »                    4180                                         UR\nX        > | Recompensas <      ‘                      aN  — Ia — \\ >\nReintentar                                       F   /       ‘       、\nMapa del mundo                                                                             1\n     d     tal\n|                                                     Vestibulo\n",
+  "fcckmS10DdI_recherche_530_gb_results_partiel.txt": "=                 RESULT                   |\n@5:22.45                                                                   Zona central de la isla de Jeju\n「               a              :\n\\           ~\niN               2   ,                  Recompensas\n“Se\n0. 686\n{\\ Puntos de accion»       i> pe            ~\n;                                                    그 '                                                       1400\nw/in                나태              io\nY     pene                         4180                                WES   ;\n                                             :                                      — pie X %\n»    Recompensas    <                                                             \\    ㆍ\nBere:                                            a                  *\nReintentar                                                 일    if\nMapa del mundo                                                                   >       _ 눌\n|                                                                     Vestibulo                                                                 s    ‘\n",
+  "fcckmS10DdI_recherche_531_gb_results_partiel.txt": "0512                                                   RESULT                                                        |\nous                                                                   Zona central de la isla de Jeju\n.             … ~             .\n\\         on        제\nG    X\nin\n= /     =                        Recompensas\n일                   AN  ri.»               일      -\n2           \\ A      latA lal\nOd        는               | m  lal     =\n《 Viva | we   별 4 0             -             [se\n/                   oes 09                    1400\nH                                                         '\n“                다 내               10\n\\     , TOTAL >                      4180          ~    “=\n,          >» | Recompensas <       os                              f Bons ㅡ-   4\nReintentar                                                  7\nMapa del mundo                                                                            \\\n^.      on,\nㅣ                                                               Vestibulo\n",
+  "fcckmS10DdI_recherche_532_gb_results_partiel.txt": "05:2:                                                   RESULT                                                        !\naoe                                                                   Zona central de la isla de Jeju\nㅣ              로                    Recompensas\n러                        ]               { \\  Vy de accion®         「 \"    Is zany             [ | le} [8 [@\n/                   가나                |    1400\n;                                    =                     개\na                오해              100\niN    , TOTAL >                    4180                          \"개    ats   ;\n\\        >)» | Recompensas «     >                    = / — pmSZ —  ~\nReintentar                                                 y\nMapa del mundo                                                                            \\\n4      기백\nT                                                               Vestibulo\n",
+  "fcckmS10DdI_recherche_533_gb_results_partiel.txt": "ae. >                                           RESULT\nQ5:22.45                                                         Zona central de la isla de Jeju\n6           00\n다           언성       4\nIN\nV4 Rango r\n=               z                                            Recompensas\n+0                   NX   ‘ 1 『            때 (7        건\n|                                 20\n64\n~ ep                           '      ps     ,\na Wim = sie\n그                3          \"           =                            %\n\\ mye de accion’ \\     J o  7. % 2\n0506 |             |    1400\nㅣ\n날                   Bontfeacion                   100\nQo. | ora >                      4180                                          .       7\n7\n»   Recompensas   «      r                                개 “개   >\nReintentar                                         @\nMapa del mundo                                                                            \\\n|                                                     Vestibulo\n",
+  "fcckmS10DdI_recherche_534_gb_results_partiel.txt": "=                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\n「            —            2\ny '비        호\n구                  Recompensas\n이\n                                         ae”\n( \\ Byos de accbns      i Bb 2006          ~\n/                      d                 |        }\n0506 |              |    1400\nㅣ                                                     \"\nw/in                     00                     io\n\\    , TOTAL >                   4180                        ~   ~\"   :\n\\                                     :                               /\n»   Recompensas   «                              ~   — ams mh oy\nReintentar                                             |\nMapa del mundo                                                                 .           ‘\noo\n|                                                          Vestibulo                                      제\n",
+  "fcckmS10DdI_recherche_535_gb_results_partiel.txt": "FINAL TIME\nee                        RESULT                               |\n*        ©“                                                                                     Zona central de la isla de Jeju\n6         -ㅡ=\nS      oe     B\n~ 62090 IN\n22       ~\n.         Recompensas\n일               늘지      ~            te     16\n7                                   4 /\nN Puntos de accion     0. /자으\n0596          |   1400\nㅣ\nd\n10480               Se               io\nQQ ; TOTAL >                     4180                                                4\n»  Recompensas  «     해                        Lange —  수\n/          Reintentar                           .      ‘\nMapa del mundo                                                                            \\\n|                                         Vestibulo                                       .\n¥\n>             \\\n",
+  "fcckmS10DdI_recherche_536_gb_results_partiel.txt": "Aes) CE                                         RESULT\n:              Zona central de la isla de Jeju              ：\n(         s\nx       we     y\nuw  >\nAl     =\n『          호,\nbs             x   '               Recampensas\n( Vir | / >  fs 206,          ~\n/                                          0506.                                 i          1400\nㅣ                                 0                    \\\n10080:               Ca              io\nx    , TOTAL >                    4180                          ~   “way  ;\n 내         »    Recompensas    «       =                            —y  f— 1 =   >\nReintentar                                             |\nMapa del mundo                                                                           \\\n|                                                          Vestibulo\n",
+  "fcckmS10DdI_recherche_537_gb_results_partiel.txt": "FINAL TIME                                      '                                    ：                                           4\n「            =\nN           책       4\nYo nie\nae                      Recompensas\n+0                            X&  ia     『                       te       —=To\nI                                           |\n『   06666\n(): ) “Wo alee\n\\                           A eat accién®  om > BB 0           :\n~             「    Eee sacle                   400\n‘                       Puntos de                       i\nideas                     bonificacién [                  100\nan               |                  4180\n톱니; TOTAL >                                                   q&           - 00\n!    텔                  >»  Recompensas <              '                                                   Yr >\n시)          Reintentar                                  y\nMapa del mundo                                                                   ™\\                  r\nva      4\n|                                                          Vestibulo\n~ 1\n",
+  "fcckmS10DdI_recherche_538_gb_results_partiel.txt": "FINAL TIME\nee                        RESULT                               |\nLs        hd                                                                                     Zona central de la isla de Jeju\ne         000         5\n‘         %\n했                        Recompensas\nx             a        \"         \\                         q\n\\ 개    ) »   B 20006\n/\nd\nee arava           |   1400\nㅣ\nd\nwe                tonineacion |              10\nX     ) TOTAL >                    4180                                          UE\n»   Recompensas   «      7                       제  -ㅡ222 — t >\nReintentar                                  | /      ‘      ‘\nMapa del mundo                                                                            4\n~\n|!                                           Vestibulo\n%              3\n",
+  "fcckmS10DdI_recherche_539_gb_results_partiel.txt": "아히                                           RESULT\n@5:22.45                                                         Zona central de la isla de Jeju\nt           ———           5\n\\                  -           ~\nTN\n—— | on                   Recompensas\na                          YY’  ‥     /                     te        10\nN      /\n“^\n~ ^                           r      ;      ‘\n  “akg ‘= leis\n( \\ Byes de accom     i 200\nPuntos d        ]             :\n소서             |    1400\nㅣ                              뻐\nd                      N\nWy. j Tota >                    4180                         XS           “TE\n>» | Recompensas <       =                           “ay   m TamsZ —  ; xy\n}            Reintentar                                     =   y\nMapa del mundo                                                                           \\               “\n+ 세\n|                                                     Vestibulo\ny                  4\n%                  >\n",
+  "fcckmS10DdI_recherche_540_gb_results_partiel.txt": "=                                               RESULT                                                    |\n@5:22.45                                                           Zona central de la isla de Jeju\n는            =            5\n   y va Gileisiz\n¢« | 해    J “   Py 26805,           !\n/\ne ernenei              |    1400\nㅣ                                                     he\nX     | TOTAL >                    4180                                          OF,\necompensas <                                                    ㆍ\nReintentar                                             y        |\nMapa del mundo                                                                           \\\n|                                                          Vestibulo\n",
+  "fcckmS10DdI_recherche_541_gb_results_partiel.txt": "ae. >                                                   RESULT\nQ5:22.45                                                                   Zona central de la isla de Jeju\nS             000             5\nN             \"때        /\ns                              Recompensas\nay                                       as       >                         6         0\n         YA     l@lA Lali,\n~ aw\"                        ;       2\n!  ;  쓰ㄴ4 &  Lalalste.\n\\ pnts de acciénis |     ~@~ 2680)\n4                       “ih\n바바                |     1400\nㅣ\na                       Bontfeacion                       10\n‘| TOTAL >                    4180                         ~~    Aa   2\n> | Recompensas <     C                   = — pmSZ— \\ >\n!                Reintentar                                                  /\nMapa del mundo                                                                              ‘\naoe:\n{                                                                                                   Vestibulo                                                                  den yo\n",
+  "fcckmS10DdI_recherche_542_gb_results_partiel.txt": "=                                                   RESULT                                                        |\n@5:22.45                                                                   Zona central de la isla de Jeju\n「              ~\n!  ;  4. 2000 | |:\n1 N  sn TN     2   J 5, 2880)            ：\n가 이               |     woo\nㅣ\n‘      | TOTAL >                      4180                                                  :\n21      ’\n>» | Recompensas <       「                                   — Lae —   ㆍ\nReintentar                                                |\nMapa del mundo                                                             ~\n¥          as\nㅣ                                                               Vestibulo\n",
+  "fcckmS10DdI_recherche_543_gb_results_partiel.txt": "FINAL TIME\n000                                      RESULT                                                |\n:        ©                                                                                     Zona central de la isla de Jeju\n「           a           y\n\\           \"        ^\nFon\nJ. Rango WN\n2             、\n                            Recompensas\n『「         가\n- io”                           「      “-      ,\n7        tw               ~                  i>          y       °\n\\                ]          A, TEES       >                     q\n| Pantos de acciors |     a 25805\ny            4        d                 |\n아나 아오이                 1400\n1\nd\nae                tenineacion ff              100\nX      TOTAL »                     4180                                                7\n»    Recompensas    «         7                                  4    rc mE =a\nReintentar                                          9\nMapa del mundo                                                                             (         7\n7       “Noe,\nㅣ                                                     Vestibulo\n",
+  "fcckmS10DdI_recherche_544_gb_results_partiel.txt": "가버                                                              RESULT                                                                     1\n05:22.45                                                                   Zona central de la isla de Jeju\n「                 -\nRecompensas\n, Puntosdeacciény 2600),\nPuntos di                        12”\n나가지                         1400\ni)\n미모                            Bontfeacion                            100\nX     | TOTAL >                    4180                                              ;\n»     Recom                       .                                              704 “7   Zz\npensas <                                                                     ＊\nReintentar\nMapa del mundo                                                                            \\\nㅣ                                                                             Vestibulo\n¥\n¥\n",
+  "fcckmS10DdI_recherche_545_gb_results_partiel.txt": "=                                                   RESULT                                                        |\n@5:22.45                                                                   Zona central de la isla de Jeju\n\\              y        /\n4 6 \\ \\\n    t\n2\n            3                       Recompensas\nI                                                                /       노세   /\n《           _\n내    \\ Noi 7                                (       fe     (\nem «=e | |\n¢ \\ Sartor       4   (~ FM           ~\n1                                    io                     ¥\nw/in                 eaten               io\n\\    | TOTAL >                       4180                             os   AT   ,\n.          >» | Recompensas <       '                             >  /- ME -   >\n}               Reintentar                                              |    /\nMapa del mundo                                                                 ‘          \\\nㅣ                                                               Vestibulo\n",
+  "fcckmS10DdI_recherche_546_gb_results_partiel.txt": "FINAL TIME\nae                                         RESULT                                                    |\nha        bd                                                                                     Zona central de la isla de Jeju\n'            i            2\nRecompensas\n'                   lA Lali,\n4 AS   7     he           iD      [    \"\n기                 5           \"            \\                                 기\n0 00060506200605      E>  B 26805,\nPr    d                  |\neireriivencta              「     1400\nㅣ                                 =\nPi    d\nwe                     bonificacién  i                   100\nSS) 702 >                 4180                     에           ae\n»   Recompensas   «       7                                — pase “7   2\nReintentar                                         .    7\nMapa del mundo                                                                             ‘               -\nbin\n\n|                                                          Vestibulo                                                              /\n",
+  "fcckmS10DdI_recherche_547_gb_results_partiel.txt": "FINAL TIME\nSaas                                      RESULT                                                |\nha        bd                                                                                     Zona central de la isla de Jeju\n'           - =\n\\           ~ 책         /\n2,\n= ;    z                   Recompensas\n0                                 ' 월 ㅣ      7                     6        TO\nㅣ                                     때     7\n{\\ Puntos de acciéns |     yo  zg 200          ae\nd                i\n6056.06 |             |    1400\nㅣ\nver                poninconin 틀              woo\nNN\nSA |) Totat >                    4180                             、       mm /\n일        »   Recompensas   «      =                       ~   - JZ = \\ >\nby          Reintentar                                  1)      이\nMapa del mundo                                                                            \\ ,\nnos,\n|                                                     Vestibulo\n",
+  "fcckmS10DdI_recherche_548_gb_results_partiel.txt": "ae                 RESULT                   |\n@5:22.45                                                                   Zona central de la isla de Jeju\nt                  ———                  5\n「.\n+0                                             te                  개                              대 ~             .\nㅣ \\          4)                                                   7\n              Sd\nCs) … 6666\n1 \\ Puntos de accion        i>  ~ 20                 -\n95 0히 |                                         |             1400\nㅣ                                                  oa                             he\nX     , TOTAL >                     4180                           느            _ /\n제          >  6600071060505 <       \"                             eS >\n|                      Reintentar                                                              ,      9\nMapa del mundo                                                                            \\               ©\n|                                                                                       Vestibulo\n",
+  "fcckmS10DdI_recherche_549_gb_results_partiel.txt": "FINAL TIME                                                     ：      ：\n이39020 06                                 RESULT\nha        bd                                                                                     Zona central de la isla de Jeju\nt          ——          5\n>          i      ao\nip  »\n^\n'     ’                      Recompensas\nfe                       X ae     /              2,       =o\n:      fp  lel Lelis\n4\n「                                            “ 『\n~                        {     {     {\n|  ;  aA … Elelsie,\n\\        >                   !\n《 \\ Puntos de accion     ~@~ 206\nd\nㅣ                          울\n로                   N\nS| totat >                 4180                                   OZ\n%       >» | Recompensas <     7                         — LAE — \\ 4\nyy          Reintentar\n/             '\nMapa del mundo                                                \\ '\n시,\n|                                              Vestibulo\n4\n",
+  "fcckmS10DdI_recherche_550_gb_results_partiel.txt": "=                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\n.          \\ 4      l@lA Lali,\n^. 666\nVieni / bee\n5000              |    1400\nㅣ                                 을\n18701            ;         0 에                     io\nX\\     | TOTAL >                    4180                         ~~   Aa   /\n         >»  6660010605285 <       「                          — é ~ ME —   >\nReintentar                                             J\nMapa del mundo                                                                             '\n|                                                          Vestibulo                                            )\n",
+  "fcckmS10DdI_recherche_551_gb_results_partiel.txt": "FINAL TIME\nae                        RESULT                               |\ni        ©                                                                                     Zona central de la isla de Jeju\nc         08         2\nS         \"때     2\nem\n;   로                 Recompensas\nㅣ                    ^,    fy\n~ pe”     *                 °     「     \"\n…… Wim (EQ Iie\nN Puntesdeaccién\\ 28),        ~\n=           ae\n60600              1400\nㅣ\nd\nee                tonifeactén                10\n\\     | TOTAL >                      4180                               -                   4\n> 4)\n»  Recompensas  <    책                   224 개  >\n|          Reintentar                                 vy\nMapa del mundo                                                                             \\\n년       he\n|                                           Vestibulo                             Nude?\n",
+  "fcckmS10DdI_recherche_552_gb_results_partiel.txt": "ae. >:                                                              RESULT\n@5:22.45                                                                   Zona central de la isla de Jeju\n&                —\n\\                  ‘\nFn,\n『\" Rango |\n개                해                        Recompensas\na | |!\n¢ | 매따아00000       >   B 206\nEos oe ela                   |     1400\nㅣ                                            을\nXY    , TOTAL >                    4180                          1    avin   4\n           »    Recompensas    <       =                            a  /—- wee '  4\nReintentar                                                            J\nMapa del mundo                                                           A          ㅣ\n|                                                                             Vestibulo                                                                        =~\n",
+  "fcckmS10DdI_recherche_553_gb_results_partiel.txt": "=                                                   RESULT                                                        |\n@5:22.45                                                                   Zona central de la isla de Jeju\n-             —             z\nN              N        ~\n(for .\n~ Rango \\\n1      .      A\n‘     =        >                       Recompensas\nite                     ;     me    ,\n(2) 가게 806\n&         +     >\n\\ Puntos de acci6n® |     YB\npou               en\nㅣ\nX     , TOTAL >                      4180                                                  :\n»    Recompensas    «       「                                     DME “에  >\nReintentar                                 y :       .\nMapa del mundo                                                                            '\na\n|                                                               Vestibulo\n¢\n",
+  "fcckmS10DdI_recherche_554_gb_results_partiel.txt": "FINAL TIME\nae                        RESULT                               |\n.        i                                                                                     Zona central de la isla de Jeju\n.          00000\n“a\n¢ \\ Puntos de accion      > FF 2500         x\n고보                                          1 |             1400\nㅣ                          놀\n8\nics         See             io\n\\     ) TOTAL >                    4180                         . 해   AT  《\n»   Recompensas   «     7                      a /—pisz — 4 수\nReintentar                                  「  /\nMapa del mundo                                                                 ad\nSS\nㅣ                                              Vestibulo\n%               *\n",
+  "fcckmS10DdI_recherche_555_gb_results_partiel.txt": "=                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\n.            0000\nS            os       개\n»\nJosie\n.       :          *                 Recompensas\n+0                            AN   ' 월 ㅣ       >                       6         때 9\nI                                               ~                             년\nle 2 | |\na                       5                                                    i                        에고\n( \\ Puntos de accom 7  ye           -\nPuntos d                      7\n고              |    1900\nㅣ\na 2\nrN\nAQ 7 TOTAL >                    4180                         4             ay 7\n\\\\\\                                                    나        ~\n»   Recompensas   «       r                                a mE 겨   수\nReintentar\nMapa del mundo                                      y 、     ㆍ       4\n|                                                          Vestibulo                                            \\\nWw              je Ses\n",
+  "fcckmS10DdI_recherche_556_gb_results_partiel.txt": "FINAL TIME\nSe      .\nfi ~ X\n+0                                 는             4                    Secenpensas           로\nㅣ                                   틈         /                            일    \"     때\nCy. leisie,\n\\                                N 마뜨 06 에     J 2   B 250,           bi\n,                         Frericacta                |    1400\nX    , TOTAL >                    4180                              케     =    ’   F\nx        >»  Recompensas <      '                       ~,  고소 | >\nReintentar                                                           .\nMapa del mundo                                                                  /       해         ：\n|                                                               Vestibulo                                                J        ~\n               fer\n",
+  "fcckmS10DdI_recherche_557_gb_results_partiel.txt": "=                 RESULT                   |\n@5:22.45                                                                   Zona central de la isla de Jeju\n+              ㅡ=\n에               .          /\nJo he\n>    =~               Recompensas\n일                  놀지 벼    y           = ‘i     Ts\nI                                                                   H\\\\)          ^                                                  y\nJ.\n~        me      \"\nlem Heise\n                                     { \\ 매마아 de acci6n's        } 》   | By 206\n사나 가.                                        』             ve\nㅣ                                        |\n이보             =          Bontfeacion 앨                      10\n내 | TOTAL >                       4180                             XS            :/    《\n           >  66060010605205 <        『                                ~y    it 개 4%\n;                Reintentar\nMapa del mundo                                                                  7       \\         ：\n|                                                                     Vestibulo                                                     \\           ’    ~\nW                         개 더\n",
+  "fcckmS10DdI_recherche_558_gb_results_partiel.txt": "=                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\nE            000 0000\n                                 ecompensas\n+0                               \\                                    a         - fy\n                                       ww”\nme\n  ow... |\n( , Bynos de accénta      ^,  서 0           -\n05066                                 |          400\nㅣ\n87010                     sae                     io\n\\     ) TOTAL >                    4180                                          a 2\n5       »  Recompensas  <     '                       a ie 호 Sy\nReintentar                                                   .\nMapa del mundo                                                                   f\n>     만.\n|                                                          Vestibulo\n‘                       6\n",
+  "fcckmS10DdI_recherche_559_gb_results_partiel.txt": "an                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\n「            i           5\n\\             b       /\nfe   aN\n Rango\n1 i         NN\n>                  Recompensas\n+0                            & /     IS     ~                 |         ~ 78\n：                                     “fil\n|                                         wy.                   LOLA La Les,\n/                                         《         J,\n. Rep”       :                      「      .      .\nwim =e\nWere     7               v\niN 0090. / MM,\n;                      d\net raraivencig                   1400\nㅣ\n\"790                 bonicscon I               ton\nj RY                7\nS| TOTAL >                    4180                          ~   Aa   :\n[개                                                               7\n.       »   Recompensas   «     7                     x (— pms — A >\n|             Reintentar                                             /\nMapa del mundo                                                                           \\\n=\n|                                                          Vestibulo\n¥ j                  th\n",
+  "fcckmS10DdI_recherche_560_gb_results_partiel.txt": "ir                 RESULT                   |\n@5:22.45                                                                   Zona central de la isla de Jeju\n는               00000\naie          »\nSF                      Recompensas\n|  ;  “vy... |:\n《 pages de acclorta)y     PS   1.\"            -\na                      /\n아드                 |     14900\nㅣ\nd\nwee                         tonifeactén                         10\n     | TOTAL >                       4180                               ㅣ                     ;\n>>  6600010605205 <        r                                         Ime —   a\nReintentar                                                     +          ‘\nMapa del mundo                                                                             \\\n|                                                                     Vestibulo                                                                  >\n",
+  "fcckmS10DdI_recherche_561_gb_results_partiel.txt": "05:2                                               RESULT                                                    !\nORE                                                         Zona central de la isla de Jeju\nㆍ            =            .\n\\             \"        /\nV4   >\nV4        7,\n5      -     »                 Recompensas\n+0                            AN  ' 월      2                       ‘a         - om\n《 \\ Tree ’     J >   Bi 200          v\n4                 아이나              |    1400\n：                                 F                   A\n때                 오체               100\n년\n\\    eet >                    4180                          ~   0\"   Z\n        >  Recompensas <      r                       =  / — GasZ — | 수\n|             Reintentar                                             y\nMapa del mundo                                                                 4          ㅣ\nT                                                          Vestibulo\n",
+  "fcckmS10DdI_recherche_562_gb_results_partiel.txt": "FINAL TIME\n2                                      RESULT                                                |\n©        °                                                                                     Zona central de la isla de Jeju\na           ——           5\nXS     ~    시\n.                              Recompensas\n~                   OLA Lal,\n<            >                       .       개      책\nSI     ~      ,\n!  . ，、, 개 em 테은서8\nre       >    |                 ¥\n| Puntos de accions\\ 97 7. , 2680),\nd                」\n60506                 1400\nㅣ\nd\n\\     ) TOTAL >                     4180                                                2\n»     Recompensas     <          7                                                    mE - 에    \"~\n)            Reintentar                                         yy\nMapa del mundo                                                                           \\\n|                                                     Vestibulo                                          y\nY                 *.  '\n",
+  "fcckmS10DdI_recherche_563_gb_results_partiel.txt": "=                                     RESULT                                         |\n@5:22.45                                                           Zona central de la isla de Jeju\n6         ~\n\\         때      2\n20\n Rango\n27\nRecompensas\n+0                                iS    0             —_   i       we ts\ni\nyi     4\n는                       r     {     {\n  ais ‘. kalelste\n|, Pints de accom.      > bp 26005,\nd\nek           tn\nㅣ                          a\nwre                bonifescién 블              10\nYQ. 7 TOTAL >                    4180                         _ =   “way  Z\n\\                                              7\n'      >  660001060525 <    =                —> (— pase —* >\n)            Reintentar                                  poy\nMapa del mundo                                                                           \\          ㆍ\n9.\n|                                              Vestibulo                                     \"\n",
+  "fcckmS10DdI_recherche_564_gb_results_partiel.txt": "=                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\ne            =            =\nBS     | 해\n7         기\nj                                 Recompensas\n:         \\ 2      lalA lal\nYY. Gleisiz\n| Puntos de accion»     LA) 5 Me\nd\nfoe              to\nㅣ                                 \"\nwo         ea               io\nQO. | tora: >                     4180                           ay              a7 7\nX      > | Recompensas <     =                      — Pn —  >\n|               Reintentar                                         .    y\na                 2\nMapa del mundo                                        yy N      e\n|                                                          ae                                      ae\n,\n",
+  "fcckmS10DdI_recherche_565_gb_results_partiel.txt": "Fe.                                               RESULT\nQ5:22.45                                                         Zona central de la isla de Jeju\n「            8            3\noe            ‘ial        제\n2\n/ ~        mh\n=                      Recompensas\n~                             r      {      {\n7            .                        ~                          iD               ,          「\n&            ven                              q\n개 Bie de acci6n’y      2 0   B 760,\nPuntos d\na aperivencla              |    1400\nㅣ                                 을\nd\n미비                tonifeacten fl              100\nAN   , TOTAL >                     4180                           WEN  7\n\\                                                          ‘    le\n        >» | Recompensas <      『                      제  -ㅡ202 — 주\n]               Reintentar                                             y        .\nMapa del mundo                                                                           \\\n|                                                          Vestibulo                                                      ~\n나                \\s f\n",
+  "fcckmS10DdI_recherche_566_gb_results_partiel.txt": "~                                               RESULT\n@5:22.45                                                         Zona central de la isla de Jeju\n&            ~\n(           \"\n¢\ni             |                  Recompensas\n+0                               Ye.            y    「                      7/            「\n1                                 개         ”                                    6\n|            ‘Wi       lel A Lali,\n{ ia co sel      2          =\n|        _\nSes mri              」    1400\nㅣ\nwe                 Bonieacion |               100\n\\    ; TOTAL >                    4180                          YS   4\nSN                                     =                                「    개   gt\n=         »   Recompensas   «                                          =   \\   ㆍ\ny hasta                                     Yi               ”\n}               Reintentar                                         .    y\nMapa del mundo                                                                             4              a\na\n|                                                          Vestibulo\n",
+  "fcckmS10DdI_recherche_567_gb_results_partiel.txt": "FINAL TIME\n00                        RESULT                               |\n©        ©                                                                                     Zona central de la isla de Jeju\nt          a          기\n\\          \"       ^\n“fe  도\n”   \\,\n=>                Recompensas\n| {ㄴㄴ\n©   A     ㄴ     이\n\\               )         (\\ Puntos de 00061       4                   이\n. Puntos de accion»     a 고\nPuntos d               |\nBaserivencly                1400\nㅣ\n미    d\nwre         .       bonificacién !               100\nX\\     ; TOTAL >                    4180                                          eZ\n           »    Recompensas    «        a                                      7. DE wa   a\nB          Reintentar                                  y      :\nMapa del mundo                                                                            \\\na\n|                                                 Vestibulo\n",
+  "fcckmS10DdI_recherche_568_gb_results_partiel.txt": "=                                                   RESULT                                                        |\n@5:22.45                                                                   Zona central de la isla de Jeju\nt             0 00             3\n1\n&             HY\n개             y                    Recompensas\n+0                                 &             A)    4                        i         — FO\n:         니 /      lalA lal\n(7),  YY. Blaise\nPuntos de acci6n’y        a      ~ 2681               .\n\\ 762 ee,  「 , fy\n‘    Puntos 0                   |\n0                    16900\nㅣ                                    =a                     4\nw/in              00000             io\nWye , TOTAL >                    4180                          ~    fas   f\nXx        >» | Recompensas <      P                       =< (— pn  >\nBb)           Reintentar                                    7\nMapa del mundo                                                                           bd\nNoy\n|                                                               Vestibulo                                                 p\n",
+  "fcckmS10DdI_recherche_569_gb_results_partiel.txt": "=                                           RESULT                                                |\n@5:22.45                                                         Zona central de la isla de Jeju\n'           a           >\nN            분       ~\nfm\nSongs\nff            Ss\n+0                       |   NS  3               i“      .  } L\nwi  A a                                 ;\nwi | | |\n&         . 해     >                 q\n\\ 90000, 을 , 0\n대                 ;\n다니던             }    1900\nㅣ                                                 &\nw/in                   0060                   io\n\\     , TOTAL >                     4180                                                ㆍ\n“|\n> OR                   「                                젝스\n‘ecompensas <                                                #\n|              Reintentar                                         gy\nMapa del mundo                                                                           \\\n|                                                     Vestibulo\n",
+  "fcckmS10DdI_recherche_570_gb_results_partiel.txt": "=                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\n「            0000            z\n‘ie         2.\n+0                              개          대     /                      a         - fy,\n님 /       lelA Loli\n  “>... | |:\n Vie Lee fe\nPuntos d                  |\neaservivendey              |    1400\nㅣ\nd\n87010         0\nY    , TOTAL >                    4180                         ~   Ata   7\n»   Recompensas   «       ,                          =,  ^-재2 — x  수\n)             Reintentar                                             y\nMapa del mundo                                                                 J         \\\nvot\n|                                                          Vestibulo\n",
+  "fcckmS10DdI_recherche_571_gb_results_partiel.txt": "=                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\ne            00000            z\nN        ~ “해       7\nJ.   >\n|                         Recompensas\n+0                            AN 7a. y                       a         - 신\n. a\n:  그 Py Hleisie\n( \\ Puntos de accién |     FS 4, Bt           -\nd                  I\n수부              |    14900\nㅣ\nd\nw/in               Cain             io\n\\     | TOTAL >                     4180                             나                  :\n>  666001060525 <                                                    ＊\n}             Reintentar                                                ：\nMapa del mundo                                                                            4\nsone\nㅣ                                                          Vestibulo\ny                   \\  ;\n",
+  "fcckmS10DdI_recherche_572_gb_results_partiel.txt": "0512                                                   RESULT                                                        |\nBOER Ee                                                                   Zona central de la isla de Jeju\n:             i            .\nx          3\n\\ 2\nf\n<          ty\nS              Ms                    Recompensas\n/                    ^ Ww          4                -  lA.       |»,       Lis,\n( \\  PANES de accion®         y >     ^ 2004            [ | le} [8 [@\n/                   Seed                    1400\n8                                    e                     i\n때          !       bonincacicn i               100\nX    ; TOTAL >                    4180                          ~   Van  4\nx        >> | Recompensas <      =                      에베 (pais — 「 >\nReintentar                                                 y\nMapa del mundo                                                                 7          \\\n=\n1                                                               Vestibulo                                                             개\n",
+  "fcckmS10DdI_recherche_573_gb_results_partiel.txt": "ae                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\ne            ——            z\n인            해       ^\nam\nha.\nVa w\n=       z                    Recompensas\n=\n4\n,      wy   lalA Lali,\nif;\n~                             {      fe     (\ncom Gleisie\n가 Puntos de accin’s !     14 gz 2006           ~\n=                  ae\nL\n87010                00000              io\nX     | TOTAL >                     4180                           &              TZ,\n> | Recompensas <       .                                — Ba —   2\n)             Reintentar                                         해    ?\nMapa del mundo                                         F   \\           € 4\n|                                                          |                                      nde\n,\n",
+  "fcckmS10DdI_recherche_574_gb_results_partiel.txt": "FINAL TIME\n                         ,RESULT |\n슨       기\n=                         ecompensas\n(7) 6860\n《 털이 1 ) ^ 4           :\n:    ;             95000   !           16900\nwee                Bontfcseion              100\nYY. | rota »                4180                    기 . 2, Oe\n할,       > | Recompensas <     '                    ~ — wiz —* 2\n|          Reintentar                                  y      ‘\nMapa del mundo                                                                            .\n|                                           Vestibulo                                        6\n",
+  "fcckmS10DdI_recherche_575_gb_results_partiel.txt": "FINAL TIME\nae                        RESULT                               |\n는        i                                                                                     Zona central de la isla de Jeju\n'          laa          3\nN       lien.      /\nFX\n/\n27       A  NN\n7    =                   Recompensas\n©   wns   7                      기     PS    도\n \\ Puntos de accion®     J >     «, 26805,           ~\n:           「    Seen           J    1400\nㅣ                            io\nict                나노 을             io\nNN   ; TOTAL >                  4180                       WES  4\n\\                                2                        5” Ms f  개\n»   Recompensas   «                                    =   \\   y\n으나                               기             ㆍ\nReintentar   7              '\nMapa del mundo                                                                            '               a\n|                                                 Vestibulo                                               가    ,\n4\n+         =\n",
+  "fcckmS10DdI_recherche_576_gb_results_partiel.txt": "-                      \\ fA             QA Lali,\n   - 666\n( \\ Puntos de accién’s |    yD 5 BiH,          -\n\\   | TOTAL >               4180                            ve ^\n             »»  Recompensas <        -                                Y a WZ x >\nReintentar                                y      |\nMapa del mundo                                                                                   '\n",
+  "fcckmS10DdI_recherche_577_gb_results_partiel.txt": "—                                   RESULT ~                                        |\n@5:22.45                                               ‘          Zona central de la isla de Jeju          ：\n전           책       /\n=    =                  Recompensas\n1                                                    iy\nYY: bileisie:\n¢ | Puntos de accién® Ve >  I 2680),          ~\n‘                9506 |                 1400\nㅣ                                                 4\n87010                나아              io\nS    | TOTAL >                    4180                         . 해   Aa   2\n'                           |                       (— pie 4%\n>  Recompensas <                               =\"               t\n}            Reintentar                                          y\nMapa del mundo                                                                            \\\ny     aS     P\n|                                                     Vestibulo                                                     \"ㆍ\n",
+  "fcckmS10DdI_recherche_578_gb_results_partiel.txt": "때                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\né            00000            3\nSs         6 /\nWi 제\n|           at                  Recompensas\n+0                                                 4                      (             (\n         \\ A      l@lA Lali,\n>.   .  Wy    /\nee | | |\n{ | Pumtosdeaccis| 00000, 28805          ~\n00              때기\nㅣ\n100빗밀                00800              10\nX     ) TOTAL >                      4180                                                  3\n3         »   Recompensas   «       7                                  DE 7   %\n)             Reintentar                                            「\nMapa del mundo                                                                           \\\n3     Ss\n|                                                          Vestibulo\n",
+  "fcckmS10DdI_recherche_579_gb_results_partiel.txt": "ae                                        RESULT                                            |\n@5:22.45                                                           Zona central de la isla de Jeju\nf           a          as\n\\       \"때       기\narm\n Ra ep\n nm\n4                                \"    4\na vm 네으순무\n¢ . Puntos de accién |     2 bp 200\n4                                   「\nne 에            '    1400\nㅣ\n87010                제              io\nY    , TOTAL >                    4180                          ~   00\"   :\n'       »  Recompensas  «    :                 도 (— wiz 4\nReintentar                                       y  ;\nMapa del mundo                                                                           A\n“oe,\nㅣ                                                 Vestibulo\n",
+  "fcckmS10DdI_recherche_580_gb_results_partiel.txt": "ae                                        RESULT                                            |\n@5:22.45                                                           Zona central de la isla de Jeju\nf           ㅡ=\n^”\n< ^\nbs           | 그                Recompensas\n(7) “Ce. leis\n¢          개      시     '          ~\n\\ Puntos de accién® |    0. pe\nd\n60580                1400\nㅣ\n, TOTAL >                    4180                                            /\n»   Recom|                              DZ    4\npensas <                                             4\nReintentar\ny     yi\nMapa del mundo                                                                              '\nma\nㅣ                                                 Vestibulo\n%                tithe\n",
+  "fcckmS10DdI_recherche_581_gb_results_partiel.txt": "나이                                           RESULT\n@5:22.45                                                         Zona central de la isla de Jeju\n           0000           5\nN          게릭       7\nV4 we\nR          =    RS                Recompensas\n7         4\n¢ \\ Puntos de accion’. _     7    - 2000        기\n/            개     ^ ^   yeu\n;                                          pa ee                                 」 |          1400\nㅣ\n10400:                ea |              io\n\\\nS| TOTAL >                    4180                          ~~   0  ;\n»   Recompensas   «      =                       ~ /— pm 제  소\n)            Reintentar                                       ：  7\nMapa del mundo                                                             ve            \\\nae\nㅣ                                                     Vestibulo                                                    e\n",
+  "fcckmS10DdI_recherche_582_gb_results_partiel.txt": "=                                           RESULT                                                |\n@5:22.45                                                         Zona central de la isla de Jeju\n           —           5\n『「… Vl\n4       UN\ni           a                 Recompensas\n+0                                                                 (\n    님   OLA lads\n( 3 );   ^) laisse\n(puntos de acciéris       -  E 2680           :\n\\ /            [|     kf   ev   제\nSo 백             |    1400\nㅣ\n87010                   se                   io\n; |) TOTAL >                    4180                                         “E,\n»    Recompensas    «         「                                        제 IamsZ —   수\nReintentar                                         y\nMapa del mundo                         y (A       * 4\nㅣ                                                     Vestibulo                                                         f\n",
+  "fcckmS10DdI_recherche_583_gb_results_partiel.txt": "FINAL TIME\n000                                         RESULT                                                    |\nis        i                                                                                     Zona central de la isla de Jeju\n¢            —            5\nN            so        ^\n‘ar,\n> 00090\n22\n호 、            Recompensas\na                            XY     S    4                       te         ~ FO 2\nad 4) & Lalalste.\nAN appended    2 ~ 2800          ~\n4005.00              |    1400\nㅣ\nbist                     Se                     io\n\\     | TOTAL >                    4180                                          7 7\neZ\n»   Recompensas   «     7                     a   — = < 2\nReintentar                                             y        7\nMapa del mundo                                                                             \\\n|                                                          Vestibulo                                       ：                <\n",
+  "fcckmS10DdI_recherche_584_gb_results_partiel.txt": "ae. >                                               RESULT\nQ5:22.45                                                         Zona central de la isla de Jeju\n            -            3\n0\n7 Ral     \"\n:                                 Recompensas\n일                               &         Py                           6         6,\n(7) ye, 686\n《 \\ pos de accom      2 BB 20g,            :\nd                  /\n구리              /     1400\nㅣ\nee                fonifeacion 개              100\nNi ToTaL »                     4180                           WS   7\n\\                                     =                             스즈 6\n»   Recompensas   «                                                   \\    7\ny athe                                     i               A\nReintentar                                         일    y\nMapa del mundo                                                                            P               4\n4      개\n{                                                          Vestibulo                                                               ,\n=                    \"1\n",
+  "fcckmS10DdI_recherche_585_gb_results_partiel.txt": "FINAL TIME\n:      \"        ~       :      .\n> _\nbis.\na                    Recompensas\n)             y     lel A lates,\n4 제이 0\n\\               ]          《 | PROS !    2 2000          %\n<A                내             an\nva                 제               100\nX 님 TOTAL >                    4180                                      .    \"고\n‘              >» | Recompensas <          「                                      ^ 개 \\ 수\nmy           Reintentar                                    y\nMapa del mundo                                                                            ㅣ\n+                                                                                                                                                                             Vestibulo                                                                                                                                         \\)                      는\n",
+  "fcckmS10DdI_recherche_586_gb_results_partiel.txt": "05:2:                                                   RESULT                                                        |\nPERL                                                                   Zona central de la isla de Jeju\nte                                  개                           te         ~ TO\n7     님 2   lalA lal\nN Puntos de accién'»      ^) 2800.          q\n                   0”                an\nF                                    in\ni       다아 을               0\nlan\nLN    ㅣ, TOTAL >                    4180   ~   「\n>» | Recompensas <     >                    = ^” pasZ— j >\n)               Reintentar\n4            /\nMapa del mundo\n4      a\nㅣ                                                               Vestibulo\n",
+  "fcckmS10DdI_recherche_587_gb_results_partiel.txt": "aes                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\n\nE            a\n\n\\        ^     .       A\n~\n=       =                      Recompensas\n+0                                   ra     ¥                       te         ~ 18\n4                                  ^\n(3) “pei\nNN Pps te acclsroW Ne 7 Mo, 23s           ~\né                      d        |\ngeniu              tan\n;                                 ,\nde 6                   ri\nwre                 tonifeacion fl               iL\n‘x                  로\n“\\ | TOTAL >                      4180                                                  G\n;          >   Recompensas   <       ®                                  ye - 책   >\n「 )             Reintentar                                            v\nMapa del mundo                                                                             4\nA”         al!\n\n|                                                          Vestibulo\n",
+  "fcckmS10DdI_recherche_588_gb_results_partiel.txt": "es                                                   RESULT                                                        |\n@5:22.45                                                                   Zona central de la isla de Jeju\n「             ㅡ=\n<\"\nF rango 거\n‘|              디                    Recompensas           0\n+0                                  Si,             20                        te         mK:\ni                                   개          》\n)                                         개\nPuntos de acci6n®        ^      . 208              ~\nEN joe, Lt  a\n4              4          d                         7\nSpanien               「     1900\nㅣ                                                         내\nwre           Fontfieacion                       i\nPNG\n®&   ; TOTAL >                    4180                          ~    62   7\n\\                                                                                Le\n1%       >»  Recompensas <     e                      ~ /— pmsZ— f 4\n시|               Reintentar                                                 J\nMapa del mundo                                                                 4\n4       “ASS\n|                                                               Vestibulo\n",
+  "fcckmS10DdI_recherche_589_gb_results_partiel.txt": "여러                                           RESULT\n@5:22.45                                                         Zona central de la isla de Jeju\n「           00000           5\n\\          a       2\nTiN\n+0                                 | a_i     ey                     6        .\n      「/  lel Lakes\n(개\n“~ _\nae “때      em     8\n|  :  Pm, leis\n\\ Eprgos delacclorgg |    J e   1. % 2000\ny                Puntos d                 |\n구수 고                 1400\nㅣ\n미    d\nwe                   onineacion                   10\n\\      | TOTAL >                       4180                                                    ;\n»   Recompensas   «      7                                Dee —  수\ni          Reintentar                             \"       로       $\nMapa del mundo                                                                            '          ~\n분     ans\n|                                                     Vestibulo\n.                ere\n",
+  "fcckmS10DdI_recherche_591_gb_results_partiel.txt": "FINAL TIME\n다                        RESULT                               |\nLs        너                                                                                     Zona central de la isla de Jeju\n.          00          5\n\\                oo         a\nPN\n^ nm\ny        7\ncs      =                     Recompensas\n일                        AN   월 “J  4                ~       “Ys\n~ pp,  일                      5     .     로\nJ                               hs,                      ： ™             fo         이\n|, 00060506000005      a 2006\n4                   d\nBir araivericiel .                                         |             1400\nㅣ                            -\n8   :\n07010         ，       ee              1\nX    ; TOTAL >                    4180                                          UE,\n        »  Recompensas  «    z                    - Jam —  >\n시)          Reintentar                               i\n—        .\nMapa del mundo                                                                              x\n7     ㅣ\n|                                                 Vestibulo                                                \\\\\n/\n"
  }
 }
