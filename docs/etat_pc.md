@@ -2,10 +2,10 @@
 
 **À corriger :** pc perso muet : passage de 16:00 manqué (dernier signe 12/12 00:00 (Paris)) ; sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat
 
-_Mis à jour le 13/12 18:54 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 13/12 19:01 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
-- Dernière activité : 12/12 00:00 (il y a 42 h)
+- Dernière activité : 12/12 00:00 (il y a 43 h)
 - Prochain passage attendu : 14/12 00:00 (Paris)
 - **Muet** : 5 passage(s) attendu(s) sans signe (dernier attendu 13/12 16:00) ; dernier signe 12/12 00:00 (Paris).
 - À faire sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat.
@@ -14,14 +14,14 @@ _Mis à jour le 13/12 18:54 (Paris). Page automatique : ne pas modifier. Guide :
 - Erreurs du dernier passage : aucune
 
 ## pc lycée (renfort)
-- Dernière activité : 13/12 18:34 (il y a 20 min)
-- Prochain passage attendu : 13/12 19:00 (Paris)
-- Dernier passage : début 13/12 18:34, fin 13/12 18:54 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 2 ; lues 1 ; prises par un autre PC 1
+- Dernière activité : 13/12 19:01 (il y a 0 min)
+- Prochain passage attendu : 13/12 21:00 (Paris)
+- Dernier passage : début 13/12 19:00, fin 13/12 19:01 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 2 ; lues 0 ; prises par un autre PC 2 — rien lu : 2 vidéo(s) déjà prises par un autre PC
 - Erreurs du dernier passage : aucune
 
 ## pc boulot (renfort)
-- Dernière activité : 13/12 18:00 (il y a 54 min)
+- Dernière activité : 13/12 18:00 (il y a 61 min)
 - Prochain passage attendu : 13/12 20:00 (Paris)
 - Dernier passage : début 13/12 18:00, fin 13/12 18:08 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 9 ; lues 2 ; écartées sans téléchargement 6 ; prises par un autre PC 1
