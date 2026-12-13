@@ -20309,12 +20309,34 @@
     "published_at": "2026-12-13T17:00:06Z",
     "first_seen": "2026-12-13",
     "updated_at": "2026-12-13",
-    "last_tri": 1,
+    "last_tri": 3,
     "status": "en_cours",
     "modes": [
       "gb"
     ],
     "pc_needed": true,
-    "regles": 21
+    "regles": 21,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "libelles_inconnus_t": [],
+      "ecran_jeu": true,
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [
+        [
+          585,
+          612
+        ]
+      ],
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-13",
+      "essais": 1,
+      "tri4": "partiel"
+    }
   }
 }
