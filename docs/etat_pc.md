@@ -2,7 +2,7 @@
 
 **À corriger :** pc perso muet : passage de 16:00 manqué (dernier signe 12/12 00:00 (Paris)) ; sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat
 
-_Mis à jour le 13/12 20:00 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 13/12 20:28 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
 - Dernière activité : 12/12 00:00 (il y a 44 h)
@@ -14,14 +14,14 @@ _Mis à jour le 13/12 20:00 (Paris). Page automatique : ne pas modifier. Guide :
 - Erreurs du dernier passage : aucune
 
 ## pc lycée (renfort)
-- Dernière activité : 13/12 19:01 (il y a 59 min)
+- Dernière activité : 13/12 20:27 (il y a 0 min)
 - Prochain passage attendu : 13/12 21:00 (Paris)
-- Dernier passage : début 13/12 19:00, fin 13/12 19:01 (Paris) ; poussé sur GitHub : oui
+- Dernier passage : début 13/12 20:27, fin 13/12 20:27 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 2 ; lues 0 ; prises par un autre PC 2 — rien lu : 2 vidéo(s) déjà prises par un autre PC
 - Erreurs du dernier passage : aucune
 
 ## pc boulot (renfort)
-- Dernière activité : 13/12 20:00 (il y a 0 min)
+- Dernière activité : 13/12 20:00 (il y a 28 min)
 - Prochain passage attendu : 13/12 22:00 (Paris)
 - Dernier passage : début 13/12 20:00, fin 13/12 20:00 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 1 ; lues 0 ; prises par un autre PC 1 — rien lu : 1 vidéo(s) déjà prises par un autre PC
