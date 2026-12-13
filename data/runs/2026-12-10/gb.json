@@ -567,6 +567,49 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-10-whXzhA7PlY4",
+    "week": "2026-12-10",
+    "mode": "gb",
+    "channel_id": "UCQddimMporJcQnifNpSJIgg",
+    "player": "Son Titan",
+    "channel": "Son Titan",
+    "video_id": "whXzhA7PlY4",
+    "video_ids": [
+      "whXzhA7PlY4"
+    ],
+    "published_at": "2026-12-13T18:00:06+01:00",
+    "lang": "es",
+    "score": {
+      "total": 190,
+      "runs": [
+        190
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "écart OCR zone/image : rage_count; lecture fusionnée (16 images); conflit de lecture : hunter_rank_3; RC cohérent avec les dégâts (attendu ≈ 190); une seule run trouvée",
+    "runs_detail": [
+      {
+        "video_id": "whXzhA7PlY4",
+        "published_at": "2026-12-13T18:00:06+01:00",
+        "t": 585,
+        "stage": "Dargo, cuerno del mar azul",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": false,
+        "damage": 42175874380841,
+        "damage_exact": false,
+        "damage_lu": true,
+        "damage_images": 11,
+        "element": "wind",
+        "element_source": "titre"
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-10-0EfX6y_4l28",
     "week": "2026-12-10",
     "mode": "gb",
