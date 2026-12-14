@@ -123,6 +123,67 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-10-iDurRXIUBn8",
+    "week": "2026-12-10",
+    "mode": "gb",
+    "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
+    "player": "Debom - Guide King",
+    "channel": "Debom - Guide King",
+    "video_id": "iDurRXIUBn8",
+    "video_ids": [
+      "iDurRXIUBn8",
+      "rbQHndLwKhQ"
+    ],
+    "published_at": "2026-12-13T22:30:18+01:00",
+    "lang": "hi",
+    "score": {
+      "total": 368,
+      "runs": [
+        182,
+        186
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "sur",
+    "rank": 3,
+    "notes": "écart OCR zone/image : player_score; lecture fusionnée (3 images); conflit de lecture : hunter_rank_4; conflit de lecture : hunter_rank_1; RC cohérent avec les dégâts (attendu ≈ 182); run 1/2 (RC 182) : promu sûr (preuves convergentes v54) : RC 182 sur 3 images + Final Score sur 3 images + courbe RC/dégâts (attendu ≈ 183); groupe 2 d'après le Personal Record (RC égal); RC rejeté du vote (hors courbe dégâts, attendu ≈ 246) : 186; somme exacte par gabarits de chiffres : Final Score 34575274437102 (1 combinaison exacte); lecture fusionnée (5 images); RC cohérent avec les dégâts (attendu ≈ 186); élément associé titre + chasseurs; run 1/2 (RC 182) : exact : Final Score lu sur 3 images",
+    "runs_detail": [
+      {
+        "video_id": "rbQHndLwKhQ",
+        "published_at": "2026-12-14T02:30:38+01:00",
+        "t": 880,
+        "stage": "Dargo the Horn of the Azure Sea",
+        "team": 2,
+        "score_source": "video-complete",
+        "exact": false,
+        "damage": 27972292696578,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 3,
+        "element": "fire",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 157
+      },
+      {
+        "video_id": "iDurRXIUBn8",
+        "published_at": "2026-12-13T22:30:18+01:00",
+        "t": 963,
+        "stage": "Dargo the Horn of the Azure Sea",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 34575274437102,
+        "damage_exact": true,
+        "damage_lu": false,
+        "element": "dark",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 157
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-10-uFWycNAo25c",
     "week": "2026-12-10",
     "mode": "gb",
@@ -145,7 +206,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 3,
+    "rank": 4,
     "notes": "écart OCR zone/image : rage_count; écart OCR zone/image : player_score; lecture fusionnée (12 images); RC cohérent avec les dégâts (attendu ≈ 196); groupe 1 d'après le Personal Record (RC égal); une seule run",
     "runs_detail": [
       {
@@ -189,7 +250,7 @@
     "score_source": "video-complete",
     "exact": true,
     "confidence": "sur",
-    "rank": 4,
+    "rank": 5,
     "notes": "RC rejeté du vote (inférieur au RC du HUD 158) : 8; somme exacte par gabarits de chiffres : Final Score 39581615025013 (1 combinaison exacte); lecture fusionnée (16 images); RC cohérent avec les dégâts (attendu ≈ 189); une seule run",
     "runs_detail": [
       {
@@ -206,49 +267,6 @@
         "element": "wind",
         "element_source": "titre+ecran",
         "hud_rage_count": 162
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-10-iDurRXIUBn8",
-    "week": "2026-12-10",
-    "mode": "gb",
-    "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
-    "player": "Debom - Guide King",
-    "channel": "Debom - Guide King",
-    "video_id": "iDurRXIUBn8",
-    "video_ids": [
-      "iDurRXIUBn8"
-    ],
-    "published_at": "2026-12-13T22:30:18+01:00",
-    "lang": "hi",
-    "score": {
-      "total": 186,
-      "runs": [
-        186
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "debut-fin",
-    "exact": true,
-    "confidence": "sur",
-    "rank": 5,
-    "notes": "RC rejeté du vote (hors courbe dégâts, attendu ≈ 246) : 186; somme exacte par gabarits de chiffres : Final Score 34575274437102 (1 combinaison exacte); lecture fusionnée (5 images); RC cohérent avec les dégâts (attendu ≈ 186); une seule run",
-    "runs_detail": [
-      {
-        "video_id": "iDurRXIUBn8",
-        "published_at": "2026-12-13T22:30:18+01:00",
-        "t": 963,
-        "stage": "Dargo the Horn of the Azure Sea",
-        "team": null,
-        "score_source": "debut-fin",
-        "exact": true,
-        "damage": 34575274437102,
-        "damage_exact": true,
-        "damage_lu": false,
-        "element": "dark",
-        "element_source": "titre+ecran",
-        "hud_rage_count": 157
       }
     ]
   },
