@@ -20466,12 +20466,12 @@
     "published_at": "2026-12-13T21:30:18Z",
     "first_seen": "2026-12-14",
     "updated_at": "2026-12-14",
-    "last_tri": 3,
-    "status": "en_cours",
+    "last_tri": 4,
+    "status": "termine",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "pc": {
       "tri2": "fait",
@@ -20479,18 +20479,25 @@
         1920,
         1080
       ],
-      "libelles_inconnus_t": [],
       "ecran_jeu": true,
       "hud_suite": [],
       "palier_suite": [],
-      "results_lus": [],
+      "results_lus": [
+        [
+          480,
+          563
+        ]
+      ],
       "fin_dense": true,
       "balayage": true,
-      "hud_amont": [],
+      "hud_amont": [
+        503,
+        963
+      ],
       "tri3": "fait",
       "date": "2026-12-14",
       "essais": 1,
-      "tri4": "partiel"
+      "tri4": "fait"
     }
   },
   "d_vg_bwrlwk": {
