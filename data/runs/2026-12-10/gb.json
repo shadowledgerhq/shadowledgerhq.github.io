@@ -210,6 +210,49 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-10-iDurRXIUBn8",
+    "week": "2026-12-10",
+    "mode": "gb",
+    "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
+    "player": "Debom - Guide King",
+    "channel": "Debom - Guide King",
+    "video_id": "iDurRXIUBn8",
+    "video_ids": [
+      "iDurRXIUBn8"
+    ],
+    "published_at": "2026-12-13T22:30:18+01:00",
+    "lang": "hi",
+    "score": {
+      "total": 186,
+      "runs": [
+        186
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 5,
+    "notes": "RC rejeté du vote (hors courbe dégâts, attendu ≈ 246) : 186; somme exacte par gabarits de chiffres : Final Score 34575274437102 (1 combinaison exacte); lecture fusionnée (5 images); RC cohérent avec les dégâts (attendu ≈ 186); une seule run",
+    "runs_detail": [
+      {
+        "video_id": "iDurRXIUBn8",
+        "published_at": "2026-12-13T22:30:18+01:00",
+        "t": 963,
+        "stage": "Dargo the Horn of the Azure Sea",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 34575274437102,
+        "damage_exact": true,
+        "damage_lu": false,
+        "element": "dark",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 157
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-10-ESCfpSiU20Y",
     "week": "2026-12-10",
     "mode": "gb",
@@ -232,7 +275,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 5,
+    "rank": 6,
     "notes": "écart OCR zone/image : player_score; écart OCR zone/image : stage; écart OCR zone/image : play_time; écart OCR zone/image : final_score; écart OCR zone/image : rage_count; somme exacte par gabarits de chiffres : Final Score 30909217392234 (1 combinaison exacte); lecture fusionnée (11 images); RC cohérent avec les dégâts (attendu ≈ 184); une seule run",
     "runs_detail": [
       {
@@ -276,7 +319,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 6,
+    "rank": 7,
     "notes": "publiée juste après le reset : semaine précédente ?; somme exacte par gabarits de chiffres : Final Score 21726412162808 (1 combinaison exacte); lecture fusionnée (3 images); RC cohérent avec les dégâts (attendu ≈ 178); une seule run",
     "runs_detail": [
       {
@@ -320,7 +363,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 7,
+    "rank": 8,
     "notes": "écart OCR zone/image : player_score; écart OCR zone/image : final_score; lecture fusionnée (5 images); contrôle sans Hunter Rank; chrono HUD déduit (t=236); une seule run",
     "runs_detail": [
       {
@@ -367,7 +410,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "format non standard; RC rejeté du vote (inférieur au RC du HUD 157) : 4; lecture fusionnée (12 images); conflit de lecture : player_score; RC cohérent avec les dégâts (attendu ≈ 181); boss différent : the Horn c E ‘ : ’ F; RC rejeté du vote (inférieur au RC du HUD 155) : 2; Final Score implausible écarté : 24473; lecture fusionnée (9 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; RC cohérent avec les dégâts (attendu ≈ 180); groupes distingués par le titre (Wind / Fire)",
+    "notes": "format non standard; RC rejeté du vote (inférieur au RC du HUD 157) : 4; lecture fusionnée (12 images); conflit de lecture : player_score; RC cohérent avec les dégâts (attendu ≈ 180); boss différent : the Horn c E ‘ : ’ F; RC rejeté du vote (inférieur au RC du HUD 155) : 2; Final Score implausible écarté : 24473; lecture fusionnée (9 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; groupes distingués par le titre (Wind / Fire)",
     "runs_detail": [
       {
         "video_id": "NMwiWHpZmgw",
@@ -634,48 +677,6 @@
         "element": "wind",
         "element_source": "titre+ecran",
         "hud_rage_count": 163
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-10-iDurRXIUBn8",
-    "week": "2026-12-10",
-    "mode": "gb",
-    "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
-    "player": "Debom - Guide King",
-    "channel": "Debom - Guide King",
-    "video_id": "iDurRXIUBn8",
-    "video_ids": [
-      "iDurRXIUBn8"
-    ],
-    "published_at": "2026-12-13T22:30:18+01:00",
-    "lang": "hi",
-    "score": {
-      "total": 186,
-      "runs": [
-        186
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "debut-fin",
-    "exact": true,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "RC rejeté du vote (hors courbe dégâts, attendu ≈ 246) : 186; somme exacte par gabarits de chiffres : Final Score 34575274437102 (1 combinaison exacte); lecture fusionnée (5 images); RC cohérent avec les dégâts (attendu ≈ 186); une seule run; à vérifier : élément de la run non identifié",
-    "runs_detail": [
-      {
-        "video_id": "iDurRXIUBn8",
-        "published_at": "2026-12-13T22:30:18+01:00",
-        "t": 963,
-        "stage": "Dargo the Horn of the Azure Sea",
-        "team": null,
-        "score_source": "debut-fin",
-        "exact": true,
-        "damage": 34575274437102,
-        "damage_exact": true,
-        "damage_lu": false,
-        "element": null,
-        "element_source": null
       }
     ]
   },
