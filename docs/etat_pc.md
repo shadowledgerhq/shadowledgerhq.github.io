@@ -1,27 +1,27 @@
 # État des 3 PC (interne)
 
-**À corriger :** pc perso muet : passage de 16:00 manqué (dernier signe 12/12 00:00 (Paris)) ; sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat
+**À corriger :** pc perso muet : passage de 00:00 manqué (dernier signe 12/12 00:00 (Paris)) ; sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat
 
-_Mis à jour le 14/12 00:28 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 14/12 02:59 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
-- Dernière activité : 12/12 00:00 (il y a 48 h)
+- Dernière activité : 12/12 00:00 (il y a 50 h)
 - Prochain passage attendu : 14/12 08:00 (Paris)
-- **Muet** : 5 passage(s) attendu(s) sans signe (dernier attendu 13/12 16:00) ; dernier signe 12/12 00:00 (Paris).
+- **Muet** : 6 passage(s) attendu(s) sans signe (dernier attendu 14/12 00:00) ; dernier signe 12/12 00:00 (Paris).
 - À faire sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat.
 - Dernier passage : début 12/12 00:00, fin 12/12 00:08 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 3 ; lues 1 ; prises par un autre PC 2
 - Erreurs du dernier passage : aucune
 
 ## pc lycée (renfort)
-- Dernière activité : 14/12 00:27 (il y a 0 min)
+- Dernière activité : 14/12 02:27 (il y a 32 min)
 - Prochain passage attendu : 14/12 09:00 (Paris)
-- Dernier passage : début 14/12 00:27, fin 14/12 00:27 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 2 ; lues 0 ; prises par un autre PC 2 — rien lu : 2 vidéo(s) déjà prises par un autre PC
+- Dernier passage : début 14/12 02:27, fin 14/12 02:59 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 8 ; lues 2 ; écartées sans téléchargement 5 ; prises par un autre PC 1
 - Erreurs du dernier passage : aucune
 
 ## pc boulot (renfort)
-- Dernière activité : 13/12 22:00 (il y a 2 h)
+- Dernière activité : 13/12 22:00 (il y a 4 h)
 - Prochain passage attendu : 14/12 08:00 (Paris)
 - Dernier passage : début 13/12 22:00, fin 13/12 22:00 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 1 ; lues 0 ; prises par un autre PC 1 — rien lu : 1 vidéo(s) déjà prises par un autre PC
