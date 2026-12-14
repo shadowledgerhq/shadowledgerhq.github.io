@@ -15,7 +15,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Sous-titres en attente : 1 avant la règle → 0 après (1 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : uuP7rEmoVok · Willian · aucun Results lu · 196 RC à vérifier · score provisoire (titre) : 196RC
 
-- Semaine : 21 en cours (dont 7 pour le PC), 19 terminée(s), 138 rejetée(s)
+- Semaine : 20 en cours (dont 6 pour le PC), 19 terminée(s), 139 rejetée(s)
 - Classements : gb 16, poc 4
 
 ## À vérifier (13)
