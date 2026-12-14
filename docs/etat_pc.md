@@ -2,10 +2,10 @@
 
 **À corriger :** pc perso muet : passage de 16:00 manqué (dernier signe 12/12 00:00 (Paris)) ; sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat
 
-_Mis à jour le 14/12 19:04 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 14/12 20:20 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
-- Dernière activité : 12/12 00:00 (il y a 67 h)
+- Dernière activité : 12/12 00:00 (il y a 68 h)
 - Prochain passage attendu : 15/12 00:00 (Paris)
 - **Muet** : 8 passage(s) attendu(s) sans signe (dernier attendu 14/12 16:00) ; dernier signe 12/12 00:00 (Paris).
 - À faire sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat.
@@ -14,17 +14,17 @@ _Mis à jour le 14/12 19:04 (Paris). Page automatique : ne pas modifier. Guide :
 - Erreurs du dernier passage : aucune
 
 ## pc lycée (renfort)
-- Dernière activité : 14/12 19:01 (il y a 3 min)
+- Dernière activité : 14/12 19:01 (il y a 79 min)
 - Prochain passage attendu : 14/12 21:00 (Paris)
 - Dernier passage : début 14/12 19:01, fin 14/12 19:04 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 3 ; lues 1 ; écartées sans téléchargement 2
 - Erreurs du dernier passage : aucune
 
 ## pc boulot (renfort)
-- Dernière activité : 14/12 18:00 (il y a 64 min)
-- Prochain passage attendu : 14/12 20:00 (Paris)
-- Dernier passage : début 14/12 18:00, fin 14/12 18:24 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 6 ; lues 3 ; écartées sans téléchargement 2 ; prises par un autre PC 1
+- Dernière activité : 14/12 20:00 (il y a 20 min)
+- Prochain passage attendu : 14/12 22:00 (Paris)
+- Dernier passage : début 14/12 20:00, fin 14/12 20:19 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 2 ; lues 1 ; écartées sans téléchargement 1
 - Erreurs du dernier passage : aucune
 
 ## Verrous
