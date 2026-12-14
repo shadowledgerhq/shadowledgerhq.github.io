@@ -1,24 +1,24 @@
 {
   "spec": 20,
-  "run_id": "gb-2026-12-10-0EfX6y_4l28",
+  "run_id": "gb-2026-12-10-iDurRXIUBn8",
   "run_index": 1,
   "week": "2026-12-10",
   "mode": "gb",
   "gate": null,
   "hunter_mode": null,
-  "rank": null,
-  "line_provisional": true,
-  "provisional_rank": 10,
-  "player": "LOST AJ",
-  "channel_id": "UC0-FmfncaRF6ma6XeHuQIxw",
-  "video_id": "0EfX6y_4l28",
-  "t_result": 891,
+  "rank": 3,
+  "line_provisional": false,
+  "provisional_rank": null,
+  "player": "Debom - Guide King",
+  "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
+  "video_id": "rbQHndLwKhQ",
+  "t_result": 880,
   "t_composition": [
-    50,
-    526
+    96,
+    596
   ],
   "team": 2,
-  "element": "wind",
+  "element": "fire",
   "rules": {
     "week": "2026-12-10",
     "sjw": true,
@@ -36,7 +36,7 @@
         "level": null
       },
       {
-        "id": "demon-kings-daggers",
+        "id": null,
         "level": null
       }
     ],
@@ -118,7 +118,7 @@
       },
       {
         "slot": "qte_1",
-        "id": null,
+        "id": "qte--frappe-de-glace",
         "level": null
       },
       {
@@ -138,15 +138,7 @@
         "level": null
       },
       {
-        "id": "kasakas-steel-scales",
-        "level": null
-      },
-      {
-        "id": "architects-plan",
-        "level": null
-      },
-      {
-        "id": "r-sonance-darme",
+        "id": "aggressive-defense",
         "level": null
       },
       {
@@ -154,7 +146,7 @@
         "level": null
       },
       {
-        "id": "natural-disaster",
+        "id": "soutien-mutuel",
         "level": null
       },
       {
@@ -162,7 +154,15 @@
         "level": null
       },
       {
-        "id": "soutien-mutuel",
+        "id": null,
+        "level": null
+      },
+      {
+        "id": "architects-plan",
+        "level": null
+      },
+      {
+        "id": "natural-disaster",
         "level": null
       }
     ]
@@ -171,9 +171,9 @@
     {
       "position": 1,
       "team_slot": "A1",
-      "id": "goto-ryuji",
+      "id": null,
       "weapon": {
-        "id": "distorted-dreams",
+        "id": null,
         "level": null
       },
       "artifacts": [
@@ -240,9 +240,9 @@
     {
       "position": 2,
       "team_slot": "A2",
-      "id": null,
+      "id": "goto-ryuji",
       "weapon": {
-        "id": null,
+        "id": "distorted-dreams",
         "level": null
       },
       "artifacts": [
@@ -378,9 +378,9 @@
     {
       "position": 4,
       "team_slot": "B1",
-      "id": "han-se-mi",
+      "id": null,
       "weapon": {
-        "id": "coming-of-age",
+        "id": null,
         "level": null
       },
       "artifacts": [
@@ -516,7 +516,7 @@
     {
       "position": 6,
       "team_slot": "B3",
-      "id": null,
+      "id": "diana-lopez",
       "weapon": {
         "id": null,
         "level": null
@@ -628,8 +628,8 @@
     "sjw_artifacts": false,
     "sjw_cores": false,
     "sjw_stats": null,
-    "sjw_skills": null,
-    "blessings": true,
+    "sjw_skills": true,
+    "blessings": null,
     "hunters": false,
     "weapons": false,
     "artifacts": false,
@@ -643,14 +643,14 @@
     "gems": null
   },
   "counts": {
-    "sjw_weapons": "1/2",
+    "sjw_weapons": "0/2",
     "sjw_artifacts": "7/8",
     "sjw_cores": "0/3",
     "sjw_stats": "0/15",
-    "sjw_skills": "3/6",
-    "blessings": "8/8",
+    "sjw_skills": "4/6",
+    "blessings": "7/8",
     "hunters": "3/6",
-    "weapons": "4/6",
+    "weapons": "3/6",
     "artifacts": "0/48",
     "cores": "0/18",
     "stats": "0/90",
@@ -662,89 +662,105 @@
       "element": "sjw_weapons",
       "owner": "sjw",
       "slot": 0,
-      "best_id": "truth-demon-knights-spear",
-      "score": 0.582,
-      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-0EfX6y_4l28-1_sjw_weapons_sjw_0.jpg"
+      "best_id": "heros-sword",
+      "score": 0.587,
+      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-iDurRXIUBn8-1_sjw_weapons_sjw_0.jpg"
+    },
+    {
+      "element": "sjw_weapons",
+      "owner": "sjw",
+      "slot": 1,
+      "best_id": "demon-kings-daggers",
+      "score": 0.616,
+      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-iDurRXIUBn8-1_sjw_weapons_sjw_1.jpg"
     },
     {
       "element": "successor",
       "owner": "successor",
       "slot": null,
       "best_id": "myro",
-      "score": 0.332,
-      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-0EfX6y_4l28-1_successor_successor.jpg"
+      "score": 0.309,
+      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-iDurRXIUBn8-1_successor_successor.jpg"
     },
     {
       "element": "hunters",
-      "owner": "hunter_2",
+      "owner": "hunter_1",
       "slot": null,
       "best_id": "han-song-yi",
-      "score": 0.637,
-      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-0EfX6y_4l28-1_hunters_hunter_2.jpg"
+      "score": 0.619,
+      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-iDurRXIUBn8-1_hunters_hunter_1.jpg"
     },
     {
       "element": "weapons",
-      "owner": "hunter_2",
+      "owner": "hunter_1",
       "slot": null,
       "best_id": "prankster",
-      "score": 0.6,
-      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-0EfX6y_4l28-1_weapons_hunter_2.jpg"
+      "score": 0.58,
+      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-iDurRXIUBn8-1_weapons_hunter_1.jpg"
+    },
+    {
+      "element": "hunters",
+      "owner": "hunter_4",
+      "slot": null,
+      "best_id": "cha-hae-in",
+      "score": 0.625,
+      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-iDurRXIUBn8-1_hunters_hunter_4.jpg"
+    },
+    {
+      "element": "weapons",
+      "owner": "hunter_4",
+      "slot": null,
+      "best_id": "prankster",
+      "score": 0.513,
+      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-iDurRXIUBn8-1_weapons_hunter_4.jpg"
     },
     {
       "element": "hunters",
       "owner": "hunter_3",
       "slot": null,
       "best_id": "cha-hae-in",
-      "score": 0.57,
-      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-0EfX6y_4l28-1_hunters_hunter_3.jpg"
-    },
-    {
-      "element": "hunters",
-      "owner": "hunter_6",
-      "slot": null,
-      "best_id": "yoo-soohyun",
-      "score": 0.595,
-      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-0EfX6y_4l28-1_hunters_hunter_6.jpg"
+      "score": 0.693,
+      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-iDurRXIUBn8-1_hunters_hunter_3.jpg"
     },
     {
       "element": "weapons",
       "owner": "hunter_6",
       "slot": null,
       "best_id": "prankster",
-      "score": 0.587,
-      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-0EfX6y_4l28-1_weapons_hunter_6.jpg"
+      "score": 0.565,
+      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-iDurRXIUBn8-1_weapons_hunter_6.jpg"
     },
     {
       "element": "sjw_artifacts",
       "owner": "sjw",
       "slot": "necklace",
       "best_id": "set-of-burning-greed--necklace",
-      "score": 0.574,
-      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-0EfX6y_4l28-1_sjw_artifacts_sjw_necklace.jpg"
+      "score": 0.536,
+      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-iDurRXIUBn8-1_sjw_artifacts_sjw_necklace.jpg"
     },
     {
       "element": "sjw_skills",
       "owner": "sjw",
       "slot": "skill_2",
-      "best_id": "deaths-dance--high-speed-rotation",
-      "score": 3.303,
-      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-0EfX6y_4l28-1_sjw_skills_sjw_skill_2.jpg"
+      "best_id": "rune--gale-kick",
+      "score": 2.806,
+      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-iDurRXIUBn8-1_sjw_skills_sjw_skill_2.jpg"
     },
     {
       "element": "sjw_skills",
       "owner": "sjw",
       "slot": "skill_1",
-      "best_id": null,
-      "score": 3.519,
-      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-0EfX6y_4l28-1_sjw_skills_sjw_skill_1.jpg"
+      "best_id": "rune--quickstrike",
+      "score": 2.315,
+      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-iDurRXIUBn8-1_sjw_skills_sjw_skill_1.jpg"
     },
     {
-      "element": "sjw_skills",
+      "element": "blessings",
       "owner": "sjw",
-      "slot": "qte_1",
-      "best_id": "qte--eviction",
-      "score": 0.708,
-      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-0EfX6y_4l28-1_sjw_skills_sjw_qte_1.jpg"
+      "slot": 5,
+      "best_id": "garde-double",
+      "score": 0.487,
+      "crop": "data/builds/2026-12-10/gb/_crops/gb-2026-12-10-iDurRXIUBn8-1_blessings_sjw_5.jpg"
     }
   ],
   "attendus": {
@@ -765,14 +781,14 @@
   },
   "plafonds": [],
   "erreurs": [],
-  "notes": "ligne non classée (score provisoire); zones gb/noyaux non définies; compétence qte_1 : famille qte-death: plusieurs icônes de même élément; hunter_1 reconnu par sa carte, icône lue : aucune (80 correspondances); hunter_4 reconnu par sa carte, icône lue : aucune (77 correspondances); hunter_5 reconnu par sa carte, icône lue : aucune (48 correspondances); arme de hunter_1 déduite de l'arme exclusive du chasseur : distorted-dreams (icône non lue); arme de hunter_4 déduite de l'arme exclusive du chasseur : coming-of-age (icône non lue); arme de hunter_5 déduite de l'arme exclusive du chasseur : etched-to-the-bone (icône non lue); compétences de SJW non lues (méthode en cours); reconnaissance faible : sjw_weapons; reconnaissance faible : sjw_artifacts; reconnaissance faible : sjw_skills; reconnaissance faible : blessings; reconnaissance faible : weapons",
+  "notes": "zones gb/noyaux non définies; set complété par la colonne : boots (sjw); hunter_2 reconnu par sa carte, icône lue : aucune (87 correspondances); hunter_5 reconnu par sa carte, icône lue : aucune (67 correspondances); hunter_6 reconnu par sa carte, icône lue : aucune (85 correspondances); arme de hunter_2 déduite de l'arme exclusive du chasseur : distorted-dreams (icône non lue); arme de hunter_5 déduite de l'arme exclusive du chasseur : etched-to-the-bone (icône non lue); compétences de SJW non lues (méthode en cours); élément de la run incohérent; reconnaissance faible : sjw_artifacts; reconnaissance faible : sjw_skills; reconnaissance faible : blessings; reconnaissance faible : weapons",
   "sources": [
     {
       "type": "video",
-      "video_id": "0EfX6y_4l28",
+      "video_id": "rbQHndLwKhQ",
       "t": [
-        50,
-        526
+        96,
+        596
       ]
     }
   ],
