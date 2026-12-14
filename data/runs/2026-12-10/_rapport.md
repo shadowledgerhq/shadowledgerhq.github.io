@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-10 — passage daily — 2026-12-14 10:13 (Paris)
+# Rapport — semaine 2026-12-10 — passage classement — 2026-12-14 11:01 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -15,9 +15,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Sous-titres en attente : 1 avant la règle → 0 après (1 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : uuP7rEmoVok · Willian · aucun Results lu · 196 RC à vérifier · score provisoire (titre) : 196RC
 
-- Quota : 1559 unités
-- Ce passage : 2 vidéo(s) nouvelle(s), 5 rejetée(s), 0 score(s) provisoire(s)
-- Semaine : 18 en cours (dont 4 pour le PC), 21 terminée(s), 150 rejetée(s)
+- Semaine : 17 en cours (dont 3 pour le PC), 21 terminée(s), 151 rejetée(s)
 - Classements : gb 16, poc 4
 
 ## À vérifier (12)
