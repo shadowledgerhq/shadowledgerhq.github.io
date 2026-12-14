@@ -1,6 +1,7 @@
 # Veille Netmarble : notes à traiter
 Ligne supprimée une fois la note intégrée à `patches.json`.
 
+- 2026-12-14 · **slagate.com** · [GUILD BOSS TEAM WIND | RC 195+ Updated 7 minutes ago View guide →](https://www.slagate.com/bdg/63) — à vérifier (source : slagate.com)
 - 2026-12-11 · **Developer Notes** · date non lue (à vérifier), vue le 2026-12-11 · [Developer Note: The 2026 Finale, and a New Beginning (Updated on 12/11 05:47 (UTC+0))](https://forum.netmarble.com/slv_en/view/13/111629) — à traiter (discussion 9)
 - 2026-12-11 · **Notices** · date non lue (à vérifier), vue le 2026-12-11 · [Advance Notice: Google Play Games Launcher Changes After the December Update](https://forum.netmarble.com/slv_en/view/32/111647) — à traiter (discussion 9)
 - 2026-12-11 · **Notices** · date non lue (à vérifier), vue le 2026-12-11 · [Advance Notice on Class and Weapon Effect Adjustments for Select SR Hunters](https://forum.netmarble.com/slv_en/view/32/111622) — à traiter (discussion 9)
