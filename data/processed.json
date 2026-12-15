@@ -21343,12 +21343,29 @@
     "published_at": "2026-12-15T13:00:33Z",
     "first_seen": "2026-12-15",
     "updated_at": "2026-12-15",
-    "last_tri": 1,
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
-    "regles": 21
+    "pc_needed": false,
+    "regles": 21,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        1280,
+        720
+      ],
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "fin_dense": true,
+      "balayage": true,
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-15",
+      "tri4": "fait",
+      "libelles_inconnus": "de"
+    }
   }
 }
