@@ -18575,11 +18575,11 @@
     "first_seen": "2026-12-11",
     "updated_at": "2026-12-15",
     "last_tri": 4,
-    "status": "en_cours",
+    "status": "termine",
     "modes": [
       "poc"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "pc": {
       "tri2": "fait",
@@ -18592,11 +18592,20 @@
       "palier_suite": [],
       "results_lus": [],
       "hud_amont": [],
-      "tri3": "a_faire",
-      "date": "2026-12-11",
-      "tri4": "a_faire",
+      "tri3": "fait",
+      "date": "2026-12-15",
+      "tri4": "fait",
       "rotation": "fait",
-      "rotation_version": 11
+      "rotation_version": 11,
+      "hauteurs": [
+        144,
+        180,
+        240,
+        360,
+        480,
+        720,
+        1080
+      ]
     },
     "relecture": "2026-12-15",
     "relecture_manuelle": 17
@@ -21488,9 +21497,6 @@
     "modes": [],
     "pc_needed": false,
     "regles": 21,
-    "notes": [
-      "actualités probables (titre)"
-    ],
     "pc": {
       "tri2": "fait"
     }
@@ -21595,9 +21601,6 @@
     "modes": [],
     "pc_needed": false,
     "regles": 21,
-    "notes": [
-      "actualités probables (titre)"
-    ],
     "pc": {
       "tri2": "fait"
     }
