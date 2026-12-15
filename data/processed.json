@@ -21537,18 +21537,29 @@
     "published_at": "2026-12-15T16:22:52Z",
     "first_seen": "2026-12-15",
     "updated_at": "2026-12-15",
-    "last_tri": 1,
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "pc": {
       "tri2": "fait",
-      "ocr_absentes": [
-        "rus"
-      ]
+      "image_taille": [
+        608,
+        1080
+      ],
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "fin_dense": true,
+      "balayage": true,
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-15",
+      "tri4": "fait",
+      "libelles_inconnus": "ru"
     }
   },
   "O14pTRzx64o": {
