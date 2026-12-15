@@ -19956,14 +19956,36 @@
       "ecran_jeu": true,
       "hud_suite": [],
       "palier_suite": [],
-      "results_lus": [],
+      "results_lus": [
+        [
+          563,
+          591
+        ],
+        [
+          440,
+          499
+        ]
+      ],
       "hud_amont": [
         563,
         440
       ],
-      "tri3": "a_faire",
-      "date": "2026-12-13",
-      "tri4": "a_faire"
+      "tri3": "fait",
+      "date": "2026-12-15",
+      "tri4": "partiel",
+      "hauteurs": [
+        144,
+        180,
+        240,
+        360,
+        480,
+        720,
+        1080,
+        1440,
+        2160
+      ],
+      "libelles_inconnus_t": [],
+      "essais": 1
     },
     "relecture": "2026-12-15",
     "relecture_manuelle": 17
