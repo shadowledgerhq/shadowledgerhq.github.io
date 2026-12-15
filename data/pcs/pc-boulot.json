@@ -1,21 +1,21 @@
 {
   "pc": "pc-boulot",
   "role": "renfort",
-  "passage": "2026-12-14T21:00:11Z",
+  "passage": "2026-12-15T07:00:11Z",
   "semaine": "2026-12-10",
-  "traitees": 0,
-  "ecartees_sans_mode": 0,
-  "uptime_h": 57.8,
-  "fin": "2026-12-14T21:00:22Z",
-  "passage_paris": "14/12 22:00",
+  "traitees": 1,
+  "ecartees_sans_mode": 8,
+  "uptime_h": 67.8,
+  "fin": "2026-12-15T07:05:02Z",
+  "passage_paris": "15/12 08:00",
   "alertes": [
     "1 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
-    "INCOHÉRENT : file vue 0 mais 1 vidéo(s) en attente sur le disque du PC (dépôt pas à jour, passage arrêté tôt ou règle de file ?)"
+    "FVQ1o98-SL4 : actualités : aucun écran de jeu, vidéo rejetée"
   ],
-  "file_vue": 0,
+  "file_vue": 9,
   "verrouillees": 0,
   "laissees": 0,
-  "raison_zero": "INCOHÉRENT : file vue 0 mais 1 vidéo(s) en attente sur le disque du PC (dépôt pas à jour, passage arrêté tôt ou règle de file ?)",
+  "raison_zero": null,
   "en_attente_disque": 1,
-  "head": "eef6ea22"
+  "head": "faffbc79"
 }
