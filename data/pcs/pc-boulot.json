@@ -1,21 +1,25 @@
 {
   "pc": "pc-boulot",
   "role": "renfort",
-  "passage": "2026-12-15T19:00:21Z",
+  "passage": "2026-12-15T21:00:18Z",
   "semaine": "2026-12-10",
-  "traitees": 0,
-  "ecartees_sans_mode": 0,
-  "uptime_h": 6.5,
-  "fin": "2026-12-15T19:00:40Z",
-  "passage_paris": "15/12 20:00",
+  "traitees": 5,
+  "ecartees_sans_mode": 3,
+  "uptime_h": 8.6,
+  "fin": "2026-12-15T21:06:54Z",
+  "passage_paris": "15/12 22:00",
   "alertes": [
-    "4 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
-    "67kcsl2I3A8 : YouTube en pause sur le réseau (anti-bot signalé par pc-lycee, encore 82 min) ; reportée au prochain passage"
+    "1 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
+    "ygdeluGj8dc : libellés en inconnus ou écran Results absent (langue en gérée) (aucun écran GB reconnu)",
+    "og5kI1uMLfQ : libellés en inconnus ou écran Results absent (langue en gérée) (aucun écran GB reconnu)",
+    "IeWBY4NrppY : libellés ru inconnus ou écran Results absent (langue ru gérée) (aucun écran GB reconnu)",
+    "TVCe9v_Goko : 429 / anti-bot YouTube (téléchargement : vérification « not a bot » (cookies refusés ou expirés ?)), reportée au prochain passage",
+    "429 / anti-bot YouTube : images arrêtées pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h)"
   ],
-  "file_vue": 16,
-  "verrouillees": 0,
+  "file_vue": 14,
+  "verrouillees": 5,
   "laissees": 0,
-  "raison_zero": "YouTube en pause ou occupé (anti-bot / jeton)",
-  "en_attente_disque": 20,
-  "head": "1fb91c61"
+  "raison_zero": null,
+  "en_attente_disque": 7,
+  "head": "28ae60db"
 }
