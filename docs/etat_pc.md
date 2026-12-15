@@ -1,11 +1,11 @@
 # État des 3 PC (interne)
 
-**À corriger :** pc perso muet : passage de 16:00 manqué (dernier signe 12/12 00:00 (Paris)) ; sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat ; pc lycée : YouTube bloque (anti-bot) : IeWBY4NrppY : YouTube en pause sur le réseau (anti-b ; pc boulot : YouTube bloque (anti-bot) : TVCe9v_Goko : 429 / anti-bot YouTube (téléchargement
+**À corriger :** pc perso muet : passage de 16:00 manqué (dernier signe 12/12 00:00 (Paris)) ; sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat ; pc lycée : YouTube bloque (anti-bot) : TVCe9v_Goko : YouTube en pause sur le réseau (anti-b ; pc boulot : YouTube bloque (anti-bot) : TVCe9v_Goko : 429 / anti-bot YouTube (téléchargement
 
-_Mis à jour le 15/12 22:07 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 15/12 23:07 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
-- Dernière activité : 12/12 00:00 (il y a 94 h)
+- Dernière activité : 12/12 00:00 (il y a 95 h)
 - Prochain passage attendu : 16/12 00:00 (Paris)
 - **Muet** : 11 passage(s) attendu(s) sans signe (dernier attendu 15/12 16:00) ; dernier signe 12/12 00:00 (Paris).
 - À faire sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat.
@@ -14,15 +14,15 @@ _Mis à jour le 15/12 22:07 (Paris). Page automatique : ne pas modifier. Guide :
 - Erreurs du dernier passage : aucune
 
 ## pc lycée (renfort)
-- Dernière activité : 15/12 21:01 (il y a 66 min)
-- Prochain passage attendu : 15/12 23:00 (Paris)
-- Dernier passage : début 15/12 21:00, fin 15/12 21:05 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 10 ; lues 0 ; écartées sans téléchargement 5 ; prises par un autre PC 2
+- Dernière activité : 15/12 23:05 (il y a 1 min)
+- Prochain passage attendu : 16/12 09:00 (Paris)
+- Dernier passage : début 15/12 23:05, fin 15/12 23:06 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 7 ; lues 1 ; prises par un autre PC 5
 - Erreurs du dernier passage :
-  - YouTube bloque (anti-bot) : IeWBY4NrppY : YouTube en pause sur le réseau (anti-bot signalé par pc-lycee, encore 17 min) ; reportée au prochain passage
+  - YouTube bloque (anti-bot) : TVCe9v_Goko : YouTube en pause sur le réseau (anti-bot signalé par pc-boulot, encore 31 min) ; reportée au prochain passage
 
 ## pc boulot (renfort)
-- Dernière activité : 15/12 22:00 (il y a 7 min)
+- Dernière activité : 15/12 22:00 (il y a 66 min)
 - Prochain passage attendu : 16/12 08:00 (Paris)
 - Dernier passage : début 15/12 22:00, fin 15/12 22:06 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 14 ; lues 5 ; écartées sans téléchargement 3 ; prises par un autre PC 5
