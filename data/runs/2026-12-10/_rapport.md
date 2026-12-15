@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-10 — passage classement — 2026-12-15 19:05 (Paris)
+# Rapport — semaine 2026-12-10 — passage classement — 2026-12-15 19:25 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -27,7 +27,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - gb · Son Titan · 190 · whXzhA7PlY4 · écart OCR zone/image : rage_count; lecture fusionnée (16 images); conflit de lecture : hunter_rank_3; RC cohérent avec les dégâts (attendu ≈ 190); une seule run trouvée
 - gb · LOST AJ · 189 · 0EfX6y_4l28 · écart OCR zone/image : stage; écart OCR zone/image : rage_count; contrôle GB : Successor Score illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; RC cohérent avec les dégâts (attendu ≈ 189); groupe 2 d'après le Personal Record (RC égal); une seule run trouvée
 - gb · Raju Bhai  777 · 126 · ueaC--L7nHk · format non standard; Final Score implausible écarté : 1417557465; lecture fusionnée (11 images); compteur animé; conflit de lecture : player_score; une seule run trouvée; écart improbable : à confirmer par l'écran
-- gb · IaMsZ · 7 · fcckmS10DdI · lecture fusionnée (15 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score illisible; contrôle sans Hunter Rank : Play Time illisible; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); une seule run trouvée; écart improbable : à confirmer par l'écran
+- gb · IaMsZ · 7 · fcckmS10DdI · lecture fusionnée (16 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score illisible; contrôle sans Hunter Rank : Play Time illisible; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); une seule run trouvée; écart improbable : à confirmer par l'écran
 - poc · Willian · 32000000 · NB29gMTRK3s · palier du titre : rang prudent
 - poc · Arise Nexus · 17000000 · TVCe9v_Goko · palier du titre : rang prudent
 - poc · SNG · 16910000 · 67kcsl2I3A8 · palier et % du titre
