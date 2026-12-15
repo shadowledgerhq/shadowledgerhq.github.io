@@ -1,16 +1,20 @@
 {
  "semaine": "2026-12-10",
  "alertes": [
-  "NB29gMTRK3s : durée PT45M7S hors limite (30 min), images non traitées",
-  "IeAkegx0sis : langue de non supportée : libellés de inconnus (aucun écran GB reconnu)"
+  "fcckmS10DdI : images tri 4 partielles (budget 15 min), reprises au prochain passage",
+  "ueaC--L7nHk : images : min() iterable argument is empty",
+  "OTjP-hhNj6U : langue zh non supportée : libellés zh inconnus (aucun écran GB reconnu)",
+  "uuP7rEmoVok : images tri 4 partielles (budget 15 min), reprises au prochain passage",
+  "ygdeluGj8dc : 429 / anti-bot YouTube (téléchargement : vérification « not a bot » (cookies refusés ou expirés ?)), reportée au prochain passage",
+  "429 / anti-bot YouTube : images arrêtées pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h)"
  ],
  "lectures": [
   {
-   "video_id": "fdG_veeQP4E",
-   "channel_id": "UCXeHUviylBa-oaWln1cGBXQ",
-   "channel_title": "The Phoenix Domain",
-   "published_at": "2026-12-15T11:59:55Z",
-   "lang": "en",
+   "video_id": "ueaC--L7nHk",
+   "channel_id": "UCWGRUXbXOCgmX1BnHlvCs8A",
+   "channel_title": "Raju Bhai  777",
+   "published_at": "2026-12-10T14:28:18Z",
+   "lang": "zxx",
    "mode": "gb",
    "regles": 21,
    "bot_season_week": null,
@@ -18,7 +22,7 @@
    "damage": null,
    "gate": null,
    "hunter_mode": null,
-   "t": 220,
+   "t": 90,
    "stage": null,
    "team": null,
    "score": null,
@@ -27,9 +31,9 @@
    "confidence": "a_verifier",
    "detail": {
     "ecran": "combat_sans_chrono",
-    "hud_points": 170078902692,
-    "hud_rage_count": 80,
-    "separateur_perdu": false,
+    "hud_points": 236096434978,
+    "hud_rage_count": 59,
+    "separateur_perdu": true,
     "elements_hud": [
      null,
      null,
@@ -39,11 +43,11 @@
    "notes": []
   },
   {
-   "video_id": "fdG_veeQP4E",
-   "channel_id": "UCXeHUviylBa-oaWln1cGBXQ",
-   "channel_title": "The Phoenix Domain",
-   "published_at": "2026-12-15T11:59:55Z",
-   "lang": "en",
+   "video_id": "ueaC--L7nHk",
+   "channel_id": "UCWGRUXbXOCgmX1BnHlvCs8A",
+   "channel_title": "Raju Bhai  777",
+   "published_at": "2026-12-10T14:28:18Z",
+   "lang": "zxx",
    "mode": "gb",
    "regles": 21,
    "bot_season_week": null,
@@ -51,7 +55,7 @@
    "damage": null,
    "gate": null,
    "hunter_mode": null,
-   "t": 220,
+   "t": 243,
    "stage": null,
    "team": null,
    "score": null,
@@ -61,23 +65,18 @@
    "detail": {
     "ecran": "combat",
     "hud_points": null,
-    "chrono_hud": 11.66,
+    "chrono_hud": 3.1,
     "separateur_perdu": false,
-    "hud_rage_count": 80,
+    "hud_rage_count": 84,
     "elements_hud": [
      null,
      null,
      null
     ],
-    "t_debut": 40,
-    "t_fin": 220,
+    "t_debut": 110,
+    "t_fin": 243,
     "elements_hud_par_t": {
-     "40": [
-      null,
-      null,
-      null
-     ],
-     "60": [
+     "110": [
       null,
       null,
       null
@@ -92,7 +91,27 @@
       null,
       null
      ],
-     "220": [
+     "180": [
+      null,
+      null,
+      null
+     ],
+     "236": [
+      null,
+      null,
+      null
+     ],
+     "239": [
+      null,
+      null,
+      null
+     ],
+     "240": [
+      null,
+      null,
+      null
+     ],
+     "243": [
       null,
       null,
       null
@@ -100,15 +119,15 @@
     }
    },
    "notes": [
-    "HUD : Boss Rage Count x80, chrono 11.66"
+    "HUD : Boss Rage Count x84, chrono 3.1"
    ]
   },
   {
-   "video_id": "fdG_veeQP4E",
-   "channel_id": "UCXeHUviylBa-oaWln1cGBXQ",
-   "channel_title": "The Phoenix Domain",
-   "published_at": "2026-12-15T11:59:55Z",
-   "lang": "en",
+   "video_id": "ueaC--L7nHk",
+   "channel_id": "UCWGRUXbXOCgmX1BnHlvCs8A",
+   "channel_title": "Raju Bhai  777",
+   "published_at": "2026-12-10T14:28:18Z",
+   "lang": "zxx",
    "mode": "gb",
    "regles": 21,
    "bot_season_week": null,
@@ -116,376 +135,152 @@
    "damage": null,
    "gate": null,
    "hunter_mode": null,
-   "t": 473,
+   "t": 262.0,
    "stage": null,
    "team": null,
-   "score": null,
-   "score_source": null,
-   "exact": false,
-   "confidence": "a_verifier",
-   "detail": {
-    "ecran": "combat",
-    "hud_points": null,
-    "chrono_hud": 10.23,
-    "separateur_perdu": false,
-    "hud_rage_count": 80,
-    "elements_hud": [
-     null,
-     null,
-     null
-    ],
-    "t_debut": 280,
-    "t_fin": 473,
-    "elements_hud_par_t": {
-     "280": [
-      null,
-      null,
-      null
-     ],
-     "310": [
-      null,
-      null,
-      null
-     ],
-     "320": [
-      null,
-      null,
-      null
-     ],
-     "370": [
-      null,
-      null,
-      null
-     ],
-     "380": [
-      null,
-      null,
-      null
-     ],
-     "467": [
-      null,
-      null,
-      null
-     ],
-     "469": [
-      null,
-      null,
-      null
-     ],
-     "471": [
-      null,
-      null,
-      null
-     ],
-     "473": [
-      null,
-      null,
-      null
-     ]
-    }
-   },
-   "notes": [
-    "HUD : Boss Rage Count x80, chrono 10.23"
-   ]
-  },
-  {
-   "video_id": "fdG_veeQP4E",
-   "channel_id": "UCXeHUviylBa-oaWln1cGBXQ",
-   "channel_title": "The Phoenix Domain",
-   "published_at": "2026-12-15T11:59:55Z",
-   "lang": "en",
-   "mode": "gb",
-   "regles": 21,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": 1315573078141,
-   "gate": null,
-   "hunter_mode": null,
-   "t": 494,
-   "stage": "Dargo the Horn of the Azure Sea",
-   "team": null,
-   "score": 4,
+   "score": 126,
    "score_source": "debut-fin",
    "exact": false,
    "confidence": "a_verifier",
    "detail": {
     "damage_exact": true,
     "play_time": "03:00",
-    "new_record": true,
-    "player_score": 562524542074,
+    "new_record": false,
+    "player_score": 607481648444,
     "hunter_ranks": [
-     426748500,
-     26159462907,
-     600247041000,
-     26159462907,
-     6206659522,
-     4102547196
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
     ],
-    "hunter_ranks_lus": 6,
-    "n_images": 6,
+    "hunter_ranks_lus": 0,
+    "n_images": 11,
     "successor_score": null,
     "successeur_present": false,
-    "rc_texte": [
-     247
-    ],
-    "duree_video_s": 522,
+    "duree_video_s": 264,
     "votes": {
-     "stage": [
+     "player_score": [
       [
-       "Dargo the Horn of the Azure Sea",
-       5
+       607481648444,
+       1
+      ],
+      [
+       807481848444,
+       1
       ]
      ],
      "rage_count": [
       [
-       4,
-       1
-      ]
-     ],
-     "player_score": [
-      [
-       562524542074,
-       5
-      ]
-     ],
-     "final_score": [
-      [
-       1315573078141,
-       5
+       126,
+       2
       ]
      ],
      "play_time": [
       [
        "03:00",
-       3
-      ]
-     ],
-     "hunter_rank_3": [
-      [
-       600247041000,
-       1
-      ],
-      [
-       17474756381,
-       1
-      ]
-     ],
-     "hunter_rank_4": [
-      [
-       26159462907,
-       2
-      ],
-      [
-       33430519753,
-       1
-      ],
-      [
-       93430519753,
-       2
-      ]
-     ],
-     "hunter_rank_5": [
-      [
-       17474756381,
-       1
-      ],
-      [
-       6206659522,
-       2
-      ],
-      [
-       76206659522,
-       1
-      ]
-     ],
-     "hunter_rank_1": [
-      [
-       426748500,
-       1
-      ],
-      [
-       685247500,
-       1
-      ]
-     ],
-     "successor_score": [
-      [
-       626748500,
-       3
-      ]
-     ],
-     "hunter_rank_2": [
-      [
-       26159462907,
-       3
-      ]
-     ],
-     "hunter_rank_6": [
-      [
-       4102547196,
-       3
+       7
       ]
      ]
     },
-    "rc_images": 1,
-    "final_images": 5,
+    "rc_images": 2,
+    "final_images": 0,
     "rc_t": {
-     "4": 494
+     "126": 262.0,
+     "2": 258.0
     },
     "sequence": {
      "rage_count": [
       [
-       494,
-       4
+       258.0,
+       2
+      ],
+      [
+       262.0,
+       126
+      ],
+      [
+       263.0,
+       126
       ]
      ],
      "final_score": [
       [
-       496,
-       1315573078141
-      ],
-      [
-       497,
-       1315573078141
-      ],
-      [
-       498,
-       1315573078141
-      ],
-      [
-       499,
-       1315573078141
-      ],
-      [
-       500,
-       1315573078141
+       258.0,
+       1417557465
       ]
      ]
     },
     "par_t": [
      [
-      494,
+      258.0,
       {
-       "stage": "Dargo the Horn of the Azure Sea",
-       "rage_count": 4
+       "player_score": 607481648444,
+       "final_score": 1417557465,
+       "rage_count": 2,
+       "play_time": "03:00"
       }
      ],
      [
-      496,
+      258.5,
+      {}
+     ],
+     [
+      259.0,
+      {}
+     ],
+     [
+      259.5,
+      {}
+     ],
+     [
+      260.0,
+      {}
+     ],
+     [
+      260.5,
       {
-       "player_score": 562524542074,
-       "final_score": 1315573078141,
-       "play_time": "03:00",
-       "hunter_rank_3": 600247041000,
-       "hunter_rank_4": 26159462907,
-       "hunter_rank_5": 17474756381
+       "play_time": "03:00"
       }
      ],
      [
-      497,
+      261.0,
       {
-       "stage": "Dargo the Horn of the Azure Sea",
-       "player_score": 562524542074,
-       "final_score": 1315573078141,
-       "play_time": "03:00",
-       "hunter_rank_1": 426748500,
-       "hunter_rank_4": 26159462907
+       "player_score": 807481848444,
+       "play_time": "03:00"
       }
      ],
      [
-      498,
+      261.5,
       {
-       "stage": "Dargo the Horn of the Azure Sea",
-       "player_score": 562524542074,
-       "successor_score": 626748500,
-       "final_score": 1315573078141,
-       "hunter_rank_2": 26159462907,
-       "hunter_rank_4": 33430519753,
-       "hunter_rank_5": 6206659522,
-       "hunter_rank_6": 4102547196
+       "play_time": "03:00"
       }
      ],
      [
-      499,
+      262.0,
       {
-       "stage": "Dargo the Horn of the Azure Sea",
-       "player_score": 562524542074,
-       "successor_score": 626748500,
-       "final_score": 1315573078141,
-       "play_time": "03:00",
-       "hunter_rank_1": 685247500,
-       "hunter_rank_2": 26159462907,
-       "hunter_rank_4": 93430519753,
-       "hunter_rank_5": 6206659522,
-       "hunter_rank_6": 4102547196
+       "rage_count": 126,
+       "play_time": "03:00"
       }
      ],
      [
-      500,
+      262.5,
       {
-       "stage": "Dargo the Horn of the Azure Sea",
-       "player_score": 562524542074,
-       "successor_score": 626748500,
-       "final_score": 1315573078141,
-       "hunter_rank_2": 26159462907,
-       "hunter_rank_3": 17474756381,
-       "hunter_rank_4": 93430519753,
-       "hunter_rank_5": 76206659522,
-       "hunter_rank_6": 4102547196
+       "play_time": "03:00"
+      }
+     ],
+     [
+      263.0,
+      {
+       "rage_count": 126,
+       "play_time": "03:00"
       }
      ]
     ],
-    "t_debut": 494,
-    "t_fin": 500,
-    "gabarits": {
-     "player_score": [
-      54074,
-      454074,
-      562524542074
-     ],
-     "hunter_rank_1": [
-      8081,
-      426748500,
-      685247841808
-     ],
-     "hunter_rank_3": [
-      756381,
-      17474756381,
-      685247841808
-     ],
-     "hunter_rank_4": [
-      59462907,
-      26159462907
-     ],
-     "hunter_rank_5": [
-      17474756381
-     ],
-     "hunter_rank_2": [
-      26159462907
-     ],
-     "hunter_rank_6": [
-      7196
-     ],
-     "successor_score": [
-      426748500
-     ]
-    },
+    "t_debut": 258.0,
+    "t_fin": 263.0,
     "elements_hud_images": [
-     [
-      null,
-      null,
-      null
-     ],
-     [
-      null,
-      null,
-      null
-     ],
-     [
-      null,
-      null,
-      null
-     ],
      [
       null,
       null,
@@ -543,28 +338,1515 @@
      ]
     ],
     "elements_hud": [],
-    "hud_rage_count": 80
+    "hud_rage_count": 84
+   },
+   "notes": [
+    "format non standard",
+    "Final Score implausible écarté : 1417557465",
+    "lecture fusionnée (11 images)",
+    "compteur animé",
+    "Final Score implausible écarté : 1417557465",
+    "conflit de lecture : player_score"
+   ]
+  },
+  {
+   "video_id": "uuP7rEmoVok",
+   "channel_id": "UCkLBHBaIjBkSPu2M45s0LsA",
+   "channel_title": "Willian",
+   "published_at": "2026-12-11T13:34:47Z",
+   "lang": "en",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": 61200000000000,
+   "gate": null,
+   "hunter_mode": null,
+   "t": null,
+   "stage": null,
+   "team": null,
+   "score": 196,
+   "score_source": "titre",
+   "exact": false,
+   "confidence": "a_verifier",
+   "detail": {
+    "damage_exact": false
+   },
+   "notes": [
+    "score provisoire (titre) : 196RC",
+    "description : 198RC"
+   ]
+  },
+  {
+   "video_id": "OTjP-hhNj6U",
+   "channel_id": "UCpumN785NVCPhvCN-l_3FiA",
+   "channel_title": "𐐂露依Rui ルイ 𐐚",
+   "published_at": "2026-12-12T02:20:12Z",
+   "lang": "zh",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": 55780000000000,
+   "gate": null,
+   "hunter_mode": null,
+   "t": null,
+   "stage": null,
+   "team": null,
+   "score": 195,
+   "score_source": "titre",
+   "exact": false,
+   "confidence": "a_verifier",
+   "detail": {
+    "damage_exact": false
+   },
+   "notes": [
+    "score provisoire (titre) : 195 RC"
+   ]
+  },
+  {
+   "video_id": "jmCWHGC3sPs",
+   "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
+   "channel_title": "Debom - Guide King",
+   "published_at": "2026-12-10T03:30:06Z",
+   "lang": "hi",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": null,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 350,
+   "stage": null,
+   "team": null,
+   "score": null,
+   "score_source": null,
+   "exact": false,
+   "confidence": "a_verifier",
+   "detail": {
+    "ecran": "combat_sans_chrono",
+    "hud_points": 3124620021417,
+    "hud_rage_count": 87,
+    "separateur_perdu": false,
+    "elements_hud": [
+     null,
+     null,
+     null
+    ]
+   },
+   "notes": []
+  },
+  {
+   "video_id": "jmCWHGC3sPs",
+   "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
+   "channel_title": "Debom - Guide King",
+   "published_at": "2026-12-10T03:30:06Z",
+   "lang": "hi",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": null,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 543,
+   "stage": null,
+   "team": null,
+   "score": null,
+   "score_source": null,
+   "exact": false,
+   "confidence": "a_verifier",
+   "detail": {
+    "ecran": "combat",
+    "hud_points": null,
+    "chrono_hud": 0.52,
+    "separateur_perdu": false,
+    "hud_rage_count": 156,
+    "elements_hud": [
+     null,
+     null,
+     null
+    ],
+    "t_debut": 290,
+    "t_fin": 1052,
+    "elements_hud_par_t": {
+     "290": [
+      null,
+      null,
+      null
+     ],
+     "340": [
+      null,
+      null,
+      null
+     ],
+     "400": [
+      null,
+      null,
+      null
+     ],
+     "410": [
+      null,
+      null,
+      null
+     ],
+     "440": [
+      null,
+      null,
+      null
+     ],
+     "470": [
+      null,
+      null,
+      null
+     ],
+     "510": [
+      null,
+      null,
+      null
+     ],
+     "537": [
+      null,
+      null,
+      null
+     ],
+     "543": [
+      null,
+      null,
+      null
+     ],
+     "830": [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     "900": [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     "970": [
+      "fire",
+      "fire",
+      null
+     ],
+     "990": [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     "1050": [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     "1051": [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     "1052": [
+      "fire",
+      "fire",
+      "fire"
+     ]
+    }
+   },
+   "notes": [
+    "HUD : Boss Rage Count x156, chrono 0.52"
+   ]
+  },
+  {
+   "video_id": "jmCWHGC3sPs",
+   "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
+   "channel_title": "Debom - Guide King",
+   "published_at": "2026-12-10T03:30:06Z",
+   "lang": "hi",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": 17666457294060,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 562,
+   "stage": "Dargo the Horn of the Azure Sea",
+   "team": null,
+   "score": 175,
+   "score_source": "debut-fin",
+   "exact": true,
+   "confidence": "sur",
+   "detail": {
+    "damage_exact": true,
+    "play_time": "03:00",
+    "new_record": false,
+    "player_score": 13585236530216,
+    "hunter_ranks": [
+     2831975756879,
+     728056249966,
+     342925895580,
+     158978940218,
+     13242480562,
+     6041440639
+    ],
+    "hunter_ranks_lus": 6,
+    "n_images": 9,
+    "successor_score": null,
+    "successeur_present": false,
+    "gabarits": {
+     "player_score": [
+      30216,
+      5236530216,
+      13585236530216
+     ],
+     "hunter_rank_1": [
+      2831975756879
+     ],
+     "hunter_rank_2": [
+      249966,
+      728056249966
+     ],
+     "hunter_rank_3": [
+      925895580,
+      342925895580
+     ],
+     "hunter_rank_4": [
+      158978940218
+     ],
+     "hunter_rank_5": [
+      13242480562
+     ],
+     "hunter_rank_6": [
+      6041440639
+     ],
+     "final_score": [
+      17666457294060
+     ]
+    },
+    "duree_video_s": 1187,
+    "votes": {
+     "stage": [
+      [
+       "Dargo the Horn of the Azure Sea",
+       8
+      ]
+     ],
+     "player_score": [
+      [
+       13585236530216,
+       8
+      ]
+     ],
+     "final_score": [
+      [
+       17666457294060,
+       9
+      ]
+     ],
+     "play_time": [
+      [
+       "03:00",
+       9
+      ]
+     ],
+     "hunter_rank_1": [
+      [
+       2831975756879,
+       7
+      ]
+     ],
+     "hunter_rank_2": [
+      [
+       728056243966,
+       3
+      ],
+      [
+       728056249966,
+       1
+      ],
+      [
+       728056243366,
+       1
+      ],
+      [
+       728056245966,
+       1
+      ]
+     ],
+     "hunter_rank_3": [
+      [
+       342925895580,
+       2
+      ],
+      [
+       942925895580,
+       2
+      ],
+      [
+       362925895580,
+       1
+      ]
+     ],
+     "hunter_rank_4": [
+      [
+       158978940218,
+       8
+      ]
+     ],
+     "hunter_rank_5": [
+      [
+       13242480562,
+       9
+      ]
+     ],
+     "hunter_rank_6": [
+      [
+       6041440639,
+       9
+      ]
+     ],
+     "rage_count": [
+      [
+       175,
+       7
+      ]
+     ]
+    },
+    "rc_images": 7,
+    "final_images": 9,
+    "rc_t": {
+     "175": 562
+    },
+    "sequence": {
+     "rage_count": [
+      [
+       562,
+       175
+      ],
+      [
+       563,
+       175
+      ],
+      [
+       564,
+       175
+      ],
+      [
+       567,
+       175
+      ],
+      [
+       568,
+       175
+      ],
+      [
+       569,
+       175
+      ],
+      [
+       571,
+       175
+      ]
+     ],
+     "final_score": [
+      [
+       561,
+       17666457294060
+      ],
+      [
+       562,
+       17666457294060
+      ],
+      [
+       563,
+       17666457294060
+      ],
+      [
+       564,
+       17666457294060
+      ],
+      [
+       567,
+       17666457294060
+      ],
+      [
+       568,
+       17666457294060
+      ],
+      [
+       569,
+       17666457294060
+      ],
+      [
+       570,
+       17666457294060
+      ],
+      [
+       571,
+       17666457294060
+      ]
+     ]
+    },
+    "par_t": [
+     [
+      561,
+      {
+       "stage": "Dargo the Horn of the Azure Sea",
+       "player_score": 13585236530216,
+       "final_score": 17666457294060,
+       "play_time": "03:00",
+       "hunter_rank_1": 2831975756879,
+       "hunter_rank_2": 728056243966,
+       "hunter_rank_3": 342925895580,
+       "hunter_rank_4": 158978940218,
+       "hunter_rank_5": 13242480562,
+       "hunter_rank_6": 6041440639
+      }
+     ],
+     [
+      562,
+      {
+       "stage": "Dargo the Horn of the Azure Sea",
+       "player_score": 13585236530216,
+       "final_score": 17666457294060,
+       "rage_count": 175,
+       "play_time": "03:00",
+       "hunter_rank_1": 2831975756879,
+       "hunter_rank_2": 728056243966,
+       "hunter_rank_3": 942925895580,
+       "hunter_rank_4": 158978940218,
+       "hunter_rank_5": 13242480562,
+       "hunter_rank_6": 6041440639
+      }
+     ],
+     [
+      563,
+      {
+       "stage": "Dargo the Horn of the Azure Sea",
+       "player_score": 13585236530216,
+       "final_score": 17666457294060,
+       "rage_count": 175,
+       "play_time": "03:00",
+       "hunter_rank_5": 13242480562,
+       "hunter_rank_6": 6041440639
+      }
+     ],
+     [
+      564,
+      {
+       "player_score": 13585236530216,
+       "final_score": 17666457294060,
+       "rage_count": 175,
+       "play_time": "03:00",
+       "hunter_rank_4": 158978940218,
+       "hunter_rank_5": 13242480562,
+       "hunter_rank_6": 6041440639
+      }
+     ],
+     [
+      567,
+      {
+       "stage": "Dargo the Horn of the Azure Sea",
+       "player_score": 13585236530216,
+       "final_score": 17666457294060,
+       "rage_count": 175,
+       "play_time": "03:00",
+       "hunter_rank_1": 2831975756879,
+       "hunter_rank_2": 728056243966,
+       "hunter_rank_3": 942925895580,
+       "hunter_rank_4": 158978940218,
+       "hunter_rank_5": 13242480562,
+       "hunter_rank_6": 6041440639
+      }
+     ],
+     [
+      568,
+      {
+       "stage": "Dargo the Horn of the Azure Sea",
+       "player_score": 13585236530216,
+       "final_score": 17666457294060,
+       "rage_count": 175,
+       "play_time": "03:00",
+       "hunter_rank_1": 2831975756879,
+       "hunter_rank_3": 342925895580,
+       "hunter_rank_4": 158978940218,
+       "hunter_rank_5": 13242480562,
+       "hunter_rank_6": 6041440639
+      }
+     ],
+     [
+      569,
+      {
+       "stage": "Dargo the Horn of the Azure Sea",
+       "final_score": 17666457294060,
+       "rage_count": 175,
+       "play_time": "03:00",
+       "hunter_rank_1": 2831975756879,
+       "hunter_rank_2": 728056249966,
+       "hunter_rank_4": 158978940218,
+       "hunter_rank_5": 13242480562,
+       "hunter_rank_6": 6041440639
+      }
+     ],
+     [
+      570,
+      {
+       "stage": "Dargo the Horn of the Azure Sea",
+       "player_score": 13585236530216,
+       "final_score": 17666457294060,
+       "play_time": "03:00",
+       "hunter_rank_1": 2831975756879,
+       "hunter_rank_2": 728056243366,
+       "hunter_rank_4": 158978940218,
+       "hunter_rank_5": 13242480562,
+       "hunter_rank_6": 6041440639
+      }
+     ],
+     [
+      571,
+      {
+       "stage": "Dargo the Horn of the Azure Sea",
+       "player_score": 13585236530216,
+       "final_score": 17666457294060,
+       "rage_count": 175,
+       "play_time": "03:00",
+       "hunter_rank_1": 2831975756879,
+       "hunter_rank_2": 728056245966,
+       "hunter_rank_3": 362925895580,
+       "hunter_rank_4": 158978940218,
+       "hunter_rank_5": 13242480562,
+       "hunter_rank_6": 6041440639
+      }
+     ]
+    ],
+    "t_debut": 561,
+    "t_fin": 571,
+    "elements_hud_images": [
+     [
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null
+     ],
+     [
+      null,
+      null,
+      null
+     ]
+    ],
+    "elements_hud": [],
+    "hud_rage_count": 156
+   },
+   "notes": [
+    "écart OCR zone/image : player_score",
+    "écart OCR zone/image : final_score",
+    "RC rejeté du vote (hors courbe dégâts, attendu ≈ 174) : 75",
+    "RC de la zone amputé du 1er chiffre : texte entier retenu",
+    "écart OCR zone/image : stage",
+    "somme exacte par gabarits de chiffres : Final Score 17666457294060 (1 combinaison exacte)",
+    "lecture fusionnée (9 images)"
+   ]
+  },
+  {
+   "video_id": "jmCWHGC3sPs",
+   "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
+   "channel_title": "Debom - Guide King",
+   "published_at": "2026-12-10T03:30:06Z",
+   "lang": "hi",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": 17666457294060,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 590,
+   "stage": null,
+   "team": 2,
+   "score": 175,
+   "score_source": "record",
+   "exact": true,
+   "confidence": "sur",
+   "detail": {
+    "damage_exact": true,
+    "damage_step": null,
+    "total_score": 17666457294060,
+    "total_rage_count": 175,
+    "challenge_count": 1,
+    "time_left": "4d 8h",
+    "damage_source": "record"
+   },
+   "notes": []
+  },
+  {
+   "video_id": "jmCWHGC3sPs",
+   "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
+   "channel_title": "Debom - Guide King",
+   "published_at": "2026-12-10T03:30:06Z",
+   "lang": "hi",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": null,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 591,
+   "stage": null,
+   "team": 2,
+   "score": 75,
+   "score_source": "record",
+   "exact": false,
+   "confidence": "a_verifier",
+   "detail": {
+    "damage_exact": false,
+    "damage_step": null,
+    "total_score": 17666457294060,
+    "total_rage_count": 175,
+    "challenge_count": 1,
+    "time_left": "4d 8h"
+   },
+   "notes": [
+    "contrôle Personal Record : Total Rage Count ≠ somme des RC des groupes joués (ou illisible)"
+   ]
+  },
+  {
+   "video_id": "jmCWHGC3sPs",
+   "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
+   "channel_title": "Debom - Guide King",
+   "published_at": "2026-12-10T03:30:06Z",
+   "lang": "hi",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": 27573556877999,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 1070,
+   "stage": "Dargo the Horn of the Azure Sea",
+   "team": null,
+   "score": 182,
+   "score_source": "video-complete",
+   "exact": true,
+   "confidence": "sur",
+   "detail": {
+    "damage_exact": true,
+    "play_time": "03:00",
+    "new_record": false,
+    "player_score": 8232983036873,
+    "hunter_ranks": [
+     14494372435995,
+     2498011371123,
+     732073573550,
+     627780247509,
+     518659997608,
+     403858400770
+    ],
+    "hunter_ranks_lus": 6,
+    "n_images": 6,
+    "successor_score": 65817814571,
+    "successeur_present": true,
+    "gabarits": {
+     "hunter_rank_5": [
+      247509,
+      627780247,
+      518659997608
+     ],
+     "successor_score": [
+      65817814571
+     ],
+     "player_score": [
+      8232983036873
+     ],
+     "hunter_rank_1": [
+      435995,
+      65817814571,
+      494372435995,
+      14494372435995
+     ],
+     "hunter_rank_2": [
+      2498011371123
+     ],
+     "hunter_rank_3": [
+      732073573550
+     ],
+     "hunter_rank_4": [
+      5091,
+      627780247509
+     ],
+     "final_score": [
+      27573556877999
+     ],
+     "hunter_rank_6": [
+      403858400770
+     ]
+    },
+    "duree_video_s": 1187,
+    "votes": {
+     "successor_score": [
+      [
+       65817814571,
+       3
+      ]
+     ],
+     "rage_count": [
+      [
+       182,
+       5
+      ]
+     ],
+     "play_time": [
+      [
+       "03:00",
+       6
+      ]
+     ],
+     "hunter_rank_4": [
+      [
+       3043000,
+       1
+      ],
+      [
+       627780247509,
+       3
+      ]
+     ],
+     "hunter_rank_5": [
+      [
+       10247509,
+       1
+      ],
+      [
+       518659997608,
+       3
+      ],
+      [
+       627780247,
+       1
+      ]
+     ],
+     "stage": [
+      [
+       "Dargo the Horn of the Azure Sea",
+       2
+      ]
+     ],
+     "player_score": [
+      [
+       8232983036873,
+       4
+      ]
+     ],
+     "final_score": [
+      [
+       27973996877999,
+       1
+      ],
+      [
+       27573996877999,
+       2
+      ],
+      [
+       27573956877999,
+       1
+      ]
+     ],
+     "hunter_rank_1": [
+      [
+       14494372435995,
+       1
+      ],
+      [
+       14496972495955,
+       1
+      ],
+      [
+       65817814571,
+       1
+      ]
+     ],
+     "hunter_rank_2": [
+      [
+       2498011371123,
+       3
+      ]
+     ],
+     "hunter_rank_3": [
+      [
+       132073573550,
+       1
+      ],
+      [
+       732073573550,
+       2
+      ],
+      [
+       14494372435995,
+       1
+      ]
+     ],
+     "hunter_rank_6": [
+      [
+       403858400770,
+       3
+      ],
+      [
+       519659997,
+       1
+      ]
+     ]
+    },
+    "rc_images": 5,
+    "final_images": 0,
+    "rc_t": {
+     "182": 1070
+    },
+    "sequence": {
+     "rage_count": [
+      [
+       1070,
+       182
+      ],
+      [
+       1071,
+       182
+      ],
+      [
+       1073,
+       182
+      ],
+      [
+       1074,
+       182
+      ],
+      [
+       1076,
+       182
+      ]
+     ],
+     "final_score": [
+      [
+       1071,
+       27973996877999
+      ],
+      [
+       1073,
+       27573996877999
+      ],
+      [
+       1074,
+       27573996877999
+      ],
+      [
+       1076,
+       27573956877999
+      ]
+     ]
+    },
+    "par_t": [
+     [
+      1070,
+      {
+       "successor_score": 65817814571,
+       "rage_count": 182,
+       "play_time": "03:00",
+       "hunter_rank_4": 3043000,
+       "hunter_rank_5": 10247509
+      }
+     ],
+     [
+      1071,
+      {
+       "stage": "Dargo the Horn of the Azure Sea",
+       "player_score": 8232983036873,
+       "successor_score": 65817814571,
+       "final_score": 27973996877999,
+       "rage_count": 182,
+       "play_time": "03:00",
+       "hunter_rank_1": 14494372435995,
+       "hunter_rank_2": 2498011371123,
+       "hunter_rank_3": 132073573550,
+       "hunter_rank_4": 627780247509,
+       "hunter_rank_5": 518659997608,
+       "hunter_rank_6": 403858400770
+      }
+     ],
+     [
+      1072,
+      {
+       "play_time": "03:00",
+       "hunter_rank_5": 627780247,
+       "hunter_rank_6": 519659997
+      }
+     ],
+     [
+      1073,
+      {
+       "player_score": 8232983036873,
+       "successor_score": 65817814571,
+       "final_score": 27573996877999,
+       "rage_count": 182,
+       "play_time": "03:00",
+       "hunter_rank_2": 2498011371123,
+       "hunter_rank_3": 732073573550,
+       "hunter_rank_4": 627780247509,
+       "hunter_rank_5": 518659997608,
+       "hunter_rank_6": 403858400770
+      }
+     ],
+     [
+      1074,
+      {
+       "player_score": 8232983036873,
+       "final_score": 27573996877999,
+       "rage_count": 182,
+       "play_time": "03:00",
+       "hunter_rank_1": 14496972495955,
+       "hunter_rank_2": 2498011371123,
+       "hunter_rank_3": 732073573550,
+       "hunter_rank_4": 627780247509,
+       "hunter_rank_5": 518659997608,
+       "hunter_rank_6": 403858400770
+      }
+     ],
+     [
+      1076,
+      {
+       "stage": "Dargo the Horn of the Azure Sea",
+       "player_score": 8232983036873,
+       "final_score": 27573956877999,
+       "rage_count": 182,
+       "play_time": "03:00",
+       "hunter_rank_1": 65817814571,
+       "hunter_rank_3": 14494372435995
+      }
+     ]
+    ],
+    "t_debut": 1070,
+    "t_fin": 1076,
+    "elements_hud_images": [
+     [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     [
+      "fire",
+      "fire",
+      null
+     ],
+     [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     [
+      "fire",
+      "fire",
+      "fire"
+     ],
+     [
+      "fire",
+      "fire",
+      "fire"
+     ]
+    ],
+    "elements_hud": [
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire",
+     "fire"
+    ],
+    "hud_rage_count": 156
    },
    "notes": [
     "bandes noires : zones recalées",
     "écart OCR zone/image : player_score",
-    "écart OCR zone/image : final_score",
-    "RC rejeté du vote (hors courbe dégâts, attendu ≈ 128) : 64",
-    "RC lu par gabarits de chiffres (tesseract vide)",
-    "RC rejeté du vote (hors courbe dégâts, attendu ≈ 128) : 124",
-    "lecture fusionnée (6 images)",
-    "conflit de lecture : hunter_rank_3",
-    "conflit de lecture : hunter_rank_4",
-    "conflit de lecture : hunter_rank_1"
+    "écart OCR zone/image : rage_count",
+    "somme exacte par gabarits de chiffres : Final Score 27573556877999 (1 combinaison exacte)",
+    "lecture fusionnée (6 images)"
    ]
+  },
+  {
+   "video_id": "jmCWHGC3sPs",
+   "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
+   "channel_title": "Debom - Guide King",
+   "published_at": "2026-12-10T03:30:06Z",
+   "lang": "hi",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": null,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 1165,
+   "stage": null,
+   "team": 1,
+   "score": 182,
+   "score_source": "record",
+   "exact": true,
+   "confidence": "sur",
+   "detail": {
+    "damage_exact": false,
+    "damage_step": null,
+    "total_score": 45240014172059,
+    "total_rage_count": 357,
+    "challenge_count": 2,
+    "time_left": "4d 8h"
+   },
+   "notes": []
+  },
+  {
+   "video_id": "jmCWHGC3sPs",
+   "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
+   "channel_title": "Debom - Guide King",
+   "published_at": "2026-12-10T03:30:06Z",
+   "lang": "hi",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": 17660000000000,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 1165,
+   "stage": null,
+   "team": 2,
+   "score": 175,
+   "score_source": "record",
+   "exact": true,
+   "confidence": "sur",
+   "detail": {
+    "damage_exact": false,
+    "damage_step": 10000000000.0,
+    "total_score": 45240014172059,
+    "total_rage_count": 357,
+    "challenge_count": 2,
+    "time_left": "4d 8h"
+   },
+   "notes": []
+  },
+  {
+   "video_id": "jmCWHGC3sPs",
+   "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
+   "channel_title": "Debom - Guide King",
+   "published_at": "2026-12-10T03:30:06Z",
+   "lang": "hi",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": null,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 1167,
+   "stage": null,
+   "team": 2,
+   "score": 175,
+   "score_source": "record",
+   "exact": true,
+   "confidence": "sur",
+   "detail": {
+    "damage_exact": false,
+    "damage_step": null,
+    "total_score": null,
+    "total_rage_count": 357,
+    "challenge_count": 2,
+    "time_left": "4d 8h"
+   },
+   "notes": []
+  },
+  {
+   "video_id": "fcckmS10DdI",
+   "channel_id": "UCVcEI6tmNRqGw3AQpFk9YxA",
+   "channel_title": "IaMsZ",
+   "published_at": "2026-12-11T21:15:25Z",
+   "lang": "es-ES",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": null,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 440,
+   "stage": null,
+   "team": null,
+   "score": 7,
+   "score_source": "video-complete",
+   "exact": false,
+   "confidence": "a_verifier",
+   "detail": {
+    "damage_exact": true,
+    "play_time": null,
+    "new_record": false,
+    "player_score": null,
+    "hunter_ranks": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "hunter_ranks_lus": 0,
+    "n_images": 16,
+    "successor_score": null,
+    "successeur_present": false,
+    "duree_video_s": 593,
+    "votes": {
+     "rage_count": [
+      [
+       7,
+       12
+      ]
+     ]
+    },
+    "rc_images": 12,
+    "final_images": 0,
+    "rc_t": {
+     "7": 440
+    },
+    "sequence": {
+     "rage_count": [
+      [
+       440,
+       7
+      ],
+      [
+       441,
+       7
+      ],
+      [
+       442,
+       7
+      ],
+      [
+       443,
+       7
+      ],
+      [
+       444,
+       7
+      ],
+      [
+       445,
+       7
+      ],
+      [
+       446,
+       7
+      ],
+      [
+       447,
+       7
+      ],
+      [
+       448,
+       7
+      ],
+      [
+       449,
+       7
+      ],
+      [
+       451,
+       7
+      ],
+      [
+       452,
+       7
+      ]
+     ],
+     "final_score": []
+    },
+    "par_t": [
+     [
+      440,
+      {
+       "rage_count": 7
+      }
+     ],
+     [
+      441,
+      {
+       "rage_count": 7
+      }
+     ],
+     [
+      442,
+      {
+       "rage_count": 7
+      }
+     ],
+     [
+      443,
+      {
+       "rage_count": 7
+      }
+     ],
+     [
+      444,
+      {
+       "rage_count": 7
+      }
+     ],
+     [
+      445,
+      {
+       "rage_count": 7
+      }
+     ],
+     [
+      446,
+      {
+       "rage_count": 7
+      }
+     ],
+     [
+      447,
+      {
+       "rage_count": 7
+      }
+     ],
+     [
+      448,
+      {
+       "rage_count": 7
+      }
+     ],
+     [
+      449,
+      {
+       "rage_count": 7
+      }
+     ],
+     [
+      450,
+      {}
+     ],
+     [
+      451,
+      {
+       "rage_count": 7
+      }
+     ],
+     [
+      452,
+      {
+       "rage_count": 7
+      }
+     ],
+     [
+      453,
+      {}
+     ],
+     [
+      454,
+      {}
+     ],
+     [
+      455,
+      {}
+     ]
+    ],
+    "t_debut": 440,
+    "t_fin": 455
+   },
+   "notes": [
+    "lecture fusionnée (16 images)",
+    "contrôle sans Hunter Rank : boss illisible",
+    "contrôle sans Hunter Rank : Final Score illisible",
+    "contrôle sans Hunter Rank : Play Time illisible",
+    "contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run",
+    "contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run)"
+   ]
+  },
+  {
+   "video_id": "OTjP-hhNj6U",
+   "channel_id": "UCpumN785NVCPhvCN-l_3FiA",
+   "channel_title": "𐐂露依Rui ルイ 𐐚",
+   "published_at": "2026-12-12T02:20:12Z",
+   "lang": "zh",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": null,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 187,
+   "stage": null,
+   "team": null,
+   "score": null,
+   "score_source": null,
+   "exact": false,
+   "confidence": "a_verifier",
+   "detail": {
+    "ecran": "combat_sans_chrono",
+    "hud_points": 47070030838635,
+    "hud_rage_count": 165,
+    "separateur_perdu": false,
+    "elements_hud": [
+     "wind",
+     "dark",
+     "wind"
+    ]
+   },
+   "notes": []
+  },
+  {
+   "video_id": "uuP7rEmoVok",
+   "channel_id": "UCkLBHBaIjBkSPu2M45s0LsA",
+   "channel_title": "Willian",
+   "published_at": "2026-12-11T13:34:47Z",
+   "lang": "en",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": null,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 206,
+   "stage": null,
+   "team": null,
+   "score": null,
+   "score_source": null,
+   "exact": false,
+   "confidence": "a_verifier",
+   "detail": {
+    "ecran": "combat_sans_chrono",
+    "hud_points": 51728539647228,
+    "hud_rage_count": 167,
+    "separateur_perdu": false,
+    "elements_hud": [
+     "wind",
+     null,
+     "wind"
+    ]
+   },
+   "notes": []
   }
  ],
  "processed": {
-  "fdG_veeQP4E": {
+  "ueaC--L7nHk": {
    "week": "2026-12-10",
-   "channel_id": "UCXeHUviylBa-oaWln1cGBXQ",
-   "published_at": "2026-12-15T11:59:55Z",
-   "first_seen": "2026-12-15",
+   "channel_id": "UCWGRUXbXOCgmX1BnHlvCs8A",
+   "published_at": "2026-12-10T14:28:18Z",
+   "first_seen": "2026-12-10",
+   "updated_at": "2026-12-15",
+   "last_tri": 4,
+   "status": "en_cours",
+   "modes": [
+    "gb"
+   ],
+   "pc_needed": true,
+   "regles": 21,
+   "pc": {
+    "tri2": "fait",
+    "image_taille": [
+     2408,
+     1080
+    ],
+    "ecran_jeu": true,
+    "hud_suite": [],
+    "palier_suite": [],
+    "results_lus": [],
+    "hud_amont": [
+     262
+    ],
+    "tri3": "a_faire",
+    "date": "2026-12-10",
+    "tri4": "a_faire",
+    "hauteurs": [
+     128,
+     180,
+     192,
+     288,
+     384,
+     574,
+     862,
+     1080
+    ],
+    "libelles_inconnus_t": []
+   },
+   "relecture": "2026-12-15",
+   "relecture_manuelle": 17
+  },
+  "jmCWHGC3sPs": {
+   "week": "2026-12-10",
+   "channel_id": "UC8gbNszxQfR7nVvaLSCO8UQ",
+   "published_at": "2026-12-10T03:30:06Z",
+   "first_seen": "2026-12-10",
    "updated_at": "2026-12-15",
    "last_tri": 4,
    "status": "termine",
@@ -580,91 +1862,903 @@
      1080
     ],
     "ecran_jeu": true,
+    "hud_suite": [
+     543,
+     1050
+    ],
+    "palier_suite": [],
+    "results_lus": [],
+    "hud_amont": [
+     562
+    ],
+    "tri3": "fait",
+    "date": "2026-12-15",
+    "essais": 1,
+    "tri4": "inutile",
+    "fin_dense": true
+   },
+   "relecture": "2026-12-15",
+   "relecture_manuelle": 17
+  },
+  "uuP7rEmoVok": {
+   "week": "2026-12-10",
+   "channel_id": "UCkLBHBaIjBkSPu2M45s0LsA",
+   "published_at": "2026-12-11T13:34:47Z",
+   "first_seen": "2026-12-11",
+   "updated_at": "2026-12-15",
+   "last_tri": 4,
+   "status": "en_cours",
+   "modes": [
+    "gb"
+   ],
+   "pc_needed": true,
+   "regles": 21,
+   "pc": {
+    "sous_titres": "inutile",
+    "tri2": "fait",
+    "image_taille": [
+     1920,
+     1080
+    ],
+    "hud_suite": [],
+    "palier_suite": [],
+    "results_lus": [],
+    "hud_amont": [],
+    "tri3": "fait",
+    "date": "2026-12-15",
+    "tri4": "partiel",
+    "libelles_inconnus": "en",
+    "hauteurs": [
+     144,
+     180,
+     240,
+     360,
+     480,
+     720,
+     1080,
+     1440,
+     2160
+    ],
+    "libelles_inconnus_t": [],
+    "results_vides": [
+     [
+      200,
+      230
+     ]
+    ],
+    "fin_dense": true,
+    "balayage": true,
+    "essais": 1
+   },
+   "relecture": "2026-12-15",
+   "relecture_manuelle": 17
+  },
+  "OTjP-hhNj6U": {
+   "week": "2026-12-10",
+   "channel_id": "UCpumN785NVCPhvCN-l_3FiA",
+   "published_at": "2026-12-12T02:20:12Z",
+   "first_seen": "2026-12-12",
+   "updated_at": "2026-12-15",
+   "last_tri": 4,
+   "status": "en_cours",
+   "modes": [
+    "gb"
+   ],
+   "pc_needed": false,
+   "regles": 21,
+   "pc": {
+    "tri2": "fait",
+    "image_taille": [
+     1920,
+     1080
+    ],
+    "ecran_jeu": true,
+    "hud_suite": [],
+    "palier_suite": [],
+    "results_lus": [],
+    "hud_amont": [],
+    "tri3": "fait",
+    "date": "2026-12-15",
+    "tri4": "fait",
+    "libelles_inconnus": "zh",
+    "hauteurs": [
+     144,
+     180,
+     240,
+     360,
+     480,
+     720,
+     1080,
+     1440,
+     2160
+    ],
+    "results_vides": [
+     [
+      186,
+      216
+     ]
+    ],
+    "fin_dense": true,
+    "balayage": true
+   },
+   "relecture": "2026-12-15",
+   "relecture_manuelle": 17
+  },
+  "fcckmS10DdI": {
+   "week": "2026-12-10",
+   "channel_id": "UCVcEI6tmNRqGw3AQpFk9YxA",
+   "published_at": "2026-12-11T21:15:25Z",
+   "first_seen": "2026-12-13",
+   "updated_at": "2026-12-15",
+   "last_tri": 4,
+   "status": "en_cours",
+   "modes": [
+    "poc"
+   ],
+   "pc_needed": true,
+   "regles": 21,
+   "pc": {
+    "tri2": "fait",
+    "image_taille": [
+     1920,
+     1080
+    ],
+    "ecran_jeu": true,
     "hud_suite": [],
     "palier_suite": [],
     "results_lus": [
      [
-      220,
-      307
+      563,
+      591
      ],
      [
-      494,
-      521
+      440,
+      499
      ]
     ],
-    "fin_dense": true,
     "hud_amont": [
-     494
+     563,
+     440
     ],
     "tri3": "fait",
     "date": "2026-12-15",
-    "tri4": "fait"
-   }
+    "tri4": "partiel",
+    "hauteurs": [
+     144,
+     180,
+     240,
+     360,
+     480,
+     720,
+     1080,
+     1440,
+     2160
+    ],
+    "libelles_inconnus_t": [],
+    "essais": 1
+   },
+   "relecture": "2026-12-15",
+   "relecture_manuelle": 17
   }
  },
  "fichiers_logs_ocr": [
-  "fdG_veeQP4E_hud_amont_465_gb_combat_incertain.txt",
-  "fdG_veeQP4E_hud_amont_472_gb_combat_incertain.txt",
-  "fdG_veeQP4E_hud_amont_474_gb_combat_incertain.txt",
-  "fdG_veeQP4E_hud_amont_475_gb_combat_incertain.txt",
-  "fdG_veeQP4E_hud_amont_476_gb_combat_incertain.txt",
-  "fdG_veeQP4E_hud_amont_477_gb_combat_incertain.txt",
-  "fdG_veeQP4E_hud_amont_478_gb_combat_incertain.txt",
-  "fdG_veeQP4E_hud_amont_479_gb_combat_incertain.txt",
-  "fdG_veeQP4E_hud_amont_481_gb_combat_incertain.txt",
-  "fdG_veeQP4E_recherche_220_gb_combat_incertain.txt",
-  "fdG_veeQP4E_recherche_221_gb_combat_incertain.txt",
-  "fdG_veeQP4E_recherche_222_gb_combat_incertain.txt",
-  "fdG_veeQP4E_recherche_223_gb_combat_incertain.txt",
-  "fdG_veeQP4E_recherche_224_gb_combat_incertain.txt",
-  "fdG_veeQP4E_recherche_225_gb_combat_incertain.txt",
-  "fdG_veeQP4E_recherche_226_gb_combat_incertain.txt",
-  "fdG_veeQP4E_recherche_227_gb_combat_incertain.txt",
-  "fdG_veeQP4E_recherche_228_gb_combat_incertain.txt",
-  "fdG_veeQP4E_recherche_247_gb_results_partiel.txt",
-  "fdG_veeQP4E_recherche_248_gb_results_partiel.txt",
-  "fdG_veeQP4E_recherche_249_gb_results_partiel.txt",
-  "fdG_veeQP4E_recherche_250_gb_results_partiel.txt",
-  "fdG_veeQP4E_recherche_251_gb_results_partiel.txt",
-  "fdG_veeQP4E_recherche_270_gb_combat_incertain.txt",
-  "fdG_veeQP4E_recherche_271_gb_combat_incertain.txt",
-  "fdG_veeQP4E_recherche_289_gb_combat_incertain.txt",
-  "fdG_veeQP4E_recherche_290_gb_combat_incertain.txt",
-  "fdG_veeQP4E_recherche_496_gb_results_partiel.txt",
-  "fdG_veeQP4E_recherche_497_gb_results_partiel.txt",
-  "fdG_veeQP4E_recherche_499_gb_results_partiel.txt",
-  "fdG_veeQP4E_recherche_500_gb_results_partiel.txt",
-  "fdG_veeQP4E_tri3_494_gb_results_partiel.txt",
-  "fdG_veeQP4E_tri3_496_gb_results_partiel.txt",
-  "fdG_veeQP4E_tri3_498_gb_results_partiel.txt",
-  "fdG_veeQP4E_tri4_140_gb_combat_incertain.txt",
-  "fdG_veeQP4E_tri4_150_gb_combat_incertain.txt",
-  "fdG_veeQP4E_tri4_310_gb_combat_incertain.txt",
-  "fdG_veeQP4E_tri4_320_gb_combat_incertain.txt",
-  "fdG_veeQP4E_tri4_450_gb_combat_incertain.txt"
+  "OTjP-hhNj6U_balayage_0.txt",
+  "OTjP-hhNj6U_balayage_102_gb_combat_incertain.txt",
+  "OTjP-hhNj6U_balayage_105.txt",
+  "OTjP-hhNj6U_balayage_108.txt",
+  "OTjP-hhNj6U_balayage_111.txt",
+  "OTjP-hhNj6U_balayage_114.txt",
+  "OTjP-hhNj6U_balayage_117_gb_combat_incertain.txt",
+  "OTjP-hhNj6U_balayage_12.txt",
+  "OTjP-hhNj6U_balayage_120.txt",
+  "OTjP-hhNj6U_balayage_123_gb_combat.txt",
+  "OTjP-hhNj6U_balayage_126.txt",
+  "OTjP-hhNj6U_balayage_129_gb_combat_incertain.txt",
+  "OTjP-hhNj6U_balayage_132_gb_combat_incertain.txt",
+  "OTjP-hhNj6U_balayage_135_gb_combat_incertain.txt",
+  "OTjP-hhNj6U_balayage_138.txt",
+  "OTjP-hhNj6U_balayage_141_gb_combat_incertain.txt",
+  "OTjP-hhNj6U_balayage_144_gb_combat.txt",
+  "OTjP-hhNj6U_balayage_147.txt",
+  "OTjP-hhNj6U_balayage_15.txt",
+  "OTjP-hhNj6U_balayage_150_gb_combat_incertain.txt",
+  "OTjP-hhNj6U_balayage_153.txt",
+  "OTjP-hhNj6U_balayage_156_gb_combat.txt",
+  "OTjP-hhNj6U_balayage_159.txt",
+  "OTjP-hhNj6U_balayage_162.txt",
+  "OTjP-hhNj6U_balayage_165.txt",
+  "OTjP-hhNj6U_balayage_168.txt",
+  "OTjP-hhNj6U_balayage_171_gb_combat.txt",
+  "OTjP-hhNj6U_balayage_174_gb_combat_incertain.txt",
+  "OTjP-hhNj6U_balayage_177_gb_combat_incertain.txt",
+  "OTjP-hhNj6U_balayage_180_gb_combat_incertain.txt",
+  "OTjP-hhNj6U_balayage_183_gb_combat_incertain.txt",
+  "OTjP-hhNj6U_balayage_186_gb_combat_incertain.txt",
+  "OTjP-hhNj6U_balayage_189.txt",
+  "OTjP-hhNj6U_balayage_18_gb_combat.txt",
+  "OTjP-hhNj6U_balayage_192_gb_combat.txt",
+  "OTjP-hhNj6U_balayage_195.txt",
+  "OTjP-hhNj6U_balayage_198.txt",
+  "OTjP-hhNj6U_balayage_201.txt",
+  "OTjP-hhNj6U_balayage_204.txt",
+  "OTjP-hhNj6U_balayage_207.txt",
+  "OTjP-hhNj6U_balayage_21.txt",
+  "OTjP-hhNj6U_balayage_210.txt",
+  "OTjP-hhNj6U_balayage_213.txt",
+  "OTjP-hhNj6U_balayage_216.txt",
+  "OTjP-hhNj6U_balayage_219.txt",
+  "OTjP-hhNj6U_balayage_222.txt",
+  "OTjP-hhNj6U_balayage_225.txt",
+  "OTjP-hhNj6U_balayage_228.txt",
+  "OTjP-hhNj6U_balayage_231.txt",
+  "OTjP-hhNj6U_balayage_234.txt",
+  "OTjP-hhNj6U_balayage_237.txt",
+  "OTjP-hhNj6U_balayage_240.txt",
+  "OTjP-hhNj6U_balayage_243.txt",
+  "OTjP-hhNj6U_balayage_246.txt",
+  "OTjP-hhNj6U_balayage_249.txt",
+  "OTjP-hhNj6U_balayage_24_gb_combat.txt",
+  "OTjP-hhNj6U_balayage_252.txt",
+  "OTjP-hhNj6U_balayage_255.txt",
+  "OTjP-hhNj6U_balayage_258.txt",
+  "OTjP-hhNj6U_balayage_261.txt",
+  "OTjP-hhNj6U_balayage_264.txt",
+  "OTjP-hhNj6U_balayage_267.txt",
+  "OTjP-hhNj6U_balayage_27.txt",
+  "OTjP-hhNj6U_balayage_30.txt",
+  "OTjP-hhNj6U_balayage_33.txt",
+  "OTjP-hhNj6U_balayage_36.txt",
+  "OTjP-hhNj6U_balayage_39_gb_combat.txt",
+  "OTjP-hhNj6U_balayage_3_gb_combat.txt",
+  "OTjP-hhNj6U_balayage_42_gb_combat.txt",
+  "OTjP-hhNj6U_balayage_45.txt",
+  "OTjP-hhNj6U_balayage_48_gb_combat_incertain.txt",
+  "OTjP-hhNj6U_balayage_51_gb_combat.txt",
+  "OTjP-hhNj6U_balayage_54.txt",
+  "OTjP-hhNj6U_balayage_57.txt",
+  "OTjP-hhNj6U_balayage_6.txt",
+  "OTjP-hhNj6U_balayage_60.txt",
+  "OTjP-hhNj6U_balayage_63_gb_combat_incertain.txt",
+  "OTjP-hhNj6U_balayage_66.txt",
+  "OTjP-hhNj6U_balayage_69_gb_combat.txt",
+  "OTjP-hhNj6U_balayage_72.txt",
+  "OTjP-hhNj6U_balayage_75_gb_combat_incertain.txt",
+  "OTjP-hhNj6U_balayage_78_gb_combat.txt",
+  "OTjP-hhNj6U_balayage_81.txt",
+  "OTjP-hhNj6U_balayage_84.txt",
+  "OTjP-hhNj6U_balayage_87.txt",
+  "OTjP-hhNj6U_balayage_90.txt",
+  "OTjP-hhNj6U_balayage_93.txt",
+  "OTjP-hhNj6U_balayage_96.txt",
+  "OTjP-hhNj6U_balayage_99.txt",
+  "OTjP-hhNj6U_balayage_9_gb_combat_incertain.txt",
+  "OTjP-hhNj6U_recherche_186.txt",
+  "OTjP-hhNj6U_recherche_187_gb_combat_incertain.txt",
+  "OTjP-hhNj6U_recherche_188.txt",
+  "OTjP-hhNj6U_recherche_189.txt",
+  "OTjP-hhNj6U_recherche_190.txt",
+  "OTjP-hhNj6U_recherche_191.txt",
+  "OTjP-hhNj6U_recherche_192.txt",
+  "OTjP-hhNj6U_recherche_193_gb_combat.txt",
+  "OTjP-hhNj6U_recherche_194.txt",
+  "OTjP-hhNj6U_recherche_195.txt",
+  "OTjP-hhNj6U_recherche_196.txt",
+  "OTjP-hhNj6U_recherche_197.txt",
+  "OTjP-hhNj6U_recherche_198_gb_combat_incertain.txt",
+  "OTjP-hhNj6U_recherche_199.txt",
+  "OTjP-hhNj6U_recherche_200.txt",
+  "OTjP-hhNj6U_recherche_201.txt",
+  "OTjP-hhNj6U_recherche_202.txt",
+  "OTjP-hhNj6U_recherche_203.txt",
+  "OTjP-hhNj6U_recherche_204.txt",
+  "OTjP-hhNj6U_recherche_205.txt",
+  "OTjP-hhNj6U_recherche_206.txt",
+  "OTjP-hhNj6U_recherche_207.txt",
+  "OTjP-hhNj6U_recherche_208.txt",
+  "OTjP-hhNj6U_recherche_209.txt",
+  "OTjP-hhNj6U_recherche_210.txt",
+  "OTjP-hhNj6U_recherche_211.txt",
+  "OTjP-hhNj6U_recherche_212.txt",
+  "OTjP-hhNj6U_recherche_213.txt",
+  "OTjP-hhNj6U_recherche_214.txt",
+  "OTjP-hhNj6U_recherche_215.txt",
+  "OTjP-hhNj6U_recherche_216.txt",
+  "OTjP-hhNj6U_recherche_258.txt",
+  "OTjP-hhNj6U_recherche_259.txt",
+  "OTjP-hhNj6U_recherche_260.txt",
+  "OTjP-hhNj6U_recherche_261.txt",
+  "OTjP-hhNj6U_recherche_262.txt",
+  "OTjP-hhNj6U_recherche_263.txt",
+  "OTjP-hhNj6U_recherche_264.txt",
+  "OTjP-hhNj6U_recherche_265.txt",
+  "OTjP-hhNj6U_recherche_266.txt",
+  "OTjP-hhNj6U_recherche_267.txt",
+  "OTjP-hhNj6U_recherche_268.txt",
+  "OTjP-hhNj6U_recherche_269.txt",
+  "OTjP-hhNj6U_tri3_0.txt",
+  "OTjP-hhNj6U_tri3_2.txt",
+  "OTjP-hhNj6U_tri3_240.txt",
+  "OTjP-hhNj6U_tri3_242.txt",
+  "OTjP-hhNj6U_tri3_244.txt",
+  "OTjP-hhNj6U_tri3_246.txt",
+  "OTjP-hhNj6U_tri3_248.txt",
+  "OTjP-hhNj6U_tri3_250.txt",
+  "OTjP-hhNj6U_tri3_252.txt",
+  "OTjP-hhNj6U_tri3_254.txt",
+  "OTjP-hhNj6U_tri3_256.txt",
+  "OTjP-hhNj6U_tri3_258.txt",
+  "OTjP-hhNj6U_tri3_260.txt",
+  "OTjP-hhNj6U_tri3_262.txt",
+  "OTjP-hhNj6U_tri3_264.txt",
+  "OTjP-hhNj6U_tri3_266.txt",
+  "OTjP-hhNj6U_tri3_268.txt",
+  "OTjP-hhNj6U_tri3_4.txt",
+  "OTjP-hhNj6U_tri3_6.txt",
+  "OTjP-hhNj6U_tri3_8.txt",
+  "OTjP-hhNj6U_tri4_0.txt",
+  "OTjP-hhNj6U_tri4_10.txt",
+  "OTjP-hhNj6U_tri4_100.txt",
+  "OTjP-hhNj6U_tri4_110.txt",
+  "OTjP-hhNj6U_tri4_120.txt",
+  "OTjP-hhNj6U_tri4_130.txt",
+  "OTjP-hhNj6U_tri4_140.txt",
+  "OTjP-hhNj6U_tri4_150.txt",
+  "OTjP-hhNj6U_tri4_160.txt",
+  "OTjP-hhNj6U_tri4_170.txt",
+  "OTjP-hhNj6U_tri4_180.txt",
+  "OTjP-hhNj6U_tri4_190.txt",
+  "OTjP-hhNj6U_tri4_20.txt",
+  "OTjP-hhNj6U_tri4_200.txt",
+  "OTjP-hhNj6U_tri4_210.txt",
+  "OTjP-hhNj6U_tri4_220.txt",
+  "OTjP-hhNj6U_tri4_230.txt",
+  "OTjP-hhNj6U_tri4_240.txt",
+  "OTjP-hhNj6U_tri4_250.txt",
+  "OTjP-hhNj6U_tri4_260.txt",
+  "OTjP-hhNj6U_tri4_30.txt",
+  "OTjP-hhNj6U_tri4_40.txt",
+  "OTjP-hhNj6U_tri4_50.txt",
+  "OTjP-hhNj6U_tri4_60.txt",
+  "OTjP-hhNj6U_tri4_70.txt",
+  "OTjP-hhNj6U_tri4_80.txt",
+  "OTjP-hhNj6U_tri4_90.txt",
+  "fcckmS10DdI_recherche_440_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_441_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_442_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_443_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_444_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_445_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_446_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_447_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_448_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_449_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_450.txt",
+  "fcckmS10DdI_recherche_451_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_452_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_453_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_454_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_455_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_456_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_457_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_458_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_459_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_460_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_461_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_462_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_463_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_464_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_465_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_466_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_467_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_468_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_469_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_470_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_471_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_472_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_473_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_474_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_475_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_476_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_477_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_478_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_479_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_480_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_481_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_482_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_483_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_484_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_485_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_486_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_487_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_488_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_489_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_490_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_491_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_492_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_493_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_494_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_495_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_496_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_497_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_498_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_499_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_563_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_564_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_565_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_566_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_567_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_568_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_569_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_570_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_571_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_572_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_573_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_574_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_575_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_576_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_577_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_578_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_579_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_580_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_581_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_582_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_583_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_584_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_585_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_586_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_587_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_588_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_589_gb_results_partiel.txt",
+  "fcckmS10DdI_recherche_590.txt",
+  "fcckmS10DdI_recherche_591_gb_results_partiel.txt",
+  "fcckmS10DdI_tri3_0.txt",
+  "fcckmS10DdI_tri3_2.txt",
+  "fcckmS10DdI_tri3_4.txt",
+  "fcckmS10DdI_tri3_563_gb_results_partiel.txt",
+  "fcckmS10DdI_tri3_565_gb_results_partiel.txt",
+  "fcckmS10DdI_tri3_567_gb_results_partiel.txt",
+  "fcckmS10DdI_tri3_569_gb_results_partiel.txt",
+  "fcckmS10DdI_tri3_571_gb_results_partiel.txt",
+  "fcckmS10DdI_tri3_573_gb_results_partiel.txt",
+  "fcckmS10DdI_tri3_575_gb_results_partiel.txt",
+  "fcckmS10DdI_tri3_577_gb_results_partiel.txt",
+  "fcckmS10DdI_tri3_579_gb_results_partiel.txt",
+  "fcckmS10DdI_tri3_581_gb_results_partiel.txt",
+  "fcckmS10DdI_tri3_583_gb_results_partiel.txt",
+  "fcckmS10DdI_tri3_585_gb_results_partiel.txt",
+  "fcckmS10DdI_tri3_587_gb_results_partiel.txt",
+  "fcckmS10DdI_tri3_589_gb_results_partiel.txt",
+  "fcckmS10DdI_tri3_591_gb_results_partiel.txt",
+  "fcckmS10DdI_tri3_6.txt",
+  "fcckmS10DdI_tri3_8.txt",
+  "fcckmS10DdI_tri4_0.txt",
+  "fcckmS10DdI_tri4_10.txt",
+  "fcckmS10DdI_tri4_100.txt",
+  "fcckmS10DdI_tri4_110.txt",
+  "fcckmS10DdI_tri4_120.txt",
+  "fcckmS10DdI_tri4_130.txt",
+  "fcckmS10DdI_tri4_140.txt",
+  "fcckmS10DdI_tri4_150.txt",
+  "fcckmS10DdI_tri4_160.txt",
+  "fcckmS10DdI_tri4_170.txt",
+  "fcckmS10DdI_tri4_180.txt",
+  "fcckmS10DdI_tri4_190.txt",
+  "fcckmS10DdI_tri4_20.txt",
+  "fcckmS10DdI_tri4_200.txt",
+  "fcckmS10DdI_tri4_210.txt",
+  "fcckmS10DdI_tri4_220.txt",
+  "fcckmS10DdI_tri4_230.txt",
+  "fcckmS10DdI_tri4_240.txt",
+  "fcckmS10DdI_tri4_250.txt",
+  "fcckmS10DdI_tri4_260.txt",
+  "fcckmS10DdI_tri4_270.txt",
+  "fcckmS10DdI_tri4_280.txt",
+  "fcckmS10DdI_tri4_290.txt",
+  "fcckmS10DdI_tri4_30.txt",
+  "fcckmS10DdI_tri4_300.txt",
+  "fcckmS10DdI_tri4_310.txt",
+  "fcckmS10DdI_tri4_320.txt",
+  "fcckmS10DdI_tri4_330.txt",
+  "fcckmS10DdI_tri4_340.txt",
+  "fcckmS10DdI_tri4_350.txt",
+  "fcckmS10DdI_tri4_360.txt",
+  "fcckmS10DdI_tri4_370.txt",
+  "fcckmS10DdI_tri4_380.txt",
+  "fcckmS10DdI_tri4_390.txt",
+  "fcckmS10DdI_tri4_40.txt",
+  "fcckmS10DdI_tri4_400.txt",
+  "fcckmS10DdI_tri4_410.txt",
+  "fcckmS10DdI_tri4_420.txt",
+  "fcckmS10DdI_tri4_430.txt",
+  "fcckmS10DdI_tri4_440_gb_results_partiel.txt",
+  "fcckmS10DdI_tri4_450_gb_results_partiel.txt",
+  "fcckmS10DdI_tri4_460_gb_results_partiel.txt",
+  "fcckmS10DdI_tri4_470_gb_results_partiel.txt",
+  "fcckmS10DdI_tri4_480_gb_results_partiel.txt",
+  "fcckmS10DdI_tri4_490_gb_results_partiel.txt",
+  "fcckmS10DdI_tri4_50.txt",
+  "fcckmS10DdI_tri4_500_gb_results_partiel.txt",
+  "fcckmS10DdI_tri4_510_gb_results_partiel.txt",
+  "fcckmS10DdI_tri4_520_gb_results_partiel.txt",
+  "fcckmS10DdI_tri4_530_gb_results_partiel.txt",
+  "fcckmS10DdI_tri4_540_gb_results_partiel.txt",
+  "fcckmS10DdI_tri4_550_gb_results_partiel.txt",
+  "fcckmS10DdI_tri4_560_gb_results_partiel.txt",
+  "fcckmS10DdI_tri4_570_gb_results_partiel.txt",
+  "fcckmS10DdI_tri4_580_gb_results_partiel.txt",
+  "fcckmS10DdI_tri4_60.txt",
+  "fcckmS10DdI_tri4_70.txt",
+  "fcckmS10DdI_tri4_80.txt",
+  "fcckmS10DdI_tri4_90.txt",
+  "jmCWHGC3sPs_tri3_1165_gb_record.txt",
+  "jmCWHGC3sPs_tri3_1167_gb_record.txt",
+  "jmCWHGC3sPs_tri3_1169_gb_record.txt",
+  "jmCWHGC3sPs_tri3_1171_gb_record.txt",
+  "jmCWHGC3sPs_tri3_1173_gb_record.txt",
+  "ueaC--L7nHk_tri3_0.txt",
+  "ueaC--L7nHk_tri3_2.txt",
+  "ueaC--L7nHk_tri3_234_gb_combat.txt",
+  "ueaC--L7nHk_tri3_236_gb_combat.txt",
+  "ueaC--L7nHk_tri3_238_gb_combat_incertain.txt",
+  "ueaC--L7nHk_tri3_240.txt",
+  "ueaC--L7nHk_tri3_242_gb_combat.txt",
+  "ueaC--L7nHk_tri3_244_gb_combat_incertain.txt",
+  "ueaC--L7nHk_tri3_246.txt",
+  "ueaC--L7nHk_tri3_248.txt",
+  "ueaC--L7nHk_tri3_250.txt",
+  "ueaC--L7nHk_tri3_252.txt",
+  "ueaC--L7nHk_tri3_254.txt",
+  "ueaC--L7nHk_tri3_256.txt",
+  "ueaC--L7nHk_tri3_258_gb_results_partiel.txt",
+  "ueaC--L7nHk_tri3_260.txt",
+  "ueaC--L7nHk_tri3_262_gb_results_partiel.txt",
+  "ueaC--L7nHk_tri3_4.txt",
+  "ueaC--L7nHk_tri3_6.txt",
+  "ueaC--L7nHk_tri3_8.txt",
+  "uuP7rEmoVok_balayage_0.txt",
+  "uuP7rEmoVok_balayage_102.txt",
+  "uuP7rEmoVok_balayage_105_gb_combat.txt",
+  "uuP7rEmoVok_balayage_108_gb_combat_incertain.txt",
+  "uuP7rEmoVok_balayage_111.txt",
+  "uuP7rEmoVok_balayage_114.txt",
+  "uuP7rEmoVok_balayage_117.txt",
+  "uuP7rEmoVok_balayage_12.txt",
+  "uuP7rEmoVok_balayage_120.txt",
+  "uuP7rEmoVok_balayage_123_gb_combat_incertain.txt",
+  "uuP7rEmoVok_balayage_126_gb_combat_incertain.txt",
+  "uuP7rEmoVok_balayage_129.txt",
+  "uuP7rEmoVok_balayage_132.txt",
+  "uuP7rEmoVok_balayage_135_gb_combat.txt",
+  "uuP7rEmoVok_balayage_138.txt",
+  "uuP7rEmoVok_balayage_141.txt",
+  "uuP7rEmoVok_balayage_144.txt",
+  "uuP7rEmoVok_balayage_147.txt",
+  "uuP7rEmoVok_balayage_15.txt",
+  "uuP7rEmoVok_balayage_150.txt",
+  "uuP7rEmoVok_balayage_153.txt",
+  "uuP7rEmoVok_balayage_156.txt",
+  "uuP7rEmoVok_balayage_159.txt",
+  "uuP7rEmoVok_balayage_162.txt",
+  "uuP7rEmoVok_balayage_165.txt",
+  "uuP7rEmoVok_balayage_168.txt",
+  "uuP7rEmoVok_balayage_171.txt",
+  "uuP7rEmoVok_balayage_174.txt",
+  "uuP7rEmoVok_balayage_177.txt",
+  "uuP7rEmoVok_balayage_18.txt",
+  "uuP7rEmoVok_balayage_180.txt",
+  "uuP7rEmoVok_balayage_183.txt",
+  "uuP7rEmoVok_balayage_186.txt",
+  "uuP7rEmoVok_balayage_189.txt",
+  "uuP7rEmoVok_balayage_192.txt",
+  "uuP7rEmoVok_balayage_195_gb_combat.txt",
+  "uuP7rEmoVok_balayage_198.txt",
+  "uuP7rEmoVok_balayage_201.txt",
+  "uuP7rEmoVok_balayage_204.txt",
+  "uuP7rEmoVok_balayage_207.txt",
+  "uuP7rEmoVok_balayage_21.txt",
+  "uuP7rEmoVok_balayage_210_gb_combat_incertain.txt",
+  "uuP7rEmoVok_balayage_213.txt",
+  "uuP7rEmoVok_balayage_216.txt",
+  "uuP7rEmoVok_balayage_219.txt",
+  "uuP7rEmoVok_balayage_222.txt",
+  "uuP7rEmoVok_balayage_225.txt",
+  "uuP7rEmoVok_balayage_228.txt",
+  "uuP7rEmoVok_balayage_231.txt",
+  "uuP7rEmoVok_balayage_234.txt",
+  "uuP7rEmoVok_balayage_237.txt",
+  "uuP7rEmoVok_balayage_240.txt",
+  "uuP7rEmoVok_balayage_243.txt",
+  "uuP7rEmoVok_balayage_246.txt",
+  "uuP7rEmoVok_balayage_249.txt",
+  "uuP7rEmoVok_balayage_24_gb_combat_incertain.txt",
+  "uuP7rEmoVok_balayage_252.txt",
+  "uuP7rEmoVok_balayage_255.txt",
+  "uuP7rEmoVok_balayage_258.txt",
+  "uuP7rEmoVok_balayage_261.txt",
+  "uuP7rEmoVok_balayage_264.txt",
+  "uuP7rEmoVok_balayage_267.txt",
+  "uuP7rEmoVok_balayage_27.txt",
+  "uuP7rEmoVok_balayage_270.txt",
+  "uuP7rEmoVok_balayage_273.txt",
+  "uuP7rEmoVok_balayage_276.txt",
+  "uuP7rEmoVok_balayage_279.txt",
+  "uuP7rEmoVok_balayage_282.txt",
+  "uuP7rEmoVok_balayage_285.txt",
+  "uuP7rEmoVok_balayage_288.txt",
+  "uuP7rEmoVok_balayage_291.txt",
+  "uuP7rEmoVok_balayage_294.txt",
+  "uuP7rEmoVok_balayage_297.txt",
+  "uuP7rEmoVok_balayage_3.txt",
+  "uuP7rEmoVok_balayage_30.txt",
+  "uuP7rEmoVok_balayage_300.txt",
+  "uuP7rEmoVok_balayage_303.txt",
+  "uuP7rEmoVok_balayage_306.txt",
+  "uuP7rEmoVok_balayage_309.txt",
+  "uuP7rEmoVok_balayage_312.txt",
+  "uuP7rEmoVok_balayage_315.txt",
+  "uuP7rEmoVok_balayage_318.txt",
+  "uuP7rEmoVok_balayage_33.txt",
+  "uuP7rEmoVok_balayage_36.txt",
+  "uuP7rEmoVok_balayage_39.txt",
+  "uuP7rEmoVok_balayage_42.txt",
+  "uuP7rEmoVok_balayage_45.txt",
+  "uuP7rEmoVok_balayage_48.txt",
+  "uuP7rEmoVok_balayage_51_gb_combat.txt",
+  "uuP7rEmoVok_balayage_54.txt",
+  "uuP7rEmoVok_balayage_57.txt",
+  "uuP7rEmoVok_balayage_6.txt",
+  "uuP7rEmoVok_balayage_60.txt",
+  "uuP7rEmoVok_balayage_63.txt",
+  "uuP7rEmoVok_balayage_66.txt",
+  "uuP7rEmoVok_balayage_69.txt",
+  "uuP7rEmoVok_balayage_72.txt",
+  "uuP7rEmoVok_balayage_75_gb_combat.txt",
+  "uuP7rEmoVok_balayage_78.txt",
+  "uuP7rEmoVok_balayage_81_gb_combat_incertain.txt",
+  "uuP7rEmoVok_balayage_84.txt",
+  "uuP7rEmoVok_balayage_87_gb_combat.txt",
+  "uuP7rEmoVok_balayage_9.txt",
+  "uuP7rEmoVok_balayage_90.txt",
+  "uuP7rEmoVok_balayage_93.txt",
+  "uuP7rEmoVok_balayage_96.txt",
+  "uuP7rEmoVok_balayage_99_gb_combat_incertain.txt",
+  "uuP7rEmoVok_recherche_200.txt",
+  "uuP7rEmoVok_recherche_201.txt",
+  "uuP7rEmoVok_recherche_202.txt",
+  "uuP7rEmoVok_recherche_203.txt",
+  "uuP7rEmoVok_recherche_204.txt",
+  "uuP7rEmoVok_recherche_205.txt",
+  "uuP7rEmoVok_recherche_206_gb_combat_incertain.txt",
+  "uuP7rEmoVok_recherche_207.txt",
+  "uuP7rEmoVok_recherche_208.txt",
+  "uuP7rEmoVok_recherche_209.txt",
+  "uuP7rEmoVok_recherche_210.txt",
+  "uuP7rEmoVok_recherche_211_gb_combat_incertain.txt",
+  "uuP7rEmoVok_recherche_212.txt",
+  "uuP7rEmoVok_recherche_213.txt",
+  "uuP7rEmoVok_recherche_214.txt",
+  "uuP7rEmoVok_recherche_215.txt",
+  "uuP7rEmoVok_recherche_216.txt",
+  "uuP7rEmoVok_recherche_217.txt",
+  "uuP7rEmoVok_recherche_218.txt",
+  "uuP7rEmoVok_recherche_219.txt",
+  "uuP7rEmoVok_recherche_220.txt",
+  "uuP7rEmoVok_recherche_221.txt",
+  "uuP7rEmoVok_recherche_222.txt",
+  "uuP7rEmoVok_recherche_223.txt",
+  "uuP7rEmoVok_recherche_224.txt",
+  "uuP7rEmoVok_recherche_225.txt",
+  "uuP7rEmoVok_recherche_226.txt",
+  "uuP7rEmoVok_recherche_227.txt",
+  "uuP7rEmoVok_recherche_228.txt",
+  "uuP7rEmoVok_recherche_229.txt",
+  "uuP7rEmoVok_recherche_230.txt",
+  "uuP7rEmoVok_recherche_311.txt",
+  "uuP7rEmoVok_recherche_312.txt",
+  "uuP7rEmoVok_recherche_313.txt",
+  "uuP7rEmoVok_recherche_314.txt",
+  "uuP7rEmoVok_recherche_315.txt",
+  "uuP7rEmoVok_recherche_316.txt",
+  "uuP7rEmoVok_recherche_317.txt",
+  "uuP7rEmoVok_recherche_318.txt",
+  "uuP7rEmoVok_recherche_319.txt",
+  "uuP7rEmoVok_recherche_320.txt",
+  "uuP7rEmoVok_recherche_321.txt",
+  "uuP7rEmoVok_tri3_0.txt",
+  "uuP7rEmoVok_tri3_2.txt",
+  "uuP7rEmoVok_tri3_293.txt",
+  "uuP7rEmoVok_tri3_295.txt",
+  "uuP7rEmoVok_tri3_297.txt",
+  "uuP7rEmoVok_tri3_299.txt",
+  "uuP7rEmoVok_tri3_301.txt",
+  "uuP7rEmoVok_tri3_303.txt",
+  "uuP7rEmoVok_tri3_305.txt",
+  "uuP7rEmoVok_tri3_307.txt",
+  "uuP7rEmoVok_tri3_309.txt",
+  "uuP7rEmoVok_tri3_311.txt",
+  "uuP7rEmoVok_tri3_313.txt",
+  "uuP7rEmoVok_tri3_315.txt",
+  "uuP7rEmoVok_tri3_317.txt",
+  "uuP7rEmoVok_tri3_319.txt",
+  "uuP7rEmoVok_tri3_321.txt",
+  "uuP7rEmoVok_tri3_4.txt",
+  "uuP7rEmoVok_tri3_6.txt",
+  "uuP7rEmoVok_tri3_8.txt"
  ],
  "textes_recherche": {
-  "fdG_veeQP4E_recherche_220_gb_combat_incertain.txt": "wre ro 5 LV. 150 Dargo) the Harn of the Azure Sea 297)\nPoints 170.078.902.692 eS oD owe One CO) 2 —\nBoss Rage Count x80 fi go. Tes Z -\nThe boss monster refuses to die and becomes enraged! ZA)\nSS AE oe ¥ _——— eo CARY\n299 nits el oe mk —S ‘AEX eg\na, < 4 .ao~ Le\nfar j S| Cg, ong. 4\nGB 9 eB Klee o re\nKe LA A 8 Lox\nWa ssras/aaT8 ll\nf ee 2797 5750 <\n",
-  "fdG_veeQP4E_recherche_221_gb_combat_incertain.txt": "\" . a p LV. 150Dargo,the Hoye AzureSea ’ = nn\nRee DY att cr — OF 27 TT\n| Points 17s.008.248597 e pe al CRMCUCS ow, 0 3 .\n\n\\ . pei i } _ TeamA _\n\nBoss Rage Gount x80 ° ae Z\n\n% - = - A = > 98 By |\nThe boss monster refuses to die and becomes enraged! . \\ PE wo\n= 1 . er >. —\ngg % Ua Ba “doy\n= oe ——aett\n25g HITs ). a arr\n. ———— (8\nVw -_ , ’ ™\na j dd\n= ~ & }\n. —. \\ — yo Me _ ‘\n3 & fr. 4\n= Basenqceneoa 7 A ( re\nLVaT70) ‘38774570 740) =“\n———\n_____ 2IBI/525%4\n",
-  "fdG_veeQP4E_recherche_222_gb_combat_incertain.txt": "Mauro $$ auto te aie oe ae 2 “EE © i\nPoints 192.817.606.378 fh BB» Qa A ry ; ;\nBoss Rage Count x0 _ TeamA _\n7 Me\ney We\n269 nts - P, af f ee Va gy y\nSL AghMeacee a wy\n— , “ 4 ; ue\na . ~ (@inns Grahame Gxt a) i. —_\" ‘ gp\n- » Be ormationhinanstounation as ec i \\ > fr c .\nee eee . we mas © me OFS © mes\n- fe oe = a\na : —™ /\nL170) H97746/9 37746\nFA -* = a 4\n",
-  "fdG_veeQP4E_recherche_223_gb_combat_incertain.txt": "4 ‘AUTO $8 auto LV. 150 Dargo, the Horn of the Azure Sea sa © 7\n| Points 1201853.073.573 + 4B) 95 A CUCYCS oe ¢ O= : ’\nBoss Rage Count x80 , z oe _ TeamA _\n>. ~\" on Z J —\n266 nts vA Visi, - 9\ni Rw EPP Ph eae Ol SZ =a\n> - = ™ 4 — ne TE es ~ Ee\n~ aT —_ ei ~ TZ 4\n— —— bale = c Z\n",
-  "fdG_veeQP4E_recherche_224_gb_combat_incertain.txt": "x“ ame 7) eats . LV. 150 Dargo, the Horn of the Azure Sea am © Baie. II\n| points 1204800186887 @SRAQQi-— , ‘ al\nBoss Rage Count x80 WARNING . é ;\n| 2h AS\nx. ae A ou\nHITS ae | y\nee COM wa\nie Ne\noon 8 © OV 8)\njaa = —— (4 >\n7C he 7 MLL, ALA 8) OX 7\nLwv.170 937746/3377468\nOO TT\n. oman\n",
-  "fdG_veeQP4E_recherche_225_gb_combat_incertain.txt": "4 u ye. dae Align Allis. = ¢€\nMauro $$ auto a rats cm 8078 © I\n; Points 122,532,826 665 4. 4 oe oP ee : y ae 3 ’ ‘\nz ® } Team A\n_Boss Rage Count x8l . BRINIIN G * > ; _ a\nThe boss monster refuses to[dié and becomes enraged! UE\nFf yy , 4 - 2 y ] 4 . ae |\n. RA? k r\n267 nits ~ mh @ $ ; ay’\n¥ Ay : of = —\n©. wy Sie ~- TaN\n= gi) Ze ies\n: .. — Sa ee d .\n= ae A he” io) ‘s)\nRAS AL Aw 8 1\nWo TB/SATTE\n",
-  "fdG_veeQP4E_recherche_226_gb_combat_incertain.txt": "LY. 150 Dargo, the Horn of the Azure Sea = ¢\n‘AUTO § AUTO — . B\n= 9 7 a 0594 © pag iT)\nPoints 1222.762,924401 8 589 @ @ Ny as : [\nBoss Rage Count x8l = WARNING Tee bs TeamA _\n| — Susie NS\nThe-boss monster refuses to[Hié did becomes enraged! a Me\n4 [EA . be x i J a\n267 111s ss: Loi : i etc NR eR\na . yt , ; DB,\ney = a 7 a , ===>\nWt ee er. pet! Reels) 2) q\n\\ oie _ @)\n. + f= ? } iy ONas\nf > om,\n—_ — Go &M@ekav &\n— ee to 7 eB) “\n~ WW 337748/337748\n",
-  "fdG_veeQP4E_recherche_227_gb_combat_incertain.txt": "a m — nasa = ae (8) B45 | Il\nPoints 1.278,330,78.324 S'S ESOT &, as o SE re - i\n————._ Boss Rage Count AG ee VV Nil) G 3 ae i ae i\nThe boss monster refuses to[Hié and becomes enraged! iy w\na < te\n> = Ne, con\n“ , 7 ORGIES\naa Eee ticy fp “- wy\n0): eee hee - —\na 7 Space-timerf{}}9 4 CaN\n2 2 =, yp aie} eo = —\n; al sap’ acuy J d © F)\na . <1, p= A fA 4 (aa\nass cien aay '€ }_ | Z thy \\ ¢ Z\nWwW.170. 937746/337746\ns : = 2948/5254\n",
-  "fdG_veeQP4E_recherche_228_gb_combat_incertain.txt": "Auto pe AUTO pe es ancen eee 7 x93690 ©\n| points aan iggy232 ; CSB aAee Qe ¢ o[2) —— =,\n|, Boss Rage Count x6 ? . ~ _WARMNIN im = = ogy 4\n- 7 ‘he boss mor ster refuses to[tie and becomes enraged! a —\nEF A <\n & tr J <= : rhe A Ee én Oa\nSG LEDh ay nv = ji AL “i € ce SD\nWate ee 3 , _ #0s IN Pz) ZA Q ae)\n—- oS Bas ale GS Ke\nFNP ALA LS\" 8 - ai\nWa = sulk)\nee\n",
-  "fdG_veeQP4E_recherche_247_gb_results_partiel.txt": "@ Play Time 03:00\n7\njo, the Horn of the Azure Sea ,\nPlayer's Score lw\nsya Ta0aroB98.395 I Rage Rewards /\nNY 60,193)\nEi 5 V 700 71485 S800\nTr =\nD> \\si\\e>, 352\n7 =\nD> WH\" waszorasn )\n———_——- ———- Tap the screen to continue.\n6 eh e2.489.221768\ni uae New Record Achieved!\n© ABMs 13.6 =\n6 Nii2442,.n3590 ii E £9 BE)\nanaes 1,266,991,540,527 123\nRetry Exit\n",
-  "fdG_veeQP4E_recherche_248_gb_results_partiel.txt": "@ Play Time 03:00\na\njo, the Horn of the Azure Sea\nn<>7 q\nPlayer's Score ws) 4\nSpa 760472898395 A. Rage Rewards =\n. 5 10 700) 1485) | 4300)\n& We\" wasiizaen )\nSS CS Tap the screen to continue.\nNO 21463.221,769\n— _New Record Achieved!\n8 MB ARean.co.a3 ~\n‘es Final Score Rage Count le\n6 i 2402.70.590 G 5 rs Ly\nes 1266,991540,527 123 -\nRetry ‘\n",
-  "fdG_veeQP4E_recherche_249_gb_results_partiel.txt": "= @ Play Time 03:00\n, rn of the Azure Sea\nPlayer's Score Lys\naa Toa4re898395 A. Rage Rewards\nLE i : 5 yy 700 71485) | _Sadsoo,\n& Wh\" wasrizasn )\nme Tap the screen to continue.\n6 w2.409,221769\nre a _New Record Achieved!\no PS Aeanico.ns Final Score Rage Count e loA\n~— i i\n5 i) 12,442.713,590 Pas LJ\nei 1286991540527 123 4\nRetry x\n",
-  "fdG_veeQP4E_recherche_250_gb_results_partiel.txt": "© Play Time 03:00\nure Sea a 7 ’\n\nPlayer's Score ;\n\nSuccessor Score { 3\n\nHunter Rank Qe a ; ~~ \\ ot =, } } - = Vy i\n— & MG waves Wes .)\n\n~~ ——— - -Final/Score” te tage Count -\n8 RRw2ras00 1266,991540527 129 — §\na ral, , AZ =\n- - Retry Exit\n",
-  "fdG_veeQP4E_recherche_251_gb_results_partiel.txt": "@ Play Time 03:00\n> He 1e Azure Sea z . f\n\nPlayer's Score\nSuccessor Score \" 7\nHunter Rank \\ a =—_ ve \\ei\npe —_— + 5 wae ’\n\n- Sagi > —_ gst, 4\n\nz - Retry Exit\n",
-  "fdG_veeQP4E_recherche_270_gb_combat_incertain.txt": "\\ $ auto % ol\nPoints 1578,920,433 = 7]\nPoims——tsmemnasa i = Tema”\n_ Boss Rage Count xd soll . ar Zan\n= ae “V\nee The boss monster ref e and becomes enraged! ‘=\nbe alt p> ie Tyrant’s path STyrants Path eam\nS obsessionte fi 508 able Flesh CI° _e7yrane's Path N ad\n. > 4 +598 iow. — X YASS <t\nfe J ‘tee ¥¥ Iron stance 9 a\n= SA = ‘Devour 4 CH 7,\nae , A ao Ks ae {\\\n4 “ M\nlim WO Set\nBoe OBO QJ a) Gy)\nv.170 442021/342021\n",
-  "fdG_veeQP4E_recherche_271_gb_combat_incertain.txt": "en\nPoints 2:383,946,312 ——s\n'y _ Boss Rage Count 8 J ama\n- re AN te , . . — Wee — = —\nG \\ i. F be i: ’ } See Se, ous\n\"G2: 3 » i ; t al ~\na: ie RX Yael SS | CBM)\n= atte as oO cS N27\nV.170 342021/342021\nee\n",
-  "fdG_veeQP4E_recherche_289_gb_combat_incertain.txt": "Mauro g¥ auto . EE Sota eas of the Azure Seale sap aye nou\n4 = = 5 _ LO —_—\n| points 15,787,153,089 EP GD Lig | Fe fe Teama\n\" , aes : i a a\n| Boss Rage Count x26 . | i aA 92% \\ = — J ° 5 )\n- monster refusesito die an dibécomes enraged! ~) | - —i*? P\nWA NS, A “ a 4\nBBM @ rept \\ \\ rw\n{> 7 | =. we \\ ev ‘ ' :\n—_>> \\ ©) == Fa i x @ r Bete iy , nh BS)\nee Hee. J f | a fe | o~10- —>\nie iL /A LD ALP 7\nSSS tas ~\\ ton es\nEy 6)id GET aes Ede: we : >a = =\nwart SS enn 7 dK) 2\n¥ =——=—= _ WT, ——_I\n",
-  "fdG_veeQP4E_recherche_290_gb_combat_incertain.txt": "M auto g¥ auto . 2 7 — cmmxz76 a a 3 © 02: I\n|' points ne } ~ ht Per ga ie Be Cee t| 7. j “ i\n| Boss Rage Count x7 ih) ~ ee : “a a ys — -\n: eg The boss monster refuses to die and becomes enraged! ‘ao\n| aN \\4 toe © =.\nFee ders Pa: i a ~ 4 ww\na Ma lle a\n_* Oy er a a ee | on\na FO Soll em oe lit 08 | Ss)\n< 1 DET = —- :\nsf = &gexssesons “WOM\nAZ = HS REORAAB\n= —_— oj 202 —+ » \\ ee — =\"\n",
-  "fdG_veeQP4E_recherche_496_gb_results_partiel.txt": "eResults @ Play Time 03:00\nDargo, the Horn of the Azure Sea :\nNatt 582524542074 y Rage Rewards i \\,\nVa ay ON\n> | QP 144756381)\n7 rs Tap the screen to continue.\n4 naa) \\3.430,519,753\nim = New Record Achieved!\ng ke 6,206,659,522 Final Score Rage Count lo\n8 ‘402,547,196 rc iy Pas B)\nG 1315,573,078,141 124 Y\n* Retry Exit\n",
-  "fdG_veeQP4E_recherche_497_gb_results_partiel.txt": "@ Play Time 03:00\nure Sea = ie\nPlayer's Score < i\n— he\nHunter Rank _ in Sheate. 7Y 5 > “g >\n[SQ s206s9522 ; Za ae ee. a) Me =\nen ‘ ae: Retry Exit\n",
-  "fdG_veeQP4E_recherche_499_gb_results_partiel.txt": "— : @ Play Time 03:00\nPlayer's Score\nSuccessor Score a ’ Pa\nHunter Rank _& = h > ns, 4 \"ia q\n6 GK siu2ss7196 y 7315,573.0 814 Waa es A\nRetry Exit\n",
-  "fdG_veeQP4E_recherche_500_gb_results_partiel.txt": "AS VWUTLOD “\nargo, the Horn of the Azure Sea Ma .\nPlayer's Score . 4]\nSuccessor Score . } , 3 }\nBS Hs ; 5 x ( Ne 4 4\nHunter Rank - y J / by\na = a — > = a is \\\nto —#\" a - =,\n6 pep 3200519753 Qe a)\n© Stems Qe m Wnecon\n8G suasirss ~~ 1,315,573,078,141 124 “a as g\nRetry Exit\n"
+  "fcckmS10DdI_recherche_440_gb_results_partiel.txt": "ae. >                                               RESULT                                                    1\n05:22.45                                                           Zona central de la isla de Jeju\nt            0 000\nes                    Recompensas\n|                                  »   fh\nㆍ                 ㅣ                         To 2             key\n¢            Lento       ey                  ve\n\\ Puntos de accion’s | , 2000\n4                 Puntos d                  |\n다이어리                   1400\nㅣ\nd\nge                     tonifeactén                     10\n.     , TOTAL >                    4180                          YYW   7\n-                            > ㅋ\n»   Recompensas   <                                         a \\   Z\n때                                     ~Y               w\nReintentar                                         r    f\n            4\nMapa del mundo\n^     해\n나지\n|                                                          Vestibulo                                                          『「\n*\nMover curs >|\n",
+  "fcckmS10DdI_recherche_441_gb_results_partiel.txt": "an                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\nt            ————           5\nSS             i       ~\n=      =                       Recompensas\n4                                           Q        (7\na  …  Hleisie\nPe ¢      A                 y\n《 Vira) |  설 a\n/         8                       \\\neipervivencia                   1900\n1                                 i                   y\nwee                fonifcacion I              ty\ny, | tora >                    4180                                          J\n\\                                                                   ’        :      J\n본        »   Recompensas   <     「\"                          ~ NE 4\n}               Reintentar                                             /        ,\nMapa del mundo                                                                             '                         |\n^     “>\n|                                                          Vestibulo                                                        ;\n『\nMover curs = >              “\n",
+  "fcckmS10DdI_recherche_442_gb_results_partiel.txt": "FINAL TIME\nwn                                            RESULT                                                        |\ni       bd                                                                         Zona central de la isla de Jeju\n주             0000\nq               ot]\nＬ.                                 기              >                    Becompensas\n(7) “ove. Giese\nN Puntosdeacciénis\\ 26005          -\n\\    '                     . /22을\n;                        8                    |\nBe araivencll                |     1400\nㅣ\nd\npict              cate             io\nx    , TOTAL >                    4180                          ~    Aa   4\n기        »   Recompensas   «      7                         ~ \"2 - a\nf                Reintentar                                                 7\nMapa del mundo                                                                             ㅣ\n^         EN\n|                                                               Vestibulo                                                             동\nMover curs 07             0\n",
+  "fcckmS10DdI_recherche_443_gb_results_partiel.txt": "FINAL TIME\n                               ,RESULT |\n          x            fi     ~.           4\nfon\nJ, vm\nRecompensas\n:      YA @lé lala\n.                                            y/\nG) 686\n¢ \\ Puntos de acciéms      i> bp 2005,          :\nwa                   et                   i\n\\    | TOTAL >                     4180                                        7)       ;\n»       Recompensas       «              r                                                  a %\nReintentar                                         v\nMapa del mundo                                                                              \\\n|                                                     Vestibulo                                          N       b\n<R Mover curs >           he\n",
+  "fcckmS10DdI_recherche_444_gb_results_partiel.txt": "FINAL TIME\nRecompensas 0       빼\nㅣ         이02000\n|     Vy. laisiz\n|                )          ( \\ Puntos de accion”      2 BB 200          v\n:                       0              |    1400\ni                내 |             100\nN    | TOTAL >                    4180                         +   ren   ;\nx        >>  Recompensas <      .                        =~ /—pisz— { >\nReintentar                                             /\nMapa del mundo                                                             4           배\n“       x\nT                                                          Vestibulo                                                        본\n® Mover 4               <\n",
+  "fcckmS10DdI_recherche_445_gb_results_partiel.txt": "qe. >                                                   RESULT\nQ5:22.45                                                                   Zona central de la isla de Jeju\n\nB             00000             2\n\nN         i.        Z,\nuN\nQ\n 08090\n~        }\nRecompensas\n|     ll A Lali,\n,                                                    ~\n~ ~      I                        r       (       (\n(7) 4%. Giese\n¢ | Puntos de accién’s |     「   B 2680)          ~\nd\nae parviventi                |    1400\nㅣ\n2                       at                       io\nS| torat >                       4180                                                    /\n»    Recompensas    «       7                                      DE 위  주\n2)             Reintentar                                             1           .\nMapa del mundo                                                                              ,\n|                                                               Vestibulo                                                             ;\n%\n® Mover curs 1                  freee\n",
+  "fcckmS10DdI_recherche_446_gb_results_partiel.txt": "FINAL TIME\n                                 ,RESULT\n§             <i                  Recompensas\n:   V4 ss (@lA lala\n   스키\n《 Wr ete      i- 은           ：\ni!          () =              rau\nX    , TOTAL >                    4180                                ~\"  7\n세 SS         »   Recompensas   <       「                         a  2 —   >\nReintentar                                             7                ㆍ\nMapa del mundo                                                                         |     4\n|                                                          Vestibulo                                                      5\n<® Mover curs ~~                 p<\n",
+  "fcckmS10DdI_recherche_447_gb_results_partiel.txt": "ie                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\n:            ㅡ=\n\\        ~ “제       /\n,.\nV4   =    {a\n/     =                      6669000600595         00698\n+0                                    월 |      『                       te         ~ 18\n^                   『,  4                                     4\n「                                            M7,\n/                                         ~ ot                             é      :      .\n     wm | | |\n\\                                  \\N 50059 20068       ) 2    5 By,            ae\ny             『    Puntos d\nSrpavitierie             /     Yon\n\"                                 1\nP    de\nwin                a |             io\n\\\\\nQQe ; TOTAL >                    4180                                          7 7\n\\)                                         x       na\n%      »  Recompensas  «     7                       — ase = >\nRB         Reintentar                             6   y\nMapa del mundo                                                                 ~       '                  7\nvant 4\n|                                                          Vestibulo                                                       .\n/\né\nMover curs >|               am\n",
+  "fcckmS10DdI_recherche_448_gb_results_partiel.txt": "=                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\n「            0 00            5\na\nN              a                  Recompensas\nq          y\n/                    Ln       ~         때 re}   fe\n\\                         Puntos de accién’.     7    . 208          :\n|              Wa     | Se gee\ny             4         d\nEB araiveicia                   1400\nㅣ                                 a\nd    7\nw/in                 priate               io\n\\\nS| rota >                    4180                              ‘            OF\n\\                                                          .     7      y\n3        »   Recompensas   «                              ~   -ㅡ2 때\n|               Reintentar   f        .\nMapa del mundo                                                                             \\\na   _s~{    i\nWe\n|                                                          Vestibulo\nMover curs ~~            =?\n",
+  "fcckmS10DdI_recherche_449_gb_results_partiel.txt": "ie                                           RESULT                                                |\n@5:22.45                                                         Zona central de la isla de Jeju\n「           ~\nN        -    빈       /\nJA Rango\na ,\n7                    Recompensas 전\n:      |“ 0\"\n4                     /           . fy) 4\n/                                      py                           r      r      r\n|     4. 제 [1\n[그                  a                                                            %\n\\                           N Bier 00006 !     0  실 20006          .\n;            ‘         d\npipervivenclal                 1400\nㅣ                              |                  5\nw/in                 a |              io\n\\\nX     ; TOTAL >                      4180                                개            a 7\n\\        >» | Recompensas <                              노  -22-ㅡ- 4”\n시!          Reintentar                               \"   /\nMapa del mundo                                                                              Vy         y\n67        x ¥\n|                                                     Vestibulo                                                   ;\n’\nMover curs >|           hy\n",
+  "fcckmS10DdI_recherche_450.txt": "도    a    ey\n:    V4 @lélala\noy. Glaisie\n| (:) )           (\\ ——  <  「 ¥ 200.           y\n00              | 년\n100:                furs              tn\n\\    ) TOTAL >                    4180                                      :    ay\nReintentar                                             y        s\nMapa del mundo                                                                            ㅣ         :               |\n|                                                          Vestibulo                                              내       S       :\nGR Mover curs © >                4 th\n",
+  "fcckmS10DdI_recherche_451_gb_results_partiel.txt": "=                                                   RESULT                                                        |\n@5:22.45                                                                   Zona central de la isla de Jeju\n2             ㅡ=            리\n\\                i.         것\n수\n~\noh      i\n      ry =\n/                                             ~                            r       ef\nnat Om Gleisie\n\\                            《 \\ Bp de accion {6 / ™  fl 25005,\n\\                ]                        4         |\na iperaivencia               」     1900\nㅣ                                    2                     기\nee                Bontfeacion 밸              in\nWy. | tora >                    4180                         ~   Aa  2\nx           »    Recompensas    <        -                              >,  / — JamZ -   >\n|          Reintentar                                  f\nMapa del mundo                                                                               x\n|                                                               Vestibulo                                                   '         5\n<® Mover curs  “>                  ~\n",
+  "fcckmS10DdI_recherche_452_gb_results_partiel.txt": "FINAL TIME\n               RESULT |\n「      - =\n~ AFR\n:              |\n쓰케 1\n:           supervivencia         va\n‘  , TOTAL >          4180                 en   2\n»     Recompensas     «          ,                                     는 ~ y\nReintentar                     v\nMapa del mundo                  !  | 4\n|                           Vestibulo                      ”   나\nMover curs >         he\n",
+  "fcckmS10DdI_recherche_453_gb_results_partiel.txt": "FINAL TIME\n                               RESULT\n‘       rN      4\n|  yd     ll A Lali,\n        y=. blalsie\n\\                                   《 \\ ST de acci6n'y, |      ) 을   B 26805,              :\nwre                Ponicocon 밸              ron\nN    , TOTAL >                    4180                          ~    ~\"   ;\nyl       >>  Recompensas <     r                     4 ^-제- 》\nReintentar                                          1\nMapa del mundo                                  A    '   i\n|                                                     Vestibulo                                          |       때\nMover curs ~        3    .\n",
+  "fcckmS10DdI_recherche_454_gb_results_partiel.txt": "가버                                                   RESULT\nQ5:22.45                                                                   Zona central de la isla de Jeju\nc              =             5\nf                                               /                                            3\nNat       l@lA Lali,\now                                            :        as      \"\n:  ;   Ye.  Lulalele.\n Puntosdeaccioy 00000 2600)\nPuntos d                   」\n다이어리               「     1400\nㅣ\n2                       St ae                       mo\n\\     , TOTAL >                      4180                                                  3\n‘             $\n»    Recompensas    <       「                                      개 “개  hy\nReintentar                                          '        '  is          ,\nMapa del mundo                                                                               ,         .\n|                                                               Vestibulo                                                             ,\n<R Mover curs 00      :\n",
+  "fcckmS10DdI_recherche_455_gb_results_partiel.txt": "FINAL TIME\n00                                      RESULT                                                |\n님        *                                                                                     Zona central de la isla de Jeju\nt           —           5\nN        ee.       ^\n2\n,    <                     Recompensas\n월                 AN wt ^              ‘e     더\na em Gleisie\n( \\ Puntos de accion»      LD 4 Fy          ~\na\nd\noe             a\nL                              =\nd\n10000        00 =            io\nX 기 ) TOTAL >                  4180                      x  “Ta  2\n7        »   Recompensas   «      7                        =“ /— pee — % 4\n!            Reintentar                                       pj\nMapa del mundo                                                                 ’              N\n|                                                     Vestibulo                                                   .  £\nMover curs 0\n",
+  "fcckmS10DdI_recherche_456_gb_results_partiel.txt": "=                 RESULT                   |\n@5:22.45                                                                   Zona central de la isla de Jeju\nt               ———              5\nFr cango®\nAf            >».\nbs               +                      Recompensas\n\n+0                                     «              yy Jn                          (e          . Ke\n)     ey   lelA labia\n\n( \\ os deacon      ~.           .\n\nsipevenci                 ao\nL\nw/in                         Call                       io\n‘| TOTAL >                    4180                         &             ay 7\n»     Recompensas     «          1\"                                             도 = -ㅋ    4%\n}                  Reintentar                                                 :    7\n\"                     -\nMapa del mundo                                                             \"               '            rs\n|                                                                     Vestibulo                                                                  >\nZ\nMover curs                      7\n",
+  "fcckmS10DdI_recherche_457_gb_results_partiel.txt": "FINAL TIME\n00                                         RESULT                                                    |\n님        *                                                                                     Zona central de la isla de Jeju\n.            ㅡ=\nN             본       /\n6 「     >\n^  )\n=     a                 Recompensas =       |\n“J                            놀지  ae      y                       ia         6\n1                          TAN    ;\nf                                         fe   Y  hg                             7      1      \"\n( \\ aaa      E>  (~ FM           ~\nPuntos d                  |\naupemivencis                   1400\n1                                 | `\n미    d                        이\nwee                 bonificacion k               100\nWe. 7 TOTAL >                    4180                                          PE,\n\\                                               7    \\Z     ”\n        »   Recompensas   <      「“                      ~   — Jas — \\ <\n|               Reintentar                                             y        '\nMapa del mundo                                                                            \\\n고      =\n|                                                          Vestibulo                                                              -\n® Mover curs 이             3\n",
+  "fcckmS10DdI_recherche_458_gb_results_partiel.txt": "FINAL TIME\nae                                      RESULT                                                |\n*        느                                                                                     Zona central de la isla de Jeju\n.           ee           7\n           ath\n~                              Recompensas\ny\n© Puntos de accins 0 ^혈 , 200),\n:                9506.             |    1400\nㅣ                              a\n10400                나              io\nX    ) TOTAL >                      4180                            SS      :     va    4\n> | Recompensas <      =                       ~  - Jam — ‘ 2\nReintentar                                      J   y            ,\nMapa del mundo                                                                            '               ‘\nro\nㅣ                                                     Vestibulo\n4\nMover curs\n",
+  "fcckmS10DdI_recherche_459_gb_results_partiel.txt": "=                                     RESULT                                         |\n@5:22.45                                                           Zona central de la isla de Jeju\nt          a         a\na          tq      <\n~\nVY  aN\nRecompensas\n+0                            A         J                  te       16\n|                                『/              l@lA Lali,\n4                                 . 0\"     A\n>, 4a                  — 00 해\nem | | |\n{ \\ Pps deaccinte o BB 20006          ~\ny         Puntos d          |\neapervivencle               1400\nㅣ\nPuntos di\n080              bonificacion if             100\nX     | TOTAL >                    4180                                          FT,\n> | Recompensas <                                ~ mse — \\ ㆍ\nReintentar                                    y\nMapa del mundo                                                                            \\\n-      시난\n{                                              Vestibulo\nMover curs | ,               .\n",
+  "fcckmS10DdI_recherche_460_gb_results_partiel.txt": "ie                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\n는            -            2\n.             Y                   Recompensas\n|     4 ,   lel Lakes\nit               ]         { | 개    4 ~ 2005,        [3   laisse.\nif                 Sore 06    1400\nㅣ\nWY. | 707. >                    4180                          ~    Ao   2\n> | Recompensas <       \"                           ~ ”- IZ —   수\nReintentar                                             4  ,\nMapa del mundo                                                                             \\         '\noe\n|                                                          Vestibulo\nMover curs —                    <,\n",
+  "fcckmS10DdI_recherche_461_gb_results_partiel.txt": "=r                 RESULT                   |\n@5:22.45                                                                   Zona central de la isla de Jeju\n는               —              =\n원                .         개\nJ,    자\n1:        /            .                     Recompensas\n4\n;                                                          OF\n= - leis\n{ \\ Epntos delacciongg) \\     J \"   BB 20006           ;\n7                           d                      |\n0605.06.                       1400\nㅣ\nw/in                         ae,                         io\nX     | TOTAL >                       4180                                                    ,\n\\                                                                                         i)\n»    Recompensas    «        r                                         DE ”   >\n|           Reintentar                                      「\nMapa del mundo                                                                            ‘\nㄷ6.\n{                                                                     Vestibulo\nMover curs ,                          ;\n",
+  "fcckmS10DdI_recherche_462_gb_results_partiel.txt": "ir                                                   RESULT                                                        |\n@5:22.45                                                                   Zona central de la isla de Jeju\n는             -             2\nC         »,\n~                    Recompensas\n:         Nur      ILA lank\n《 Faience 에     0   } «, 2880;           ~\ny                        d                    11\npirarsivencla                    400\nㅣ                                                          \\\n\\     , TOTAL >                    4180                          ~    대   ;\n*                                         대                                 /       4\n> | Recompensas <                         a - 2 — >\nReintentar                                                 7\nMapa del mundo                                                                       \\\n|                                                               Vestibulo                                                            x  .\nR Mover curs»                     4,\n",
+  "fcckmS10DdI_recherche_463_gb_results_partiel.txt": "ae                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\n;            a            '\n\\            _        7\n~\nho\nWa         제\n           a.                    Recompensas\n                                               ^\n+ iNepst      Ss                      :      2      .\nVE. Gilelsie\nON Puntos de accion =, 28805          ~\nd                  「\n0000빼              an\nㅣ\n해     , TOTAL >                     4180                                                2\n~                       재용\n>» | Recompensas <                                                    et\nReintentar                             ’    y 5       .\nMapa del mundo                                                                              \\              ^\nwoe,\n|                                                          Vestibulo\n® Mover curs >                   £\n",
+  "fcckmS10DdI_recherche_464_gb_results_partiel.txt": "FINAL TIME\n7         a,\n「                                    Recompensas\n(37) (CFP ales\n{ \\ ~ 제     0 Bie            ：\n-                         are esas                |    1400\n년    , TOTAL >                    4180                          . 에   ~  『「\n»    Recompensas    «       ~                            ~  £ Tams —   >\nReintentar                                              「   /\nMapa del mundo                                                                            ㅣ         세\n|                                                               Vestibulo                                          .                 <\nMover curs                『    홈\n",
+  "fcckmS10DdI_recherche_465_gb_results_partiel.txt": "=                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\nt            00           5\n\\        i     \\       >\n/ <\n<”       「  NN\n에       Se                 Recompensas             ：\nZ                                                    ~ 4\n;                                         ~                             y      2      .\n  4 2: | | '\n0       /                 w\n¢ Witenes Ly bore”\nd                  「\n드디어              |    1900\nㅣ                                                     개\nbgt                Bontfeacion |              ay\n\\\\\n“| TOTAL >                  4180                      %,           ep 7\n시         »   Recompensas   «       '                                -ㅡ202 —  >\nReintentar\nMapa del mundo\nKS\n|                                                          Vestibulo\np\nMover curs\n",
+  "fcckmS10DdI_recherche_466_gb_results_partiel.txt": "FINAL TIME\n0                                      RESULT                                                |\n-        bd                                                                                     Zona central de la isla de Jeju\n°           a           z\nA     =i\n&\ni            4                 Recompensas\n+0                            쪽           28               = To        nk:\n{                )          ¢ \\ a 20      SH , 26808,          ~\n4/qars\n0506             |    1400\nㅣ\nical               aaa             io\nX    , TOTAL >                    4180                          ~~ We  g\n\\                                                  >    Z\n°        »   Recompensas   «      =                       Soe  — Pas — \\ >\nReintent:                                                 ’\neintentar                                         =              y\nMapa del mundo                                                           \\ [\nㅋ           as,\n|                                                     Vestibulo\n® Mover curs 이               2\n",
+  "fcckmS10DdI_recherche_467_gb_results_partiel.txt": "ae.                                               RESULT\nQ5:22.45                                                         Zona central de la isla de Jeju\n.            i\nN           adie.         /\n을\nE           7                  Recompensas\n+0                                   y     S  Ry of                 —   ie         . 6\nJY). Gleisie\n《  Bpajor ie nel      PY   Js, 206            ~\n                      d        1          |\n가              |    1400\nL\nd\n\"a                niet |               io\n\\\\\nX     , TOTAL >                      4180                                [해            se,\n»   Recompensas   <      \"                          :    — Lage — \\ 4%\nReintentar                                         일    y\nMapa del mundo              “\na\nㅣ                                                          Vestibulo\n‘                     “\nMover curs 0\n",
+  "fcckmS10DdI_recherche_468_gb_results_partiel.txt": "=                 RESULT                   |\n@5:22.45                                                                   Zona central de la isla de Jeju\n\\ (im /\nF wango ©\n^              ay\n.                       Recompensas\nWy. leisie\n( \\Puntosdeacciof® 00000 26005,         -\nd                      |       f\nBe arsivaicla                 |     1400\nㅣ\nw/in                         een                         io\nXY    ; TOTAL >                    4180                                      ,    OF,\n»    Recompensas    «        =                                      xy Lm —   4%\nReintentar                                                      f\nMapa del mundo                                                                             ‘\n=\nㅣ                                                                     Vestibulo\nMover curs | ,                          :\n",
+  "fcckmS10DdI_recherche_469_gb_results_partiel.txt": "=                                           RESULT                                                |\n@5:22.45                                                         Zona central de la isla de Jeju\ne           00\n\\             So        ㆍ\n~ Wes\nY, vans\n월                          Ni  as fF               =o        . “6\n           iy, 4     l@lA Lali,\nb  ~\n                            a ^\n \\ Bee de 00060      J 을  「 % 들           로\nd\n60500             |    1400\nL                              in\n베비      00890 탤              10\nWe, | tora >                    4180                          ~   Aa   ;\n|      >  666001060525 <     「                  ~ if ~ ME —* >\nReintentar                                          7\nMapa del mundo                                                                            \\\noe,    P\nㅣ                                                     Vestibulo\nMover curs            Ls\n",
+  "fcckmS10DdI_recherche_470_gb_results_partiel.txt": "ae                                      RESULT                                           |\n@5:22.45                                                         Zona central de la isla de Jeju\n.            =            5\n^         그\n+0                              &              2                      te         FO\n.                                \\ 4                    OLA la les,\n스페 0\nSN 22    i pe          ~\n|         ay\nladle                                          「             1400\nㅣ\n87010                     Sain                     io\n\\     , TOTAL >                    4180                         x ; sD       2\n°         »   Recom|                 「                                  5 개   :\npensas <                                                    A\nReintentar                                            ww\nMapa del mundo                                                                              Ms\n제\nㅣ                                                          Vestibulo\nMover curs - ,                   \"i  .\n",
+  "fcckmS10DdI_recherche_471_gb_results_partiel.txt": "FINAL TIME\n                      RESULT\naS\nLE ~             —_\n+0                       ^               2      대오\n7                       V5 4            OLA lal,\n|     Vim, | |:\n\\ a) ]       \\ pipes ce accigre    + 2600),       q\n                aan          ao\nne        |      ponifescton              i00\n~    | TOTAL >                    100                          ~    A   ;\n>»  Recompensas «    =                 | /— wiz 4\n)         Reintentar                              /\nMapa del mundo                         t   「  c\nT                                      Vestibulo                                    a ：\nMover curs >             “\n",
+  "fcckmS10DdI_recherche_472_gb_results_partiel.txt": "FINAL TIME                                                                                RESULT                                                                                         4\n@5:22.45                                                                   Zona central de la isla de Jeju\n;                 00000                기\nN                  »\n~ ffm\n+0                                        ‘,        |     J    「                             6\n         Ww     l@lA Lali,\noY { 삐     /                                                         ,\n(7) QC: leis:\nSN 미들     FY i «, 26805,          -\n사바나                   |      1400\nㅣ\nX     | TOTAL >                     4180                                        ~        ;\n;              »     Recompensas     <         벽                                              20 =   iy\nReintentar                                                                3\nMapa del mundo                                                           \\        a,\nAe,\n{                                                                             Vestibulo\n",
+  "fcckmS10DdI_recherche_473_gb_results_partiel.txt": "FINAL TIME\n0                        RESULT                               |\n©        ©:                                                                                     Zona central de la isla de Jeju\nE          -          :\nS          ».      A\n-\n^ Rango\n| 해       -                  Recompensas\nca Vem Gleisie\n( \\ oe  |     J 2   B 2680),          .\nd\neee            a\nㅣ                             =)                 \"\n18700        !       eae             1\nA ^\nWY. | Torat >                    4180                          ~   way  }\n,                                ;                          (— pase %\n»   Recompensas   «                             >             \\ ㆍ\n}            Reintentar                                       J\nMapa del mundo                                                                            \\\n—\n{                                                 Vestibulo\nMover curs ,\n",
+  "fcckmS10DdI_recherche_474_gb_results_partiel.txt": "05:2                                                   RESULT                                                        |\nORE EA                                                               Zona central de la isla de Jeju\nㆍ             00009             이\n일                                 \\        >                            ‘e         이\n{ \\ 00005 de 에     J 9  「 6 2680)            에\nPuntos d                   i/\neevee                    1400\nㅣ\n미     d\n\\     ) TOTAL >                    4180                                          =\n>>  Recompensas <        =                                    - JamZ —   수\nReintentar                                             F    해\n~\nMapa del mundo                                                                                    :\n>\nㅣ                                                               Vestibulo\nMover curs 김 r                .\n",
+  "fcckmS10DdI_recherche_475_gb_results_partiel.txt": "ie                                           RESULT                                                |\n@5:22.45                                                         Zona central de la isla de Jeju\n=           —           =\n\\         pe       기\n/\n/\nJJ) Re oN\n^ i\nra        = 별                Recompensas\n+0                          a i_f   g                 a      - |\n|  :  ay Wa | | '\n¢ \\ Bp de acc      i> 2006           -\n이        |         |\n60606             |    1400\nㅣ\nd\nwre                  ,             honifieacion                               10\nXY 이 , TOTAL >               4180                   WARES  7\n> | Recompensas <      =                      ~ 개  ae * >\nReintentar                                         ]       ‘\nMapa del mundo                                                                           \\\n|                                                     Vestibulo                                           :            겼\n® Mover curs ,\n",
+  "fcckmS10DdI_recherche_476_gb_results_partiel.txt": "me                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\ng           “2                  Recompensas\n-           Ww      latA lal,\n(7) 4?) 6868\n( | Puntos de accion 00000  「 < FB          :\nsupervivenci                   wo\nㅣ                                                     ㄴ\nw/in            |         0000                     io\nAX | Torat >                     4180                           SWS   J\n=                             > a       그   」\n»   Recompensas   «                                                   \\    y\n~ eat\nReintentar                                         … 7\nMapa del mundo                                                        , 본           “\n|                                                          Vestibulo                                             /  위\nMover curs ㆍ,                  6,\n",
+  "fcckmS10DdI_recherche_477_gb_results_partiel.txt": "ae. >                                                        RESULT\n@5:22.45                                                                   Zona central de la isla de Jeju\n「               la              「\n\\              sen          7\nF iN\n터\nVA    — ,\n님     =     +     ‘                   Recompensas\n‘cae Wim le Isie\nT                    7             é              vw                                    bi\n\\ Eprgos de 20000 |     J f 7, % Peanh\n미     d                     |\n가                       1400\nㅣ\n미     d\nbe                         tonineacion                         100\n’ 도    | TOTAL >                    4180                                          7\n»    Recompensas    <        7                                  Y = DamSZ -   4\nReintentar                                                      y\nMapa del mundo                                                                            '\n|                                                                     Vestibulo                                                                  Dn\nMover curs |.                          ：\n",
+  "fcckmS10DdI_recherche_478_gb_results_partiel.txt": "nr                              RESULT                                  |\n                                                                   Zona central de la isla de Jeju\n.          =         a\n|        %              Recompensas\n    VA (@lélala\n쓰케\n(:)          SN oy cola    > Bb 26005,        ~\n87010                 6 aa                 10\n, TOTAL >                    4180                         ~    대기   7\n>> Recompensas «      '                     =~ (— wE—  >\nReintentar                                    9\nMapa del mundo                                                                           '         '\n",
+  "fcckmS10DdI_recherche_479_gb_results_partiel.txt": "FINAL TIME\ni        i                                                                                     Zona central de la isla de Jeju\n「          000\n년          커      7\nTiN\n 0090\n2     0\ng         A\n7%    츠             Recompensas\nVie Pe    foe\n년             Bh ,\n|  )  co 0 - | | 1 1\n© Puntos deaccisri®\\ 2600,           -\nPuntos d          /\ner Renivenes               1400\nㅣ\nd\n, TOTAL >                    4180                                              더\nMy\n»    Recompensas    <        「                                         개 - 개   “2\nReintentar                                    「 』\nMapa del mundo                                                                           \\\n|                                              Vestibulo\n",
+  "fcckmS10DdI_recherche_480_gb_results_partiel.txt": "가버                                                              RESULT\nQ5:22.45                                                               Zona central de la isla de Jeju\n「                 000\nrs           »\ni                     터                               Recompensas\n+0                                                                 5                      .       a           .     나\n&\n   Ye  Luletsle,\n( \\ rp     4 £ 26805,           -\noe voici                         1400\nㅣ\nwee                            Bontfeacion                            10\n\\     | TOTAL >                    4180                          ~   00\"   4\n> | Recompensas <       ;                          트게  “2 -   4\nReintentar                                                            |\nMapa del mundo                                                                           ‘\ni)        1.\n|                                                                             Vestibulo\n",
+  "fcckmS10DdI_recherche_481_gb_results_partiel.txt": "아버                                           RESULT\n@5:22.45                                                         Zona central de la isla de Jeju\n「           i           :\n\\         gen       제\nee\n* Rang\nA      \"aN\n|          i=                    Recompensas\ni   >\nNe       Ss                    5      xx     .\ncy. Gleisie\n(\\ puntosdeaccisis\\ 00000 2800         -\nd\n주                 1400\nㅣ\n, TOTAL >                    4180                                              7\n»  Reco!           '                     개 i. 4\nmpensas <<                                                et\nReintentar                                    ‘     |\nMapa del mundo                                                                  .         \\         a    P\n]                                                     Vestibulo                                                  \"~\n『\n>                 5\n",
+  "fcckmS10DdI_recherche_482_gb_results_partiel.txt": "30              RESULT                |\n@5:22.45                                                                   Zona central de la isla de Jeju\n「               =              2\n+0                                                    =     「                           7          를\n,        Ny     latA lal,\n(7) 4 CV alee\n《 \\ Puntos de accibrioW     ) is | % 26605           케\n아바                       1400\nㅣ\n     , TOTAL >                    4180                         ~   Aan  ,\n»   Recompensas   <      -  /-ㅡ= — { 수\nReintentar                                                   F   A\nMapa del mundo\nhs       i       =\nㅣ                                                                     Vestibulo\n",
+  "fcckmS10DdI_recherche_483_gb_results_partiel.txt": "05:2                                                   RESULT                                                        |\nEBC                                                                   Zona central de la isla de Jeju\n-              wee             .\nN             i         2\nAr\n Rango\n22   개\n|.                         Recompensas\n:     \\ 4 alas\n2                                      4                           「\n~ 개                                               잃\n4 \\ Puntos de acciémrs |     「 ^   zB 2600,          v\n8                    「\n아나               」    1400\nㅣ\n—                       다이                       woo\n\\     , TOTAL >                      4180                            개               oy\n>>  Recompensas <         '                                         — 개 1 2\nReintentar                                             『\nMapa del mundo                                         | \\          * 4\n\nㅣ                                                               Vestibulo                                                             \"\n",
+  "fcckmS10DdI_recherche_484_gb_results_partiel.txt": "이                                               RESULT\n@5:22.45                                                         Zona central de la isla de Jeju\n=            —            5\n@HEI! hy\n1)               \"                   Recompensas\n0            . 에 >       lal-| lus\n                                         Mile’ od\n|  ;    4. 0 - | 11!\nCN 개    ^, 2         =\nd                  |\nPinarsivericie                   1400\nㅣ\na                     Bontfeacion                     100\nX     | TOTAL >                    4180                         SYS  4\n\\                                                                    a     eZ\n»   Recompensas   <      .                      te  — pms — 4 2\nReintentar                                             v        .\nMapa del mundo                                                                           \\\n.     a\nI                                                          Vestibulo\n",
+  "fcckmS10DdI_recherche_485_gb_results_partiel.txt": "=                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\n=            =            5\n나            ar        제\nFN\n~\n0                4\n4. 제 Gilaisie\n《 \\ Puntos de acci6n's |     0 pe          로.\n4                      d                  | =\n내              ttn\nㅣ\nwe                     Bontfeacion                     10\n\\     , TOTAL >                      4180            고\n> | Recompensas <                        기  -2“%2- \\ 주\n}             Reintentar                                         ¥    4\nMapa del mundo                                                                             (         ]     «\n분     oes\nI                                                          Vestibulo\n¢\n",
+  "fcckmS10DdI_recherche_486_gb_results_partiel.txt": "=                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\niN             디                  Recompensas\n+0                               제                                       P             1\n|                                에          f                          「         | 《\n개       i                                     ,\n;                                         We\n( 7 );   YY. Gleisie\n《 ' puntos de acco \\    PF | «, 7800),          :\ny                      d                  |\n60506                   400\nㅣ\n87010                     a                     m0\n| TOTAL >                    4180                                      ~    Uy,\n»  Recompensas  «     「                    「  -재> — \\ 4\n}             Reintentar                                             y\nMapa del mundo                                                                           |\"\nI                                                                     Vestibulo                                                                   >\n",
+  "fcckmS10DdI_recherche_487_gb_results_partiel.txt": "FINAL TIME\nce                        RESULT                               |\n*        i                                                                                     Zona central de la isla de Jeju\n대          0000\n\\       7 에      ~\nJaw\nSs                              Recompensas\n+0                                 i    oy                   (        대\n1                                          2 i                                   ¥                4)\n「                                                ~\ni                                    ep    ;                   ,     |\n4      일 0 …             iD       [     \"\n|                          이 000095060000050000007 ~ 2000\ny               Puntos d\n다이어리            y    1400\nㅣ\n미    d\nwie                bonificacién |               100\nX    ; TOTAL >                    4180                         ~   ~”   7\n.        »   Recompensas   «      -                      >   ~ JmsZ — \\ yy\nRl           Reintentar                                    『\nMapa del mundo                                                                           \\\n^    0\nI                                                 Vestibulo                                     ‘           는\n",
+  "fcckmS10DdI_recherche_488_gb_results_partiel.txt": "FINAL TIME\n                                 ,RESULT |\n            ——            z\n|          :                  Recompensas\n| (:) ]          4 sane \\  7 2680)        alate. le,\n\\                       Sas 3    Ss\n      ^                 9500              ~\nw/a                     i                     io\n, TOTAL >                    4180                            ㆍ        “/       2\n>> | Recompensas <       r                         YO,\nReintentar                                            4\nMapa del mundo                                                                          \\\nㅣ                                                          Vestibulo                                              ,\n",
+  "fcckmS10DdI_recherche_489_gb_results_partiel.txt": "0512                                        RESULT                                            |\nDEBE ®                                                           Zona central de la isla de Jeju\n;          =          .\nN        개      y\ny ay\nJ Rang\niy      =                              Recompensas\n+0                              ae     ~               ~       oe\n\\ Puntos de accion» |    1 26005,\n/               Soe ceria                1400\nF                             4                 4\ni               bonifescion fl             100\n\\\\\n\\    ; TOTAL >                    4180                          \"개    ~   y\n»   Recompensas   «     '                      “i / — pas — A 7\nReintentar                                       P]\nMapa del mundo                                                                 t          ㅣ\n1                                                                             Vestibulo                                                   Q                      기\n",
+  "fcckmS10DdI_recherche_490_gb_results_partiel.txt": "FINAL TIME\n                        ,RESULT |\n6         ae        .\nVAS\n기\n“0                                                  기      Ky\n|                          \\ /              lalA lal,\n   스 < alaisie\nAN romps acco    PS | 2001         -\nw/a               hy               io\n, TOTAL >                    4180                7\n>  Recompensas <     =                 는 20\nReintentar                                   \\      | \"        ，\nMapa del mundo                               \\\n|                                         Vestibulo                                      1\n%        4 1\n",
+  "fcckmS10DdI_recherche_491_gb_results_partiel.txt": "때                                      RESULT                                           |\n@5:22.45                                                         Zona central de la isla de Jeju\n¢            $$$            z\nN            ~        /\nJ dp\n3                             Recompensas\n+0                   AN  yf _| ~~ os                te      a\n4\n”          Sw,     latA lal,\n{ \\ 00000, 을 , 0          ~\noer ceria               |    1400\nㅣ\niat                     000                     io\n년\nN \\    ; TOTAL >                     4180                           ~~   Awa   4\n         »   Recompensas   «      =                      —» (pm —  >\nReintentar                                          ：  g\nMapa del mundo                                                                           \\\nㅣ                                                          Vestibulo                                                      a,\n",
+  "fcckmS10DdI_recherche_492_gb_results_partiel.txt": "FINAL TIME\n;            ~            :\n    NA = @iélaiza\n™).. alaisis\n\\ (:) ]           《 에     J ' ; 20004           hi\n:                       사아              100\nS| TOTAL >                   4180                        &      :     =\n>>  Recompensas <        ,                               Ye’ 7\nReintentar                                             12\nMapa del mundo                                ’    A     } ^  al\n1                                                                                                                                          Vestibulo                                                                                                            0                 ~                /\n",
+  "fcckmS10DdI_recherche_493_gb_results_partiel.txt": "=                                                   RESULT                                                        |\n@5:22.45                                                                   Zona central de la isla de Jeju\n「             00000             5\nN             \"         /\n2\n“< Rango\n【                    =y                                         Recompensas\n{/ _\nci Wm l@iste\n< lies ce ecto     FS   ). < ay\nPuntos d                    !\neaserivencls                |     1400\nㅣ\nd\n\\     , TOTAL >                    4180        a . /\n                                                                                  :      1\n»   Recompensas   «      7                         ~   WE ae ‘ 수\n}               Reintentar                                                 14        .\nMapa del mundo                                                                           .\n\n|                                                               Vestibulo\n",
+  "fcckmS10DdI_recherche_494_gb_results_partiel.txt": "=                 RESULT                   |\n@5:22.45                                                               Zona central de la isla de Jeju\n「               00000              5\n배          Z\n\\ {fm\n일              노치   wi            i    |“\n|  ~ 4 200! | | | )\n. Puntos 060006090튼    ) 9 7. % Paid\n05066                 |     400\nㅣ\n\\     | TOTAL >                      4180                            WA            “OF,\n»    Recompensas    «        「                                ~y    | 제 —    수\n7 [~                                                '\nReintentar                                                 ‘     j\nMapa del mundo                                                                                            *\n|                                                                     Vestibulo                                                        }\n",
+  "fcckmS10DdI_recherche_495_gb_results_partiel.txt": "FINAL TIME\n00                                      RESULT                                                |\ni        *                                                                                     Zona central de la isla de Jeju\n.           00000\n            1       /\n\"~.\ni               .                Recompensas\nQ       ~\nVN  y                    >    제\n《 | Punosdeaccions\\ 7, 2888,         .\nd                W\n06050                 1400\nㅣ\nd\n때                   tonifeactén                   10\nX     , TOTAL >                    4180                                     a -\n》 oR                   =                              -재= 튼 A\necompensas   «                                                ㆍ\nReintentar                                          f\nMapa del mundo\n“ip     ox\n\n|                                                     Vestibulo                                    [\n",
+  "fcckmS10DdI_recherche_496_gb_results_partiel.txt": "05:22.45                                                         Zona central de la isla de Jeju\nㅣ            00000            도\nXS      oe    y\n세           hy\n.                  Recompensas\n. ff\n06860\n \\ a RN     0 /자그\nSoros 06 |                       |       1400\nㅣ\nw/a eal             io\nY    | TOTAL >                     4180                           ~   AN   ;\n,        > | Recompensas <     -                    = \"-재2 - \\ 수\nReintentar                                             Wy\nMapa del mundo                                                                           \\\n4      atom,\n|                                                          Vestibulo                                             v\n",
+  "fcckmS10DdI_recherche_497_gb_results_partiel.txt": "=                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\n.            i            =\n\\        ~     분       ~\n   »\n^ 62090 ~\n2: :， IN\n을 호    도제 -              Recompensas\n에   <,\n®       A,                             y      M      y\n|  ;  ule |: | |:\n¢ | 00060500000085 |     ~ be 20           .\nd                 il    |\n소바                   1900\nㅣ\n87010              나다\n\\     | TOTAL >                    4180                                           /\n\\                                                                         + 7)\n°         »   Recompensas   «       「                                  DE (개   %\n시)         Reintentar                               v\nMapa del mundo                                                                            ㅣ\n        “ion\n|                                                          Vestibulo\n",
+  "fcckmS10DdI_recherche_498_gb_results_partiel.txt": "=                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\n는            00            5\nLo  »\niy                 '               Recompensas\n+0                               K.                                      te         ek:\ni                                   Ry         7                                               ZL\n|                      Ww,           LOLA Lal\n내 00060500000005      ix 4 200           :\nPuntos 0                  」      f\neipervivencis                   1400\nㅣ\n87010               ton             io\nX    ) TOTAL >                    4180                          4   avn   ,\n»  Recompensas  «     『                   ~ “제 — \\ 4\nReintentar                                              /\n7\nMapa del mundo                                                                              i\n|                                                          Vestibulo\n",
+  "fcckmS10DdI_recherche_499_gb_results_partiel.txt": "아버                                   RESULT\n@5:22.45                                                         Zona central de la isla de Jeju\n.         a         =\n~         ta      4\nTN\nYo nse\nee in\n22       IN\n»_ &        J,                 ‘          (\n7         더      (OA a Lis\noN                                            (o\n‘cate Wim = Ens e\n님             3        \"         \"                         %\n가 2020    J 》  B 20006\nPuntos d         |\nBrperivencis              1400\nㅣ\nd\nwe                tonifeacién                10\n\\     , TOTAL >                      4180                                                  /\n>  Recompensas  <   -                 2 게 >\nReintentar                                   7\nMapa del mundo                                  \\    q  4\n「 7   LS\n|                                           Vestibulo\n¥\n",
+  "fcckmS10DdI_recherche_563_gb_results_partiel.txt": "=                                     RESULT                                         |\n@5:22.45                                                           Zona central de la isla de Jeju\n6         ~\n\\         때      2\n20\n Rango\n27\nRecompensas\n+0                                iS    0             —_   i       we ts\ni\nyi     4\n는                       r     {     {\n  ais ‘. kalelste\n|, Pints de accom.      > bp 26005,\nd\nek           tn\nㅣ                          a\nwre                bonifescién 블              10\nYQ. 7 TOTAL >                    4180                         _ =   “way  Z\n\\                                              7\n'      >  660001060525 <    =                —> (— pase —* >\n)            Reintentar                                  poy\nMapa del mundo                                                                           \\          ㆍ\n9.\n|                                              Vestibulo                                     \"\n",
+  "fcckmS10DdI_recherche_564_gb_results_partiel.txt": "=                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\ne            =            =\nBS     | 해\n7         기\nj                                 Recompensas\n:         \\ 2      lalA lal\nYY. Gleisiz\n| Puntos de accion»     LA) 5 Me\nd\nfoe              to\nㅣ                                 \"\nwo         ea               io\nQO. | tora: >                     4180                           ay              a7 7\nX      > | Recompensas <     =                      — Pn —  >\n|               Reintentar                                         .    y\na                 2\nMapa del mundo                                        yy N      e\n|                                                          ae                                      ae\n,\n",
+  "fcckmS10DdI_recherche_565_gb_results_partiel.txt": "Fe.                                               RESULT\nQ5:22.45                                                         Zona central de la isla de Jeju\n「            8            3\noe            ‘ial        제\n2\n/ ~        mh\n=                      Recompensas\n~                             r      {      {\n7            .                        ~                          iD               ,          「\n&            ven                              q\n개 Bie de acci6n’y      2 0   B 760,\nPuntos d\na aperivencla              |    1400\nㅣ                                 을\nd\n미비                tonifeacten fl              100\nAN   , TOTAL >                     4180                           WEN  7\n\\                                                          ‘    le\n        >» | Recompensas <      『                      제  -ㅡ202 — 주\n]               Reintentar                                             y        .\nMapa del mundo                                                                           \\\n|                                                          Vestibulo                                                      ~\n나                \\s f\n",
+  "fcckmS10DdI_recherche_566_gb_results_partiel.txt": "~                                               RESULT\n@5:22.45                                                         Zona central de la isla de Jeju\n&            ~\n(           \"\n¢\ni             |                  Recompensas\n+0                               Ye.            y    「                      7/            「\n1                                 개         ”                                    6\n|            ‘Wi       lel A Lali,\n{ ia co sel      2          =\n|        _\nSes mri              」    1400\nㅣ\nwe                 Bonieacion |               100\n\\    ; TOTAL >                    4180                          YS   4\nSN                                     =                                「    개   gt\n=         »   Recompensas   «                                          =   \\   ㆍ\ny hasta                                     Yi               ”\n}               Reintentar                                         .    y\nMapa del mundo                                                                             4              a\na\n|                                                          Vestibulo\n",
+  "fcckmS10DdI_recherche_567_gb_results_partiel.txt": "FINAL TIME\n00                        RESULT                               |\n©        ©                                                                                     Zona central de la isla de Jeju\nt          a          기\n\\          \"       ^\n“fe  도\n”   \\,\n=>                Recompensas\n| {ㄴㄴ\n©   A     ㄴ     이\n\\               )         (\\ Puntos de 00061       4                   이\n. Puntos de accion»     a 고\nPuntos d               |\nBaserivencly                1400\nㅣ\n미    d\nwre         .       bonificacién !               100\nX\\     ; TOTAL >                    4180                                          eZ\n           »    Recompensas    «        a                                      7. DE wa   a\nB          Reintentar                                  y      :\nMapa del mundo                                                                            \\\na\n|                                                 Vestibulo\n",
+  "fcckmS10DdI_recherche_568_gb_results_partiel.txt": "=                                                   RESULT                                                        |\n@5:22.45                                                                   Zona central de la isla de Jeju\nt             0 00             3\n1\n&             HY\n개             y                    Recompensas\n+0                                 &             A)    4                        i         — FO\n:         니 /      lalA lal\n(7),  YY. Blaise\nPuntos de acci6n’y        a      ~ 2681               .\n\\ 762 ee,  「 , fy\n‘    Puntos 0                   |\n0                    16900\nㅣ                                    =a                     4\nw/in              00000             io\nWye , TOTAL >                    4180                          ~    fas   f\nXx        >» | Recompensas <      P                       =< (— pn  >\nBb)           Reintentar                                    7\nMapa del mundo                                                                           bd\nNoy\n|                                                               Vestibulo                                                 p\n",
+  "fcckmS10DdI_recherche_569_gb_results_partiel.txt": "=                                           RESULT                                                |\n@5:22.45                                                         Zona central de la isla de Jeju\n'           a           >\nN            분       ~\nfm\nSongs\nff            Ss\n+0                       |   NS  3               i“      .  } L\nwi  A a                                 ;\nwi | | |\n&         . 해     >                 q\n\\ 90000, 을 , 0\n대                 ;\n다니던             }    1900\nㅣ                                                 &\nw/in                   0060                   io\n\\     , TOTAL >                     4180                                                ㆍ\n“|\n> OR                   「                                젝스\n‘ecompensas <                                                #\n|              Reintentar                                         gy\nMapa del mundo                                                                           \\\n|                                                     Vestibulo\n",
+  "fcckmS10DdI_recherche_570_gb_results_partiel.txt": "=                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\n「            0000            z\n‘ie         2.\n+0                              개          대     /                      a         - fy,\n님 /       lelA Loli\n  “>... | |:\n Vie Lee fe\nPuntos d                  |\neaservivendey              |    1400\nㅣ\nd\n87010         0\nY    , TOTAL >                    4180                         ~   Ata   7\n»   Recompensas   «       ,                          =,  ^-재2 — x  수\n)             Reintentar                                             y\nMapa del mundo                                                                 J         \\\nvot\n|                                                          Vestibulo\n",
+  "fcckmS10DdI_recherche_571_gb_results_partiel.txt": "=                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\ne            00000            z\nN        ~ “해       7\nJ.   >\n|                         Recompensas\n+0                            AN 7a. y                       a         - 신\n. a\n:  그 Py Hleisie\n( \\ Puntos de accién |     FS 4, Bt           -\nd                  I\n수부              |    14900\nㅣ\nd\nw/in               Cain             io\n\\     | TOTAL >                     4180                             나                  :\n>  666001060525 <                                                    ＊\n}             Reintentar                                                ：\nMapa del mundo                                                                            4\nsone\nㅣ                                                          Vestibulo\ny                   \\  ;\n",
+  "fcckmS10DdI_recherche_572_gb_results_partiel.txt": "0512                                                   RESULT                                                        |\nBOER Ee                                                                   Zona central de la isla de Jeju\n:             i            .\nx          3\n\\ 2\nf\n<          ty\nS              Ms                    Recompensas\n/                    ^ Ww          4                -  lA.       |»,       Lis,\n( \\  PANES de accion®         y >     ^ 2004            [ | le} [8 [@\n/                   Seed                    1400\n8                                    e                     i\n때          !       bonincacicn i               100\nX    ; TOTAL >                    4180                          ~   Van  4\nx        >> | Recompensas <      =                      에베 (pais — 「 >\nReintentar                                                 y\nMapa del mundo                                                                 7          \\\n=\n1                                                               Vestibulo                                                             개\n",
+  "fcckmS10DdI_recherche_573_gb_results_partiel.txt": "ae                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\ne            ——            z\n인            해       ^\nam\nha.\nVa w\n=       z                    Recompensas\n=\n4\n,      wy   lalA Lali,\nif;\n~                             {      fe     (\ncom Gleisie\n가 Puntos de accin’s !     14 gz 2006           ~\n=                  ae\nL\n87010                00000              io\nX     | TOTAL >                     4180                           &              TZ,\n> | Recompensas <       .                                — Ba —   2\n)             Reintentar                                         해    ?\nMapa del mundo                                         F   \\           € 4\n|                                                          |                                      nde\n,\n",
+  "fcckmS10DdI_recherche_574_gb_results_partiel.txt": "FINAL TIME\n                         ,RESULT |\n슨       기\n=                         ecompensas\n(7) 6860\n《 털이 1 ) ^ 4           :\n:    ;             95000   !           16900\nwee                Bontfcseion              100\nYY. | rota »                4180                    기 . 2, Oe\n할,       > | Recompensas <     '                    ~ — wiz —* 2\n|          Reintentar                                  y      ‘\nMapa del mundo                                                                            .\n|                                           Vestibulo                                        6\n",
+  "fcckmS10DdI_recherche_575_gb_results_partiel.txt": "FINAL TIME\nae                        RESULT                               |\n는        i                                                                                     Zona central de la isla de Jeju\n'          laa          3\nN       lien.      /\nFX\n/\n27       A  NN\n7    =                   Recompensas\n©   wns   7                      기     PS    도\n \\ Puntos de accion®     J >     «, 26805,           ~\n:           「    Seen           J    1400\nㅣ                            io\nict                나노 을             io\nNN   ; TOTAL >                  4180                       WES  4\n\\                                2                        5” Ms f  개\n»   Recompensas   «                                    =   \\   y\n으나                               기             ㆍ\nReintentar   7              '\nMapa del mundo                                                                            '               a\n|                                                 Vestibulo                                               가    ,\n4\n+         =\n",
+  "fcckmS10DdI_recherche_576_gb_results_partiel.txt": "-                      \\ fA             QA Lali,\n   - 666\n( \\ Puntos de accién’s |    yD 5 BiH,          -\n\\   | TOTAL >               4180                            ve ^\n             »»  Recompensas <        -                                Y a WZ x >\nReintentar                                y      |\nMapa del mundo                                                                                   '\n",
+  "fcckmS10DdI_recherche_577_gb_results_partiel.txt": "—                                   RESULT ~                                        |\n@5:22.45                                               ‘          Zona central de la isla de Jeju          ：\n전           책       /\n=    =                  Recompensas\n1                                                    iy\nYY: bileisie:\n¢ | Puntos de accién® Ve >  I 2680),          ~\n‘                9506 |                 1400\nㅣ                                                 4\n87010                나아              io\nS    | TOTAL >                    4180                         . 해   Aa   2\n'                           |                       (— pie 4%\n>  Recompensas <                               =\"               t\n}            Reintentar                                          y\nMapa del mundo                                                                            \\\ny     aS     P\n|                                                     Vestibulo                                                     \"ㆍ\n",
+  "fcckmS10DdI_recherche_578_gb_results_partiel.txt": "때                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\né            00000            3\nSs         6 /\nWi 제\n|           at                  Recompensas\n+0                                                 4                      (             (\n         \\ A      l@lA Lali,\n>.   .  Wy    /\nee | | |\n{ | Pumtosdeaccis| 00000, 28805          ~\n00              때기\nㅣ\n100빗밀                00800              10\nX     ) TOTAL >                      4180                                                  3\n3         »   Recompensas   «       7                                  DE 7   %\n)             Reintentar                                            「\nMapa del mundo                                                                           \\\n3     Ss\n|                                                          Vestibulo\n",
+  "fcckmS10DdI_recherche_579_gb_results_partiel.txt": "ae                                        RESULT                                            |\n@5:22.45                                                           Zona central de la isla de Jeju\nf           a          as\n\\       \"때       기\narm\n Ra ep\n nm\n4                                \"    4\na vm 네으순무\n¢ . Puntos de accién |     2 bp 200\n4                                   「\nne 에            '    1400\nㅣ\n87010                제              io\nY    , TOTAL >                    4180                          ~   00\"   :\n'       »  Recompensas  «    :                 도 (— wiz 4\nReintentar                                       y  ;\nMapa del mundo                                                                           A\n“oe,\nㅣ                                                 Vestibulo\n",
+  "fcckmS10DdI_recherche_580_gb_results_partiel.txt": "ae                                        RESULT                                            |\n@5:22.45                                                           Zona central de la isla de Jeju\nf           ㅡ=\n^”\n< ^\nbs           | 그                Recompensas\n(7) “Ce. leis\n¢          개      시     '          ~\n\\ Puntos de accién® |    0. pe\nd\n60580                1400\nㅣ\n, TOTAL >                    4180                                            /\n»   Recom|                              DZ    4\npensas <                                             4\nReintentar\ny     yi\nMapa del mundo                                                                              '\nma\nㅣ                                                 Vestibulo\n%                tithe\n",
+  "fcckmS10DdI_recherche_581_gb_results_partiel.txt": "나이                                           RESULT\n@5:22.45                                                         Zona central de la isla de Jeju\n           0000           5\nN          게릭       7\nV4 we\nR          =    RS                Recompensas\n7         4\n¢ \\ Puntos de accion’. _     7    - 2000        기\n/            개     ^ ^   yeu\n;                                          pa ee                                 」 |          1400\nㅣ\n10400:                ea |              io\n\\\nS| TOTAL >                    4180                          ~~   0  ;\n»   Recompensas   «      =                       ~ /— pm 제  소\n)            Reintentar                                       ：  7\nMapa del mundo                                                             ve            \\\nae\nㅣ                                                     Vestibulo                                                    e\n",
+  "fcckmS10DdI_recherche_582_gb_results_partiel.txt": "=                                           RESULT                                                |\n@5:22.45                                                         Zona central de la isla de Jeju\n           —           5\n『「… Vl\n4       UN\ni           a                 Recompensas\n+0                                                                 (\n    님   OLA lads\n( 3 );   ^) laisse\n(puntos de acciéris       -  E 2680           :\n\\ /            [|     kf   ev   제\nSo 백             |    1400\nㅣ\n87010                   se                   io\n; |) TOTAL >                    4180                                         “E,\n»    Recompensas    «         「                                        제 IamsZ —   수\nReintentar                                         y\nMapa del mundo                         y (A       * 4\nㅣ                                                     Vestibulo                                                         f\n",
+  "fcckmS10DdI_recherche_583_gb_results_partiel.txt": "FINAL TIME\n000                                         RESULT                                                    |\nis        i                                                                                     Zona central de la isla de Jeju\n¢            —            5\nN            so        ^\n‘ar,\n> 00090\n22\n호 、            Recompensas\na                            XY     S    4                       te         ~ FO 2\nad 4) & Lalalste.\nAN appended    2 ~ 2800          ~\n4005.00              |    1400\nㅣ\nbist                     Se                     io\n\\     | TOTAL >                    4180                                          7 7\neZ\n»   Recompensas   «     7                     a   — = < 2\nReintentar                                             y        7\nMapa del mundo                                                                             \\\n|                                                          Vestibulo                                       ：                <\n",
+  "fcckmS10DdI_recherche_584_gb_results_partiel.txt": "ae. >                                               RESULT\nQ5:22.45                                                         Zona central de la isla de Jeju\n            -            3\n0\n7 Ral     \"\n:                                 Recompensas\n일                               &         Py                           6         6,\n(7) ye, 686\n《 \\ pos de accom      2 BB 20g,            :\nd                  /\n구리              /     1400\nㅣ\nee                fonifeacion 개              100\nNi ToTaL »                     4180                           WS   7\n\\                                     =                             스즈 6\n»   Recompensas   «                                                   \\    7\ny athe                                     i               A\nReintentar                                         일    y\nMapa del mundo                                                                            P               4\n4      개\n{                                                          Vestibulo                                                               ,\n=                    \"1\n",
+  "fcckmS10DdI_recherche_585_gb_results_partiel.txt": "FINAL TIME\n:      \"        ~       :      .\n> _\nbis.\na                    Recompensas\n)             y     lel A lates,\n4 제이 0\n\\               ]          《 | PROS !    2 2000          %\n<A                내             an\nva                 제               100\nX 님 TOTAL >                    4180                                      .    \"고\n‘              >» | Recompensas <          「                                      ^ 개 \\ 수\nmy           Reintentar                                    y\nMapa del mundo                                                                            ㅣ\n+                                                                                                                                                                             Vestibulo                                                                                                                                         \\)                      는\n",
+  "fcckmS10DdI_recherche_586_gb_results_partiel.txt": "05:2:                                                   RESULT                                                        |\nPERL                                                                   Zona central de la isla de Jeju\nte                                  개                           te         ~ TO\n7     님 2   lalA lal\nN Puntos de accién'»      ^) 2800.          q\n                   0”                an\nF                                    in\ni       다아 을               0\nlan\nLN    ㅣ, TOTAL >                    4180   ~   「\n>» | Recompensas <     >                    = ^” pasZ— j >\n)               Reintentar\n4            /\nMapa del mundo\n4      a\nㅣ                                                               Vestibulo\n",
+  "fcckmS10DdI_recherche_587_gb_results_partiel.txt": "aes                                               RESULT                                                    |\n@5:22.45                                                         Zona central de la isla de Jeju\n\nE            a\n\n\\        ^     .       A\n~\n=       =                      Recompensas\n+0                                   ra     ¥                       te         ~ 18\n4                                  ^\n(3) “pei\nNN Pps te acclsroW Ne 7 Mo, 23s           ~\né                      d        |\ngeniu              tan\n;                                 ,\nde 6                   ri\nwre                 tonifeacion fl               iL\n‘x                  로\n“\\ | TOTAL >                      4180                                                  G\n;          >   Recompensas   <       ®                                  ye - 책   >\n「 )             Reintentar                                            v\nMapa del mundo                                                                             4\nA”         al!\n\n|                                                          Vestibulo\n",
+  "fcckmS10DdI_recherche_588_gb_results_partiel.txt": "es                                                   RESULT                                                        |\n@5:22.45                                                                   Zona central de la isla de Jeju\n「             ㅡ=\n<\"\nF rango 거\n‘|              디                    Recompensas           0\n+0                                  Si,             20                        te         mK:\ni                                   개          》\n)                                         개\nPuntos de acci6n®        ^      . 208              ~\nEN joe, Lt  a\n4              4          d                         7\nSpanien               「     1900\nㅣ                                                         내\nwre           Fontfieacion                       i\nPNG\n®&   ; TOTAL >                    4180                          ~    62   7\n\\                                                                                Le\n1%       >»  Recompensas <     e                      ~ /— pmsZ— f 4\n시|               Reintentar                                                 J\nMapa del mundo                                                                 4\n4       “ASS\n|                                                               Vestibulo\n",
+  "fcckmS10DdI_recherche_589_gb_results_partiel.txt": "여러                                           RESULT\n@5:22.45                                                         Zona central de la isla de Jeju\n「           00000           5\n\\          a       2\nTiN\n+0                                 | a_i     ey                     6        .\n      「/  lel Lakes\n(개\n“~ _\nae “때      em     8\n|  :  Pm, leis\n\\ Eprgos delacclorgg |    J e   1. % 2000\ny                Puntos d                 |\n구수 고                 1400\nㅣ\n미    d\nwe                   onineacion                   10\n\\      | TOTAL >                       4180                                                    ;\n»   Recompensas   «      7                                Dee —  수\ni          Reintentar                             \"       로       $\nMapa del mundo                                                                            '          ~\n분     ans\n|                                                     Vestibulo\n.                ere\n",
+  "fcckmS10DdI_recherche_590.txt": "05:22.45                                                                   Zona central de la isla de Jeju\n「               00000              5\nAt\n+0                                                     4                               te          ~ 18\n1                                       NY\n  wy. Gleisiz\n《 ee       > Bb 260            ：\n}                       peers oe cia                  |      1400\nㅣ\nw/in                 Sita               io\nXY    | TOTAL >                    4180                         Ｌ 해   ~  ;\n개                                                                               .        )\n           >  6606001060505 <        「                                 >»  f- DMZ —   >\nReintentar                                                   4   f\nMapa del mundo                                                                 ?            분\n|                                                                     Vestibulo                                                                +\n",
+  "fcckmS10DdI_recherche_591_gb_results_partiel.txt": "FINAL TIME\n다                        RESULT                               |\nLs        너                                                                                     Zona central de la isla de Jeju\n.          00          5\n\\                oo         a\nPN\n^ nm\ny        7\ncs      =                     Recompensas\n일                        AN   월 “J  4                ~       “Ys\n~ pp,  일                      5     .     로\nJ                               hs,                      ： ™             fo         이\n|, 00060506000005      a 2006\n4                   d\nBir araivericiel .                                         |             1400\nㅣ                            -\n8   :\n07010         ，       ee              1\nX    ; TOTAL >                    4180                                          UE,\n        »  Recompensas  «    z                    - Jam —  >\n시)          Reintentar                               i\n—        .\nMapa del mundo                                                                              x\n7     ㅣ\n|                                                 Vestibulo                                                \\\\\n/\n",
+  "OTjP-hhNj6U_recherche_186.txt": "ee\n. ANUAL Bw ‘, a” “ YH OFoy Uy ~ aK ba ay a =\nan — 5 TSE es\nBOSSRERM co —* . =\n: Tk 5 AR\ni; SV . re = a -\naf (4 , 7 Fe ea : , > ) [>= m\nPy : Mi ~ e <a ie — = .\nJ nits y/ of IM Ay Ss D ay P , one f . <a. 4 be\n: We oat aN fee’ =\n= a> aie. —. 7 eA\n‘ if > 5) a , & |, mel re.\n~<—— a> ny. 4 ¥ ) : a c - .\n\\ € 4 = ~ Care oles ©) E33 Bi» PN os F G\n» —? a gett * re T R LEFT SHIE .\nPie. sae ee\n: r win BP rity, . rw!\n, 7 Ser SPACES\nts 5 . a 490072900 ao @ J SaaS\nyw NY\n",
+  "OTjP-hhNj6U_recherche_187_gb_combat_incertain.txt": "ie ot tv. we =\n\\- mane maak SM lf minnie RN 11812470 (®) iT)\nPOINT». 47,070.090.836,55,. 4 Oe a Ch JG (ole\nBOSSRBRR XI65 a) e) |g Z f; 973 _\n| $\nooh > = __ ARE\nf i + Be r) ‘ No pe 7 v - = Pm]\nIg Hits LAY) : = 3 ae ae ——\\\n{¢ Se t { e ¢ oar f2\n' AN — ects =“ 2 ae\n\n7 | Z I ‘ Csi ei - — | da Z\n\nLi , te J 3 é ; Be icd he SY TAB\n\n= \\ > a : ¥ e _ 4\n\neee a0 Me ‘\na ' >\na = ps\n~ ~ G {f >We ay? eS :\n\nA es 2 NS se Bel! io) Ss\n\n<a ’ 4 A | : os Kes, > { Py G w aa\" 2 aa c\n\n® a me eS en g SS g if S\n",
+  "OTjP-hhNj6U_recherche_188.txt": ", : 150 i852 eB — =\nPOINT amansa7aana \\ j CFRDRAWRGHHE + of\nsossaexe )) SAGIBS Ce a: |\n= \\S G — ts 5 : =.\na eS Si Sao Wn\nBB HITS LF al AG wee toe Gaga = —\n—, 4 F 4 as ¢ - _ = = of a\nYi ‘% 4\na I Oe gs Sos\n- D é 2h fas ww 22; L & T R mr Aa ic\n. wa SN Wihaziatioe eae ie =| ) e\nee SNA oan ‘ae.\n™~AAY i >a ‘Spa\n",
+  "OTjP-hhNj6U_recherche_189.txt": "Zz LV,150 sft 362 3 Oe -\na 7 : - Esa wie () aa) Nl\ni) POINT) 6771422586 823 PPR 8) iia OE, oie\n=. i mal pe Ver ae\nBOSSE X15 seas mi) nse a\neo) U may : — > 4 ‘\n~~ om wt <p + a om mS ,\na~ ae ; / WAS A - a he -\n- —~ oe — all Y Le f. eeeN °% ;\nVs § et Rea oe ee Pinon Fj\n— Heras Gomme NG ©\n: { r 7 wy, [ft 4 V-Sees ~~ _ =—=—\nA kh {Y= oN > ‘\n",
+  "OTjP-hhNj6U_recherche_190.txt": "= LV.150 S52 fh ET em eee =\nes : cratteate BERD © OGIO es Te) )\nBOSSA » XIB5 GmOe . eT ut (A |\nNS hia) 1% S , : =\nyn =a Mo pas a Eye !\na (Vey On OEE MEA: gy ae\n; i720 e. ie , \\ i > ea ‘Oe w\nFat) = Se Fy P aay\" 5\n= : Far N »\non is a” fn. a . \\\\ .\na vy > —m J a 3 — ‘ ~~\ni, 4 A ~\na > oe\n: — FS) OK HEE i aes | AS\n: ee, ae oo a SNe S49 ea. +e | ,\nZo , ° - 4 —— = i > ib S&S\nco & atin tO Noe\n",
+  "OTjP-hhNj6U_recherche_191.txt": ".,\nLV.450 3838-2 8 SBE =\n= MANUAL b'4 MANUAL gs MANUAL = = Sk a 921734 (®) 2 BS z ll\nCormmmr GE FABRILAG®D,, @ a |\nBOSSRBAB xIB5 bye gic EC Ws\n4 br .’ - 4 7\ni SG > =< . AR ©\n¥ ~\\ WE Sf) )ie Pe] 2 . 1 — ts °c ir\n- = >) / / = ——\nca x —_N Say\nBenssexnor: @ ts) Re eRe\n-. “oF 3 ENCE LAY f K unsh Fe ee\nA - wo aafaar7a2iga7 eee ~ FE\nb fa te PZ) Om\ni : i me Os\n",
+  "OTjP-hhNj6U_recherche_192.txt": "P LV.150 fpf 18 a = .\n‘ a iamesree | y i roe Daas cadoh iy om ~ : /\nBOSSI x1B5 na SOs apni pe - nce\n\\ ” ss . = , : aa\n: re ie l 00;8.82 PN ia a\nBy q —_— . - ARR\n: t (‘ 2) —w de a) \\u\n; ; *. Se = oF 3\n~ Texts — &4 ¥ i ‘ Saas\n= pe yee 1G) ae\n7 >\nf 7 a Ss 4 —~ \"7 —\n— ~ — - Ss - = ri ” ed ole b~ <_\" , tae\n— + ee ————— ad fo = \\\nVee BS Ue Bae way S (28) 26) [3]\npeta KL 59 A ae eT R& LeFTSHIFT Ff si\nSPST OK ARON eee el BAY\nZF 30 SERN\n. . <r 2810/4900 <= eed N >\n4 y\n",
+  "OTjP-hhNj6U_recherche_193_gb_combat.txt": "- LV.150 22 OR 7\npam main DK am Oe aN SEED 171/53 7.85 a\n; POINT 49.516.588.702775 uneqosEes ‘al )\n_ Bossa xI66 LTE ARN ais f\nBOSS(247}BB3E CBA Bile\n- a .\n95 HITs . = r as\nante CAS 2 a\n7 Lo . Atay fot -—T > ©\n— ' j 7d A nd fa — P 5y | a\nae i, Ty a “= OF) ke Pyare\ni if = PP n 07\n_ J82bE\n—=a ~ Clpavaceen OO” Oem\na wo Sova) on ae en) 6\n_— —z = EIULTESDD ® ne “ e <i!\n“aie. _ .Q) a 3 SPACE]\n",
+  "OTjP-hhNj6U_recherche_194.txt": "aN * +) 4 Se os a — aa\n\\ \\ ( BOSS{E*IEABFEC I A BR RME\n\\) —\n- ~S\n. - a +\n: ~ . a = i\n\\ , —_\n",
+  "OTjP-hhNj6U_recherche_195.txt": "nN eFRGATKT oe it\n| Yes \\BOSSHEMNIEREEC IEA BIBER b\nYA | lt\nWs he = aes\n~ ae oa Ja\n",
+  "OTjP-hhNj6U_recherche_196.txt": "= MANUAL b 4 MANUAL $s MANUAL : ao il , a - - 324632 © Gay ll\n~ SOIT 51,588,347.137.495 4 ry OCT Ease 6 O)\nBOSS HERE xI66 me ON RNa | Bhs\n(BOSSHEMIEBEEBAR ERE |\na”, “La SER yo i AR i\n«} Pa St A } SB\n1 HITS . a oS. ( ay We —= -\na AY ¢ 4): pay \\)\\ G < © aby 2\nis ed ft 1/( Hise A oe (oe\neS - Wile | = —\nJ pe eo = JE a4 ee ~\nye) pe ‘Qe\n\"4 aT .\neG eo Ka AAS T R LEFTSHIFT =F c\nNig 4 SY) / wo) 7 uA aaa 4 oe.) SY, &\n< lin! == ae ve: a\n",
+  "OTjP-hhNj6U_recherche_197.txt": "b uliso iais2 5 dee i rs\nmem nnn MA SN er 60:27 ‘ 1\nPi sans SPRAD eee mal\n_ BOSSI RE x166 AGS ) “4 ING WA 4\nVRE bi °00;3:84 nN 7\n<i, 7_* . arr a ORR 4\n«WB urs ( ‘Se aN ‘ %. a\n3 iy ae a\nBe NAD m= os.\nx ( > 3 Zod if 2E / ae\n> re “es se Pr.\n| V4 Se) 8 ai 9 OD or “es <3) (Se)\nf TY 8s x 1 AeA8 a\nq Ly 2 = Qo Uy bea \\\ni WV i = ae Teus80) > epeicta a Sie BEG\n",
+  "OTjP-hhNj6U_recherche_198_gb_combat_incertain.txt": "= 1 2 = ‘ - =\nL- “mes ‘peer OSS ay 7181022 © rt il\nPOINT 52928.995.210.328 ¢, oF e wy) ® m @ Srey = fe) 4%\n_ BOSSE x167 WARNING Es 1 a w ,\n\\ ay >. f\nBOSS(EV3BE CEA RU\n= —— < | AR |\nA i 7 ¢ ry; ff a —_— = = 7 a)\nx . 4 oe\n. | 7 = A = * TAB\n\\( Vie 1 oP wo : ——e Pet\n(if ry\" las srt ine al\nta} at .\n] wi Ries ay 25\" ® %) 1 MB ice\n: / 2S ES & CS re A ea 4 u Ro LEFTSHIFT F) =\n. . ain aranT Ta ° \"] Gel ) <<\n> ; ‘ 4585/4900 : a i) Bal Eze\n, <= r | a.\n",
+  "OTjP-hhNj6U_recherche_199.txt": "id \\ o> “Vi .\n| “qa\na BOSSHEMIEABTE CHE A RRR ME\na -\non\na \\\n",
+  "OTjP-hhNj6U_recherche_200.txt": "(F- y\nBOSSHEVNEIEZEC IE A BATE\nwR ~ 4 ' ‘ \\\n—_ -~ |\n| \\ ,\n",
+  "OTjP-hhNj6U_recherche_201.txt": "a c ‘\\. Re ~ ad = : —\nwa hh.\n",
+  "OTjP-hhNj6U_recherche_202.txt": "NG \" : e = So\n: ° . =—s\nSOA Wes\n",
+  "OTjP-hhNj6U_recherche_203.txt": "VA eR A Se\n: Li \\aidi >»\nZ Ne\n",
+  "OTjP-hhNj6U_recherche_204.txt": "ZS = Pp Se, Ape > Fe\n, F We Ds . 4 SS Ss\n",
+  "OTjP-hhNj6U_recherche_205.txt": "",
+  "OTjP-hhNj6U_recherche_206.txt": "",
+  "OTjP-hhNj6U_recherche_207.txt": "",
+  "OTjP-hhNj6U_recherche_208.txt": "~\na oe ae 4\n",
+  "OTjP-hhNj6U_recherche_209.txt": "BOSSIEMIESBTEE HE A ERNE\n",
+  "OTjP-hhNj6U_recherche_210.txt": "a : LV.150 82 emt Mg d =~ Ti ;\neee win el SS EE a © rat\nThess eerdoeccon Log : P\nBOSSA x18 ws WARI ie\noe BOSSt2 E487 iE A BEE a.\ni Al\n+ a — E =\nwale oR\nSuits a < © iy 5\nve 4\nmi RUROOCR WEN ng ~\n: A g36936/896938 . ; . , .\nge i* NY 7489/3280 fy . Q E (3) < \"SPACE ~\noe —\n",
+  "OTjP-hhNj6U_recherche_211.txt": "x” \\ SKIP i\n— BOSSHEANIERETEC IEA MARIAN 7 _—\nrs\nies\nne\n} ,\n",
+  "OTjP-hhNj6U_recherche_212.txt": "oll N 03:00\nFREER\n»\n=\n\"'\\s\n",
+  "OTjP-hhNj6U_recherche_213.txt": "yo Ee \\ \\ © s#777585 03:00\n5 ea: Bea A : : %\nRROD IY\n| , 73,767,016,978,874 SRR\nAR A ‘\nMAEDM - .\nYel ez\nWARE -e\nr vy\"\n3 i 1,947,842,927,099 .\nKZ ¥ 3 ~ LRM\n6 ig. 708.433271493\nS| QF) 2-es70850720 BBD BERK le, E\noe i x\n8 517,514, a\nLasse 55,789,946,710,769 195 Y\nBHR 13]\n",
+  "OTjP-hhNj6U_recherche_214.txt": "RROD\n= = \\ i\naK by ®\n\nMZ f ( FR, i,\nBARE + . 3 “4\n\nSr = — af a /\nGL reassa20483 See 8 ‘)\n§ (REP easnssae J a -< acne : y) B\n6 ‘Ss £43,517,514,367 sal 89,946,710,769 195 oo\n\nBH ERA\n",
+  "OTjP-hhNj6U_recherche_215.txt": "RROD z\nae - j a R\nBAS —- » “BAS\na) — ~ a = if >A\n&— Gcrpasaznse3 | ae < )\n= - -\ns (MEP casrnasurm eee: See , c\nbi Lesswe 8 ES 7eggcerioes 195° ,\nBR ain\n",
+  "OTjP-hhNj6U_recherche_216.txt": "< Mi! 2 & ® = © wes050 03:00\n\\ . ve\n<p S) (\n41 ey\n- v\n232 4 j \\ e\n10.8359\n27.099 y\n1499 :\n. EMIT !\n‘ BRED BERK 2\naoe, Moab) 15,789,946,710,769 195 59 rE\nPer wea\n",
+  "OTjP-hhNj6U_recherche_258.txt": "Sib 7/3 S aX aN a om LvKs Lv.170 m «MAKE 1\nes eS we me 3)\nfs yi arnman | EB reat | ae i~<\nKES i; ee\n0% : m ati y = ies 2 =\na . C) ia we &\n(si ae i) a eo\n. J oy SE fe { f O}\n@ $8 $3 $3 | ai | #& Ai oo\na a ee, ©\n",
+  "OTjP-hhNj6U_recherche_259.txt": "< MR ? + 7 © ween ge\n‘4 ' ! \\\nRS\n& ~ ue - ‘a > / thet % iN y. ‘\nSS a 4 f 4% an) ; f (\nj = Le = 4 4 ? + Ee N& 4 . B\nSL AOMER a | ee FRE AOR SUFRBOI\n",
+  "OTjP-hhNj6U_recherche_260.txt": "< HR 2 & 3420 + @ 1746851828 _\nieAmER 5/5 : se-teometn mitra A aR) fa aan)\nPE me\nnn A i L ‘Vy E J\n@\\<C 1 Al 4 BMRB |\nfal’, ee (Sa\nFW ee a NO :\nNee we, We *\\ ee\nx — wf i Ra, A al\nwae. o <3 Fae Ni fi if\n_ an ; %..a\\ \\ @ x300,000 & asa < 2\n. » {= ‘ai, ? Re\n",
+  "OTjP-hhNj6U_recherche_261.txt": "< MER ? + 31420 + @ —1746.851,828 an\nj |\n#PAmIR 5/5 FEAR MCRAE (FRI, WR AB) fa aan)\nme 7,.\\| oe ABH BEBEA(%)\nmare a) | me) Cs =\nKe Ao @ N Yr | @ re MEE TERA\nyes la BUR H-DARIN%)\nNAS 73s i Diya (\\. mies TI :\n) cor: llr Ae My ) | tae eaebeseeeta30%\na: 7 ee “  BArasRaB Sen LEE\nG/ @<B ay NRE , j Pv\n|  / is. \\ 5 a Wy Yes i. 7 4 Ve\ni = FS A bh b\\4  x300000 A 3s” 2\nwy & . ong\n",
+  "OTjP-hhNj6U_recherche_262.txt": "< Rete 2 + 31420 + @® — 1748,851,828 Ho\nHPA 5/5 3 FATE EO MEA MAORI (E (RAR, HAR LA) kD\nm \\ —s\nRemy db tc ——\nP.O B Ny ey eS BRA DARI\nAs FDS) ROW Wee, (Ss ee |\nYN. 3. APM «\nNOG a B _| ly I\\ p ee\n€ ea . | Ke!\\ y A FrnmkaneEn MER\n= Ak y * © van § ss 2\n",
+  "OTjP-hhNj6U_recherche_263.txt": "< mite 2 > 31420 + © 1748851878 =\nSARE 5/5 FASE AOR pee a) Gz D>\nen eee\nNae AS \"hee a aq > al\nSz £* iV ai @ x30000 & a3sa0\n",
+  "OTjP-hhNj6U_recherche_264.txt": "< mee 2 & 3420 + @  14sas1e28 an\nPER 5/5 4 eo a ae Gust\nre e7~, >? eH BRD)\ni — Na |\nse ie» Se LF | | COED we\n{ ® (Gj v : i 7 { S\nSe Nie Yi ay Kk 8.000\nRVs 1s wr a i\n. NAG: = 4 | + ah eae (eect a | Meee\nwe\n' 7: « —  —— 6 he\n",
+  "OTjP-hhNj6U_recherche_265.txt": "< MER ? + 31420 + @ — 1746.851,828 He\nPARE 5/5 SOF HOMER MIRED (IRF, WE WB) fa wenn)\nSWF, 7 ..))” ———————=\nNOS j } Anne 7 | - A\n: , es © th Ms yy ‘gO a\n;  - aa Wy a rie \\ a oe\n",
+  "OTjP-hhNj6U_recherche_266.txt": "< MER ? © 3142+ @ 178851828 a\n| J\neM 5/5 PRR EA REAR H CLA BB) Ca went)\n‘a BURN -BERII%)\nRQ a” ‘ay A cea i\n) 4 B mar Va G BUR A-BRD\ndiel? <B> , Re) h € S 60% fa |\nAy Oy . Tl) Wheeel | ><\nNee a TI oie\npor a Tt taew\\ \"ae cali\n‘ ae es ‘© va0o00 4 aso 2m.\n",
+  "OTjP-hhNj6U_recherche_267.txt": "< Hee 2 > 3420+ @ 1748851828 a\niPM 5/5 . ARORA mint cA aA) fa enn)\nGIO B»| ~ Se Z / AE - DRA)\nNOG < . ] 12) \\ ie euhl IRS\n\nm_, aA i . ab\npa n= | es @ x300,000 & 35100 2\nSe 4 4] A J] senimrete 2 ea DD\n",
+  "OTjP-hhNj6U_recherche_268.txt": "< Mie ? > 7420 @® = 1,746,851,828 a\n| J\nSSR 5/5 BURRESS RECRBE ATE (HLA FA) fa men)\n[Bs i= i + j= ——\n~Wni eg i» 2A\nates, *, | pea) CS ~~\nVN “ps! Wi WENS yee\nNO ai | | 134 \\ i _ ahi ES\nmy fs FF 7 ab\n1S __w ___|| si a] a. (ear oe | Soman |\npe a {\\ IP | ve <) x300,000 & 3510 & 2\n",
+  "OTjP-hhNj6U_recherche_269.txt": "< MR 2 + 31420 + @ — 1748,851,828 a\niM 5/5 PRE REA HERE DM CLA BB) a=\nWEG © fe} iS , ji ¢ A BLIRA BEIEH(%)\n\nes NY | iy \\ 40%\nOO i. )\\ =o\nes AN ae / BIH -PRII(%)\nwas S/. ve | € S 80% a |\nVee B \\ VEN nae |\n24 ae ed | BASSE AFEMEL 730%\na < © | aaa TER\nemt: Se © vo § 30 mw,\n= 4, - / es 1 _\n> ona: o ae Aiiitete 2 ez\n= EZ\n",
+  "uuP7rEmoVok_recherche_200.txt": "a : area = - r\new 3G en ~— a151% im 13582499 (R | i} a I\n; mSayeal z= SS Uy\n: sain) NSCOR ELE) TC ys 3\nBA ie 1 XIB7 o> y eo a ; a\n“A yf an — = , Ag\n2 5g uits” At} ee) Sn ae 7, RS a. it | Sy\nnae L j os i 0 Youll — = \\\n— aA = 4U0—3: | — ~ <a —\nae = . Dh aa * ; AS\n. ~~ \"a. AS a ))\nS as” Di iv.\n7 . a: a. _\nPd gk atte & acy SOF) *s)\nQe Ae Spy Wf TONE Teri Feegae\n",
+  "uuP7rEmoVok_recherche_201.txt": "; War b= hy .350 21249) gece = ot\nRoomate ™* —— GAN OS Says jem 1573500 © ] | re\nPOINT Z so B15. 22 \\ . ¥ roy wpa AD ~ nce ~ . =\n| BA aie ae | a \\ /@ae omit Lf\n€ vs by ~ r SS + —< Fao 4 ~ y\n/ 4 + \\< «~<a :\n> cl Y en \\ ;\n= > “ & mea ry ~s _ Ag\n3 ¥ Spabaw . Sf . “e 2); 1\n“Boas. Me Tw\na. > og y Wy.) > > 5 e “~N / ¢\noe . _ ome < 8, 2\n; 878 . \\ 3\n> Lt tOq * SS\nx q = N | icing Fa\n\\ ® . . ae ,\nt , S C7 iy\n~ —~ \\ a ee\n/ 8 Bik ae a) A ey bt) <2 4 eee\n» AR) a A m QA ASF Al ; Te LerrsHiFT) Fr C\nJ v.70 i650 /AUEBSE 7 I We > i> 4\n” ya ae ws \\ Q E SPACE\n",
+  "uuP7rEmoVok_recherche_202.txt": "re. fi i ee = 2 — : ae x3500723 06\" I\n° 1 F2) - ups nae Gs . A =\nPOINT | Bvejiexo0sg77 , Re CO Be a Ne —\nBA An ale re “Ml = 5 | j | ot\n\\ . ‘\\ :\nE Y> 3 , ' ~ ie Ng $\n‘4 Lf fs, C , > «a oa\na [ae/ TAL ay - —_ e317)\n: y é ay Ope 4 . a Rr TAB\nMie | a\n2eLAK KS aNY » Bikes <8\n.) —— Bah 21) fx\n& wae i 4 1 . q5518 Q 3 >, 2 SPACE\n",
+  "uuP7rEmoVok_recherche_203.txt": ": (ek ® x He =\npe wun mayne 8S sen > OP eae im you78.8 Y4 (®) 15.06 1)\n- sont soaniz.afzoazy be: (OF ENTE xD. rive hil > . & j ’\nA 2 gla x16?) Le > @ ae ~! % \\ 4 Py @\nQ - o > —¥F ant é .\nSs bate —— ei LS, ore ai, —_A i\n—— NY t ae SM ee] 4 sy\n~ Guts ’ Ee aa a\nSt or 2 fag &\n- ‘aya os - » as * ~~ a 4 : A * bi §\nee =\na / /\nreemeu = SENOS\nim jac) elesony x Rasy UD ian, |\n4 aioe 444858 / 444858 ee s| &) ° (\n, , ; Sas ; >» S - WS\n",
+  "uuP7rEmoVok_recherche_204.txt": "y 4 Vary” (nee -\nPOINT _s1006.216.983407, “oO aed Di Vo ‘Xie ie\nBA 2c a1” Ail, Be ae ee SY meh\n(i = _\\iieeee per); 7 ei oak\ncYe . X tym a ii =). ar , 2, om 4\n= 74urrs ae oo Sa eS\na — wa =e 5! < WT ie oe OE\nOe me AG Dem Sig OTR 45 uN ra\n~ 25 hg OG. ~ > tae\nfe 2 = . [ ie ih y BY Be 7]\n> + \\S ~<\na. ~*~ - ES &\nEOS . =\n— . ~ .\nb —— — . ;\nWer TOO\nDeg Mezegx 0 uhin Y\nwv70 4401999/444858 |\nSS —_————_ 4 a. °&) —\n? — ATBT/ASSI : s = 5 SY\n",
+  "uuP7rEmoVok_recherche_205.txt": "; W150 #18121 Cheat n\na Sage a ge ET 2072040 Il\na ree oe gaa\nAA 314 xI6y) ke ets {is oo wv 7\nans —— a ma fa we\nrd ~~ ats = I ¥, ‘& ne Sy Va\n> x — 4\\ ine : eo — a\n\"* ey YA = 5 Se § , & 4 a J\n—— = ow. oe oe a\n~~. se SW aie, 2\n= 7 y yy — f if > Wie ; om ov)\n_ dd a ee\not z Oca a) 7 A BY Be 7]\n-_ — - ~ * ™,\ni.\n2 Ar\no~ = ° .\nBi Baeno-Ve @ i) Bais)\nBy , ¥ ae) a & 4 K T R LEFTSHIFT =F 3 ~\npa Cy s| oa t%) (=\n. a 4560/4951 - Q E (a) SPACE\n",
+  "uuP7rEmoVok_recherche_206_gb_combat_incertain.txt": "Oo OA soy 2 = = ae\npe mavuar DK manuat es manuat EME 2714899 (®) 12 0 65> I\n. E — i —) r . J a |\nPOINT 51729.539,647.228 y 4 EAC g K€ io t ?) ;\nHA le S14 x67 @ Ss ee u on 2 ‘\navy Pax D A R\nt ‘ y 7 j ‘ i Pm) “Ri \\\n4 ww , a » ¥ : _ aes +\n5 ia i = Mo @an0\nMe DME oN SA oc oe\n= ee \\e CS Fe f a he DH\n106 uITs J \\ bbe dd a UE\n— SS ape rf J\n4d ‘ae ae\nr ¢ i Wey SZ\n, | Ae Agi 3a y =— 4\nSR — ry m, ¢ V y t\nSe ee OA weleee * j TOTAL # 3\n3 ey Shy 2 ss ; — Ww\niG Laan - —- _—=—\n1 = Se * ae 74082 TAB\n‘a ~<a ) ahd s ¢ yi a Bo ge w7)\n% q x EON ~ é 2\n» — . ~a\n== (0 fe ite ait ea Y o. ‘\nasutao-93s) Ol eka,\nRURSSLRAA 1k a\nLv.170 4446858/444658 » AZ > 4 %; s\n. Z 4486/4951 ° Q E (a) SPACE\n",
+  "uuP7rEmoVok_recherche_207.txt": "LV.150 23842] CS . >.\nPam manu, mane OY manuas ; ve AN: eS \\ 11.06 © ll\n| pomnt 52699,075.450.128 @e eS Wa KE gi 0 y ;\nHA 2b $14 x167 (Se Opisi 7 Zs “a )\n: = , 2 A\n\\ ‘| 4 pe\nAf) j = :\ny, ie f v ( 4 Oe 1)\n2 . F hm wes yx WH YY? 3,\n— os ae =\n4% wlan) 2's @ & oko\nae + Te A Bet 2A et oo T \\e LEFTSHIFT c\ni wa asa j ee, Sen\\/\n: q ’ ‘ws a ar a y= Gu we\n~ ad / a Se . - -'2 vw Pe SEL\n",
+  "uuP7rEmoVok_recherche_208.txt": "Sin, wissgaigaaz , §\nReet a crave F670 60 © 10 WA tl\n; POINT Seavey ‘ pupaee Te) .—\nes xB ff @ 4 f\n——_- _ BASAH7 SSS AF Ae slic ,\nSF 198 Hits AY Die . sen\n1 Pe, AY HI o er\nan 7” 4 s Y. TAB\nz . ps \\ = > Za | a ae 7]\nss a Vie \"i\n- <\n| i > > W.70_rerray Za7a40/444658 ¥ . wa 7s\n' < on ; 4 {fA 4520/4951 <a: BZ \\ 7 |\nav =] fj _- D » Cais\n",
+  "uuP7rEmoVok_recherche_209.txt": "i. la SC (Sewer aa eS OT SN | g fA\n= POINT = s4a6200.085 745 — Ko Wen oe 23) 9 \\s\nausmcde  - xB ye ACB Yr » p\nOe Oe Sa 2 ‘ = ” “\nEe ee HA BAR SSS ARS ALS\ntes hors a ee wi a y = ‘— » to A’ ‘a — Tile oe AW eo\nka : ep UA) dee Me € °.w 2\nJ A —_ ee ? U — a ’ a : a a ms, ;\nkey or Sod = Sou » *w ic\nNe y 7 > i L070: ld _ —- | ——\n<i F Y fe . ns lj aaa\nK ee\n° aes BaeeUGAS VS Ao) Plait\n¥ WEROAT LS Leas u RE LEFT SHIFT mF g\nPag . Lv.i70 R881 4850 rs —_\n, >> SS 2) ) Co\n> mw QOTION SE\" i ae\n",
+  "uuP7rEmoVok_recherche_210.txt": "‘4 Ly.150 2242) & oleae -\nEa 2” LSS utcat0 th /\n| . . i — bs <\nCrvFDRA OHS,\nacon Wie @ \\4\n: BA SAE} SSS 712/04 2 SLICt \\e\nSQO\\ = =) |\n/) P hy ‘\\, /\n4 eee ae -\niz . | ' . y Y — An, |\nk Ya ( 4 ~ j ‘ “a ~s\n",
+  "uuP7rEmoVok_recherche_211_gb_combat_incertain.txt": "AY tl -\n| POINT SS5S338006)3656. 1 .. 283 a eae a s) + ©\nS| A 2b BI _ X1BB =< “ee WARNING sf us\nSS ae —\n—— SS ~~ HA SAR} SSS ASO AL euct\n— A * . ,\n= > : , »\n== 167 401s < , => P P47, \\ 1, 1 oa\nen ef 5 U A fea ==\n= => fa, Ty te Tins —\nJ r 23 5a ~ a Idy 3\nr= ae, ae ; Pa rc\net A A_ Sa i= _ ~ ier te 17]\nP= ‘ =\n] “\nQs eNBe = »} = ie 4 Ss\n/ Om atnay-  € Cs) me) 5\n2y = Oy A Q Mh Pak re] H ca T wae F c |\n| LTO BB acas0/ace50 Cin my FY € 1\n. (eS oo —_\n- . 4738/4951 Q E SPACE\n",
+  "uuP7rEmoVok_recherche_212.txt": "LV,150,4t619)-3¢ Cham -\npee wun Een Somme — SST S007 © 6.08” i\nsas ee SI py S\n~.. => eS = a : -\nHA 2h BIA x168 = ~~ 12) 1 SywaARNING. — Ves Geax Z\n=< San es o- om ee iy a\n; 7 =A 0600 7.\n{ ce) a C ‘> a r\ne, tral ».. yb\n167 x17s ’ r «al ~ » nap\n‘ ces = Orerek Me/. : —- aie Ls A ° we, .\nOn EN, —_ Y) Ws DAA E LL\nNy — Pe dee 4 oS\n4 i el “J 7 es ‘ “ay 3\no \\ =, a, OF 8 de L— 4 ;\na ee! —— Qeag iF © » i ——\ny “ bs > Ag D haz 24 Be 87)\niS ile a , ‘ ~ ‘ 'G BY ae So agt st) -\nid DA 4 x gt el . Dag Bal\n1 cee eR a ee 4 a , ai m , open ¥ \\ cates\n.| Mie \\, XX ~ ve > Nee\ni FF, “ ‘ , { a\n— 4 oy = > 5\nLu 4A CRueattes <> e 9%) to) Se\n7 ls NS & AAS At T R  LEFTSHIFT. —F C\nwm esses = ' ay 4 £) (s.\nK . \" 4788/4951 ; a - Ps a\n4 ha, md»\n",
+  "uuP7rEmoVok_recherche_213.txt": "n| \"Ae , — 7\net di aw Vee sre TEE! $53720685, - q® oF 1 8 iH\n| poInt 56.616409 691905 . 4! fy 23 yes 30H op 0 7h\nA 2le Be x169 LS Se i 7% a a\n| Ak 3 N ) —' =\n| > wasn age asso ace 4 ed\né . : Ao 6\n18] Hits Lb Lo wa a ——\n. j. — é ’ & ?\n: “ i =.\n‘ : ac)\n' , ™) PA Zz : ~~\n. a, 4 / 4 .\nsusan Bao S\n2 ra} & aC Aye y tz T RO LEFT SHIFT 7 F C\n",
+  "uuP7rEmoVok_recherche_214.txt": "he 52 — \"3 y es Che f ee =-\nPa awa YX manuat $8 ys : = 750% 3175424 © 4.08 — ll\nts 57,011.254.253.868 / tage fel Lae ts € C @\nBA ie 914 x169 wy g oy ewa At ~\nay ea BA BAC} SES ASSO AUCH. * art\na r bY oe pth! a —G ¢ g = “7\n(195 nts i i eae BN ‘ at\neee OMe. “7 att . # < Sly 2\ns: a net ee fl.> = ‘ (ax iB Saal — }\nat Yin sg «=U B a? ee car _ Ot /\nis i ac ¥ + _ ‘eb 3\nee een af\n| Te 4 ‘ @; a\ne4520e9-%2 | / POO‘ &\nNOSKROARLR ALK a R LEFTSHIFT. ¢\nwu Sid /UuSH F Sain wy @e\n: 30/405) . i Pace\n",
+  "uuP7rEmoVok_recherche_215.txt": "Co ee a = -\nPam anual >X mana gs Manu j _—. ze 52172131 © |\n\" ; rs aa. aa :\n4% —. ~~\nHA Ak ls xl69 =f] can . RA I /d\n. _ a ae = ~~ ,\n: SAG} FSS ASS ALC BILICt i? Ss\ne y 3 La Ww == yy a\n216 HiTs 5 Prat il (e, ™ hs\nL o \"y < f 2ar $2.\noy a=\noe\n‘ EE we © 8 er), =< SS ——\n~—\" We\" Tat <% “lie e- : y/ iF \\3 C ~ y nage\ni) * - ee ~\ncaput tes Ce em K\nWs) Jo P-MEVER CERES T R OLeFTSHIFT) Ff ce\niin ALL 558 /44658 e) San. i) “, <\nCancel last wind skill +.- Miss — ~~ SY\nLan An a y= =r. >» ..\n",
+  "uuP7rEmoVok_recherche_216.txt": "= | a ' =\nphot — ¥ eral wl = a 2G * @ | Od ‘ j\n| BA ae x169 ri = we RNING pe S _ : h) f a. ae\n¥ 00:207 | > A - c\nif A OTAt . =e xh a AW\no - a . a? —— | > eS ;\niS ps a 4 ee peal c = va @) rie\n== Ss .. ek he Ne\na So i ROY =:\n’ oe . “<i - = » . —_—_ = ——\n» “é y me . . — \"A Bd i 7)\nLe ~ ; +\nJs - A SS “=\n‘: a —\nif ole : a > as, Pe»\nCOD Des e a) ‘eN\nBw SALA L *& Ks) } vA yf R LEFTSHIFT oF Cc\nCancel last wind skill --.+- Miss “a5 ; 75\n= > ada — \\ i Pc in. SPACE\n",
+  "uuP7rEmoVok_recherche_217.txt": "~ — q yo f\nAa\n~« * | Ay, =\n",
+  "uuP7rEmoVok_recherche_218.txt": "",
+  "uuP7rEmoVok_recherche_219.txt": "cd\n",
+  "uuP7rEmoVok_recherche_220.txt": "ae a\nf )) \\\nep 7\nAds A Ne\n",
+  "uuP7rEmoVok_recherche_221.txt": "|W % 4\n",
+  "uuP7rEmoVok_recherche_222.txt": "© tO — ay )\npea sain XE an, 7 See My >xI738654 >, (®) 0.98 oil\n| pornt 58.394.74.461209 ao “on FS (ue Sie) ele & —\n| BA ae ale i, - ic) a +,\n—* j * 00:0:98 ah we\n~\\ y= Nm, a\n: <\\ fe y Y oD) 1\nGHITS™ » 5 Sf 1s | —\ni EN ae ae\n5 Ses ; ify - be - Pa oe S\ny — = & -€\na x >\nONE ONO iy oo\nAADACARK AM ‘eT R -\n829016/829016 < ~\\ (,\nenithes —_- WG. (&\nQ E (a) SPACE\n",
+  "uuP7rEmoVok_recherche_223.txt": "= '\n' A \\ =\n",
+  "uuP7rEmoVok_recherche_224.txt": "SS e ' i 4\n| 0] AIA. fa > -\n",
+  "uuP7rEmoVok_recherche_225.txt": ".\n. ~~ . ~\n*y Hel Act!\n",
+  "uuP7rEmoVok_recherche_226.txt": "AS\n",
+  "uuP7rEmoVok_recherche_227.txt": "fe Xe ae Oe nn poss W775 ou }\nPOINT ~ sxo7esee7ien > MOERET Rhee | [if a Fy 5 al - 1\nwayeais XID BQ yi wunc zs\n“BA BAC RSS R80 Meech\nAge\nre 3 ‘er\n4 ana\n: bd\nie ZNHQaAs eWay fe 4:\nty 4 > ee\n- et i ° ~ 280573590 f i ® =\n",
+  "uuP7rEmoVok_recherche_228.txt": "SKIP >I\nng\nBA BAH SSS ASS ALeLct\nNO ee ee\nb\nal\n>\n7 Ss\n",
+  "uuP7rEmoVok_recherche_229.txt": "© Ze Al! 03:00\nBH010} Azo}\nSs) poais7a.si0.391207 rE ;\nASX AW0j F\nSFE bomen | —\nA+7t SSQrsud.\nom a,\n415 AzO| A 81+\n61,211,420,116,547 196 ™\n",
+  "uuP7rEmoVok_recherche_230.txt": ". © 5 zt 03:00\nwAh0|0| Axio} ‘ a\n=_\" F : . .\n|\nASH ARO}\n.\noe} 291 >. 2 <\n= w\nax\nbs y\n¢ Si} 739 58,0720 Perfect Run but my acc weak.. I think easy can 198RC »\nSP ar93.44780 AIR Ba!\n\\ a|B AZ| Ake BIA 2\n6 7 @e Sain a6.si0 = re G _}\n61,211,420,116,547 196 v\nCASH] Ly\n",
+  "uuP7rEmoVok_recherche_311.txt": "now\neazy :\n712 eM Agee\n» | RISE ste | bd BAz-wO121(%)\na ( A 4,000 | ad 4 C 15% aN\nif BAz-wo1ey(%) BA2-20121(%) il\n( S 60% | _- ( S 60% |\nA7} BAeo1e &7} BAS-oHet\n| S 8,000 | and ( D 1350 | |\n® xeo0000  & 2050/20 << 7/2\niy 7 i\nPees !\n",
+  "uuP7rEmoVok_recherche_312.txt": "SH 7194\n12 84 Agee\nAIDE} She H121(%)\n\n| A 4,000 | = ( B 12% |\n\nB21-Yo1E1(%) Bayo) |\n\nGs | =e Cs =i ,\n\nEI} Bae ores waz 37}\n| S 8,000 | —_ ( E 500 |\n\n® xe00000 & 2030/20 << 5/2\n\nY ;\n",
+  "uuP7rEmoVok_recherche_313.txt": "SH 719\n12 84 Agee\nABE} SHS \\ woe aS\n( A 4,000 | = ( E 500 |\nBrey-10121(%) Baawoim) | |\n( S 60% | ed ( S 60% |\n| S7} Bae Yor ’ S7t Ale\n( S 8,000 | aad ( C 2.250 |\n® xe00000 A 200/200 =< 3/2\n: :\ni 1\n",
+  "uuP7rEmoVok_recherche_314.txt": "ai z 7\n| 84714\nE84 Ansa\n. y ZIQE} She * aa.)\nCA me = CE : =} q\n, BAM-Yo1eI%) azaworm | |\nY (s |= Cs =] ‘ts\n| 47} Bae-wolet 7} Bayer sojes\n( S 8,000 | aad ( E J\n}\n® xe00000 =A 1990/20 1/2\n",
+  "uuP7rEmoVok_recherche_315.txt": "<€ 224? > 2653 + @ 763365705 an\ni |\nBe 22K 5/5 ABMS] R24 BAS SS (SAS, ASA AS)\n= = e = ——Y-O— = ——— —\nDy OOS i) Ca “mo\nKES ya ~ \\ { Sry) OF\nSe ag | py ( ow 4) | € S 60% ra |\nVa)? A | a) TNE rs ( S 7 Sze\nNOG o' <B jy a .\\ a at .,\na “ /—@ «ooo 4 iso 7)\n",
+  "uuP7rEmoVok_recherche_316.txt": "<€ 228? > 253+ @ maxsms ae\n| i\nWE EZ 6/5 GALS] BZA BAH SH (MUS, AST UB)\nb ae | fe , aIQE} She\npee <B>) | Ca cn\nKEL . 5 } BAz-¥L0124(%)\nVn)? A | Be) as AP ( S F7t SAA Or\n. Ty . gw eo / a ] \\ >» ~ ——\nsees” a A oy, \\ BAP-ASAS| A BEt Wats 30% S7t\nWie A TEN »\nie \" \\ @ xe0000 A 1s90/20 << V2\n—— 7 2 J\n",
+  "uuP7rEmoVok_recherche_317.txt": "- 7 . ~~ . A “ 7 3 nm . it, \\ ty d ' ¥ » f\na 2, = . ic. ‘ ‘ mo Ri :\nt Sz Pus ; 7 ‘. bes: F 2 ) i <= th ;\"\nVe a aes as a LS FF\n_ * : ke : . 7 é, : y ‘ hy » , +\nbs * a —- | 7 s a)\n",
+  "uuP7rEmoVok_recherche_318.txt": "kas. . Ze | MM? a “C re\noe ‘ nae ka. . ye a AN NN \\e m,\\\n. ‘ es a Ay ; P _~ ; SS ‘Ta\nL- <p ayy sa . / >: ‘wv\n~~ # | a \\ . ~- jl REBAR Ss 1\n‘ . r = ) , ; in x y\n",
+  "uuP7rEmoVok_recherche_319.txt": "We aay a ? . ALN\n: Gi # er y \\ 7 . ALA! \\ “ oN\nORs, ly / B z° a ; : es S 4 *\n\\ ” : Pies a ' 7 bea f wo\n=) e e f . . f\n. “p & * > | iy DA .Y 4\n",
+  "uuP7rEmoVok_recherche_320.txt": "es Ze Ue aX oat /*; a7 * & a Sy iy Vif 1 S dj Ls,\nSS RAN \\ at TE a ae, \\ a\nN\\A III) |) | A\ni A He\n4 ATL ONS ae\na eee ee,\n",
+  "uuP7rEmoVok_recherche_321.txt": "/ a es el 4 a 4 5b ONG  ; e mee iT f/f. /j wy 4 ‘\\ |\n3, Tet) -$ | Won @ Ea, i Li Nf :] L \\ ’ 4)\nOe Mer 77 / Yi), wr f\nal | ah ae a agi ti iy HY f \\ \\) \\} 5\nec Bs FLA : . Y :\nVAS ag 4 7 i Meme vf 4,4\naay: ee uA) it a\nf 2} iS . . 7 ti o- 4 Toty 7 fy ‘ ‘ j, 4\naa Ape\nPH} py be Ae Ny li \\\\ LE Hl \\ , Mee\n"
  }
 }
