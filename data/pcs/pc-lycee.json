@@ -1,25 +1,21 @@
 {
   "pc": "pc-lycee",
   "role": "renfort",
-  "passage": "2026-12-15T18:01:35Z",
+  "passage": "2026-12-15T20:00:51Z",
   "semaine": "2026-12-10",
-  "traitees": 5,
-  "ecartees_sans_mode": 0,
-  "uptime_h": 49.5,
-  "fin": "2026-12-15T18:52:28Z",
-  "passage_paris": "15/12 19:01",
+  "traitees": 0,
+  "ecartees_sans_mode": 5,
+  "uptime_h": 50.7,
+  "fin": "2026-12-15T20:05:58Z",
+  "passage_paris": "15/12 21:00",
   "alertes": [
-    "fcckmS10DdI : images tri 4 partielles (budget 15 min), reprises au prochain passage",
-    "ueaC--L7nHk : images : min() iterable argument is empty",
-    "OTjP-hhNj6U : langue zh non supportée : libellés zh inconnus (aucun écran GB reconnu)",
-    "uuP7rEmoVok : images tri 4 partielles (budget 15 min), reprises au prochain passage",
-    "ygdeluGj8dc : 429 / anti-bot YouTube (téléchargement : vérification « not a bot » (cookies refusés ou expirés ?)), reportée au prochain passage",
-    "429 / anti-bot YouTube : images arrêtées pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h)"
+    "10 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
+    "IeWBY4NrppY : YouTube en pause sur le réseau (anti-bot signalé par pc-lycee, encore 17 min) ; reportée au prochain passage"
   ],
-  "file_vue": 13,
-  "verrouillees": 3,
+  "file_vue": 10,
+  "verrouillees": 2,
   "laissees": 0,
   "raison_zero": null,
-  "en_attente_disque": 10,
-  "head": "d35a5f86"
+  "en_attente_disque": 15,
+  "head": "b69ee012"
 }
