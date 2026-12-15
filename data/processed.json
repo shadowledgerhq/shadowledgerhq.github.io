@@ -18871,11 +18871,11 @@
     "first_seen": "2026-12-11",
     "updated_at": "2026-12-15",
     "last_tri": 4,
-    "status": "en_cours",
+    "status": "termine",
     "modes": [
       "poc"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "pc": {
       "tri2": "fait",
@@ -18888,11 +18888,19 @@
       "palier_suite": [],
       "results_lus": [],
       "hud_amont": [],
-      "tri3": "a_faire",
-      "date": "2026-12-11",
-      "tri4": "a_faire",
+      "tri3": "fait",
+      "date": "2026-12-15",
+      "tri4": "fait",
       "rotation": "absent",
-      "rotation_version": 11
+      "rotation_version": 11,
+      "hauteurs": [
+        128,
+        180,
+        192,
+        288,
+        384,
+        576
+      ]
     },
     "relecture": "2026-12-15",
     "relecture_manuelle": 17
