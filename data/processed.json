@@ -17431,11 +17431,11 @@
     "first_seen": "2026-12-10",
     "updated_at": "2026-12-15",
     "last_tri": 4,
-    "status": "en_cours",
+    "status": "termine",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "pc": {
       "tri2": "fait",
@@ -17453,12 +17453,13 @@
         217,
         500
       ],
-      "tri3": "a_faire",
-      "date": "2026-12-11",
+      "tri3": "fait",
+      "date": "2026-12-15",
       "essais": 1,
-      "tri4": "a_faire",
+      "tri4": "inutile",
       "rotation": "absent",
-      "rotation_version": 11
+      "rotation_version": 11,
+      "fin_dense": true
     },
     "relecture": "2026-12-15",
     "relecture_manuelle": 17
