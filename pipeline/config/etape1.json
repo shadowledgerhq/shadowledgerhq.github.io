@@ -58,7 +58,8 @@
   },
   "relectures_manuelles": {
     "_doc": "SPEC v39 §4 et v40 §8 : relectures demandées par la discussion 1, UNE FOIS par version (`processed[vid].relecture_manuelle`). `tris` : tris à refaire ; `forcer_tri4` : tri 4 complet même au-delà de `pc.images.max_minutes` et sans décision « actualités » ; `leve_rejet` : remise en_cours d'une vidéo rejetée (retirée de data/rejected) ; `dernier` : traitée après toutes les autres, jamais comptée dans « Top 10 couvert ».",
-    "version": 16,
+    "version": 17,
+    "_v17": "15/12 (objectif 100 % sûr, semaine 10/12) : vidéos sans écran Results lu ni image archivée relues avec diagnostic_auto (images gardées même à OCR vide) : Willian, Rui, Phoenix, Raju, IaMsZ (GB), SNG/Arise Nexus/Solo Player (POC, aucune image POC archivée)",
     "_v15": "09/12 : Rage Count lu par gabarits quand tesseract ne le lit pas (ib33fX1kB_Q 195, DRrkqD-fOIw 171, iveoZnBss6I 24)",
     "_v14": "09/12 : iveoZnBss6I relue : « Player's Score » avec apostrophe n'était pas reconnu (Results sans Successor, 252 s)",
     "_v13": "09/12 : iveoZnBss6I (HS Retro Gaming, Results 234-252 s lu sans score) ajoutée avec ib33fX1kB_Q et DRrkqD-fOIw ; images gardées",
@@ -74,7 +75,15 @@
     {"id": "DRrkqD-fOIw", "semaine": "2026-12-03", "tris": [3, 4]},
     {"id": "iveoZnBss6I", "semaine": "2026-12-03", "tris": [3, 4]},
     {"id": "415fGv9R0uE", "semaine": "2026-12-10", "tris": [3, 4]},
-    {"id": "jmCWHGC3sPs", "semaine": "2026-12-10", "tris": [3, 4]}
+    {"id": "jmCWHGC3sPs", "semaine": "2026-12-10", "tris": [3, 4]},
+    {"id": "uuP7rEmoVok", "semaine": "2026-12-10", "tris": [3, 4]},
+    {"id": "OTjP-hhNj6U", "semaine": "2026-12-10", "tris": [3, 4]},
+    {"id": "ygdeluGj8dc", "semaine": "2026-12-10", "tris": [3, 4]},
+    {"id": "ueaC--L7nHk", "semaine": "2026-12-10", "tris": [3, 4]},
+    {"id": "fcckmS10DdI", "semaine": "2026-12-10", "tris": [3, 4]},
+    {"id": "67kcsl2I3A8", "semaine": "2026-12-10", "tris": [3, 4]},
+    {"id": "TVCe9v_Goko", "semaine": "2026-12-10", "tris": [3, 4]},
+    {"id": "1uCqMZRiCi0", "semaine": "2026-12-10", "tris": [3, 4]}
   ]
   },
   "poc": {"_doc": "Titre citant un autre mode (mode à 4 chasseurs contre Igris/Kargalgan, notes Netmarble db/netmarble_notes.json) : note + contradiction, jamais un rejet sur le titre seul.", "autres_modes_titre": ["deep containment zone"]},
@@ -260,7 +269,7 @@
   },
   "pc": {
     "archive_results": {"actif": true, "_doc": "10/12 (objectif 100 % sûr) : images des écrans Results/record GB de TOUTE vidéo lue, publiées dans docs/essais/ocr après le passage (6 au plus par vidéo) : une amélioration de l'OCR se teste alors hors ligne sur toutes les vidéos, sans YouTube."},
-    "diagnostic_auto": {"_doc": "v54 (04/12) : images (même à OCR vide) et textes de ces vidéos gardés pendant le passage puis publiés dans docs/essais/ocr (_resume_diag.json), une fois ; retirer l'identifiant après analyse. Aucune action manuelle.", "videos": ["pqw3q_sOO9U", "JypGHz1DBZg", "qXP0zbsJjxw", "lGiP2VegAQo", "G800ZYLetno", "dBlrS78-zmA", "qQnBHDN5Rts", "CKnyudAGR8w", "w-tQkCqCdhg", "DXwhRATQRrM", "wJ6zC6RxXow", "rKg3N0mbB1s", "JFo8vlAR5ac", "ib33fX1kB_Q", "DRrkqD-fOIw", "iveoZnBss6I"]},
+    "diagnostic_auto": {"_doc": "v54 (04/12) : images (même à OCR vide) et textes de ces vidéos gardés pendant le passage puis publiés dans docs/essais/ocr (_resume_diag.json), une fois ; retirer l'identifiant après analyse. Aucune action manuelle.", "videos": ["pqw3q_sOO9U", "JypGHz1DBZg", "qXP0zbsJjxw", "lGiP2VegAQo", "G800ZYLetno", "dBlrS78-zmA", "qQnBHDN5Rts", "CKnyudAGR8w", "w-tQkCqCdhg", "DXwhRATQRrM", "wJ6zC6RxXow", "rKg3N0mbB1s", "JFo8vlAR5ac", "ib33fX1kB_Q", "DRrkqD-fOIw", "iveoZnBss6I", "uuP7rEmoVok", "OTjP-hhNj6U", "ygdeluGj8dc", "ueaC--L7nHk", "fcckmS10DdI", "67kcsl2I3A8", "TVCe9v_Goko", "1uCqMZRiCi0"]},
     "_doc": "Script du PC d'Alexis (pipeline/pc.py). geler=false tant que les tris 3-4 (OCR) ne sont pas codés : une semaine ne se gèle pas avec des scores provisoires. whisper_cmd=null : Whisper désactivé.",
     "yt_dlp": "yt-dlp",
     "sous_titres_langues": "ko.*,ja.*,en.*,fr.*,zh.*",
