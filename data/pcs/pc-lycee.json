@@ -1,21 +1,25 @@
 {
   "pc": "pc-lycee",
   "role": "renfort",
-  "passage": "2026-12-15T16:00:16Z",
+  "passage": "2026-12-15T18:01:35Z",
   "semaine": "2026-12-10",
-  "traitees": 4,
+  "traitees": 5,
   "ecartees_sans_mode": 0,
-  "uptime_h": 47.1,
-  "fin": "2026-12-15T16:27:20Z",
-  "passage_paris": "15/12 17:00",
+  "uptime_h": 49.5,
+  "fin": "2026-12-15T18:52:28Z",
+  "passage_paris": "15/12 19:01",
   "alertes": [
-    "NB29gMTRK3s : durée PT45M7S hors limite (30 min), images non traitées",
-    "IeAkegx0sis : langue de non supportée : libellés de inconnus (aucun écran GB reconnu)"
+    "fcckmS10DdI : images tri 4 partielles (budget 15 min), reprises au prochain passage",
+    "ueaC--L7nHk : images : min() iterable argument is empty",
+    "OTjP-hhNj6U : langue zh non supportée : libellés zh inconnus (aucun écran GB reconnu)",
+    "uuP7rEmoVok : images tri 4 partielles (budget 15 min), reprises au prochain passage",
+    "ygdeluGj8dc : 429 / anti-bot YouTube (téléchargement : vérification « not a bot » (cookies refusés ou expirés ?)), reportée au prochain passage",
+    "429 / anti-bot YouTube : images arrêtées pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h)"
   ],
-  "file_vue": 7,
+  "file_vue": 13,
   "verrouillees": 3,
   "laissees": 0,
   "raison_zero": null,
-  "en_attente_disque": 4,
-  "head": "d41fbfc3"
+  "en_attente_disque": 10,
+  "head": "d35a5f86"
 }
