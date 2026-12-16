@@ -13282,5 +13282,114 @@
       "contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run",
       "contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run)"
     ]
+  },
+  {
+    "video_id": "3_sCZSfaf7Y",
+    "channel_id": "UCj2aj6EQ7-iBzfM3UFSjXRg",
+    "channel_title": "AWE",
+    "published_at": "2026-12-14T15:49:22Z",
+    "lang": "es-419",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 149,
+    "stage": null,
+    "team": null,
+    "score": 2,
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "damage_exact": true,
+      "play_time": null,
+      "new_record": false,
+      "player_score": null,
+      "hunter_ranks": [
+        228879728267,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "hunter_ranks_lus": 1,
+      "n_images": 2,
+      "successor_score": null,
+      "successeur_present": false,
+      "gabarits": {
+        "player_score": [
+          8026746392515
+        ],
+        "hunter_rank_1": [
+          228879728267
+        ],
+        "hunter_rank_3": [
+          2154022916521
+        ]
+      },
+      "duree_video_s": 161,
+      "votes": {
+        "rage_count": [
+          [
+            2,
+            2
+          ]
+        ],
+        "hunter_rank_1": [
+          [
+            228879728267,
+            2
+          ]
+        ]
+      },
+      "rc_images": 2,
+      "final_images": 0,
+      "rc_t": {
+        "2": 149
+      },
+      "sequence": {
+        "rage_count": [
+          [
+            149,
+            2
+          ],
+          [
+            150,
+            2
+          ]
+        ],
+        "final_score": []
+      },
+      "par_t": [
+        [
+          149,
+          {
+            "rage_count": 2,
+            "hunter_rank_1": 228879728267
+          }
+        ],
+        [
+          150,
+          {
+            "rage_count": 2,
+            "hunter_rank_1": 228879728267
+          }
+        ]
+      ],
+      "t_debut": 149,
+      "t_fin": 150
+    },
+    "notes": [
+      "lecture fusionnée (2 images)",
+      "contrôle sans Hunter Rank : boss illisible",
+      "contrôle sans Hunter Rank : Final Score illisible",
+      "contrôle sans Hunter Rank : Play Time illisible",
+      "contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run",
+      "contrôle sans Hunter Rank : 1 Hunter Rank lu(s) (3 au moins sans HUD de fin de run)"
+    ]
   }
 ]
