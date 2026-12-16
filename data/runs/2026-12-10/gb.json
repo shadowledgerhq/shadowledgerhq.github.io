@@ -123,6 +123,67 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-10-_sS-jBjUreg",
+    "week": "2026-12-10",
+    "mode": "gb",
+    "channel_id": "UCj2aj6EQ7-iBzfM3UFSjXRg",
+    "player": "AWE",
+    "channel": "AWE",
+    "video_id": "_sS-jBjUreg",
+    "video_ids": [
+      "_sS-jBjUreg",
+      "EJ2sn4BuRqM"
+    ],
+    "published_at": "2026-12-14T19:31:35+01:00",
+    "lang": "es-419",
+    "score": {
+      "total": 377,
+      "runs": [
+        192,
+        185
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 3,
+    "notes": "écart OCR zone/image : rage_count; RC rejeté du vote (hors courbe dégâts, attendu ≈ 192) : 792; somme exacte par gabarits de chiffres : Final Score 47078002418703 (1 combinaison exacte); lecture fusionnée (7 images); RC cohérent avec les dégâts (attendu ≈ 192); somme exacte par gabarits de chiffres : Final Score 32577900176367 (1 combinaison exacte); lecture fusionnée (9 images); RC cohérent avec les dégâts (attendu ≈ 185); élément associé titre + chasseurs",
+    "runs_detail": [
+      {
+        "video_id": "_sS-jBjUreg",
+        "published_at": "2026-12-14T19:31:35+01:00",
+        "t": 207,
+        "stage": "Dargo, cuerno del mar azul",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 47078002418703,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 7,
+        "element": "fire",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 165
+      },
+      {
+        "video_id": "EJ2sn4BuRqM",
+        "published_at": "2026-12-15T01:33:21+01:00",
+        "t": 210,
+        "stage": "Dargo, cuerno del mar azul",
+        "team": null,
+        "score_source": "video-complete",
+        "exact": true,
+        "damage": 32577900176367,
+        "damage_exact": true,
+        "damage_lu": false,
+        "element": "wind",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 162
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-10-iDurRXIUBn8",
     "week": "2026-12-10",
     "mode": "gb",
@@ -147,7 +208,7 @@
     "score_source": "debut-fin",
     "exact": false,
     "confidence": "sur",
-    "rank": 3,
+    "rank": 4,
     "notes": "écart OCR zone/image : player_score; lecture fusionnée (3 images); conflit de lecture : hunter_rank_4; conflit de lecture : hunter_rank_1; RC cohérent avec les dégâts (attendu ≈ 182); run 1/2 (RC 182) : promu sûr (preuves convergentes v54) : RC 182 sur 3 images + Final Score sur 3 images + courbe RC/dégâts (attendu ≈ 183); groupe 2 d'après le Personal Record (RC égal); RC rejeté du vote (hors courbe dégâts, attendu ≈ 246) : 186; somme exacte par gabarits de chiffres : Final Score 34575274437102 (1 combinaison exacte); lecture fusionnée (5 images); RC cohérent avec les dégâts (attendu ≈ 186); élément associé titre + chasseurs; run 1/2 (RC 182) : exact : Final Score lu sur 3 images",
     "runs_detail": [
       {
@@ -206,7 +267,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 4,
+    "rank": 5,
     "notes": "écart OCR zone/image : rage_count; écart OCR zone/image : player_score; lecture fusionnée (12 images); RC cohérent avec les dégâts (attendu ≈ 196); groupe 1 d'après le Personal Record (RC égal); une seule run",
     "runs_detail": [
       {
@@ -224,50 +285,6 @@
         "element": "wind",
         "element_source": "titre+ecran",
         "hud_rage_count": 169
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-10-_sS-jBjUreg",
-    "week": "2026-12-10",
-    "mode": "gb",
-    "channel_id": "UCj2aj6EQ7-iBzfM3UFSjXRg",
-    "player": "AWE",
-    "channel": "AWE",
-    "video_id": "_sS-jBjUreg",
-    "video_ids": [
-      "_sS-jBjUreg"
-    ],
-    "published_at": "2026-12-14T19:31:35+01:00",
-    "lang": "es-419",
-    "score": {
-      "total": 192,
-      "runs": [
-        192
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "debut-fin",
-    "exact": true,
-    "confidence": "sur",
-    "rank": 5,
-    "notes": "écart OCR zone/image : rage_count; RC rejeté du vote (hors courbe dégâts, attendu ≈ 192) : 792; somme exacte par gabarits de chiffres : Final Score 47078002418703 (1 combinaison exacte); lecture fusionnée (7 images); RC cohérent avec les dégâts (attendu ≈ 192); une seule run",
-    "runs_detail": [
-      {
-        "video_id": "_sS-jBjUreg",
-        "published_at": "2026-12-14T19:31:35+01:00",
-        "t": 207,
-        "stage": "Dargo, cuerno del mar azul",
-        "team": null,
-        "score_source": "debut-fin",
-        "exact": true,
-        "damage": 47078002418703,
-        "damage_exact": true,
-        "damage_lu": true,
-        "damage_images": 7,
-        "element": "fire",
-        "element_source": "titre+ecran",
-        "hud_rage_count": 165
       }
     ]
   },
