@@ -273,3 +273,25 @@ def test_toute_la_file_garde_toutes_les_videos():
     assert len(r.ordonner(vids)) < 80      # sans le mode : la part des autres PC présents est laissée
     r.toute_la_file = True
     assert r.ordonner(vids) == vids
+
+
+def test_antibot_regime_prudent_et_pause_doublee():
+    """16/12 : un anti-bot met le réseau en régime prudent 24 h ; un 2e anti-bot dans ce délai double la pause (90 -> 180 min)."""
+    perso, lycee, h = monde()
+    assert perso.lire() and perso.regime_prudent() is None
+    assert perso.prendre_youtube() is True
+    perso.signaler_antibot()
+    assert lycee.lire()
+    assert lycee.regime_prudent() == {"max": 2, "espacement_s": 240}
+    assert lycee.verrous["youtube"]["ab_n"] == 1 and lycee.etat_youtube()[0] == "antibot"
+    h.t += 91 * 60                                    # pause de 90 min finie, régime prudent toujours actif
+    assert lycee.lire() and lycee.etat_youtube() is None and lycee.regime_prudent()
+    assert lycee.prendre_youtube() is True
+    lycee.rendre_youtube()                            # la mémoire des anti-bot survit aux écritures du jeton
+    assert perso.lire() and perso.verrous["youtube"]["ab_n"] == 1 and perso.etat_youtube()[0] == "pause"
+    lycee.lire(); lycee.signaler_antibot()
+    perso.lire()
+    assert perso.verrous["youtube"]["ab_n"] == 2 and 170 * 60 <= perso.etat_youtube()[2] <= 180 * 60
+    h.t += 25 * 3600                                  # plus d'anti-bot depuis 24 h : retour au plein régime
+    perso.lire()
+    assert perso.regime_prudent() is None

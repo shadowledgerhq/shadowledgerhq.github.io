@@ -51,7 +51,9 @@ def depuis_config(pc_cfg, racine, **kw):
                   verrou_min=pc_cfg.get("verrou_min", 90), fait_h=pc_cfg.get("verrou_fait_h", 6),
                   silence_h=pc_cfg.get("silence_principal_h", 3), lecture=pc_cfg.get("pc_lecture", "toujours"),
                   espacement_s=pc_cfg.get("espacement_youtube_s", 45), attente_s=pc_cfg.get("attente_youtube_min", 10) * 60,
-                  antibot_s=pc_cfg.get("antibot_reseau_min", 90) * 60, repartition=charger_repartition(), **kw)
+                  antibot_s=pc_cfg.get("antibot_reseau_min", 90) * 60, repartition=charger_repartition(),
+                  prudent_s=pc_cfg.get("prudent_h", 24) * 3600, prudent_max=pc_cfg.get("prudent_max_videos", 2),
+                  prudent_espacement_s=pc_cfg.get("prudent_espacement_s", 240), antibot_max_s=pc_cfg.get("antibot_reseau_max_min", 720) * 60, **kw)
 
 
 def charger_repartition():
@@ -73,9 +75,12 @@ def _cle_pc(nom):
 
 class Reseau:
     def __init__(self, racine, nom, role="principal", verrou_min=90, fait_h=6, silence_h=3, horloge=time.time, delai_s=60, lecture="toujours",
-                 espacement_s=45, attente_s=600, antibot_s=5400, dormir=time.sleep, repartition=None):
+                 espacement_s=45, attente_s=600, antibot_s=5400, dormir=time.sleep, repartition=None,
+                 prudent_s=86400, prudent_max=2, prudent_espacement_s=240, antibot_max_s=43200):
         self.racine, self.nom, self.role = racine, nom, role
         self.espacement_s, self.attente_s, self.antibot_s, self.dormir = espacement_s, attente_s, antibot_s, dormir
+        # 16/12 (TVCe9v_Goko) : après un anti-bot, régime prudent (peu de vidéos par passage, appels espacés) et pause réseau qui double
+        self.prudent_s, self.prudent_max, self.prudent_espacement_s, self.antibot_max_s = prudent_s, prudent_max, prudent_espacement_s, antibot_max_s
         self.jeton_tenu = 0          # profondeur d'imbrication du jeton YouTube (un appel yt-dlp dans un autre : un seul jeton)
         self.ttl, self.ttl_fait, self.silence = verrou_min * 60, fait_h * 3600, silence_h * 3600
         self.horloge, self.delai_s, self.lecture = horloge, delai_s, lecture
@@ -120,7 +125,8 @@ class Reseau:
             if nom.startswith("pc-"):
                 self.pcs[nom[3:]] = {"role": d.get("role"), "vu": d.get("vu", 0), "lecture": d.get("lecture", "toujours")}
             else:
-                self.verrous[nom] = {"sha": sha, "pc": d.get("pc"), "etat": d.get("etat", "en_cours"), "expire": d.get("expire", 0)}
+                self.verrous[nom] = {"sha": sha, "pc": d.get("pc"), "etat": d.get("etat", "en_cours"), "expire": d.get("expire", 0),
+                                     "ab_n": d.get("ab_n", 0), "ab_t": d.get("ab_t", 0)}
         return True
 
     # --- verrou par vidéo -----------------------------------------------------------------
@@ -171,10 +177,12 @@ class Reseau:
         return code == 0
 
     # --- jeton YouTube (un seul PC appelle yt-dlp à la fois) ---------------------------------
-    def _poser_jeton(self, etat, duree_s, ancien=None):
+    def _poser_jeton(self, etat, duree_s, ancien=None, historique=None):
         """Écrit verrou/youtube. `ancien` (sha) : comparer-et-remplacer ; None : création (refusée si un autre PC vient de le créer) ;
         "force" : écrase (ce PC tient déjà le jeton)."""
-        sha = self._commit({"pc": self.nom, "etat": etat, "expire": int(self.horloge() + duree_s)})
+        v = self.verrous.get(JETON) or {}
+        n, t = historique or (v.get("ab_n", 0), v.get("ab_t", 0))       # mémoire des anti-bot : reportée à chaque écriture du jeton
+        sha = self._commit({"pc": self.nom, "etat": etat, "expire": int(self.horloge() + duree_s), **({"ab_n": n, "ab_t": t} if n else {})})
         if not sha:
             return False
         ref = f"refs/heads/{PREFIXE}{JETON}"
@@ -214,11 +222,23 @@ class Reseau:
 
     def rendre_youtube(self):
         """Fin de l'appel yt-dlp : le jeton passe en « pause » `espacement_s` secondes (aucun PC n'appelle YouTube d'ici là)."""
-        return self._poser_jeton("pause", self.espacement_s, "force")
+        return self._poser_jeton("pause", (self.regime_prudent() or {}).get("espacement_s", self.espacement_s), "force")
+
+    def regime_prudent(self):
+        """16/12 : {"max", "espacement_s"} pendant `prudent_s` après le dernier anti-bot du réseau (mémoire dans verrou/youtube), sinon None.
+        Cause (15-16/12) : 3 passages de 5-6 téléchargements d'affilée ont chacun fini en « not a bot » ; à plein régime, après un 1er anti-bot,
+        la limite de YouTube se rouvre à chaque rafale."""
+        v = self.verrous.get(JETON) or {}
+        if v.get("ab_n") and 0 <= self.horloge() - v.get("ab_t", 0) < self.prudent_s:
+            return {"max": self.prudent_max, "espacement_s": max(self.espacement_s, self.prudent_espacement_s)}
+        return None
 
     def signaler_antibot(self):
-        """Anti-bot reçu ici : tous les PC arrêtent d'appeler YouTube pendant `antibot_s` secondes."""
-        return self._poser_jeton("antibot", self.antibot_s, "force")
+        """Anti-bot reçu ici : tous les PC arrêtent d'appeler YouTube pendant `antibot_s` secondes, doublées à chaque nouvel anti-bot
+        dans les `prudent_s` secondes (plafond `antibot_max_s`)."""
+        v = self.verrous.get(JETON) or {}
+        n = (v.get("ab_n", 0) + 1) if self.regime_prudent() else 1
+        return self._poser_jeton("antibot", min(self.antibot_s * 2 ** (n - 1), self.antibot_max_s), "force", (n, int(self.horloge())))
 
     @contextmanager
     def jeton_youtube(self, journal=lambda m: None, signaler=True):

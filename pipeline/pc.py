@@ -1874,6 +1874,11 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
         for i, v in zip(places, sorted((a_images[i] for i in places), key=ordre_rotation.index)):
             a_images[i] = v
         lim_img = ctx["img"]                                                  # --max limite aussi les images
+        if reseau and hasattr(reseau, "regime_prudent") and reseau.lire():     # 16/12 : après un anti-bot, quelques vidéos par passage seulement
+            prudent = reseau.regime_prudent()
+            if prudent and lim_img > prudent["max"]:
+                alertes.append(f"régime prudent (anti-bot récent sur le réseau) : {prudent['max']} vidéo(s) par passage, appels YouTube espacés de {prudent['espacement_s']} s")
+                lim_img = prudent["max"]
         if len(a_images) > lim_img:
             alertes.append(f"{len(a_images) - lim_img} vidéo(s) reportée(s) pour les images (limite {min(maximum, cfg_img['max_videos']) if maximum else cfg_img['max_videos']})")
         lot = a_images[:max(lim_img, 0)]
