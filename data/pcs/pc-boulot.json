@@ -1,26 +1,22 @@
 {
   "pc": "pc-boulot",
   "role": "renfort",
-  "passage": "2026-12-16T07:00:12Z",
+  "passage": "2026-12-16T11:00:19Z",
   "semaine": "2026-12-10",
-  "traitees": 6,
-  "ecartees_sans_mode": 7,
-  "uptime_h": 18.8,
-  "fin": "2026-12-16T07:18:18Z",
-  "passage_paris": "16/12 08:00",
+  "traitees": 0,
+  "ecartees_sans_mode": 0,
+  "uptime_h": 22.5,
+  "fin": "2026-12-16T11:00:28Z",
+  "passage_paris": "16/12 12:00",
   "alertes": [
     "1 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
-    "Ee3LdreJQxs : actualités : aucun écran de jeu, vidéo rejetée",
-    "bMkbDcKmwdM : actualités : aucun écran de jeu, vidéo rejetée",
-    "ueaC--L7nHk : images : min() iterable argument is empty",
-    "uuP7rEmoVok : libellés en inconnus ou écran Results absent (langue en gérée) (aucun écran GB reconnu)",
-    "TVCe9v_Goko : 429 / anti-bot YouTube (téléchargement : vérification « not a bot » (cookies refusés ou expirés ?)), reportée au prochain passage",
-    "429 / anti-bot YouTube : images arrêtées pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h)"
+    "régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s",
+    "2 vidéo(s) reportée(s) pour les images (limite 25)"
   ],
-  "file_vue": 15,
-  "verrouillees": 0,
+  "file_vue": 4,
+  "verrouillees": 2,
   "laissees": 0,
-  "raison_zero": null,
+  "raison_zero": "2 vidéo(s) déjà prises par un autre PC",
   "en_attente_disque": 3,
-  "head": "7dfaa9dd"
+  "head": "b38e02cd"
 }
