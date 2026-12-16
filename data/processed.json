@@ -20007,13 +20007,13 @@
     "channel_id": "UCVcEI6tmNRqGw3AQpFk9YxA",
     "published_at": "2026-12-11T21:15:25Z",
     "first_seen": "2026-12-13",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-16",
     "last_tri": 4,
-    "status": "en_cours",
+    "status": "termine",
     "modes": [
       "poc"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "pc": {
       "tri2": "fait",
@@ -20032,6 +20032,14 @@
         [
           440,
           499
+        ],
+        [
+          500,
+          559
+        ],
+        [
+          560,
+          591
         ]
       ],
       "hud_amont": [
@@ -20039,8 +20047,8 @@
         440
       ],
       "tri3": "fait",
-      "date": "2026-12-15",
-      "tri4": "partiel",
+      "date": "2026-12-16",
+      "tri4": "fait",
       "hauteurs": [
         144,
         180,
@@ -20052,7 +20060,6 @@
         1440,
         2160
       ],
-      "libelles_inconnus_t": [],
       "essais": 1
     },
     "relecture": "2026-12-15",
