@@ -221,6 +221,7 @@ def degats_exacts_gb(r):
     """06/12 (Alexis, SNG) : dégâts EXACTS d'une run GB = Final Score de l'écran Results contrôlé par l'arithmétique (somme Player's Score
     + 6 Hunter Rank (+ Successor) = Final Score : lecture `exact`), relevé à la main par Alexis (`data/verifications_alexis.json`), ou
     (choix d'Alexis du 06/12) Final Score de l'écran Results identique sur >= 2 images sans autre valeur lue et sans somme fausse.
+    Règle des >= 2 images : choix d'Alexis du 06/12/2026 (carte de décision), reconfirmé « Garder la règle » le 16/12/2026 (carte).
     Lu sur une seule image, déduit du HUD, du titre ou du Personal Record : PAS exact. Retourne (bool, raison si faux)."""
     dd = r.get("detail") or {}
     if r.get("damage") is None:
