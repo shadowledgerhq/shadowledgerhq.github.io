@@ -228,6 +228,50 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-10-_sS-jBjUreg",
+    "week": "2026-12-10",
+    "mode": "gb",
+    "channel_id": "UCj2aj6EQ7-iBzfM3UFSjXRg",
+    "player": "AWE",
+    "channel": "AWE",
+    "video_id": "_sS-jBjUreg",
+    "video_ids": [
+      "_sS-jBjUreg"
+    ],
+    "published_at": "2026-12-14T19:31:35+01:00",
+    "lang": "es-419",
+    "score": {
+      "total": 192,
+      "runs": [
+        192
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 5,
+    "notes": "écart OCR zone/image : rage_count; RC rejeté du vote (hors courbe dégâts, attendu ≈ 192) : 792; somme exacte par gabarits de chiffres : Final Score 47078002418703 (1 combinaison exacte); lecture fusionnée (7 images); RC cohérent avec les dégâts (attendu ≈ 192); une seule run",
+    "runs_detail": [
+      {
+        "video_id": "_sS-jBjUreg",
+        "published_at": "2026-12-14T19:31:35+01:00",
+        "t": 207,
+        "stage": "Dargo, cuerno del mar azul",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 47078002418703,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 7,
+        "element": "fire",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 165
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-10-20YuWddRiqE",
     "week": "2026-12-10",
     "mode": "gb",
@@ -250,7 +294,7 @@
     "score_source": "video-complete",
     "exact": true,
     "confidence": "sur",
-    "rank": 5,
+    "rank": 6,
     "notes": "RC rejeté du vote (inférieur au RC du HUD 158) : 8; somme exacte par gabarits de chiffres : Final Score 39581615025013 (1 combinaison exacte); lecture fusionnée (16 images); RC cohérent avec les dégâts (attendu ≈ 189); une seule run",
     "runs_detail": [
       {
@@ -293,7 +337,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 6,
+    "rank": 7,
     "notes": "écart OCR zone/image : player_score; écart OCR zone/image : stage; écart OCR zone/image : play_time; écart OCR zone/image : final_score; écart OCR zone/image : rage_count; somme exacte par gabarits de chiffres : Final Score 30909217392234 (1 combinaison exacte); lecture fusionnée (11 images); RC cohérent avec les dégâts (attendu ≈ 184); une seule run",
     "runs_detail": [
       {
@@ -337,7 +381,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 7,
+    "rank": 8,
     "notes": "publiée juste après le reset : semaine précédente ?; somme exacte par gabarits de chiffres : Final Score 21726412162808 (1 combinaison exacte); lecture fusionnée (3 images); RC cohérent avec les dégâts (attendu ≈ 178); une seule run",
     "runs_detail": [
       {
@@ -381,7 +425,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 8,
+    "rank": 9,
     "notes": "écart OCR zone/image : player_score; écart OCR zone/image : final_score; lecture fusionnée (5 images); contrôle sans Hunter Rank; chrono HUD déduit (t=236); une seule run",
     "runs_detail": [
       {
@@ -858,48 +902,6 @@
         "stage": null,
         "team": null,
         "score_source": "video-complete",
-        "exact": false,
-        "damage": null,
-        "damage_exact": null,
-        "damage_lu": false,
-        "element": null,
-        "element_source": null
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-10-3_sCZSfaf7Y",
-    "week": "2026-12-10",
-    "mode": "gb",
-    "channel_id": "UCj2aj6EQ7-iBzfM3UFSjXRg",
-    "player": "AWE",
-    "channel": "AWE",
-    "video_id": "3_sCZSfaf7Y",
-    "video_ids": [
-      "3_sCZSfaf7Y"
-    ],
-    "published_at": "2026-12-14T16:49:22+01:00",
-    "lang": "es-419",
-    "score": {
-      "total": 2,
-      "runs": [
-        2
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "lecture fusionnée (2 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score illisible; contrôle sans Hunter Rank : Play Time illisible; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 1 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); une seule run trouvée; écart improbable : à confirmer par l'écran",
-    "runs_detail": [
-      {
-        "video_id": "3_sCZSfaf7Y",
-        "published_at": "2026-12-14T16:49:22+01:00",
-        "t": 149,
-        "stage": null,
-        "team": null,
-        "score_source": "debut-fin",
         "exact": false,
         "damage": null,
         "damage_exact": null,
