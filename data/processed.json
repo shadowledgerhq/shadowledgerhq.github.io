@@ -22001,13 +22001,36 @@
     "published_at": "2026-12-14T18:31:35Z",
     "first_seen": "2026-12-16",
     "updated_at": "2026-12-16",
-    "last_tri": 1,
-    "status": "en_cours",
+    "last_tri": 4,
+    "status": "termine",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
-    "regles": 21
+    "pc_needed": false,
+    "regles": 21,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "ecran_jeu": true,
+      "hud_suite": [
+        205
+      ],
+      "palier_suite": [],
+      "results_lus": [
+        [
+          207,
+          225
+        ]
+      ],
+      "fin_dense": true,
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-16",
+      "tri4": "fait"
+    }
   },
   "8hUp8veXRzQ": {
     "week": "2026-12-10",
