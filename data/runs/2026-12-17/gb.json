@@ -19,25 +19,27 @@
       ],
       "unit": "rage_count"
     },
-    "score_source": "titre",
+    "score_source": "debut-fin",
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "score provisoire (titre) : 194 rc; une seule run trouvée; boss non contrôlé",
+    "notes": "écart OCR zone/image : player_score; écart OCR zone/image : rage_count; RC rejeté du vote (inférieur au RC du HUD 170) : 7; Final Score implausible écarté : 6, 182966, 182966653959; écart OCR zone/image : final_score; somme exacte par gabarits de chiffres : Final Score 62232586878988 (1 combinaison exacte); lecture fusionnée (10 images); conflit de lecture : successor_score; RC discordant écarté : 999 (t=231); une seule run trouvée; boss non contrôlé",
     "runs_detail": [
       {
         "video_id": "c-ClT29vmHE",
         "published_at": "2026-12-17T13:08:00+01:00",
-        "t": null,
+        "t": 228,
         "stage": null,
         "team": null,
-        "score_source": "titre",
+        "score_source": "debut-fin",
         "exact": false,
-        "damage": 62200000000000,
+        "damage": 62232586878988,
         "damage_exact": false,
-        "damage_lu": false,
-        "element": null,
-        "element_source": null
+        "damage_lu": true,
+        "damage_images": 1,
+        "element": "dark",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 168
       }
     ]
   }
