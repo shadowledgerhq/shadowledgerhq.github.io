@@ -597,5 +597,67 @@
     "notes": [
       "score provisoire (titre) : 20.706s"
     ]
+  },
+  {
+    "video_id": "9HA0Wl0BOmY",
+    "channel_id": "UCWOEmw563xHM0ZUlzZlG30A",
+    "channel_title": "LIT",
+    "published_at": "2026-12-17T15:48:35Z",
+    "lang": "en-US",
+    "mode": "bot",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": null,
+    "stage": null,
+    "team": null,
+    "score": 20.706,
+    "score_source": "miniature",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "texte_miniature": true,
+      "votes_miniature": 3,
+      "brut_miniature": "20.706"
+    },
+    "notes": [
+      "score provisoire (miniature) : 20.706"
+    ]
+  },
+  {
+    "video_id": "9HA0Wl0BOmY",
+    "channel_id": "UCWOEmw563xHM0ZUlzZlG30A",
+    "channel_title": "LIT",
+    "published_at": "2026-12-17T15:48:35Z",
+    "lang": "en-US",
+    "mode": "bot",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 47,
+    "stage": null,
+    "team": null,
+    "score": 20.706,
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "phases": [
+        3.252,
+        20.706
+      ],
+      "play_time": 20,
+      "armes_sjw_vides": true,
+      "sans_score": true
+    },
+    "notes": [
+      "contrôle BOT : écran BOT illisible (phases, chrono ou Play Time)"
+    ]
   }
 ]

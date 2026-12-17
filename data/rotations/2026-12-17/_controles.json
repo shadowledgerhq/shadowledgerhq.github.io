@@ -62,5 +62,37 @@
       false,
       "9 lecture(s) 2.422→11.119 s ; croissant False ; dernier ≤ chrono True ; phases [] (non évaluable)"
     ]
+  ],
+  "9HA0Wl0BOmY": [
+    [
+      "durée ≥ chrono − 0,5 s",
+      true,
+      "durée 31.2 s, chrono 20.706 s (×1.5)"
+    ],
+    [
+      "fin avant la composition",
+      null,
+      "fin 39.2 s, composition None s"
+    ],
+    [
+      "≥ 1 événement SJW",
+      true,
+      "4 événement(s)"
+    ],
+    [
+      "≥ 1 événement par chasseur actif identifié",
+      null,
+      "actifs identifiés [], avec événement []"
+    ],
+    [
+      "aucune recharge relancée trop tôt",
+      true,
+      "ok"
+    ],
+    [
+      "t_game croissant, ≤ chrono, phases dans la fenêtre",
+      true,
+      "11 lecture(s) 2.828→20.706 s ; croissant True ; dernier ≤ chrono True ; phases [] (non évaluable)"
+    ]
   ]
 }
