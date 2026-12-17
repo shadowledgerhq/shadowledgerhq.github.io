@@ -12,16 +12,62 @@
     "damage": null,
     "gate": null,
     "hunter_mode": null,
-    "t": null,
+    "t": 30,
     "stage": null,
     "team": null,
-    "score": 13.0,
-    "score_source": "titre",
+    "score": 603.398,
+    "score_source": "debut-fin",
     "exact": false,
     "confidence": "a_verifier",
-    "detail": {},
+    "detail": {
+      "phases": [
+        603.398
+      ],
+      "play_time": 13,
+      "armes_sjw_vides": false,
+      "sans_score": true
+    },
     "notes": [
-      "score provisoire (titre) : 13s"
+      "contrôle BOT : écran BOT illisible (phases, chrono ou Play Time)"
+    ]
+  },
+  {
+    "video_id": "YSRX0x-tGa0",
+    "channel_id": "UCFdJyPY7ZqE5WfQJAkOsRuQ",
+    "channel_title": "X SLA",
+    "published_at": "2026-12-17T10:59:08Z",
+    "lang": "ko",
+    "mode": "bot",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 32,
+    "stage": null,
+    "team": null,
+    "score": 13.525,
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "phases": [
+        3.398,
+        6.997,
+        13.525
+      ],
+      "play_time": 13,
+      "armes_sjw_vides": true,
+      "v27": true,
+      "v27_sur": true,
+      "par_t": [
+        32
+      ]
+    },
+    "notes": [
+      "boss non contrôlé",
+      "temps instable (animation ?)"
     ]
   }
 ]

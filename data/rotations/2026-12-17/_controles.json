@@ -1,0 +1,34 @@
+{
+  "YSRX0x-tGa0": [
+    [
+      "durée ≥ chrono − 0,5 s",
+      true,
+      "durée 26.0 s, chrono 13.0 s (×2.0)"
+    ],
+    [
+      "fin avant la composition",
+      null,
+      "fin 26.5 s, composition None s"
+    ],
+    [
+      "≥ 1 événement SJW",
+      true,
+      "2 événement(s)"
+    ],
+    [
+      "≥ 1 événement par chasseur actif identifié",
+      null,
+      "actifs identifiés [], avec événement []"
+    ],
+    [
+      "aucune recharge relancée trop tôt",
+      true,
+      "ok"
+    ],
+    [
+      "t_game croissant, ≤ chrono, phases dans la fenêtre",
+      false,
+      "6 lecture(s) 2.665→13.525 s ; croissant True ; dernier ≤ chrono False ; phases [] (non évaluable)"
+    ]
+  ]
+}
