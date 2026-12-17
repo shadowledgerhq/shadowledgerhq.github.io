@@ -2,7 +2,7 @@
 
 Aucun passage du PC pour cette semaine (`_rapport_pc.md` absent).
 
-- Semaine : 5 en cours (dont 2 pour le PC), 4 terminée(s), 37 rejetée(s)
+- Semaine : 3 en cours (dont 0 pour le PC), 4 terminée(s), 39 rejetée(s)
 - Classements : bot 3, gb 1
 
 ## À vérifier (4)
