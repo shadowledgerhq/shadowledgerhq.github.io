@@ -1,13 +1,16 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-17 17:01 (Paris)
+# Rapport — semaine 2026-12-17 — passage daily — 2026-12-17 18:01 (Paris)
 
 Aucun passage du PC pour cette semaine (`_rapport_pc.md` absent).
 
-- Semaine : 3 en cours (dont 0 pour le PC), 3 terminée(s), 30 rejetée(s)
-- Classements : bot 2, gb 1
+- Quota : 1560 unités
+- Ce passage : 8 vidéo(s) nouvelle(s), 2 rejetée(s), 1 score(s) provisoire(s)
+- Semaine : 11 en cours (dont 8 pour le PC), 3 terminée(s), 32 rejetée(s)
+- Classements : bot 3, gb 1
 
-## À vérifier (3)
+## À vérifier (4)
 - bot · aaaaaaaaaaaa · 13.491 · E3zOkiBGZxs · boss non contrôlé; BOT ja : temps de jeu non lu; semaine du titre incohérente : S21-1
 - bot · X SLA · 13.525 · YSRX0x-tGa0 · boss non contrôlé; temps instable (animation ?)
+- bot · LIT · 20.706 · 9HA0Wl0BOmY · score provisoire (titre) : 20.706s; boss non contrôlé
 - gb · Ahmad1195 · 194 · c-ClT29vmHE · écart OCR zone/image : player_score; écart OCR zone/image : rage_count; RC rejeté du vote (inférieur au RC du HUD 170) : 7; Final Score implausible écarté : 6, 182966, 182966653959; écart OCR zone/image : final_score; somme exacte par gabarits de chiffres : Final Score 62232586878988 (1 combinaison exacte); lecture fusionnée (10 images); conflit de lecture : successor_score; RC discordant écarté : 999 (t=231); une seule run trouvée; boss non contrôlé
 
 ## Alertes boss
