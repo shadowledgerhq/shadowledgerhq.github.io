@@ -14,4 +14,8 @@ def test_a_lire_et_terminees():
                                               "c": {"status": "rejete"}}) == ["a", "c"]
 
 def test_config_reelle():
-    assert P.a_lire({}) == ["DRrkqD-fOIw", "ib33fX1kB_Q"]
+    # la liste réelle change au fil des semaines : on vérifie sa forme, pas son contenu
+    version, videos = P.lire_config()
+    assert isinstance(version, int) and videos == list(dict.fromkeys(videos))
+    assert P.a_lire({}) == videos
+    assert P.a_lire({v: version for v in videos}) == []
