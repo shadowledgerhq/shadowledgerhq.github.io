@@ -86,10 +86,10 @@ def journal_passages():
         ajoute(jl(f"data/pcs/{pc}.json"))
         try:
             hs = subprocess.run(["git", "-C", str(R), "log", "--format=%H", "--", f"data/pcs/{pc}.json"],
-                                capture_output=True, text=True).stdout.split()
+                                capture_output=True, text=True, encoding="utf-8", errors="replace").stdout.split()
             for h in hs:
                 s = subprocess.run(["git", "-C", str(R), "show", f"{h}:data/pcs/{pc}.json"],
-                                   capture_output=True, text=True).stdout
+                                   capture_output=True, text=True, encoding="utf-8", errors="replace").stdout
                 try:
                     ajoute(json.loads(s))
                 except Exception:
@@ -216,7 +216,7 @@ def ecrire(base, now):
           "", "## Limites de mesure", "",
           f"- Journal des passages PC commencé le {now['jours_journal'][0] if now['jours_journal'] else '—'} (clone git court) : les lectures/jour d'avant ne sont pas reconstituables.",
           "- Délai = date de fin (`pc.date` ou `updated_at`) − date de publication, en jours entiers ; vidéos « termine » des semaines ≥ 10/12.",
-          "- Tests : base 17/12 mesurée en session cloud (899 passés, 1 échec : test_subprocess_utf8 ; le contrôle de 08h35 en voyait 2, autres tests). Valeur donnée par `--tests` (le contrôle du jeudi lance pytest), sinon reprise de la dernière mesure.",
+          "- Tests : base 17/12 mesurée en session cloud (900 passés après correction de test_subprocess_utf8 ; le contrôle de 08h35 en voyait 2, autres tests). Valeur donnée par `--tests` (le contrôle du jeudi lance pytest), sinon reprise de la dernière mesure.",
           "- Jours à faible activité (PC perso éteint jusqu'au 18/12) : à lire en tenant compte du réseau de PC.", ""]
     (R / "docs/TABLEAU_DE_BORD.md").write_text("\n".join(s), encoding="utf-8")
 
