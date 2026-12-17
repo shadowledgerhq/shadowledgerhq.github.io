@@ -50,3 +50,6 @@ Appliqué en plus des points 1 à 14 quand la date du jour est un **jeudi** (Par
 - Rapport court (20 lignes max ; 60 le jeudi) : OK / alerte par point, avec fichier et ligne.
 - Section finale « À signaler au chat central » : une ligne par problème (domaine, preuve, action proposée). Plus de boîtes.
 - `suivi/tache-planifiee.md` mis à jour seulement si l'état change.
+
+## Tableau de bord chiffré (17/12)
+Chaque matin, après les points ci-dessus : `python3 pipeline/tableau_bord.py` (ajouter `--tests "N passés, M échecs"` le jeudi après pytest), puis joindre `docs/TABLEAU_DE_BORD.md` à l'Excel et citer les lignes « = aucun progrès » / « ▼ pire » telles quelles dans le rapport du jour. Base figée : `data/tableau_bord_base.json` (ne pas refaire sans accord).

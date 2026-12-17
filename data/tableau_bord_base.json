@@ -1,0 +1,41 @@
+{
+ "semaine": "2026-12-17",
+ "ref_semaine": "2026-12-10",
+ "sures_ref": {
+  "gb": {
+   "sures": 8,
+   "total": 19
+  },
+  "poc": {
+   "sures": 0,
+   "total": 4
+  },
+  "bot": {
+   "sures": null,
+   "total": null
+  }
+ },
+ "file_courante": {
+  "en_cours": 24,
+  "termine": 26,
+  "rejete": 247
+ },
+ "delai_median_jours": 1.0,
+ "tests": 1,
+ "builds": {
+  "gb": [
+   0,
+   14,
+   6
+  ],
+  "poc": [
+   0,
+   2,
+   2
+  ]
+ },
+ "date_base": "2026-12-17",
+ "lues_jour": 3,
+ "antibot_jour": 6,
+ "lues_jour_note": "jour 2026-12-16 (UTC), 3 PC ; données git partielles avant le 16/12 18h"
+}
