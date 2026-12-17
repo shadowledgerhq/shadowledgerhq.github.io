@@ -67,6 +67,9 @@ jobs:
         id: slagate
         continue-on-error: true      # le forum est quand même enregistré ; l'échec est noté dans data/veille/etat.json et la veille finit en rouge
         run: python3 tools/veille_slagate.py
+      - name: Nouveautés à signaler (data/veille/nouveautes.md, lu par le contrôle de 08h30)
+        if: steps.garde.outputs.passer != 'oui'
+        run: python3 tools/nouveautes.py
       - name: Noter l'état de la veille
         if: steps.garde.outputs.passer != 'oui'
         env:

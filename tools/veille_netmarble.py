@@ -31,11 +31,37 @@ def lire(page, b):
     for x in out:
         if x["id"] not in seen: seen.add(x["id"]); res.append(x)
     return res
+TEXTES = "data/veille/textes"
+def lire_textes(page, ids_urls, limite=12):
+    """17/12 : la veille ne gardait que le titre ; le texte intégral des notes à traiter est maintenant enregistré
+    (data/veille/textes/<id>.txt) pour que l'analyse n'ait pas besoin d'ouvrir le forum (bloqué dans les threads cloud)."""
+    os.makedirs(TEXTES, exist_ok=True)
+    n = 0
+    for i, url in ids_urls:
+        f = f"{TEXTES}/{i}.txt"
+        if os.path.exists(f) or n >= limite: continue
+        try:
+            page.goto(url, wait_until="networkidle", timeout=90000); page.wait_for_timeout(5000)
+            txt = page.inner_text("body").strip()
+            if len(txt) > 200: open(f, "w", encoding="utf-8").write(url + "\n" + txt + "\n"); n += 1
+        except Exception as e:
+            print("texte non lu", i, e)
+def a_traiter_recents(jours=3):
+    """(id, url) des notes forum listées dans a_traiter.md depuis moins de `jours` jours."""
+    if not os.path.exists(RAPPORT): return []
+    lim = (datetime.date.today() - datetime.timedelta(days=jours)).isoformat()
+    out = []
+    for l in open(RAPPORT, encoding="utf-8"):
+        m = re.match(r"- (\d{4}-\d\d-\d\d) · .*\]\((https://forum\.netmarble\.com/\S+/view/\d+/(\d+))\)", l)
+        if m and m.group(1) >= lim: out.append((m.group(3), m.group(2)))
+    return out
 def main():
     kw = {"executable_path": os.environ["CHROMIUM_PATH"]} if os.environ.get("CHROMIUM_PATH") else {}
     with sync_playwright() as p:
         br = p.chromium.launch(args=["--no-sandbox"], **kw); page = br.new_page()
-        lus = [x for b in BOARDS for x in lire(page, b)]; br.close()
+        lus = [x for b in BOARDS for x in lire(page, b)]
+        nouv_ids = [(x["id"], x["url"]) for x in lus if x["id"] not in (json.load(open(ETAT, encoding="utf-8"))["notes"] if os.path.exists(ETAT) else {})]
+        lire_textes(page, nouv_ids + a_traiter_recents()); br.close()
     if not lus: print("ERREUR : aucune note lue (page changée ?)"); sys.exit(1)
     connus = json.load(open(ETAT, encoding="utf-8")) if os.path.exists(ETAT) else {"notes": {}}
     premiere = not connus["notes"]
