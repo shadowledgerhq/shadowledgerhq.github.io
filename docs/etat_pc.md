@@ -2,10 +2,10 @@
 
 **À corriger :** pc perso muet : passage de 08:00 manqué (dernier signe 12/12 00:00 (Paris)) ; sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat ; pc lycée : YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 2 v ; pc boulot : YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 2 v
 
-_Mis à jour le 17/12 10:09 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 17/12 11:01 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
-- Dernière activité : 12/12 00:00 (il y a 130 h)
+- Dernière activité : 12/12 00:00 (il y a 131 h)
 - Prochain passage attendu : 17/12 16:00 (Paris)
 - **Muet** : 17 passage(s) attendu(s) sans signe (dernier attendu 17/12 08:00) ; dernier signe 12/12 00:00 (Paris).
 - À faire sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat.
@@ -14,15 +14,15 @@ _Mis à jour le 17/12 10:09 (Paris). Page automatique : ne pas modifier. Guide :
 - Erreurs du dernier passage : aucune
 
 ## pc lycée (renfort)
-- Dernière activité : 17/12 09:00 (il y a 69 min)
-- Prochain passage attendu : 17/12 11:00 (Paris)
-- Dernier passage : début 17/12 09:00, fin 17/12 09:01 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 2 ; lues 0 ; écartées sans téléchargement 2
+- Dernière activité : 17/12 11:00 (il y a 0 min)
+- Prochain passage attendu : 17/12 13:00 (Paris)
+- Dernier passage : début 17/12 11:00, fin 17/12 11:00 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 0 ; lues 0 — rien lu : file vide (aucune vidéo à lire)
 - Erreurs du dernier passage :
   - YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
 
 ## pc boulot (renfort)
-- Dernière activité : 17/12 10:00 (il y a 9 min)
+- Dernière activité : 17/12 10:00 (il y a 61 min)
 - Prochain passage attendu : 17/12 12:00 (Paris)
 - Dernier passage : début 17/12 10:00, fin 17/12 10:08 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 2 ; lues 1 ; écartées sans téléchargement 1
