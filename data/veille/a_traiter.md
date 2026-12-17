@@ -1,6 +1,7 @@
 # Veille Netmarble : notes à traiter
 Ligne supprimée une fois la note intégrée à `patches.json`.
 
+- 2026-12-17 · **slagate.com** · [BUILD Choi Jong-In Falsehood's Sacrifice Updated 57 years ago View build →](https://www.slagate.com/builds#chasseur-81) — à vérifier (source : slagate.com)
 - 2026-12-17 · **Updates** · date non lue (à vérifier), vue le 2026-12-17 · [12/17 (Thu) Update Details](https://forum.netmarble.com/slv_en/view/14/111734) — à traiter (discussion 9)
 - 2026-12-17 · **Notices** · date non lue (à vérifier), vue le 2026-12-17 · [12/17 (Thu) In-Game Balance Adjustments Notice](https://forum.netmarble.com/slv_en/view/32/111733) — à traiter (discussion 9)
 - 2026-12-17 · **Notices** · date non lue (à vérifier), vue le 2026-12-17 · [12/17(Thu) 8 Events](https://forum.netmarble.com/slv_en/view/32/111729) — à traiter (discussion 9)
