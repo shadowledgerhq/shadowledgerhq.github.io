@@ -1,11 +1,11 @@
 # État des 3 PC (interne)
 
-**À corriger :** pc perso muet : passage de 08:00 manqué (dernier signe 12/12 00:00 (Paris)) ; sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat ; pc lycée : YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 2 v ; pc boulot muet : passage de 12:00 manqué (dernier signe 17/12 22:00 (Paris)) ; sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat
+**À corriger :** pc perso muet : passage de 08:00 manqué (dernier signe 12/12 00:00 (Paris)) ; sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat ; pc lycée : YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 2 v ; pc boulot muet : passage de 14:00 manqué (dernier signe 17/12 22:00 (Paris)) ; sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat
 
-_Mis à jour le 18/12 13:04 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 18/12 15:25 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
-- Dernière activité : 12/12 00:00 (il y a 157 h)
+- Dernière activité : 12/12 00:00 (il y a 159 h)
 - Prochain passage attendu : 18/12 16:00 (Paris)
 - **Muet** : 20 passage(s) attendu(s) sans signe (dernier attendu 18/12 08:00) ; dernier signe 12/12 00:00 (Paris).
 - À faire sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat.
@@ -14,17 +14,17 @@ _Mis à jour le 18/12 13:04 (Paris). Page automatique : ne pas modifier. Guide :
 - Erreurs du dernier passage : aucune
 
 ## pc lycée (renfort)
-- Dernière activité : 18/12 13:00 (il y a 3 min)
-- Prochain passage attendu : 18/12 15:00 (Paris)
-- Dernier passage : début 18/12 13:00, fin 18/12 13:03 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 24 ; lues 1 ; écartées sans téléchargement 1
+- Dernière activité : 18/12 15:00 (il y a 25 min)
+- Prochain passage attendu : 18/12 17:00 (Paris)
+- Dernier passage : début 18/12 15:00, fin 18/12 15:25 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 35 ; lues 1 ; écartées sans téléchargement 1
 - Erreurs du dernier passage :
   - YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
 
 ## pc boulot (renfort)
-- Dernière activité : 17/12 22:00 (il y a 15 h)
-- Prochain passage attendu : 18/12 14:00 (Paris)
-- **Muet** : 3 passage(s) attendu(s) sans signe (dernier attendu 18/12 12:00) ; dernier signe 17/12 22:00 (Paris).
+- Dernière activité : 17/12 22:00 (il y a 17 h)
+- Prochain passage attendu : 18/12 16:00 (Paris)
+- **Muet** : 4 passage(s) attendu(s) sans signe (dernier attendu 18/12 14:00) ; dernier signe 17/12 22:00 (Paris).
 - À faire sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat.
 - Dernier passage : début 17/12 22:00, fin 17/12 22:00 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 0 ; lues 0 — rien lu : file vide (aucune vidéo à lire)
@@ -33,4 +33,4 @@ _Mis à jour le 18/12 13:04 (Paris). Page automatique : ne pas modifier. Guide :
 ## Verrous
 - Vidéos en cours de lecture maintenant : 0
 - Verrous bloqués (PC éteint en route) : 0
-- Jeton YouTube : pc-lycee (pause)
+- Jeton YouTube : libre
