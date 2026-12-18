@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-18 19:22 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-18 20:04 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -9,7 +9,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Erreurs bloquantes : git : git pull : fatal: unable to access 'https://github.com/shadowledgerhq/shadowledgerhq.github.io/': Could not resolve host: github.com
 - Lancement : planificateur
 
-- Semaine : 51 en cours (dont 48 pour le PC), 7 terminée(s), 53 rejetée(s)
+- Semaine : 51 en cours (dont 47 pour le PC), 7 terminée(s), 53 rejetée(s)
 - Classements : bot 6, gb 4
 
 ## À vérifier (10)
