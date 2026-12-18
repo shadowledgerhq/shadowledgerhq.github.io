@@ -23938,13 +23938,13 @@
     "published_at": "2026-12-18T10:38:49Z",
     "first_seen": "2026-12-18",
     "updated_at": "2026-12-18",
-    "last_tri": 3,
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "gb",
       "poc"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "pc": {
       "tri2": "fait",
@@ -23952,7 +23952,6 @@
         1920,
         1080
       ],
-      "libelles_inconnus_t": [],
       "hud_suite": [],
       "palier_suite": [],
       "results_lus": [],
@@ -23988,7 +23987,8 @@
       "tri3": "fait",
       "date": "2026-12-18",
       "essais": 1,
-      "tri4": "partiel"
+      "tri4": "fait",
+      "libelles_inconnus": "en"
     }
   },
   "Oyg6XTOp75U": {
