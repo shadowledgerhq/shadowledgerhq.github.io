@@ -1,18 +1,22 @@
 {
   "pc": "pc-lycee",
   "role": "renfort",
-  "passage": "2026-12-17T20:00:45Z",
+  "passage": "2026-12-18T16:00:16Z",
   "semaine": "2026-12-17",
   "traitees": 0,
-  "ecartees_sans_mode": 0,
-  "uptime_h": 98.6,
-  "fin": "2026-12-17T20:01:09Z",
-  "passage_paris": "17/12 21:00",
-  "alertes": [],
-  "file_vue": 0,
-  "verrouillees": 0,
+  "ecartees_sans_mode": 1,
+  "uptime_h": 118.6,
+  "fin": "2026-12-18T16:01:02Z",
+  "passage_paris": "18/12 17:00",
+  "alertes": [
+    "9 vidéo(s) reportée(s) au prochain passage (limite 25)",
+    "régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s",
+    "32 vidéo(s) reportée(s) pour les images (limite 25)"
+  ],
+  "file_vue": 34,
+  "verrouillees": 1,
   "laissees": 0,
-  "raison_zero": "file vide (aucune vidéo à lire)",
-  "en_attente_disque": 0,
-  "head": "5c390fed"
+  "raison_zero": null,
+  "en_attente_disque": 33,
+  "head": "bfa2767e"
 }

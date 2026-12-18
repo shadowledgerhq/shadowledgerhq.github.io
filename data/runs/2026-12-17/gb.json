@@ -1,45 +1,169 @@
 [
   {
-    "run_id": "gb-2026-12-17-c-ClT29vmHE",
+    "run_id": "gb-2026-12-17-xtCP8sFU-sA",
     "week": "2026-12-17",
     "mode": "gb",
     "channel_id": "UCuKvtm3f62VN1_katl-WtsA",
     "player": "Ahmad1195",
     "channel": "Ahmad1195",
-    "video_id": "c-ClT29vmHE",
+    "video_id": "xtCP8sFU-sA",
     "video_ids": [
-      "c-ClT29vmHE"
+      "xtCP8sFU-sA"
     ],
-    "published_at": "2026-12-17T13:08:00+01:00",
+    "published_at": "2026-12-18T16:45:33+01:00",
     "lang": "en",
     "score": {
-      "total": 194,
+      "total": 221,
       "runs": [
-        194
+        221
       ],
       "unit": "rage_count"
     },
-    "score_source": "debut-fin",
+    "score_source": "titre",
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "écart OCR zone/image : player_score; écart OCR zone/image : rage_count; RC rejeté du vote (inférieur au RC du HUD 170) : 7; Final Score implausible écarté : 6, 182966, 182966653959; écart OCR zone/image : final_score; somme exacte par gabarits de chiffres : Final Score 62232586878988 (1 combinaison exacte); lecture fusionnée (10 images); conflit de lecture : successor_score; RC discordant écarté : 999 (t=231); une seule run trouvée; boss non contrôlé",
+    "notes": "score provisoire (titre) : 221 rc; RC cohérent avec les dégâts (attendu ≈ 221); une seule run trouvée; boss non contrôlé",
     "runs_detail": [
       {
-        "video_id": "c-ClT29vmHE",
-        "published_at": "2026-12-17T13:08:00+01:00",
-        "t": 228,
+        "video_id": "xtCP8sFU-sA",
+        "published_at": "2026-12-18T16:45:33+01:00",
+        "t": null,
         "stage": null,
         "team": null,
-        "score_source": "debut-fin",
+        "score_source": "titre",
         "exact": false,
-        "damage": 62232586878988,
+        "damage": 237000000000000,
         "damage_exact": false,
-        "damage_lu": true,
-        "damage_images": 1,
-        "element": "dark",
-        "element_source": "titre+ecran",
-        "hud_rage_count": 168
+        "damage_lu": false,
+        "element": null,
+        "element_source": null
+      }
+    ]
+  },
+  {
+    "run_id": "gb-2026-12-17-4gi_p7Gu21o",
+    "week": "2026-12-17",
+    "mode": "gb",
+    "channel_id": "UCbcA8bndQM_Z7B5Tg5PorCQ",
+    "player": "ZORO",
+    "channel": "ZORO",
+    "video_id": "4gi_p7Gu21o",
+    "video_ids": [
+      "4gi_p7Gu21o"
+    ],
+    "published_at": "2026-12-18T16:30:11+01:00",
+    "lang": "en",
+    "score": {
+      "total": 203,
+      "runs": [
+        203
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "titre",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "score provisoire (titre) : 203 RAGE; une seule run trouvée; boss non contrôlé",
+    "runs_detail": [
+      {
+        "video_id": "4gi_p7Gu21o",
+        "published_at": "2026-12-18T16:30:11+01:00",
+        "t": null,
+        "stage": null,
+        "team": null,
+        "score_source": "titre",
+        "exact": false,
+        "damage": null,
+        "damage_exact": null,
+        "damage_lu": false,
+        "element": null,
+        "element_source": null
+      }
+    ]
+  },
+  {
+    "run_id": "gb-2026-12-17-2qFTXXUryJo",
+    "week": "2026-12-17",
+    "mode": "gb",
+    "channel_id": "UCWLVs0WLW5xd7qYX8dB85Dg",
+    "player": "DVSS FF",
+    "channel": "DVSS FF",
+    "video_id": "2qFTXXUryJo",
+    "video_ids": [
+      "2qFTXXUryJo"
+    ],
+    "published_at": "2026-12-18T14:43:04+01:00",
+    "lang": "arc",
+    "score": {
+      "total": 200,
+      "runs": [
+        200
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "titre",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "score provisoire (titre) : 200 RC; RC incohérent avec les dégâts : lu 200, attendu ≈ 203; une seule run trouvée; boss non contrôlé",
+    "runs_detail": [
+      {
+        "video_id": "2qFTXXUryJo",
+        "published_at": "2026-12-18T14:43:04+01:00",
+        "t": null,
+        "stage": null,
+        "team": null,
+        "score_source": "titre",
+        "exact": false,
+        "damage": 84400000000000,
+        "damage_exact": false,
+        "damage_lu": false,
+        "element": null,
+        "element_source": null
+      }
+    ]
+  },
+  {
+    "run_id": "gb-2026-12-17-BrD0Ha2r4Ao",
+    "week": "2026-12-17",
+    "mode": "gb",
+    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
+    "player": "RaidenShadow",
+    "channel": "RaidenShadow",
+    "video_id": "BrD0Ha2r4Ao",
+    "video_ids": [
+      "BrD0Ha2r4Ao"
+    ],
+    "published_at": "2026-12-17T23:14:47+01:00",
+    "lang": "pt-BR",
+    "score": {
+      "total": 158,
+      "runs": [
+        158
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "titre",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "score provisoire (titre) : Rage: 158; RC cohérent avec les dégâts (attendu ≈ 158); une seule run trouvée; boss non contrôlé",
+    "runs_detail": [
+      {
+        "video_id": "BrD0Ha2r4Ao",
+        "published_at": "2026-12-17T23:14:47+01:00",
+        "t": null,
+        "stage": null,
+        "team": null,
+        "score_source": "titre",
+        "exact": false,
+        "damage": 6800000000000,
+        "damage_exact": false,
+        "damage_lu": false,
+        "element": null,
+        "element_source": null
       }
     ]
   }

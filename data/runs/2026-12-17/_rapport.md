@@ -1,25 +1,23 @@
-# Rapport — semaine 2026-12-17 — passage pc-daily — 2026-12-18 10:10 (Paris)
-
-- **Passage complet : non** (git : git pull : fatal: unable to access 'https://github.com/shadowledgerhq/shadowledgerhq.github.io/': Could not resolve host: github.com)
-- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
-- Erreurs bloquantes : git : git pull : fatal: unable to access 'https://github.com/shadowledgerhq/shadowledgerhq.github.io/': Could not resolve host: github.com
-- Lancement : planificateur
-
-- **Passage complet : non** (git : git pull : fatal: unable to access 'https://github.com/shadowledgerhq/shadowledgerhq.github.io/': Could not resolve host: github.com)
-- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
-- Erreurs bloquantes : git : git pull : fatal: unable to access 'https://github.com/shadowledgerhq/shadowledgerhq.github.io/': Could not resolve host: github.com
-- Lancement : planificateur
+# Rapport — semaine 2026-12-17 — passage midi — 2026-12-18 17:53 (Paris)
 
 Aucun passage du PC pour cette semaine (`_rapport_pc.md` absent).
 
-- Semaine : 3 en cours (dont 0 pour le PC), 4 terminée(s), 39 rejetée(s)
-- Classements : bot 3, gb 1
+- Quota : 1561 unités
+- Ce passage : 10 vidéo(s) nouvelle(s), 1 rejetée(s), 4 score(s) provisoire(s)
+- Semaine : 46 en cours (dont 43 pour le PC), 6 terminée(s), 51 rejetée(s)
+- Classements : bot 6, gb 4
 
-## À vérifier (4)
+## À vérifier (10)
 - bot · aaaaaaaaaaaa · 13.491 · E3zOkiBGZxs · boss non contrôlé; BOT ja : temps de jeu non lu; semaine du titre incohérente : S21-1
 - bot · X SLA · 13.525 · YSRX0x-tGa0 · boss non contrôlé; temps instable (animation ?)
+- bot · 𐐂露依Rui ルイ 𐐚 · 13.651 · xjj7qO82Gcc · score provisoire (titre) : 13.651秒; semaine du titre incohérente : S21-1; boss non contrôlé
+- bot · SNG · 15.101 · XA92VSDkb7w · score provisoire (titre) : 15,101s; boss non contrôlé
 - bot · LIT · 20.706 · 9HA0Wl0BOmY · score provisoire (titre) : 20.706s; boss non contrôlé
-- gb · Ahmad1195 · 194 · c-ClT29vmHE · écart OCR zone/image : player_score; écart OCR zone/image : rage_count; RC rejeté du vote (inférieur au RC du HUD 170) : 7; Final Score implausible écarté : 6, 182966, 182966653959; écart OCR zone/image : final_score; somme exacte par gabarits de chiffres : Final Score 62232586878988 (1 combinaison exacte); lecture fusionnée (10 images); conflit de lecture : successor_score; RC discordant écarté : 999 (t=231); une seule run trouvée; boss non contrôlé
+- bot · AWE · 27.444 · 1e3urXz4SyE · score provisoire (titre) : 27.444; boss non contrôlé
+- gb · Ahmad1195 · 221 · xtCP8sFU-sA · score provisoire (titre) : 221 rc; RC cohérent avec les dégâts (attendu ≈ 221); une seule run trouvée; boss non contrôlé
+- gb · ZORO · 203 · 4gi_p7Gu21o · score provisoire (titre) : 203 RAGE; une seule run trouvée; boss non contrôlé
+- gb · DVSS FF · 200 · 2qFTXXUryJo · score provisoire (titre) : 200 RC; RC incohérent avec les dégâts : lu 200, attendu ≈ 203; une seule run trouvée; boss non contrôlé
+- gb · RaidenShadow · 158 · BrD0Ha2r4Ao · score provisoire (titre) : Rage: 158; RC cohérent avec les dégâts (attendu ≈ 158); une seule run trouvée; boss non contrôlé
 
 ## Alertes boss
 - bot : boss non contrôlé (< 3 vidéos)
@@ -29,7 +27,7 @@ Aucun passage du PC pour cette semaine (`_rapport_pc.md` absent).
 - rien
 
 ## Semaine BOT (titre S<n>-<w>)
-- rien
+- BOT : 2 vidéos donnent S21-1 au lieu de S21-4 : référence saison_ref à corriger ?
 
 ## Erreurs et alertes
 - rien
