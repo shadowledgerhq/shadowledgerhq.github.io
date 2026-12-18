@@ -688,33 +688,6 @@
     ]
   },
   {
-    "video_id": "BrD0Ha2r4Ao",
-    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
-    "channel_title": "RaidenShadow",
-    "published_at": "2026-12-17T22:14:47Z",
-    "lang": "pt-BR",
-    "mode": "gb",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": 6800000000000,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 158,
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "damage_exact": false
-    },
-    "notes": [
-      "score provisoire (titre) : Rage: 158"
-    ]
-  },
-  {
     "video_id": "xjj7qO82Gcc",
     "channel_id": "UCpumN785NVCPhvCN-l_3FiA",
     "channel_title": "𐐂露依Rui ルイ 𐐚",
@@ -1129,6 +1102,371 @@
     },
     "notes": [
       "HUD : Boss Rage Count x157, chrono 22.14"
+    ]
+  },
+  {
+    "video_id": "BrD0Ha2r4Ao",
+    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
+    "channel_title": "RaidenShadow",
+    "published_at": "2026-12-17T22:14:47Z",
+    "lang": "pt-BR",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 20,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat_sans_chrono",
+      "hud_points": 483984853940,
+      "hud_rage_count": 63,
+      "separateur_perdu": false,
+      "elements_hud": [
+        "dark",
+        null,
+        "dark"
+      ]
+    },
+    "notes": []
+  },
+  {
+    "video_id": "BrD0Ha2r4Ao",
+    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
+    "channel_title": "RaidenShadow",
+    "published_at": "2026-12-17T22:14:47Z",
+    "lang": "pt-BR",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 6840286200258,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 220,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat",
+      "hud_points": 6840286200258,
+      "chrono_hud": 0.23,
+      "separateur_perdu": false,
+      "hud_rage_count": 130,
+      "elements_hud": [
+        "dark",
+        "dark",
+        null
+      ],
+      "t_debut": 90,
+      "t_fin": 220,
+      "elements_hud_par_t": {
+        "90": [
+          null,
+          "dark",
+          "dark"
+        ],
+        "100": [
+          "dark",
+          "dark",
+          "dark"
+        ],
+        "140": [
+          "dark",
+          null,
+          "dark"
+        ],
+        "220": [
+          "dark",
+          "dark",
+          null
+        ]
+      },
+      "damage_exact": false,
+      "damage_source": "hud"
+    },
+    "notes": [
+      "HUD : Boss Rage Count x130, chrono 0.23"
+    ]
+  },
+  {
+    "video_id": "BrD0Ha2r4Ao",
+    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
+    "channel_title": "RaidenShadow",
+    "published_at": "2026-12-17T22:14:47Z",
+    "lang": "pt-BR",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 6894604400137,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 236,
+    "stage": null,
+    "team": null,
+    "score": 158,
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "damage_exact": true,
+      "play_time": "03:00",
+      "new_record": false,
+      "player_score": 2581180733462,
+      "hunter_ranks": [
+        370376658209,
+        null,
+        1793312223598,
+        1606276094951,
+        76805997947,
+        null
+      ],
+      "hunter_ranks_lus": 4,
+      "n_images": 6,
+      "successor_score": null,
+      "successeur_present": false,
+      "gabarits": {
+        "player_score": [
+          733462,
+          2581180733462
+        ],
+        "hunter_rank_1": [
+          370376658209
+        ],
+        "hunter_rank_3": [
+          1793912229598
+        ],
+        "hunter_rank_5": [
+          227247
+        ],
+        "final_score": [
+          6854604400137
+        ]
+      },
+      "degats_texte": [
+        6800000000000
+      ],
+      "rc_texte": [
+        158
+      ],
+      "duree_video_s": 294,
+      "votes": {
+        "player_score": [
+          [
+            2581180733462,
+            5
+          ],
+          [
+            2581180793462,
+            1
+          ]
+        ],
+        "final_score": [
+          [
+            6894604400137,
+            2
+          ]
+        ],
+        "play_time": [
+          [
+            "03:00",
+            6
+          ]
+        ],
+        "hunter_rank_1": [
+          [
+            370376658209,
+            2
+          ],
+          [
+            970376658203,
+            2
+          ],
+          [
+            970376658209,
+            2
+          ]
+        ],
+        "hunter_rank_5": [
+          [
+            76805997947,
+            1
+          ]
+        ],
+        "rage_count": [
+          [
+            158,
+            1
+          ]
+        ],
+        "hunter_rank_3": [
+          [
+            1793312223598,
+            1
+          ]
+        ],
+        "hunter_rank_4": [
+          [
+            1606276094951,
+            1
+          ]
+        ]
+      },
+      "rc_images": 1,
+      "final_images": 2,
+      "rc_t": {
+        "158": 236
+      },
+      "sequence": {
+        "rage_count": [
+          [
+            236,
+            158
+          ]
+        ],
+        "final_score": [
+          [
+            230,
+            6854604400137
+          ],
+          [
+            235,
+            6854604400137
+          ],
+          [
+            237,
+            6854604400137
+          ],
+          [
+            238,
+            6894604400137
+          ],
+          [
+            239,
+            6894604400137
+          ]
+        ]
+      },
+      "par_t": [
+        [
+          230,
+          {
+            "player_score": 2581180733462,
+            "final_score": 6854604400137,
+            "play_time": "03:00",
+            "hunter_rank_1": 370376658209,
+            "hunter_rank_5": 76805997947
+          }
+        ],
+        [
+          235,
+          {
+            "player_score": 2581180733462,
+            "final_score": 6854604400137,
+            "play_time": "03:00",
+            "hunter_rank_1": 970376658203
+          }
+        ],
+        [
+          236,
+          {
+            "player_score": 2581180793462,
+            "rage_count": 158,
+            "play_time": "03:00",
+            "hunter_rank_1": 970376658203
+          }
+        ],
+        [
+          237,
+          {
+            "player_score": 2581180733462,
+            "final_score": 6854604400137,
+            "play_time": "03:00",
+            "hunter_rank_1": 370376658209,
+            "hunter_rank_3": 1793312223598
+          }
+        ],
+        [
+          238,
+          {
+            "player_score": 2581180733462,
+            "final_score": 6894604400137,
+            "play_time": "03:00",
+            "hunter_rank_1": 970376658209,
+            "hunter_rank_4": 1606276094951
+          }
+        ],
+        [
+          239,
+          {
+            "player_score": 2581180733462,
+            "final_score": 6894604400137,
+            "play_time": "03:00",
+            "hunter_rank_1": 970376658209
+          }
+        ]
+      ],
+      "t_debut": 230,
+      "t_fin": 239,
+      "elements_hud_images": [
+        [
+          "dark",
+          null,
+          "dark"
+        ],
+        [
+          null,
+          "dark",
+          "dark"
+        ],
+        [
+          "dark",
+          "dark",
+          "dark"
+        ],
+        [
+          "dark",
+          null,
+          "dark"
+        ],
+        [
+          "dark",
+          "dark",
+          null
+        ]
+      ],
+      "elements_hud": [
+        "dark",
+        "dark",
+        "dark",
+        "dark",
+        "dark",
+        "dark",
+        "dark",
+        "dark",
+        "dark",
+        "dark",
+        "dark"
+      ],
+      "hud_rage_count": 130
+    },
+    "notes": [
+      "écart OCR zone/image : rage_count",
+      "RC rejeté du vote (hors courbe dégâts, attendu ≈ 155) : 158",
+      "lecture fusionnée (6 images)",
+      "compteur animé",
+      "conflit de lecture : hunter_rank_1"
     ]
   }
 ]
