@@ -1,4 +1,9 @@
-# Rapport — semaine 2026-12-17 — passage pc-daily — 2026-12-18 08:10 (Paris)
+# Rapport — semaine 2026-12-17 — passage pc-daily — 2026-12-18 10:10 (Paris)
+
+- **Passage complet : non** (git : git pull : fatal: unable to access 'https://github.com/shadowledgerhq/shadowledgerhq.github.io/': Could not resolve host: github.com)
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : git : git pull : fatal: unable to access 'https://github.com/shadowledgerhq/shadowledgerhq.github.io/': Could not resolve host: github.com
+- Lancement : planificateur
 
 - **Passage complet : non** (git : git pull : fatal: unable to access 'https://github.com/shadowledgerhq/shadowledgerhq.github.io/': Could not resolve host: github.com)
 - Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
