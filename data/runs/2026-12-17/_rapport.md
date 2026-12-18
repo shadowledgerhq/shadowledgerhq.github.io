@@ -1,15 +1,19 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-17 21:01 (Paris)
+# Rapport — semaine 2026-12-17 — passage daily — 2026-12-18 01:35 (Paris)
 
 Aucun passage du PC pour cette semaine (`_rapport_pc.md` absent).
 
-- Semaine : 3 en cours (dont 0 pour le PC), 4 terminée(s), 39 rejetée(s)
-- Classements : bot 3, gb 1
+- Quota : 1560 unités
+- Ce passage : 11 vidéo(s) nouvelle(s), 3 rejetée(s), 3 score(s) provisoire(s)
+- Semaine : 14 en cours (dont 11 pour le PC), 4 terminée(s), 42 rejetée(s)
+- Classements : bot 4, gb 2
 
-## À vérifier (4)
+## À vérifier (6)
 - bot · aaaaaaaaaaaa · 13.491 · E3zOkiBGZxs · boss non contrôlé; BOT ja : temps de jeu non lu; semaine du titre incohérente : S21-1
 - bot · X SLA · 13.525 · YSRX0x-tGa0 · boss non contrôlé; temps instable (animation ?)
+- bot · 𐐂露依Rui ルイ 𐐚 · 13.651 · xjj7qO82Gcc · score provisoire (titre) : 13.651秒; semaine du titre incohérente : S21-1; boss non contrôlé
 - bot · LIT · 20.706 · 9HA0Wl0BOmY · score provisoire (titre) : 20.706s; boss non contrôlé
-- gb · Ahmad1195 · 194 · c-ClT29vmHE · écart OCR zone/image : player_score; écart OCR zone/image : rage_count; RC rejeté du vote (inférieur au RC du HUD 170) : 7; Final Score implausible écarté : 6, 182966, 182966653959; écart OCR zone/image : final_score; somme exacte par gabarits de chiffres : Final Score 62232586878988 (1 combinaison exacte); lecture fusionnée (10 images); conflit de lecture : successor_score; RC discordant écarté : 999 (t=231); une seule run trouvée; boss non contrôlé
+- gb · Ahmad1195 · 195 · PTZ01Jn55k0 · score provisoire (titre) : 195 rc; une seule run trouvée; boss non contrôlé
+- gb · RaidenShadow · 158 · BrD0Ha2r4Ao · score provisoire (titre) : Rage: 158; une seule run trouvée; boss non contrôlé
 
 ## Alertes boss
 - bot : boss non contrôlé (< 3 vidéos)
@@ -19,7 +23,7 @@ Aucun passage du PC pour cette semaine (`_rapport_pc.md` absent).
 - rien
 
 ## Semaine BOT (titre S<n>-<w>)
-- rien
+- BOT : 2 vidéos donnent S21-1 au lieu de S21-4 : référence saison_ref à corriger ?
 
 ## Erreurs et alertes
 - rien
