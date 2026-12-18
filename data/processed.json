@@ -23984,13 +23984,33 @@
     "published_at": "2026-12-18T13:43:04Z",
     "first_seen": "2026-12-18",
     "updated_at": "2026-12-18",
-    "last_tri": 1,
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
-    "regles": 21
+    "pc_needed": false,
+    "regles": 21,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        1280,
+        590
+      ],
+      "ecran_jeu": true,
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "fin_dense": true,
+      "balayage": true,
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-18",
+      "tri4": "fait",
+      "rotation": "absent",
+      "rotation_version": 11,
+      "libelles_inconnus": "arc"
+    }
   },
   "1AVbinBXqkY": {
     "week": "2026-12-17",
