@@ -5,7 +5,7 @@ rem  - Trouve tout seul le depot (perso, lycee, boulot), meme lance depuis un au
 rem  - Ne perd RIEN : fichiers modifies -> "git stash" ; commits locaux -> branche "sauvegarde/..." ;
 rem    fusion ou rebase a moitie fait -> annule (copie dans logs\avant_reparation_*.patch).
 rem  - Recupere origin/main par fetch + merge (pas de rebase), sinon force seulement le CODE (pipeline, outils-pc).
-rem  - Puis : modules Python, raccourci sur le Bureau, passage complet (pc.py daily).
+rem  - Puis : modules Python, passage complet (pc.py daily).
 rem  Il se recopie d'abord dans %TEMP% : la mise a jour peut donc remplacer ce fichier sans casser la fenetre.
 rem ======================================================================================================
 setlocal EnableExtensions
@@ -152,13 +152,6 @@ goto probleme
 set PYTHONIOENCODING=utf-8
 set PYTHONUTF8=1
 py -3 -m pip install --quiet --disable-pip-version-check -r requirements-pc.txt
-set "RACC="
-for /f "delims=" %%p in ('powershell -NoProfile -Command "[Environment]::GetFolderPath('Desktop')"') do set "RACC=%%p\SLA - reparer et lancer.lnk"
-if defined RACC if not exist "%RACC%" (
-  powershell -NoProfile -Command "$s = (New-Object -ComObject WScript.Shell).CreateShortcut($env:RACC); $s.TargetPath = $env:DEPOT + '\outils-pc\0_reparer_et_lancer.bat'; $s.WorkingDirectory = $env:DEPOT + '\outils-pc'; $s.Save()"
-  echo Raccourci cree sur le Bureau : "SLA - reparer et lancer"
-)
-
 echo.
 echo [6/6] Passage complet...
 py -3 pipeline\pc.py daily
