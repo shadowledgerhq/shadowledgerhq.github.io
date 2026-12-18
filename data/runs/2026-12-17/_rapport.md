@@ -1,24 +1,16 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-18 23:19 (Paris)
+# Rapport — semaine 2026-12-17 — passage pc-daily — 2026-12-19 00:00 (Paris)
 
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
-
-## Passage pc-daily — 2026-12-18 20:45 (Paris)
-
-- Top 10 couvert : non (34 vidéos candidates au top 10 restantes)
+- Top 10 couvert : non (32 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
-- Vidéos traitées ce passage : 1 · en_cours restantes : 46 (dont 42 à traiter par le PC)
+- Vidéos traitées ce passage : 0 · en_cours restantes : 45 (dont 40 à traiter par le PC)
 - Erreurs bloquantes : aucune
 - Lancement : planificateur
-- Durée du passage : 17 min
+- Durée du passage : 0 min
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
-- Sous-titres en attente : 47 avant la règle → 12 après (31 inutiles : hors sujet ou score déjà lu ; 4 rejetée(s) sur le titre)
-- Résumé GB : 1GcL9jiqHsg · aucun Results lu · pas classée
-- Résumé GB : UpX0PiG101c · aucun Results lu · pas classée
-- Résumé GB : 2qFTXXUryJo · DVSS FF · aucun Results lu · 200 RC à vérifier · score provisoire (titre) : 200 RC
-- Résumé GB : xtCP8sFU-sA · Ahmad1195 · Results lu (210-285 s) · 221 RC à vérifier · score provisoire (titre) : 221 rc
+- Sous-titres en attente : 44 avant la règle → 11 après (29 inutiles : hors sujet ou score déjà lu ; 4 rejetée(s) sur le titre)
 
-- Semaine : 49 en cours (dont 44 pour le PC), 9 terminée(s), 53 rejetée(s)
+- Semaine : 45 en cours (dont 40 pour le PC), 9 terminée(s), 57 rejetée(s)
 - Classements : bot 6, gb 4
 
 ## À vérifier (10)
@@ -44,4 +36,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - BOT : 2 vidéos donnent S21-1 au lieu de S21-4 : référence saison_ref à corriger ?
 
 ## Erreurs et alertes
-- rien
+- 29 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
+- régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
+- 9 vidéo(s) reportée(s) pour les images (limite 25)
+- 45 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
