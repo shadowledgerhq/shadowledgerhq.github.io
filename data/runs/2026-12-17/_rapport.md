@@ -1,8 +1,8 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-18 09:03 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-18 11:02 (Paris)
 
 Aucun passage du PC pour cette semaine (`_rapport_pc.md` absent).
 
-- Semaine : 23 en cours (dont 20 pour le PC), 4 terminée(s), 43 rejetée(s)
+- Semaine : 22 en cours (dont 19 pour le PC), 5 terminée(s), 43 rejetée(s)
 - Classements : bot 5, gb 2
 
 ## À vérifier (7)
