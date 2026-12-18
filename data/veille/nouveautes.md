@@ -14,3 +14,4 @@
 - [BOT 2026-12-17] YSRX0x-tGa0 à vérifier : boss non contrôlé; temps instable (animation ?)
 - [BOT 2026-12-17] xjj7qO82Gcc à vérifier : score provisoire (titre) : 13.651秒; semaine du titre incohérente : S21-1; boss non contrôlé
 - [BOT 2026-12-17] 9HA0Wl0BOmY à vérifier : score provisoire (titre) : 20.706s; boss non contrôlé
+- [BOT 2026-12-17] 1e3urXz4SyE à vérifier : score provisoire (titre) : 27.444; boss non contrôlé
