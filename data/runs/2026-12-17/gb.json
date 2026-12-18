@@ -1,5 +1,47 @@
 [
   {
+    "run_id": "gb-2026-12-17-2qFTXXUryJo",
+    "week": "2026-12-17",
+    "mode": "gb",
+    "channel_id": "UCWLVs0WLW5xd7qYX8dB85Dg",
+    "player": "DVSS FF",
+    "channel": "DVSS FF",
+    "video_id": "2qFTXXUryJo",
+    "video_ids": [
+      "2qFTXXUryJo"
+    ],
+    "published_at": "2026-12-18T14:43:04+01:00",
+    "lang": "arc",
+    "score": {
+      "total": 200,
+      "runs": [
+        200
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "titre",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "score provisoire (titre) : 200 RC; RC cohérent avec les dégâts (attendu ≈ 199); une seule run trouvée; boss non contrôlé",
+    "runs_detail": [
+      {
+        "video_id": "2qFTXXUryJo",
+        "published_at": "2026-12-18T14:43:04+01:00",
+        "t": null,
+        "stage": null,
+        "team": null,
+        "score_source": "titre",
+        "exact": false,
+        "damage": 84400000000000,
+        "damage_exact": false,
+        "damage_lu": false,
+        "element": null,
+        "element_source": null
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-17-PTZ01Jn55k0",
     "week": "2026-12-17",
     "mode": "gb",
@@ -23,7 +65,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "score provisoire (titre) : 195 rc; une seule run trouvée; boss non contrôlé",
+    "notes": "score provisoire (titre) : 195 rc; RC cohérent avec les dégâts (attendu ≈ 195); une seule run trouvée; boss non contrôlé",
     "runs_detail": [
       {
         "video_id": "PTZ01Jn55k0",
@@ -65,7 +107,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "score provisoire (titre) : Rage: 158; une seule run trouvée; boss non contrôlé",
+    "notes": "score provisoire (titre) : Rage: 158; RC incohérent avec les dégâts : lu 158, attendu ≈ 155; une seule run trouvée; boss non contrôlé",
     "runs_detail": [
       {
         "video_id": "BrD0Ha2r4Ao",
