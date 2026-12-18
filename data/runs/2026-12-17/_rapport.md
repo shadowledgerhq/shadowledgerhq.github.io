@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-18 22:06 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-18 23:03 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -18,7 +18,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : 2qFTXXUryJo · DVSS FF · aucun Results lu · 200 RC à vérifier · score provisoire (titre) : 200 RC
 - Résumé GB : xtCP8sFU-sA · Ahmad1195 · Results lu (210-285 s) · 221 RC à vérifier · score provisoire (titre) : 221 rc
 
-- Semaine : 49 en cours (dont 45 pour le PC), 9 terminée(s), 53 rejetée(s)
+- Semaine : 49 en cours (dont 44 pour le PC), 9 terminée(s), 53 rejetée(s)
 - Classements : bot 6, gb 4
 
 ## À vérifier (10)
