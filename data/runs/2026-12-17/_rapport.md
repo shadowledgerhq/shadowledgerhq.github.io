@@ -1,4 +1,8 @@
-# Rapport — semaine 2026-12-17 — passage pc-daily — 2026-12-18 20:45 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-18 21:03 (Paris)
+
+Dernier passage du PC (`_rapport_pc.md`, recopié) :
+
+## Passage pc-daily — 2026-12-18 20:45 (Paris)
 
 - Top 10 couvert : non (34 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
@@ -40,9 +44,4 @@
 - BOT : 2 vidéos donnent S21-1 au lieu de S21-4 : référence saison_ref à corriger ?
 
 ## Erreurs et alertes
-- 33 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
-- régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
-- 8 vidéo(s) reportée(s) pour les images (limite 25)
-- 1GcL9jiqHsg : images tri 4 partielles (budget 15 min), reprises au prochain passage
-- filtre avant téléchargement : 1 vidéo(s) sans mode ni score rejetée(s) sans téléchargement (iXfTK8pcHfA)
-- 46 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- rien
