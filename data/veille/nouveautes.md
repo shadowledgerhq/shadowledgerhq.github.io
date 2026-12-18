@@ -1,5 +1,7 @@
 # Nouveautés à signaler (calculé le 2026-12-18, fenêtre 2 j)
 
+- [Notices] 12/18(Fri) Data Patch and Developer Note Advance Notice (Completed) (2026-12-18) https://forum.netmarble.com/slv_en/view/32/111818
+  > ory in the Shop - To fix an issue where damage dealt to the Guild Boss 'Ant Queen' was not applying properly - To fix an issue where the monster passive [Elemental Accumulation Threshold Inc
 - [slagate.com] BUILD Choi Jong-In Falsehood's Sacrifice Updated 57 years ago View build → (2026-12-17) https://www.slagate.com/builds#chasseur-81
   > texte non enregistré (lire la notice)
 - [Updates] 12/17 (Thu) Update Details (2026-12-17) https://forum.netmarble.com/slv_en/view/14/111734
