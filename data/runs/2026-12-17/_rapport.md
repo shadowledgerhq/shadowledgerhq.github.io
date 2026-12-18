@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-19 00:01 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-19 00:07 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -14,9 +14,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
 - Sous-titres en attente : 44 avant la règle → 11 après (29 inutiles : hors sujet ou score déjà lu ; 4 rejetée(s) sur le titre)
 
-- Quota : 1562 unités
-- Ce passage : 7 vidéo(s) nouvelle(s), 1 rejetée(s), 1 score(s) provisoire(s)
-- Semaine : 52 en cours (dont 47 pour le PC), 9 terminée(s), 58 rejetée(s)
+- Semaine : 51 en cours (dont 46 pour le PC), 10 terminée(s), 58 rejetée(s)
 - Classements : bot 6, gb 4
 
 ## À vérifier (10)
@@ -26,10 +24,10 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - bot · SNG · 15.101 · XA92VSDkb7w · score provisoire (titre) : 15,101s; boss non contrôlé
 - bot · LIT · 20.706 · 9HA0Wl0BOmY · score provisoire (titre) : 20.706s; boss non contrôlé
 - bot · AWE · 27.444 · 1e3urXz4SyE · score provisoire (titre) : 27.444; boss non contrôlé
-- gb · Ahmad1195 · 221 · xtCP8sFU-sA · score provisoire (titre) : 221 rc; RC incohérent avec les dégâts : lu 221, attendu ≈ 218; une seule run trouvée; boss non contrôlé
+- gb · Ahmad1195 · 221 · xtCP8sFU-sA · score provisoire (titre) : 221 rc; RC cohérent avec les dégâts (attendu ≈ 221); une seule run trouvée; boss non contrôlé
 - gb · ZORO · 203 · 4gi_p7Gu21o · score provisoire (titre) : 203 RAGE; une seule run trouvée; boss non contrôlé
-- gb · DVSS FF · 200 · 2qFTXXUryJo · score provisoire (titre) : 200 RC; RC cohérent avec les dégâts (attendu ≈ 200); une seule run trouvée; boss non contrôlé
-- gb · RaidenShadow · 158 · BrD0Ha2r4Ao · écart OCR zone/image : rage_count; RC rejeté du vote (hors courbe dégâts, attendu ≈ 155) : 158; lecture fusionnée (6 images); compteur animé; conflit de lecture : hunter_rank_1; RC incohérent avec les dégâts : lu 158, attendu ≈ 155; une seule run trouvée; boss non contrôlé
+- gb · DVSS FF · 200 · 2qFTXXUryJo · score provisoire (titre) : 200 RC; RC incohérent avec les dégâts : lu 200, attendu ≈ 202; une seule run trouvée; boss non contrôlé
+- gb · RaidenShadow · 158 · BrD0Ha2r4Ao · écart OCR zone/image : rage_count; RC rejeté du vote (hors courbe dégâts, attendu ≈ 155) : 158; lecture fusionnée (6 images); compteur animé; conflit de lecture : hunter_rank_1; RC cohérent avec les dégâts (attendu ≈ 158); une seule run trouvée; boss non contrôlé
 
 ## Alertes boss
 - bot : boss non contrôlé (< 3 vidéos)
