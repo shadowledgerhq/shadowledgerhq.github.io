@@ -1,9 +1,7 @@
-# Rapport — semaine 2026-12-17 — passage daily — 2026-12-18 07:34 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-18 09:03 (Paris)
 
 Aucun passage du PC pour cette semaine (`_rapport_pc.md` absent).
 
-- Quota : 1560 unités
-- Ce passage : 9 vidéo(s) nouvelle(s), 1 rejetée(s), 2 score(s) provisoire(s)
 - Semaine : 23 en cours (dont 20 pour le PC), 4 terminée(s), 43 rejetée(s)
 - Classements : bot 5, gb 2
 
