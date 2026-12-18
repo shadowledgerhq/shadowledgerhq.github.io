@@ -19,7 +19,14 @@
   ],
   "team": null,
   "element": null,
-  "rules": null,
+  "rules": {
+    "week": "2026-12-17",
+    "sjw": true,
+    "sjw_skills": null,
+    "blessings": null,
+    "shadows": true,
+    "successor": null
+  },
   "status": "build_partiel",
   "confidence": "a_verifier",
   "sjw": {
@@ -400,9 +407,9 @@
   "gems": null,
   "found": {
     "sjw": true,
-    "sjw_weapons": null,
-    "sjw_artifacts": null,
-    "sjw_cores": null,
+    "sjw_weapons": false,
+    "sjw_artifacts": false,
+    "sjw_cores": false,
     "sjw_stats": null,
     "sjw_skills": null,
     "blessings": null,
@@ -572,10 +579,10 @@
     }
   ],
   "attendus": {
-    "sjw": "fac",
-    "sjw_weapons": "fac",
-    "sjw_artifacts": "fac",
-    "sjw_cores": "fac",
+    "sjw": true,
+    "sjw_weapons": true,
+    "sjw_artifacts": true,
+    "sjw_cores": true,
     "sjw_stats": "fac",
     "sjw_skills": "fac",
     "blessings": "fac",
@@ -584,14 +591,12 @@
     "artifacts": true,
     "cores": true,
     "stats": "fac",
-    "shadows": "fac",
+    "shadows": true,
     "successor": "fac"
   },
-  "plafonds": [
-    "règles bot inconnues"
-  ],
+  "plafonds": [],
   "erreurs": [],
-  "notes": "ligne non classée (score provisoire); images bot/artefacts absentes; images bot/competences absentes; images bot/benedictions absentes; shadow_1 reconnu par sa carte, icône lue : aucune (139 correspondances); shadow_2 reconnu par sa carte, icône lue : aucune (49 correspondances); shadow_3 reconnu par sa carte, icône lue : aucune (35 correspondances); successor reconnu par sa carte, icône lue : aucune (14 correspondances); compétences de SJW non lues (méthode en cours); règles bot inconnues",
+  "notes": "ligne non classée (score provisoire); images bot/artefacts absentes; images bot/competences absentes; images bot/benedictions absentes; shadow_1 reconnu par sa carte, icône lue : aucune (139 correspondances); shadow_2 reconnu par sa carte, icône lue : aucune (49 correspondances); shadow_3 reconnu par sa carte, icône lue : aucune (35 correspondances); successor reconnu par sa carte, icône lue : aucune (14 correspondances); compétences de SJW non lues (méthode en cours)",
   "sources": [
     {
       "type": "video",
