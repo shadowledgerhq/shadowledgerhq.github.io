@@ -715,31 +715,6 @@
     ]
   },
   {
-    "video_id": "xjj7qO82Gcc",
-    "channel_id": "UCpumN785NVCPhvCN-l_3FiA",
-    "channel_title": "𐐂露依Rui ルイ 𐐚",
-    "published_at": "2026-12-17T23:03:38Z",
-    "lang": "zh",
-    "mode": "bot",
-    "regles": 21,
-    "bot_season_week": "S21-1",
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 13.651,
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {},
-    "notes": [
-      "score provisoire (titre) : 13.651秒"
-    ]
-  },
-  {
     "video_id": "1e3urXz4SyE",
     "channel_id": "UCj2aj6EQ7-iBzfM3UFSjXRg",
     "channel_title": "AWE",
@@ -979,86 +954,99 @@
     ]
   },
   {
-    "video_id": "xtCP8sFU-sA",
-    "channel_id": "UCuKvtm3f62VN1_katl-WtsA",
-    "channel_title": "Ahmad1195",
-    "published_at": "2026-12-18T15:45:33Z",
-    "lang": "en",
-    "mode": "gb",
+    "video_id": "xjj7qO82Gcc",
+    "channel_id": "UCpumN785NVCPhvCN-l_3FiA",
+    "channel_title": "𐐂露依Rui ルイ 𐐚",
+    "published_at": "2026-12-17T23:03:38Z",
+    "lang": "zh",
+    "mode": "bot",
     "regles": 21,
-    "bot_season_week": null,
+    "bot_season_week": "S21-1",
     "player_ingame": null,
     "damage": null,
     "gate": null,
     "hunter_mode": null,
-    "t": 50,
+    "t": 83,
     "stage": null,
     "team": null,
-    "score": null,
-    "score_source": null,
+    "score": 13.651,
+    "score_source": "debut-fin",
     "exact": false,
     "confidence": "a_verifier",
     "detail": {
-      "ecran": "combat_sans_chrono",
-      "hud_points": 18718680079828,
-      "hud_rage_count": 144,
-      "separateur_perdu": false,
-      "elements_hud": [
-        "dark",
-        "dark",
-        "dark"
+      "phases": [
+        3.389,
+        7.111,
+        13.651
+      ],
+      "play_time": null,
+      "armes_sjw_vides": false,
+      "v27": true,
+      "v27_sur": false,
+      "par_t": [
+        83,
+        85
       ]
     },
-    "notes": []
+    "notes": [
+      "boss non contrôlé",
+      "BOT ja : temps de jeu non lu"
+    ]
   },
   {
-    "video_id": "xtCP8sFU-sA",
-    "channel_id": "UCuKvtm3f62VN1_katl-WtsA",
-    "channel_title": "Ahmad1195",
-    "published_at": "2026-12-18T15:45:33Z",
+    "video_id": "nbHQdtvLHwo",
+    "channel_id": "UCRyghiMbSKcN8axMkaIBSjg",
+    "channel_title": "Yuta",
+    "published_at": "2026-12-18T16:57:07Z",
     "lang": "en",
     "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 88000000000000,
+    "gate": null,
+    "hunter_mode": null,
+    "t": null,
+    "stage": null,
+    "team": null,
+    "score": 201,
+    "score_source": "titre",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "damage_exact": false
+    },
+    "notes": [
+      "score provisoire (titre) : 201 RC",
+      "autres candidats : RC 88"
+    ]
+  },
+  {
+    "video_id": "en_FV2u_AyE",
+    "channel_id": "UCa-6iKTRS2I5NUVZDJaYP-g",
+    "channel_title": "Kiyooo",
+    "published_at": "2026-12-17T21:25:57Z",
+    "lang": "en",
+    "mode": "poc",
     "regles": 21,
     "bot_season_week": null,
     "player_ingame": null,
     "damage": null,
     "gate": null,
     "hunter_mode": null,
-    "t": 70,
+    "t": null,
     "stage": null,
     "team": null,
-    "score": null,
-    "score_source": null,
+    "score": 18000000,
+    "score_source": "titre",
     "exact": false,
     "confidence": "a_verifier",
     "detail": {
-      "ecran": "combat",
-      "hud_points": null,
-      "chrono_hud": 126,
-      "separateur_perdu": false,
-      "hud_rage_count": 70,
-      "elements_hud": [
-        "dark",
-        "dark",
-        "dark"
-      ],
-      "t_debut": 20,
-      "t_fin": 70,
-      "elements_hud_par_t": {
-        "20": [
-          "dark",
-          "dark",
-          "dark"
-        ],
-        "70": [
-          "dark",
-          "dark",
-          "dark"
-        ]
-      }
+      "poc_texte": "palier",
+      "palier": 19
     },
     "notes": [
-      "HUD : Boss Rage Count x70, chrono 126"
+      "palier du titre : rang prudent"
     ]
   }
 ]
