@@ -24199,13 +24199,51 @@
     "published_at": "2026-12-18T14:20:37Z",
     "first_seen": "2026-12-18",
     "updated_at": "2026-12-18",
-    "last_tri": 1,
+    "last_tri": 3,
     "status": "en_cours",
     "modes": [
       "gb"
     ],
     "pc_needed": true,
-    "regles": 21
+    "regles": 21,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "libelles_inconnus_t": [],
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [
+        [
+          542,
+          602
+        ]
+      ],
+      "results_vides": [
+        [
+          102,
+          132
+        ],
+        [
+          207,
+          237
+        ],
+        [
+          411,
+          441
+        ]
+      ],
+      "fin_dense": true,
+      "hud_amont": [
+        544
+      ],
+      "tri3": "fait",
+      "date": "2026-12-18",
+      "essais": 1,
+      "tri4": "partiel"
+    }
   },
   "cG0U9-SPSIo": {
     "week": "2026-12-17",

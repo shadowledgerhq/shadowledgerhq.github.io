@@ -1468,5 +1468,276 @@
       "compteur animé",
       "conflit de lecture : hunter_rank_1"
     ]
+  },
+  {
+    "video_id": "J6GL7pEm0-Q",
+    "channel_id": "UCZ9gbw4Sb9wyLiq82VZrkXQ",
+    "channel_title": "Nomidor Leveling",
+    "published_at": "2026-12-18T14:20:37Z",
+    "lang": "es-419",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 544,
+    "stage": null,
+    "team": null,
+    "score": 404,
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "damage_exact": true,
+      "play_time": null,
+      "new_record": false,
+      "player_score": 11582269159,
+      "hunter_ranks": [
+        47392112045,
+        10315168204,
+        47392112045,
+        null,
+        1792738766,
+        null
+      ],
+      "hunter_ranks_lus": 4,
+      "n_images": 13,
+      "successor_score": null,
+      "successeur_present": false,
+      "gabarits": {
+        "player_score": [
+          11582269159
+        ],
+        "hunter_rank_1": [
+          2112114,
+          4392112045,
+          7392112045,
+          47392112045
+        ],
+        "successor_score": [
+          20283809652061
+        ],
+        "hunter_rank_6": [
+          1276319151
+        ],
+        "hunter_rank_2": [
+          10315168204
+        ],
+        "hunter_rank_3": [
+          1711,
+          4392112045,
+          7392112045
+        ],
+        "hunter_rank_5": [
+          339882559,
+          1732738766
+        ]
+      },
+      "duree_video_s": 715,
+      "votes": {
+        "player_score": [
+          [
+            11582269159,
+            1
+          ]
+        ],
+        "rage_count": [
+          [
+            15,
+            1
+          ],
+          [
+            44,
+            2
+          ],
+          [
+            404,
+            3
+          ],
+          [
+            442,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "hunter_rank_1": [
+          [
+            47392112045,
+            1
+          ]
+        ],
+        "hunter_rank_2": [
+          [
+            10315168204,
+            1
+          ],
+          [
+            10100204,
+            1
+          ]
+        ],
+        "hunter_rank_5": [
+          [
+            1792738766,
+            1
+          ]
+        ],
+        "successor_score": [
+          [
+            20283809652081,
+            1
+          ]
+        ],
+        "hunter_rank_3": [
+          [
+            47392112045,
+            1
+          ]
+        ]
+      },
+      "rc_images": 3,
+      "final_images": 0,
+      "rc_t": {
+        "404": 544,
+        "15": 542,
+        "44": 543,
+        "442": 545,
+        "2": 546,
+        "4": 548,
+        "1": 553
+      },
+      "sequence": {
+        "rage_count": [
+          [
+            542,
+            15
+          ],
+          [
+            543,
+            44
+          ],
+          [
+            544,
+            404
+          ],
+          [
+            545,
+            442
+          ],
+          [
+            547,
+            404
+          ],
+          [
+            549,
+            404
+          ],
+          [
+            551,
+            44
+          ],
+          [
+            553,
+            1
+          ]
+        ],
+        "final_score": []
+      },
+      "par_t": [
+        [
+          542,
+          {
+            "player_score": 11582269159,
+            "rage_count": 15
+          }
+        ],
+        [
+          543,
+          {
+            "rage_count": 44
+          }
+        ],
+        [
+          544,
+          {
+            "rage_count": 404
+          }
+        ],
+        [
+          545,
+          {
+            "rage_count": 442,
+            "hunter_rank_1": 47392112045,
+            "hunter_rank_2": 10315168204
+          }
+        ],
+        [
+          546,
+          {
+            "hunter_rank_5": 1792738766
+          }
+        ],
+        [
+          547,
+          {
+            "rage_count": 404
+          }
+        ],
+        [
+          548,
+          {}
+        ],
+        [
+          549,
+          {
+            "rage_count": 404
+          }
+        ],
+        [
+          550,
+          {
+            "successor_score": 20283809652081
+          }
+        ],
+        [
+          551,
+          {
+            "rage_count": 44
+          }
+        ],
+        [
+          552,
+          {
+            "hunter_rank_3": 47392112045
+          }
+        ],
+        [
+          553,
+          {
+            "rage_count": 1,
+            "hunter_rank_2": 10100204
+          }
+        ],
+        [
+          554,
+          {}
+        ]
+      ],
+      "t_debut": 542,
+      "t_fin": 554,
+      "sans_score": true
+    },
+    "notes": [
+      "écart OCR zone/image : rage_count",
+      "RC lu par gabarits de chiffres (tesseract vide)",
+      "lecture fusionnée (13 images)",
+      "conflit de lecture : rage_count",
+      "conflit de lecture : hunter_rank_2"
+    ]
   }
 ]
