@@ -1,24 +1,23 @@
 {
   "pc": "pc-lycee",
   "role": "renfort",
-  "passage": "2026-12-19T08:00:27Z",
+  "passage": "2026-12-19T10:00:30Z",
   "semaine": "2026-12-17",
-  "traitees": 0,
-  "ecartees_sans_mode": 1,
-  "uptime_h": 134.8,
-  "fin": "2026-12-19T08:08:09Z",
-  "passage_paris": "19/12 09:00",
+  "traitees": 3,
+  "ecartees_sans_mode": 9,
+  "uptime_h": 137.1,
+  "fin": "2026-12-19T10:28:54Z",
+  "passage_paris": "19/12 11:00",
   "alertes": [
-    "5 vidéo(s) reportée(s) au prochain passage (limite 25)",
-    "37 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
-    "régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s",
-    "18 vidéo(s) reportée(s) pour les images (limite 25)",
-    "J6GL7pEm0-Q : images : min() iterable argument is empty"
+    "15 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
+    "cG0U9-SPSIo : actualités : aucun écran de jeu, vidéo rejetée",
+    "Nz0Nlfpsu3o : 429 / anti-bot YouTube (téléchargement : HTTP 429 (trop de requêtes)), reportée au prochain passage",
+    "429 / anti-bot YouTube : images arrêtées pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h)"
   ],
-  "file_vue": 20,
-  "verrouillees": 0,
+  "file_vue": 19,
+  "verrouillees": 1,
   "laissees": 0,
   "raison_zero": null,
-  "en_attente_disque": 55,
-  "head": "7a41618b"
+  "en_attente_disque": 18,
+  "head": "074deeab"
 }
