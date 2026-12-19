@@ -25506,17 +25506,74 @@
     "published_at": "2026-12-19T12:25:13Z",
     "first_seen": "2026-12-19",
     "updated_at": "2026-12-19",
-    "last_tri": 1,
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "hors_sujet_probable": true,
     "notes": [
-      "actualités probables (titre)"
-    ]
+      "actualités probables (titre)",
+      "écran de score non reconnu : à vérifier"
+    ],
+    "pc": {
+      "tri2": "fait",
+      "decision_tri3": {
+        "video_min": 20.6,
+        "telechargement_s": 103
+      },
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "ecran_score_non_reconnu": true,
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "results_vides": [
+        [
+          148,
+          178
+        ],
+        [
+          223,
+          253
+        ],
+        [
+          320,
+          350
+        ],
+        [
+          357,
+          387
+        ],
+        [
+          402,
+          432
+        ],
+        [
+          509,
+          539
+        ],
+        [
+          577,
+          607
+        ],
+        [
+          641,
+          671
+        ]
+      ],
+      "fin_dense": true,
+      "balayage": true,
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-19",
+      "tri4": "fait",
+      "libelles_inconnus": "hi"
+    }
   },
   "xmdKIiwEID4": {
     "week": "2026-12-17",
