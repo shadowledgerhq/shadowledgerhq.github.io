@@ -1,8 +1,8 @@
-# Rapport — semaine 2026-12-17 — passage daily — 2026-12-20 00:23 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-20 00:56 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
-## Passage pc-daily — 2026-12-19 16:00 (Paris)
+## Passage pc-daily — 2026-12-20 00:17 (Paris)
 
 - Top 10 couvert : non (9 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
@@ -15,8 +15,6 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Sous-titres en attente : 9 avant la règle → 4 après (6 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : 1GcL9jiqHsg · aucun Results lu · pas classée
 
-- Quota : 1562 unités
-- Ce passage : 7 vidéo(s) nouvelle(s), 2 rejetée(s), 1 score(s) provisoire(s)
 - Semaine : 34 en cours (dont 17 pour le PC), 22 terminée(s), 115 rejetée(s)
 - Classements : bot 9, gb 9
 
@@ -49,7 +47,4 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
-- 8 vidéo(s) reportée(s) pour les images (limite 25)
-- 1GcL9jiqHsg : images tri 4 partielles (budget 15 min), reprises au prochain passage
-- 27 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- rien
