@@ -5811,5 +5811,51 @@
       "écart OCR zone/image : total_rage_count",
       "contrôle Personal Record : Total Rage Count ≠ somme des RC des groupes joués (ou illisible)"
     ]
+  },
+  {
+    "video_id": "4-wVIHALUc0",
+    "channel_id": "UCXTmMgefIJnkOksH7acBrXQ",
+    "channel_title": "리히온",
+    "published_at": "2026-12-19T10:19:17Z",
+    "lang": "ko",
+    "mode": "bot",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 417,
+    "stage": null,
+    "team": null,
+    "score": 13.916,
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "phases": [
+        3.197,
+        7.314,
+        13.916
+      ],
+      "play_time": 14,
+      "armes_sjw_vides": true,
+      "v27": true,
+      "v27_sur": false,
+      "par_t": [
+        417,
+        419,
+        420,
+        421,
+        423,
+        425,
+        427
+      ],
+      "sans_score": true
+    },
+    "notes": [
+      "boss non contrôlé",
+      "contrôle BOT : temps de jeu 14 ≠ dernière phase tronquée 13"
+    ]
   }
 ]
