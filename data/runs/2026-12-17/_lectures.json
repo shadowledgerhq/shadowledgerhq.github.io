@@ -216,33 +216,6 @@
     ]
   },
   {
-    "video_id": "P1LBhWkxlZc",
-    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
-    "channel_title": "RaidenShadow",
-    "published_at": "2026-12-18T13:56:25Z",
-    "lang": "pt-BR",
-    "mode": "gb",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": 2800000000000,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 144,
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "damage_exact": false
-    },
-    "notes": [
-      "score provisoire (titre) : Rage: 144"
-    ]
-  },
-  {
     "video_id": "XA92VSDkb7w",
     "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
     "channel_title": "SNG",
@@ -2775,6 +2748,311 @@
     },
     "notes": [
       "contrôle BOT : écran BOT illisible (phases, chrono ou Play Time)"
+    ]
+  },
+  {
+    "video_id": "P1LBhWkxlZc",
+    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
+    "channel_title": "RaidenShadow",
+    "published_at": "2026-12-18T13:56:25Z",
+    "lang": "pt-BR",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 80,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat_sans_chrono",
+      "hud_points": 70420967581,
+      "hud_rage_count": 79,
+      "separateur_perdu": true,
+      "elements_hud": [
+        "light",
+        "light",
+        "light"
+      ]
+    },
+    "notes": []
+  },
+  {
+    "video_id": "P1LBhWkxlZc",
+    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
+    "channel_title": "RaidenShadow",
+    "published_at": "2026-12-18T13:56:25Z",
+    "lang": "pt-BR",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 2850440549785,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 205,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat",
+      "hud_points": 2850440549785,
+      "chrono_hud": 0.37,
+      "separateur_perdu": false,
+      "hud_rage_count": null,
+      "elements_hud": [
+        "light",
+        "light",
+        "light"
+      ],
+      "t_debut": 60,
+      "t_fin": 205,
+      "elements_hud_par_t": {
+        "60": [
+          "light",
+          "light",
+          "light"
+        ],
+        "140": [
+          "light",
+          "light",
+          "light"
+        ],
+        "205": [
+          "light",
+          "light",
+          "light"
+        ]
+      },
+      "damage_exact": false,
+      "damage_source": "hud"
+    },
+    "notes": [
+      "HUD : Boss Rage Count xNone, chrono 0.37"
+    ]
+  },
+  {
+    "video_id": "P1LBhWkxlZc",
+    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
+    "channel_title": "RaidenShadow",
+    "published_at": "2026-12-18T13:56:25Z",
+    "lang": "pt-BR",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 2856880923085,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 217,
+    "stage": null,
+    "team": null,
+    "score": 144,
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "damage_exact": true,
+      "play_time": "03:00",
+      "new_record": false,
+      "player_score": 1217691554480,
+      "hunter_ranks": [
+        720804254441,
+        408351851418,
+        208457005663,
+        141985360446,
+        123507299133,
+        36083597504
+      ],
+      "hunter_ranks_lus": 6,
+      "n_images": 4,
+      "successor_score": null,
+      "successeur_present": false,
+      "gabarits": {
+        "player_score": [
+          1217691554480
+        ],
+        "hunter_rank_1": [
+          720804254441
+        ],
+        "hunter_rank_2": [
+          408351851418
+        ],
+        "hunter_rank_3": [
+          8457005663,
+          208457005663
+        ],
+        "hunter_rank_4": [
+          5360446,
+          141985360446
+        ],
+        "hunter_rank_5": [
+          123507299133
+        ],
+        "hunter_rank_6": [
+          36083597504
+        ],
+        "final_score": [
+          923085,
+          2856880923085
+        ]
+      },
+      "degats_texte": [
+        2800000000000
+      ],
+      "rc_texte": [
+        144
+      ],
+      "duree_video_s": 271,
+      "votes": {
+        "play_time": [
+          [
+            "03:00",
+            2
+          ]
+        ],
+        "hunter_rank_1": [
+          [
+            720804254441,
+            2
+          ]
+        ],
+        "hunter_rank_2": [
+          [
+            408351851418,
+            2
+          ]
+        ],
+        "hunter_rank_3": [
+          [
+            208457005663,
+            2
+          ]
+        ],
+        "hunter_rank_5": [
+          [
+            123507299133,
+            2
+          ]
+        ],
+        "hunter_rank_6": [
+          [
+            36083597504,
+            2
+          ]
+        ],
+        "rage_count": [
+          [
+            144,
+            1
+          ]
+        ]
+      },
+      "rc_images": 1,
+      "final_images": 0,
+      "rc_t": {
+        "144": 217
+      },
+      "sequence": {
+        "rage_count": [
+          [
+            217,
+            144
+          ]
+        ],
+        "final_score": []
+      },
+      "par_t": [
+        [
+          216,
+          {
+            "play_time": "03:00",
+            "hunter_rank_1": 720804254441,
+            "hunter_rank_2": 408351851418,
+            "hunter_rank_3": 208457005663,
+            "hunter_rank_5": 123507299133,
+            "hunter_rank_6": 36083597504
+          }
+        ],
+        [
+          217,
+          {
+            "rage_count": 144,
+            "play_time": "03:00",
+            "hunter_rank_1": 720804254441,
+            "hunter_rank_2": 408351851418,
+            "hunter_rank_3": 208457005663,
+            "hunter_rank_5": 123507299133,
+            "hunter_rank_6": 36083597504
+          }
+        ],
+        [
+          218,
+          {}
+        ],
+        [
+          219,
+          {}
+        ]
+      ],
+      "t_debut": 216,
+      "t_fin": 219,
+      "elements_hud_images": [
+        [
+          "light",
+          "light",
+          "light"
+        ],
+        [
+          "light",
+          "light",
+          "light"
+        ],
+        [
+          "light",
+          "light",
+          "light"
+        ],
+        [
+          "light",
+          "light",
+          "light"
+        ]
+      ],
+      "elements_hud": [
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light"
+      ],
+      "hud_rage_count": null
+    },
+    "notes": [
+      "RC rejeté du vote (tronqué par rapport au titre) : 4",
+      "RC de la zone amputé du 1er chiffre : texte entier retenu",
+      "somme exacte par gabarits de chiffres : Final Score 2856880923085 (1 combinaison exacte)",
+      "lecture fusionnée (4 images)",
+      "somme corrigée : Rage Count lu sur une seule image",
+      "contrôle sans Hunter Rank : boss illisible",
+      "contrôle sans Hunter Rank : Rage Count lu sur une seule image",
+      "contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score"
     ]
   }
 ]
