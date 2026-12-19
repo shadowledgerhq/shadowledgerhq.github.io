@@ -1,0 +1,84 @@
+{
+  "spec": 1,
+  "video_id": "PTZ01Jn55k0",
+  "week": "2026-12-17",
+  "mode": "gb",
+  "gate": null,
+  "run_id": "gb-2026-12-17-lzrY3StJMG4",
+  "runs": [
+    {
+      "run_index": 1,
+      "run_start_t": 199.0,
+      "run_end_t": 220.0,
+      "duration_s": 21.0,
+      "events": [
+        {
+          "t": 200.5,
+          "t_run": 1.5,
+          "hunter": "inconnu",
+          "slot": "tag",
+          "skill_id": null,
+          "trigger": "inconnu",
+          "cooldown_read": null,
+          "t_game": null,
+          "source": "portrait",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 204.0,
+          "t_run": 5.0,
+          "hunter": "sjw",
+          "slot": "sjw_skill_1",
+          "skill_id": null,
+          "trigger": null,
+          "cooldown_read": 44.0,
+          "t_game": null,
+          "source": "hud-recharge",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 206.0,
+          "t_run": 7.0,
+          "hunter": "inconnu",
+          "slot": "tag",
+          "skill_id": null,
+          "trigger": "inconnu",
+          "cooldown_read": null,
+          "t_game": null,
+          "source": "portrait",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 212.0,
+          "t_run": 13.0,
+          "hunter": "inconnu",
+          "slot": "tag",
+          "skill_id": null,
+          "trigger": "inconnu",
+          "cooldown_read": null,
+          "t_game": null,
+          "source": "portrait",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 217.5,
+          "t_run": 18.5,
+          "hunter": "inconnu",
+          "slot": "tag",
+          "skill_id": null,
+          "trigger": "inconnu",
+          "cooldown_read": null,
+          "t_game": null,
+          "source": "portrait",
+          "confidence": "a_verifier"
+        }
+      ],
+      "limites": [
+        "essais-precedents",
+        "chasseurs-inconnus"
+      ],
+      "sans_hud_s": 8.0,
+      "recharges_entamees": 1
+    }
+  ]
+}
