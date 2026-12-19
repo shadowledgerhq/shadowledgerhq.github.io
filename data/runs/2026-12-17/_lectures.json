@@ -3971,5 +3971,226 @@
       "Final Score implausible écarté : 101417731, 1041773152378",
       "conflit de lecture : rage_count"
     ]
+  },
+  {
+    "video_id": "nbHQdtvLHwo",
+    "channel_id": "UCRyghiMbSKcN8axMkaIBSjg",
+    "channel_title": "Yuta",
+    "published_at": "2026-12-18T16:57:07Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 221,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat",
+      "hud_points": null,
+      "chrono_hud": 3.16,
+      "separateur_perdu": false,
+      "hud_rage_count": 143,
+      "elements_hud": [
+        null,
+        null,
+        null
+      ],
+      "t_debut": 60,
+      "t_fin": 221,
+      "elements_hud_par_t": {
+        "60": [
+          null,
+          null,
+          null
+        ],
+        "70": [
+          null,
+          null,
+          null
+        ],
+        "208": [
+          null,
+          null,
+          null
+        ],
+        "221": [
+          null,
+          null,
+          null
+        ]
+      }
+    },
+    "notes": [
+      "HUD : Boss Rage Count x143, chrono 3.16"
+    ]
+  },
+  {
+    "video_id": "nbHQdtvLHwo",
+    "channel_id": "UCRyghiMbSKcN8axMkaIBSjg",
+    "channel_title": "Yuta",
+    "published_at": "2026-12-18T16:57:07Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 88,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 231,
+    "stage": null,
+    "team": null,
+    "score": 201,
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "damage_exact": true,
+      "play_time": "03:00",
+      "new_record": true,
+      "player_score": 4,
+      "hunter_ranks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "hunter_ranks_lus": 0,
+      "n_images": 3,
+      "successor_score": null,
+      "successeur_present": false,
+      "duree_video_s": 293,
+      "votes": {
+        "player_score": [
+          [
+            4,
+            1
+          ],
+          [
+            976310,
+            1
+          ],
+          [
+            27332607976310,
+            1
+          ]
+        ],
+        "final_score": [
+          [
+            88,
+            1
+          ]
+        ],
+        "rage_count": [
+          [
+            201,
+            1
+          ],
+          [
+            20,
+            1
+          ]
+        ],
+        "play_time": [
+          [
+            "03:00",
+            3
+          ]
+        ]
+      },
+      "rc_images": 1,
+      "final_images": 1,
+      "rc_t": {
+        "201": 231,
+        "20": 232
+      },
+      "sequence": {
+        "rage_count": [
+          [
+            231,
+            201
+          ],
+          [
+            232,
+            20
+          ]
+        ],
+        "final_score": [
+          [
+            231,
+            88
+          ]
+        ]
+      },
+      "par_t": [
+        [
+          231,
+          {
+            "player_score": 4,
+            "final_score": 88,
+            "rage_count": 201,
+            "play_time": "03:00"
+          }
+        ],
+        [
+          232,
+          {
+            "player_score": 976310,
+            "rage_count": 20,
+            "play_time": "03:00"
+          }
+        ],
+        [
+          234,
+          {
+            "player_score": 27332607976310,
+            "play_time": "03:00"
+          }
+        ]
+      ],
+      "t_debut": 231,
+      "t_fin": 234,
+      "sans_score": true,
+      "elements_hud_images": [
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ]
+      ],
+      "elements_hud": [],
+      "hud_rage_count": 143
+    },
+    "notes": [
+      "format non standard",
+      "lecture fusionnée (3 images)",
+      "conflit de lecture : player_score",
+      "conflit de lecture : rage_count"
+    ]
   }
 ]
