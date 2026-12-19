@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-19 08:12 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-19 09:08 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -16,15 +16,16 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : 1GcL9jiqHsg · aucun Results lu · pas classée
 
 - Semaine : 61 en cours (dont 56 pour le PC), 12 terminée(s), 59 rejetée(s)
-- Classements : bot 6, gb 4
+- Classements : bot 6, gb 5
 
-## À vérifier (9)
+## À vérifier (10)
 - bot · aaaaaaaaaaaa · 13.491 · E3zOkiBGZxs · boss non contrôlé; BOT ja : temps de jeu non lu; semaine du titre incohérente : S21-1
 - bot · X SLA · 13.525 · YSRX0x-tGa0 · boss non contrôlé; temps instable (animation ?)
 - bot · 𐐂露依Rui ルイ 𐐚 · 13.651 · xjj7qO82Gcc · boss non contrôlé; BOT ja : temps de jeu non lu; semaine du titre incohérente : S21-1
 - bot · SNG · 15.101 · XA92VSDkb7w · score provisoire (titre) : 15,101s; boss non contrôlé
 - bot · LIT · 20.706 · 9HA0Wl0BOmY · score provisoire (titre) : 20.706s; boss non contrôlé
 - bot · AWE · 27.444 · 1e3urXz4SyE · score provisoire (titre) : 27.444; boss non contrôlé
+- gb · Nomidor Leveling · 410 · J6GL7pEm0-Q · contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 1 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); une seule run trouvée; boss non contrôlé
 - gb · ZORO · 203 · 4gi_p7Gu21o · score provisoire (titre) : 203 RAGE; une seule run trouvée; boss non contrôlé
 - gb · DVSS FF · 200 · 2qFTXXUryJo · score provisoire (titre) : 200 RC; RC cohérent avec les dégâts (attendu ≈ 199); une seule run trouvée; boss non contrôlé
 - gb · RaidenShadow · 158 · BrD0Ha2r4Ao · écart OCR zone/image : rage_count; RC rejeté du vote (hors courbe dégâts, attendu ≈ 155) : 158; lecture fusionnée (6 images); compteur animé; conflit de lecture : hunter_rank_1; RC incohérent avec les dégâts : lu 158, attendu ≈ 155; une seule run trouvée; boss non contrôlé
