@@ -24481,12 +24481,12 @@
     "published_at": "2026-12-18T14:20:37Z",
     "first_seen": "2026-12-18",
     "updated_at": "2026-12-19",
-    "last_tri": 3,
-    "status": "en_cours",
+    "last_tri": 4,
+    "status": "termine",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "pc": {
       "tri2": "fait",
@@ -24494,7 +24494,6 @@
         1920,
         1080
       ],
-      "libelles_inconnus_t": [],
       "hud_suite": [],
       "palier_suite": [],
       "results_lus": [
@@ -24523,13 +24522,17 @@
       ],
       "fin_dense": true,
       "hud_amont": [
-        544
+        544,
+        510,
+        540
       ],
       "tri3": "fait",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "essais": 1,
-      "tri4": "partiel",
-      "ecran_jeu": true
+      "tri4": "fait",
+      "ecran_jeu": true,
+      "rotation": "erreur",
+      "rotation_version": 11
     }
   },
   "cG0U9-SPSIo": {
@@ -25671,9 +25674,6 @@
     ],
     "pc_needed": false,
     "regles": 21,
-    "notes": [
-      "actualités probables (titre)"
-    ],
     "pc": {
       "tri2": "fait",
       "decision_tri3": {
