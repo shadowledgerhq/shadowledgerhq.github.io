@@ -1,4 +1,8 @@
-# Rapport — semaine 2026-12-17 — passage pc-daily — 2026-12-19 16:00 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-19 16:09 (Paris)
+
+Dernier passage du PC (`_rapport_pc.md`, recopié) :
+
+## Passage pc-daily — 2026-12-19 16:00 (Paris)
 
 - Top 10 couvert : non (9 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
@@ -46,7 +50,4 @@
 - BOT : 2 vidéos donnent S21-1 au lieu de S21-4 : référence saison_ref à corriger ?
 
 ## Erreurs et alertes
-- 16 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
-- 1GcL9jiqHsg : libellés pt inconnus ou écran Results absent (langue pt gérée) (aucun écran GB reconnu)
-- filtre avant téléchargement : 3 vidéo(s) sans mode ni score rejetée(s) sans téléchargement (iXfTK8pcHfA, aCea_WVYYXM, eU8AQ9eJCjc)
-- 29 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- rien
