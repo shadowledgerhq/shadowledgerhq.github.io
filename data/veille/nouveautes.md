@@ -10,9 +10,9 @@
   > HP is below 100%, the Attack Increase effect is temporarily removed Monarch's Domain (Values Increased) The Shadow Attack within the domain increases by 40% 100% / 60% 150% / 100% 250% / 
 - [Notices] 12/17(Thu) 8 Events (2026-12-17) https://forum.netmarble.com/slv_en/view/32/111729
   > lot on the Treasure Hunt board. ​- Claimed slot rewards are removed from the list, and 1 of the remaining unclaimed rewards will appear with a 1/n rate. ※ Detailed information can be chec
-- [BOT 2026-12-17] E3zOkiBGZxs à vérifier : boss non contrôlé; BOT ja : temps de jeu non lu; semaine du titre incohérente : S21-1
+- [BOT 2026-12-17] E3zOkiBGZxs à vérifier : boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
 - [BOT 2026-12-17] YSRX0x-tGa0 à vérifier : boss non contrôlé; temps instable (animation ?)
-- [BOT 2026-12-17] xjj7qO82Gcc à vérifier : boss non contrôlé; BOT ja : temps de jeu non lu; semaine du titre incohérente : S21-1
+- [BOT 2026-12-17] xjj7qO82Gcc à vérifier : boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
 - [BOT 2026-12-17] 4-wVIHALUc0 à vérifier : score provisoire (titre) : 13초; chrono incomplet : rang prudent; boss non contrôlé
 - [BOT 2026-12-17] XA92VSDkb7w à vérifier : score provisoire (titre) : 15,101s; boss non contrôlé
 - [BOT 2026-12-17] 9HA0Wl0BOmY à vérifier : score provisoire (titre) : 20.706s; boss non contrôlé
