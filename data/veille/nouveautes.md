@@ -1,4 +1,4 @@
-# Nouveautés à signaler (calculé le 2026-12-18, fenêtre 2 j)
+# Nouveautés à signaler (calculé le 2026-12-19, fenêtre 2 j)
 
 - [Notices] 12/18(Fri) Data Patch and Developer Note Advance Notice (Completed) (2026-12-18) https://forum.netmarble.com/slv_en/view/32/111818
   > ory in the Shop - To fix an issue where damage dealt to the Guild Boss 'Ant Queen' was not applying properly - To fix an issue where the monster passive [Elemental Accumulation Threshold Inc
@@ -10,8 +10,6 @@
   > HP is below 100%, the Attack Increase effect is temporarily removed Monarch's Domain (Values Increased) The Shadow Attack within the domain increases by 40% 100% / 60% 150% / 100% 250% / 
 - [Notices] 12/17(Thu) 8 Events (2026-12-17) https://forum.netmarble.com/slv_en/view/32/111729
   > lot on the Treasure Hunt board. ​- Claimed slot rewards are removed from the list, and 1 of the remaining unclaimed rewards will appear with a 1/n rate. ※ Detailed information can be chec
-- [Notices] 12/17 (Thu) Regular Maintenance Notice (2026-12-16) https://forum.netmarble.com/slv_en/view/32/111707
-  > uble Slash] Skill Rune Revamp and Derivative Runes Added ​- Seasonal Card New Season and Mileage Display Improved ​- Gold Cost Removed for Stat Point Reset - Preset Sung Jinwoo Stat Poin … Rune Revamp and Derivative Runes Added ​- Seasonal Card New Season and Mileage Display Improved ​- Gold Cost Removed for Stat Point Reset - Preset Sung Jinwoo Stat Point Saving Feature A … l Card New Season and Mileage Display Improved ​- Gold Cost Removed for Stat Point Reset - Preset Sung Jinwoo Stat Point Saving Feature Added ​- Core Auto Limit Break Feature Added - Othe
 - [BOT 2026-12-17] E3zOkiBGZxs à vérifier : boss non contrôlé; BOT ja : temps de jeu non lu; semaine du titre incohérente : S21-1
 - [BOT 2026-12-17] YSRX0x-tGa0 à vérifier : boss non contrôlé; temps instable (animation ?)
 - [BOT 2026-12-17] xjj7qO82Gcc à vérifier : score provisoire (titre) : 13.651秒; semaine du titre incohérente : S21-1; boss non contrôlé
