@@ -1,31 +1,25 @@
-# Rapport — semaine 2026-12-17 — passage daily — 2026-12-20 00:23 (Paris)
-
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
-
-## Passage pc-daily — 2026-12-19 16:00 (Paris)
+# Rapport — semaine 2026-12-17 — passage pc-daily — 2026-12-20 00:17 (Paris)
 
 - Top 10 couvert : non (9 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
 - Vidéos traitées ce passage : 1 · en_cours restantes : 27 (dont 10 à traiter par le PC)
 - Erreurs bloquantes : aucune
 - Lancement : planificateur
-- Durée du passage : 28 min
+- Durée du passage : 37 min
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
 - Sous-titres en attente : 9 avant la règle → 4 après (6 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Conflit git résolu automatiquement
 - Résumé GB : 1GcL9jiqHsg · aucun Results lu · pas classée
 
-- Quota : 1562 unités
-- Ce passage : 7 vidéo(s) nouvelle(s), 2 rejetée(s), 1 score(s) provisoire(s)
 - Semaine : 34 en cours (dont 17 pour le PC), 22 terminée(s), 115 rejetée(s)
-- Classements : bot 9, gb 9
+- Classements : bot 8, gb 9
 
-## À vérifier (16)
+## À vérifier (15)
 - bot · aaaaaaaaaaaa · 13.491 · E3zOkiBGZxs · boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
 - bot · X SLA · 13.525 · YSRX0x-tGa0 · boss non contrôlé; temps instable (animation ?)
 - bot · 𐐂露依Rui ルイ 𐐚 · 13.651 · xjj7qO82Gcc · boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
 - bot · 리히온 · 13.0 · 4-wVIHALUc0 · score provisoire (titre) : 13초; chrono incomplet : rang prudent; boss non contrôlé
-- bot · Yuta · 14.151 · UHQGFrt-HzE · score provisoire (titre) : 14.151 sec; boss non contrôlé
 - bot · SNG · 15.101 · XA92VSDkb7w · score provisoire (titre) : 15,101s; boss non contrôlé
 - bot · LIT · 20.706 · 9HA0Wl0BOmY · score provisoire (titre) : 20.706s; boss non contrôlé
 - bot · LOST AJ · 22.934 · 9UwDG-D2oeI · boss non contrôlé; BOT ja : temps de jeu non lu
