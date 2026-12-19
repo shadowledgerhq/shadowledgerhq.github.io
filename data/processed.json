@@ -23384,7 +23384,9 @@
       ],
       "tri3": "fait",
       "date": "2026-12-19",
-      "tri4": "fait"
+      "tri4": "fait",
+      "rotation": "fait",
+      "rotation_version": 11
     }
   },
   "BrD0Ha2r4Ao": {
@@ -23887,8 +23889,7 @@
     "pc_needed": false,
     "regles": 21,
     "pc": {
-      "sous_titres": "inutile",
-      "tri2": "fait"
+      "sous_titres": "inutile"
     }
   },
   "OYtvEJ3HBTc": {
@@ -25558,7 +25559,7 @@
     "published_at": "2026-12-19T12:00:01Z",
     "first_seen": "2026-12-19",
     "updated_at": "2026-12-19",
-    "last_tri": 4,
+    "last_tri": 1,
     "status": "en_cours",
     "modes": [
       "gb"
@@ -25566,7 +25567,55 @@
     "pc_needed": true,
     "regles": 21,
     "pc": {
-      "sous_titres": "inutile"
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "results_vides": [
+        [
+          54,
+          84
+        ],
+        [
+          89,
+          119
+        ],
+        [
+          144,
+          174
+        ],
+        [
+          185,
+          215
+        ],
+        [
+          307,
+          337
+        ],
+        [
+          349,
+          379
+        ],
+        [
+          465,
+          495
+        ],
+        [
+          536,
+          566
+        ]
+      ],
+      "fin_dense": true,
+      "balayage": true,
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-19",
+      "tri4": "fait",
+      "libelles_inconnus": "en"
     }
   },
   "AHMbEPA-NPo": {
