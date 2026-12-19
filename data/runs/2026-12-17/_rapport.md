@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-19 17:08 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-19 18:10 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -24,9 +24,9 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Classements : bot 8, gb 9
 
 ## À vérifier (15)
-- bot · aaaaaaaaaaaa · 13.491 · E3zOkiBGZxs · boss non contrôlé; BOT ja : temps de jeu non lu; semaine du titre incohérente : S21-1
+- bot · aaaaaaaaaaaa · 13.491 · E3zOkiBGZxs · boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
 - bot · X SLA · 13.525 · YSRX0x-tGa0 · boss non contrôlé; temps instable (animation ?)
-- bot · 𐐂露依Rui ルイ 𐐚 · 13.651 · xjj7qO82Gcc · boss non contrôlé; BOT ja : temps de jeu non lu; semaine du titre incohérente : S21-1
+- bot · 𐐂露依Rui ルイ 𐐚 · 13.651 · xjj7qO82Gcc · boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
 - bot · 리히온 · 13.0 · 4-wVIHALUc0 · score provisoire (titre) : 13초; chrono incomplet : rang prudent; boss non contrôlé
 - bot · SNG · 15.101 · XA92VSDkb7w · score provisoire (titre) : 15,101s; boss non contrôlé
 - bot · LIT · 20.706 · 9HA0Wl0BOmY · score provisoire (titre) : 20.706s; boss non contrôlé
@@ -48,7 +48,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - nQRaPXE40rA : Personal Record seul : aucune run filmée
 
 ## Semaine BOT (titre S<n>-<w>)
-- BOT : 2 vidéos donnent S21-1 au lieu de S21-4 : référence saison_ref à corriger ?
+- rien
 
 ## Erreurs et alertes
 - rien
