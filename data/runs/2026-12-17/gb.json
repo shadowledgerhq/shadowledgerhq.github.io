@@ -25,7 +25,7 @@
     "exact": true,
     "confidence": "sur",
     "rank": 1,
-    "notes": "écart OCR zone/image : player_score; écart OCR zone/image : rage_count; écart OCR zone/image : final_score; Final Score implausible écarté : 8; somme exacte par gabarits de chiffres : Final Score 66894351371570 (1 combinaison exacte); lecture fusionnée (10 images); boss non contrôlé; RC cohérent avec les dégâts (attendu ≈ 195); groupe 1 d'après le Personal Record (RC égal); Final Score implausible écarté : 3, 5, 101417731; somme exacte par gabarits de chiffres : Final Score 101417731523778 (1 combinaison exacte); lecture fusionnée (16 images); RC discordant écarté : 8 (t=232); RC cohérent avec les dégâts (attendu ≈ 202); élément associé titre + chasseurs",
+    "notes": "écart OCR zone/image : player_score; écart OCR zone/image : rage_count; écart OCR zone/image : final_score; Final Score implausible écarté : 8; somme exacte par gabarits de chiffres : Final Score 66894351371570 (1 combinaison exacte); lecture fusionnée (10 images); boss non contrôlé; RC cohérent avec les dégâts (attendu ≈ 195); groupe 1 d'après le Personal Record (RC égal); Final Score implausible écarté : 3, 5, 101417731; somme exacte par gabarits de chiffres : Final Score 101417731523778 (1 combinaison exacte); lecture fusionnée (16 images); RC discordant écarté : 8 (t=232); RC cohérent avec les dégâts (attendu ≈ 203); élément associé titre + chasseurs",
     "runs_detail": [
       {
         "video_id": "PTZ01Jn55k0",
@@ -57,6 +57,50 @@
         "element": "light",
         "element_source": "titre+ecran",
         "hud_rage_count": 175
+      }
+    ]
+  },
+  {
+    "run_id": "gb-2026-12-17-j88otcDGx0g",
+    "week": "2026-12-17",
+    "mode": "gb",
+    "channel_id": "UCEnZSic9jYjDfGLyfRy7UgA",
+    "player": "DEFQI GAMES",
+    "channel": "DEFQI GAMES",
+    "video_id": "j88otcDGx0g",
+    "video_ids": [
+      "j88otcDGx0g"
+    ],
+    "published_at": "2026-12-19T06:30:17+01:00",
+    "lang": "en",
+    "score": {
+      "total": 206,
+      "runs": [
+        206
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 2,
+    "notes": "écart OCR zone/image : rage_count; écart OCR zone/image : player_score; écart OCR zone/image : final_score; Final Score implausible écarté : 7; somme exacte par gabarits de chiffres : Final Score 115948372767905 (1 combinaison exacte); lecture fusionnée (15 images); boss non contrôlé; RC cohérent avec les dégâts (attendu ≈ 205); une seule run",
+    "runs_detail": [
+      {
+        "video_id": "j88otcDGx0g",
+        "published_at": "2026-12-19T06:30:17+01:00",
+        "t": 1006,
+        "stage": null,
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 115948372767905,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 14,
+        "element": "dark",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 179
       }
     ]
   },
