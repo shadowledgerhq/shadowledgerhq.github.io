@@ -85,6 +85,67 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-17-BrD0Ha2r4Ao",
+    "week": "2026-12-17",
+    "mode": "gb",
+    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
+    "player": "RaidenShadow",
+    "channel": "RaidenShadow",
+    "video_id": "BrD0Ha2r4Ao",
+    "video_ids": [
+      "BrD0Ha2r4Ao",
+      "P1LBhWkxlZc"
+    ],
+    "published_at": "2026-12-17T23:14:47+01:00",
+    "lang": "pt-BR",
+    "score": {
+      "total": 302,
+      "runs": [
+        158,
+        144
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "écart OCR zone/image : rage_count; RC rejeté du vote (hors courbe dégâts, attendu ≈ 155) : 158; lecture fusionnée (6 images); compteur animé; conflit de lecture : hunter_rank_1; RC incohérent avec les dégâts : lu 158, attendu ≈ 155; RC rejeté du vote (tronqué par rapport au titre) : 4; RC de la zone amputé du 1er chiffre : texte entier retenu; somme exacte par gabarits de chiffres : Final Score 2856880923085 (1 combinaison exacte); lecture fusionnée (4 images); somme corrigée : Rage Count lu sur une seule image; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; RC incohérent avec les dégâts : lu 144, attendu ≈ 139; élément associé titre + chasseurs; boss non contrôlé",
+    "runs_detail": [
+      {
+        "video_id": "BrD0Ha2r4Ao",
+        "published_at": "2026-12-17T23:14:47+01:00",
+        "t": 236,
+        "stage": null,
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": false,
+        "damage": 6894604400137,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 2,
+        "element": "dark",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 130
+      },
+      {
+        "video_id": "P1LBhWkxlZc",
+        "published_at": "2026-12-18T14:56:25+01:00",
+        "t": 217,
+        "stage": null,
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": false,
+        "damage": 2856880923085,
+        "damage_exact": false,
+        "damage_lu": false,
+        "element": "light",
+        "element_source": "titre+ecran",
+        "hud_rage_count": null
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-17-4gi_p7Gu21o",
     "week": "2026-12-17",
     "mode": "gb",
@@ -166,50 +227,6 @@
         "damage_lu": false,
         "element": null,
         "element_source": null
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-17-BrD0Ha2r4Ao",
-    "week": "2026-12-17",
-    "mode": "gb",
-    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
-    "player": "RaidenShadow",
-    "channel": "RaidenShadow",
-    "video_id": "BrD0Ha2r4Ao",
-    "video_ids": [
-      "BrD0Ha2r4Ao"
-    ],
-    "published_at": "2026-12-17T23:14:47+01:00",
-    "lang": "pt-BR",
-    "score": {
-      "total": 158,
-      "runs": [
-        158
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "écart OCR zone/image : rage_count; RC rejeté du vote (hors courbe dégâts, attendu ≈ 155) : 158; lecture fusionnée (6 images); compteur animé; conflit de lecture : hunter_rank_1; RC incohérent avec les dégâts : lu 158, attendu ≈ 155; une seule run trouvée; boss non contrôlé",
-    "runs_detail": [
-      {
-        "video_id": "BrD0Ha2r4Ao",
-        "published_at": "2026-12-17T23:14:47+01:00",
-        "t": 236,
-        "stage": null,
-        "team": null,
-        "score_source": "debut-fin",
-        "exact": false,
-        "damage": 6894604400137,
-        "damage_exact": true,
-        "damage_lu": true,
-        "damage_images": 2,
-        "element": "dark",
-        "element_source": "titre+ecran",
-        "hud_rage_count": 130
       }
     ]
   }
