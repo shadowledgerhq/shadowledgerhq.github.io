@@ -25,7 +25,7 @@
     "exact": true,
     "confidence": "sur",
     "rank": 1,
-    "notes": "écart OCR zone/image : player_score; écart OCR zone/image : rage_count; écart OCR zone/image : final_score; Final Score implausible écarté : 8; somme exacte par gabarits de chiffres : Final Score 66894351371570 (1 combinaison exacte); lecture fusionnée (10 images); boss non contrôlé; RC cohérent avec les dégâts (attendu ≈ 195); groupe 1 d'après le Personal Record (RC égal); Final Score implausible écarté : 3, 5, 101417731; somme exacte par gabarits de chiffres : Final Score 101417731523778 (1 combinaison exacte); lecture fusionnée (16 images); RC discordant écarté : 8 (t=232); RC cohérent avec les dégâts (attendu ≈ 203); élément associé titre + chasseurs",
+    "notes": "écart OCR zone/image : player_score; écart OCR zone/image : rage_count; écart OCR zone/image : final_score; Final Score implausible écarté : 8; somme exacte par gabarits de chiffres : Final Score 66894351371570 (1 combinaison exacte); lecture fusionnée (10 images); boss non contrôlé; RC cohérent avec les dégâts (attendu ≈ 195); groupe 1 d'après le Personal Record (RC égal); Final Score implausible écarté : 3, 5, 101417731; somme exacte par gabarits de chiffres : Final Score 101417731523778 (1 combinaison exacte); lecture fusionnée (16 images); RC discordant écarté : 8 (t=232); RC cohérent avec les dégâts (attendu ≈ 202); élément associé titre + chasseurs",
     "runs_detail": [
       {
         "video_id": "PTZ01Jn55k0",
@@ -310,25 +310,27 @@
       ],
       "unit": "rage_count"
     },
-    "score_source": "description",
+    "score_source": "debut-fin",
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "score provisoire (description) : Rage 184; une seule run trouvée; boss non contrôlé",
+    "notes": "somme exacte par gabarits de chiffres : Final Score 36205091413306 (1 combinaison exacte); lecture fusionnée (4 images); contrôle GB : Successor Score illisible; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; RC cohérent avec les dégâts (attendu ≈ 184); une seule run trouvée; boss non contrôlé",
     "runs_detail": [
       {
         "video_id": "Ou21XyvuOL8",
         "published_at": "2026-12-19T09:03:01+01:00",
-        "t": null,
+        "t": 231,
         "stage": null,
         "team": null,
-        "score_source": "description",
+        "score_source": "debut-fin",
         "exact": false,
-        "damage": null,
-        "damage_exact": null,
-        "damage_lu": false,
-        "element": null,
-        "element_source": null
+        "damage": 36205091413306,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 3,
+        "element": "light",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 159
       }
     ]
   }
