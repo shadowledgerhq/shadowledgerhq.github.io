@@ -1,96 +1,572 @@
 {
  "semaine": "2026-12-17",
  "alertes": [
-  "2 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
-  "3nJb48u-fZE : libellés en inconnus ou écran Results absent (langue en gérée) (aucun écran GB reconnu)",
-  "S72UBlNiB7I : langue hi non supportée : libellés hi inconnus (aucun écran GB reconnu)",
-  "AHMbEPA-NPo : actualités : aucun écran de jeu, vidéo rejetée",
-  "DvwjuF0RdH0 : images : C:\\Users\\alexisweber\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\yt-dlp.EXE code 1 : ERROR:"
+  "7 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
+  "xmdKIiwEID4 : 429 / anti-bot YouTube (téléchargement : vérification « not a bot » (cookies refusés ou expirés ?)), reportée au prochain passage",
+  "429 / anti-bot YouTube : images arrêtées pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h)"
  ],
- "lectures": [],
+ "lectures": [
+  {
+   "video_id": "J6GL7pEm0-Q",
+   "channel_id": "UCZ9gbw4Sb9wyLiq82VZrkXQ",
+   "channel_title": "Nomidor Leveling",
+   "published_at": "2026-12-18T14:20:37Z",
+   "lang": "es-419",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": null,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 510,
+   "stage": null,
+   "team": null,
+   "score": 410,
+   "score_source": "video-complete",
+   "exact": false,
+   "confidence": "a_verifier",
+   "detail": {
+    "damage_exact": true,
+    "play_time": "03:00",
+    "new_record": true,
+    "player_score": 4,
+    "hunter_ranks": [
+     99205990280,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "hunter_ranks_lus": 1,
+    "n_images": 1,
+    "successor_score": null,
+    "successeur_present": true,
+    "gabarits": {
+     "successor_score": [
+      8983635,
+      22090688983635
+     ]
+    },
+    "duree_video_s": 715,
+    "votes": {
+     "player_score": [
+      [
+       4,
+       1
+      ]
+     ],
+     "rage_count": [
+      [
+       410,
+       1
+      ]
+     ],
+     "play_time": [
+      [
+       "03:00",
+       1
+      ]
+     ],
+     "hunter_rank_1": [
+      [
+       99205990280,
+       1
+      ]
+     ]
+    },
+    "rc_images": 1,
+    "final_images": 0,
+    "rc_t": {
+     "410": 510
+    },
+    "sequence": {
+     "rage_count": [
+      [
+       510,
+       410
+      ]
+     ],
+     "final_score": []
+    },
+    "par_t": [
+     [
+      510,
+      {
+       "player_score": 4,
+       "rage_count": 410,
+       "play_time": "03:00",
+       "hunter_rank_1": 99205990280
+      }
+     ]
+    ],
+    "t_debut": 510,
+    "t_fin": 510
+   },
+   "notes": [
+    "contrôle sans Hunter Rank : boss illisible",
+    "contrôle sans Hunter Rank : Final Score illisible",
+    "contrôle sans Hunter Rank : Rage Count lu sur une seule image",
+    "contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run",
+    "contrôle sans Hunter Rank : 1 Hunter Rank lu(s) (3 au moins sans HUD de fin de run)"
+   ]
+  },
+  {
+   "video_id": "J6GL7pEm0-Q",
+   "channel_id": "UCZ9gbw4Sb9wyLiq82VZrkXQ",
+   "channel_title": "Nomidor Leveling",
+   "published_at": "2026-12-18T14:20:37Z",
+   "lang": "es-419",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": null,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 540,
+   "stage": null,
+   "team": null,
+   "score": 42,
+   "score_source": "video-complete",
+   "exact": false,
+   "confidence": "a_verifier",
+   "detail": {
+    "damage_exact": true,
+    "play_time": null,
+    "new_record": false,
+    "player_score": null,
+    "hunter_ranks": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     1319101
+    ],
+    "hunter_ranks_lus": 1,
+    "n_images": 2,
+    "successor_score": null,
+    "successeur_present": false,
+    "gabarits": {
+     "hunter_rank_3": [
+      92112114,
+      47392112114
+     ],
+     "hunter_rank_6": [
+      1276319151
+     ]
+    },
+    "duree_video_s": 715,
+    "votes": {
+     "rage_count": [
+      [
+       42,
+       1
+      ]
+     ],
+     "hunter_rank_6": [
+      [
+       1319101,
+       1
+      ]
+     ]
+    },
+    "rc_images": 1,
+    "final_images": 0,
+    "rc_t": {
+     "42": 540,
+     "2": 530
+    },
+    "sequence": {
+     "rage_count": [
+      [
+       540,
+       42
+      ]
+     ],
+     "final_score": []
+    },
+    "par_t": [
+     [
+      530,
+      {}
+     ],
+     [
+      540,
+      {
+       "rage_count": 42,
+       "hunter_rank_6": 1319101
+      }
+     ]
+    ],
+    "t_debut": 530,
+    "t_fin": 540
+   },
+   "notes": [
+    "lecture fusionnée (2 images)",
+    "contrôle sans Hunter Rank : boss illisible",
+    "contrôle sans Hunter Rank : Final Score illisible",
+    "contrôle sans Hunter Rank : Play Time illisible",
+    "contrôle sans Hunter Rank : Rage Count lu sur une seule image",
+    "contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run",
+    "contrôle sans Hunter Rank : 1 Hunter Rank lu(s) (3 au moins sans HUD de fin de run)"
+   ]
+  },
+  {
+   "video_id": "J6GL7pEm0-Q",
+   "channel_id": "UCZ9gbw4Sb9wyLiq82VZrkXQ",
+   "channel_title": "Nomidor Leveling",
+   "published_at": "2026-12-18T14:20:37Z",
+   "lang": "es-419",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": null,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 544,
+   "stage": null,
+   "team": null,
+   "score": 404,
+   "score_source": "debut-fin",
+   "exact": false,
+   "confidence": "a_verifier",
+   "detail": {
+    "damage_exact": true,
+    "play_time": null,
+    "new_record": false,
+    "player_score": 11582269159,
+    "hunter_ranks": [
+     47392112045,
+     10315168204,
+     47392112045,
+     null,
+     1792738766,
+     null
+    ],
+    "hunter_ranks_lus": 4,
+    "n_images": 13,
+    "successor_score": null,
+    "successeur_present": false,
+    "gabarits": {
+     "player_score": [
+      11582269159
+     ],
+     "hunter_rank_1": [
+      2112114,
+      92112045,
+      4392112045,
+      7392112045,
+      47392112045
+     ],
+     "successor_score": [
+      20283809652061
+     ],
+     "hunter_rank_6": [
+      1276319151
+     ],
+     "hunter_rank_2": [
+      10315168204
+     ],
+     "hunter_rank_3": [
+      1711,
+      4392112045,
+      7392112045
+     ],
+     "hunter_rank_5": [
+      339882559,
+      1732738766
+     ]
+    },
+    "duree_video_s": 715,
+    "votes": {
+     "player_score": [
+      [
+       11582269159,
+       1
+      ]
+     ],
+     "rage_count": [
+      [
+       15,
+       1
+      ],
+      [
+       44,
+       2
+      ],
+      [
+       404,
+       4
+      ],
+      [
+       442,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "hunter_rank_1": [
+      [
+       47392112045,
+       1
+      ]
+     ],
+     "hunter_rank_2": [
+      [
+       10315168204,
+       2
+      ],
+      [
+       10100204,
+       1
+      ]
+     ],
+     "hunter_rank_5": [
+      [
+       1792738766,
+       1
+      ]
+     ],
+     "hunter_rank_3": [
+      [
+       47392112045,
+       1
+      ]
+     ]
+    },
+    "rc_images": 4,
+    "final_images": 0,
+    "rc_t": {
+     "404": 544,
+     "15": 542,
+     "44": 543,
+     "442": 545,
+     "2": 546,
+     "4": 548,
+     "1": 553
+    },
+    "sequence": {
+     "rage_count": [
+      [
+       542,
+       15
+      ],
+      [
+       543,
+       44
+      ],
+      [
+       544,
+       404
+      ],
+      [
+       545,
+       442
+      ],
+      [
+       547,
+       404
+      ],
+      [
+       549,
+       404
+      ],
+      [
+       550,
+       404
+      ],
+      [
+       551,
+       44
+      ],
+      [
+       553,
+       1
+      ]
+     ],
+     "final_score": []
+    },
+    "par_t": [
+     [
+      542,
+      {
+       "player_score": 11582269159,
+       "rage_count": 15
+      }
+     ],
+     [
+      543,
+      {
+       "rage_count": 44
+      }
+     ],
+     [
+      544,
+      {
+       "rage_count": 404
+      }
+     ],
+     [
+      545,
+      {
+       "rage_count": 442,
+       "hunter_rank_1": 47392112045,
+       "hunter_rank_2": 10315168204
+      }
+     ],
+     [
+      546,
+      {
+       "hunter_rank_5": 1792738766
+      }
+     ],
+     [
+      547,
+      {
+       "rage_count": 404
+      }
+     ],
+     [
+      548,
+      {}
+     ],
+     [
+      549,
+      {
+       "rage_count": 404
+      }
+     ],
+     [
+      550,
+      {
+       "rage_count": 404,
+       "hunter_rank_2": 10315168204
+      }
+     ],
+     [
+      551,
+      {
+       "rage_count": 44
+      }
+     ],
+     [
+      552,
+      {
+       "hunter_rank_3": 47392112045
+      }
+     ],
+     [
+      553,
+      {
+       "rage_count": 1,
+       "hunter_rank_2": 10100204
+      }
+     ],
+     [
+      554,
+      {}
+     ]
+    ],
+    "t_debut": 542,
+    "t_fin": 554,
+    "sans_score": true
+   },
+   "notes": [
+    "écart OCR zone/image : rage_count",
+    "RC lu par gabarits de chiffres (tesseract vide)",
+    "lecture fusionnée (13 images)",
+    "conflit de lecture : rage_count"
+   ]
+  }
+ ],
  "processed": {
-  "S72UBlNiB7I": {
+  "J6GL7pEm0-Q": {
    "week": "2026-12-17",
-   "channel_id": "UC8_J1WiVqloIG-XWwmHq1Gg",
-   "published_at": "2026-12-19T12:25:13Z",
-   "first_seen": "2026-12-19",
+   "channel_id": "UCZ9gbw4Sb9wyLiq82VZrkXQ",
+   "published_at": "2026-12-18T14:20:37Z",
+   "first_seen": "2026-12-18",
    "updated_at": "2026-12-19",
    "last_tri": 4,
-   "status": "en_cours",
+   "status": "termine",
    "modes": [
     "gb"
    ],
    "pc_needed": false,
    "regles": 21,
-   "hors_sujet_probable": true,
-   "notes": [
-    "actualités probables (titre)",
-    "écran de score non reconnu : à vérifier"
-   ],
    "pc": {
     "tri2": "fait",
-    "decision_tri3": {
-     "video_min": 20.6,
-     "telechargement_s": 103
-    },
     "image_taille": [
      1920,
      1080
     ],
-    "ecran_score_non_reconnu": true,
     "hud_suite": [],
     "palier_suite": [],
-    "results_lus": [],
+    "results_lus": [
+     [
+      542,
+      602
+     ],
+     [
+      510,
+      569
+     ]
+    ],
     "results_vides": [
      [
-      148,
-      178
+      102,
+      132
      ],
      [
-      223,
-      253
+      207,
+      237
      ],
      [
-      320,
-      350
-     ],
-     [
-      357,
-      387
-     ],
-     [
-      402,
-      432
-     ],
-     [
-      509,
-      539
-     ],
-     [
-      577,
-      607
-     ],
-     [
-      641,
-      671
+      411,
+      441
      ]
     ],
     "fin_dense": true,
-    "balayage": true,
-    "hud_amont": [],
+    "hud_amont": [
+     544,
+     510,
+     540
+    ],
     "tri3": "fait",
     "date": "2026-12-19",
+    "essais": 1,
     "tri4": "fait",
-    "libelles_inconnus": "hi"
+    "ecran_jeu": true,
+    "rotation": "erreur",
+    "rotation_version": 11
    }
   }
  },
  "fichiers_logs_ocr": [
-  "S72UBlNiB7I_balayage_189_gb_record.txt",
-  "S72UBlNiB7I_balayage_789_gb_record.txt",
-  "S72UBlNiB7I_balayage_870_gb_combat_incertain.txt",
-  "S72UBlNiB7I_balayage_873_gb_combat_incertain.txt",
-  "S72UBlNiB7I_tri4_190_gb_record.txt"
+  "J6GL7pEm0-Q_hud_amont_509_gb_results_partiel.txt",
+  "J6GL7pEm0-Q_hud_amont_510_gb_results_partiel.txt",
+  "J6GL7pEm0-Q_hud_amont_511_gb_results_partiel.txt",
+  "J6GL7pEm0-Q_hud_amont_514_gb_results_partiel.txt",
+  "J6GL7pEm0-Q_hud_amont_515_gb_results_partiel.txt",
+  "J6GL7pEm0-Q_hud_amont_516_gb_results_partiel.txt",
+  "J6GL7pEm0-Q_hud_amont_517_gb_results_partiel.txt",
+  "J6GL7pEm0-Q_hud_amont_518_gb_results_partiel.txt",
+  "J6GL7pEm0-Q_hud_amont_519_gb_results_partiel.txt",
+  "J6GL7pEm0-Q_hud_amont_534_gb_results_partiel.txt",
+  "J6GL7pEm0-Q_hud_amont_535_gb_results_partiel.txt",
+  "J6GL7pEm0-Q_hud_amont_536_gb_results_partiel.txt",
+  "J6GL7pEm0-Q_hud_amont_537_gb_results_partiel.txt",
+  "J6GL7pEm0-Q_hud_amont_538_gb_results_partiel.txt",
+  "J6GL7pEm0-Q_hud_amont_539_gb_results_partiel.txt",
+  "J6GL7pEm0-Q_tri4_510_gb_results_partiel.txt",
+  "J6GL7pEm0-Q_tri4_530_gb_results_partiel.txt",
+  "J6GL7pEm0-Q_tri4_540_gb_results_partiel.txt",
+  "J6GL7pEm0-Q_tri4_550_gb_results_partiel.txt"
  ],
  "textes_recherche": {}
 }
