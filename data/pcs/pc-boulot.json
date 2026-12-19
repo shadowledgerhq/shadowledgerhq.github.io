@@ -1,20 +1,24 @@
 {
   "pc": "pc-boulot",
   "role": "renfort",
-  "passage": "2026-12-19T13:00:12Z",
+  "passage": "2026-12-19T15:00:14Z",
   "semaine": "2026-12-17",
-  "traitees": 0,
-  "ecartees_sans_mode": 0,
-  "uptime_h": 96.5,
-  "fin": "2026-12-19T13:00:22Z",
-  "passage_paris": "19/12 14:00",
+  "traitees": 5,
+  "ecartees_sans_mode": 6,
+  "uptime_h": 99.1,
+  "fin": "2026-12-19T15:37:43Z",
+  "passage_paris": "19/12 16:00",
   "alertes": [
-    "1 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)"
+    "2 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
+    "3nJb48u-fZE : libellés en inconnus ou écran Results absent (langue en gérée) (aucun écran GB reconnu)",
+    "S72UBlNiB7I : langue hi non supportée : libellés hi inconnus (aucun écran GB reconnu)",
+    "AHMbEPA-NPo : actualités : aucun écran de jeu, vidéo rejetée",
+    "DvwjuF0RdH0 : images : C:\\Users\\alexisweber\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\yt-dlp.EXE code 1 : ERROR:"
   ],
-  "file_vue": 5,
-  "verrouillees": 5,
+  "file_vue": 18,
+  "verrouillees": 6,
   "laissees": 0,
-  "raison_zero": "5 vidéo(s) déjà prises par un autre PC",
-  "en_attente_disque": 3,
-  "head": "c69f55df"
+  "raison_zero": null,
+  "en_attente_disque": 7,
+  "head": "d4e7d25f"
 }
