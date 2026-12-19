@@ -14,6 +14,7 @@
 - [BOT 2026-12-17] YSRX0x-tGa0 à vérifier : boss non contrôlé; temps instable (animation ?)
 - [BOT 2026-12-17] xjj7qO82Gcc à vérifier : boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
 - [BOT 2026-12-17] 4-wVIHALUc0 à vérifier : score provisoire (titre) : 13초; chrono incomplet : rang prudent; boss non contrôlé
+- [BOT 2026-12-17] UHQGFrt-HzE à vérifier : score provisoire (titre) : 14.151 sec; boss non contrôlé
 - [BOT 2026-12-17] XA92VSDkb7w à vérifier : score provisoire (titre) : 15,101s; boss non contrôlé
 - [BOT 2026-12-17] 9HA0Wl0BOmY à vérifier : score provisoire (titre) : 20.706s; boss non contrôlé
 - [BOT 2026-12-17] 9UwDG-D2oeI à vérifier : boss non contrôlé; BOT ja : temps de jeu non lu
