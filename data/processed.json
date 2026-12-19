@@ -23587,14 +23587,33 @@
     "channel_id": "UCTT1mxm4hcC2xh02qgNl3ZQ",
     "published_at": "2026-12-17T18:46:28Z",
     "first_seen": "2026-12-18",
-    "updated_at": "2026-12-18",
-    "last_tri": 1,
+    "updated_at": "2026-12-20",
+    "last_tri": 3,
     "status": "en_cours",
     "modes": [
       "gb"
     ],
     "pc_needed": true,
-    "regles": 21
+    "regles": 21,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "libelles_inconnus_t": [],
+      "ecran_jeu": true,
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "fin_dense": true,
+      "balayage": true,
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-20",
+      "essais": 1,
+      "tri4": "partiel"
+    }
   },
   "9yFrZUOfD1g": {
     "week": "2026-12-17",
@@ -25418,7 +25437,10 @@
     "status": "en_cours",
     "modes": [],
     "pc_needed": true,
-    "regles": 21
+    "regles": 21,
+    "pc": {
+      "sous_titres": "inutile"
+    }
   },
   "H7BEufEEg9c": {
     "week": "2026-12-17",
@@ -25505,7 +25527,10 @@
     "status": "en_cours",
     "modes": [],
     "pc_needed": true,
-    "regles": 21
+    "regles": 21,
+    "pc": {
+      "sous_titres": "inutile"
+    }
   },
   "S72UBlNiB7I": {
     "week": "2026-12-17",
@@ -25595,9 +25620,6 @@
     ],
     "pc_needed": false,
     "regles": 21,
-    "notes": [
-      "actualités probables (titre)"
-    ],
     "pc": {
       "tri2": "fait",
       "decision_tri3": {
@@ -25737,7 +25759,10 @@
     "status": "en_cours",
     "modes": [],
     "pc_needed": true,
-    "regles": 21
+    "regles": 21,
+    "pc": {
+      "sous_titres": "inutile"
+    }
   },
   "ib520ahMtcE": {
     "week": "2026-12-17",
@@ -25750,9 +25775,6 @@
     "modes": [],
     "pc_needed": false,
     "regles": 21,
-    "notes": [
-      "actualités probables (titre)"
-    ],
     "pc": {
       "tri2": "fait"
     }
@@ -25801,7 +25823,10 @@
       "gb"
     ],
     "pc_needed": true,
-    "regles": 21
+    "regles": 21,
+    "pc": {
+      "sous_titres": "inutile"
+    }
   },
   "_8PQQ3qpiyM": {
     "week": "2026-12-17",
@@ -25813,7 +25838,10 @@
     "status": "en_cours",
     "modes": [],
     "pc_needed": true,
-    "regles": 21
+    "regles": 21,
+    "pc": {
+      "sous_titres": "inutile"
+    }
   },
   "imzQTJpFwWc": {
     "week": "2026-12-17",
