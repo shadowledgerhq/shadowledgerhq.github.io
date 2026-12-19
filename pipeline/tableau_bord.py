@@ -76,9 +76,13 @@ def journal_passages():
         if not o or not o.get("passage") or not o.get("pc"):
             return
         k = (o["pc"], o["passage"])
-        if k in vus:
+        deja = vus.get(k)
+        # 19/12 : l'alerte « régime prudent (anti-bot récent…) » et « sonde anti-bot réussie » contenaient « anti-bot » :
+        # 14 passages « bloqués » le 18/12 pour 1 seul vrai blocage (verrou/youtube ab_n=1). Seuls les vrais blocages comptent.
+        al = " ".join(a for a in (o.get("alertes") or []) if not a.startswith("régime prudent") and "réussie" not in a)
+        if deja is not None:                       # ligne déjà stockée : on ne corrige que le drapeau anti-bot
+            deja["antibot"] = ("anti-bot" in al or "bloque" in al)
             return
-        al = " ".join(o.get("alertes") or [])
         vus[k] = {"pc": o["pc"], "passage": o["passage"], "traitees": o.get("traitees") or 0,
                   "ecartees": o.get("ecartees_sans_mode") or 0, "file_vue": o.get("file_vue"),
                   "antibot": ("anti-bot" in al or "bloque" in al)}
