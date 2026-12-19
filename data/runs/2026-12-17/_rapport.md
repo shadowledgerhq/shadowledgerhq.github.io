@@ -15,7 +15,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Sous-titres en attente : 22 avant la règle → 13 après (37 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : 1GcL9jiqHsg · aucun Results lu · pas classée
 
-- Semaine : 30 en cours (dont 16 pour le PC), 18 terminée(s), 93 rejetée(s)
+- Semaine : 28 en cours (dont 14 pour le PC), 18 terminée(s), 95 rejetée(s)
 - Classements : bot 7, gb 8
 
 ## À vérifier (13)
