@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-19 16:11 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-19 16:14 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -20,16 +20,17 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : DeVEvW3UUbE · aucun Results lu · pas classée
 - Résumé GB : … et 6 autre(s) vidéo(s)
 
-- Semaine : 29 en cours (dont 13 pour le PC), 20 terminée(s), 106 rejetée(s)
-- Classements : bot 7, gb 9
+- Semaine : 30 en cours (dont 14 pour le PC), 21 terminée(s), 104 rejetée(s)
+- Classements : bot 8, gb 9
 
-## À vérifier (14)
+## À vérifier (15)
 - bot · aaaaaaaaaaaa · 13.491 · E3zOkiBGZxs · boss non contrôlé; BOT ja : temps de jeu non lu; semaine du titre incohérente : S21-1
 - bot · X SLA · 13.525 · YSRX0x-tGa0 · boss non contrôlé; temps instable (animation ?)
 - bot · 𐐂露依Rui ルイ 𐐚 · 13.651 · xjj7qO82Gcc · boss non contrôlé; BOT ja : temps de jeu non lu; semaine du titre incohérente : S21-1
 - bot · 리히온 · 13.0 · 4-wVIHALUc0 · score provisoire (titre) : 13초; chrono incomplet : rang prudent; boss non contrôlé
 - bot · SNG · 15.101 · XA92VSDkb7w · score provisoire (titre) : 15,101s; boss non contrôlé
 - bot · LIT · 20.706 · 9HA0Wl0BOmY · score provisoire (titre) : 20.706s; boss non contrôlé
+- bot · LOST AJ · 22.934 · 9UwDG-D2oeI · boss non contrôlé; BOT ja : temps de jeu non lu
 - bot · AWE · 27.444 · 1e3urXz4SyE · score provisoire (titre) : 27.444; boss non contrôlé
 - gb · Nomidor Leveling · 410 · J6GL7pEm0-Q · contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 1 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); une seule run trouvée; boss non contrôlé
 - gb · RaidenShadow · 302 · BrD0Ha2r4Ao · écart OCR zone/image : rage_count; RC rejeté du vote (hors courbe dégâts, attendu ≈ 155) : 158; lecture fusionnée (6 images); compteur animé; conflit de lecture : hunter_rank_1; RC incohérent avec les dégâts : lu 158, attendu ≈ 155; RC rejeté du vote (tronqué par rapport au titre) : 4; RC de la zone amputé du 1er chiffre : texte entier retenu; somme exacte par gabarits de chiffres : Final Score 2856880923085 (1 combinaison exacte); lecture fusionnée (4 images); somme corrigée : Rage Count lu sur une seule image; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; RC incohérent avec les dégâts : lu 144, attendu ≈ 139; élément associé titre + chasseurs; boss non contrôlé
