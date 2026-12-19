@@ -16,7 +16,7 @@
   - ÉCHEC : t_game croissant, ≤ chrono, phases dans la fenêtre (9 lecture(s) 2.422→11.119 s ; croissant False ; dernier ≤ chrono True ; phases [] (non évaluable))
 - bot · xjj7qO82Gcc · run 1 : 10 événement(s), 10 à vérifier, durée 23.4 s, limites : bornes-incertaines, chasseurs-inconnus, recharges-entamees : 7
   - OK : durée ≥ chrono − 0,5 s (durée 23.4 s, chrono 13.651 s (×1.7))
-  - NON ÉVALUABLE : fin avant la composition (fin 29.4 s, composition None s)
+  - NON ÉVALUABLE : fin avant la composition (fin 29.4 s, composition 0 s)
   - OK : ≥ 1 événement SJW (4 événement(s))
   - NON ÉVALUABLE : ≥ 1 événement par chasseur actif identifié (actifs identifiés [], avec événement [])
   - OK : aucune recharge relancée trop tôt (ok)
