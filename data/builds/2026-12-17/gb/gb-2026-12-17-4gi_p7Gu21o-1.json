@@ -8,7 +8,7 @@
   "hunter_mode": null,
   "rank": null,
   "line_provisional": true,
-  "provisional_rank": 2,
+  "provisional_rank": 6,
   "player": "ZORO",
   "channel_id": "UCbcA8bndQM_Z7B5Tg5PorCQ",
   "video_id": "4gi_p7Gu21o",
@@ -19,7 +19,14 @@
   ],
   "team": null,
   "element": null,
-  "rules": null,
+  "rules": {
+    "week": "2026-12-17",
+    "sjw": true,
+    "sjw_skills": null,
+    "blessings": null,
+    "shadows": null,
+    "successor": true
+  },
   "status": "build_partiel",
   "confidence": "a_verifier",
   "sjw": {
@@ -622,9 +629,9 @@
   "gems": null,
   "found": {
     "sjw": true,
-    "sjw_weapons": null,
-    "sjw_artifacts": null,
-    "sjw_cores": null,
+    "sjw_weapons": false,
+    "sjw_artifacts": false,
+    "sjw_cores": false,
     "sjw_stats": null,
     "sjw_skills": null,
     "blessings": null,
@@ -634,7 +641,7 @@
     "cores": false,
     "stats": null,
     "shadows": null,
-    "successor": null,
+    "successor": false,
     "subjugation_support": null,
     "successor_stats": null,
     "statues": null,
@@ -898,10 +905,10 @@
     }
   ],
   "attendus": {
-    "sjw": "fac",
-    "sjw_weapons": "fac",
-    "sjw_artifacts": "fac",
-    "sjw_cores": "fac",
+    "sjw": true,
+    "sjw_weapons": true,
+    "sjw_artifacts": true,
+    "sjw_cores": true,
     "sjw_stats": "fac",
     "sjw_skills": "fac",
     "blessings": "fac",
@@ -911,13 +918,11 @@
     "cores": true,
     "stats": "fac",
     "shadows": "fac",
-    "successor": "fac"
+    "successor": true
   },
-  "plafonds": [
-    "règles gb inconnues"
-  ],
+  "plafonds": [],
   "erreurs": [],
-  "notes": "ligne non classée (score provisoire); zones gb/noyaux non définies; compétence skill_2 : glyphe illisible; compétence skill_1 : famille dagger-toss sans élément; compétence qte_3 : glyphe illisible; compétence qte_2 : glyphe illisible; hunter_2 reconnu par sa carte, icône lue : aucune (52 correspondances); hunter_5 reconnu par sa carte, icône lue : aucune (44 correspondances); arme prankster écartée sur hunter_2 (arme exclusive de charlotte); arme de hunter_2 déduite de l'arme exclusive du chasseur : crimson-shadow (icône non lue); compétences de SJW non lues (méthode en cours); règles gb inconnues; reconnaissance faible : weapons; reconnaissance faible : sjw_artifacts",
+  "notes": "ligne non classée (score provisoire); zones gb/noyaux non définies; compétence skill_2 : glyphe illisible; compétence skill_1 : famille dagger-toss sans élément; compétence qte_3 : glyphe illisible; compétence qte_2 : glyphe illisible; hunter_2 reconnu par sa carte, icône lue : aucune (52 correspondances); hunter_5 reconnu par sa carte, icône lue : aucune (44 correspondances); arme prankster écartée sur hunter_2 (arme exclusive de charlotte); arme de hunter_2 déduite de l'arme exclusive du chasseur : crimson-shadow (icône non lue); compétences de SJW non lues (méthode en cours); reconnaissance faible : weapons; reconnaissance faible : sjw_artifacts",
   "sources": [
     {
       "type": "video",
