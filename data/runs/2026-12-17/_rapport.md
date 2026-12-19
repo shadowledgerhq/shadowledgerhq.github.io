@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage daily — 2026-12-19 03:09 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-19 08:05 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -14,15 +14,13 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
 - Sous-titres en attente : 44 avant la règle → 11 après (29 inutiles : hors sujet ou score déjà lu ; 4 rejetée(s) sur le titre)
 
-- Quota : 1562 unités
-- Ce passage : 4 vidéo(s) nouvelle(s), 0 rejetée(s), 0 score(s) provisoire(s)
-- Semaine : 55 en cours (dont 50 pour le PC), 10 terminée(s), 58 rejetée(s)
+- Semaine : 54 en cours (dont 49 pour le PC), 11 terminée(s), 58 rejetée(s)
 - Classements : bot 6, gb 4
 
 ## À vérifier (10)
 - bot · aaaaaaaaaaaa · 13.491 · E3zOkiBGZxs · boss non contrôlé; BOT ja : temps de jeu non lu; semaine du titre incohérente : S21-1
 - bot · X SLA · 13.525 · YSRX0x-tGa0 · boss non contrôlé; temps instable (animation ?)
-- bot · 𐐂露依Rui ルイ 𐐚 · 13.651 · xjj7qO82Gcc · score provisoire (titre) : 13.651秒; semaine du titre incohérente : S21-1; boss non contrôlé
+- bot · 𐐂露依Rui ルイ 𐐚 · 13.651 · xjj7qO82Gcc · boss non contrôlé; BOT ja : temps de jeu non lu; semaine du titre incohérente : S21-1
 - bot · SNG · 15.101 · XA92VSDkb7w · score provisoire (titre) : 15,101s; boss non contrôlé
 - bot · LIT · 20.706 · 9HA0Wl0BOmY · score provisoire (titre) : 20.706s; boss non contrôlé
 - bot · AWE · 27.444 · 1e3urXz4SyE · score provisoire (titre) : 27.444; boss non contrôlé
