@@ -106,8 +106,8 @@
   "hypothese_mots": ["can", "could", "possible", "up to", "max", "~", "가능", "可能", "目標", "target"],
   "semaine_passee_mots": ["last week", "저번 주", "지난주", "先週", "previous week", "저번주", "semaine passée", "semaine dernière", "上周"],
   "bot": {
-    "_doc": "SPEC §4.6 (v10) : saison = 4 semaines de jeu + 1 semaine de calcul. S20 débute le 2026-10-22 (S20-4 = 2026-11-12). Dates calculées, à vérifier. challenge = ancien mode supprimé (note, a_verifier).",
-    "saison_ref": {"saison": 20, "semaine_saison": 1, "week": "2026-10-22"},
+    "_doc": "SPEC §4.6 (v10) : saison = 4 semaines de jeu + 1 semaine de calcul. 19/12/2026 : référence recalée sur S21-1 = 2026-12-17 (3 chaînes titrent S21-1 le 17/12 ; aucune vidéo BOT les semaines du 26/11, 03/12, 10/12 ; S20-4 = 2026-11-12). Avant : S20 = 2026-10-22, calcul pur, démenti par les titres. challenge = ancien mode supprimé (note, a_verifier).",
+    "saison_ref": {"saison": 21, "semaine_saison": 1, "week": "2026-12-17"},
     "semaines_jeu": 4,
     "semaines_calcul": 1,
     "reset_boss_heures": 6,

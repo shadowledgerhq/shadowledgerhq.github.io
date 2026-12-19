@@ -16,6 +16,7 @@ def lec(*a, **kw):      # v56 : une run GB sans élément n'est jamais « sûr �
     return _lec(*a, **kw)
 
 CONFIG = charger_config()
+CONFIG["bot"] = {**CONFIG["bot"], "saison_ref": {"saison": 20, "semaine_saison": 1, "week": "2026-10-22"}}   # calendrier historique
 T = 10**12
 
 

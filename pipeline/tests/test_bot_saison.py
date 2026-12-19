@@ -7,6 +7,7 @@ from scores import extraire
 from tri1 import lectures_texte
 
 CONFIG = charger_config()
+CONFIG["bot"] = {**CONFIG["bot"], "saison_ref": {"saison": 20, "semaine_saison": 1, "week": "2026-10-22"}}   # calendrier historique (semaines figées)
 W = "2026-11-12"
 
 
@@ -88,3 +89,11 @@ if __name__ == "__main__":
         if nom.startswith("test_"):
             f()
             print("ok", nom)
+
+
+
+def test_reference_actuelle_s21_1_le_17_12():
+    """19/12 : la référence réelle est S21-1 = 2026-12-17 (titres des chaînes) ; 12/11 reste en S20 côté tests historiques."""
+    cfg = charger_config()
+    assert attendue("2026-12-17", cfg) == (21, 1) and attendue("2026-12-24", cfg) == (21, 2)
+    assert verdict("S21-1", "2026-12-17", cfg) == "confirmee"
