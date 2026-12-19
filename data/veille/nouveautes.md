@@ -16,4 +16,5 @@
 - [BOT 2026-12-17] 4-wVIHALUc0 à vérifier : score provisoire (titre) : 13초; chrono incomplet : rang prudent; boss non contrôlé
 - [BOT 2026-12-17] XA92VSDkb7w à vérifier : score provisoire (titre) : 15,101s; boss non contrôlé
 - [BOT 2026-12-17] 9HA0Wl0BOmY à vérifier : score provisoire (titre) : 20.706s; boss non contrôlé
+- [BOT 2026-12-17] 9UwDG-D2oeI à vérifier : boss non contrôlé; BOT ja : temps de jeu non lu
 - [BOT 2026-12-17] 1e3urXz4SyE à vérifier : score provisoire (titre) : 27.444; boss non contrôlé
