@@ -1,23 +1,26 @@
-# Rapport — semaine 2026-12-17 — passage daily — 2026-12-19 15:01 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-19 16:09 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
-## Passage pc-daily — 2026-12-19 08:00 (Paris)
+## Passage pc-daily — 2026-12-19 16:00 (Paris)
 
-- Top 10 couvert : non (39 vidéos candidates au top 10 restantes)
+- Top 10 couvert : non (9 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
-- Vidéos traitées ce passage : 1 · en_cours restantes : 54 (dont 48 à traiter par le PC)
+- Vidéos traitées ce passage : 1 · en_cours restantes : 29 (dont 13 à traiter par le PC)
 - Erreurs bloquantes : aucune
 - Lancement : planificateur
-- Durée du passage : 9 min
+- Durée du passage : 7 min
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
-- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
-- Sous-titres en attente : 22 avant la règle → 13 après (37 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aQFTuDad9fc 30.4 min → 73 s ; cG0U9-SPSIo 2.6 min → 38 s ; lyoJjq8OxQA 33.9 min → 75 s
+- Sous-titres en attente : 16 avant la règle → 4 après (13 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Résumé GB : PTZ01Jn55k0 · Ahmad1195 · Results lu (230-290 s) · 398 RC sûr · groupe 1 · dark
 - Résumé GB : 1GcL9jiqHsg · aucun Results lu · pas classée
+- Résumé GB : Nz0Nlfpsu3o · aucun Results lu · pas classée
+- Résumé GB : P1LBhWkxlZc · RaidenShadow · Results lu (186-269 s) · 302 RC à vérifier · dark · RC rejeté du vote (hors courbe dégâts, attendu ≈ 155) : 158
+- Résumé GB : DeVEvW3UUbE · aucun Results lu · pas classée
+- Résumé GB : … et 6 autre(s) vidéo(s)
 
-- Quota : 1562 unités
-- Ce passage : 14 vidéo(s) nouvelle(s), 0 rejetée(s), 1 score(s) provisoire(s)
-- Semaine : 32 en cours (dont 17 pour le PC), 20 terminée(s), 103 rejetée(s)
+- Semaine : 29 en cours (dont 13 pour le PC), 20 terminée(s), 106 rejetée(s)
 - Classements : bot 7, gb 9
 
 ## À vérifier (14)
