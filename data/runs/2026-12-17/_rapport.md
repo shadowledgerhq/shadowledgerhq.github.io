@@ -1,35 +1,26 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-20 08:03 (Paris)
+# Rapport — semaine 2026-12-17 — passage pc-daily — 2026-12-20 08:00 (Paris)
 
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
-
-## Passage pc-daily — 2026-12-20 00:17 (Paris)
-
-- Top 10 couvert : non (9 vidéos candidates au top 10 restantes)
-- **Passage complet : non** (git : conflit git non résolu : git pull : From https://github.com/shadowledgerhq/shadowledgerhq.github.io
- * branch              main       -> FETCH_HEAD
-Rebasing (1/1)
-error: could not apply 85ad96c7... données: rapport PC daily 2 | git fetch : fatal: unable to access 'https://github.com/shadowledgerhq/shadowledgerhq.github.io.git/': Recv failure: Connection was aborted)
-- Vidéos traitées ce passage : 1 · en_cours restantes : 27 (dont 10 à traiter par le PC)
-- Erreurs bloquantes : git : conflit git non résolu : git pull : From https://github.com/shadowledgerhq/shadowledgerhq.github.io
- * branch              main       -> FETCH_HEAD
-Rebasing (1/1)
-error: could not apply 85ad96c7... données: rapport PC daily 2 | git fetch : fatal: unable to access 'https://github.com/shadowledgerhq/shadowledgerhq.github.io.git/': Recv failure: Connection was aborted
+- Top 10 couvert : non (18 vidéos candidates au top 10 restantes)
+- **Passage complet : non** (vidéos restantes à traiter)
+- Vidéos traitées ce passage : 2 · en_cours restantes : 41 (dont 23 à traiter par le PC)
+- Erreurs bloquantes : aucune
 - Lancement : planificateur
-- Durée du passage : 39 min
+- Durée du passage : 9 min
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
-- Sous-titres en attente : 9 avant la règle → 4 après (6 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Sous-titres en attente : 19 avant la règle → 5 après (20 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Conflit git résolu automatiquement
 - Résumé GB : 1GcL9jiqHsg · aucun Results lu · pas classée
 
-- Semaine : 41 en cours (dont 24 pour le PC), 23 terminée(s), 115 rejetée(s)
-- Classements : bot 9, gb 10
+- Semaine : 41 en cours (dont 23 pour le PC), 23 terminée(s), 115 rejetée(s)
+- Classements : bot 9, gb 9
 
-## À vérifier (17)
+## À vérifier (16)
 - bot · aaaaaaaaaaaa · 13.491 · E3zOkiBGZxs · boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
 - bot · X SLA · 13.525 · YSRX0x-tGa0 · boss non contrôlé; temps instable (animation ?)
 - bot · 𐐂露依Rui ルイ 𐐚 · 13.651 · xjj7qO82Gcc · boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
 - bot · 리히온 · 13.0 · 4-wVIHALUc0 · score provisoire (titre) : 13초; chrono incomplet : rang prudent; boss non contrôlé
+- bot · Yuta · 14.151 · UHQGFrt-HzE · score provisoire (titre) : 14.151 sec; boss non contrôlé
 - bot · SNG · 15.101 · XA92VSDkb7w · score provisoire (titre) : 15,101s; boss non contrôlé
 - bot · LIT · 20.706 · 9HA0Wl0BOmY · score provisoire (titre) : 20.706s; boss non contrôlé
 - bot · LOST AJ · 22.934 · 9UwDG-D2oeI · boss non contrôlé; BOT ja : temps de jeu non lu
@@ -40,7 +31,6 @@ error: could not apply 85ad96c7... données: rapport PC daily 2 | git fetch : fa
 - gb · ZORO · 203 · 4gi_p7Gu21o · score provisoire (titre) : 203 RAGE; une seule run trouvée; boss non contrôlé
 - gb · Yuta · 201 · nbHQdtvLHwo · RC du titre seul : aucune lecture exploitable de l'écran Results (à vérifier, jamais sûr); une seule run trouvée; boss non contrôlé
 - gb · DVSS FF · 200 · 2qFTXXUryJo · score provisoire (titre) : 200 RC; RC cohérent avec les dégâts (attendu ≈ 199); une seule run trouvée; boss non contrôlé
-- gb · not rimuru play · 193 · bQpZ6LmTqAM · format non standard; lecture fusionnée (6 images); conflit de lecture : player_score; une seule run trouvée; boss non contrôlé
 - gb · Eden(이든) · 184 · Ou21XyvuOL8 · somme exacte par gabarits de chiffres : Final Score 36205091413306 (1 combinaison exacte); lecture fusionnée (4 images); contrôle GB : Successor Score illisible; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; RC cohérent avec les dégâts (attendu ≈ 184); une seule run trouvée; boss non contrôlé
 
 ## Alertes boss
@@ -54,4 +44,8 @@ error: could not apply 85ad96c7... données: rapport PC daily 2 | git fetch : fa
 - rien
 
 ## Erreurs et alertes
-- rien
+- 3 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
+- régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
+- 20 vidéo(s) reportée(s) pour les images (limite 25)
+- 1GcL9jiqHsg : libellés pt inconnus ou écran Results absent (langue pt gérée) (aucun écran GB reconnu)
+- 41 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
