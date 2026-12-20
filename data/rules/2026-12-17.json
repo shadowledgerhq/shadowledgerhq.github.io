@@ -1,7 +1,20 @@
 {
   "week": "2026-12-17",
   "modes": {
-    "poc": null,
+    "poc": {
+      "shadows": true,
+      "deduit": {
+        "source": "écrans",
+        "video_ids": [
+          "IgudiMPVIKc"
+        ],
+        "elements": {
+          "shadows": true
+        },
+        "date": "2026-12-20"
+      },
+      "source": "écrans"
+    },
     "bot": {
       "sjw": true,
       "shadows": true,
