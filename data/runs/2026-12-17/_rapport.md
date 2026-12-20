@@ -1,15 +1,8 @@
-# Rapport — semaine 2026-12-17 — passage pc-daily — 2026-12-20 00:58 (Paris)
+# Rapport — semaine 2026-12-17 — passage daily — 2026-12-20 07:18 (Paris)
 
-- **Passage complet : non** (git : conflit git non résolu : git pull : From https://github.com/shadowledgerhq/shadowledgerhq.github.io
- * branch              main       -> FETCH_HEAD
-Rebasing (1/1)
-error: could not apply 85ad96c7... données: rapport PC daily 2 | git fetch : fatal: una)
-- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
-- Erreurs bloquantes : git : conflit git non résolu : git pull : From https://github.com/shadowledgerhq/shadowledgerhq.github.io
- * branch              main       -> FETCH_HEAD
-Rebasing (1/1)
-error: could not apply 85ad96c7... données: rapport PC daily 2 | git fetch : fatal: una
-- Lancement : planificateur
+Dernier passage du PC (`_rapport_pc.md`, recopié) :
+
+## Passage pc-daily — 2026-12-20 00:17 (Paris)
 
 - Top 10 couvert : non (9 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (git : conflit git non résolu : git pull : From https://github.com/shadowledgerhq/shadowledgerhq.github.io
@@ -29,8 +22,10 @@ error: could not apply 85ad96c7... données: rapport PC daily 2 | git fetch : fa
 - Conflit git résolu automatiquement
 - Résumé GB : 1GcL9jiqHsg · aucun Results lu · pas classée
 
-- Semaine : 34 en cours (dont 17 pour le PC), 22 terminée(s), 115 rejetée(s)
-- Classements : bot 8, gb 9
+- Quota : 1562 unités
+- Ce passage : 8 vidéo(s) nouvelle(s), 0 rejetée(s), 1 score(s) provisoire(s)
+- Semaine : 42 en cours (dont 25 pour le PC), 22 terminée(s), 115 rejetée(s)
+- Classements : bot 9, gb 9
 
 ## À vérifier (15)
 - bot · aaaaaaaaaaaa · 13.491 · E3zOkiBGZxs · boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
@@ -60,11 +55,4 @@ error: could not apply 85ad96c7... données: rapport PC daily 2 | git fetch : fa
 - rien
 
 ## Erreurs et alertes
-- régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
-- 8 vidéo(s) reportée(s) pour les images (limite 25)
-- 1GcL9jiqHsg : images tri 4 partielles (budget 15 min), reprises au prochain passage
-- 27 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
-- git : conflit git non résolu : git pull : From https://github.com/shadowledgerhq/shadowledgerhq.github.io
- * branch              main       -> FETCH_HEAD
-Rebasing (1/1)
-error: could not apply 85ad96c7... données: rapport PC daily 2 | git fetch : fatal: unable to access 'https://github.com/shadowledgerhq/shadowledgerhq.github.io.git/': Recv failure: Connection was aborted
+- rien
