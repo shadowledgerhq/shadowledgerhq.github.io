@@ -16,7 +16,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Conflit git résolu automatiquement
 - Résumé GB : 1GcL9jiqHsg · aucun Results lu · pas classée
 
-- Semaine : 52 en cours (dont 34 pour le PC), 26 terminée(s), 125 rejetée(s)
+- Semaine : 51 en cours (dont 33 pour le PC), 26 terminée(s), 126 rejetée(s)
 - Classements : bot 11, gb 10
 
 ## À vérifier (18)
