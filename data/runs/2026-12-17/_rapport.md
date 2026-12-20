@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-20 16:03 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-20 16:04 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -17,7 +17,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : bQpZ6LmTqAM · not rimuru play · Results lu (214-222 s) · 193 RC à vérifier · dark · format non standard
 - Résumé GB : imzQTJpFwWc · Nomidor Leveling · Results lu (584-648 s) · 396 RC sûr · dark
 
-- Semaine : 43 en cours (dont 24 pour le PC), 27 terminée(s), 133 rejetée(s)
+- Semaine : 50 en cours (dont 32 pour le PC), 26 terminée(s), 127 rejetée(s)
 - Classements : bot 11, gb 10
 
 ## À vérifier (18)
