@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-20 14:03 (Paris)
+# Rapport — semaine 2026-12-17 — passage daily — 2026-12-20 14:04 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -16,10 +16,12 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Conflit git résolu automatiquement
 - Résumé GB : 1GcL9jiqHsg · aucun Results lu · pas classée
 
-- Semaine : 39 en cours (dont 21 pour le PC), 26 terminée(s), 123 rejetée(s)
-- Classements : bot 10, gb 10
+- Quota : 1562 unités
+- Ce passage : 15 vidéo(s) nouvelle(s), 0 rejetée(s), 1 score(s) provisoire(s)
+- Semaine : 53 en cours (dont 35 pour le PC), 26 terminée(s), 124 rejetée(s)
+- Classements : bot 11, gb 10
 
-## À vérifier (17)
+## À vérifier (18)
 - bot · aaaaaaaaaaaa · 13.491 · E3zOkiBGZxs · boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
 - bot · X SLA · 13.525 · YSRX0x-tGa0 · boss non contrôlé; temps instable (animation ?)
 - bot · 𐐂露依Rui ルイ 𐐚 · 13.651 · xjj7qO82Gcc · boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
@@ -27,6 +29,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - bot · MOBgame · 13.0 · SJGCu1iH6W8 · score provisoire (titre) : 13秒; chrono incomplet : rang prudent; boss non contrôlé
 - bot · Yuta · 14.151 · UHQGFrt-HzE · score provisoire (titre) : 14.151 sec; boss non contrôlé
 - bot · SNG · 15.101 · XA92VSDkb7w · score provisoire (titre) : 15,101s; boss non contrôlé
+- bot · Keos · 16.0 · WpZJOGbdQ2Y · score provisoire (titre) : 16 seconds; chrono incomplet : rang prudent; boss non contrôlé
 - bot · LIT · 20.706 · 9HA0Wl0BOmY · score provisoire (titre) : 20.706s; boss non contrôlé
 - bot · LOST AJ · 22.934 · 9UwDG-D2oeI · boss non contrôlé; BOT ja : temps de jeu non lu
 - bot · AWE · 27.444 · 1e3urXz4SyE · score provisoire (titre) : 27.444; boss non contrôlé
