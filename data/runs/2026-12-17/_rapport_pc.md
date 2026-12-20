@@ -130,3 +130,19 @@ error: could not apply 85ad96c7... données: rapport PC daily 2 | git fetch : fa
 - Sous-titres en attente : 19 avant la règle → 5 après (20 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Conflit git résolu automatiquement
 - Résumé GB : 1GcL9jiqHsg · aucun Results lu · pas classée
+
+<!-- passage-pc pc-daily 2026-12-20T15:00:34.867472+00:00 -->
+## Passage pc-daily — 2026-12-20 16:00 (Paris)
+
+- Top 10 couvert : non (17 vidéos candidates au top 10 restantes)
+- **Passage complet : non** (vidéos restantes à traiter)
+- Vidéos traitées ce passage : 2 · en_cours restantes : 43 (dont 24 à traiter par le PC)
+- Erreurs bloquantes : aucune
+- Lancement : planificateur
+- Durée du passage : 2 min
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
+- Sous-titres en attente : 27 avant la règle → 5 après (21 inutiles : hors sujet ou score déjà lu ; 7 rejetée(s) sur le titre)
+- Résumé GB : 1GcL9jiqHsg · aucun Results lu · pas classée
+- Résumé GB : bQpZ6LmTqAM · not rimuru play · Results lu (214-222 s) · 193 RC à vérifier · dark · format non standard
+- Résumé GB : imzQTJpFwWc · Nomidor Leveling · Results lu (584-648 s) · 396 RC sûr · dark

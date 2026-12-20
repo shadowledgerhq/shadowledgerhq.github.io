@@ -1,22 +1,19 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-20 16:02 (Paris)
+# Rapport — semaine 2026-12-17 — passage pc-daily — 2026-12-20 16:00 (Paris)
 
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
-
-## Passage pc-daily — 2026-12-20 08:00 (Paris)
-
-- Top 10 couvert : non (18 vidéos candidates au top 10 restantes)
+- Top 10 couvert : non (17 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
-- Vidéos traitées ce passage : 2 · en_cours restantes : 41 (dont 23 à traiter par le PC)
+- Vidéos traitées ce passage : 2 · en_cours restantes : 43 (dont 24 à traiter par le PC)
 - Erreurs bloquantes : aucune
 - Lancement : planificateur
-- Durée du passage : 9 min
+- Durée du passage : 2 min
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
-- Sous-titres en attente : 19 avant la règle → 5 après (20 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
-- Conflit git résolu automatiquement
+- Sous-titres en attente : 27 avant la règle → 5 après (21 inutiles : hors sujet ou score déjà lu ; 7 rejetée(s) sur le titre)
 - Résumé GB : 1GcL9jiqHsg · aucun Results lu · pas classée
+- Résumé GB : bQpZ6LmTqAM · not rimuru play · Results lu (214-222 s) · 193 RC à vérifier · dark · format non standard
+- Résumé GB : imzQTJpFwWc · Nomidor Leveling · Results lu (584-648 s) · 396 RC sûr · dark
 
-- Semaine : 43 en cours (dont 25 pour le PC), 27 terminée(s), 133 rejetée(s)
+- Semaine : 43 en cours (dont 24 pour le PC), 27 terminée(s), 133 rejetée(s)
 - Classements : bot 11, gb 10
 
 ## À vérifier (18)
@@ -50,4 +47,8 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- 13 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
+- régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
+- 12 vidéo(s) reportée(s) pour les images (limite 25)
+- 1GcL9jiqHsg : libellés pt inconnus ou écran Results absent (langue pt gérée) (aucun écran GB reconnu)
+- 43 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
