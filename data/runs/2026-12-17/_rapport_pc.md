@@ -85,13 +85,33 @@ Un bloc par passage PC, le plus récent en bas, jamais effacé. Le passage GitHu
 ## Passage pc-daily — 2026-12-20 00:17 (Paris)
 
 - Top 10 couvert : non (9 vidéos candidates au top 10 restantes)
-- **Passage complet : non** (vidéos restantes à traiter)
+- **Passage complet : non** (git : conflit git non résolu : git pull : From https://github.com/shadowledgerhq/shadowledgerhq.github.io
+ * branch              main       -> FETCH_HEAD
+Rebasing (1/1)
+error: could not apply 85ad96c7... données: rapport PC daily 2 | git fetch : fatal: unable to access 'https://github.com/shadowledgerhq/shadowledgerhq.github.io.git/': Recv failure: Connection was aborted)
 - Vidéos traitées ce passage : 1 · en_cours restantes : 27 (dont 10 à traiter par le PC)
-- Erreurs bloquantes : aucune
+- Erreurs bloquantes : git : conflit git non résolu : git pull : From https://github.com/shadowledgerhq/shadowledgerhq.github.io
+ * branch              main       -> FETCH_HEAD
+Rebasing (1/1)
+error: could not apply 85ad96c7... données: rapport PC daily 2 | git fetch : fatal: unable to access 'https://github.com/shadowledgerhq/shadowledgerhq.github.io.git/': Recv failure: Connection was aborted
 - Lancement : planificateur
-- Durée du passage : 37 min
+- Durée du passage : 39 min
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
 - Sous-titres en attente : 9 avant la règle → 4 après (6 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Conflit git résolu automatiquement
 - Résumé GB : 1GcL9jiqHsg · aucun Results lu · pas classée
+
+<!-- passage-pc pc-daily 2026-12-19T23:58:16.208661+00:00 -->
+## Passage pc-daily — 2026-12-20 00:58 (Paris)
+
+- **Passage complet : non** (git : conflit git non résolu : git pull : From https://github.com/shadowledgerhq/shadowledgerhq.github.io
+ * branch              main       -> FETCH_HEAD
+Rebasing (1/1)
+error: could not apply 85ad96c7... données: rapport PC daily 2 | git fetch : fatal: una)
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : git : conflit git non résolu : git pull : From https://github.com/shadowledgerhq/shadowledgerhq.github.io
+ * branch              main       -> FETCH_HEAD
+Rebasing (1/1)
+error: could not apply 85ad96c7... données: rapport PC daily 2 | git fetch : fatal: una
+- Lancement : planificateur
