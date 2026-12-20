@@ -85,7 +85,7 @@
     "exact": false,
     "confidence": "sur",
     "rank": 2,
-    "notes": "écart OCR zone/image : rage_count; somme exacte par gabarits de chiffres : Final Score 91725305358204 (1 combinaison exacte); lecture fusionnée (15 images); boss non contrôlé; RC cohérent avec les dégâts (attendu ≈ 201); lecture fusionnée (16 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : 1 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); RC cohérent avec les dégâts (attendu ≈ 195); run 2/2 (RC 195) : promu sûr (preuves convergentes v54) : RC 195 sur 12 images + Final Score sur 12 images + courbe RC/dégâts (attendu ≈ 194); élément associé titre + chasseurs; run 2/2 (RC 195) : exact : Final Score lu sur 12 images",
+    "notes": "écart OCR zone/image : rage_count; somme exacte par gabarits de chiffres : Final Score 91725305358204 (1 combinaison exacte); lecture fusionnée (15 images); boss non contrôlé; RC cohérent avec les dégâts (attendu ≈ 201); lecture fusionnée (16 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : 1 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); RC cohérent avec les dégâts (attendu ≈ 195); run 2/2 (RC 195) : promu sûr (preuves convergentes v54) : RC 195 sur 12 images + Final Score sur 12 images + courbe RC/dégâts (attendu ≈ 195); élément associé titre + chasseurs; run 2/2 (RC 195) : exact : Final Score lu sur 12 images",
     "runs_detail": [
       {
         "video_id": "imzQTJpFwWc",
@@ -523,6 +523,48 @@
         "element": "light",
         "element_source": "titre+ecran",
         "hud_rage_count": 159
+      }
+    ]
+  },
+  {
+    "run_id": "gb-2026-12-17-09em9YQ1wzg",
+    "week": "2026-12-17",
+    "mode": "gb",
+    "channel_id": "UCNe8_0XrSUudDCXWSxJk2VQ",
+    "player": "SlayOnLow",
+    "channel": "SlayOnLow",
+    "video_id": "09em9YQ1wzg",
+    "video_ids": [
+      "09em9YQ1wzg"
+    ],
+    "published_at": "2026-12-20T17:09:27+01:00",
+    "lang": "en",
+    "score": {
+      "total": 181,
+      "runs": [
+        181
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "video-complete",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "écart OCR zone/image : player_score; somme exacte par gabarits de chiffres : Final Score 29673525016562 (1 combinaison exacte); somme corrigée : Rage Count lu sur une seule image; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; RC cohérent avec les dégâts (attendu ≈ 181); une seule run trouvée; boss non contrôlé",
+    "runs_detail": [
+      {
+        "video_id": "09em9YQ1wzg",
+        "published_at": "2026-12-20T17:09:27+01:00",
+        "t": 259,
+        "stage": null,
+        "team": null,
+        "score_source": "video-complete",
+        "exact": false,
+        "damage": 29673525016562,
+        "damage_exact": false,
+        "damage_lu": false,
+        "element": "light",
+        "element_source": "titre+ecran"
       }
     ]
   },
