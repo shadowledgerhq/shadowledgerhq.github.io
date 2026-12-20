@@ -1,4 +1,8 @@
-# Rapport — semaine 2026-12-17 — passage pc-daily — 2026-12-21 00:00 (Paris)
+# Rapport — semaine 2026-12-17 — passage daily — 2026-12-21 00:03 (Paris)
+
+Dernier passage du PC (`_rapport_pc.md`, recopié) :
+
+## Passage pc-daily — 2026-12-21 00:00 (Paris)
 
 - Top 10 couvert : non (1 vidéo candidate au top 10 restante)
 - **Passage complet : non** (vidéos restantes à traiter)
@@ -10,10 +14,13 @@
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
 - Sous-titres en attente : 2 avant la règle → 1 après (1 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 
-- Semaine : 24 en cours (dont 1 pour le PC), 34 terminée(s), 154 rejetée(s)
-- Classements : bot 11, gb 13, poc 1
+- Quota : 1562 unités
+- Ce passage : 9 vidéo(s) nouvelle(s), 1 rejetée(s), 2 score(s) provisoire(s)
+- Semaine : 33 en cours (dont 10 pour le PC), 34 terminée(s), 155 rejetée(s)
+- Classements : bot 12, gb 13, poc 2
 
-## À vérifier (21)
+## À vérifier (23)
+- bot · 홀맨 · 13.227 · WiLHSN13pFk · score provisoire (titre) : 13.227; boss non contrôlé
 - bot · aaaaaaaaaaaa · 13.491 · E3zOkiBGZxs · boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
 - bot · X SLA · 13.525 · YSRX0x-tGa0 · boss non contrôlé; temps instable (animation ?)
 - bot · 𐐂露依Rui ルイ 𐐚 · 13.651 · xjj7qO82Gcc · boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
@@ -34,6 +41,7 @@
 - gb · Eden(이든) · 184 · Ou21XyvuOL8 · somme exacte par gabarits de chiffres : Final Score 36205091413306 (1 combinaison exacte); lecture fusionnée (4 images); contrôle GB : Successor Score illisible; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; RC cohérent avec les dégâts (attendu ≈ 184); une seule run trouvée; boss non contrôlé
 - gb · SlayOnLow · 181 · 09em9YQ1wzg · écart OCR zone/image : player_score; somme exacte par gabarits de chiffres : Final Score 29673525016562 (1 combinaison exacte); somme corrigée : Rage Count lu sur une seule image; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; RC cohérent avec les dégâts (attendu ≈ 181); une seule run trouvée; boss non contrôlé
 - gb · HS Retro Gaming · 27 · OYteO8qlvO0 · écart OCR zone/image : player_score; écart OCR zone/image : final_score; RC rejeté du vote (inférieur au RC du HUD 20) : 7; RC de la zone amputé du 1er chiffre : texte entier retenu; lecture fusionnée (5 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Hunter Rank lus non décroissants; une seule run trouvée; boss non contrôlé; écart improbable : à confirmer par l'écran
+- poc · SNG · 16000000 · G3P9u64t45s · palier du titre : rang prudent
 - poc · HS Retro Gaming · 4370000 · IgudiMPVIKc · palier et % du titre
 
 ## Alertes boss
@@ -48,4 +56,4 @@
 - rien
 
 ## Erreurs et alertes
-- 24 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- rien
