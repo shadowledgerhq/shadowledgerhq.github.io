@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-20 17:01 (Paris)
+# Rapport — semaine 2026-12-17 — passage midi — 2026-12-20 17:17 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -17,10 +17,12 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : bQpZ6LmTqAM · not rimuru play · Results lu (214-222 s) · 193 RC à vérifier · dark · format non standard
 - Résumé GB : imzQTJpFwWc · Nomidor Leveling · Results lu (584-648 s) · 396 RC sûr · dark
 
-- Semaine : 49 en cours (dont 31 pour le PC), 26 terminée(s), 128 rejetée(s)
-- Classements : bot 11, gb 10
+- Quota : 1562 unités
+- Ce passage : 8 vidéo(s) nouvelle(s), 1 rejetée(s), 1 score(s) provisoire(s)
+- Semaine : 57 en cours (dont 39 pour le PC), 26 terminée(s), 129 rejetée(s)
+- Classements : bot 11, gb 10, poc 1
 
-## À vérifier (18)
+## À vérifier (19)
 - bot · aaaaaaaaaaaa · 13.491 · E3zOkiBGZxs · boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
 - bot · X SLA · 13.525 · YSRX0x-tGa0 · boss non contrôlé; temps instable (animation ?)
 - bot · 𐐂露依Rui ルイ 𐐚 · 13.651 · xjj7qO82Gcc · boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
@@ -39,10 +41,12 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - gb · DVSS FF · 200 · 2qFTXXUryJo · score provisoire (titre) : 200 RC; RC cohérent avec les dégâts (attendu ≈ 199); une seule run trouvée; boss non contrôlé
 - gb · not rimuru play · 193 · bQpZ6LmTqAM · format non standard; lecture fusionnée (6 images); conflit de lecture : player_score; une seule run trouvée; boss non contrôlé
 - gb · Eden(이든) · 184 · Ou21XyvuOL8 · somme exacte par gabarits de chiffres : Final Score 36205091413306 (1 combinaison exacte); lecture fusionnée (4 images); contrôle GB : Successor Score illisible; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; RC cohérent avec les dégâts (attendu ≈ 184); une seule run trouvée; boss non contrôlé
+- poc · HS Retro Gaming · 4370000 · IgudiMPVIKc · palier et % du titre
 
 ## Alertes boss
 - bot : boss non contrôlé (< 3 vidéos)
 - gb : boss non contrôlé (< 3 vidéos)
+- poc : boss non contrôlé (< 3 vidéos)
 
 ## Personal Record seul (v30)
 - nQRaPXE40rA : Personal Record seul : aucune run filmée
