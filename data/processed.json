@@ -25737,16 +25737,27 @@
     "channel_id": "UCDeOkQcIqVLkw605g_fAdYA",
     "published_at": "2026-12-19T11:12:01Z",
     "first_seen": "2026-12-19",
-    "updated_at": "2026-12-19",
-    "last_tri": 1,
+    "updated_at": "2026-12-20",
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "poc"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "pc": {
-      "tri2": "fait"
+      "tri2": "fait",
+      "image_taille": [
+        608,
+        1080
+      ],
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-20",
+      "tri4": "fait"
     }
   },
   "OyH5USLBlCI": {
