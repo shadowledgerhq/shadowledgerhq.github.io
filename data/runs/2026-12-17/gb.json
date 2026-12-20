@@ -61,6 +61,67 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-17-imzQTJpFwWc",
+    "week": "2026-12-17",
+    "mode": "gb",
+    "channel_id": "UCZ9gbw4Sb9wyLiq82VZrkXQ",
+    "player": "Nomidor Leveling",
+    "channel": "Nomidor Leveling",
+    "video_id": "imzQTJpFwWc",
+    "video_ids": [
+      "imzQTJpFwWc"
+    ],
+    "published_at": "2026-12-19T17:20:27+01:00",
+    "lang": "es-419",
+    "score": {
+      "total": 396,
+      "runs": [
+        201,
+        195
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "video-complete",
+    "exact": false,
+    "confidence": "sur",
+    "rank": 2,
+    "notes": "écart OCR zone/image : rage_count; somme exacte par gabarits de chiffres : Final Score 91725305358204 (1 combinaison exacte); lecture fusionnée (15 images); boss non contrôlé; RC cohérent avec les dégâts (attendu ≈ 201); lecture fusionnée (16 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : 1 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); RC cohérent avec les dégâts (attendu ≈ 194); run 2/2 (RC 195) : promu sûr (preuves convergentes v54) : RC 195 sur 12 images + Final Score sur 12 images + courbe RC/dégâts (attendu ≈ 194); élément associé titre + chasseurs; run 2/2 (RC 195) : exact : Final Score lu sur 12 images",
+    "runs_detail": [
+      {
+        "video_id": "imzQTJpFwWc",
+        "published_at": "2026-12-19T17:20:27+01:00",
+        "t": 1020,
+        "stage": null,
+        "team": null,
+        "score_source": "video-complete",
+        "exact": true,
+        "damage": 91725305358204,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 1,
+        "element": "dark",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 164
+      },
+      {
+        "video_id": "imzQTJpFwWc",
+        "published_at": "2026-12-19T17:20:27+01:00",
+        "t": 588,
+        "stage": null,
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": false,
+        "damage": 64224721698045,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 12,
+        "element": "light",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 168
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-17-j88otcDGx0g",
     "week": "2026-12-17",
     "mode": "gb",
@@ -83,7 +144,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 2,
+    "rank": 3,
     "notes": "écart OCR zone/image : rage_count; écart OCR zone/image : player_score; écart OCR zone/image : final_score; Final Score implausible écarté : 7; somme exacte par gabarits de chiffres : Final Score 115948372767905 (1 combinaison exacte); lecture fusionnée (15 images); boss non contrôlé; RC cohérent avec les dégâts (attendu ≈ 205); une seule run",
     "runs_detail": [
       {
@@ -101,48 +162,6 @@
         "element": "dark",
         "element_source": "titre+ecran",
         "hud_rage_count": 179
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-17-J6GL7pEm0-Q",
-    "week": "2026-12-17",
-    "mode": "gb",
-    "channel_id": "UCZ9gbw4Sb9wyLiq82VZrkXQ",
-    "player": "Nomidor Leveling",
-    "channel": "Nomidor Leveling",
-    "video_id": "J6GL7pEm0-Q",
-    "video_ids": [
-      "J6GL7pEm0-Q"
-    ],
-    "published_at": "2026-12-18T15:20:37+01:00",
-    "lang": "es-419",
-    "score": {
-      "total": 410,
-      "runs": [
-        410
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "video-complete",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 1 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); une seule run trouvée; boss non contrôlé",
-    "runs_detail": [
-      {
-        "video_id": "J6GL7pEm0-Q",
-        "published_at": "2026-12-18T15:20:37+01:00",
-        "t": 510,
-        "stage": null,
-        "team": null,
-        "score_source": "video-complete",
-        "exact": false,
-        "damage": null,
-        "damage_exact": null,
-        "damage_lu": false,
-        "element": null,
-        "element_source": null
       }
     ]
   },
@@ -373,6 +392,49 @@
         "damage_lu": false,
         "element": null,
         "element_source": null
+      }
+    ]
+  },
+  {
+    "run_id": "gb-2026-12-17-bQpZ6LmTqAM",
+    "week": "2026-12-17",
+    "mode": "gb",
+    "channel_id": "UCyTU8kbUMk8QjPdQjPhMD9w",
+    "player": "not rimuru play",
+    "channel": "not rimuru play",
+    "video_id": "bQpZ6LmTqAM",
+    "video_ids": [
+      "bQpZ6LmTqAM"
+    ],
+    "published_at": "2026-12-19T16:30:34+01:00",
+    "lang": "bn",
+    "score": {
+      "total": 193,
+      "runs": [
+        193
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "format non standard; lecture fusionnée (6 images); conflit de lecture : player_score; une seule run trouvée; boss non contrôlé",
+    "runs_detail": [
+      {
+        "video_id": "bQpZ6LmTqAM",
+        "published_at": "2026-12-19T16:30:34+01:00",
+        "t": 220.0,
+        "stage": null,
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": false,
+        "damage": null,
+        "damage_exact": null,
+        "damage_lu": false,
+        "element": "dark",
+        "element_source": "titre",
+        "hud_rage_count": 169
       }
     ]
   },
