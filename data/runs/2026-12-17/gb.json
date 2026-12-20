@@ -85,7 +85,7 @@
     "exact": false,
     "confidence": "sur",
     "rank": 2,
-    "notes": "écart OCR zone/image : rage_count; somme exacte par gabarits de chiffres : Final Score 91725305358204 (1 combinaison exacte); lecture fusionnée (15 images); boss non contrôlé; RC cohérent avec les dégâts (attendu ≈ 201); lecture fusionnée (16 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : 1 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); RC cohérent avec les dégâts (attendu ≈ 194); run 2/2 (RC 195) : promu sûr (preuves convergentes v54) : RC 195 sur 12 images + Final Score sur 12 images + courbe RC/dégâts (attendu ≈ 194); élément associé titre + chasseurs; run 2/2 (RC 195) : exact : Final Score lu sur 12 images",
+    "notes": "écart OCR zone/image : rage_count; somme exacte par gabarits de chiffres : Final Score 91725305358204 (1 combinaison exacte); lecture fusionnée (15 images); boss non contrôlé; RC cohérent avec les dégâts (attendu ≈ 201); lecture fusionnée (16 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : 1 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); RC cohérent avec les dégâts (attendu ≈ 195); run 2/2 (RC 195) : promu sûr (preuves convergentes v54) : RC 195 sur 12 images + Final Score sur 12 images + courbe RC/dégâts (attendu ≈ 194); élément associé titre + chasseurs; run 2/2 (RC 195) : exact : Final Score lu sur 12 images",
     "runs_detail": [
       {
         "video_id": "imzQTJpFwWc",
@@ -162,6 +162,50 @@
         "element": "dark",
         "element_source": "titre+ecran",
         "hud_rage_count": 179
+      }
+    ]
+  },
+  {
+    "run_id": "gb-2026-12-17-dx_bSi5_448",
+    "week": "2026-12-17",
+    "mode": "gb",
+    "channel_id": "UCj2aj6EQ7-iBzfM3UFSjXRg",
+    "player": "AWE",
+    "channel": "AWE",
+    "video_id": "dx_bSi5_448",
+    "video_ids": [
+      "dx_bSi5_448"
+    ],
+    "published_at": "2026-12-20T07:23:39+01:00",
+    "lang": "es-419",
+    "score": {
+      "total": 194,
+      "runs": [
+        194
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 4,
+    "notes": "écart OCR zone/image : rage_count; somme exacte par gabarits de chiffres : Final Score 62424009633365 (1 combinaison exacte); lecture fusionnée (12 images); boss non contrôlé; RC cohérent avec les dégâts (attendu ≈ 194); une seule run",
+    "runs_detail": [
+      {
+        "video_id": "dx_bSi5_448",
+        "published_at": "2026-12-20T07:23:39+01:00",
+        "t": 207.5,
+        "stage": null,
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 62424009633365,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 1,
+        "element": "light",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 168
       }
     ]
   },
