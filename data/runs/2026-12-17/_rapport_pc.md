@@ -154,3 +154,16 @@ error: could not apply 85ad96c7... données: rapport PC daily 2 | git fetch : fa
 - Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
 - Erreurs bloquantes : crash : OSError : [Errno 28] No space left on device [pathlib.py:1048 write_text]
 - Lancement : planificateur
+
+<!-- passage-pc pc-daily 2026-12-20T23:00:40.809476+00:00 -->
+## Passage pc-daily — 2026-12-21 00:00 (Paris)
+
+- Top 10 couvert : non (1 vidéo candidate au top 10 restante)
+- **Passage complet : non** (vidéos restantes à traiter)
+- Vidéos traitées ce passage : 1 · en_cours restantes : 24 (dont 1 à traiter par le PC)
+- Erreurs bloquantes : aucune
+- Lancement : planificateur
+- Durée du passage : 1 min
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
+- Sous-titres en attente : 2 avant la règle → 1 après (1 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
