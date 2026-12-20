@@ -1,4 +1,9 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-20 19:16 (Paris)
+# Rapport — semaine 2026-12-17 — passage pc-daily — 2026-12-20 19:40 (Paris)
+
+- **Passage complet : non** (crash : OSError : [Errno 28] No space left on device [pathlib.py:1048 write_text])
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : crash : OSError : [Errno 28] No space left on device [pathlib.py:1048 write_text]
+- Lancement : planificateur
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 

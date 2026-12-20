@@ -146,3 +146,11 @@ error: could not apply 85ad96c7... données: rapport PC daily 2 | git fetch : fa
 - Résumé GB : 1GcL9jiqHsg · aucun Results lu · pas classée
 - Résumé GB : bQpZ6LmTqAM · not rimuru play · Results lu (214-222 s) · 193 RC à vérifier · dark · format non standard
 - Résumé GB : imzQTJpFwWc · Nomidor Leveling · Results lu (584-648 s) · 396 RC sûr · dark
+
+<!-- passage-pc pc-daily 2026-12-20T18:40:14.362571+00:00 -->
+## Passage pc-daily — 2026-12-20 19:40 (Paris)
+
+- **Passage complet : non** (crash : OSError : [Errno 28] No space left on device [pathlib.py:1048 write_text])
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : crash : OSError : [Errno 28] No space left on device [pathlib.py:1048 write_text]
+- Lancement : planificateur
