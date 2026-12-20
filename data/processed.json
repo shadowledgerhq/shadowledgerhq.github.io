@@ -26852,13 +26852,36 @@
     "published_at": "2026-12-20T14:00:19Z",
     "first_seen": "2026-12-20",
     "updated_at": "2026-12-20",
-    "last_tri": 1,
-    "status": "en_cours",
+    "last_tri": 4,
+    "status": "termine",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
-    "regles": 21
+    "pc_needed": false,
+    "regles": 21,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "ecran_jeu": true,
+      "hud_suite": [
+        229
+      ],
+      "palier_suite": [],
+      "results_lus": [
+        [
+          239,
+          241
+        ]
+      ],
+      "fin_dense": true,
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-20",
+      "tri4": "fait"
+    }
   },
   "g-43Gg9Me_o": {
     "week": "2026-12-17",
