@@ -9,7 +9,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Erreurs bloquantes : crash : OSError : [Errno 28] No space left on device [pathlib.py:1048 write_text]
 - Lancement : planificateur
 
-- Semaine : 43 en cours (dont 22 pour le PC), 29 terminée(s), 140 rejetée(s)
+- Semaine : 41 en cours (dont 20 pour le PC), 29 terminée(s), 142 rejetée(s)
 - Classements : bot 11, gb 13, poc 1
 
 ## À vérifier (21)
