@@ -8065,5 +8065,585 @@
       "contrôle sans Hunter Rank : boss illisible",
       "contrôle sans Hunter Rank : Hunter Rank lus non décroissants"
     ]
+  },
+  {
+    "video_id": "dx_bSi5_448",
+    "channel_id": "UCj2aj6EQ7-iBzfM3UFSjXRg",
+    "channel_title": "AWE",
+    "published_at": "2026-12-20T06:23:39Z",
+    "lang": "es-419",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 0,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat_sans_chrono",
+      "hud_points": 25780947140,
+      "hud_rage_count": 26,
+      "separateur_perdu": false,
+      "elements_hud": [
+        "light",
+        "light",
+        "light"
+      ]
+    },
+    "notes": []
+  },
+  {
+    "video_id": "dx_bSi5_448",
+    "channel_id": "UCj2aj6EQ7-iBzfM3UFSjXRg",
+    "channel_title": "AWE",
+    "published_at": "2026-12-20T06:23:39Z",
+    "lang": "es-419",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 62290101274760,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 200,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat",
+      "hud_points": 62290101274760,
+      "chrono_hud": 0.08,
+      "separateur_perdu": false,
+      "hud_rage_count": 168,
+      "elements_hud": [
+        "light",
+        "light",
+        "light"
+      ],
+      "t_debut": 0,
+      "t_fin": 202,
+      "elements_hud_par_t": {
+        "30": [
+          "light",
+          "light",
+          "light"
+        ],
+        "90": [
+          "light",
+          "light",
+          "light"
+        ],
+        "100": [
+          "light",
+          "light",
+          "light"
+        ],
+        "200": [
+          "light",
+          "light",
+          "light"
+        ],
+        "0": [
+          "light",
+          "light",
+          "light"
+        ],
+        "186": [
+          "light",
+          "light",
+          "light"
+        ],
+        "188": [
+          "light",
+          "light",
+          "light"
+        ],
+        "202": [
+          "light",
+          "light",
+          "light"
+        ]
+      },
+      "damage_exact": false,
+      "damage_source": "hud"
+    },
+    "notes": [
+      "HUD : Boss Rage Count x168, chrono 0.08"
+    ]
+  },
+  {
+    "video_id": "dx_bSi5_448",
+    "channel_id": "UCj2aj6EQ7-iBzfM3UFSjXRg",
+    "channel_title": "AWE",
+    "published_at": "2026-12-20T06:23:39Z",
+    "lang": "es-419",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 62424009633365,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 207.5,
+    "stage": null,
+    "team": null,
+    "score": 194,
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": true,
+      "play_time": "03:00",
+      "new_record": false,
+      "player_score": 17118512203650,
+      "hunter_ranks": [
+        36762598658901,
+        4289946816360,
+        1602630988852,
+        1503903761051,
+        753512580030,
+        392904624521
+      ],
+      "hunter_ranks_lus": 6,
+      "n_images": 12,
+      "successor_score": null,
+      "successeur_present": false,
+      "gabarits": {
+        "player_score": [
+          17118512203650
+        ],
+        "final_score": [
+          9633365,
+          62424009633365
+        ],
+        "hunter_rank_1": [
+          8658901,
+          36762598658901
+        ],
+        "hunter_rank_2": [
+          4289946816360
+        ],
+        "hunter_rank_3": [
+          988852,
+          1602630988852
+        ],
+        "hunter_rank_4": [
+          3761051,
+          1503903761051
+        ],
+        "hunter_rank_5": [
+          753512580030
+        ],
+        "hunter_rank_6": [
+          92904624521
+        ]
+      },
+      "duree_video_s": 214,
+      "votes": {
+        "player_score": [
+          [
+            17118512203650,
+            12
+          ]
+        ],
+        "final_score": [
+          [
+            62424005633365,
+            11
+          ],
+          [
+            62424009633365,
+            1
+          ]
+        ],
+        "rage_count": [
+          [
+            194,
+            12
+          ]
+        ],
+        "play_time": [
+          [
+            "03:00",
+            12
+          ]
+        ],
+        "hunter_rank_1": [
+          [
+            36762598658901,
+            11
+          ]
+        ],
+        "hunter_rank_2": [
+          [
+            4289946816360,
+            11
+          ]
+        ],
+        "hunter_rank_5": [
+          [
+            753512580031,
+            1
+          ],
+          [
+            753512580030,
+            10
+          ]
+        ],
+        "hunter_rank_6": [
+          [
+            392904624521,
+            10
+          ]
+        ]
+      },
+      "rc_images": 12,
+      "final_images": 1,
+      "rc_t": {
+        "194": 207.5
+      },
+      "sequence": {
+        "rage_count": [
+          [
+            207.5,
+            194
+          ],
+          [
+            208,
+            194
+          ],
+          [
+            208.5,
+            194
+          ],
+          [
+            209,
+            194
+          ],
+          [
+            209.5,
+            194
+          ],
+          [
+            210,
+            194
+          ],
+          [
+            210.5,
+            194
+          ],
+          [
+            211,
+            194
+          ],
+          [
+            211.5,
+            194
+          ],
+          [
+            212,
+            194
+          ],
+          [
+            212.5,
+            194
+          ],
+          [
+            213.0,
+            194
+          ]
+        ],
+        "final_score": [
+          [
+            207.5,
+            62424005633365
+          ],
+          [
+            208,
+            62424005633365
+          ],
+          [
+            208.5,
+            62424005633365
+          ],
+          [
+            209,
+            62424005633365
+          ],
+          [
+            209.5,
+            62424009633365
+          ],
+          [
+            210,
+            62424005633365
+          ],
+          [
+            210.5,
+            62424005633365
+          ],
+          [
+            211,
+            62424005633365
+          ],
+          [
+            211.5,
+            62424005633365
+          ],
+          [
+            212,
+            62424005633365
+          ],
+          [
+            212.5,
+            62424005633365
+          ],
+          [
+            213.0,
+            62424005633365
+          ]
+        ]
+      },
+      "par_t": [
+        [
+          207.5,
+          {
+            "player_score": 17118512203650,
+            "final_score": 62424005633365,
+            "rage_count": 194,
+            "play_time": "03:00"
+          }
+        ],
+        [
+          208,
+          {
+            "player_score": 17118512203650,
+            "final_score": 62424005633365,
+            "rage_count": 194,
+            "play_time": "03:00",
+            "hunter_rank_1": 36762598658901,
+            "hunter_rank_2": 4289946816360,
+            "hunter_rank_5": 753512580031
+          }
+        ],
+        [
+          208.5,
+          {
+            "player_score": 17118512203650,
+            "final_score": 62424005633365,
+            "rage_count": 194,
+            "play_time": "03:00",
+            "hunter_rank_1": 36762598658901,
+            "hunter_rank_2": 4289946816360,
+            "hunter_rank_5": 753512580030,
+            "hunter_rank_6": 392904624521
+          }
+        ],
+        [
+          209,
+          {
+            "player_score": 17118512203650,
+            "final_score": 62424005633365,
+            "rage_count": 194,
+            "play_time": "03:00",
+            "hunter_rank_1": 36762598658901,
+            "hunter_rank_2": 4289946816360,
+            "hunter_rank_5": 753512580030,
+            "hunter_rank_6": 392904624521
+          }
+        ],
+        [
+          209.5,
+          {
+            "player_score": 17118512203650,
+            "final_score": 62424009633365,
+            "rage_count": 194,
+            "play_time": "03:00",
+            "hunter_rank_1": 36762598658901,
+            "hunter_rank_2": 4289946816360,
+            "hunter_rank_5": 753512580030,
+            "hunter_rank_6": 392904624521
+          }
+        ],
+        [
+          210,
+          {
+            "player_score": 17118512203650,
+            "final_score": 62424005633365,
+            "rage_count": 194,
+            "play_time": "03:00",
+            "hunter_rank_1": 36762598658901,
+            "hunter_rank_2": 4289946816360,
+            "hunter_rank_5": 753512580030,
+            "hunter_rank_6": 392904624521
+          }
+        ],
+        [
+          210.5,
+          {
+            "player_score": 17118512203650,
+            "final_score": 62424005633365,
+            "rage_count": 194,
+            "play_time": "03:00",
+            "hunter_rank_1": 36762598658901,
+            "hunter_rank_2": 4289946816360,
+            "hunter_rank_5": 753512580030,
+            "hunter_rank_6": 392904624521
+          }
+        ],
+        [
+          211,
+          {
+            "player_score": 17118512203650,
+            "final_score": 62424005633365,
+            "rage_count": 194,
+            "play_time": "03:00",
+            "hunter_rank_1": 36762598658901,
+            "hunter_rank_2": 4289946816360,
+            "hunter_rank_5": 753512580030,
+            "hunter_rank_6": 392904624521
+          }
+        ],
+        [
+          211.5,
+          {
+            "player_score": 17118512203650,
+            "final_score": 62424005633365,
+            "rage_count": 194,
+            "play_time": "03:00",
+            "hunter_rank_1": 36762598658901,
+            "hunter_rank_2": 4289946816360,
+            "hunter_rank_5": 753512580030,
+            "hunter_rank_6": 392904624521
+          }
+        ],
+        [
+          212,
+          {
+            "player_score": 17118512203650,
+            "final_score": 62424005633365,
+            "rage_count": 194,
+            "play_time": "03:00",
+            "hunter_rank_1": 36762598658901,
+            "hunter_rank_2": 4289946816360,
+            "hunter_rank_5": 753512580030,
+            "hunter_rank_6": 392904624521
+          }
+        ],
+        [
+          212.5,
+          {
+            "player_score": 17118512203650,
+            "final_score": 62424005633365,
+            "rage_count": 194,
+            "play_time": "03:00",
+            "hunter_rank_1": 36762598658901,
+            "hunter_rank_2": 4289946816360,
+            "hunter_rank_5": 753512580030,
+            "hunter_rank_6": 392904624521
+          }
+        ],
+        [
+          213.0,
+          {
+            "player_score": 17118512203650,
+            "final_score": 62424005633365,
+            "rage_count": 194,
+            "play_time": "03:00",
+            "hunter_rank_1": 36762598658901,
+            "hunter_rank_2": 4289946816360,
+            "hunter_rank_5": 753512580030,
+            "hunter_rank_6": 392904624521
+          }
+        ]
+      ],
+      "t_debut": 207.5,
+      "t_fin": 213.0,
+      "elements_hud_images": [
+        [
+          "light",
+          "light",
+          "light"
+        ],
+        [
+          "light",
+          "light",
+          "light"
+        ],
+        [
+          "light",
+          "light",
+          "light"
+        ],
+        [
+          "light",
+          "light",
+          "light"
+        ],
+        [
+          "light",
+          "light",
+          "light"
+        ],
+        [
+          "light",
+          "light",
+          "light"
+        ],
+        [
+          "light",
+          "light",
+          "light"
+        ],
+        [
+          "light",
+          "light",
+          "light"
+        ]
+      ],
+      "elements_hud": [
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light"
+      ],
+      "hud_rage_count": 168
+    },
+    "notes": [
+      "écart OCR zone/image : rage_count",
+      "somme exacte par gabarits de chiffres : Final Score 62424009633365 (1 combinaison exacte)",
+      "lecture fusionnée (12 images)",
+      "boss non contrôlé"
+    ]
   }
 ]
