@@ -23587,13 +23587,13 @@
     "channel_id": "UCTT1mxm4hcC2xh02qgNl3ZQ",
     "published_at": "2026-12-17T18:46:28Z",
     "first_seen": "2026-12-18",
-    "updated_at": "2026-12-18",
-    "last_tri": 1,
+    "updated_at": "2026-12-20",
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "pc": {
       "tri2": "fait",
@@ -23601,7 +23601,6 @@
         1920,
         1080
       ],
-      "libelles_inconnus_t": [],
       "ecran_jeu": true,
       "hud_suite": [],
       "palier_suite": [],
@@ -23612,7 +23611,8 @@
       "tri3": "fait",
       "date": "2026-12-20",
       "essais": 1,
-      "tri4": "partiel"
+      "tri4": "fait",
+      "libelles_inconnus": "pt"
     }
   },
   "9yFrZUOfD1g": {
@@ -25799,13 +25799,13 @@
     "channel_id": "UCyTU8kbUMk8QjPdQjPhMD9w",
     "published_at": "2026-12-19T15:30:34Z",
     "first_seen": "2026-12-19",
-    "updated_at": "2026-12-20",
-    "last_tri": 4,
-    "status": "termine",
+    "updated_at": "2026-12-19",
+    "last_tri": 1,
+    "status": "en_cours",
     "modes": [
       "gb"
     ],
-    "pc_needed": false,
+    "pc_needed": true,
     "regles": 21,
     "pc": {
       "tri2": "fait"
@@ -25964,12 +25964,12 @@
     "published_at": "2026-12-19T20:11:36Z",
     "first_seen": "2026-12-20",
     "updated_at": "2026-12-20",
-    "last_tri": 1,
+    "last_tri": 4,
     "status": "termine",
     "modes": [
       "bot"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "pc": {
       "sous_titres": "inutile",
