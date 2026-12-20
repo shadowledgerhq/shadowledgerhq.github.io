@@ -1,21 +1,24 @@
 {
   "pc": "pc-boulot",
   "role": "renfort",
-  "passage": "2026-12-20T13:00:17Z",
+  "passage": "2026-12-20T15:00:11Z",
   "semaine": "2026-12-17",
-  "traitees": 1,
+  "traitees": 0,
   "ecartees_sans_mode": 1,
-  "uptime_h": 120.5,
-  "fin": "2026-12-20T13:02:46Z",
-  "passage_paris": "20/12 14:00",
+  "uptime_h": 122.6,
+  "fin": "2026-12-20T15:04:03Z",
+  "passage_paris": "20/12 16:00",
   "alertes": [
+    "2 vidéo(s) reportée(s) au prochain passage (limite 25)",
+    "1 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
     "régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s",
-    "21 vidéo(s) reportée(s) pour les images (limite 25)"
+    "31 vidéo(s) reportée(s) pour les images (limite 25)",
+    "WpZJOGbdQ2Y : images : C:\\Users\\alexisweber\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\yt-dlp.EXE code 1 : ERROR:"
   ],
-  "file_vue": 23,
+  "file_vue": 33,
   "verrouillees": 0,
   "laissees": 0,
   "raison_zero": null,
-  "en_attente_disque": 20,
-  "head": "ccfe727f"
+  "en_attente_disque": 32,
+  "head": "9bb26b81"
 }
