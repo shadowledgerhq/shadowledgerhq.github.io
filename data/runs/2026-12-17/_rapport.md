@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage daily — 2026-12-20 07:18 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-20 08:03 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -15,12 +15,10 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Sous-titres en attente : 9 avant la règle → 4 après (6 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : 1GcL9jiqHsg · aucun Results lu · pas classée
 
-- Quota : 1562 unités
-- Ce passage : 8 vidéo(s) nouvelle(s), 0 rejetée(s), 1 score(s) provisoire(s)
-- Semaine : 42 en cours (dont 25 pour le PC), 22 terminée(s), 115 rejetée(s)
-- Classements : bot 9, gb 9
+- Semaine : 41 en cours (dont 24 pour le PC), 23 terminée(s), 115 rejetée(s)
+- Classements : bot 9, gb 10
 
-## À vérifier (16)
+## À vérifier (17)
 - bot · aaaaaaaaaaaa · 13.491 · E3zOkiBGZxs · boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
 - bot · X SLA · 13.525 · YSRX0x-tGa0 · boss non contrôlé; temps instable (animation ?)
 - bot · 𐐂露依Rui ルイ 𐐚 · 13.651 · xjj7qO82Gcc · boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
@@ -36,6 +34,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - gb · ZORO · 203 · 4gi_p7Gu21o · score provisoire (titre) : 203 RAGE; une seule run trouvée; boss non contrôlé
 - gb · Yuta · 201 · nbHQdtvLHwo · RC du titre seul : aucune lecture exploitable de l'écran Results (à vérifier, jamais sûr); une seule run trouvée; boss non contrôlé
 - gb · DVSS FF · 200 · 2qFTXXUryJo · score provisoire (titre) : 200 RC; RC cohérent avec les dégâts (attendu ≈ 199); une seule run trouvée; boss non contrôlé
+- gb · not rimuru play · 193 · bQpZ6LmTqAM · format non standard; lecture fusionnée (6 images); conflit de lecture : player_score; une seule run trouvée; boss non contrôlé
 - gb · Eden(이든) · 184 · Ou21XyvuOL8 · somme exacte par gabarits de chiffres : Final Score 36205091413306 (1 combinaison exacte); lecture fusionnée (4 images); contrôle GB : Successor Score illisible; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; RC cohérent avec les dégâts (attendu ≈ 184); une seule run trouvée; boss non contrôlé
 
 ## Alertes boss
