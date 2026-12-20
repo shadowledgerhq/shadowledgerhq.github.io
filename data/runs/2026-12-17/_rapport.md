@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-20 20:37 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-20 20:38 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -9,7 +9,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Erreurs bloquantes : crash : OSError : [Errno 28] No space left on device [pathlib.py:1048 write_text]
 - Lancement : planificateur
 
-- Semaine : 46 en cours (dont 25 pour le PC), 29 terminée(s), 137 rejetée(s)
+- Semaine : 44 en cours (dont 23 pour le PC), 29 terminée(s), 139 rejetée(s)
 - Classements : bot 11, gb 13, poc 1
 
 ## À vérifier (21)
