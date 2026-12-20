@@ -5999,34 +5999,355 @@
     ]
   },
   {
-    "video_id": "UHQGFrt-HzE",
-    "channel_id": "UCRyghiMbSKcN8axMkaIBSjg",
-    "channel_title": "Yuta",
-    "published_at": "2026-12-19T20:11:36Z",
-    "lang": "en",
-    "mode": "bot",
+    "video_id": "bQpZ6LmTqAM",
+    "channel_id": "UCyTU8kbUMk8QjPdQjPhMD9w",
+    "channel_title": "not rimuru play",
+    "published_at": "2026-12-19T15:30:34Z",
+    "lang": "bn",
+    "mode": "gb",
     "regles": 21,
     "bot_season_week": null,
     "player_ingame": null,
     "damage": null,
     "gate": null,
     "hunter_mode": null,
-    "t": 39,
+    "t": 130,
     "stage": null,
     "team": null,
-    "score": 14.205,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat_sans_chrono",
+      "hud_points": 27887711758973,
+      "hud_rage_count": null,
+      "separateur_perdu": true,
+      "elements_hud": [
+        null,
+        null,
+        null
+      ]
+    },
+    "notes": []
+  },
+  {
+    "video_id": "bQpZ6LmTqAM",
+    "channel_id": "UCyTU8kbUMk8QjPdQjPhMD9w",
+    "channel_title": "not rimuru play",
+    "published_at": "2026-12-19T15:30:34Z",
+    "lang": "bn",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 214,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat",
+      "hud_points": null,
+      "chrono_hud": 0.64,
+      "separateur_perdu": false,
+      "hud_rage_count": 169,
+      "elements_hud": [
+        null,
+        null,
+        null
+      ],
+      "t_debut": 40,
+      "t_fin": 214,
+      "elements_hud_par_t": {
+        "40": [
+          null,
+          null,
+          null
+        ],
+        "60": [
+          null,
+          null,
+          null
+        ],
+        "120": [
+          null,
+          null,
+          null
+        ],
+        "140": [
+          null,
+          null,
+          null
+        ],
+        "198": [
+          null,
+          null,
+          null
+        ],
+        "199": [
+          null,
+          null,
+          null
+        ],
+        "201": [
+          null,
+          null,
+          null
+        ],
+        "203": [
+          null,
+          null,
+          null
+        ],
+        "205": [
+          null,
+          null,
+          null
+        ],
+        "206": [
+          null,
+          null,
+          null
+        ],
+        "210": [
+          null,
+          null,
+          null
+        ],
+        "212": [
+          null,
+          null,
+          null
+        ],
+        "214": [
+          null,
+          null,
+          null
+        ]
+      },
+      "points_deduits": {
+        "t": 214.5,
+        "points": 8225926327,
+        "separateur_perdu": false
+      }
+    },
+    "notes": [
+      "HUD : Boss Rage Count x169, chrono 0.64"
+    ]
+  },
+  {
+    "video_id": "bQpZ6LmTqAM",
+    "channel_id": "UCyTU8kbUMk8QjPdQjPhMD9w",
+    "channel_title": "not rimuru play",
+    "published_at": "2026-12-19T15:30:34Z",
+    "lang": "bn",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 220.0,
+    "stage": null,
+    "team": null,
+    "score": 193,
     "score_source": "debut-fin",
     "exact": false,
     "confidence": "a_verifier",
     "detail": {
-      "phases": [
-        14.205
+      "damage_exact": true,
+      "play_time": "03:00",
+      "new_record": true,
+      "player_score": 70805120,
+      "hunter_ranks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
-      "play_time": 14,
-      "sans_score": true
+      "hunter_ranks_lus": 0,
+      "n_images": 6,
+      "successor_score": null,
+      "successeur_present": false,
+      "duree_video_s": 224,
+      "votes": {
+        "rage_count": [
+          [
+            193,
+            1
+          ]
+        ],
+        "player_score": [
+          [
+            70805120,
+            1
+          ],
+          [
+            5100,
+            1
+          ],
+          [
+            7,
+            1
+          ]
+        ],
+        "play_time": [
+          [
+            "03:00",
+            1
+          ]
+        ]
+      },
+      "rc_images": 1,
+      "final_images": 0,
+      "rc_t": {
+        "193": 220.0
+      },
+      "sequence": {
+        "rage_count": [
+          [
+            220.0,
+            193
+          ]
+        ],
+        "final_score": []
+      },
+      "par_t": [
+        [
+          219,
+          {}
+        ],
+        [
+          220.0,
+          {
+            "rage_count": 193
+          }
+        ],
+        [
+          221.0,
+          {
+            "player_score": 70805120
+          }
+        ],
+        [
+          221.5,
+          {
+            "player_score": 5100
+          }
+        ],
+        [
+          222,
+          {
+            "player_score": 7
+          }
+        ],
+        [
+          222.5,
+          {
+            "play_time": "03:00"
+          }
+        ]
+      ],
+      "t_debut": 219,
+      "t_fin": 222.5,
+      "elements_hud_images": [
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ]
+      ],
+      "elements_hud": [],
+      "hud_rage_count": 169
     },
     "notes": [
-      "contrôle BOT : écran BOT illisible (phases, chrono ou Play Time)"
+      "format non standard",
+      "lecture fusionnée (6 images)",
+      "conflit de lecture : player_score"
     ]
   },
   {
