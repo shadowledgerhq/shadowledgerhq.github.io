@@ -1,6 +1,5 @@
 # Nouveautés à signaler (calculé le 2026-12-21, fenêtre 2 j)
 
-- [BOT 2026-12-17] WiLHSN13pFk à vérifier : score provisoire (titre) : 13.227; boss non contrôlé
 - [BOT 2026-12-17] E3zOkiBGZxs à vérifier : boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
 - [BOT 2026-12-17] YSRX0x-tGa0 à vérifier : boss non contrôlé; temps instable (animation ?)
 - [BOT 2026-12-17] xjj7qO82Gcc à vérifier : boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
@@ -9,6 +8,7 @@
 - [BOT 2026-12-17] UHQGFrt-HzE à vérifier : score provisoire (titre) : 14.151 sec; boss non contrôlé
 - [BOT 2026-12-17] XA92VSDkb7w à vérifier : score provisoire (titre) : 15,101s; boss non contrôlé
 - [BOT 2026-12-17] WpZJOGbdQ2Y à vérifier : score provisoire (titre) : 16 seconds; chrono incomplet : rang prudent; boss non contrôlé
+- [BOT 2026-12-17] IaPWuVwHBLU à vérifier : score provisoire (titre) : 19.923; boss non contrôlé
 - [BOT 2026-12-17] 9HA0Wl0BOmY à vérifier : score provisoire (titre) : 20.706s; boss non contrôlé
 - [BOT 2026-12-17] 9UwDG-D2oeI à vérifier : boss non contrôlé; BOT ja : temps de jeu non lu
-- [BOT 2026-12-17] 1e3urXz4SyE à vérifier : score provisoire (titre) : 27.444; boss non contrôlé
+- [BOT 2026-12-17] zg7EF4aqq0U à vérifier : score provisoire (description) : 44s; chrono incomplet : rang prudent; boss non contrôlé
