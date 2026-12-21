@@ -444,6 +444,112 @@
     ]
   },
   {
+    "video_id": "G3P9u64t45s",
+    "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
+    "channel_title": "SNG",
+    "published_at": "2026-12-20T22:05:02Z",
+    "lang": "en",
+    "mode": "poc",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": null,
+    "stage": null,
+    "team": null,
+    "score": 16000000,
+    "score_source": "titre",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "poc_texte": "palier",
+      "palier": 17
+    },
+    "notes": [
+      "palier du titre : rang prudent"
+    ]
+  },
+  {
+    "video_id": "9JjZfUx-WCI",
+    "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
+    "channel_title": "SNG",
+    "published_at": "2026-12-21T05:00:24Z",
+    "lang": "en",
+    "mode": "poc",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": null,
+    "stage": null,
+    "team": null,
+    "score": 17520000,
+    "score_source": "titre",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "poc_texte": "palier",
+      "palier": 18
+    },
+    "notes": [
+      "palier et % du titre"
+    ]
+  },
+  {
+    "video_id": "zg7EF4aqq0U",
+    "channel_id": "UCFcYmsvelaU0rxAXo_srFhg",
+    "channel_title": "OhchiGameS",
+    "published_at": "2026-12-21T04:51:47Z",
+    "lang": "ja",
+    "mode": "bot",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": null,
+    "stage": null,
+    "team": null,
+    "score": 44.0,
+    "score_source": "description",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {},
+    "notes": [
+      "score provisoire (description) : 44s"
+    ]
+  },
+  {
+    "video_id": "IaPWuVwHBLU",
+    "channel_id": "UCj2aj6EQ7-iBzfM3UFSjXRg",
+    "channel_title": "AWE",
+    "published_at": "2026-12-21T06:23:33Z",
+    "lang": "es-419",
+    "mode": "bot",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": null,
+    "stage": null,
+    "team": null,
+    "score": 19.923,
+    "score_source": "titre",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {},
+    "notes": [
+      "score provisoire (titre) : 19.923"
+    ]
+  },
+  {
     "video_id": "YSRX0x-tGa0",
     "channel_id": "UCFdJyPY7ZqE5WfQJAkOsRuQ",
     "channel_title": "X SLA",
@@ -8458,25 +8564,9 @@
           "light",
           "light",
           "light"
-        ],
-        [
-          "light",
-          "light",
-          "light"
-        ],
-        [
-          "light",
-          "light",
-          "light"
         ]
       ],
       "elements_hud": [
-        "light",
-        "light",
-        "light",
-        "light",
-        "light",
-        "light",
         "light",
         "light",
         "light",
@@ -8934,6 +9024,7 @@
     "notes": [
       "format non standard",
       "Final Score implausible écarté : 2",
+      "RC rejeté du vote (inférieur au RC du HUD 169) : 6",
       "lecture fusionnée (5 images)",
       "Final Score implausible écarté : 2",
       "conflit de lecture : player_score"
@@ -9335,37 +9426,9 @@
           null,
           "wind",
           "light"
-        ],
-        [
-          null,
-          "wind",
-          "light"
-        ],
-        [
-          null,
-          "wind",
-          "light"
-        ],
-        [
-          null,
-          "wind",
-          "light"
-        ],
-        [
-          null,
-          "wind",
-          "light"
         ]
       ],
       "elements_hud": [
-        "wind",
-        "light",
-        "wind",
-        "light",
-        "wind",
-        "light",
-        "wind",
-        "light",
         "wind",
         "light",
         "wind",
@@ -9463,34 +9526,6 @@
     ]
   },
   {
-    "video_id": "G3P9u64t45s",
-    "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
-    "channel_title": "SNG",
-    "published_at": "2026-12-20T22:05:02Z",
-    "lang": "en",
-    "mode": "poc",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 16000000,
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "poc_texte": "palier",
-      "palier": 17
-    },
-    "notes": [
-      "palier du titre : rang prudent"
-    ]
-  },
-  {
     "video_id": "WiLHSN13pFk",
     "channel_id": "UCD4V_LbqLFHCDCX-tx9GJTw",
     "channel_title": "홀맨",
@@ -9527,84 +9562,6 @@
     },
     "notes": [
       "boss non contrôlé"
-    ]
-  },
-  {
-    "video_id": "9JjZfUx-WCI",
-    "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
-    "channel_title": "SNG",
-    "published_at": "2026-12-21T05:00:24Z",
-    "lang": "en",
-    "mode": "poc",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 17520000,
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "poc_texte": "palier",
-      "palier": 18
-    },
-    "notes": [
-      "palier et % du titre"
-    ]
-  },
-  {
-    "video_id": "zg7EF4aqq0U",
-    "channel_id": "UCFcYmsvelaU0rxAXo_srFhg",
-    "channel_title": "OhchiGameS",
-    "published_at": "2026-12-21T04:51:47Z",
-    "lang": "ja",
-    "mode": "bot",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 44.0,
-    "score_source": "description",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {},
-    "notes": [
-      "score provisoire (description) : 44s"
-    ]
-  },
-  {
-    "video_id": "IaPWuVwHBLU",
-    "channel_id": "UCj2aj6EQ7-iBzfM3UFSjXRg",
-    "channel_title": "AWE",
-    "published_at": "2026-12-21T06:23:33Z",
-    "lang": "es-419",
-    "mode": "bot",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 19.923,
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {},
-    "notes": [
-      "score provisoire (titre) : 19.923"
     ]
   }
 ]
