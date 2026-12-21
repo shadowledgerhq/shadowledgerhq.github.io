@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-21 22:09 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-21 22:12 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -17,11 +17,11 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : olA-bQqyPoM · aucun Results lu · pas classée
 - Résumé GB : H_O3mCDrBYI · GFWS YT · Results lu (258-263 s) · 126 RC à vérifier · fire · format non standard
 
-- Semaine : 28 en cours (dont 2 pour le PC), 44 terminée(s), 193 rejetée(s)
+- Semaine : 27 en cours (dont 1 pour le PC), 45 terminée(s), 193 rejetée(s)
 - Classements : bot 16, gb 14, poc 2
 
 ## À vérifier (27)
-- bot · LichStream · 12.0 · rBjpPz-vxUs · score provisoire (titre) : 12s; chrono incomplet : rang prudent; boss non contrôlé
+- bot · LichStream · 12.98 · rBjpPz-vxUs · score provisoire (miniature) : 12.980; titre arrondi : 12s; boss non contrôlé
 - bot · aaaaaaaaaaaa · 13.491 · E3zOkiBGZxs · boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
 - bot · X SLA · 13.525 · YSRX0x-tGa0 · boss non contrôlé; temps instable (animation ?)
 - bot · 𐐂露依Rui ルイ 𐐚 · 13.651 · xjj7qO82Gcc · boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
