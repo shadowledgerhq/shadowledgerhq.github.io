@@ -6,13 +6,13 @@
   "mode": "bot",
   "gate": null,
   "hunter_mode": null,
-  "rank": null,
-  "line_provisional": true,
-  "provisional_rank": 3,
+  "rank": 1,
+  "line_provisional": false,
+  "provisional_rank": null,
   "player": "홀맨",
   "channel_id": "UCD4V_LbqLFHCDCX-tx9GJTw",
   "video_id": "WiLHSN13pFk",
-  "t_result": null,
+  "t_result": 32,
   "t_composition": null,
   "team": null,
   "element": null,
@@ -25,7 +25,7 @@
     "successor": null
   },
   "status": "pas_de_build",
-  "confidence": "a_verifier",
+  "confidence": "sur",
   "sjw": null,
   "hunters": [
     {
@@ -311,7 +311,7 @@
   },
   "plafonds": [],
   "erreurs": [],
-  "notes": "ligne non classée (score provisoire); images bot/personnages absentes; images bot/artefacts absentes; images bot/competences absentes; images bot/benedictions absentes; images bot/noyaux absentes; composition non filmée; images de composition non disponibles",
+  "notes": "images bot/personnages absentes; images bot/artefacts absentes; images bot/competences absentes; images bot/benedictions absentes; images bot/noyaux absentes; composition non filmée; images de composition non disponibles",
   "sources": [
     {
       "type": "video",
