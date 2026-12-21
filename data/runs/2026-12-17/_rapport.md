@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-21 11:01 (Paris)
+# Rapport — semaine 2026-12-17 — passage daily — 2026-12-21 12:01 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -15,10 +15,12 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Sous-titres en attente : 10 avant la règle → 1 après (7 inutiles : hors sujet ou score déjà lu ; 2 rejetée(s) sur le titre)
 - Conflit git résolu automatiquement
 
-- Semaine : 25 en cours (dont 0 pour le PC), 40 terminée(s), 173 rejetée(s)
-- Classements : bot 13, gb 14, poc 2
+- Quota : 1563 unités
+- Ce passage : 12 vidéo(s) nouvelle(s), 0 rejetée(s), 3 score(s) provisoire(s)
+- Semaine : 37 en cours (dont 12 pour le PC), 40 terminée(s), 173 rejetée(s)
+- Classements : bot 15, gb 14, poc 2
 
-## À vérifier (24)
+## À vérifier (26)
 - bot · aaaaaaaaaaaa · 13.491 · E3zOkiBGZxs · boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
 - bot · X SLA · 13.525 · YSRX0x-tGa0 · boss non contrôlé; temps instable (animation ?)
 - bot · 𐐂露依Rui ルイ 𐐚 · 13.651 · xjj7qO82Gcc · boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
@@ -29,7 +31,9 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - bot · Keos · 16.0 · WpZJOGbdQ2Y · score provisoire (titre) : 16 seconds; chrono incomplet : rang prudent; boss non contrôlé
 - bot · AWE · 19.923 · IaPWuVwHBLU · score provisoire (titre) : 19.923; boss non contrôlé
 - bot · LIT · 20.706 · 9HA0Wl0BOmY · score provisoire (titre) : 20.706s; boss non contrôlé
+- bot · Adam_777 · 20.0 · Zu6nAZKRKQM · score provisoire (titre) : 20s; chrono incomplet : rang prudent; boss non contrôlé
 - bot · LOST AJ · 22.934 · 9UwDG-D2oeI · boss non contrôlé; BOT ja : temps de jeu non lu
+- bot · Raksefon · 22.0 · Mn7FOktdS7A · score provisoire (description) : 22 sec; chrono incomplet : rang prudent; boss non contrôlé
 - bot · OhchiGameS · 44.0 · zg7EF4aqq0U · score provisoire (description) : 44s; chrono incomplet : rang prudent; boss non contrôlé
 - gb · RaidenShadow · 302 · BrD0Ha2r4Ao · écart OCR zone/image : rage_count; RC rejeté du vote (hors courbe dégâts, attendu ≈ 155) : 158; lecture fusionnée (6 images); compteur animé; conflit de lecture : hunter_rank_1; RC incohérent avec les dégâts : lu 158, attendu ≈ 155; RC rejeté du vote (tronqué par rapport au titre) : 4; RC de la zone amputé du 1er chiffre : texte entier retenu; RC rejeté du vote (hors courbe dégâts, attendu ≈ 139) : 144; somme exacte par gabarits de chiffres : Final Score 2856880923085 (1 combinaison exacte); lecture fusionnée (4 images); somme corrigée : Rage Count lu sur une seule image; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; RC incohérent avec les dégâts : lu 144, attendu ≈ 139; élément associé titre + chasseurs; boss non contrôlé
 - gb · The Phoenix Domain · 247 · 3nJb48u-fZE · score provisoire (description) : 247 RC; une seule run trouvée; boss non contrôlé
