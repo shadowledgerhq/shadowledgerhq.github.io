@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-21 10:10 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-21 10:11 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -15,7 +15,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Sous-titres en attente : 10 avant la règle → 1 après (7 inutiles : hors sujet ou score déjà lu ; 2 rejetée(s) sur le titre)
 - Conflit git résolu automatiquement
 
-- Semaine : 39 en cours (dont 15 pour le PC), 37 terminée(s), 162 rejetée(s)
+- Semaine : 37 en cours (dont 13 pour le PC), 38 terminée(s), 163 rejetée(s)
 - Classements : bot 13, gb 13, poc 2
 
 ## À vérifier (23)
