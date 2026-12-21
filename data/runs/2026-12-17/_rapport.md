@@ -17,7 +17,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : olA-bQqyPoM · aucun Results lu · pas classée
 - Résumé GB : H_O3mCDrBYI · GFWS YT · Results lu (258-263 s) · 126 RC à vérifier · fire · format non standard
 
-- Semaine : 28 en cours (dont 3 pour le PC), 44 terminée(s), 189 rejetée(s)
+- Semaine : 27 en cours (dont 2 pour le PC), 44 terminée(s), 190 rejetée(s)
 - Classements : bot 15, gb 14, poc 2
 
 ## À vérifier (26)
