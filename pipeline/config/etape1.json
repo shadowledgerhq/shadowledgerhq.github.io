@@ -58,7 +58,8 @@
   },
   "relectures_manuelles": {
     "_doc": "SPEC v39 §4 et v40 §8 : relectures demandées par la discussion 1, UNE FOIS par version (`processed[vid].relecture_manuelle`). `tris` : tris à refaire ; `forcer_tri4` : tri 4 complet même au-delà de `pc.images.max_minutes` et sans décision « actualités » ; `leve_rejet` : remise en_cours d'une vidéo rejetée (retirée de data/rejected) ; `dernier` : traitée après toutes les autres, jamais comptée dans « Top 10 couvert ».",
-    "version": 18,
+    "version": 19,
+    "_v19": "21/12 : BOT relues avec les gabarits de chiffres (chrono_gabarits), le balayage de toute la vidéo et les Shorts en 1080p ; POC avec le balayage du palier (1 img/3 s) ; DVSS (client français). Trois vagues de 6 ou 7 (`vague` : posée quand il reste au plus 2 vidéos à lire dans les précédentes, contre la rafale qui a causé l'anti-bot du 15/12), meilleurs temps d'abord",
     "_v18": "21/12 : BOT à client anglais (zones jamais lues : `_bot_texte_complet`), images voisines à 1 img/s (`lire_bot_suite`) et images BOT/POC enfin archivées ; 8 vidéos seulement (anti-bot du 15/12 : rafale après v17), les meilleurs temps d'abord ; E3zOkiBGZxs (temps de jeu masqué) et UHQGFrt-HzE (téléphone) surtout pour obtenir des images de calage",
     "_v17": "15/12 (objectif 100 % sûr, semaine 10/12) : vidéos sans écran Results lu ni image archivée relues avec diagnostic_auto (images gardées même à OCR vide) : Willian, Rui, Phoenix, Raju, IaMsZ (GB), SNG/Arise Nexus/Solo Player (POC, aucune image POC archivée)",
     "_v15": "09/12 : Rage Count lu par gabarits quand tesseract ne le lit pas (ib33fX1kB_Q 195, DRrkqD-fOIw 171, iveoZnBss6I 24)",
@@ -86,13 +87,24 @@
     {"id": "TVCe9v_Goko", "semaine": "2026-12-10", "tris": [3, 4]},
     {"id": "1uCqMZRiCi0", "semaine": "2026-12-10", "tris": [3, 4]},
     {"id": "rBjpPz-vxUs", "semaine": "2026-12-17", "tris": [3, 4]},
-    {"id": "XA92VSDkb7w", "semaine": "2026-12-17", "tris": [3, 4]},
-    {"id": "YSRX0x-tGa0", "semaine": "2026-12-17", "tris": [3, 4]},
+    {"id": "4-wVIHALUc0", "semaine": "2026-12-17", "tris": [3, 4]},
+    {"id": "SJGCu1iH6W8", "semaine": "2026-12-17", "tris": [3, 4]},
+    {"id": "zg7EF4aqq0U", "semaine": "2026-12-17", "tris": [3, 4]},
     {"id": "E3zOkiBGZxs", "semaine": "2026-12-17", "tris": [3, 4]},
-    {"id": "UHQGFrt-HzE", "semaine": "2026-12-17", "tris": [3, 4]},
-    {"id": "9HA0Wl0BOmY", "semaine": "2026-12-17", "tris": [3, 4], "dernier": true},
-    {"id": "Zu6nAZKRKQM", "semaine": "2026-12-17", "tris": [3, 4], "dernier": true},
-    {"id": "9JjZfUx-WCI", "semaine": "2026-12-17", "tris": [3, 4], "dernier": true}
+    {"id": "en_FV2u_AyE", "semaine": "2026-12-17", "tris": [3, 4]},
+    {"id": "2qFTXXUryJo", "semaine": "2026-12-17", "tris": [3, 4]},
+    {"id": "YSRX0x-tGa0", "semaine": "2026-12-17", "tris": [3, 4], "vague": 2},
+    {"id": "xjj7qO82Gcc", "semaine": "2026-12-17", "tris": [3, 4], "vague": 2},
+    {"id": "UHQGFrt-HzE", "semaine": "2026-12-17", "tris": [3, 4], "vague": 2},
+    {"id": "XA92VSDkb7w", "semaine": "2026-12-17", "tris": [3, 4], "vague": 2},
+    {"id": "WpZJOGbdQ2Y", "semaine": "2026-12-17", "tris": [3, 4], "vague": 2},
+    {"id": "IaPWuVwHBLU", "semaine": "2026-12-17", "tris": [3, 4], "vague": 3},
+    {"id": "9HA0Wl0BOmY", "semaine": "2026-12-17", "tris": [3, 4], "vague": 3},
+    {"id": "Zu6nAZKRKQM", "semaine": "2026-12-17", "tris": [3, 4], "vague": 3},
+    {"id": "9UwDG-D2oeI", "semaine": "2026-12-17", "tris": [3, 4], "vague": 3},
+    {"id": "Mn7FOktdS7A", "semaine": "2026-12-17", "tris": [3, 4], "vague": 3},
+    {"id": "9JjZfUx-WCI", "semaine": "2026-12-17", "tris": [3, 4], "vague": 2},
+    {"id": "IgudiMPVIKc", "semaine": "2026-12-17", "tris": [3, 4], "vague": 3}
   ]
   },
   "poc": {"_doc": "Titre citant un autre mode (mode à 4 chasseurs contre Igris/Kargalgan, notes Netmarble db/netmarble_notes.json) : note + contradiction, jamais un rejet sur le titre seul.", "autres_modes_titre": ["deep containment zone"]},
@@ -121,6 +133,7 @@
     "semaines_calcul": 1,
     "reset_boss_heures": 6,
     "boss_alias": {},
+    "balayage_pas_s": 2,
     "phases_par_boss": {"_doc": "v36 : nombre de phases du RESULT BOT par boss (clé = nom normalisé sans accents ni espaces) ; boss inconnu ou non lu (lecture par zone) = defaut. Baruka = 3 (v37, vu sur la capture §3.1 v4 et sur Lt84IhMjBvM).", "defaut": 3, "baruka": 3},
     "_reset_boss_heures": "SPEC v34 §4.5 : vidéo BOT publiée moins de 6 h après le reset et dont le boss lu (écran Results) diffère du boss de référence de la semaine (≥ 3 vidéos) = semaine précédente (rejet) ; boss identique = note « semaine précédente ? » retirée. `boss_alias` : {nom lu: identifiant commun} comme `gb.boss_alias` (noms de boss BOT dans d'autres langues), vide tant qu'aucun nom n'est connu.",
     "challenge": ["challenge", "チャレンジ", "챌린지"],
@@ -153,7 +166,8 @@
     "zones_max_images": 12,
     "suite_avant_s": 3,
     "suite_apres_s": 8,
-    "suite_max_lectures": 4
+    "suite_max_lectures": 4,
+    "balayage_pas_s": 3
   },
   "modes_actifs": ["poc", "bot", "gb"],
   "_modes_actifs": "28/11 (décision d'Alexis) : HOTM arrêté (aucune recherche, aucune lecture, aucun classement ni export). Pour le réactiver : ajouter \"hotm\" ici et dans modes_classement. Les données de 2026-11-12 restent archivées.",
@@ -168,7 +182,7 @@
     "record_tolerance_minutes": 60,
     "record_tolerance_jours_minutes": 1440,
     "record_tolerance_min_minutes": 1,
-    "boss_noms": ["Queen Ant", "Hormiga reina", "Formiga-Rainha", "여왕개미", "Giant Statue", "Estátua de Pedra Gigante", "Estátua Gigante", "거대 석상", "Dargo the Horn of the Azure Sea", "Dargo o Chifre do Mar Azul", "Dargo, cuerno del mar azul", "Дарго, Рог лазурного моря"],
+    "boss_noms": ["Queen Ant", "Reine des fourmis", "Hormiga reina", "Formiga-Rainha", "여왕개미", "Giant Statue", "Estátua de Pedra Gigante", "Estátua Gigante", "거대 석상", "Dargo the Horn of the Azure Sea", "Dargo o Chifre do Mar Azul", "Dargo, cuerno del mar azul", "Дарго, Рог лазурного моря"],
     "libelles": {
       "_doc": "SPEC §3.1 (v15) : libellés par langue, jamais en dur. Seuls les libellés vus sur de vraies captures sont listés ; langue sans libellés connus = note « libellés <langue> inconnus ».",
       "en": {"hud": {"points": ["Points"], "rage": ["Boss Rage Count"], "equipe": ["Team A", "Team B"], "rage_x": true},
@@ -182,7 +196,10 @@
              "results": {"signaux": ["Resultado", "Puntuación del jugador", "Rango de cazador", "Puntuación final", "Conteo de ira", "Nuevo récord", "Tiempo de progreso", "Recompensa de ira", "Pulsa aquí para continuar", "Reintentar", "Se han registrado tus puntos"], "successeur": ["Puntuación de sucesor"]}},
       "ru": {"_source": "captures dBlrS78-zmA (06/12/2026, docs/essais/ocr) : HUD « Очки » / « Счетчик состояний ярости босса x137 », Results « Результат » ; OCR tesseract rus requis",
              "hud": {"points": ["Очки"], "rage": ["Счетчик состояний ярости босса", "состояний ярости босса", "состояний"], "equipe": ["Команда А", "Команда A", "Команда B", "Команда В"], "rage_x": true},
-             "results": {"signaux": ["Результат", "Счет игрока", "Ранг охотника", "Итоговый счет", "Счетчик состояний ярости", "Новый рекорд", "Время прогресса", "Ваши очки зарегистрированы", "Повторить"], "successeur": ["Счет наследника", "наследника"]}}
+             "results": {"signaux": ["Результат", "Счет игрока", "Ранг охотника", "Итоговый счет", "Счетчик состояний ярости", "Новый рекорд", "Время прогресса", "Ваши очки зарегистрированы", "Повторить"], "successeur": ["Счет наследника", "наследника"]}},
+      "fr": {"_source": "captures 2qFTXXUryJo (21/12/2026, docs/essais/ocr) : HUD « Points » / « Quantité de rage du boss x162 » / « Équipe A ». Libellés du Results SUPPOSÉS (aucune capture) [À VÉRIFIER] : ils servent seulement à reconnaître l'écran (2 requis), jamais à valider un score",
+             "hud": {"points": ["Points"], "rage": ["Quantité de rage du boss", "Quantité de rage"], "equipe": ["Équipe A", "Équipe B"], "rage_x": true},
+             "results": {"signaux": ["Score du joueur", "Rang de chasseur", "Score final", "Quantité de rage", "Nouveau record", "Temps de progression", "Récompense de rage", "Appuyez pour continuer", "Réessayer"], "successeur": ["Score du successeur"]}}
     },
     "hud_nouvelle_run_s": 20,
     "chrono_fin_s": 15,
@@ -250,7 +267,9 @@
   },
   "rejet_titre": {
     "_doc": "SPEC v38 §2.3 : seul rejet sur le titre (raison hors_sujet_titre, sans sous-titres ni images) : un de ces mots ET aucun mot de sla_mots dans le titre.",
-    "mots": ["mecharashi"]
+    "mots": ["mecharashi"],
+    "autres_modes": ["clash of memories"],
+    "_autres_modes": "21/12 : autres modes de SLA, rejetés seulement si le titre ne cite aucun mode classé (mode_keywords). 3nJb48u-fZE : stages 1 à 10, aucun écran GB sur toute la vidéo."
   },
   "sla_mots": ["solo leveling", "sololeveling", "arise", "나혼렙", "나 혼자만 레벨업", "俺だけレベルアップ", "我獨自升級"],
   "pages_web": {
@@ -301,6 +320,7 @@
       "_doc": "Tris 3-4 (SPEC §3). OCR sur l'image ENTIÈRE : les recadrages par zone sont [EN ATTENTE] des images de référence. Langues tesseract à installer : eng, kor, jpn.",
       "actif": true,
       "format_video": "bv*[height<=1080]/b[height<=1080]",
+      "tri_video": "res:1080", "_tri_video": "21/12 : tri yt-dlp (`-f bv*/b -S res:1080`) : 1080 sur le PLUS PETIT côté, donc Shorts en 1080x1920 et non 608x1080 ; `format_video` n'est plus que la clé du cache vidéo.",
       "tri4_hauteur": 720,
       "ocr_largeur_complet": 1600,
       "_resolution": "SPEC v15 : téléchargement jusqu'à 1080p ; tri 3 et recherche de l'écran Results en pleine résolution, tri 4 réduit à 720p ; OCR de l'image entière réduit à 1600 px de large (les zones ciblées sont lues sur l'image d'origine).",

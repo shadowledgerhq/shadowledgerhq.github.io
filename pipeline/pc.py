@@ -65,7 +65,7 @@ from tri1 import lectures_texte
 from pc_planif import (FICHIER_RELANCE, FICHIER_REPORT, NOM_TACHE_RELANCE, empecher_veille, planifier_windows,  # noqa: F401  (ré-exports)
                        programmer_relance, programmer_report, relance_manquee, reporter_relance_verrou)
 from pc_rejets import (annoter_non_verifies, regle_sous_titres, rejeter_actualites, rejeter_sans_score, rejeter_titre)  # noqa: F401  (ré-exports)
-from pc_lecture import (ARCHIVE_RESULTATS, OcrTropLent, langue_video, SOURCES_RESULTATS, MARQUEURS_ECRAN, ZONES_TEXTE, RESULTATS_TYPES, ZONES_TYPES, _elements_hud, _chasseurs_results, _est_results_gb, langues_ocr, ressemble_ecran, _ocr_image, lire_zones_results, zone_armes_bot, _bot_texte_complet, recadrer_bot, lire_zones_bot, _garder, palier_confirme, lire_palier, lire_palier_suite, lire_results_gb, lire_bot_suite, departs_guides, departs_chapitres, balayer_results, GARDER_VIDE)  # noqa: F401  (ré-exports)
+from pc_lecture import (ARCHIVE_RESULTATS, OcrTropLent, langue_video, SOURCES_RESULTATS, MARQUEURS_ECRAN, ZONES_TEXTE, RESULTATS_TYPES, ZONES_TYPES, _elements_hud, _chasseurs_results, _est_results_gb, langues_ocr, ressemble_ecran, _ocr_image, lire_zones_results, zone_armes_bot, _bot_texte_complet, recadrer_bot, lire_zones_bot, _garder, palier_confirme, lire_palier, lire_palier_suite, lire_results_gb, lire_bot_suite, balayer_bot, balayer_palier, departs_guides, departs_chapitres, balayer_results, GARDER_VIDE)  # noqa: F401  (ré-exports)
 from pc_rapport import (raison_zero, bloquante, entete_etat, lignes_exports_deplaces, resume_gb, semaine_du_passage, signaler_crash, signaler_echec)  # noqa: F401  (ré-exports)
 
 
@@ -485,7 +485,7 @@ class Outils:
         cfg = self.cfg["images"]
         if self.cache:                 # v53 : déjà téléchargée (relecture, rotation, builds) -> aucune requête à YouTube
             deja = self.cache.video(video_id, cfg["format_video"])
-            if deja:
+            if deja and not getattr(self, "short_basse_def", False):      # 21/12 : Short gardé en 608x1080 : retéléchargé en 1080x1920
                 return deja
         # 09/12 (DRrkqD-fOIw, 5 min 51 s, pc-boulot : 1800 s perdues, jeton YouTube tenu 30 min pour tous les PC) : délai proportionnel
         # à la durée (attribut `duree_min` posé par l'appelant), plafonné à 1800 s comme avant ; durée inconnue = 1800 s
@@ -494,7 +494,10 @@ class Outils:
         # 10/12 (3RSKjFxcjAo, ~8 min, pc-boulot : 1262 s écoulées, hfJrEy-6Ju4 : 756 s) : `--socket-timeout` ne coupe pas un flux vivant mais
         # étranglé (YouTube limite le débit, la connexion ne tombe jamais). `--throttled-rate` : sous ce débit, yt-dlp refait l'extraction
         # (nouvelle URL, non étranglée) ; `--http-chunk-size` : téléchargement par blocs de 10 Mo, contournement documenté de l'étranglement.
-        self._yt([*ANTI_ETRANGLEMENT, "-f", cfg["format_video"], "-o", f"{dossier}/{video_id}.%(ext)s", f"https://www.youtube.com/watch?v={video_id}"], delai)
+        # 21/12 : `height<=1080` donnait un Short 1080x1920 en 608x1080 (61 vidéos, chiffres de 8 px illisibles, jamais « sûres »). `-S res:1080` :
+        # yt-dlp prend pour `res` le PLUS PETIT côté, donc 1080p dans les deux sens ; `format_video` reste la clé du cache.
+        choix = ["-f", "bv*/b", "-S", cfg["tri_video"]] if cfg.get("tri_video") else ["-f", cfg["format_video"]]
+        self._yt([*ANTI_ETRANGLEMENT, *choix, "-o", f"{dossier}/{video_id}.%(ext)s", f"https://www.youtube.com/watch?v={video_id}"], delai)
         fichiers = [f for f in Path(dossier).glob(f"{video_id}.*") if f.suffix not in (".vtt", ".part", ".txt", ".mp3")]
         if not fichiers:
             raise RuntimeError("vidéo non téléchargée")
@@ -1152,10 +1155,14 @@ def traiter_images(vid, meta, outils, config, lectures, pc, jour, journal=lambda
             journal("  téléchargement…")
             t_dl = horloge()
             outils.duree_min = minutes
+            taille = pc.get("image_taille") or [0, 0]
+            outils.short_basse_def = taille[0] < taille[1] and taille[0] < 1080
+            if outils.short_basse_def:
+                pc.pop("image_taille", None)
             try:
                 chemin = outils.telecharger(vid, tmp)
             finally:
-                outils.duree_min = None
+                outils.duree_min, outils.short_basse_def = None, False
             if decision:                              # v37.1 : durée réelle du téléchargement d'une vidéo décidée au tri 3 (bloc du rapport)
                 pc["decision_tri3"] = {"video_min": round(minutes, 1), "telechargement_s": int(horloge() - t_dl)}
             for tri in (3, 4):
@@ -1278,6 +1285,23 @@ def traiter_images(vid, meta, outils, config, lectures, pc, jour, journal=lambda
                     st["images"] += n_img
                     journal(f"  écran de palier à {t_p} s : {n_img} image(s) voisines, {len(suite)} lecture(s)")
                     lectures = fusionner_ecrans(lectures, vid, suite, config, duree_s=minutes * 60)
+                # 21/12 : BOT sans chrono sûr / POC sans écran de palier après le tri 4 : toute la vidéo balayée, une fois
+                if tri == 4 and minutes and "bot" in meta.get("mode_guess", []) and not pc.get("balayage_bot") and horloge() <= fin \
+                        and not any(l["video_id"] == vid and l["mode"] == "bot" and l["confidence"] == "sur" for l in lectures):
+                    pc["balayage_bot"] = True
+                    trouvees, n_img, _ = balayer_bot(vid, meta, outils, config, chemin, tmp, minutes * 60, langs, journal, ocr_debug, source,
+                                                     deja=suivis_b, fin=fin, horloge=horloge)
+                    st["images"] += n_img
+                    lectures = fusionner_ecrans(lectures, vid, trouvees, config, duree_s=minutes * 60)
+                    nouvelles += trouvees
+                if tri == 4 and minutes and "poc" in meta.get("mode_guess", []) and not pc.get("balayage_poc") and horloge() <= fin \
+                        and not any(l["video_id"] == vid and (l.get("detail") or {}).get("v40") for l in lectures):
+                    pc["balayage_poc"] = True
+                    trouvees, n_img, _ = balayer_palier(vid, meta, outils, config, chemin, tmp, minutes * 60, langs, journal, ocr_debug, source,
+                                                        fin=fin, horloge=horloge)
+                    st["images"] += n_img
+                    lectures = fusionner_ecrans(lectures, vid, trouvees, config, duree_s=minutes * 60)
+                    nouvelles += trouvees
                 # v12 : écran Results lu jusqu'à la fin de la vidéo ; chrono HUD ≤ 15 s -> on cherche l'écran qui suit
                 lus = pc.setdefault("results_lus", [])            # [[début, fin]] déjà lus (aucune relecture au tri 4)
                 couvert = lambda t: any(a <= t <= b for a, b in lus + pc.get("results_vides", []))
@@ -2216,10 +2240,10 @@ def publier_essai(outils, source, destination, git=None, maximum=8, resume=None,
     `_gb_combat`…, 2 au plus pour le HUD, 4 pour les autres), puis les textes les plus longs. Retourne les noms écrits."""
     source, destination = Path(source), Path(destination)
     textes = sorted(source.glob("*.txt"), key=lambda f: -f.stat().st_size)
-    types = {f: (re.search(r"_(gb_\w+|bot|hotm|poc)$", f.stem) or [None, None])[1] for f in textes}
+    types = {f: (re.search(r"_(gb_\w+|bot|hotm|poc_palier|poc)$", f.stem) or [None, None])[1] for f in textes}
     par_video = {}
     for f in textes:
-        m = re.match(r"(.+?)_(?:tri[34]|recherche|balayage|suite_hud)_", f.stem)
+        m = re.match(r"(.+?)_(?:tri[34]|recherche|balayage|suite_hud|hud_amont|palier)_", f.stem)
         par_video.setdefault(m.group(1) if m else f.stem, []).append(f)
     destination.mkdir(parents=True, exist_ok=True)
     ecrits = []
@@ -2229,9 +2253,9 @@ def publier_essai(outils, source, destination, git=None, maximum=8, resume=None,
                                                                                for f in sorted(source.glob("*_recherche_*.txt"))}},
                                                          ensure_ascii=False, indent=1), encoding="utf-8")
         ecrits.append(nom_resume)
-    t_de = lambda f: int((re.search(r"_(?:tri[34]|recherche|balayage|suite_hud)_(\d+)", f.stem) or [0, 0])[1])
+    t_de = lambda f: int((re.search(r"_(?:tri[34]|recherche|balayage|suite_hud|hud_amont|palier)_(\d+)", f.stem) or [0, 0])[1])
     for fichiers in par_video.values():
-        reconnus = sorted((f for f in fichiers if types[f] in ("gb_results", "gb_results_partiel", "gb_record")), key=t_de)
+        reconnus = sorted((f for f in fichiers if types[f] in ("gb_results", "gb_results_partiel", "gb_record", "bot", "poc_palier")), key=t_de)
         if len(reconnus) > 6:                                    # écrans Results / record : répartis du début à la fin (6 : 2 runs x 3 images)
             reconnus = [reconnus[round(k * (len(reconnus) - 1) / 5)] for k in range(6)]
         combats = sorted((f for f in fichiers if types[f] == "gb_combat"), key=t_de)
@@ -2559,6 +2583,7 @@ if __name__ == "__main__":
                 reseau.toute_la_file = ancien
     if a.resolution:
         config["pc"]["images"]["format_video"] = f"bv*[height<={a.resolution}]/b[height<={a.resolution}]"
+        config["pc"]["images"]["tri_video"] = f"res:{a.resolution}"
     try:
         r = lancer(a.passage, parse_iso(a.maintenant) if a.maintenant else maintenant(), config=config,
                    git=None if a.no_git else Git(), whisper=a.whisper, maximum=a.max, seulement=set(a.video or []), refaire=a.refaire, relance=a.relance, planifie=a.planifie, ignorer_pause=a.ignorer_pause, reseau=reseau,

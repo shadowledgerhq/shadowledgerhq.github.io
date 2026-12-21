@@ -44,6 +44,8 @@ def poser(d, week, config, processed, jour):
         p = processed[vid]
         p.update(status="en_cours", pc_needed=True, relecture=jour, relecture_auto=version, updated_at=jour)
         pc = p.setdefault("pc", {})
+        for cle in ("bot_suite", "balayage_bot", "balayage_poc"):
+            pc.pop(cle, None)
         pc.update(tri3="a_faire", tri4="a_faire", results_lus=[])
     return posees
 
@@ -54,6 +56,19 @@ def lignes_rapport(posees):
         return []
     return ["- Relectures posées (règles plus anciennes, top 10 provisoire sans Results lu) : "
             + ", ".join(f"{vid} ({mode})" for vid, mode in posees)]
+
+
+VAGUE_RESTE_MAX = 2
+
+
+def vague_ouverte(v, videos, processed, version):
+    """21/12 : `vague` n (défaut 1) d'une relecture manuelle ouverte seulement s'il reste au plus `VAGUE_RESTE_MAX` vidéos encore à lire (ou
+    pas encore posées) dans les vagues précédentes de la même semaine : jamais une rafale de téléchargements (anti-bot du 15/12)."""
+    n = v.get("vague", 1)
+    avant = [processed.get(x["id"]) for x in videos if x.get("semaine") == v.get("semaine") and x.get("vague", 1) < n]
+    reste = [p for p in avant if p and (p.get("relecture_manuelle") != version
+                                       or (p.get("status") == "en_cours" and (p.get("pc") or {}).get("tri4") == "a_faire"))]
+    return len(reste) <= VAGUE_RESTE_MAX
 
 
 def poser_manuelles(d, week, config, processed, jour):
@@ -68,10 +83,12 @@ def poser_manuelles(d, week, config, processed, jour):
         p = processed.get(vid)
         if not p or v.get("semaine") != week or p.get("week") != week or p.get("relecture_manuelle") == version:
             continue
+        if not vague_ouverte(v, cfg["videos"], processed, version):
+            continue
         p.update(status="en_cours", pc_needed=True, relecture=jour, relecture_manuelle=version, updated_at=jour)
         pc = p.setdefault("pc", {})
         pc.pop("rejet", None)
-        for cle in ("fin_dense", "balayage", "results_vides", "bot_suite"):      # 06/12 (dBlrS78-zmA) : fin dense et balayage refaits avec les règles actuelles
+        for cle in ("fin_dense", "balayage", "results_vides", "bot_suite", "balayage_bot", "balayage_poc"):      # 06/12 (dBlrS78-zmA) : fin dense et balayage refaits avec les règles actuelles
             pc.pop(cle, None)
         pc.update(results_lus=[], palier_suite=[])
         tris = v.get("tris", [3, 4])

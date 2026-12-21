@@ -1,0 +1,201 @@
+"""21/12 : écran RESULT du BOT lu par les GABARITS de chiffres du jeu (`chiffres_gb`), en plus de tesseract, sur tous les formats d'image.
+
+Pourquoi (semaine 2026-12-17, 1 BOT sûre sur 16) : l'écran était VU sur 12 vidéos, mais tesseract perdait le temps de jeu, le bandeau du bas ou
+une phase, et les zones n'existaient qu'en 16:9 (téléphones, Shorts verticaux : rien). La police est celle du Results GB : les gabarits lisent
+les 5 temps de l'écran (3 phases, bandeau, temps de jeu).
+
+`trouver(img, config)` : zones {phases, temps_jeu, bandeau} en fractions de l'image entière, d'après la zone de jeu trouvée :
+- 16:9 : zones de `config.bot.zones_lecture` ; bandes noires haut/bas : zone utile ;
+- plus large que 16:9 (téléphone) : interface à l'échelle de la HAUTEUR (`format_large.recaler`), colonne de gauche décalée (encoche) cherchée ;
+- vertical (Short) : bande de jeu cherchée (formats de téléphone usuels, toute position), retenue si >= 2 phases croissantes y sont lues.
+`lire` : lectures PAR VUE (canal max, min, min(G,B), turquoise) de chaque zone ; elles s'ajoutent aux variantes tesseract dans le vote existant
+(`ocr_ecrans.zones_bot_lues`, accord >= 2) : barre « sûr » inchangée. Sans OpenCV : rien, jamais d'exception."""
+import re
+
+import chiffres_gb
+import format_large
+
+RATIO = 16 / 9
+BANDEAU = [0.088, 0.892, 0.085, 0.05]
+RATIOS_VERTICAL = (RATIO, 2.0, 2.1667, 2.2222)
+SEP_MIN, INTERNE_MAX = 0.24, 0.26        # écarts (en hauteurs de chiffre) : autour de « : » et « . » (0,33-0,47) ; dans un groupe (0,03-0,17)
+
+
+def _vues(crop):
+    _, np = chiffres_gb._cv()
+    c = crop.astype(np.int16)
+    gb = np.minimum(c[:, :, 0], c[:, :, 1])
+    turquoise = np.clip(2 * (gb - c[:, :, 2]), 0, 255)
+    return [v.astype(np.uint8) for v in (crop.max(axis=2), crop.min(axis=2), gb, turquoise)]
+
+
+def _format(chaine, groupes):
+    """« 0013227 » + écarts -> « 00:13.227 » (`groupes` (2, 2, 3)) ou « 00:13 » (2, 2) ; None à la moindre entorse au format."""
+    n = sum(groupes)
+    if len(chaine) < n:
+        return None
+    hn = chiffres_gb.HN
+    if len(chaine) > n:                       # lettres du libellé lues comme des chiffres : tolérées seulement si elles sont loin
+        a, b = chaine[-n - 1], chaine[-n]
+        if b[1] - (a[1] + a[3]) < 0.6 * hn:
+            return None
+        chaine = chaine[-n:]
+    ecarts = [(b[1] - (a[1] + a[3])) / hn for a, b in zip(chaine, chaine[1:])]
+    coupes, k = set(), 0
+    for g in groupes[:-1]:
+        k += g
+        coupes.add(k - 1)
+    for i, e in enumerate(ecarts):
+        if (i in coupes and not SEP_MIN <= e <= 0.75) or (i not in coupes and e > INTERNE_MAX):
+            return None
+    if min(e for i, e in enumerate(ecarts) if i in coupes) <= max(e for i, e in enumerate(ecarts) if i not in coupes) + 0.05:
+        return None
+    s = "".join(c[2] for c in chaine)
+    if int(s[2:4]) > 59 or int(s[:2]) > 5:             # un chrono BOT dure moins de 3 min : « 10:29 » = 1er zéro mal lu
+        return None
+    return f"{s[:2]}:{s[2:4]}" + (f".{s[4:]}" if n == 7 else "")
+
+
+def lire_zone(img, zone, groupes=(2, 2, 3), une_vue=None):
+    """Lectures d'une zone (fractions), une par vue lisible."""
+    cv2, _ = chiffres_gb._cv()
+    tpl = chiffres_gb.gabarits()
+    H, W = img.shape[:2]
+    x, y, l, h = zone
+    crop = img[max(0, int(y * H)):int((y + h) * H), max(0, int(x * W)):int((x + l) * W)]
+    if not tpl or crop.size == 0:
+        return []
+    vues = _vues(crop)
+    sortie = []
+    for v in vues if une_vue is None else [vues[une_vue]]:
+        for haut in chiffres_gb._hauteurs(v):
+            f = chiffres_gb.HN / haut
+            chaine, _, _ = chiffres_gb._chaine(cv2.resize(v, None, fx=f, fy=f, interpolation=cv2.INTER_CUBIC), tpl)
+            t = _format(chaine, groupes)
+            if t:
+                sortie.append(t)
+                break
+    return sortie
+
+
+def _dans(zone, cadre):
+    """Zone (fractions du cadre) -> fractions de l'image entière."""
+    x, y, l, h = zone
+    cx, cy, cl, ch = cadre
+    return [cx + x * cl, cy + y * ch, l * cl, h * ch]
+
+
+def _zones(config, ratio, dx, cadre):
+    cfg = (config.get("bot") or {}).get("zones_lecture") or {}
+    if abs(ratio - RATIO) <= 0.02:
+        faire = lambda z, nom: list(z)
+    else:
+        faire = lambda z, nom: format_large.recaler(z, nom, ratio, dx, 0)
+    return {"phases": [_dans(faire(z, "phase"), cadre) for z in cfg["phases"]], "temps_jeu": _dans(faire(cfg["temps_jeu"], "temps"), cadre),
+            "bandeau": _dans(faire(BANDEAU, "bandeau"), cadre)}
+
+
+def _note(img, zones):
+    """Nombre de phases lues et croissantes (vue min(G, B), sinon turquoise : dernière phase)."""
+    lues = []
+    for z in zones["phases"]:
+        t = (lire_zone(img, z, une_vue=2) or lire_zone(img, z, une_vue=3) or [None])[0]
+        if t and (not lues or t > lues[-1]):
+            lues.append(t)
+    return len(lues)
+
+
+def trouver(img, config):
+    """Zones de l'écran RESULT du BOT dans l'image, ou None (format inconnu ou, hors 16:9, moins de 2 phases lisibles)."""
+    H, W = img.shape[:2]
+    ratio = W / H
+    pleine = (0.0, 0.0, 1.0, 1.0)
+    if abs(ratio - RATIO) <= 0.02:
+        z = _zones(config, RATIO, 0, pleine)
+        if _note(img, z) >= 2:
+            return z
+        cadre = _cadre_noir(img)
+        if cadre:
+            large = _large(img, config, W / (cadre[3] * H), cadre)
+            if large:
+                return large
+        return z
+    if format_large.est_large(W, H):
+        return _large(img, config, ratio, pleine)
+    if ratio < 1:
+        return _vertical(img, config)
+    return None
+
+
+def _cadre_noir(img):
+    try:
+        import bandes_noires
+        from PIL import Image
+        return bandes_noires.cadre_utile(Image.fromarray(img[:, :, ::-1]))
+    except Exception:
+        return None
+
+
+def _large(img, config, ratio, cadre):
+    """Colonne de gauche décalée de 0 à 0,24 hauteur (encoche du téléphone) : milieu du plateau où le plus de phases sont lues."""
+    if ratio <= RATIO + 0.02:
+        z = _zones(config, RATIO, 0, cadre)
+        return z if _note(img, z) >= 2 else None
+    notes = [(_note(img, _zones(config, ratio, k / 50, cadre)), k / 50) for k in range(0, 13)]
+    haut = max(n for n, _ in notes)
+    if haut < 2:
+        return None
+    bons = [dx for n, dx in notes if n == haut]
+    return _zones(config, ratio, bons[len(bons) // 2], cadre)
+
+
+def _vertical(img, config, ancre=2):
+    """Short : le jeu occupe une bande sur toute la largeur. Bande retenue : le plus de phases lues, puis la 3e phase lue en turquoise (sinon la
+    bande décalée d'une ligne, « phase 2, phase 3, rien », vaudrait autant), puis le milieu du plateau."""
+    H, W = img.shape[:2]
+    essais = []
+    for r in RATIOS_VERTICAL:
+        h = W / r / H                                   # hauteur de la bande, en fraction de l'image
+        if h >= 1:
+            continue
+        pas = 0.01 * h
+        for dx in ((0.0,) if abs(r - RATIO) < 0.02 else (0.0, 0.09, 0.18)):
+            for k in range(int((1 - h) / pas) + 1):
+                z = _zones(config, r, dx, (0.0, k * pas, 1.0, h))
+                if not lire_zone(img, z["phases"][ancre], une_vue=3 if ancre == 2 else 2):
+                    continue
+                n = _note(img, z)
+                if n >= 2:
+                    essais.append((n, z))
+        if any(n == 3 for n, _ in essais):
+            break
+    if not essais:                                      # 3e phase illisible en turquoise : bande calée sur la phase 1
+        return _vertical(img, config, 0) if ancre == 2 else None
+    haut = max(n for n, _ in essais)
+    bons = [z for n, z in essais if n == haut]
+    return bons[len(bons) // 2]
+
+
+def lire_image(png, config):
+    """{"zones": …, "phases": [[lectures par vue] × 3], "temps_jeu": [...], "bandeau": [...]} ou None."""
+    cv2, _ = chiffres_gb._cv()
+    if cv2 is None:
+        return None
+    try:
+        img = cv2.imread(str(png))
+        zones = trouver(img, config) if img is not None else None
+        if not zones:
+            return None
+        return {"zones": zones, "phases": [lire_zone(img, z) for z in zones["phases"]],
+                "temps_jeu": lire_zone(img, zones["temps_jeu"], (2, 2)), "bandeau": lire_zone(img, zones["bandeau"])}
+    except Exception:
+        return None
+
+
+def ressemble(png, config):
+    """Test rapide (sans tesseract) du balayage : au moins 2 phases croissantes lues au format strict mm:ss.mmm."""
+    lu = lire_image(png, config)
+    if not lu:
+        return False
+    vals = [v[0] for v in lu["phases"] if v and re.fullmatch(r"\d\d:\d\d\.\d{3}", v[0])]
+    return len(vals) >= 2 and all(b > a for a, b in zip(vals, vals[1:]))

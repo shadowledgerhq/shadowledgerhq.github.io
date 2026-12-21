@@ -594,7 +594,7 @@ def test_v13_cas_lGDbzyIJcjY_de_bout_en_bout():
         # 2e passage : aucune relecture de l'écran Results
         o2 = Faux({"a": {228: HUD_228, 238: HUD_FIN, 252: RESULTS_252}})
         pc.lancer("daily", INSTANT, d, config, o2, maximum=1)
-        assert not [a for a in o2.appels if a[0] == "img" and a[3] != "f"]            # ni Results, ni suite de HUD
+        assert not [a for a in o2.appels if a[0] == "img" and a[1] == "a" and a[3] != "f"]            # (« d », POC : balayage du palier, 21/12) ni Results, ni suite de HUD
 
 
 SALON_RECORD = "< Guild Boss ? mn!\n© Time tettin season 6d 9h Personal Record @\nTotal Score Challenge Count 2\n32,842,054480,310 | totatragecoune 332\nGroup? 167 17.281\n(BR) rage rewards 100,000\n"
@@ -817,7 +817,7 @@ def test_commandes_des_outils():
     o = pc.Outils(CONFIG["pc"], executer=faux)
     with tempfile.TemporaryDirectory() as tmp:
         chemin = o.telecharger("vid1", tmp)
-        assert chemin.name == "vid1.mp4" and cmds[0][0] == "yt-dlp" and cmds[0][-5:-3] == ["-f", "bv*[height<=1080]/b[height<=1080]"] and "--retries" in cmds[0]
+        assert chemin.name == "vid1.mp4" and cmds[0][0] == "yt-dlp" and cmds[0][-7:-3] == ["-f", "bv*/b", "-S", "res:1080"] and "--retries" in cmds[0]
         imgs = o.images(chemin, [(0, 10, 2), (270, 30, 2)], tmp)
         assert [t for t, _ in imgs] == [0, 2, 4, 270, 272, 274]
         ff = [c for c in cmds if c[0] == "ffmpeg"]

@@ -206,6 +206,16 @@ def mot_rejet_titre(titre, config):
     return trouve
 
 
+def mot_autre_mode(titre, config):
+    """21/12 : mot de `config.rejet_titre.autres_modes` (« clash of memories » : autre mode de SLA, 3nJb48u-fZE classée GB à tort par sa
+    description) dans le titre ET aucun mot-clé d'un mode classé dans le même titre -> ce mot, sinon None."""
+    from youtube import deviner_modes
+    t = _sans_accents_minuscules(titre)
+    mots = (config.get("rejet_titre") or {}).get("autres_modes") or []
+    trouve = next((m for m in mots if _mot_entier(_sans_accents_minuscules(m), t)), None)
+    return None if trouve and deviner_modes(titre, config) else trouve
+
+
 def marquer_hors_sujet(entree, meta, lectures, config):
     """Pose ou retire `entree["hors_sujet_probable"]` (entrée de processed.json) et sa note. Une vidéo dont le tri 3 a vu un écran de jeu
     (`pc.ecran_jeu`) n'est plus jamais marquée. Retourne True si le marquage a changé."""

@@ -170,10 +170,12 @@ def vote_zone(textes, motif, accord_min=2):
     return meilleur if lus.count(meilleur) >= accord_min else None
 
 
-def zones_bot_lues(lus_phases, lus_temps_jeu, config=None):
+def zones_bot_lues(lus_phases, lus_temps_jeu, config=None, lus_bandeau=None):
     """v27 : textes OCR par variante (`lus_phases` = liste par ligne de phase de listes de textes ; `lus_temps_jeu` = liste de
     textes) -> {"phases": [secondes...], "temps_jeu": entier en secondes | None}. Les phases doivent croître ; la 1re ligne
-    illisible ou non croissante coupe la liste. Pur : aucun accès fichier (testable sans tesseract)."""
+    illisible ou non croissante coupe la liste. Pur : aucun accès fichier (testable sans tesseract).
+    21/12 : `lus_bandeau` (chrono du bandeau du bas = dernière phase, SPEC §3.1) : lu et différent de la dernière phase, les deux sont écartés
+    (jamais tranché) ; dernière phase illisible : le bandeau la donne ; égal : `bandeau: True`."""
     cfg = ((config or _config()).get("bot") or {}).get("zones_lecture") or {}
     accord = cfg.get("accord_min", 2)
     phases = []
@@ -186,7 +188,18 @@ def zones_bot_lues(lus_phases, lus_temps_jeu, config=None):
             break
         phases.append(round(s, 3))
     tj = vote_zone(lus_temps_jeu, _TEMPS_JEU, accord)
-    return {"phases": phases, "temps_jeu": int(_secondes(tj)) if tj else None}
+    sortie = {"phases": phases, "temps_jeu": int(_secondes(tj)) if tj else None}
+    b = vote_zone(lus_bandeau, _TEMPS_STRICT, accord) if lus_bandeau else None
+    if b is not None:
+        b, n = round(_secondes(b), 3), len(lus_phases)
+        if len(phases) == n and phases[-1] == b:
+            sortie["bandeau"] = True
+        elif len(phases) == n:
+            phases.pop()
+        elif len(phases) == n - 1 and n > 1 and b > phases[-1]:
+            phases.append(b)
+            sortie["bandeau"] = True
+    return sortie
 
 
 def zones_bot_valides(zb):
@@ -224,6 +237,14 @@ def ecran_de_jeu(texte, config=None):
     return bool(ecran_exclu(texte, config) or manual_sans_titre(texte, config) or detecter(texte, config) is not None)
 
 
+def _result_bot(cp, config=None):
+    """21/12 (WiLHSN13pFk t = 36-37 s, client coréen) : écran RESULT du BOT dont l'OCR a perdu les temps. « 진행 시간 », « 다시하기 », « 나가기 »
+    sont aussi sur le Results GB coréen : il était classé `gb_results_partiel` et les zones BOT n'étaient jamais lues. « Phase 1/2/3 »
+    n'existe que sur le BOT ; le HUD du BOT (« NEW Phase 2 ») n'a pas le libellé du temps de jeu et porte MANUAL. Temps lus par zones."""
+    return (re.search(r"phase[123]", cp) is not None and "manual" not in cp
+            and any(compact(l) in cp for l in (libelles_bot("play_time", config) or ["Play Time"])))
+
+
 def detecter(texte, config=None):
     """Type d'écran d'après ses libellés, ou None. `gb_record` avant `gb_results` ; HOTM avant POC. v29 : écran exclu -> None."""
     if ecran_exclu(texte, config):
@@ -238,6 +259,8 @@ def detecter(texte, config=None):
         # v57 (06/12, WERAD lGiP2VegAQo) : salon Guild Boss en coréen (개인 기록 = Personal Record), mêmes zones que l'anglais ;
         # reconnu AVANT langue_results (« 격노 보상 » le faisait lire comme un Results sans rien trouver)
         return "gb_record"
+    if _result_bot(compact(t), config):
+        return "bot"            # 21/12 : avant `langue_results`, qui prenait le RESULT BOT coréen pour un Results GB
     if poc_palier.detecter(t):
         return "poc_palier"     # v40 : Results du POC refonte (Tier N Team M), valeurs lues par ancres (`pc.lire_palier`)
     if ("플레이어스코어" in cpk or "계승자스코어" in cpk) and "다시하기" in cpk and "나가기" in cpk and "이번기록" not in cpk:
@@ -370,8 +393,8 @@ def lire_bot(texte, config=None, zb=None):
     if not (chrono is not None and play_time is not None and phases):      # v27 : texte entier insuffisant
         if zones_bot_valides(zb):                                          # lecture par zone réussie
             res["phases"] = list(zb["phases"])
-            if play_time is None:
-                res["play_time"] = zb.get("temps_jeu")
+            if zb.get("temps_jeu") is not None:      # 21/12 : votée sur >= 2 lectures, la zone prime sur le texte entier (lu une seule fois)
+                res["play_time"] = zb["temps_jeu"]
             res["chrono"], res["via_zones"], res["stage"] = None, True, None
         elif play_time is None:                                            # repli : titre + ≥ 2 temps, temps de jeu non lu -> a_verifier
             res["chrono"], res["via_zones"], res["stage"] = None, True, None

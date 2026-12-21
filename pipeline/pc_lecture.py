@@ -6,6 +6,7 @@ import time
 from pathlib import Path
 
 import bandes_noires
+import chrono_gabarits
 import format_large
 import elements
 import elements_hud
@@ -296,9 +297,12 @@ def lire_zones_bot(outils, png, config):
     cfg = (config.get("bot") or {}).get("zones_lecture")
     if not cfg:
         return None
+    gab = chrono_gabarits.lire_image(png, config) or {}      # 21/12 : gabarits de chiffres (tous formats) ; leurs lectures s'ajoutent au vote
+    z = gab.get("zones") or {}
     taille = outils.dimensions(png)
-    if not taille or not taille[1] or abs(taille[0] / taille[1] - 16 / 9) > 0.02:
+    if not z and (not taille or not taille[1] or abs(taille[0] / taille[1] - 16 / 9) > 0.02):
         return None
+    zones_phases, zone_temps = z.get("phases") or cfg.get("phases", []), z.get("temps_jeu") or cfg.get("temps_jeu")
     delai = config["pc"]["images"].get("ocr_timeout_rapide_s", 40)
     chiffres = ["-c", "tessedit_char_whitelist=0123456789,.:"]
     tmp = Path(png).with_name(Path(png).stem + "_bz.png")
@@ -317,13 +321,14 @@ def lire_zones_bot(outils, png, config):
         return textes
 
     try:
-        phases = [lire(z, cfg.get("echelle_phases", 3), cfg.get("variantes_phases", [])) for z in cfg.get("phases", [])]
-        temps = lire(cfg["temps_jeu"], cfg.get("echelle_temps_jeu", 2.5), cfg.get("variantes_temps_jeu", [])) if cfg.get("temps_jeu") else []
+        phases = [lire(zp, cfg.get("echelle_phases", 3), cfg.get("variantes_phases", [])) for zp in zones_phases]
+        temps = lire(zone_temps, cfg.get("echelle_temps_jeu", 2.5), cfg.get("variantes_temps_jeu", [])) if zone_temps else []
     finally:
         tmp.unlink(missing_ok=True)
     if any(p is None for p in phases) or temps is None:
         return None
-    return ocr_ecrans.zones_bot_lues(phases, temps, config)
+    phases = [g + t for g, t in zip(gab.get("phases") or [[]] * len(phases), phases)]
+    return ocr_ecrans.zones_bot_lues(phases, (gab.get("temps_jeu") or []) + temps, config, gab.get("bandeau"))
 
 
 RESULTATS_TYPES = ("gb_results", "gb_results_partiel")
@@ -470,27 +475,77 @@ def lire_results_gb(vid, meta, outils, config, chemin, tmp, t0, duree_s, langs, 
     return lectures, n, trouve, dernier
 
 
-def lire_bot_suite(vid, meta, outils, config, chemin, tmp, t0, duree_s, langs, ocr_debug, source, avant=1, apres=6):
+def lire_bot_suite(vid, meta, outils, config, chemin, tmp, t0, duree_s, langs, ocr_debug, source, avant=4, apres=8):
     """21/12 : écran RESULT du BOT vu à `t0` : ses images voisines à 1 image/s, lues par zones. Le tri 4 ne lit qu'une image toutes les 10 s :
-    la règle « même temps sur >= 2 images » (v27, inchangée) n'était presque jamais atteignable.
+    la règle « même temps sur >= 2 images » (v27, inchangée) n'était presque jamais atteignable. Fenêtre large : le tri 4 d'une vidéo de plus
+    de 2 min ne décode que les images clés, `t0` y est faux de quelques secondes. S'arrête à 3 lectures contrôlées identiques.
     Retourne (lectures, nombre d'images)."""
-    cfg, st, lectures, n = config["pc"]["images"], {"candidates": 0, "lentes": 0}, [], 0
+    cfg, st, lectures, n, stables = config["pc"]["images"], {"candidates": 0, "lentes": 0}, [], 0, {}
     debut = max(0, int(t0) - avant)
-    fenetre = int(min(duree_s - debut, avant + apres + 1))
+    fenetre = int(min(duree_s - debut, int(t0) - debut + apres + 1))
     if fenetre <= 0:
         return [], 0
     for t, png in outils.images(chemin, [(debut, fenetre, 1)], tmp, prefixe=f"bs{debut}_"):
+        if any(v >= 3 for v in stables.values()):
+            Path(png).unlink(missing_ok=True)
+            continue
         n += 1
-        texte = _ocr_image(outils, png, langs, cfg, st, complet=True)
         zb = lire_zones_bot(outils, png, config)
         valide = ocr_ecrans.zones_bot_valides(zb)
+        texte = _ocr_image(outils, png, langs, cfg, st, complet=True)
         if ocr_ecrans.detecter(texte) == "bot" or valide:
             _garder(ocr_debug, vid, "recherche", t, texte or " ", png, "bot")
             ls = ocr_ecrans.lectures_depuis_texte(texte, meta, config, source, t,
                                                   {"armes_sjw_vides": zone_armes_bot(png, config), "bot": zb if valide else None})
-            lectures += [l for l in ls if l["mode"] == "bot"]
+            for l in ls:
+                if l["mode"] == "bot":
+                    lectures.append(l)
+                    if (l.get("detail") or {}).get("v27_sur"):
+                        stables[l["score"]] = stables.get(l["score"], 0) + 1
         Path(png).unlink(missing_ok=True)
     return lectures, n
+
+
+def balayer_bot(vid, meta, outils, config, chemin, tmp, duree_s, langs, journal, ocr_debug, source, deja=(), fin=None, horloge=time.monotonic):
+    """21/12 : aucun chrono BOT `sûr` après le tri 4 : TOUTE la vidéo à 1 image / `bot.balayage_pas_s` (2) s, 720p, au test rapide des gabarits
+    (`chrono_gabarits.ressemble`, sans tesseract). Chaque écran RESULT trouvé est lu par `lire_bot_suite`. `deja` : instants déjà lus.
+    Retourne (lectures, nombre d'images, instants trouvés). Lecture seule : la règle v27 ne change pas."""
+    pas, n, lectures, trouves = (config.get("bot") or {}).get("balayage_pas_s", 2), 0, [], []
+    for t, png in outils.images(chemin, [(0, int(duree_s), pas)], tmp, prefixe="bb_", hauteur=config["pc"]["images"].get("tri4_hauteur", 720)):
+        depasse = fin is not None and horloge() > fin
+        if not depasse and not any(-4 <= t - x <= 10 for x in list(deja) + trouves):
+            n += 1
+            if chrono_gabarits.ressemble(png, config):
+                trouves.append(t)
+                ls, n2 = lire_bot_suite(vid, meta, outils, config, chemin, tmp, t, duree_s, langs, ocr_debug, source)
+                n += n2
+                lectures += ls
+        Path(png).unlink(missing_ok=True)
+    journal(f"  balayage BOT (1 image / {pas} s) : {n} image(s), écran(s) trouvé(s) : {', '.join(f'{t} s' for t in trouves) or 'aucun'}")
+    return lectures, n, trouves
+
+
+def balayer_palier(vid, meta, outils, config, chemin, tmp, duree_s, langs, journal, ocr_debug, source, fin=None, horloge=time.monotonic):
+    """21/12 : aucun écran de palier du POC lu après le tri 4 (1 image / 10 s, l'écran reste souvent moins longtemps) : toute la vidéo à
+    1 image / `poc_refonte.balayage_pas_s` (3) s, OCR rapide ; chaque écran trouvé est lu avec ses images voisines (`lire_palier_suite`).
+    Retourne (lectures, nombre d'images, instants trouvés). Lecture seule : contrôles (a)(b)(c) et vote >= 2 images inchangés."""
+    cfg, st = config["pc"]["images"], {"candidates": 0, "lentes": 0}
+    pas, n, lectures, trouves = (config.get("poc_refonte") or {}).get("balayage_pas_s", 3), 0, [], []
+    for t, png in outils.images(chemin, [(0, int(duree_s), pas)], tmp, prefixe="bp_"):
+        depasse = fin is not None and horloge() > fin
+        if not depasse and not any(0 <= t - x <= 10 for x in trouves):
+            n += 1
+            texte = _ocr_image(outils, png, langs, cfg, st)
+            if ocr_ecrans.detecter(texte) == "poc_palier":
+                trouves.append(t)
+                _garder(ocr_debug, vid, "balayage", t, texte, png)
+                ls = ocr_ecrans.lectures_depuis_texte(texte, meta, config, source, t, lire_palier(outils, png, config, texte, st, journal))
+                suite, n2 = lire_palier_suite(vid, meta, outils, config, chemin, tmp, t, duree_s, langs, journal, ocr_debug, source, deja=ls)
+                n += n2
+                lectures += ls + suite
+        Path(png).unlink(missing_ok=True)
+    journal(f"  balayage POC (1 image / {pas} s) : {n} image(s), écran(s) de palier : {', '.join(f'{t} s' for t in trouves) or 'aucun'}")
+    return lectures, n, trouves
 
 
 def balayer_results(vid, meta, outils, config, chemin, tmp, duree_s, langs, journal, ocr_debug, source, pas=3):

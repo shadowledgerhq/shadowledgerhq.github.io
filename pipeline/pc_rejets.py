@@ -18,13 +18,13 @@ def rejeter_actualites(d, week, vid, processed, lectures, jour):
     return [l for l in lectures if l["video_id"] != vid]
 
 
-def rejeter_titre(d, week, vid, processed, lectures, jour, mot):
+def rejeter_titre(d, week, vid, processed, lectures, jour, mot, quoi="autre jeu"):
     """v38 §2.3 : titre avec un mot de `config.rejet_titre.mots` (« mecharashi », autre jeu) et sans mot de `config.sla_mots` : rejected
     `hors_sujet_titre`, sans sous-titres ni images. Retourne les lectures restantes."""
     p, rejected, m = processed[vid], d.rejected(week), d.videos(week).get(vid, {})
     ajouter_rejet(rejected, {"video_id": vid, "channel_id": p["channel_id"], "title": m.get("title", ""),
                              "published_at": p["published_at"], "mode_guess": "/".join(p.get("modes", [])) or None,
-                             "reason": "hors_sujet_titre", "detail": f"titre : « {mot} » (autre jeu)", "last_tri": 1, "date": jour})
+                             "reason": "hors_sujet_titre", "detail": f"titre : « {mot} » ({quoi})", "last_tri": max(p.get("last_tri", 0), 1), "date": jour})
     p.update(status="rejete", updated_at=jour, pc_needed=False)
     p.pop("hors_sujet_probable", None)
     d.ecrire(f"rejected/{week}.json", rejected)
@@ -44,6 +44,11 @@ def regle_sous_titres(d, week, processed, videos, lectures, config, jour, seulem
         mot = tri1.mot_rejet_titre((videos.get(v) or {}).get("title"), config)
         if mot:
             lectures = rejeter_titre(d, week, v, processed, lectures, jour, mot)
+            rejets += 1
+    for v in [v for v, p in processed.items() if p.get("week") == week and p["status"] == "en_cours" and (not seulement or v in seulement)]:
+        mot = tri1.mot_autre_mode((videos.get(v) or {}).get("title"), config)      # 21/12 : aussi une vidéo déjà lue (plus rien en attente)
+        if mot:
+            lectures = rejeter_titre(d, week, v, processed, lectures, jour, mot, "autre mode du jeu")
             rejets += 1
     tri1.marquer_hors_sujet_semaine(processed, videos, lectures, week, config)
     inutiles = 0
