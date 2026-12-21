@@ -26685,13 +26685,13 @@
     "channel_id": "UCfPUcDXezJ5lEiuWs4Ye94w",
     "published_at": "2026-12-20T10:30:06Z",
     "first_seen": "2026-12-20",
-    "updated_at": "2026-12-20",
-    "last_tri": 3,
+    "updated_at": "2026-12-21",
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "poc"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "pc": {
       "tri2": "fait",
@@ -26983,12 +26983,8 @@
     "last_tri": 1,
     "status": "rejete",
     "modes": [],
-    "pc_needed": true,
-    "regles": 21,
-    "hors_sujet_probable": true,
-    "notes": [
-      "actualités probables (titre)"
-    ]
+    "pc_needed": false,
+    "regles": 21
   },
   "2VWIZrITS38": {
     "week": "2026-12-17",
@@ -26999,12 +26995,8 @@
     "last_tri": 1,
     "status": "rejete",
     "modes": [],
-    "pc_needed": true,
-    "regles": 21,
-    "hors_sujet_probable": true,
-    "notes": [
-      "actualités probables (titre)"
-    ]
+    "pc_needed": false,
+    "regles": 21
   },
   "aXKzBHupH_E": {
     "week": "2026-12-17",
@@ -27048,12 +27040,12 @@
     "published_at": "2026-12-20T20:01:51Z",
     "first_seen": "2026-12-21",
     "updated_at": "2026-12-21",
-    "last_tri": 3,
-    "status": "termine",
+    "last_tri": 1,
+    "status": "en_cours",
     "modes": [
       "bot"
     ],
-    "pc_needed": false,
+    "pc_needed": true,
     "regles": 21,
     "pc": {
       "sous_titres": "inutile"
@@ -27096,12 +27088,13 @@
     "first_seen": "2026-12-21",
     "updated_at": "2026-12-21",
     "last_tri": 1,
-    "status": "en_cours",
+    "status": "rejete",
     "modes": [],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "pc": {
-      "sous_titres": "inutile"
+      "sous_titres": "inutile",
+      "tri2": "fait"
     }
   }
 }
