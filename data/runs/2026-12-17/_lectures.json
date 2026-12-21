@@ -10164,41 +10164,16 @@
     "damage": null,
     "gate": null,
     "hunter_mode": null,
-    "t": 190,
+    "t": null,
     "stage": null,
     "team": null,
-    "score": null,
-    "score_source": null,
+    "score": 209,
+    "score_source": "titre",
     "exact": false,
     "confidence": "a_verifier",
-    "detail": {
-      "ecran": "combat",
-      "hud_points": null,
-      "chrono_hud": 17.74,
-      "separateur_perdu": false,
-      "hud_rage_count": 155,
-      "elements_hud": [
-        null,
-        null,
-        null
-      ],
-      "t_debut": 80,
-      "t_fin": 190,
-      "elements_hud_par_t": {
-        "80": [
-          null,
-          null,
-          null
-        ],
-        "190": [
-          null,
-          null,
-          null
-        ]
-      }
-    },
+    "detail": {},
     "notes": [
-      "HUD : Boss Rage Count x155, chrono 17.74"
+      "score provisoire (titre) : 209 RC"
     ]
   }
 ]

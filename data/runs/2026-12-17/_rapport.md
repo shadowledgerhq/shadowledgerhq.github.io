@@ -1,21 +1,19 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-21 16:06 (Paris)
+# Rapport — semaine 2026-12-17 — passage pc-daily — 2026-12-21 16:00 (Paris)
 
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
-
-## Passage pc-daily — 2026-12-21 08:00 (Paris)
-
-- Top 10 couvert : non (2 vidéos candidates au top 10 restantes)
+- Top 10 couvert : non (1 vidéo candidate au top 10 restante)
 - **Passage complet : non** (vidéos restantes à traiter)
-- Vidéos traitées ce passage : 1 · en_cours restantes : 26 (dont 2 à traiter par le PC)
+- Vidéos traitées ce passage : 1 · en_cours restantes : 27 (dont 2 à traiter par le PC)
 - Erreurs bloquantes : aucune
 - Lancement : planificateur
-- Durée du passage : 8 min
+- Durée du passage : 11 min
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
-- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : 71cSNoaNQJA 12.2 min → 497 s
-- Sous-titres en attente : 10 avant la règle → 1 après (7 inutiles : hors sujet ou score déjà lu ; 2 rejetée(s) sur le titre)
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : olA-bQqyPoM 31.6 min → 71 s ; RGfXVpJUDd8 205.5 min → 533 s
+- Sous-titres en attente : 6 avant la règle → 1 après (4 inutiles : hors sujet ou score déjà lu ; 1 rejetée(s) sur le titre)
 - Conflit git résolu automatiquement
+- Résumé GB : olA-bQqyPoM · aucun Results lu · pas classée
+- Résumé GB : H_O3mCDrBYI · GFWS YT · Results lu (258-263 s) · 126 RC à vérifier · fire · format non standard
 
-- Semaine : 29 en cours (dont 3 pour le PC), 43 terminée(s), 185 rejetée(s)
+- Semaine : 27 en cours (dont 2 pour le PC), 43 terminée(s), 187 rejetée(s)
 - Classements : bot 15, gb 14, poc 2
 
 ## À vérifier (26)
@@ -33,9 +31,9 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - bot · LOST AJ · 22.934 · 9UwDG-D2oeI · boss non contrôlé; BOT ja : temps de jeu non lu
 - bot · Raksefon · 22.0 · Mn7FOktdS7A · score provisoire (description) : 22 sec; chrono incomplet : rang prudent; boss non contrôlé
 - bot · OhchiGameS · 44.0 · zg7EF4aqq0U · score provisoire (description) : 44s; chrono incomplet : rang prudent; boss non contrôlé
-- gb · Yuta · 410 · 5AIEdmBHDeQ · RC du titre seul : aucune lecture exploitable de l'écran Results (à vérifier, jamais sûr); groupes distingués par le titre (Dark / Light); boss non contrôlé
 - gb · RaidenShadow · 302 · BrD0Ha2r4Ao · écart OCR zone/image : rage_count; RC rejeté du vote (hors courbe dégâts, attendu ≈ 155) : 158; lecture fusionnée (6 images); compteur animé; conflit de lecture : hunter_rank_1; RC incohérent avec les dégâts : lu 158, attendu ≈ 155; RC rejeté du vote (tronqué par rapport au titre) : 4; RC de la zone amputé du 1er chiffre : texte entier retenu; RC rejeté du vote (hors courbe dégâts, attendu ≈ 139) : 144; somme exacte par gabarits de chiffres : Final Score 2856880923085 (1 combinaison exacte); lecture fusionnée (4 images); somme corrigée : Rage Count lu sur une seule image; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; RC incohérent avec les dégâts : lu 144, attendu ≈ 139; élément associé titre + chasseurs; boss non contrôlé
 - gb · The Phoenix Domain · 247 · 3nJb48u-fZE · score provisoire (description) : 247 RC; une seule run trouvée; boss non contrôlé
+- gb · Yuta · 209 · 5AIEdmBHDeQ · score provisoire (titre) : 209 RC; une seule run trouvée; boss non contrôlé
 - gb · ZORO · 203 · 4gi_p7Gu21o · score provisoire (titre) : 203 RAGE; une seule run trouvée; boss non contrôlé
 - gb · DVSS FF · 200 · 2qFTXXUryJo · score provisoire (titre) : 200 RC; RC cohérent avec les dégâts (attendu ≈ 199); une seule run trouvée; boss non contrôlé
 - gb · not rimuru play · 193 · bQpZ6LmTqAM · format non standard; lecture fusionnée (6 images); conflit de lecture : player_score; une seule run trouvée; boss non contrôlé
@@ -58,4 +56,6 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- RGfXVpJUDd8 : actualités : aucun écran de jeu, vidéo rejetée
+- filtre avant téléchargement : 2 vidéo(s) sans mode ni score rejetée(s) sans téléchargement (vrqLdfs9ENg, OxHTIRK-uWw)
+- 27 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
