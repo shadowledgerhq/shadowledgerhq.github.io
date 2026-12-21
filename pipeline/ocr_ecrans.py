@@ -517,6 +517,17 @@ def _appliquer_zones(ecran, zones, config):
         # le compteur ; seul, il ne rend jamais la run « sûre » (somme exacte des scores exigée, RC confronté au HUD à la fusion)
         ecran["rage_count"] = zones["_rage_gabarits"]
         notes.append("RC lu par gabarits de chiffres (tesseract vide)")
+    # 21/12 : les gabarits de chiffres priment sur tesseract pour les deux grands compteurs. Mesuré sur les 115 images archivées de runs exactes :
+    # aucune confusion de chiffre des gabarits (seulement des nombres coupés, donc plus courts), alors que tesseract confond 5/9 et 5/0 de la
+    # même façon sur plusieurs images (ZORO ICBktZM68iQ : 107205… x3 au lieu de 107209…). Jamais une valeur plus courte.
+    finals = (zones.get("_gabarits") or {}).get("final_score") or []
+    if finals and all(str(max(finals)).endswith(str(f)) for f in finals):      # {51011, 45696744851011} : même nombre, coupé
+        finals = [max(finals)]
+    for champ, g in (("rage_count", zones.get("_rage_gabarits")), ("final_score", finals[0] if len(finals) == 1 else None)):
+        lu = ecran.get(champ)
+        if g is not None and (lu is None and champ == "final_score" or lu is not None and lu != g and len(str(g)) >= len(str(lu))):
+            ecran[champ] = g
+            notes.append(f"{champ} relu par gabarits de chiffres")
     rangs = list(ecran.get("hunter_ranks") or [None] * 6)
     for k, v in enumerate(z["hunter_ranks"]):
         if v is None:
@@ -712,6 +723,8 @@ def resoudre_par_gabarits(votes, gabarits, detail):
     if not res:
         return None
     choix, n = res
+    if detail.get("successeur_present") and choix.get("successor_score") is None:
+        choix["successor_score"] = 0      # 21/12 : ligne Successor affichée, « 0 » isolé illisible : la somme juste sans elle prouve qu'elle vaut 0
     return choix, f"somme exacte par gabarits de chiffres : Final Score {choix['final_score']} ({n} combinaison{'s' if n > 1 else ''} exacte{'s' if n > 1 else ''})"
 
 
@@ -851,8 +864,14 @@ def fusionner_results(lectures, config=None):
     debut = lambda l: (l.get("detail") or {}).get("t_debut", l["t"] or 0)
     fin = lambda l: (l.get("detail") or {}).get("t_fin", l["t"] or 0)
 
+    def instants(h):
+        """21/12 : instants où ce HUD a VRAIMENT été lu. Une lecture de HUD regroupée peut aller de la run 1 à la run 2 (09em9YQ1wzg : 170-520 s) :
+        prise comme un intervalle, elle coupait l'écran Results de la run 1 (259, 260, 261 s) en morceaux d'une image, jamais « sûrs »."""
+        d_h = h.get("detail") or {}
+        return {float(x) for x in (d_h.get("elements_hud_par_t") or {})} | {float(x) for x in (h["t"], debut(h), fin(h))}
+
     def hud_entre(vid, a, b):
-        return any(h["video_id"] == vid and h["t"] is not None and a < fin(h) and debut(h) < b for h in huds)
+        return any(h["video_id"] == vid and h["t"] is not None and any(a < x < b for x in instants(h)) for h in huds)
 
     ecrans_res, courant = [], []
     for l in resultats:
@@ -987,7 +1006,10 @@ def fusionner_results(lectures, config=None):
         gabarits = reunir_gabarits(groupe)          # 06/12 : chiffres relus par les gabarits de la police du jeu (toutes les images de la run)
         succ_gab = None
         if gabarits and cs:
-            res_g = resoudre_par_gabarits(votes, gabarits, base.get("detail") or {})
+            d_g = dict(base.get("detail") or {})      # 21/12 : la ligne Successor peut n'être vue que sur une autre image de la run
+            if any((l.get("detail") or {}).get("successeur_present") for l in groupe):
+                d_g["successeur_present"] = True
+            res_g = resoudre_par_gabarits(votes, gabarits, d_g)
             if res_g and (res_g[0]["final_score"] != final or note_somme or conflits or egalite_final
                           or not _somme_juste(retenu, final, base.get("detail") or {})):
                 choix, note_somme = res_g
@@ -1101,7 +1123,23 @@ def fusionner_results(lectures, config=None):
                 else:
                     lec["notes"] += [f"contrôle sans Hunter Rank : {p}" for p in pb2]
         sortie.append(lec)
-    return sortie
+    return _sans_ecrans_repetes(sortie)
+
+
+def _sans_ecrans_repetes(lectures):
+    """21/12 (DEFQI j88otcDGx0g : Results gardé 50 s à l'écran) : un même Results affiché plus de `gb.fusion_max_s`, ou remontré plus loin, donnait
+    plusieurs « runs ». Même vidéo, même Rage Count ET même Final Score à l'unité près = la même run : seule la meilleure lecture est gardée
+    (sûre d'abord, puis le plus d'images). Un Final absent ou court (< 10^9) ne prouve rien : rien n'est fusionné."""
+    cle = lambda l: (l["video_id"], l["score"], l["damage"]) if (
+        l.get("mode") == "gb" and (l.get("detail") or {}).get("ecran") != "combat" and l.get("score") is not None
+        and l.get("score_source") in ("debut-fin", "video-complete") and (l.get("damage") or 0) >= 10 ** 9) else None
+    rang = lambda l: (l.get("confidence") == "sur", (l.get("detail") or {}).get("n_images") or 1, -(l.get("t") or 0))
+    meilleure = {}
+    for l in lectures:
+        k = cle(l)
+        if k and (k not in meilleure or rang(l) > rang(meilleure[k])):
+            meilleure[k] = l
+    return [l for l in lectures if cle(l) is None or meilleure[cle(l)] is l]
 
 
 def _repetition_bot_v27(lectures):

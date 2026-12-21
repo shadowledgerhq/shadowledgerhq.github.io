@@ -25,6 +25,8 @@ from pathlib import Path
 
 HN = 40                 # hauteur normalisée des chiffres (pixels)
 SEUIL = 0.75            # corrélation minimale d'un chiffre
+SEUIL_TETE = 0.55       # 1er chiffre sur le portrait : candidat seulement (voir _tete)
+DEBORD = 0.25            # part de la largeur d'une zone de rang ajoutée à gauche
 DOSSIER = Path(__file__).resolve().parent / "config" / "chiffres_gb"
 CHAMPS = {"joueur": "player_score", "successeur": "successor_score", "final": "final_score",
           **{f"rang_{k}": f"hunter_rank_{k}" for k in range(1, 7)}}
@@ -125,6 +127,23 @@ def _chaine(big, tpl):
     return chaine, top, m
 
 
+def _tete(big, chaine, top, tpl):
+    """21/12 : 1er chiffre posé sur le portrait (cheveux clairs), sous SEUIL : meilleur chiffre juste à gauche de la chaîne, corrélation >=
+    SEUIL_TETE. Simple candidat de plus : seule la somme exacte des 8 lignes peut le retenir (5AIEdmBHDeQ rang 4 : « 1, » sur une mèche)."""
+    cv2, _ = _cv()
+    bande, x0 = big[max(0, top - 3):min(big.shape[0], top + HN + 3)], chaine[0][1]
+    mieux = None
+    for ch, t in tpl.items():
+        w = t.shape[1]
+        if bande.shape[0] < t.shape[0] or bande.shape[1] < w or x0 - w < 0:
+            continue
+        r = cv2.matchTemplate(bande, t, cv2.TM_CCOEFF_NORMED).max(axis=0)
+        for x in range(max(0, x0 - w - int(0.5 * HN)), min(x0 - w + 2, len(r))):
+            if r[x] >= SEUIL_TETE and (mieux is None or r[x] > mieux[0]):
+                mieux = (float(r[x]), x, ch, w)
+    return mieux
+
+
 def _lectures(chaine, top, m):
     """Textes compatibles avec le format (virgule tous les 3 chiffres depuis la droite) selon plusieurs règles de virgule."""
     _, np = _cv()
@@ -167,21 +186,30 @@ def _lectures(chaine, top, m):
     return sortie
 
 
-def lire_nombre(crop_bgr, tpl=None):
+def lire_nombre(crop_bgr, tpl=None, une_vue=False):
     """Zone BGR (numpy) -> [valeurs candidates] (triées), [] si rien de lisible."""
     cv2, np = _cv()
     tpl = gabarits() if tpl is None else tpl
     if cv2 is None or not tpl or crop_bgr is None or getattr(crop_bgr, "size", 0) == 0:
         return []
     try:
-        v = crop_bgr.max(axis=2) if crop_bgr.ndim == 3 else crop_bgr
+        # 21/12 : 2e vue, canal min(B, G, R) : les chiffres blancs y restent clairs, le portrait coloré du chasseur (rangs 4 à 6, 1er chiffre
+        # posé dessus) s'efface. Candidats réunis : seule la somme exacte tranche.
+        vues = (crop_bgr.max(axis=2), crop_bgr.min(axis=2)) if crop_bgr.ndim == 3 else (crop_bgr,)
+        if crop_bgr.ndim == 3 and not une_vue:      # 3e vue : relief local (top-hat) : 1er chiffre collé à des cheveux clairs (09em9YQ1wzg)
+            n = int(crop_bgr.shape[0] * 0.45) | 1
+            vues += (cv2.morphologyEx(vues[1], cv2.MORPH_TOPHAT, cv2.getStructuringElement(cv2.MORPH_RECT, (n, n))),)
         sortie = set()
-        for h in _hauteurs(v):
-            f = HN / h
-            big = cv2.resize(v, None, fx=f, fy=f, interpolation=cv2.INTER_CUBIC)
-            chaine, top, m = _chaine(big, tpl)
-            if chaine:
-                sortie |= {int(t) for t in _lectures(chaine, top, m)}
+        for v in vues[:1] if une_vue else vues:
+            for h in _hauteurs(v):
+                f = HN / h
+                big = cv2.resize(v, None, fx=f, fy=f, interpolation=cv2.INTER_CUBIC)
+                chaine, top, m = _chaine(big, tpl)
+                if chaine:
+                    sortie |= {int(t) for t in _lectures(chaine, top, m)}
+                    tete = None if une_vue else _tete(big, chaine, top, tpl)
+                    if tete:
+                        sortie |= {int(t) for t in _lectures([tete] + chaine, top, m)}
         return sorted(sortie)
     except Exception:
         return []
@@ -199,6 +227,23 @@ def _hauteurs_compteur(v):
     return [h for h in sorted(poids, key=lambda h: (-poids[h], -h))[:1] if poids[h] >= 1]
 
 
+def _compteur_vue(v, tpl):
+    """Valeur d'un compteur court dans une vue où SEULS les chiffres sont clairs : chaque composante haute doit être un chiffre reconnu
+    (sinon None : jamais un « 7 » pour « 177 »)."""
+    cv2, _ = _cv()
+    for h in _hauteurs_compteur(v):
+        big = cv2.resize(v, None, fx=HN / h, fy=HN / h, interpolation=cv2.INTER_CUBIC)
+        chaine, top, _ = _chaine(big, tpl)
+        _, cs = _composantes(big)
+        hautes = [c for c in cs if c[3] >= HN - 4 and c[1] <= top + 4 and c[4] > 100]
+        if not chaine or len(chaine) > 3 or len(hautes) != len(chaine):
+            continue
+        if any(b[1] - (a[1] + a[3]) > 0.35 * HN for a, b in zip(chaine, chaine[1:])):
+            continue
+        return int("".join(a[2] for a in chaine))
+    return None
+
+
 def lire_compteur(crop_bgr, tpl=None):
     """09/12 : compteur court du Results (`Rage Count`, 1 à 3 chiffres, chiffres turquoise, sans virgule) -> [valeurs candidates].
     Deux vues (canal max, canal min(G, B) : la case claire fond le chiffre dans la 1re) ; chiffres jointifs de la police du jeu.
@@ -208,6 +253,13 @@ def lire_compteur(crop_bgr, tpl=None):
     if cv2 is None or not tpl or crop_bgr is None or getattr(crop_bgr, "size", 0) == 0 or crop_bgr.ndim != 3:
         return []
     try:
+        # 21/12 : vue « turquoise » (min(G, B) - R) d'abord : le fond clair de la case y disparaît (203, 206, 204 bien nets rendus vides
+        # par les deux autres vues) ; elle suffit si elle lit une valeur, sinon les deux vues d'avant.
+        c16 = crop_bgr.astype(np.int16)
+        turquoise = np.clip(2 * (np.minimum(c16[:, :, 0], c16[:, :, 1]) - c16[:, :, 2]), 0, 255).astype(np.uint8)
+        lu = _compteur_vue(turquoise, tpl)
+        if lu is not None:
+            return [lu]
         vues = (crop_bgr.max(axis=2), np.minimum(crop_bgr[:, :, 1], crop_bgr[:, :, 2]))
         trouves = set()
         for v in vues:
@@ -225,10 +277,10 @@ def lire_compteur(crop_bgr, tpl=None):
         return []
 
 
-def candidat_rage_count(png, config, cadre=None, mode="bords", tpl=None):
+def candidat_rage_count(png, config, cadre=None, mode="bords", tpl=None, zones=None):
     """Image Results GB -> valeur unique du Rage Count lue par gabarits, ou None."""
     cv2, _ = _cv()
-    zone = ((config.get("gb") or {}).get("zones") or {}).get("rage")
+    zone = (zones or (config.get("gb") or {}).get("zones") or {}).get("rage")
     if cv2 is None or not isinstance(zone, list):
         return None
     try:
@@ -258,8 +310,8 @@ def zones_results(config, successeur=False, cadre=None, mode="bords"):
     return z
 
 
-def candidats_image(png, config, successeur=False, cadre=None, mode="bords", tpl=None):
-    """Image Results GB -> {champ (player_score, successor_score, hunter_rank_k, final_score): [valeurs candidates]} ; {} si illisible."""
+def candidats_image(png, config, successeur=False, cadre=None, mode="bords", tpl=None, zones=None):
+    """`zones` : zones déjà recalées (format large). Image Results GB -> {champ (player_score, successor_score, hunter_rank_k, final_score): [valeurs candidates]} ; {} si illisible."""
     cv2, _ = _cv()
     if cv2 is None:
         return {}
@@ -269,9 +321,12 @@ def candidats_image(png, config, successeur=False, cadre=None, mode="bords", tpl
             return {}
         H, W = img.shape[:2]
         sortie = {}
-        for nom, (x, y, l, h) in zones_results(config, successeur, cadre, mode).items():
+        for nom, (x, y, l, h) in ({k: v for k, v in zones.items() if k in CHAMPS} if zones else zones_results(config, successeur, cadre, mode)).items():
             crop = img[max(0, int(y * H)):int((y + h) * H), max(0, int(x * W)):int((x + l) * W)]
-            vals = lire_nombre(crop, tpl)
+            vals = lire_nombre(crop, tpl, une_vue=nom == "final")      # Final Score turquoise : la 2e vue n'apporte rien
+            if nom.startswith("rang_"):      # 21/12 : zone élargie à gauche : la colonne glisse à l'animation et sur téléphone, 1er chiffre coupé
+                large = img[max(0, int(y * H)):int((y + h) * H), max(0, int((x - DEBORD * l) * W)):int((x + l) * W)]
+                vals = sorted(set(vals) | set(lire_nombre(large, tpl)))
             if vals:
                 sortie[CHAMPS[nom]] = vals
         return sortie

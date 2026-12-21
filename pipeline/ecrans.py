@@ -11,6 +11,7 @@ la lecture reste `a_verifier`, jamais une valeur inventée.
 - lecture_poc(meta, ecran, config)          écran RESULT du POC : 이번 기록 (`sur` seulement si les 5 composants sont lus et égaux)
 """
 import itertools
+import math
 import re
 
 from hotm_ecran import lire_porte
@@ -182,19 +183,20 @@ def final_par_candidats(candidats, successeurs=None, max_combinaisons=200000):
     if any(not candidats.get(c) for c in CHAMPS_SOMME):
         return None
     sucs = sorted(set(successeurs)) if successeurs else [0]
-    listes = [sorted(set(candidats[c])) for c in CHAMPS_SOMME[:7]]
-    total = len(sucs)
-    for l in listes:
-        total *= len(l)
-    if total > max_combinaisons:
+    listes = [sorted(set(candidats[c])) for c in CHAMPS_SOMME[:7]] + [sucs]
+    # 21/12 : recherche EXHAUSTIVE en deux moitiés (4 + 4 lignes) : plus d'images = plus de candidats, l'ancien produit complet dépassait
+    # `max_combinaisons` et abandonnait alors que la somme tombait juste (ZORO ICBktZM68iQ)
+    demi = [math.prod(len(l) for l in h) for h in (listes[:4], listes[4:])]
+    if max(demi) > max_combinaisons:
         return None
-    finals = set(candidats["final_score"])
+    droite = {}
+    for combo in itertools.product(*listes[4:]):
+        droite.setdefault(sum(combo), []).append(combo)
     trouvees = []
-    for suc in sucs:
-        for combo in itertools.product(*listes):
-            s = sum(combo) + suc
-            if s in finals:
-                trouvees.append((list(combo) + [s], suc))
+    for f in sorted(set(candidats["final_score"])):
+        for combo in itertools.product(*listes[:4]):
+            for reste in droite.get(f - sum(combo), ()):
+                trouvees.append((list(combo) + list(reste[:3]) + [f], reste[3]))
     if not trouvees or len({t[0][7] for t in trouvees}) != 1:
         return None
     valeurs, suc = trouvees[0]

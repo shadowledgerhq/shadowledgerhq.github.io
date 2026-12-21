@@ -6,6 +6,7 @@ import time
 from pathlib import Path
 
 import bandes_noires
+import format_large
 import elements
 import elements_hud
 import hunters_results
@@ -43,7 +44,7 @@ def _chasseurs_results(png, texte, config, meta, lectures):
         from PIL import Image
         with Image.open(png) as im:
             img = im.convert("RGB").copy()
-        if bandes_noires.cadre_utile(img):
+        if bandes_noires.cadre_utile(img) or format_large.est_large(*img.size):
             return                  # 06/12 : bandes noires, portraits hors de leurs zones : aucun chasseur reconnu (jamais deviné)
         succ = ocr_ecrans.mise_en_page_results(texte, config) == "successeur"
         week = id_semaine(parse_iso(meta["published_at"]))
@@ -149,7 +150,17 @@ def lire_zones_results(outils, png, config, type_ecran="gb_results", texte=None,
         zones.update({k: v for k, v in (gb_cfg.get("zones_successeur") or {}).items() if isinstance(v, list)})
     taille = outils.dimensions(png)
     if taille and taille[1] and abs(taille[0] / taille[1] - 16 / 9) > gb_cfg.get("format_tolerance", 0.02):
-        return {"format_ok": False}
+        # 21/12 : téléphone (image plus large que 16:9) : zones recalées sur l'image (`format_large`) ; autre format : comme avant
+        std = {k: v for k, v in (gb_cfg.get("zones") or {}).items() if isinstance(v, list)}
+        suc = {**std, **{k: v for k, v in (gb_cfg.get("zones_successeur") or {}).items() if isinstance(v, list)}}
+        larges = format_large.zones_larges(png, std, suc, layout) if type_ecran in RESULTATS_TYPES else None
+        if larges is None:
+            return {"format_ok": False}
+        layout, zones = larges
+        sortie = {"format_ok": True, "_layout": layout, "_large": True}
+        sortie.update(_lire_zones(outils, png, zones, config, langues))
+        _gabarits(sortie, png, config, type_ecran, layout, zones=zones)
+        return sortie
     sortie = {"format_ok": True, "_layout": layout}       # 06/12 : mise en page transmise (`_appliquer_zones` : ligne Successor comptée)
     cadre = bandes_noires.cadre_utile(png)                 # 06/12 (G800ZYLetno, JypGHz1DBZg) : jeu filmé avec bandes noires haut/bas
     if not cadre:
@@ -168,20 +179,20 @@ def lire_zones_results(outils, png, config, type_ecran="gb_results", texte=None,
     return sortie
 
 
-def _gabarits(sortie, png, config, type_ecran, layout, cadre=None, mode="bords"):
+def _gabarits(sortie, png, config, type_ecran, layout, cadre=None, mode="bords", zones=None):
     """06/12 : chiffres du Results GB relus par les gabarits de la police du jeu (`chiffres_gb`) -> `sortie["_gabarits"]`
     {champ: [valeurs candidates]}. Candidats seulement : retenus par la somme exacte à la fusion (`ecrans.final_par_candidats`)."""
     if type_ecran not in RESULTATS_TYPES or not ((config.get("gb") or {}).get("gabarits_chiffres", True)):
         return
     try:
         import chiffres_gb
-        cand = chiffres_gb.candidats_image(png, config, layout == "successeur", cadre, mode)
+        cand = chiffres_gb.candidats_image(png, config, layout == "successeur", cadre, mode, zones=zones)
     except Exception:
         cand = {}
     if cand:
         sortie["_gabarits"] = cand
     try:
-        rc = chiffres_gb.candidat_rage_count(png, config, cadre, mode)       # 09/12 : Rage Count court, lu par gabarits (tesseract le perd)
+        rc = chiffres_gb.candidat_rage_count(png, config, cadre, mode, zones=zones)       # 09/12 : Rage Count court, lu par gabarits (tesseract le perd)
     except Exception:
         rc = None
     if rc is not None:
@@ -243,9 +254,11 @@ def zone_armes_bot(png, config):
 
 
 def _bot_texte_complet(texte, config):
-    """v27 : le texte de l'image entière donne déjà phases, chrono du bandeau et temps de jeu (chemin v26) : pas de lecture par zone."""
+    """v27 : le texte de l'image entière donne déjà phases, chrono du bandeau et temps de jeu (chemin v26) : pas de lecture par zone.
+    21/12 : `Play Time` lu mais bandeau non lu (client anglais : XA92VSDkb7w, rBjpPz-vxUs, 9HA0Wl0BOmY…) était pris pour « complet » : les
+    zones n'étaient jamais lues et la vidéo restait « écran BOT illisible » pour toujours."""
     e = ocr_ecrans.lire_bot(ocr_ecrans.normaliser(texte), config)
-    return not e.get("via_zones")
+    return bool(not e.get("via_zones") and e.get("phases") and e.get("chrono") is not None and e.get("play_time") is not None)
 
 
 def recadrer_bot(png, zone, echelle, canal, seuil, sortie):
@@ -323,13 +336,17 @@ GARDER_VIDE = set()      # v54 : vidéos de `pc.diagnostic_auto` : les images do
 ARCHIVE_RESULTATS = set()   # 10/12 : vidéos dont SEULS les écrans Results/record GB sont archivés (pc.archive_results), pour relire hors ligne
 
 
-def _garder(ocr_debug, vid, etiquette, t, texte, png):
-    """Diagnostic (--garder-ocr) : texte lu + image ; le type d'écran reconnu est ajouté au nom du fichier."""
+TYPES_ARCHIVES = ZONES_TYPES + ("bot", "poc_palier")      # 21/12 : BOT et POC archivés aussi (aucune image : 0 correction possible hors ligne)
+
+
+def _garder(ocr_debug, vid, etiquette, t, texte, png, type_lu=None):
+    """Diagnostic (--garder-ocr) : texte lu + image ; le type d'écran reconnu est ajouté au nom du fichier. `type_lu` : type reconnu par la
+    lecture par zone (BOT à texte illisible), sinon celui du texte."""
     if not ocr_debug or not (texte or vid in GARDER_VIDE):
         return
     texte = texte or ""
-    type_ecran = ocr_ecrans.detecter(texte)
-    if vid in ARCHIVE_RESULTATS and type_ecran not in ZONES_TYPES:      # archivage permanent : écrans Results / record seulement
+    type_ecran = ocr_ecrans.detecter(texte) or type_lu
+    if vid in ARCHIVE_RESULTATS and type_ecran not in TYPES_ARCHIVES:      # archivage permanent : écrans de score seulement
         return
     base = Path(ocr_debug) / f"{vid}_{etiquette}_{t}{'_' + type_ecran if type_ecran else ''}"
     Path(ocr_debug).mkdir(parents=True, exist_ok=True)
@@ -451,6 +468,29 @@ def lire_results_gb(vid, meta, outils, config, chemin, tmp, t0, duree_s, langs, 
         pleines = [l for l in lectures if l["score"] is not None and l["score_source"] != "record"]
         journal(f"  écran Results lu de {int(t0)} à {dernier} s : {n} image(s), {len(pleines)} lecture(s) avec Rage Count")
     return lectures, n, trouve, dernier
+
+
+def lire_bot_suite(vid, meta, outils, config, chemin, tmp, t0, duree_s, langs, ocr_debug, source, avant=1, apres=6):
+    """21/12 : écran RESULT du BOT vu à `t0` : ses images voisines à 1 image/s, lues par zones. Le tri 4 ne lit qu'une image toutes les 10 s :
+    la règle « même temps sur >= 2 images » (v27, inchangée) n'était presque jamais atteignable.
+    Retourne (lectures, nombre d'images)."""
+    cfg, st, lectures, n = config["pc"]["images"], {"candidates": 0, "lentes": 0}, [], 0
+    debut = max(0, int(t0) - avant)
+    fenetre = int(min(duree_s - debut, avant + apres + 1))
+    if fenetre <= 0:
+        return [], 0
+    for t, png in outils.images(chemin, [(debut, fenetre, 1)], tmp, prefixe=f"bs{debut}_"):
+        n += 1
+        texte = _ocr_image(outils, png, langs, cfg, st, complet=True)
+        zb = lire_zones_bot(outils, png, config)
+        valide = ocr_ecrans.zones_bot_valides(zb)
+        if ocr_ecrans.detecter(texte) == "bot" or valide:
+            _garder(ocr_debug, vid, "recherche", t, texte or " ", png, "bot")
+            ls = ocr_ecrans.lectures_depuis_texte(texte, meta, config, source, t,
+                                                  {"armes_sjw_vides": zone_armes_bot(png, config), "bot": zb if valide else None})
+            lectures += [l for l in ls if l["mode"] == "bot"]
+        Path(png).unlink(missing_ok=True)
+    return lectures, n
 
 
 def balayer_results(vid, meta, outils, config, chemin, tmp, duree_s, langs, journal, ocr_debug, source, pas=3):

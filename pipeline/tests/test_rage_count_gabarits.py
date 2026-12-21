@@ -37,14 +37,17 @@ def test_pas_de_compteur_sur_un_ecran_sans_results():
     assert _lire("DRrkqD-fOIw_recherche_350.jpg")["bords"] is None
 
 
-def test_appliquer_zones_rc_gabarit_seulement_si_tesseract_vide():
+def test_appliquer_zones_rc_gabarit_prime_sauf_plus_court():
     import ocr_ecrans
     e = {}
     ocr_ecrans._appliquer_zones(e, {"format_ok": True, "_rage_gabarits": 195}, CONFIG)
     assert e["rage_count"] == 195 and "RC lu par gabarits de chiffres (tesseract vide)" in e["notes_extra"]
     e2 = {"rage_count": 171}
     ocr_ecrans._appliquer_zones(e2, {"format_ok": True, "_rage_gabarits": 195}, CONFIG)
-    assert e2["rage_count"] == 171
+    assert e2["rage_count"] == 195            # 21/12 : les gabarits priment (0 confusion mesurée sur 115 images)
+    e3 = {"rage_count": 177}
+    ocr_ecrans._appliquer_zones(e3, {"format_ok": True, "_rage_gabarits": 7}, CONFIG)
+    assert e3["rage_count"] == 177            # jamais une valeur plus courte (nombre coupé)
 
 
 def test_lignes_a_verifier_images_jamais_sures():

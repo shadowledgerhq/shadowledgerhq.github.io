@@ -65,7 +65,7 @@ from tri1 import lectures_texte
 from pc_planif import (FICHIER_RELANCE, FICHIER_REPORT, NOM_TACHE_RELANCE, empecher_veille, planifier_windows,  # noqa: F401  (ré-exports)
                        programmer_relance, programmer_report, relance_manquee, reporter_relance_verrou)
 from pc_rejets import (annoter_non_verifies, regle_sous_titres, rejeter_actualites, rejeter_sans_score, rejeter_titre)  # noqa: F401  (ré-exports)
-from pc_lecture import (ARCHIVE_RESULTATS, OcrTropLent, langue_video, SOURCES_RESULTATS, MARQUEURS_ECRAN, ZONES_TEXTE, RESULTATS_TYPES, ZONES_TYPES, _elements_hud, _chasseurs_results, _est_results_gb, langues_ocr, ressemble_ecran, _ocr_image, lire_zones_results, zone_armes_bot, _bot_texte_complet, recadrer_bot, lire_zones_bot, _garder, palier_confirme, lire_palier, lire_palier_suite, lire_results_gb, departs_guides, departs_chapitres, balayer_results, GARDER_VIDE)  # noqa: F401  (ré-exports)
+from pc_lecture import (ARCHIVE_RESULTATS, OcrTropLent, langue_video, SOURCES_RESULTATS, MARQUEURS_ECRAN, ZONES_TEXTE, RESULTATS_TYPES, ZONES_TYPES, _elements_hud, _chasseurs_results, _est_results_gb, langues_ocr, ressemble_ecran, _ocr_image, lire_zones_results, zone_armes_bot, _bot_texte_complet, recadrer_bot, lire_zones_bot, _garder, palier_confirme, lire_palier, lire_palier_suite, lire_results_gb, lire_bot_suite, departs_guides, departs_chapitres, balayer_results, GARDER_VIDE)  # noqa: F401  (ré-exports)
 from pc_rapport import (raison_zero, bloquante, entete_etat, lignes_exports_deplaces, resume_gb, semaine_du_passage, signaler_crash, signaler_echec)  # noqa: F401  (ré-exports)
 
 
@@ -1204,7 +1204,7 @@ def traiter_images(vid, meta, outils, config, lectures, pc, jour, journal=lambda
                             if type_img == "bot":
                                 zones = {"armes_sjw_vides": zone_armes_bot(png, config), "bot": zb}
                         vus[h] = (texte, zones)
-                        _garder(ocr_debug, vid, f"tri{tri}", t, texte or st.pop("rapide_rejete", ""), png)
+                        _garder(ocr_debug, vid, f"tri{tri}", t, texte or st.pop("rapide_rejete", ""), png, type_img if type_img == "bot" else None)
                     if ocr_ecrans.detecter(texte) in RESULTATS_TYPES:
                         detectes.append(t)
                     if tri == 3 and not jeu_vu and ocr_ecrans.ecran_de_jeu(texte, config):
@@ -1254,6 +1254,17 @@ def traiter_images(vid, meta, outils, config, lectures, pc, jour, journal=lambda
                         Path(png_s).unlink(missing_ok=True)
                     st["images"] += 2
                     lectures = fusionner_ecrans(lectures, vid, suite, config, duree_s=minutes * 60)
+                # 21/12 : écran RESULT du BOT : images voisines à 1 img/s (règle v27 « même temps sur >= 2 images »), une fois par écran
+                suivis_b = pc.setdefault("bot_suite", [])
+                if not any(l["video_id"] == vid and l["mode"] == "bot" and l["confidence"] == "sur" for l in lectures):
+                    for t_b in sorted({int(l["t"]) for l in nouvelles if l["mode"] == "bot" and l.get("t") is not None and not est_texte(l)}):
+                        if any(abs(t_b - x) <= 8 for x in suivis_b) or horloge() > fin:
+                            continue
+                        suivis_b.append(t_b)
+                        suite, n_img = lire_bot_suite(vid, meta, outils, config, chemin, tmp, t_b, minutes * 60, langs, ocr_debug, source)
+                        st["images"] += n_img
+                        journal(f"  écran BOT à {t_b} s : {n_img} image(s) voisines, {len(suite)} lecture(s)")
+                        lectures = fusionner_ecrans(lectures, vid, suite, config, duree_s=minutes * 60)
                 # v40 : écran de palier (POC refonte) : images voisines à 1 img/s (vote ≥ 2 images), une fois par écran
                 suivis_p = pc.setdefault("palier_suite", [])
                 for t_p in sorted({int(l["t"]) for l in nouvelles + [x for x in lectures if x["video_id"] == vid]
