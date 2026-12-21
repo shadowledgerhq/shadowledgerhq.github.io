@@ -1302,45 +1302,6 @@
     ]
   },
   {
-    "video_id": "E3zOkiBGZxs",
-    "channel_id": "UCYNsWXOKkyjkkm-pFvt0vAQ",
-    "channel_title": "aaaaaaaaaaaa",
-    "published_at": "2026-12-17T13:02:43Z",
-    "lang": "ja",
-    "mode": "bot",
-    "regles": 21,
-    "bot_season_week": "S21-1",
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 40,
-    "stage": null,
-    "team": null,
-    "score": 13.491,
-    "score_source": "video-complete",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "phases": [
-        3.646,
-        6.958,
-        13.491
-      ],
-      "play_time": null,
-      "armes_sjw_vides": true,
-      "v27": true,
-      "v27_sur": false,
-      "par_t": [
-        40
-      ]
-    },
-    "notes": [
-      "boss non contrôlé",
-      "BOT ja : temps de jeu non lu"
-    ]
-  },
-  {
     "video_id": "c-ClT29vmHE",
     "channel_id": "UCuKvtm3f62VN1_katl-WtsA",
     "channel_title": "Ahmad1195",
@@ -13181,6 +13142,49 @@
     },
     "notes": [
       "contrôle BOT : écran BOT illisible (phases, chrono ou Play Time)"
+    ]
+  },
+  {
+    "video_id": "E3zOkiBGZxs",
+    "channel_id": "UCYNsWXOKkyjkkm-pFvt0vAQ",
+    "channel_title": "aaaaaaaaaaaa",
+    "published_at": "2026-12-17T13:02:43Z",
+    "lang": "ja",
+    "mode": "bot",
+    "regles": 21,
+    "bot_season_week": "S21-1",
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 40,
+    "stage": null,
+    "team": null,
+    "score": 13.491,
+    "score_source": "video-complete",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "phases": [
+        3.646,
+        6.958,
+        13.491
+      ],
+      "play_time": null,
+      "armes_sjw_vides": true,
+      "v27": true,
+      "v27_sur": false,
+      "par_t": [
+        40,
+        42,
+        43,
+        44,
+        45
+      ]
+    },
+    "notes": [
+      "boss non contrôlé",
+      "BOT ja : temps de jeu non lu"
     ]
   }
 ]
