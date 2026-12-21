@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-21 10:13 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-21 10:15 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -15,10 +15,10 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Sous-titres en attente : 10 avant la règle → 1 après (7 inutiles : hors sujet ou score déjà lu ; 2 rejetée(s) sur le titre)
 - Conflit git résolu automatiquement
 
-- Semaine : 33 en cours (dont 9 pour le PC), 38 terminée(s), 167 rejetée(s)
-- Classements : bot 13, gb 13, poc 2
+- Semaine : 32 en cours (dont 8 pour le PC), 39 terminée(s), 167 rejetée(s)
+- Classements : bot 13, gb 14, poc 2
 
-## À vérifier (23)
+## À vérifier (24)
 - bot · aaaaaaaaaaaa · 13.491 · E3zOkiBGZxs · boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
 - bot · X SLA · 13.525 · YSRX0x-tGa0 · boss non contrôlé; temps instable (animation ?)
 - bot · 𐐂露依Rui ルイ 𐐚 · 13.651 · xjj7qO82Gcc · boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
@@ -39,6 +39,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - gb · not rimuru play · 193 · bQpZ6LmTqAM · format non standard; lecture fusionnée (6 images); conflit de lecture : player_score; une seule run trouvée; boss non contrôlé
 - gb · Eden(이든) · 184 · Ou21XyvuOL8 · somme exacte par gabarits de chiffres : Final Score 36205091413306 (1 combinaison exacte); lecture fusionnée (4 images); contrôle GB : Successor Score illisible; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; RC cohérent avec les dégâts (attendu ≈ 184); une seule run trouvée; boss non contrôlé
 - gb · SlayOnLow · 181 · 09em9YQ1wzg · écart OCR zone/image : player_score; somme exacte par gabarits de chiffres : Final Score 29673525016562 (1 combinaison exacte); somme corrigée : Rage Count lu sur une seule image; contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; RC cohérent avec les dégâts (attendu ≈ 181); une seule run trouvée; boss non contrôlé
+- gb · GFWS YT · 126 · H_O3mCDrBYI · format non standard; RC rejeté du vote (inférieur au RC du HUD 84) : 12; RC rejeté du vote (inférieur au RC du HUD 84) : 2; lecture fusionnée (10 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score 1417557465327 hors de [Points HUD 1417557468327 ; × 1.02]; RC cohérent avec les dégâts (attendu ≈ 127); une seule run trouvée; boss non contrôlé; écart improbable : à confirmer par l'écran
 - gb · HS Retro Gaming · 27 · OYteO8qlvO0 · écart OCR zone/image : player_score; écart OCR zone/image : final_score; RC rejeté du vote (inférieur au RC du HUD 20) : 7; RC de la zone amputé du 1er chiffre : texte entier retenu; lecture fusionnée (5 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Hunter Rank lus non décroissants; une seule run trouvée; boss non contrôlé; écart improbable : à confirmer par l'écran
 - poc · SNG · 17520000 · 9JjZfUx-WCI · palier et % du titre
 - poc · HS Retro Gaming · 4370000 · IgudiMPVIKc · palier et % du titre

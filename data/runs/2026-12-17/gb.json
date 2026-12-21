@@ -569,6 +569,50 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-17-H_O3mCDrBYI",
+    "week": "2026-12-17",
+    "mode": "gb",
+    "channel_id": "UC4-vDpVtOyhu4Hre_9y_sWg",
+    "player": "GFWS YT",
+    "channel": "GFWS YT",
+    "video_id": "H_O3mCDrBYI",
+    "video_ids": [
+      "H_O3mCDrBYI"
+    ],
+    "published_at": "2026-12-21T06:05:06+01:00",
+    "lang": "en",
+    "score": {
+      "total": 126,
+      "runs": [
+        126
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "format non standard; RC rejeté du vote (inférieur au RC du HUD 84) : 12; RC rejeté du vote (inférieur au RC du HUD 84) : 2; lecture fusionnée (10 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score 1417557465327 hors de [Points HUD 1417557468327 ; × 1.02]; RC cohérent avec les dégâts (attendu ≈ 127); une seule run trouvée; boss non contrôlé; écart improbable : à confirmer par l'écran",
+    "runs_detail": [
+      {
+        "video_id": "H_O3mCDrBYI",
+        "published_at": "2026-12-21T06:05:06+01:00",
+        "t": 258,
+        "stage": null,
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": false,
+        "damage": 1417557465327,
+        "damage_exact": false,
+        "damage_lu": true,
+        "damage_images": 1,
+        "element": "fire",
+        "element_source": "titre",
+        "hud_rage_count": 85
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-17-OYteO8qlvO0",
     "week": "2026-12-17",
     "mode": "gb",
