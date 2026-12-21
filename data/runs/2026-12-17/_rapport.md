@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-22 00:36 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-22 00:41 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -17,7 +17,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : olA-bQqyPoM · aucun Results lu · pas classée
 - Résumé GB : H_O3mCDrBYI · GFWS YT · Results lu (258-263 s) · 126 RC à vérifier · fire · format non standard
 
-- Semaine : 35 en cours (dont 9 pour le PC), 42 terminée(s), 194 rejetée(s)
+- Semaine : 34 en cours (dont 8 pour le PC), 43 terminée(s), 194 rejetée(s)
 - Classements : bot 16, gb 14, poc 3
 
 ## À vérifier (21)
