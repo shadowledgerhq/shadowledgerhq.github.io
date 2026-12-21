@@ -1,4 +1,8 @@
-# Rapport — semaine 2026-12-17 — passage pc-daily — 2026-12-21 08:00 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-21 08:10 (Paris)
+
+Dernier passage du PC (`_rapport_pc.md`, recopié) :
+
+## Passage pc-daily — 2026-12-21 08:00 (Paris)
 
 - Top 10 couvert : non (2 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
@@ -11,11 +15,10 @@
 - Sous-titres en attente : 10 avant la règle → 1 après (7 inutiles : hors sujet ou score déjà lu ; 2 rejetée(s) sur le titre)
 - Conflit git résolu automatiquement
 
-- Semaine : 26 en cours (dont 2 pour le PC), 34 terminée(s), 162 rejetée(s)
+- Semaine : 30 en cours (dont 7 pour le PC), 36 terminée(s), 156 rejetée(s)
 - Classements : bot 12, gb 13, poc 2
 
-## À vérifier (23)
-- bot · 홀맨 · 13.227 · WiLHSN13pFk · score provisoire (titre) : 13.227; boss non contrôlé
+## À vérifier (22)
 - bot · aaaaaaaaaaaa · 13.491 · E3zOkiBGZxs · boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
 - bot · X SLA · 13.525 · YSRX0x-tGa0 · boss non contrôlé; temps instable (animation ?)
 - bot · 𐐂露依Rui ルイ 𐐚 · 13.651 · xjj7qO82Gcc · boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
@@ -51,5 +54,4 @@
 - rien
 
 ## Erreurs et alertes
-- filtre avant téléchargement : 5 vidéo(s) sans mode ni score rejetée(s) sans téléchargement (0sdyqD9ylGI, aXKzBHupH_E, PJtsoKAx0Uk, lxXN1yRu8m4, Sev8YeEWxGU)
-- 26 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- rien

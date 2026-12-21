@@ -19,22 +19,22 @@
       ],
       "unit": "seconds"
     },
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "score provisoire (titre) : 13.227; boss non contrôlé",
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 1,
+    "notes": "boss non contrôlé",
     "bot_season_week": null,
     "player_ingame": null,
     "runs_detail": [
       {
         "video_id": "WiLHSN13pFk",
         "published_at": "2026-12-20T21:01:51+01:00",
-        "t": null,
+        "t": 32,
         "stage": null,
         "team": null,
-        "score_source": "titre",
-        "exact": false
+        "score_source": "debut-fin",
+        "exact": true
       }
     ]
   },
