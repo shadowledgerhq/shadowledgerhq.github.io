@@ -26703,14 +26703,14 @@
         1920,
         1080
       ],
+      "libelles_inconnus_t": [],
       "ecran_jeu": true,
       "hud_suite": [],
       "palier_suite": [],
       "results_lus": [],
       "hud_amont": [],
       "tri3": "fait",
-      "date": "2026-12-21",
-      "tri4": "fait"
+      "date": "2026-12-20"
     }
   },
   "or_s0lfmU8Y": {
@@ -27024,7 +27024,7 @@
     "published_at": "2026-12-20T22:05:02Z",
     "first_seen": "2026-12-21",
     "updated_at": "2026-12-21",
-    "last_tri": 4,
+    "last_tri": 1,
     "status": "termine",
     "modes": [
       "poc"
@@ -27032,7 +27032,21 @@
     "pc_needed": true,
     "regles": 21,
     "pc": {
-      "sous_titres": "inutile"
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "ecran_jeu": true,
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-21",
+      "tri4": "fait",
+      "rotation": "fait",
+      "rotation_version": 11
     }
   },
   "WiLHSN13pFk": {
@@ -27042,14 +27056,33 @@
     "first_seen": "2026-12-21",
     "updated_at": "2026-12-21",
     "last_tri": 1,
-    "status": "en_cours",
+    "status": "termine",
     "modes": [
       "bot"
     ],
     "pc_needed": true,
     "regles": 21,
     "pc": {
-      "sous_titres": "inutile"
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "ecran_jeu": true,
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [
+        [
+          36,
+          37
+        ]
+      ],
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-21",
+      "tri4": "inutile",
+      "rotation": "fait",
+      "rotation_version": 11
     }
   },
   "lxXN1yRu8m4": {
