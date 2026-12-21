@@ -15,7 +15,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Sous-titres en attente : 10 avant la règle → 1 après (7 inutiles : hors sujet ou score déjà lu ; 2 rejetée(s) sur le titre)
 - Conflit git résolu automatiquement
 
-- Semaine : 35 en cours (dont 10 pour le PC), 40 terminée(s), 175 rejetée(s)
+- Semaine : 34 en cours (dont 9 pour le PC), 40 terminée(s), 176 rejetée(s)
 - Classements : bot 15, gb 14, poc 2
 
 ## À vérifier (26)
