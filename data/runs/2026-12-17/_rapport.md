@@ -1,21 +1,15 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-22 00:50 (Paris)
+# Rapport — semaine 2026-12-17 — passage pc-daily — 2026-12-22 00:00 (Paris)
 
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
-
-## Passage pc-daily — 2026-12-21 16:00 (Paris)
-
-- Top 10 couvert : non (1 vidéo candidate au top 10 restante)
+- Top 10 couvert : non (5 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
-- Vidéos traitées ce passage : 1 · en_cours restantes : 27 (dont 2 à traiter par le PC)
+- Vidéos traitées ce passage : 11 · en_cours restantes : 32 (dont 6 à traiter par le PC)
 - Erreurs bloquantes : aucune
 - Lancement : planificateur
-- Durée du passage : 11 min
+- Durée du passage : 50 min
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
-- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : olA-bQqyPoM 31.6 min → 71 s ; RGfXVpJUDd8 205.5 min → 533 s
-- Sous-titres en attente : 6 avant la règle → 1 après (4 inutiles : hors sujet ou score déjà lu ; 1 rejetée(s) sur le titre)
-- Conflit git résolu automatiquement
-- Résumé GB : olA-bQqyPoM · aucun Results lu · pas classée
-- Résumé GB : H_O3mCDrBYI · GFWS YT · Results lu (258-263 s) · 126 RC à vérifier · fire · format non standard
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
+- Sous-titres en attente : 8 avant la règle → 2 après (6 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Relectures posées (règles plus anciennes, top 10 provisoire sans Results lu) : rBjpPz-vxUs (manuelle), XA92VSDkb7w (manuelle), YSRX0x-tGa0 (manuelle), E3zOkiBGZxs (manuelle), UHQGFrt-HzE (manuelle), 9HA0Wl0BOmY (manuelle), Zu6nAZKRKQM (manuelle), 9JjZfUx-WCI (manuelle)
 
 - Semaine : 32 en cours (dont 6 pour le PC), 45 terminée(s), 194 rejetée(s)
 - Classements : bot 16, gb 14, poc 3
@@ -55,4 +49,4 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- 32 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
