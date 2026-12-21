@@ -51,6 +51,7 @@ import ordre_pc
 import pc_prioritaires
 import pc_builds_auto
 import pc_cache
+import pc_disque
 import pc_fin
 import pc_pause
 import pc_rejets
@@ -1659,6 +1660,8 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
         outils.journal = journal or (lambda m: None)
     journal, dormir = journal or (lambda m: None), dormir or (lambda s: None)
     alertes, jour = [], instant.astimezone(PARIS).date().isoformat()
+    if passage in ("daily", "weekly", "builds") and getattr(outils, "executer", None) is subprocess.run:
+        alertes += pc_disque.controler(RACINE, (config or {}).get("pc"))      # 21/12 : espace libre + purge AVANT d'écrire (OSError 28 du 20/12)
     if git:
         git.tirer()
     if passage == "weekly" and planifie and git:
