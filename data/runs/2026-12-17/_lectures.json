@@ -11949,99 +11949,6 @@
     ]
   },
   {
-    "video_id": "Zu6nAZKRKQM",
-    "channel_id": "UCAso4mN7aT8e4-ppLuFA_0A",
-    "channel_title": "Adam_777",
-    "published_at": "2026-12-21T09:54:35Z",
-    "lang": "en",
-    "mode": "bot",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 20.0,
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {},
-    "notes": [
-      "score provisoire (titre) : 20s"
-    ]
-  },
-  {
-    "video_id": "Zu6nAZKRKQM",
-    "channel_id": "UCAso4mN7aT8e4-ppLuFA_0A",
-    "channel_title": "Adam_777",
-    "published_at": "2026-12-21T09:54:35Z",
-    "lang": "en",
-    "mode": "bot",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 46,
-    "stage": null,
-    "team": null,
-    "score": 17.909,
-    "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "phases": [
-        3.48,
-        6.939,
-        17.909
-      ],
-      "play_time": 20,
-      "armes_sjw_vides": true,
-      "sans_score": true
-    },
-    "notes": [
-      "contrôle BOT : écran BOT illisible (phases, chrono ou Play Time)"
-    ]
-  },
-  {
-    "video_id": "Zu6nAZKRKQM",
-    "channel_id": "UCAso4mN7aT8e4-ppLuFA_0A",
-    "channel_title": "Adam_777",
-    "published_at": "2026-12-21T09:54:35Z",
-    "lang": "en",
-    "mode": "bot",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 48,
-    "stage": null,
-    "team": null,
-    "score": 20.353,
-    "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "phases": [
-        3.48,
-        17.909,
-        20.353
-      ],
-      "play_time": 20,
-      "armes_sjw_vides": true,
-      "sans_score": true
-    },
-    "notes": [
-      "contrôle BOT : écran BOT illisible (phases, chrono ou Play Time)"
-    ]
-  },
-  {
     "video_id": "F5VaFLXkvTE",
     "channel_id": "UCxh6JiQJrR7B7vCWZETe08A",
     "channel_title": "MOBgame",
@@ -13106,6 +13013,81 @@
     },
     "notes": [
       "contrôle BOT : écran BOT illisible (phases, chrono ou Play Time)"
+    ]
+  },
+  {
+    "video_id": "Zu6nAZKRKQM",
+    "channel_id": "UCAso4mN7aT8e4-ppLuFA_0A",
+    "channel_title": "Adam_777",
+    "published_at": "2026-12-21T09:54:35Z",
+    "lang": "en",
+    "mode": "bot",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 46,
+    "stage": null,
+    "team": null,
+    "score": 17.909,
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "phases": [
+        3.48,
+        6.939,
+        17.909
+      ],
+      "play_time": 20,
+      "armes_sjw_vides": true,
+      "sans_score": true
+    },
+    "notes": [
+      "contrôle BOT : écran BOT illisible (phases, chrono ou Play Time)"
+    ]
+  },
+  {
+    "video_id": "Zu6nAZKRKQM",
+    "channel_id": "UCAso4mN7aT8e4-ppLuFA_0A",
+    "channel_title": "Adam_777",
+    "published_at": "2026-12-21T09:54:35Z",
+    "lang": "en",
+    "mode": "bot",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 46,
+    "stage": null,
+    "team": null,
+    "score": 20.353,
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "phases": [
+        3.48,
+        6.939,
+        20.353
+      ],
+      "play_time": 20,
+      "armes_sjw_vides": true,
+      "v27": true,
+      "v27_sur": true,
+      "par_t": [
+        46,
+        50
+      ]
+    },
+    "notes": [
+      "boss non contrôlé",
+      "lectures instables du même run écartées",
+      "écart titre/écran : titre 20.0"
     ]
   }
 ]
