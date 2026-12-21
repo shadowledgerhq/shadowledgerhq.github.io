@@ -211,5 +211,30 @@
         }
       ]
     }
+  },
+  "rBjpPz-vxUs": {
+    "version": 1,
+    "confidence": "a_verifier",
+    "methode": "baisse des autres boutons",
+    "runs": {
+      "1": [
+        {
+          "t": 80.5,
+          "hunter": "sjw",
+          "slot": "sjw_skill_1",
+          "t_appui": 80.2,
+          "anim_fin": null,
+          "anim_s": null
+        },
+        {
+          "t": 81.0,
+          "hunter": "inconnu",
+          "slot": "skill_2",
+          "t_appui": 80.3,
+          "anim_fin": null,
+          "anim_s": null
+        }
+      ]
+    }
   }
 }
