@@ -498,6 +498,48 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-17-3KMIQhfvYmg",
+    "week": "2026-12-17",
+    "mode": "gb",
+    "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
+    "player": "SNG",
+    "channel": "SNG",
+    "video_id": "3KMIQhfvYmg",
+    "video_ids": [
+      "3KMIQhfvYmg"
+    ],
+    "published_at": "2026-12-21T22:08:31+01:00",
+    "lang": "en",
+    "score": {
+      "total": 405,
+      "runs": [
+        405
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "titre",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "score provisoire (titre) : RC: 405; une seule run trouvée",
+    "runs_detail": [
+      {
+        "video_id": "3KMIQhfvYmg",
+        "published_at": "2026-12-21T22:08:31+01:00",
+        "t": null,
+        "stage": null,
+        "team": null,
+        "score_source": "titre",
+        "exact": false,
+        "damage": null,
+        "damage_exact": null,
+        "damage_lu": false,
+        "element": null,
+        "element_source": null
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-17-BrD0Ha2r4Ao",
     "week": "2026-12-17",
     "mode": "gb",
@@ -667,7 +709,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "écart OCR zone/image : player_score; écart OCR zone/image : final_score; RC rejeté du vote (inférieur au RC du HUD 20) : 7; RC de la zone amputé du 1er chiffre : texte entier retenu; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; lecture fusionnée (5 images); conflit de lecture : hunter_rank_1; une seule run trouvée",
+    "notes": "écart OCR zone/image : player_score; écart OCR zone/image : final_score; RC rejeté du vote (inférieur au RC du HUD 20) : 7; RC de la zone amputé du 1er chiffre : texte entier retenu; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; lecture fusionnée (5 images); conflit de lecture : hunter_rank_1; une seule run trouvée; écart improbable : à confirmer par l'écran",
     "runs_detail": [
       {
         "video_id": "OYteO8qlvO0",
