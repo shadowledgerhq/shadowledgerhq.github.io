@@ -1786,6 +1786,8 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
             import fusion_pc
             if fusion_pc.reprendre_disque(processed, d.processed()):       # 06/12 : ajouts/relectures arrivés par git pendant le passage
                 journal("  processed.json : entrées ajoutées ou relues pendant le passage reprises du disque")
+            if fusion_pc.reprendre_lectures_disque(lectures, d.lectures(w), videos):       # 21/12 : lectures de texte des vidéos ajoutées pendant le passage
+                journal("  _lectures.json : lectures de vidéos ajoutées pendant le passage reprises du disque")
             d.ecrire(f"runs/{w}/_lectures.json", lectures)
             d.ecrire("processed.json", processed)
 
