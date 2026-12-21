@@ -26685,13 +26685,13 @@
     "channel_id": "UCfPUcDXezJ5lEiuWs4Ye94w",
     "published_at": "2026-12-20T10:30:06Z",
     "first_seen": "2026-12-20",
-    "updated_at": "2026-12-20",
-    "last_tri": 3,
+    "updated_at": "2026-12-21",
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "poc"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "pc": {
       "tri2": "fait",
@@ -26703,14 +26703,14 @@
         1920,
         1080
       ],
-      "libelles_inconnus_t": [],
       "ecran_jeu": true,
       "hud_suite": [],
       "palier_suite": [],
       "results_lus": [],
       "hud_amont": [],
       "tri3": "fait",
-      "date": "2026-12-20"
+      "date": "2026-12-21",
+      "tri4": "fait"
     }
   },
   "or_s0lfmU8Y": {
@@ -26969,7 +26969,10 @@
     "status": "en_cours",
     "modes": [],
     "pc_needed": true,
-    "regles": 21
+    "regles": 21,
+    "pc": {
+      "sous_titres": "inutile"
+    }
   },
   "rFCzIR7UL-k": {
     "week": "2026-12-17",
@@ -26978,14 +26981,10 @@
     "first_seen": "2026-12-21",
     "updated_at": "2026-12-21",
     "last_tri": 1,
-    "status": "en_cours",
+    "status": "rejete",
     "modes": [],
-    "pc_needed": true,
-    "regles": 21,
-    "hors_sujet_probable": true,
-    "notes": [
-      "actualités probables (titre)"
-    ]
+    "pc_needed": false,
+    "regles": 21
   },
   "2VWIZrITS38": {
     "week": "2026-12-17",
@@ -26994,14 +26993,10 @@
     "first_seen": "2026-12-21",
     "updated_at": "2026-12-21",
     "last_tri": 1,
-    "status": "en_cours",
+    "status": "rejete",
     "modes": [],
-    "pc_needed": true,
-    "regles": 21,
-    "hors_sujet_probable": true,
-    "notes": [
-      "actualités probables (titre)"
-    ]
+    "pc_needed": false,
+    "regles": 21
   },
   "aXKzBHupH_E": {
     "week": "2026-12-17",
@@ -27017,7 +27012,10 @@
     "hors_sujet_probable": true,
     "notes": [
       "actualités probables (titre)"
-    ]
+    ],
+    "pc": {
+      "sous_titres": "inutile"
+    }
   },
   "G3P9u64t45s": {
     "week": "2026-12-17",
@@ -27031,7 +27029,10 @@
       "poc"
     ],
     "pc_needed": true,
-    "regles": 21
+    "regles": 21,
+    "pc": {
+      "sous_titres": "inutile"
+    }
   },
   "WiLHSN13pFk": {
     "week": "2026-12-17",
@@ -27045,7 +27046,10 @@
       "bot"
     ],
     "pc_needed": true,
-    "regles": 21
+    "regles": 21,
+    "pc": {
+      "sous_titres": "inutile"
+    }
   },
   "lxXN1yRu8m4": {
     "week": "2026-12-17",
@@ -27057,7 +27061,10 @@
     "status": "en_cours",
     "modes": [],
     "pc_needed": true,
-    "regles": 21
+    "regles": 21,
+    "pc": {
+      "sous_titres": "inutile"
+    }
   },
   "PJtsoKAx0Uk": {
     "week": "2026-12-17",
@@ -27069,7 +27076,10 @@
     "status": "en_cours",
     "modes": [],
     "pc_needed": true,
-    "regles": 21
+    "regles": 21,
+    "pc": {
+      "sous_titres": "inutile"
+    }
   },
   "0sdyqD9ylGI": {
     "week": "2026-12-17",
@@ -27081,6 +27091,9 @@
     "status": "en_cours",
     "modes": [],
     "pc_needed": true,
-    "regles": 21
+    "regles": 21,
+    "pc": {
+      "sous_titres": "inutile"
+    }
   }
 }
