@@ -1,20 +1,17 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-21 08:09 (Paris)
+# Rapport — semaine 2026-12-17 — passage pc-daily — 2026-12-21 08:00 (Paris)
 
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
-
-## Passage pc-daily — 2026-12-21 00:00 (Paris)
-
-- Top 10 couvert : non (1 vidéo candidate au top 10 restante)
+- Top 10 couvert : non (2 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
-- Vidéos traitées ce passage : 1 · en_cours restantes : 24 (dont 1 à traiter par le PC)
+- Vidéos traitées ce passage : 1 · en_cours restantes : 26 (dont 2 à traiter par le PC)
 - Erreurs bloquantes : aucune
 - Lancement : planificateur
-- Durée du passage : 1 min
+- Durée du passage : 8 min
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
-- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
-- Sous-titres en attente : 2 avant la règle → 1 après (1 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : 71cSNoaNQJA 12.2 min → 497 s
+- Sous-titres en attente : 10 avant la règle → 1 après (7 inutiles : hors sujet ou score déjà lu ; 2 rejetée(s) sur le titre)
+- Conflit git résolu automatiquement
 
-- Semaine : 27 en cours (dont 3 pour le PC), 34 terminée(s), 161 rejetée(s)
+- Semaine : 26 en cours (dont 2 pour le PC), 34 terminée(s), 162 rejetée(s)
 - Classements : bot 12, gb 13, poc 2
 
 ## À vérifier (23)
@@ -54,4 +51,5 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- filtre avant téléchargement : 5 vidéo(s) sans mode ni score rejetée(s) sans téléchargement (0sdyqD9ylGI, aXKzBHupH_E, PJtsoKAx0Uk, lxXN1yRu8m4, Sev8YeEWxGU)
+- 26 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
