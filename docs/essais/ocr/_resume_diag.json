@@ -1,12 +1,14 @@
 {
  "semaine": "2026-12-17",
- "alertes": [],
+ "alertes": [
+  "disque : 5.6 Go libres (alerte sous 15 Go)"
+ ],
  "lectures": [
   {
-   "video_id": "ICBktZM68iQ",
-   "channel_id": "UCbcA8bndQM_Z7B5Tg5PorCQ",
-   "channel_title": "ZORO",
-   "published_at": "2026-12-21T15:59:52Z",
+   "video_id": "5AIEdmBHDeQ",
+   "channel_id": "UCRyghiMbSKcN8axMkaIBSjg",
+   "channel_title": "Yuta",
+   "published_at": "2026-12-21T12:09:28Z",
    "lang": "en",
    "mode": "gb",
    "regles": 21,
@@ -15,32 +17,7 @@
    "damage": null,
    "gate": null,
    "hunter_mode": null,
-   "t": null,
-   "stage": null,
-   "team": null,
-   "score": 204,
-   "score_source": "titre",
-   "exact": false,
-   "confidence": "a_verifier",
-   "detail": {},
-   "notes": [
-    "score provisoire (titre) : 204 RAGE"
-   ]
-  },
-  {
-   "video_id": "ICBktZM68iQ",
-   "channel_id": "UCbcA8bndQM_Z7B5Tg5PorCQ",
-   "channel_title": "ZORO",
-   "published_at": "2026-12-21T15:59:52Z",
-   "lang": "en",
-   "mode": "gb",
-   "regles": 21,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": null,
-   "gate": null,
-   "hunter_mode": null,
-   "t": 120,
+   "t": 190,
    "stage": null,
    "team": null,
    "score": null,
@@ -50,53 +27,23 @@
    "detail": {
     "ecran": "combat",
     "hud_points": null,
-    "chrono_hud": 2.85,
+    "chrono_hud": 17.74,
     "separateur_perdu": false,
-    "hud_rage_count": 178,
+    "hud_rage_count": 155,
     "elements_hud": [
      null,
      null,
      null
     ],
-    "t_debut": 10,
-    "t_fin": 200,
+    "t_debut": 80,
+    "t_fin": 190,
     "elements_hud_par_t": {
-     "10": [
-      null,
-      null,
-      null
-     ],
-     "20": [
-      null,
-      null,
-      null
-     ],
-     "70": [
-      null,
-      null,
-      null
-     ],
      "80": [
       null,
       null,
       null
      ],
-     "120": [
-      null,
-      null,
-      null
-     ],
-     "122": [
-      null,
-      null,
-      null
-     ],
-     "160": [
-      null,
-      null,
-      null
-     ],
-     "200": [
+     "190": [
       null,
       null,
       null
@@ -104,96 +51,94 @@
     }
    },
    "notes": [
-    "HUD : Boss Rage Count x178, chrono 2.85"
+    "HUD : Boss Rage Count x155, chrono 17.74"
    ]
   }
  ],
  "processed": {
-  "ICBktZM68iQ": {
+  "5AIEdmBHDeQ": {
    "week": "2026-12-17",
-   "channel_id": "UCbcA8bndQM_Z7B5Tg5PorCQ",
-   "published_at": "2026-12-21T15:59:52Z",
+   "channel_id": "UCRyghiMbSKcN8axMkaIBSjg",
+   "published_at": "2026-12-21T12:09:28Z",
    "first_seen": "2026-12-21",
    "updated_at": "2026-12-21",
    "last_tri": 4,
-   "status": "termine",
+   "status": "en_cours",
    "modes": [
     "gb"
    ],
    "pc_needed": false,
    "regles": 21,
    "pc": {
+    "sous_titres": "inutile",
     "tri2": "fait",
     "image_taille": [
-     1280,
-     656
+     1920,
+     878
     ],
     "ecran_jeu": true,
-    "hud_suite": [
-     120
-    ],
+    "hud_suite": [],
     "palier_suite": [],
     "results_lus": [
      [
-      210,
-      259
+      222,
+      251
+     ],
+     [
+      220,
+      251
      ]
     ],
     "fin_dense": true,
-    "balayage": true,
     "hud_amont": [],
     "tri3": "fait",
     "date": "2026-12-21",
+    "balayage": true,
     "tri4": "fait"
    }
   }
  },
  "fichiers_logs_ocr": [
-  "ICBktZM68iQ_balayage_105_gb_combat_incertain.txt",
-  "ICBktZM68iQ_balayage_111_gb_combat_incertain.txt",
-  "ICBktZM68iQ_balayage_120_gb_combat_incertain.txt",
-  "ICBktZM68iQ_balayage_123_gb_combat_incertain.txt",
-  "ICBktZM68iQ_balayage_129_gb_combat_incertain.txt",
-  "ICBktZM68iQ_balayage_135_gb_combat_incertain.txt",
-  "ICBktZM68iQ_balayage_141_gb_combat_incertain.txt",
-  "ICBktZM68iQ_balayage_159_gb_combat_incertain.txt",
-  "ICBktZM68iQ_balayage_174_gb_combat_incertain.txt",
-  "ICBktZM68iQ_balayage_189_gb_combat_incertain.txt",
-  "ICBktZM68iQ_balayage_18_gb_combat_incertain.txt",
-  "ICBktZM68iQ_balayage_201_gb_combat_incertain.txt",
-  "ICBktZM68iQ_balayage_207_gb_combat_incertain.txt",
-  "ICBktZM68iQ_balayage_213_gb_results.txt",
-  "ICBktZM68iQ_balayage_33_gb_combat_incertain.txt",
-  "ICBktZM68iQ_balayage_3_gb_combat_incertain.txt",
-  "ICBktZM68iQ_balayage_42_gb_combat_incertain.txt",
-  "ICBktZM68iQ_balayage_60_gb_combat_incertain.txt",
-  "ICBktZM68iQ_balayage_66_gb_combat_incertain.txt",
-  "ICBktZM68iQ_balayage_6_gb_combat_incertain.txt",
-  "ICBktZM68iQ_balayage_72_gb_combat_incertain.txt",
-  "ICBktZM68iQ_balayage_90_gb_combat_incertain.txt",
-  "ICBktZM68iQ_balayage_96_gb_combat_incertain.txt",
-  "ICBktZM68iQ_recherche_212_gb_results_partiel.txt",
-  "ICBktZM68iQ_recherche_213_gb_results_partiel.txt",
-  "ICBktZM68iQ_recherche_214_gb_results.txt",
-  "ICBktZM68iQ_recherche_215_gb_results_partiel.txt",
-  "ICBktZM68iQ_recherche_223_gb_record.txt",
-  "ICBktZM68iQ_recherche_224_gb_record.txt",
-  "ICBktZM68iQ_suite_hud_121_gb_combat_incertain.txt",
-  "ICBktZM68iQ_tri3_2_gb_combat_incertain.txt",
-  "ICBktZM68iQ_tri3_6_gb_combat_incertain.txt",
-  "ICBktZM68iQ_tri4_110_gb_combat_incertain.txt",
-  "ICBktZM68iQ_tri4_170_gb_combat_incertain.txt",
-  "ICBktZM68iQ_tri4_180_gb_combat_incertain.txt",
-  "ICBktZM68iQ_tri4_190_gb_combat_incertain.txt",
-  "ICBktZM68iQ_tri4_210_gb_results_partiel.txt",
-  "ICBktZM68iQ_tri4_60_gb_combat_incertain.txt"
+  "5AIEdmBHDeQ_balayage_111_gb_combat_incertain.txt",
+  "5AIEdmBHDeQ_balayage_123_gb_combat_incertain.txt",
+  "5AIEdmBHDeQ_balayage_129_gb_combat_incertain.txt",
+  "5AIEdmBHDeQ_balayage_132_gb_combat_incertain.txt",
+  "5AIEdmBHDeQ_balayage_153_gb_combat_incertain.txt",
+  "5AIEdmBHDeQ_balayage_165_gb_combat_incertain.txt",
+  "5AIEdmBHDeQ_balayage_180_gb_combat_incertain.txt",
+  "5AIEdmBHDeQ_balayage_183_gb_combat_incertain.txt",
+  "5AIEdmBHDeQ_balayage_186_gb_combat_incertain.txt",
+  "5AIEdmBHDeQ_balayage_219_gb_results_partiel.txt",
+  "5AIEdmBHDeQ_balayage_21_gb_combat_incertain.txt",
+  "5AIEdmBHDeQ_balayage_33_gb_combat_incertain.txt",
+  "5AIEdmBHDeQ_balayage_3_gb_combat_incertain.txt",
+  "5AIEdmBHDeQ_balayage_42_gb_combat_incertain.txt",
+  "5AIEdmBHDeQ_balayage_45_gb_combat_incertain.txt",
+  "5AIEdmBHDeQ_balayage_57_gb_combat_incertain.txt",
+  "5AIEdmBHDeQ_balayage_6_gb_combat_incertain.txt",
+  "5AIEdmBHDeQ_balayage_75_gb_combat_incertain.txt",
+  "5AIEdmBHDeQ_balayage_81_gb_combat_incertain.txt",
+  "5AIEdmBHDeQ_recherche_218_gb_results_partiel.txt",
+  "5AIEdmBHDeQ_recherche_219_gb_results_partiel.txt",
+  "5AIEdmBHDeQ_recherche_220_gb_results_partiel.txt",
+  "5AIEdmBHDeQ_recherche_221_gb_results_partiel.txt",
+  "5AIEdmBHDeQ_recherche_222_gb_results_partiel.txt",
+  "5AIEdmBHDeQ_recherche_223_gb_results.txt",
+  "5AIEdmBHDeQ_recherche_224_gb_results_partiel.txt",
+  "5AIEdmBHDeQ_tri3_222_gb_results.txt",
+  "5AIEdmBHDeQ_tri3_224_gb_results_partiel.txt",
+  "5AIEdmBHDeQ_tri4_10_gb_combat_incertain.txt",
+  "5AIEdmBHDeQ_tri4_220_gb_results_partiel.txt",
+  "5AIEdmBHDeQ_tri4_40_gb_combat_incertain.txt",
+  "5AIEdmBHDeQ_tri4_90_gb_combat_incertain.txt"
  ],
  "textes_recherche": {
-  "ICBktZM68iQ_recherche_212_gb_results_partiel.txt": ", ' ‘ 4 © Play Time 03:00\n' : a,\nYour points have been registered.\n——————<—— | 7 — WW (‘Q. 4 Ig Ve — a * a — 2\n| WR AVreS eS\n. Oy. 1 pas re\n= J a.\nEe\n",
-  "ICBktZM68iQ_recherche_213_gb_results_partiel.txt": "Results , Pe 4 ” | © Play Time 03:00\nPlayer's Score \\ —\n= ~\\Z gS\nSuccessor Score _ > fie — —*\nHunter Rank 4 f oN — V a \\ é >N X i\n® ie Se /, ee p (YY 4 OS\nOar ey SS ce\nOPH vorsnsn730 then a é b e\nSQL s+.29755.020 Finaliscore. ze Z Rage ot @ x [\n© ie 194213816086 niin aie 204 G\nRetry Exit\n",
-  "ICBktZM68iQ_recherche_214_gb_results.txt": "weaculis— ' \" 4 ” | © Play Time 03:00\nPlayer's Score : i | —\nHunter Rank 4 TaN — VS) .\\ Sy Ry\n® Sas, 9.466650103205 J Si  p K (VY A \\. 2a\nOH vxrsnsn730° an = a b . =\nSQL is+.729755.028 Final Score Ye Z A @ x\n© — Qe 194.313.616.066 707208050962 as 204 §\n\nRetry Exit\n",
-  "ICBktZM68iQ_recherche_215_gb_results_partiel.txt": ": a 4 uf @ Play Time 03:00\nPlayer's Score ’ \\ le\nSuccessor Score : a  - mY a = ==\nDT —\nHunter Rank f w Y \\\n. i l,. ma) \\on) -\n® os 9.66650,03205 J Sip KX (\\ se Z ‘Sa\na 2 | a Ve oD -\nOman ey > Seas\n, ib Z Se ~\nOP 007571507730 A,\nVCR . lieved! > an\nREED rane OS Magritte 7A =\n© See toss13.s8088 Pe ane acs 204 . =\n= etry Exit\n",
-  "ICBktZM68iQ_recherche_223_gb_record.txt": "< Guild Boss 2 “AD JJ | ? ao\n4 a , Z\n\n@ time eftinseason 2d 10h { d | Personal Record ®)\nI NA 7 \"A ee r Total Score Challenge Count 2\nOIA (Boss nfo A \\ i ‘V4 vA oN = sanans.7 Total age couRt 400\na 7 y ae ype 44 | YS, croup1 = 2204) 7.20\nee a a VA ak eee |\n\n} £ Cc + =\nLew th WA 6 ed\n;) Oy) ea, p\n\nz uF Se ; ’ J y/ +} P > a -\n\nM be 4 Toe | | ‘ - \\'croup2 2.196 88.721 ©\n\nAloe a Guild Bossy SE OR SD OH ke\n\n: ' a }\n\n(6D) cua Memberfeanta tas . Queen Ant i Bi ea oe -\n(BD) race rewards 100,000 eee i.) { ;\n",
-  "ICBktZM68iQ_recherche_224_gb_record.txt": "< Guild Boss 2 & y, ‘ - ao\n@ twetetinseeon 24 10h) a f7 N | Personal Record ®\n; A — iS Total Si Challenge count\now Boss Info 4 Xi sg / A T A [iN Ar! rascals Taicjecome 400\n© gle All-OutWar <4 Hi ] lig ty IAN ~] ss\nOi i Zs fy) anes ea Ware Groups 8204) 7207\nNE a ag VO) | ase cee a\nVe NO ER © Cae\nq 4 i \\ t NF Le :\nNX amit’ es /, | sroup2 2198 Bart @\ndee sa Guild Boss - of ‘ ab ‘ =] < ¥ -\n(62) cuna i Ms Ee #2 Queen Ant ty \\ “tay ZESFSay\n“Total P. fecommen vent! #4\n"
+  "5AIEdmBHDeQ_recherche_218_gb_results_partiel.txt": "permits ; 7A\n=\nLE a | = — -\nYour points have been registered.\nOS <a) psy te\n| gre \\ a \\/p \\ LA\nge = vs \\ \\\\\n",
+  "5AIEdmBHDeQ_recherche_219_gb_results_partiel.txt": "; 4 L y | @ Play Time 03:00\n\nPlayer's Score 4 | o Ft\nSuccessor Score 2 ‘ ys Ae ——<— i a\nHunter Rank ‘7 > 6 », 1 as ) Dy WW .\n\nys ¥' 62,059,832 \\\\ “# ,\n\nOSS faorao7io.088 rw JZ 15\n\nSRE) rsasorcen THES = Ragé Count ®\n\n© Fie worcanea PN 3503145299989 209\n",
+  "5AIEdmBHDeQ_recherche_220_gb_results_partiel.txt": ". 4 4 © Play Time 03:00\n) Player's Score i —_ \\ J —_\n\nSa j yy a Za —— : —\nHunter Rank \\ j ‘NG y, b y= y : >> “ aR -\nF oO” |. sz0s9.0327 my \\ 4 \\ a ‘ 4 \\\n\nOSS /faorao7io.088 Oe a - Zz A : Te ad\n\nS Q)ssce7s0100 alScore © A, Pe @ =\n\nYo 36,031.452999.996 209\n\n» Retry Exit\n",
+  "5AIEdmBHDeQ_recherche_221_gb_results_partiel.txt": "a ' 4 + ® Play Time 03:00\n, Player's Score ” a / {i —\nHunter Rank \\ j xy, pe ) > a . =\n= A | 62059,0927 my in - \\ q \\ F \\\n© Mi) ea fh) ee\nOSS /faorao7io.088 Oe ea A ga ‘ ——\n© Tile worsen | E55 031452999996 209 G\n™ Retry Exit\n",
+  "5AIEdmBHDeQ_recherche_222_gb_results_partiel.txt": "/ 4 + © Play Time 03:00\noe\n) Player's Score ~* \\ | =\n- : y Si “A\n| ie \\ ree ge\nSuccessor Score j y I. # ay SS —\n; Hunter Rank \\ ] ny, pe p Dy BO =\niON i . V ? 4 \\ rn i 4 te\n> & conf POE\n\"<a d Y — =\nOy Ge Suatavamaals : DS a7 A Ls s 7a \\X bf,\nOS /faorso70088 9S Vj ( \\ ~\nwae ——} pee. ved! i 5 Y\n5 REI )in: 407 eo FinalScore “© © = Rag@ Count @ of 7\n© Hii earamns BE it cio 209\n» Retry Exit\n",
+  "5AIEdmBHDeQ_recherche_223_gb_results.txt": "(! 4 ' © Play Time 03:00\nPe\n) Player's Score ‘ ~* 4 | —\nsw Seog | y be Z™ - = ———\n, Hunter Rank \\ / Cy pe | - : > as N ~ X =\nlo | @Wieeaans \\ Pal \\ ? : ¥\n> LA “9 fim CC a4 \\ t .\nOSS 6. /famsson0.088 a4 = - yf ill \\\\ ina\n= ——=F 4 ved! - ty 2\nmS (Sd y Final scorelll Le a a. @ S\neS 4 } A il\n© Hii earamns ““Jas.031452999996 209\n4 Retry Exit\n",
+  "5AIEdmBHDeQ_recherche_224_gb_results_partiel.txt": "fi : | + @ Play Time 03:00\nws\n\nPlayer's Score Ae ¥ 4 | —_\nSuccessor Score J y ™ ~Y ————\nHunter Rank @/ x y ys Me wey = -\niD iy \\. 52059.0927 ny \\\\y Po a\\e 4 j \\ 7 \\ |\nAe a4) Su io S$ (V ss ow ee\nOe Sramnaiiss ’ > 9) ae e+ = wes\n\nOSS forgo 710068 =m : \\\n\nall Lay &. “now never Achi vel 11}\nSLE I)ina3 407401021 ; | FinalScore “+ 4 Pe @ 6\n© Fit sorcmnen | WP 56n31452999996 209\nRetry Exit\n"
  }
 }
