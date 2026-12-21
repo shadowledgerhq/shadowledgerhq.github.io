@@ -1,5 +1,9 @@
 # Nouveautés à signaler (calculé le 2026-12-21, fenêtre 2 j)
 
+- [slagate.com] GUILD BOSS TEAM LIGHT | RC 200 + Updated 8 minutes ago View guide → (2026-12-21) https://www.slagate.com/bdg/65
+  > texte non enregistré (lire la notice)
+- [slagate.com] GUILD BOSS TEAM DARK | RC 220 + Updated 19 minutes ago View guide → (2026-12-21) https://www.slagate.com/bdg/64
+  > texte non enregistré (lire la notice)
 - [BOT 2026-12-17] E3zOkiBGZxs à vérifier : boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
 - [BOT 2026-12-17] YSRX0x-tGa0 à vérifier : boss non contrôlé; temps instable (animation ?)
 - [BOT 2026-12-17] xjj7qO82Gcc à vérifier : boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
