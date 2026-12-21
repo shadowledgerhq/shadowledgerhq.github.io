@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-22 00:12 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-22 00:14 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -17,10 +17,10 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : olA-bQqyPoM · aucun Results lu · pas classée
 - Résumé GB : H_O3mCDrBYI · GFWS YT · Results lu (258-263 s) · 126 RC à vérifier · fire · format non standard
 
-- Semaine : 32 en cours (dont 5 pour le PC), 39 terminée(s), 194 rejetée(s)
+- Semaine : 31 en cours (dont 4 pour le PC), 40 terminée(s), 194 rejetée(s)
 - Classements : bot 16, gb 13, poc 3
 
-## À vérifier (21)
+## À vérifier (20)
 - bot · LichStream · 12.98 · rBjpPz-vxUs · score provisoire (miniature) : 12.980; titre arrondi : 12s; boss non contrôlé
 - bot · aaaaaaaaaaaa · 13.491 · E3zOkiBGZxs · boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
 - bot · 𐐂露依Rui ルイ 𐐚 · 13.651 · xjj7qO82Gcc · boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
@@ -31,7 +31,6 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - bot · Keos · 16.0 · WpZJOGbdQ2Y · score provisoire (titre) : 16 seconds; chrono incomplet : rang prudent; boss non contrôlé
 - bot · AWE · 19.923 · IaPWuVwHBLU · score provisoire (titre) : 19.923; boss non contrôlé
 - bot · LIT · 20.706 · 9HA0Wl0BOmY · score provisoire (titre) : 20.706s; boss non contrôlé
-- bot · Adam_777 · 20.0 · Zu6nAZKRKQM · score provisoire (titre) : 20s; chrono incomplet : rang prudent; boss non contrôlé
 - bot · LOST AJ · 22.934 · 9UwDG-D2oeI · boss non contrôlé; BOT ja : temps de jeu non lu
 - bot · Raksefon · 22.0 · Mn7FOktdS7A · score provisoire (description) : 22 sec; chrono incomplet : rang prudent; boss non contrôlé
 - bot · OhchiGameS · 44.0 · zg7EF4aqq0U · score provisoire (description) : 44s; chrono incomplet : rang prudent; boss non contrôlé
