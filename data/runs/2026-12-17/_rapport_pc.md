@@ -224,6 +224,7 @@ error: could not apply 85ad96c7... données: rapport PC daily 2 | git fetch : fa
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
 - Sous-titres en attente : 1 avant la règle → 2 après (4 inutiles : hors sujet ou score déjà lu ; 1 rejetée(s) sur le titre)
+- Conflit git résolu automatiquement
 - Relectures posées (règles plus anciennes, top 10 provisoire sans Results lu) : YSRX0x-tGa0 (manuelle), xjj7qO82Gcc (manuelle), UHQGFrt-HzE (manuelle), XA92VSDkb7w (manuelle), WpZJOGbdQ2Y (manuelle), 9JjZfUx-WCI (manuelle)
 - Résumé GB : 2qFTXXUryJo · DVSS FF · Results lu (230-289 s) · 200 RC à vérifier · final_score relu par gabarits de chiffres
 - Résumé GB : 3KMIQhfvYmg · SNG · Results lu (490-549 s) · 196 RC sûr · light

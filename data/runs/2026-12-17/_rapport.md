@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-22 08:03 (Paris)
+# Rapport — semaine 2026-12-17 — passage pc-daily — 2026-12-22 08:00 (Paris)
 
 - Top 10 couvert : non (4 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
@@ -9,11 +9,12 @@
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
 - Sous-titres en attente : 1 avant la règle → 2 après (4 inutiles : hors sujet ou score déjà lu ; 1 rejetée(s) sur le titre)
+- Conflit git résolu automatiquement
 - Relectures posées (règles plus anciennes, top 10 provisoire sans Results lu) : YSRX0x-tGa0 (manuelle), xjj7qO82Gcc (manuelle), UHQGFrt-HzE (manuelle), XA92VSDkb7w (manuelle), WpZJOGbdQ2Y (manuelle), 9JjZfUx-WCI (manuelle)
 - Résumé GB : 2qFTXXUryJo · DVSS FF · Results lu (230-289 s) · 200 RC à vérifier · final_score relu par gabarits de chiffres
 - Résumé GB : 3KMIQhfvYmg · SNG · Results lu (490-549 s) · 196 RC sûr · light
 
-- Semaine : 30 en cours (dont 5 pour le PC), 43 terminée(s), 198 rejetée(s)
+- Semaine : 29 en cours (dont 4 pour le PC), 44 terminée(s), 198 rejetée(s)
 - Classements : bot 17, gb 13, poc 3
 
 ## À vérifier (16)
