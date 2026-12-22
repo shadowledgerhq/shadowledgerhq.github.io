@@ -21,6 +21,16 @@
  },
  {
   "mode": "bot",
+  "video_id": "SJGCu1iH6W8",
+  "joueur": "MOBgame",
+  "cause": "chrono_incomplet",
+  "libelle": "BOT : chrono incomplet (phases manquantes)",
+  "statut": "images_absentes",
+  "images": 0,
+  "score_source": "titre"
+ },
+ {
+  "mode": "bot",
   "video_id": "9Kdg4w54C1s",
   "joueur": "danburrito",
   "cause": "instable",
@@ -41,16 +51,6 @@
  },
  {
   "mode": "bot",
-  "video_id": "9UwDG-D2oeI",
-  "joueur": "LOST AJ",
-  "cause": "temps_jeu_non_lu",
-  "libelle": "BOT : temps de jeu (haut droite) non lu",
-  "statut": "images_absentes",
-  "images": 0,
-  "score_source": "debut-fin"
- },
- {
-  "mode": "bot",
   "video_id": "Mn7FOktdS7A",
   "joueur": "Raksefon",
   "cause": "chrono_incomplet",
@@ -58,15 +58,5 @@
   "statut": "images_absentes",
   "images": 0,
   "score_source": "description"
- },
- {
-  "mode": "bot",
-  "video_id": "SJGCu1iH6W8",
-  "joueur": "MOBgame",
-  "cause": "chrono_incomplet",
-  "libelle": "BOT : chrono incomplet (phases manquantes)",
-  "statut": "images_absentes",
-  "images": 0,
-  "score_source": "titre"
  }
 ]
