@@ -28680,10 +28680,13 @@
     "first_seen": "2026-12-22",
     "updated_at": "2026-12-22",
     "last_tri": 1,
-    "status": "en_cours",
+    "status": "rejete",
     "modes": [],
-    "pc_needed": true,
-    "regles": 21
+    "pc_needed": false,
+    "regles": 21,
+    "pc": {
+      "tri2": "fait"
+    }
   },
   "x4gKvSe9vzc": {
     "week": "2026-12-17",
@@ -28747,7 +28750,11 @@
       "gb"
     ],
     "pc_needed": true,
-    "regles": 21
+    "regles": 21,
+    "hors_sujet_probable": true,
+    "notes": [
+      "actualités probables (titre)"
+    ]
   },
   "t2IhxFCiAkw": {
     "week": "2026-12-17",
