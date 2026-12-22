@@ -11630,63 +11630,6 @@
     ]
   },
   {
-    "video_id": "zg7EF4aqq0U",
-    "channel_id": "UCFcYmsvelaU0rxAXo_srFhg",
-    "channel_title": "OhchiGameS",
-    "published_at": "2026-12-21T04:51:47Z",
-    "lang": "ja",
-    "mode": "bot",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 44.0,
-    "score_source": "description",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {},
-    "notes": [
-      "score provisoire (description) : 44s"
-    ]
-  },
-  {
-    "video_id": "zg7EF4aqq0U",
-    "channel_id": "UCFcYmsvelaU0rxAXo_srFhg",
-    "channel_title": "OhchiGameS",
-    "published_at": "2026-12-21T04:51:47Z",
-    "lang": "ja",
-    "mode": "bot",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 704,
-    "stage": null,
-    "team": null,
-    "score": 13.407,
-    "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "phases": [
-        13.407
-      ],
-      "play_time": 13,
-      "armes_sjw_vides": true,
-      "sans_score": true
-    },
-    "notes": [
-      "contrôle BOT : écran BOT illisible (phases, chrono ou Play Time)"
-    ]
-  },
-  {
     "video_id": "F5VaFLXkvTE",
     "channel_id": "UCxh6JiQJrR7B7vCWZETe08A",
     "channel_title": "MOBgame",
@@ -14656,6 +14599,48 @@
     "notes": [
       "boss non contrôlé",
       "lectures instables du même run écartées"
+    ]
+  },
+  {
+    "video_id": "zg7EF4aqq0U",
+    "channel_id": "UCFcYmsvelaU0rxAXo_srFhg",
+    "channel_title": "OhchiGameS",
+    "published_at": "2026-12-21T04:51:47Z",
+    "lang": "ja",
+    "mode": "bot",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 301,
+    "stage": null,
+    "team": null,
+    "score": 13.407,
+    "score_source": "video-complete",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "phases": [
+        3.187,
+        6.954,
+        13.407
+      ],
+      "play_time": 13,
+      "armes_sjw_vides": true,
+      "v27": true,
+      "v27_sur": true,
+      "par_t": [
+        301,
+        302,
+        303,
+        619
+      ]
+    },
+    "notes": [
+      "boss non contrôlé",
+      "écart titre/écran : titre 44.0"
     ]
   }
 ]
