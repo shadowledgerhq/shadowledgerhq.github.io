@@ -4,7 +4,7 @@
   > texte non enregistré (lire la notice)
 - [slagate.com] GUILD BOSS TEAM DARK | RC 220 + Updated 19 minutes ago View guide → (2026-12-21) https://www.slagate.com/bdg/64
   > texte non enregistré (lire la notice)
-- [BOT 2026-12-17] 9Kdg4w54C1s à vérifier : score provisoire (titre) : 0:16; chrono incomplet : rang prudent; boss non contrôlé
+- [BOT 2026-12-17] 9Kdg4w54C1s à vérifier : boss non contrôlé; temps instable (animation ?)
 - [BOT 2026-12-17] IaPWuVwHBLU à vérifier : score provisoire (titre) : 19.923; boss non contrôlé
 - [BOT 2026-12-17] ayt6MCQovz0 à vérifier : score provisoire (titre) : 22.416; boss non contrôlé
 - [BOT 2026-12-17] 9UwDG-D2oeI à vérifier : boss non contrôlé; BOT ja : temps de jeu non lu
