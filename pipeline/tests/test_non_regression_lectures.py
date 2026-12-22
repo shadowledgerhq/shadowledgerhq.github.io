@@ -80,3 +80,12 @@ def test_poc_palier_image_reelle(nom, tier, equipe, rank, total):
         e = poc_palier.lire(outils, png, f.with_suffix(".txt").read_text("utf-8"))
     assert (e["tier"], e["team"], e["rank_score"], e["total_contribution"]) == (tier, equipe, rank, total)
     assert poc_palier.controles(e)[0]
+
+
+def test_play_time_arrondi_ou_tronque_accepte_mais_pas_autre_chose():
+    """22/12, accord d'Alexis : 13.916 avec Play Time 14 (4-wVIHALUc0) est valide ; 13.916 avec 15 ou 12 ne l'est pas."""
+    import ecrans
+    assert ecrans.controle_bot_zones([3.197, 7.314, 13.916], 14)[0]
+    assert ecrans.controle_bot_zones([3.197, 7.314, 13.916], 13)[0]
+    assert not ecrans.controle_bot_zones([3.197, 7.314, 13.916], 15)[0]
+    assert not ecrans.controle_bot_zones([3.197, 7.314, 13.916], 12)[0]

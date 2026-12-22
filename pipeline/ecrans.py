@@ -19,6 +19,12 @@ from bot_saison import NOTE_CHALLENGE, lire_saison_semaine, titre_challenge
 from tri1 import lecture_vide, notes_alerte_reset
 
 
+def _play_times(chrono):
+    """22/12 (accord d'Alexis : le classement garde le chrono à 3 décimales, le Play Time ne sert qu'à vérifier la lecture) : le jeu affiche
+    le Play Time tronqué (34.708 -> 34) OU arrondi (13.916 -> 14). Valeurs acceptées : tronquée et arrondie, jamais une autre."""
+    return {int(chrono), int(chrono + 0.5)}
+
+
 def controle_bot(phases, chrono, play_time):
     """v4 : dernière phase = chrono du bandeau, `Play Time` = ce chrono tronqué à la seconde,
     phases croissantes. Retourne (ok, problèmes)."""
@@ -29,7 +35,7 @@ def controle_bot(phases, chrono, play_time):
         pb.append("phases non croissantes")
     if abs(phases[-1] - chrono) > 1e-3:
         pb.append(f"dernière phase {phases[-1]} ≠ chrono {chrono}")
-    if int(chrono) != play_time:
+    if play_time not in _play_times(chrono):
         pb.append(f"Play Time {play_time} ≠ chrono tronqué {int(chrono)}")
     return not pb, pb
 
@@ -47,7 +53,7 @@ def controle_bot_zones(phases, play_time):
     pb = []
     if any(b <= a for a, b in zip(phases, phases[1:])):
         pb.append("phases non croissantes")
-    if int(phases[-1]) != play_time:
+    if play_time not in _play_times(phases[-1]):
         pb.append(f"temps de jeu {play_time} ≠ dernière phase tronquée {int(phases[-1])}")
     return not pb, pb
 
