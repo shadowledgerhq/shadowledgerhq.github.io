@@ -1041,56 +1041,6 @@
     ]
   },
   {
-    "video_id": "3nJb48u-fZE",
-    "channel_id": "UCXeHUviylBa-oaWln1cGBXQ",
-    "channel_title": "The Phoenix Domain",
-    "published_at": "2026-12-19T12:00:01Z",
-    "lang": "en",
-    "mode": "gb",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 247,
-    "score_source": "description",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {},
-    "notes": [
-      "score provisoire (description) : 247 RC"
-    ]
-  },
-  {
-    "video_id": "UHQGFrt-HzE",
-    "channel_id": "UCRyghiMbSKcN8axMkaIBSjg",
-    "channel_title": "Yuta",
-    "published_at": "2026-12-19T20:11:36Z",
-    "lang": "en",
-    "mode": "bot",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 14.151,
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {},
-    "notes": [
-      "score provisoire (titre) : 14.151 sec"
-    ]
-  },
-  {
     "video_id": "hTsHMRMQ1m0",
     "channel_id": "UCYNsWXOKkyjkkm-pFvt0vAQ",
     "channel_title": "aaaaaaaaaaaa",
@@ -12582,37 +12532,6 @@
     ]
   },
   {
-    "video_id": "UHQGFrt-HzE",
-    "channel_id": "UCRyghiMbSKcN8axMkaIBSjg",
-    "channel_title": "Yuta",
-    "published_at": "2026-12-19T20:11:36Z",
-    "lang": "en",
-    "mode": "bot",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 39,
-    "stage": null,
-    "team": null,
-    "score": 14.205,
-    "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "phases": [
-        14.205
-      ],
-      "play_time": 14,
-      "sans_score": true
-    },
-    "notes": [
-      "contrôle BOT : écran BOT illisible (phases, chrono ou Play Time)"
-    ]
-  },
-  {
     "video_id": "Zu6nAZKRKQM",
     "channel_id": "UCAso4mN7aT8e4-ppLuFA_0A",
     "channel_title": "Adam_777",
@@ -14629,6 +14548,76 @@
       ],
       "play_time": 12,
       "armes_sjw_vides": true,
+      "sans_score": true
+    },
+    "notes": [
+      "contrôle BOT : écran BOT illisible (phases, chrono ou Play Time)"
+    ]
+  },
+  {
+    "video_id": "UHQGFrt-HzE",
+    "channel_id": "UCRyghiMbSKcN8axMkaIBSjg",
+    "channel_title": "Yuta",
+    "published_at": "2026-12-19T20:11:36Z",
+    "lang": "en",
+    "mode": "bot",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 37,
+    "stage": null,
+    "team": null,
+    "score": 14.151,
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "phases": [
+        3.485,
+        7.448,
+        14.151
+      ],
+      "play_time": 14,
+      "v27": true,
+      "v27_sur": true,
+      "par_t": [
+        37,
+        41
+      ]
+    },
+    "notes": [
+      "boss non contrôlé",
+      "lectures instables du même run écartées"
+    ]
+  },
+  {
+    "video_id": "UHQGFrt-HzE",
+    "channel_id": "UCRyghiMbSKcN8axMkaIBSjg",
+    "channel_title": "Yuta",
+    "published_at": "2026-12-19T20:11:36Z",
+    "lang": "en",
+    "mode": "bot",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 39,
+    "stage": null,
+    "team": null,
+    "score": 14.205,
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "phases": [
+        14.205
+      ],
+      "play_time": 14,
       "sans_score": true
     },
     "notes": [
