@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-22 15:09 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-22 16:02 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -18,7 +18,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : 2qFTXXUryJo · DVSS FF · Results lu (230-289 s) · 200 RC à vérifier · final_score relu par gabarits de chiffres
 - Résumé GB : 3KMIQhfvYmg · SNG · Results lu (490-549 s) · 196 RC sûr · light
 
-- Semaine : 44 en cours (dont 18 pour le PC), 44 terminée(s), 204 rejetée(s)
+- Semaine : 43 en cours (dont 17 pour le PC), 44 terminée(s), 205 rejetée(s)
 - Classements : bot 19, gb 13, poc 3
 
 ## À vérifier (8)
