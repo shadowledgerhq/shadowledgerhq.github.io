@@ -1,15 +1,18 @@
 {
  "semaine": "2026-12-17",
  "alertes": [
+  "9 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
   "régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s",
-  "17 vidéo(s) reportée(s) pour les images (limite 25)"
+  "5 vidéo(s) reportée(s) pour les images (limite 25)",
+  "filtre avant téléchargement : 1 vidéo(s) sans mode ni score rejetée(s) sans téléchargement (Rk7CAfFhqCA)",
+  "39 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])"
  ],
  "lectures": [
   {
-   "video_id": "9HA0Wl0BOmY",
-   "channel_id": "UCWOEmw563xHM0ZUlzZlG30A",
-   "channel_title": "LIT",
-   "published_at": "2026-12-17T15:48:35Z",
+   "video_id": "9Kdg4w54C1s",
+   "channel_id": "UC3c-byo2-3Q0msvNiGlnmmg",
+   "channel_title": "danburrito",
+   "published_at": "2026-12-22T01:21:17Z",
    "lang": "en-US",
    "mode": "bot",
    "regles": 21,
@@ -18,89 +21,43 @@
    "damage": null,
    "gate": null,
    "hunter_mode": null,
-   "t": null,
+   "t": 50,
    "stage": null,
    "team": null,
-   "score": 20.706,
-   "score_source": "titre",
-   "exact": false,
-   "confidence": "a_verifier",
-   "detail": {},
-   "notes": [
-    "score provisoire (titre) : 20.706s"
-   ]
-  },
-  {
-   "video_id": "9HA0Wl0BOmY",
-   "channel_id": "UCWOEmw563xHM0ZUlzZlG30A",
-   "channel_title": "LIT",
-   "published_at": "2026-12-17T15:48:35Z",
-   "lang": "en-US",
-   "mode": "bot",
-   "regles": 21,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": null,
-   "gate": null,
-   "hunter_mode": null,
-   "t": null,
-   "stage": null,
-   "team": null,
-   "score": 20.706,
-   "score_source": "miniature",
-   "exact": false,
-   "confidence": "a_verifier",
-   "detail": {
-    "texte_miniature": true,
-    "votes_miniature": 3,
-    "brut_miniature": "20.706"
-   },
-   "notes": [
-    "score provisoire (miniature) : 20.706"
-   ]
-  },
-  {
-   "video_id": "9HA0Wl0BOmY",
-   "channel_id": "UCWOEmw563xHM0ZUlzZlG30A",
-   "channel_title": "LIT",
-   "published_at": "2026-12-17T15:48:35Z",
-   "lang": "en-US",
-   "mode": "bot",
-   "regles": 21,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": null,
-   "gate": null,
-   "hunter_mode": null,
-   "t": 47,
-   "stage": null,
-   "team": null,
-   "score": 20.706,
+   "score": 16.558,
    "score_source": "debut-fin",
-   "exact": false,
-   "confidence": "a_verifier",
+   "exact": true,
+   "confidence": "sur",
    "detail": {
     "phases": [
-     3.252,
-     20.706
+     5.066,
+     8.986,
+     16.558
     ],
-    "play_time": 20,
+    "play_time": 16,
     "armes_sjw_vides": true,
-    "sans_score": true
+    "v27": true,
+    "v27_sur": true,
+    "par_t": [
+     50,
+     51
+    ]
    },
    "notes": [
-    "contrôle BOT : écran BOT illisible (phases, chrono ou Play Time)"
+    "boss non contrôlé",
+    "lectures instables du même run écartées",
+    "écart titre/écran : titre 16.0"
    ]
   }
  ],
  "processed": {
-  "9HA0Wl0BOmY": {
+  "9Kdg4w54C1s": {
    "week": "2026-12-17",
-   "channel_id": "UCWOEmw563xHM0ZUlzZlG30A",
-   "published_at": "2026-12-17T15:48:35Z",
-   "first_seen": "2026-12-17",
+   "channel_id": "UC3c-byo2-3Q0msvNiGlnmmg",
+   "published_at": "2026-12-22T01:21:17Z",
+   "first_seen": "2026-12-22",
    "updated_at": "2026-12-22",
-   "last_tri": 4,
+   "last_tri": 3,
    "status": "termine",
    "modes": [
     "bot"
@@ -108,44 +65,50 @@
    "pc_needed": false,
    "regles": 21,
    "pc": {
+    "sous_titres": "inutile",
     "tri2": "fait",
     "image_taille": [
-     1920,
-     1080
+     1280,
+     720
     ],
     "ecran_jeu": true,
     "hud_suite": [],
+    "bot_suite": [
+     51
+    ],
     "palier_suite": [],
     "results_lus": [],
     "hud_amont": [],
     "tri3": "fait",
     "date": "2026-12-22",
-    "tri4": "fait",
-    "rotation": "fait",
-    "rotation_version": 11,
-    "sous_titres": "inutile",
-    "bot_suite": [
-     47
-    ],
-    "balayage_bot": true
-   },
-   "relecture": "2026-12-22",
-   "relecture_manuelle": 19,
-   "relecture_dernier": true
+    "tri4": "inutile"
+   }
   }
  },
  "fichiers_logs_ocr": [
-  "9HA0Wl0BOmY_recherche_46_bot.txt",
-  "9HA0Wl0BOmY_recherche_47_bot.txt",
-  "9HA0Wl0BOmY_recherche_48_bot.txt",
-  "9HA0Wl0BOmY_recherche_49_bot.txt",
-  "9HA0Wl0BOmY_tri3_47_bot.txt",
-  "9HA0Wl0BOmY_tri3_49_bot.txt"
+  "9Kdg4w54C1s_recherche_50_bot.txt",
+  "9Kdg4w54C1s_recherche_51_bot.txt",
+  "9Kdg4w54C1s_recherche_52_bot.txt",
+  "9Kdg4w54C1s_recherche_53_bot.txt",
+  "9Kdg4w54C1s_recherche_54_bot.txt",
+  "9Kdg4w54C1s_recherche_55_bot.txt",
+  "9Kdg4w54C1s_recherche_56_bot.txt",
+  "9Kdg4w54C1s_recherche_57_bot.txt",
+  "9Kdg4w54C1s_recherche_58_bot.txt",
+  "9Kdg4w54C1s_tri3_51_bot.txt",
+  "9Kdg4w54C1s_tri3_53_bot.txt",
+  "9Kdg4w54C1s_tri3_55_bot.txt",
+  "9Kdg4w54C1s_tri3_57_bot.txt"
  ],
  "textes_recherche": {
-  "9HA0Wl0BOmY_recherche_46_bot.txt": "- yilte « Ah % ~~ Se Zs © Play Time 00:20\np PUT LD - Joa. Md >\" % = J\nPn Pay ti. ee : 4 De i\nPhase 1 00:0 3.252 NS S A ORO\nTaal 08.963 Seay) SN EN: ’\nPhase 2 ——-00:06.943 “a= WS Nea. ~ ‘ .\n— ss we ls “a\nPhase 3 SS . SA —=—<—“S~ i =\nST) Nae\n~e a\n",
-  "9HA0Wl0BOmY_recherche_47_bot.txt": "p >)’, Sa a)\nKESUIT S 5 : ‘ w WS sil © Play Time 00:20\ni aN 4\na Ce\nPhase 1 yo ~00:03.252 \\ ae eR TS :\n~~ \\ a =\nOSes RCE oe\nRetry Exit\n",
-  "9HA0Wl0BOmY_recherche_48_bot.txt": "E wite . 1s a © Play Time 00:20\na | ~~\n= y . 00:03.252 “ ¥. 7 “ 4 @ Sy a \" .\n: Phase 3 ini ¢ / S4 < oe Sa\n= oe o_ 7h BE Ss\n| ~~ AS\n| = = - Retry Exit\n",
-  "9HA0Wl0BOmY_recherche_49_bot.txt": "Daciulte : ae Ww ~ . =F. © Play Time 00:20\nmn WELS 5 I~ Aree ;\nPhase1 | ~ »00:03.252 N/a J CS Be te\n: =z ay, = “ ‘\n\nmm e2 ~ 0:06.94: . Z NS —_\\ » . is\nCin So\n| v 00:20.706 a ae “ae — ]\nL : = = Retry Exit\n"
+  "9Kdg4w54C1s_recherche_50_bot.txt": "Results © Play Time 00:16\nHobgoblin Leade ‘> | eo Lo7VN\n* a ‘\nPhase 1 10:05.061 ~— ya\nZ\nPhase 2 00:08: f 7 - om dai\nPhase 3 00:16,558 . 4\n\\ =\naa rr\non % a ¢ I\naie a\n® “danburrito —— C= =e\n| ©0016558 7 ~ ae |\n",
+  "9Kdg4w54C1s_recherche_51_bot.txt": "Hobgoblin Leader \\ al ~~\n“ ~S . ys %\nPhase 1 0:05.06 = y) a\nZ = As\n\nPhase 2 00\n\nPhase 3 00:16.558 . 4\n\n\\ >»\n=r & hf\n",
+  "9Kdg4w54C1s_recherche_52_bot.txt": "Dineciilec © Play Time 00:16\nHobgoblin Leader ke e ~<\n%, w\nx 4\nPhase 1 ‘ 00:05.066 AZ\nPhase 2 00:0 6 a . my\nPhase 3 00:16.558 Y =\n‘ »~\nmy '\n| 00:16.558 ota @ |\nPaceElv ee « oF\n| © 00:16.673 ae\n",
+  "9Kdg4w54C1s_recherche_53_bot.txt": "Dac - @ Play Time 00:16\n\nHobgoblin Leade oe “ ,\n~~ SS P \\x w\n\nPhase 1 00:05.066 A -\n\nPhase 2 00:08 -— »\nPhase 3 00:16.558 , v3\n\n. »\n7 ) & | .\nil -\n\n| 7 © 00:16.558 Nua a |\n\nPaceElv er ° ore Cf :\n\n© 00:16.679 ees ein\nRetry Exit\n",
+  "9Kdg4w54C1s_recherche_54_bot.txt": "— ‘ wet @ Play Time 00:16\nHobgoblin Leader a ~~ .\n*, PX &\nPhase 1 00:05.066 T= \"4 ail\nPhase 2 00:0 f “ o -\nPhase 3 00:16.558 Y\n. 7 ~\nead 1 & {\nry ia\n\n$$$ S$ as,\n\ndanburrito oa oO ap oe ae\n| 7 00:16.558 & : Ree af\npacce IS CG ors :\n| © 00:16.679 oaks ek) Retry Exit\n",
+  "9Kdg4w54C1s_recherche_55_bot.txt": "mami - ia\nHobgoblin Leader co we\n: , Ae &\nPhase 1 00:05.06 in ; Zz\nPhase 2 00:0! p , - = -\nPhase 3 00:16.558 . y =\n: ~\n\"\\_ a\neS C % | Battle\ndanburrito OSaR OA cogs | ee a\n/ 7 © 00:16.558 a reg |\nPaceElv eo % ogn es\n| © 00:16.679 Rahs “ha ee\nRetry Exit\n",
+  "9Kdg4w54C1s_recherche_56_bot.txt": "lac tec | © Play Time 00:16\n¢ 1 Leader mis a Pa .\nVat N\nHobgoblin Leader ek \\\n~ “I Aa &\nPhase 1 00:05.066 7 ~~\n/ Z\nPhase 2 00:08 _— »\nPhase 3 00:16.558 ‘ Ys\n\" ~\n\\ ‘ ‘\n= =\n= =. Battle\ndanburrito oO RB OBER O po 4 a\n| © 00:16.558 Nt ; |\n| PaceElv oR ie Ce ,\n© 00:16.679 oaks sits\n— Retry Exit\n",
+  "9Kdg4w54C1s_recherche_57_bot.txt": "Rac aS ‘ @ Play Time 00:16\na CP\nHobgoblin Leade AN XY \\\n2 A> w\nPhase 1 00:05.066 d —~ ae\nPhase 2 00:08 _— »\nPhase 3 00:18.558 Y =\n~\nag 7 > {\nil -\n7 © 00:16.558 ai reg ¢\n|* veel oR Se Cf :\n00:16.679 oaks lai\n— Retiy Exit\n",
+  "9Kdg4w54C1s_recherche_58_bot.txt": "—— | = © Play Time 00:16\nvleader TC ~\nHobgoblin Leader ’ aaN\n= 5 N aw w\nPhase 1 00:05.068 —) \\ al\n, F = e al\nPhase 2 00:08.986 :\nPhase 3 00:16.558 Ys\n. é\n' t\n| 7 © 00:16.558 ee Cs id\nPaceElv Ka ie v 7\n© 00:16.679 oes ee) Retty Exit\n"
  }
 }
