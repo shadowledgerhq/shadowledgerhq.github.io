@@ -2,10 +2,10 @@
 
 **À corriger :** pc perso : YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 2 v ; pc lycée : YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 2 v ; pc boulot : YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 2 v
 
-_Mis à jour le 22/12 16:27 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 22/12 17:15 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
-- Dernière activité : 22/12 16:01 (il y a 26 min)
+- Dernière activité : 22/12 16:01 (il y a 74 min)
 - Prochain passage attendu : 23/12 00:00 (Paris)
 - Dernier passage : début 22/12 16:01, fin 22/12 16:05 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 7 ; lues 1 ; écartées sans téléchargement 1
@@ -13,15 +13,15 @@ _Mis à jour le 22/12 16:27 (Paris). Page automatique : ne pas modifier. Guide :
   - YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
 
 ## pc lycée (renfort)
-- Dernière activité : 22/12 15:00 (il y a 87 min)
-- Prochain passage attendu : 22/12 17:00 (Paris)
-- Dernier passage : début 22/12 15:00, fin 22/12 15:00 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 0 ; lues 0 — rien lu : INCOHÉRENT : file vue 0 mais 18 vidéo(s) en attente sur le disque du PC (dépôt pas à jour, passage arrêté tôt ou règle de file ?)
+- Dernière activité : 22/12 17:00 (il y a 14 min)
+- Prochain passage attendu : 22/12 19:00 (Paris)
+- Dernier passage : début 22/12 17:00, fin 22/12 17:14 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 3 ; lues 1 ; écartées sans téléchargement 1
 - Erreurs du dernier passage :
   - YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
 
 ## pc boulot (renfort)
-- Dernière activité : 22/12 16:00 (il y a 27 min)
+- Dernière activité : 22/12 16:00 (il y a 74 min)
 - Prochain passage attendu : 22/12 18:00 (Paris)
 - Dernier passage : début 22/12 16:00, fin 22/12 16:26 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 18 ; lues 1 ; écartées sans téléchargement 1
