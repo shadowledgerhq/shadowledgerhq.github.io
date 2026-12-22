@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-22 13:24 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-22 13:36 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -21,9 +21,8 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Semaine : 46 en cours (dont 20 pour le PC), 44 terminée(s), 202 rejetée(s)
 - Classements : bot 19, gb 13, poc 3
 
-## À vérifier (11)
+## À vérifier (10)
 - bot · danburrito · 16.0 · 9Kdg4w54C1s · score provisoire (titre) : 0:16; chrono incomplet : rang prudent; boss non contrôlé
-- bot · LichStream · 18.952 · rBjpPz-vxUs · boss non contrôlé; meilleur temps vu à l'écran mais non confirmé : 12.98 (rBjpPz-vxUs)
 - bot · AWE · 19.923 · IaPWuVwHBLU · score provisoire (titre) : 19.923; boss non contrôlé
 - bot · LATOYA Gaming · 22.416 · ayt6MCQovz0 · score provisoire (titre) : 22.416; boss non contrôlé
 - bot · LOST AJ · 22.934 · 9UwDG-D2oeI · boss non contrôlé; BOT ja : temps de jeu non lu
