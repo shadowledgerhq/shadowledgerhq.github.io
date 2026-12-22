@@ -2,17 +2,16 @@
  "semaine": "2026-12-17",
  "alertes": [
   "régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s",
-  "20 vidéo(s) reportée(s) pour les images (limite 25)",
-  "IaPWuVwHBLU : YouTube en pause sur le réseau (anti-bot signalé par pc-lycee, encore 30 min) ; reportée au prochain passage"
+  "17 vidéo(s) reportée(s) pour les images (limite 25)"
  ],
  "lectures": [
   {
-   "video_id": "IgudiMPVIKc",
-   "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
-   "channel_title": "HS Retro Gaming",
-   "published_at": "2026-12-20T16:00:33Z",
+   "video_id": "9HA0Wl0BOmY",
+   "channel_id": "UCWOEmw563xHM0ZUlzZlG30A",
+   "channel_title": "LIT",
+   "published_at": "2026-12-17T15:48:35Z",
    "lang": "en-US",
-   "mode": "poc",
+   "mode": "bot",
    "regles": 21,
    "bot_season_week": null,
    "player_ingame": null,
@@ -22,30 +21,89 @@
    "t": null,
    "stage": null,
    "team": null,
-   "score": 4370000,
+   "score": 20.706,
    "score_source": "titre",
    "exact": false,
    "confidence": "a_verifier",
+   "detail": {},
+   "notes": [
+    "score provisoire (titre) : 20.706s"
+   ]
+  },
+  {
+   "video_id": "9HA0Wl0BOmY",
+   "channel_id": "UCWOEmw563xHM0ZUlzZlG30A",
+   "channel_title": "LIT",
+   "published_at": "2026-12-17T15:48:35Z",
+   "lang": "en-US",
+   "mode": "bot",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": null,
+   "gate": null,
+   "hunter_mode": null,
+   "t": null,
+   "stage": null,
+   "team": null,
+   "score": 20.706,
+   "score_source": "miniature",
+   "exact": false,
+   "confidence": "a_verifier",
    "detail": {
-    "poc_texte": "palier",
-    "palier": 5
+    "texte_miniature": true,
+    "votes_miniature": 3,
+    "brut_miniature": "20.706"
    },
    "notes": [
-    "palier et % du titre"
+    "score provisoire (miniature) : 20.706"
+   ]
+  },
+  {
+   "video_id": "9HA0Wl0BOmY",
+   "channel_id": "UCWOEmw563xHM0ZUlzZlG30A",
+   "channel_title": "LIT",
+   "published_at": "2026-12-17T15:48:35Z",
+   "lang": "en-US",
+   "mode": "bot",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": null,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 47,
+   "stage": null,
+   "team": null,
+   "score": 20.706,
+   "score_source": "debut-fin",
+   "exact": false,
+   "confidence": "a_verifier",
+   "detail": {
+    "phases": [
+     3.252,
+     20.706
+    ],
+    "play_time": 20,
+    "armes_sjw_vides": true,
+    "sans_score": true
+   },
+   "notes": [
+    "contrôle BOT : écran BOT illisible (phases, chrono ou Play Time)"
    ]
   }
  ],
  "processed": {
-  "IgudiMPVIKc": {
+  "9HA0Wl0BOmY": {
    "week": "2026-12-17",
-   "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
-   "published_at": "2026-12-20T16:00:33Z",
-   "first_seen": "2026-12-20",
+   "channel_id": "UCWOEmw563xHM0ZUlzZlG30A",
+   "published_at": "2026-12-17T15:48:35Z",
+   "first_seen": "2026-12-17",
    "updated_at": "2026-12-22",
    "last_tri": 4,
    "status": "termine",
    "modes": [
-    "poc"
+    "bot"
    ],
    "pc_needed": false,
    "regles": 21,
@@ -65,15 +123,29 @@
     "tri4": "fait",
     "rotation": "fait",
     "rotation_version": 11,
-    "bot_suite": [],
-    "balayage_poc": true
+    "sous_titres": "inutile",
+    "bot_suite": [
+     47
+    ],
+    "balayage_bot": true
    },
    "relecture": "2026-12-22",
-   "relecture_manuelle": 19
+   "relecture_manuelle": 19,
+   "relecture_dernier": true
   }
  },
  "fichiers_logs_ocr": [
-  "IgudiMPVIKc_tri3_183_poc_palier.txt"
+  "9HA0Wl0BOmY_recherche_46_bot.txt",
+  "9HA0Wl0BOmY_recherche_47_bot.txt",
+  "9HA0Wl0BOmY_recherche_48_bot.txt",
+  "9HA0Wl0BOmY_recherche_49_bot.txt",
+  "9HA0Wl0BOmY_tri3_47_bot.txt",
+  "9HA0Wl0BOmY_tri3_49_bot.txt"
  ],
- "textes_recherche": {}
+ "textes_recherche": {
+  "9HA0Wl0BOmY_recherche_46_bot.txt": "- yilte « Ah % ~~ Se Zs © Play Time 00:20\np PUT LD - Joa. Md >\" % = J\nPn Pay ti. ee : 4 De i\nPhase 1 00:0 3.252 NS S A ORO\nTaal 08.963 Seay) SN EN: ’\nPhase 2 ——-00:06.943 “a= WS Nea. ~ ‘ .\n— ss we ls “a\nPhase 3 SS . SA —=—<—“S~ i =\nST) Nae\n~e a\n",
+  "9HA0Wl0BOmY_recherche_47_bot.txt": "p >)’, Sa a)\nKESUIT S 5 : ‘ w WS sil © Play Time 00:20\ni aN 4\na Ce\nPhase 1 yo ~00:03.252 \\ ae eR TS :\n~~ \\ a =\nOSes RCE oe\nRetry Exit\n",
+  "9HA0Wl0BOmY_recherche_48_bot.txt": "E wite . 1s a © Play Time 00:20\na | ~~\n= y . 00:03.252 “ ¥. 7 “ 4 @ Sy a \" .\n: Phase 3 ini ¢ / S4 < oe Sa\n= oe o_ 7h BE Ss\n| ~~ AS\n| = = - Retry Exit\n",
+  "9HA0Wl0BOmY_recherche_49_bot.txt": "Daciulte : ae Ww ~ . =F. © Play Time 00:20\nmn WELS 5 I~ Aree ;\nPhase1 | ~ »00:03.252 N/a J CS Be te\n: =z ay, = “ ‘\n\nmm e2 ~ 0:06.94: . Z NS —_\\ » . is\nCin So\n| v 00:20.706 a ae “ae — ]\nL : = = Retry Exit\n"
+ }
 }
