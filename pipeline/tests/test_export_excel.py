@@ -37,12 +37,12 @@ def test_colonnes_gb_runs_et_totaux():
         {"team": 1, "element": "fire", "damage": 17280000000001, "damage_exact": True},
         {"team": 2, "element": "dark", "element_source": "titre", "damage": 15.55e12, "damage_exact": False}])
     d = ex.ligne(r, "gb", 1)
-    assert d["Run 2"] == "Feu" and d["Run 2 RC"] == 167 and d["Run 2 dégâts"] == 17280000000001
-    assert d["Run 1"] == "Ténèbres (titre)" and d["Run 1 RC"] == 165 and d["Run 1 dégâts"] == "≈ 15,55 T (arrondi)"
+    assert d["Feu"] == "Feu" and d["Feu RC"] == 167 and d["Feu dégâts"] == 17280000000001
+    assert d["Ténèbres"] == "Ténèbres (titre)" and d["Ténèbres RC"] == 165 and d["Ténèbres dégâts"] == "≈ 15,55 T (arrondi)"
     assert d["Total RC"] == 332 and d["Total dégâts"] == "≈ 32,83 T (arrondi)"
     ex2 = run("gb", "G", 100, "rage_count", runs=[100], runs_detail=[{"damage": 5000000000001, "damage_exact": True}])
     d2 = ex.ligne(ex2, "gb", 1)
-    assert d2["Total dégâts"] == 5000000000001 and d2["Run 2 RC"] is None and d2["Run 1 RC"] == 100
+    assert d2["Total dégâts"] == 5000000000001 and d2["Feu RC"] is None and d2["Autre run RC"] == 100
 
 
 def test_ordre_et_lignes():
@@ -52,7 +52,7 @@ def test_ordre_et_lignes():
     mixte = bot + [run("bot", "Z", 99.0, "seconds", rang=1)]
     assert [l["Joueur"] for l in ex.lignes_mode(mixte, "bot")] == ["B", "C", "A", "Z"] and [l["Joueur"] for l in ex.lignes_mode(gb, "gb")] == ["B", "A"]
     deux = [run("gb", "A", 10, "rage_count", "a_verifier", video_ids=["x", "y"])]
-    assert ex.colonnes_mode("gb", 2) == ["Rang", "Joueur", "Run 1", "Run 1 RC", "Run 1 dégâts", "Run 2", "Run 2 RC", "Run 2 dégâts", "Total RC", "Total dégâts", "Statut", "Détail dégâts", "Publiée (Paris)", "Vidéo", "Vidéo 2", "Notes"]
+    assert ex.colonnes_mode("gb", 2) == ["Rang", "Joueur", "Ténèbres", "Ténèbres RC", "Ténèbres dégâts", "Feu", "Feu RC", "Feu dégâts", "Total RC", "Total dégâts", "Statut", "Détail dégâts", "Publiée (Paris)", "Vidéo", "Vidéo 2", "Notes"]
     assert ex.lignes_mode(deux, "gb")[0]["Vidéo 2"].endswith("/watch?v=y") and ex.lignes_mode(deux, "gb", gele=True)[0]["Statut"] == "Non vérifié"
 
 
@@ -88,10 +88,27 @@ def test_fichier():
         assert any(t.startswith("BOT : ") for t in garde)
 
 
+def test_gb_couple_tenebres_lumiere_et_inconnu():
+    """22/12 : une colonne par élément du couple de la semaine ; run d'élément inconnu visible dans `Autre run`, jamais dans une colonne d'élément."""
+    c = ("dark", "light")
+    lum = {"mode": "gb", "score": {"total": 200, "unit": "rage_count", "runs": [200]}, "runs_detail": [{"element": "light", "damage": 9}]}
+    d = ex.ligne(lum, "gb", 1, couple=c)
+    assert d["Ténèbres"] is None and d["Ténèbres RC"] is None and (d["Lumière"], d["Lumière RC"]) == ("Lumière", 200) and d["Autre run"] is None
+    deux = {"mode": "gb", "score": {"total": 410, "unit": "rage_count", "runs": [210, 200]}, "runs_detail": [{"element": "light"}, {"element": "dark"}]}
+    d = ex.ligne(deux, "gb", 1, couple=c)
+    assert (d["Ténèbres RC"], d["Lumière RC"]) == (200, 210)
+    inc = {"mode": "gb", "score": {"total": 300, "unit": "rage_count", "runs": [150, 150]}, "runs_detail": [{"element": None}, {"element": "dark"}]}
+    d = ex.ligne(inc, "gb", 1, couple=c)
+    assert d["Ténèbres RC"] == 150 and d["Autre run"] == "?" and d["Autre run RC"] == 150 and d["Lumière"] is None
+    assert ex.colonnes_mode("gb", 1, couple=c, autres=1)[2:10] == ["Ténèbres", "Ténèbres RC", "Ténèbres dégâts", "Lumière", "Lumière RC", "Lumière dégâts", "Autre run", "Autre run RC"]
+    assert ex.couple_semaine("2026-12-10", [], ".") == ("fire", "wind") and ex.couple_semaine("2099-01-01", [lum], ".") == ("dark", "light")
+
+
 if __name__ == "__main__":
     test_formats()
     test_ordre_et_lignes()
     test_fichier()
+    test_gb_couple_tenebres_lumiere_et_inconnu()
     print("ok")
 
 
@@ -100,11 +117,11 @@ def test_degats_lus_a_l_ecran_affiches_en_entier():
     r = run("gb", "W", 205, "rage_count", "sur")
     r["runs_detail"] = [{"damage": 97203285808788, "damage_exact": False, "damage_lu": True, "damage_images": 1}]
     l = ex.ligne(r, "gb", 1)
-    assert l["Run 1 dégâts"] == "97 203 285 808 788 (lu, 1 image, non recoupé)" and l["Total dégâts"].startswith("97 203 285 808 788")
+    assert l["Autre run dégâts"] == "97 203 285 808 788 (lu, 1 image, non recoupé)" and l["Total dégâts"].startswith("97 203 285 808 788")
     r["runs_detail"] = [{"damage": 96300000000000, "damage_exact": False, "damage_lu": False}]
-    assert ex.ligne(r, "gb", 1)["Run 1 dégâts"].startswith("≈ 96,30 T")
+    assert ex.ligne(r, "gb", 1)["Autre run dégâts"].startswith("≈ 96,30 T")
     r["runs_detail"] = [{"damage": None}]
-    assert ex.ligne(r, "gb", 1)["Run 1 dégâts"] == "—"
+    assert ex.ligne(r, "gb", 1)["Autre run dégâts"] == "—"
 
 
 def test_gb_nombres_reels_et_detail():
@@ -113,8 +130,8 @@ def test_gb_nombres_reels_et_detail():
     r["runs_detail"] = [{"damage": 97203285808788, "damage_exact": False, "damage_lu": True, "damage_images": 1},
                         {"damage": 15.5e12, "damage_exact": False, "damage_lu": False}]
     l = ex.ligne(r, "gb", 1)
-    assert l["_num"]["Run 1 dégâts"] == (97203285808788, False) and l["_num"]["Run 2 dégâts"] == (15500000000000, True)
-    assert l["Détail dégâts"] == "R1 lu (1) · R2 ≈ arrondi"
+    assert l["_num"]["Autre run dégâts"] == (97203285808788, False) and l["_num"]["Autre run 2 dégâts"] == (15500000000000, True)
+    assert l["Détail dégâts"] == "Autre run lu (1) · Autre run 2 ≈ arrondi"
     assert l["_num"]["Total dégâts"][1] is True
 
 
@@ -126,12 +143,12 @@ def test_poc_une_colonne_par_run():
     assert ex.colonnes_mode("poc", 1)[:7] == ["Rang", "Joueur", "Score", "Run 1", "Run 1 score", "Run 2", "Run 2 score"]
 
 
-def test_gb_run1_tenebres_run2_feu():
+def test_gb_colonne_par_element_fixe():
     r = {"mode": "gb", "score": {"total": 389, "unit": "rage_count", "runs": [191, 198]},
          "runs_detail": [{"element": "fire", "damage": 5}, {"element": "dark", "damage": 7}]}
     d = ex.ligne(r, "gb", 1)
-    assert (d["Run 1"], d["Run 1 RC"], d["Run 2"], d["Run 2 RC"]) == ("Ténèbres", 198, "Feu", 191)
-    assert d["_num"]["Run 1 dégâts"][0] == 7 and d["_num"]["Run 2 dégâts"][0] == 5
+    assert (d["Ténèbres"], d["Ténèbres RC"], d["Feu"], d["Feu RC"]) == ("Ténèbres", 198, "Feu", 191)
+    assert d["_num"]["Ténèbres dégâts"][0] == 7 and d["_num"]["Feu dégâts"][0] == 5
     r2 = {"mode": "gb", "score": {"total": 100, "unit": "rage_count", "runs": [100]}, "runs_detail": [{"element": "fire"}]}
     d2 = ex.ligne(r2, "gb", 1)
-    assert d2["Run 1"] is None and d2["Run 2"] == "Feu" and d2["Run 2 RC"] == 100
+    assert d2["Ténèbres"] is None and d2["Feu"] == "Feu" and d2["Feu RC"] == 100
