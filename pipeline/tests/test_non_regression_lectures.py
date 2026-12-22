@@ -60,7 +60,10 @@ def test_la_barre_sur_n_est_pas_assouplie_par_le_remplacement():
 
 
 # POC : écran de palier réel, valeurs lues à l'œil (22/12 : tesseract lisait Rank Score 17 261 076 et une contribution fausse -> 3 POC sur 3 non sûres)
-CAS_POC = [("9JjZfUx-WCI_palier_158_poc_palier.jpg", 18, 1, 17261078, 13738365637344)]
+# IgudiMPVIKc : pourcentages d'équipe (zone trop haute) ; en_FV2u_AyE : titre « Ter 19 », total à 14 chiffres coupé, contributions tronquées mais somme juste
+CAS_POC = [("9JjZfUx-WCI_palier_158_poc_palier.jpg", 18, 1, 17261078, 13738365637344),
+           ("IgudiMPVIKc_tri3_183_poc_palier.jpg", 5, 1, 4362165, 2714813504),
+           ("en_FV2u_AyE_tri3_141_poc_palier.jpg", 19, 2, 18863797, 68246103954639)]
 
 
 @pytest.mark.parametrize("nom,tier,equipe,rank,total", CAS_POC, ids=[c[0][:11] for c in CAS_POC])
@@ -80,6 +83,10 @@ def test_poc_palier_image_reelle(nom, tier, equipe, rank, total):
         e = poc_palier.lire(outils, png, f.with_suffix(".txt").read_text("utf-8"))
     assert (e["tier"], e["team"], e["rank_score"], e["total_contribution"]) == (tier, equipe, rank, total)
     assert poc_palier.controles(e)[0]
+    if nom.startswith("IgudiMPVIKc"):
+        assert e["team_pct"] == [36.21, 0.0] and e["player"] == 544005380
+    if nom.startswith("en_FV2u"):
+        assert e["player"] == 1523497798940 and e["hunters"][0] == 65538169806466
 
 
 def test_play_time_arrondi_ou_tronque_accepte_mais_pas_autre_chose():
