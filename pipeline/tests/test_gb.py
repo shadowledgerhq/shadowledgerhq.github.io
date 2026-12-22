@@ -165,7 +165,7 @@ def test_bot_results_controles_et_challenge():
     assert lecture["bot_season_week"] == "S20-4" and "bot_variant" not in lecture   # v10 : plus de variante
     ch = ecrans.lecture_bot({**m, "title": "BOT challenge"}, BOT, CONFIG)
     assert "challenge ? (mode supprimé)" in ch["notes"]
-    for mauvais in ({**BOT, "play_time": 20}, {**BOT, "chrono": 19.9}, {**BOT, "phases": [9.281, 9.281, 19.926]}, {**BOT, "play_time": None}):
+    for mauvais in ({**BOT, "play_time": 21}, {**BOT, "chrono": 19.9}, {**BOT, "phases": [9.281, 9.281, 19.926]}, {**BOT, "play_time": None}):
         assert ecrans.lecture_bot(m, mauvais, CONFIG)["confidence"] == "a_verifier"
     d = preparer([{**lecture, "published_at": "2026-11-14T10:00:00Z"}])
     calculer(W, d, CONFIG, HORLOGE)

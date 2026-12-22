@@ -234,6 +234,45 @@
     ]
   },
   {
+    "run_id": "bot-2026-12-17-4-wVIHALUc0",
+    "week": "2026-12-17",
+    "mode": "bot",
+    "channel_id": "UCXTmMgefIJnkOksH7acBrXQ",
+    "player": "리히온",
+    "channel": "리히온",
+    "video_id": "4-wVIHALUc0",
+    "video_ids": [
+      "4-wVIHALUc0"
+    ],
+    "published_at": "2026-12-19T11:19:17+01:00",
+    "lang": "ko",
+    "score": {
+      "total": 13.916,
+      "runs": [
+        13.916
+      ],
+      "unit": "seconds"
+    },
+    "score_source": "video-complete",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 7,
+    "notes": "boss non contrôlé",
+    "bot_season_week": null,
+    "player_ingame": null,
+    "runs_detail": [
+      {
+        "video_id": "4-wVIHALUc0",
+        "published_at": "2026-12-19T11:19:17+01:00",
+        "t": 343,
+        "stage": null,
+        "team": null,
+        "score_source": "video-complete",
+        "exact": true
+      }
+    ]
+  },
+  {
     "run_id": "bot-2026-12-17-UHQGFrt-HzE",
     "week": "2026-12-17",
     "mode": "bot",
@@ -658,45 +697,6 @@
         "stage": null,
         "team": null,
         "score_source": "description",
-        "exact": false
-      }
-    ]
-  },
-  {
-    "run_id": "bot-2026-12-17-4-wVIHALUc0",
-    "week": "2026-12-17",
-    "mode": "bot",
-    "channel_id": "UCXTmMgefIJnkOksH7acBrXQ",
-    "player": "리히온",
-    "channel": "리히온",
-    "video_id": "4-wVIHALUc0",
-    "video_ids": [
-      "4-wVIHALUc0"
-    ],
-    "published_at": "2026-12-19T11:19:17+01:00",
-    "lang": "ko",
-    "score": {
-      "total": 13.0,
-      "runs": [
-        13.0
-      ],
-      "unit": "seconds"
-    },
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "score provisoire (titre) : 13초; chrono incomplet : rang prudent; boss non contrôlé; écart improbable : à confirmer par l'écran",
-    "bot_season_week": null,
-    "player_ingame": null,
-    "runs_detail": [
-      {
-        "video_id": "4-wVIHALUc0",
-        "published_at": "2026-12-19T11:19:17+01:00",
-        "t": null,
-        "stage": null,
-        "team": null,
-        "score_source": "titre",
         "exact": false
       }
     ]

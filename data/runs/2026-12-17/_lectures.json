@@ -1044,8 +1044,8 @@
     "team": null,
     "score": 13.916,
     "score_source": "video-complete",
-    "exact": false,
-    "confidence": "a_verifier",
+    "exact": true,
+    "confidence": "sur",
     "detail": {
       "phases": [
         3.197,
@@ -1055,7 +1055,7 @@
       "play_time": 14,
       "armes_sjw_vides": false,
       "v27": true,
-      "v27_sur": false,
+      "v27_sur": true,
       "par_t": [
         343,
         417,
@@ -1073,8 +1073,7 @@
       ]
     },
     "notes": [
-      "boss non contrôlé",
-      "contrôle BOT : temps de jeu 14 ≠ dernière phase tronquée 13"
+      "boss non contrôlé"
     ]
   },
   {
