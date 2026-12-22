@@ -937,31 +937,6 @@
     ]
   },
   {
-    "video_id": "ayt6MCQovz0",
-    "channel_id": "UCxWr6z4N0E0g6dNJ3gl4Anw",
-    "channel_title": "LATOYA Gaming",
-    "published_at": "2026-12-22T09:21:08Z",
-    "lang": "en",
-    "mode": "bot",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 22.416,
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {},
-    "notes": [
-      "score provisoire (titre) : 22.416"
-    ]
-  },
-  {
     "video_id": "4gi_p7Gu21o",
     "channel_id": "UCbcA8bndQM_Z7B5Tg5PorCQ",
     "channel_title": "ZORO",
@@ -15778,6 +15753,46 @@
     "notes": [
       "boss non contrôlé",
       "contrôle BOT : temps de jeu 16 ≠ dernière phase tronquée 8"
+    ]
+  },
+  {
+    "video_id": "ayt6MCQovz0",
+    "channel_id": "UCxWr6z4N0E0g6dNJ3gl4Anw",
+    "channel_title": "LATOYA Gaming",
+    "published_at": "2026-12-22T09:21:08Z",
+    "lang": "en",
+    "mode": "bot",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 59,
+    "stage": null,
+    "team": null,
+    "score": 22.416,
+    "score_source": "video-complete",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "phases": [
+        3.533,
+        7.4,
+        22.416
+      ],
+      "play_time": 22,
+      "armes_sjw_vides": true,
+      "v27": true,
+      "v27_sur": true,
+      "par_t": [
+        59,
+        60
+      ]
+    },
+    "notes": [
+      "boss non contrôlé",
+      "lectures instables du même run écartées"
     ]
   }
 ]
