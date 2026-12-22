@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-22 02:29 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-22 02:31 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -15,8 +15,8 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Sous-titres en attente : 8 avant la règle → 2 après (6 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Relectures posées (règles plus anciennes, top 10 provisoire sans Results lu) : rBjpPz-vxUs (manuelle), XA92VSDkb7w (manuelle), YSRX0x-tGa0 (manuelle), E3zOkiBGZxs (manuelle), UHQGFrt-HzE (manuelle), 9HA0Wl0BOmY (manuelle), Zu6nAZKRKQM (manuelle), 9JjZfUx-WCI (manuelle)
 
-- Semaine : 30 en cours (dont 4 pour le PC), 44 terminée(s), 197 rejetée(s)
-- Classements : bot 16, gb 14, poc 3
+- Semaine : 29 en cours (dont 3 pour le PC), 45 terminée(s), 197 rejetée(s)
+- Classements : bot 17, gb 14, poc 3
 
 ## À vérifier (20)
 - bot · LichStream · 12.98 · rBjpPz-vxUs · score provisoire (miniature) : 12.980; titre arrondi : 12s; boss non contrôlé
