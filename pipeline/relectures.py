@@ -66,7 +66,7 @@ def vague_ouverte(v, videos, processed, version):
     pas encore posées) dans les vagues précédentes de la même semaine : jamais une rafale de téléchargements (anti-bot du 15/12)."""
     n = v.get("vague", 1)
     avant = [processed.get(x["id"]) for x in videos if x.get("semaine") == v.get("semaine") and x.get("vague", 1) < n]
-    reste = [p for p in avant if p and (p.get("relecture_manuelle") != version
+    reste = [p for p in avant if p and ((p.get("relecture_manuelle") or 0) < version
                                        or (p.get("status") == "en_cours" and (p.get("pc") or {}).get("tri4") == "a_faire"))]
     return len(reste) <= VAGUE_RESTE_MAX
 
@@ -81,9 +81,12 @@ def poser_manuelles(d, week, config, processed, jour):
     for v in cfg.get("videos") or []:
         vid = v["id"]
         p = processed.get(vid)
+        version = v.get("version", cfg.get("version", 1))      # 22/12 : une vidéo relue seule, sans relancer toutes les autres
+        if p and "version" in v and p.get("relecture") == jour:
+            continue                                           # `relecture` (date) est le jeton de fusion : jamais deux fois le même jour
         if not p or v.get("semaine") != week or p.get("week") != week or p.get("relecture_manuelle") == version:
             continue
-        if not vague_ouverte(v, cfg["videos"], processed, version):
+        if not vague_ouverte(v, cfg["videos"], processed, cfg.get("version", 1)):
             continue
         p.update(status="en_cours", pc_needed=True, relecture=jour, relecture_manuelle=version, updated_at=jour)
         pc = p.setdefault("pc", {})

@@ -86,3 +86,45 @@ def test_vagues_de_relecture():
     assert relectures.vague_ouverte(b, videos, lues, 9)
     assert relectures.vague_ouverte(videos[0], videos, lues, 9)
     assert not relectures.vague_ouverte(b, videos, {f"a{i}": {"status": "termine"} for i in range(4)}, 9)
+
+
+def test_ligne_bot_jamais_sure_sur_le_moins_bon_temps():
+    import classement
+    run = {"channel_id": "c", "score": 18.952}
+    l = {"video_id": "v", "mode": "bot", "channel_id": "c", "confidence": "a_verifier", "score": 12.98, "detail": {"phases": [3.117, 6.236, 12.98], "play_time": 12}}
+    assert classement.bot_meilleur_non_confirme(run, [l])["score"] == 12.98
+    assert classement.bot_meilleur_non_confirme(run, [{**l, "detail": {**l["detail"], "play_time": 20}}]) is None      # valeur mal lue
+    assert classement.bot_meilleur_non_confirme(run, [{**l, "confidence": "sur"}]) is None
+    assert classement.bot_meilleur_non_confirme(run, [{**l, "channel_id": "x"}]) is None
+
+
+def test_short_jamais_reduit_sous_720_de_large(tmp_path):
+    import shutil
+    import subprocess
+    import pc
+    if not shutil.which("ffmpeg"):
+        pytest.skip("ffmpeg absent")
+    for taille, attendu in (("1080x1920", (720, 1280)), ("1920x1080", (1280, 720))):
+        d = tmp_path / taille
+        d.mkdir()
+        subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", f"color=s={taille}:d=2:r=2", str(d / "v.mkv")], check=True)
+        t, png = pc.Outils(CONFIG["pc"]).images(d / "v.mkv", [(0, 1, 1)], str(d), hauteur=720)[0]
+        h, w = cv2.imread(str(png)).shape[:2]
+        assert (w, h) == attendu
+
+
+def test_cache_remplace_l_ancien_format(tmp_path):
+    import pc_cache
+    c = pc_cache.Cache({"dossier": str(tmp_path / "cache")}, tmp_path)
+    for ext in ("mp4", "webm"):
+        (tmp_path / f"v.{ext}").write_bytes(b"x")
+        c.ranger_video(tmp_path / f"v.{ext}", "v", "f")
+    assert c.video("v", "f").suffix == ".webm"
+
+
+def test_relecture_d_une_seule_video():
+    cfg = {"relectures_manuelles": {"version": 19, "videos": [{"id": "a", "semaine": "S", "version": 20}, {"id": "b", "semaine": "S"}]}}
+    p = {v: {"week": "S", "status": "termine", "relecture_manuelle": 19, "relecture": "2026-12-22", "pc": {}} for v in "ab"}
+    assert relectures.poser_manuelles(None, "S", cfg, p, "2026-12-22") == []
+    assert relectures.poser_manuelles(None, "S", cfg, p, "2026-12-23") == [("a", "manuelle")]
+    assert relectures.poser_manuelles(None, "S", cfg, p, "2026-12-24") == []

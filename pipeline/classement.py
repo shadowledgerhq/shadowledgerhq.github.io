@@ -252,6 +252,19 @@ def degats_exacts_gb(r):
     return False, f"Final Score lu ({n} image{'s' if n > 1 else ''}) sans somme de contrôle ({pourquoi})"
 
 
+def bot_meilleur_non_confirme(run, lectures):
+    """22/12 (rBjpPz-vxUs) : une vidéo montre 18.952 (sûr) PUIS 12.980 (lu, pas encore confirmé) ; la ligne ne peut pas être « sûre » sur le
+    moins bon temps. Meilleure lecture d'ÉCRAN non sûre du même joueur : 3 phases croissantes, temps de jeu = dernière phase tronquée (ou
+    arrondie). Une valeur mal lue (17.909 pour un temps de jeu de 20) ne bloque rien."""
+    def plausible(l):
+        d = l.get("detail") or {}
+        ph, pt = d.get("phases") or [], d.get("play_time")
+        return (l.get("mode") == "bot" and l.get("channel_id") == run["channel_id"] and l.get("confidence") != "sur" and l.get("score")
+                and l["score"] < run["score"] and len(ph) == 3 and all(b > a for a, b in zip(ph, ph[1:])) and ph[-1] == l["score"]
+                and isinstance(pt, (int, float)) and 0 <= pt - int(ph[-1]) <= 1)
+    return min((l for l in lectures if plausible(l)), key=lambda l: l["score"], default=None)
+
+
 def ligne_joueur(runs_j, cle, config):
     mode = runs_j[0]["mode"]
     exactes = [r for r in runs_j if r["exact"]]
@@ -702,6 +715,11 @@ def calculer(week, d=None, config=None, horloge=None):
                 lignes.append(ligne_poc_refonte(runs_j, config, week))      # v40 : Rank Score, pas de somme des 2 équipes
                 continue
             choix, sur, notes = ligne_joueur(runs_j, cle, config)
+            if cle == "bot" and sur:
+                mieux = bot_meilleur_non_confirme(choix[0], lectures_semaine)
+                if mieux:
+                    sur = False
+                    notes.append(f"meilleur temps vu à l'écran mais non confirmé : {mieux['score']} ({mieux['video_id']})")
             if cle in non_controle:
                 notes.append("boss non contrôlé")
             lignes.append(construire_ligne(choix, sur, notes, cle, week))

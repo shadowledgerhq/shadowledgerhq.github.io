@@ -503,6 +503,12 @@ class Outils:
             raise RuntimeError("vidéo non téléchargée")
         return self.cache.ranger_video(fichiers[0], video_id, cfg["format_video"]) if self.cache else fichiers[0]
 
+    @staticmethod
+    def _echelle(hauteur):
+        """22/12 : `hauteur` = PETIT côté. `scale=-2:720` rendait un Short 1080x1920 en 405x720, illisible au tri 4 et au balayage."""
+        h = int(hauteur)
+        return f",scale='if(gt(iw,ih),-2,{h})':'if(gt(iw,ih),{h},-2)'"
+
     def images(self, chemin, segments, dossier, prefixe="f", hauteur=None):
         """Images PNG des segments (début, durée, pas) en secondes ; retourne [(t, chemin_png)]. `hauteur` : réduit les
         images à cette hauteur (tri 4 en 720p, SPEC v15) ; sinon résolution du fichier téléchargé (≤ 1080p)."""
@@ -510,7 +516,7 @@ class Outils:
         delai = self.cfg["images"].get("ffmpeg_delai_s", 300)
         for k, (debut, duree, pas) in enumerate(segments):
             cmd = [self.cfg["images"]["ffmpeg"], "-nostdin", "-v", "error", "-ss", str(debut), "-t", str(duree), "-i", str(chemin),
-                   "-vf", (f"fps=1/{pas}" if float(pas).is_integer() and pas == int(pas) else f"fps={1 / pas:g}") + (f",scale=-2:{int(hauteur)}" if hauteur else ""), "-q:v", "2", f"{dossier}/{prefixe}{k}_%04d.png"]
+                   "-vf", (f"fps=1/{pas}" if float(pas).is_integer() and pas == int(pas) else f"fps={1 / pas:g}") + (self._echelle(hauteur) if hauteur else ""), "-q:v", "2", f"{dossier}/{prefixe}{k}_%04d.png"]
             # v52 (03/12, JtqU8nEU1mE : 1285 s décodés en entier, 2 × 300 s perdus) : long segment à pas large = images clés
             # seulement dès le 1er essai (une image toutes les ≥ 5 s : l'écart à t reste de quelques secondes) [À CONFIRMER]
             cle = duree > self.cfg["images"].get("ffmpeg_nokey_au_dela_s", 120) and pas >= 5

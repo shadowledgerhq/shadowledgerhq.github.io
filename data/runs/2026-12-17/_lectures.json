@@ -14625,9 +14625,9 @@
     "stage": null,
     "team": null,
     "score": 12.98,
-    "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
+    "score_source": "video-complete",
+    "exact": true,
+    "confidence": "sur",
     "detail": {
       "phases": [
         3.117,
@@ -14636,10 +14636,17 @@
       ],
       "play_time": 12,
       "armes_sjw_vides": true,
-      "sans_score": true
+      "v27": true,
+      "v27_sur": true,
+      "par_t": [
+        107,
+        108,
+        109,
+        110
+      ]
     },
     "notes": [
-      "contrôle BOT : écran BOT illisible (phases, chrono ou Play Time)"
+      "boss non contrôlé"
     ]
   },
   {

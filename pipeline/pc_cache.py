@@ -50,6 +50,9 @@ class Cache:
         cible = self._dossier_videos(format_video) / f"{video_id}{Path(chemin).suffix}"
         try:
             shutil.move(str(chemin), str(cible))
+            for f in cible.parent.glob(f"{video_id}.*"):      # 22/12 : ancien .mp4 608x1080 gardé à côté du .webm 1080p, et repris au passage suivant
+                if f != cible and f.suffix not in EXCLUS:
+                    f.unlink(missing_ok=True)
             return cible
         except OSError:
             return Path(chemin)
