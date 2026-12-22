@@ -390,45 +390,6 @@
     ]
   },
   {
-    "run_id": "bot-2026-12-17-9Kdg4w54C1s",
-    "week": "2026-12-17",
-    "mode": "bot",
-    "channel_id": "UC3c-byo2-3Q0msvNiGlnmmg",
-    "player": "danburrito",
-    "channel": "danburrito",
-    "video_id": "9Kdg4w54C1s",
-    "video_ids": [
-      "9Kdg4w54C1s"
-    ],
-    "published_at": "2026-12-22T02:21:17+01:00",
-    "lang": "en-US",
-    "score": {
-      "total": 16.558,
-      "runs": [
-        16.558
-      ],
-      "unit": "seconds"
-    },
-    "score_source": "debut-fin",
-    "exact": true,
-    "confidence": "sur",
-    "rank": 11,
-    "notes": "boss non contrôlé; lectures instables du même run écartées; écart titre/écran : titre 16.0",
-    "bot_season_week": null,
-    "player_ingame": null,
-    "runs_detail": [
-      {
-        "video_id": "9Kdg4w54C1s",
-        "published_at": "2026-12-22T02:21:17+01:00",
-        "t": 50,
-        "stage": null,
-        "team": null,
-        "score_source": "debut-fin",
-        "exact": true
-      }
-    ]
-  },
-  {
     "run_id": "bot-2026-12-17-Zu6nAZKRKQM",
     "week": "2026-12-17",
     "mode": "bot",
@@ -451,7 +412,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 12,
+    "rank": 11,
     "notes": "boss non contrôlé; lectures instables du même run écartées; écart titre/écran : titre 20.0",
     "bot_season_week": null,
     "player_ingame": null,
@@ -490,7 +451,7 @@
     "score_source": "video-complete",
     "exact": true,
     "confidence": "sur",
-    "rank": 13,
+    "rank": 12,
     "notes": "boss non contrôlé; lectures instables du même run écartées",
     "bot_season_week": null,
     "player_ingame": null,
@@ -529,7 +490,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 14,
+    "rank": 13,
     "notes": "boss non contrôlé; lectures instables du même run écartées",
     "bot_season_week": null,
     "player_ingame": null,
@@ -542,6 +503,45 @@
         "team": null,
         "score_source": "debut-fin",
         "exact": true
+      }
+    ]
+  },
+  {
+    "run_id": "bot-2026-12-17-9Kdg4w54C1s",
+    "week": "2026-12-17",
+    "mode": "bot",
+    "channel_id": "UC3c-byo2-3Q0msvNiGlnmmg",
+    "player": "danburrito",
+    "channel": "danburrito",
+    "video_id": "9Kdg4w54C1s",
+    "video_ids": [
+      "9Kdg4w54C1s"
+    ],
+    "published_at": "2026-12-22T02:21:17+01:00",
+    "lang": "en-US",
+    "score": {
+      "total": 16.0,
+      "runs": [
+        16.0
+      ],
+      "unit": "seconds"
+    },
+    "score_source": "titre",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "score provisoire (titre) : 0:16; chrono incomplet : rang prudent; boss non contrôlé",
+    "bot_season_week": null,
+    "player_ingame": null,
+    "runs_detail": [
+      {
+        "video_id": "9Kdg4w54C1s",
+        "published_at": "2026-12-22T02:21:17+01:00",
+        "t": null,
+        "stage": null,
+        "team": null,
+        "score_source": "titre",
+        "exact": false
       }
     ]
   },

@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-22 16:17 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-22 16:27 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -17,10 +17,11 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : 2qFTXXUryJo · DVSS FF · Results lu (230-289 s) · 200 RC sûr · dark
 - Résumé GB : 3KMIQhfvYmg · SNG · Results lu (490-549 s) · 196 RC sûr · light
 
-- Semaine : 50 en cours (dont 25 pour le PC), 45 terminée(s), 209 rejetée(s)
+- Semaine : 55 en cours (dont 29 pour le PC), 44 terminée(s), 205 rejetée(s)
 - Classements : bot 19, gb 13, poc 3
 
-## À vérifier (7)
+## À vérifier (8)
+- bot · danburrito · 16.0 · 9Kdg4w54C1s · score provisoire (titre) : 0:16; chrono incomplet : rang prudent; boss non contrôlé
 - bot · AWE · 19.923 · IaPWuVwHBLU · score provisoire (titre) : 19.923; boss non contrôlé
 - bot · LATOYA Gaming · 22.416 · ayt6MCQovz0 · score provisoire (titre) : 22.416; boss non contrôlé
 - bot · LOST AJ · 22.934 · 9UwDG-D2oeI · boss non contrôlé; BOT ja : temps de jeu non lu
