@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage pc-daily — 2026-12-22 08:00 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-22 08:03 (Paris)
 
 - Top 10 couvert : non (4 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
@@ -13,7 +13,7 @@
 - Résumé GB : 2qFTXXUryJo · DVSS FF · Results lu (230-289 s) · 200 RC à vérifier · final_score relu par gabarits de chiffres
 - Résumé GB : 3KMIQhfvYmg · SNG · Results lu (490-549 s) · 196 RC sûr · light
 
-- Semaine : 29 en cours (dont 4 pour le PC), 44 terminée(s), 198 rejetée(s)
+- Semaine : 30 en cours (dont 5 pour le PC), 43 terminée(s), 198 rejetée(s)
 - Classements : bot 17, gb 13, poc 3
 
 ## À vérifier (16)
