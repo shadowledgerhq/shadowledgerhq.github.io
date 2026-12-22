@@ -4,6 +4,10 @@
 # La barre « sûr » est celle du code, inchangée : seules des images déjà archivées sont relues. Les poussées du bot ne relancent pas de workflow.
 name: Relecture hors ligne des non sûres
 on:
+  # 22/12 : les fusions automatiques sont poussées par le bot GitHub et ne déclenchent aucun `push` : déclencheur workflow_run (comme la veille)
+  workflow_run:
+    workflows: ["Fusion automatique des branches Claude", "Passage de midi", "Passage quotidien"]
+    types: [completed]
   push:
     branches: [main]
     paths: ["docs/essais/ocr/**", "pipeline/**"]
