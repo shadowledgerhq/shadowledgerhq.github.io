@@ -1,114 +1,770 @@
 {
  "semaine": "2026-12-17",
  "alertes": [
-  "9 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
+  "disque : 4.5 Go libres (alerte sous 15 Go)",
+  "2 vidéo(s) reportée(s) au prochain passage (limite 25)",
+  "26 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
   "régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s",
-  "5 vidéo(s) reportée(s) pour les images (limite 25)",
-  "filtre avant téléchargement : 1 vidéo(s) sans mode ni score rejetée(s) sans téléchargement (Rk7CAfFhqCA)",
-  "39 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])"
+  "1 vidéo(s) reportée(s) pour les images (limite 25)"
  ],
  "lectures": [
   {
-   "video_id": "9Kdg4w54C1s",
-   "channel_id": "UC3c-byo2-3Q0msvNiGlnmmg",
-   "channel_title": "danburrito",
-   "published_at": "2026-12-22T01:21:17Z",
-   "lang": "en-US",
-   "mode": "bot",
+   "video_id": "x4gKvSe9vzc",
+   "channel_id": "UCQddimMporJcQnifNpSJIgg",
+   "channel_title": "Son Titan",
+   "published_at": "2026-12-22T14:42:55Z",
+   "lang": "es",
+   "mode": "gb",
    "regles": 21,
    "bot_season_week": null,
    "player_ingame": null,
    "damage": null,
    "gate": null,
    "hunter_mode": null,
-   "t": 50,
+   "t": 510,
    "stage": null,
    "team": null,
-   "score": 16.558,
+   "score": null,
+   "score_source": null,
+   "exact": false,
+   "confidence": "a_verifier",
+   "detail": {
+    "ecran": "combat_sans_chrono",
+    "hud_points": 2203255591,
+    "hud_rage_count": null,
+    "separateur_perdu": false,
+    "elements_hud": [
+     "dark",
+     "dark",
+     "dark"
+    ]
+   },
+   "notes": []
+  },
+  {
+   "video_id": "x4gKvSe9vzc",
+   "channel_id": "UCQddimMporJcQnifNpSJIgg",
+   "channel_title": "Son Titan",
+   "published_at": "2026-12-22T14:42:55Z",
+   "lang": "es",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": 137118200500270,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 814,
+   "stage": null,
+   "team": null,
+   "score": null,
+   "score_source": null,
+   "exact": false,
+   "confidence": "a_verifier",
+   "detail": {
+    "ecran": "combat",
+    "hud_points": 137118200500270,
+    "chrono_hud": 0.89,
+    "separateur_perdu": false,
+    "hud_rage_count": 184,
+    "elements_hud": [
+     "dark",
+     "dark",
+     "dark"
+    ],
+    "t_debut": 570,
+    "t_fin": 814,
+    "elements_hud_par_t": {
+     "570": [
+      "dark",
+      "dark",
+      "dark"
+     ],
+     "650": [
+      "dark",
+      "dark",
+      "dark"
+     ],
+     "810": [
+      "dark",
+      "dark",
+      "dark"
+     ],
+     "798": [
+      "dark",
+      "dark",
+      "dark"
+     ],
+     "802": [
+      "dark",
+      "dark",
+      "dark"
+     ],
+     "804": [
+      "dark",
+      "dark",
+      "dark"
+     ],
+     "806": [
+      "dark",
+      "dark",
+      "dark"
+     ],
+     "808": [
+      "dark",
+      "dark",
+      "dark"
+     ],
+     "814": [
+      "dark",
+      "dark",
+      "dark"
+     ]
+    },
+    "damage_exact": false,
+    "damage_source": "hud"
+   },
+   "notes": [
+    "HUD : Boss Rage Count x184, chrono 0.89"
+   ]
+  },
+  {
+   "video_id": "x4gKvSe9vzc",
+   "channel_id": "UCQddimMporJcQnifNpSJIgg",
+   "channel_title": "Son Titan",
+   "published_at": "2026-12-22T14:42:55Z",
+   "lang": "es",
+   "mode": "gb",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": 137716095870689,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 819.0,
+   "stage": "Hormiga reina",
+   "team": null,
+   "score": 209,
    "score_source": "debut-fin",
    "exact": true,
    "confidence": "sur",
    "detail": {
-    "phases": [
-     5.066,
-     8.986,
-     16.558
+    "damage_exact": true,
+    "play_time": "03:00",
+    "new_record": false,
+    "player_score": 7443950468511,
+    "hunter_ranks": [
+     65954941973693,
+     null,
+     69994941373699,
+     null,
+     null,
+     null
     ],
-    "play_time": 16,
-    "armes_sjw_vides": true,
-    "v27": true,
-    "v27_sur": true,
+    "hunter_ranks_lus": 2,
+    "n_images": 17,
+    "successor_score": null,
+    "successeur_present": false,
+    "gabarits": {
+     "player_score": [
+      43950468511,
+      443950468511,
+      17443950468511
+     ],
+     "hunter_rank_1": [
+      941373693,
+      16220431143073,
+      65954941373693
+     ],
+     "final_score": [
+      137716095870689
+     ],
+     "successor_score": [
+      16220431143073
+     ],
+     "hunter_rank_3": [
+      3693,
+      54941373693,
+      65954941373693
+     ]
+    },
+    "duree_video_s": 828,
+    "votes": {
+     "stage": [
+      [
+       "Hormiga reina",
+       17
+      ]
+     ],
+     "final_score": [
+      [
+       137716095870689,
+       16
+      ]
+     ],
+     "rage_count": [
+      [
+       209,
+       16
+      ]
+     ],
+     "play_time": [
+      [
+       "03:00",
+       16
+      ]
+     ],
+     "hunter_rank_1": [
+      [
+       16220431143073,
+       2
+      ],
+      [
+       65954941973693,
+       6
+      ],
+      [
+       65954941373693,
+       3
+      ]
+     ],
+     "player_score": [
+      [
+       17443950468511,
+       1
+      ],
+      [
+       443950468511,
+       1
+      ],
+      [
+       7443950468511,
+       12
+      ]
+     ],
+     "hunter_rank_3": [
+      [
+       69994941373699,
+       1
+      ]
+     ]
+    },
+    "rc_images": 16,
+    "final_images": 16,
+    "rc_t": {
+     "209": 819.0
+    },
+    "sequence": {
+     "rage_count": [
+      [
+       819.0,
+       209
+      ],
+      [
+       819.5,
+       209
+      ],
+      [
+       820,
+       209
+      ],
+      [
+       820.5,
+       209
+      ],
+      [
+       821,
+       209
+      ],
+      [
+       821.5,
+       209
+      ],
+      [
+       822,
+       209
+      ],
+      [
+       822.5,
+       209
+      ],
+      [
+       823,
+       209
+      ],
+      [
+       823.5,
+       209
+      ],
+      [
+       824,
+       209
+      ],
+      [
+       824.5,
+       209
+      ],
+      [
+       825,
+       209
+      ],
+      [
+       825.5,
+       209
+      ],
+      [
+       826,
+       209
+      ],
+      [
+       826.5,
+       209
+      ]
+     ],
+     "final_score": [
+      [
+       819.0,
+       137716095870689
+      ],
+      [
+       819.5,
+       137716095870689
+      ],
+      [
+       820,
+       137716095870689
+      ],
+      [
+       820.5,
+       137716095870689
+      ],
+      [
+       821,
+       137716095870689
+      ],
+      [
+       821.5,
+       137716095870689
+      ],
+      [
+       822,
+       137716095870689
+      ],
+      [
+       822.5,
+       137716095870689
+      ],
+      [
+       823,
+       137716095870689
+      ],
+      [
+       823.5,
+       137716095870689
+      ],
+      [
+       824,
+       137716095870689
+      ],
+      [
+       824.5,
+       137716095870689
+      ],
+      [
+       825,
+       137716095870689
+      ],
+      [
+       825.5,
+       137716095870689
+      ],
+      [
+       826,
+       137716095870689
+      ],
+      [
+       826.5,
+       137716095870689
+      ]
+     ]
+    },
     "par_t": [
-     50,
-     51
-    ]
+     [
+      818.5,
+      {
+       "stage": "Hormiga reina"
+      }
+     ],
+     [
+      819.0,
+      {
+       "stage": "Hormiga reina",
+       "final_score": 137716095870689,
+       "rage_count": 209,
+       "play_time": "03:00",
+       "hunter_rank_1": 16220431143073
+      }
+     ],
+     [
+      819.5,
+      {
+       "stage": "Hormiga reina",
+       "player_score": 17443950468511,
+       "final_score": 137716095870689,
+       "rage_count": 209,
+       "play_time": "03:00",
+       "hunter_rank_1": 65954941973693
+      }
+     ],
+     [
+      820,
+      {
+       "stage": "Hormiga reina",
+       "player_score": 443950468511,
+       "final_score": 137716095870689,
+       "rage_count": 209,
+       "play_time": "03:00"
+      }
+     ],
+     [
+      820.5,
+      {
+       "stage": "Hormiga reina",
+       "player_score": 7443950468511,
+       "final_score": 137716095870689,
+       "rage_count": 209,
+       "play_time": "03:00",
+       "hunter_rank_1": 65954941373693
+      }
+     ],
+     [
+      821,
+      {
+       "stage": "Hormiga reina",
+       "final_score": 137716095870689,
+       "rage_count": 209,
+       "play_time": "03:00"
+      }
+     ],
+     [
+      821.5,
+      {
+       "stage": "Hormiga reina",
+       "player_score": 7443950468511,
+       "final_score": 137716095870689,
+       "rage_count": 209,
+       "play_time": "03:00",
+       "hunter_rank_1": 65954941373693
+      }
+     ],
+     [
+      822,
+      {
+       "stage": "Hormiga reina",
+       "player_score": 7443950468511,
+       "final_score": 137716095870689,
+       "rage_count": 209,
+       "play_time": "03:00",
+       "hunter_rank_1": 65954941973693
+      }
+     ],
+     [
+      822.5,
+      {
+       "stage": "Hormiga reina",
+       "player_score": 7443950468511,
+       "final_score": 137716095870689,
+       "rage_count": 209,
+       "play_time": "03:00",
+       "hunter_rank_1": 65954941973693
+      }
+     ],
+     [
+      823,
+      {
+       "stage": "Hormiga reina",
+       "player_score": 7443950468511,
+       "final_score": 137716095870689,
+       "rage_count": 209,
+       "play_time": "03:00",
+       "hunter_rank_1": 65954941973693
+      }
+     ],
+     [
+      823.5,
+      {
+       "stage": "Hormiga reina",
+       "player_score": 7443950468511,
+       "final_score": 137716095870689,
+       "rage_count": 209,
+       "play_time": "03:00",
+       "hunter_rank_1": 65954941973693
+      }
+     ],
+     [
+      824,
+      {
+       "stage": "Hormiga reina",
+       "player_score": 7443950468511,
+       "final_score": 137716095870689,
+       "rage_count": 209,
+       "play_time": "03:00",
+       "hunter_rank_1": 65954941973693
+      }
+     ],
+     [
+      824.5,
+      {
+       "stage": "Hormiga reina",
+       "player_score": 7443950468511,
+       "final_score": 137716095870689,
+       "rage_count": 209,
+       "play_time": "03:00"
+      }
+     ],
+     [
+      825,
+      {
+       "stage": "Hormiga reina",
+       "player_score": 7443950468511,
+       "final_score": 137716095870689,
+       "rage_count": 209,
+       "play_time": "03:00"
+      }
+     ],
+     [
+      825.5,
+      {
+       "stage": "Hormiga reina",
+       "player_score": 7443950468511,
+       "final_score": 137716095870689,
+       "rage_count": 209,
+       "play_time": "03:00",
+       "hunter_rank_1": 16220431143073,
+       "hunter_rank_3": 69994941373699
+      }
+     ],
+     [
+      826,
+      {
+       "stage": "Hormiga reina",
+       "player_score": 7443950468511,
+       "final_score": 137716095870689,
+       "rage_count": 209,
+       "play_time": "03:00",
+       "hunter_rank_1": 65954941373693
+      }
+     ],
+     [
+      826.5,
+      {
+       "stage": "Hormiga reina",
+       "player_score": 7443950468511,
+       "final_score": 137716095870689,
+       "rage_count": 209,
+       "play_time": "03:00"
+      }
+     ]
+    ],
+    "t_debut": 818.5,
+    "t_fin": 826.5,
+    "elements_hud_images": [
+     [
+      "dark",
+      "dark",
+      "dark"
+     ],
+     [
+      "dark",
+      "dark",
+      "dark"
+     ],
+     [
+      "dark",
+      "dark",
+      "dark"
+     ],
+     [
+      "dark",
+      "dark",
+      "dark"
+     ],
+     [
+      "dark",
+      "dark",
+      "dark"
+     ],
+     [
+      "dark",
+      "dark",
+      "dark"
+     ],
+     [
+      "dark",
+      "dark",
+      "dark"
+     ],
+     [
+      "dark",
+      "dark",
+      "dark"
+     ],
+     [
+      "dark",
+      "dark",
+      "dark"
+     ],
+     [
+      "dark",
+      "dark",
+      "dark"
+     ],
+     [
+      "dark",
+      "dark",
+      "dark"
+     ],
+     [
+      null,
+      null,
+      null
+     ]
+    ],
+    "elements_hud": [
+     "dark",
+     "dark",
+     "dark",
+     "dark",
+     "dark",
+     "dark",
+     "dark",
+     "dark",
+     "dark",
+     "dark",
+     "dark",
+     "dark",
+     "dark",
+     "dark",
+     "dark",
+     "dark",
+     "dark",
+     "dark",
+     "dark",
+     "dark",
+     "dark",
+     "dark",
+     "dark",
+     "dark",
+     "dark",
+     "dark",
+     "dark",
+     "dark",
+     "dark",
+     "dark",
+     "dark",
+     "dark",
+     "dark"
+    ],
+    "hud_rage_count": 184
    },
    "notes": [
-    "boss non contrôlé",
-    "lectures instables du même run écartées",
-    "écart titre/écran : titre 16.0"
+    "lecture fusionnée (17 images)",
+    "contrôle sans Hunter Rank",
+    "Hunter Rank incohérents ignorés (HUD)"
    ]
   }
  ],
  "processed": {
-  "9Kdg4w54C1s": {
+  "x4gKvSe9vzc": {
    "week": "2026-12-17",
-   "channel_id": "UC3c-byo2-3Q0msvNiGlnmmg",
-   "published_at": "2026-12-22T01:21:17Z",
+   "channel_id": "UCQddimMporJcQnifNpSJIgg",
+   "published_at": "2026-12-22T14:42:55Z",
    "first_seen": "2026-12-22",
    "updated_at": "2026-12-22",
-   "last_tri": 3,
+   "last_tri": 4,
    "status": "termine",
    "modes": [
-    "bot"
+    "gb"
    ],
    "pc_needed": false,
    "regles": 21,
    "pc": {
-    "sous_titres": "inutile",
     "tri2": "fait",
     "image_taille": [
-     1280,
-     720
+     1920,
+     1080
     ],
     "ecran_jeu": true,
-    "hud_suite": [],
-    "bot_suite": [
-     51
+    "hud_suite": [
+     814
     ],
+    "bot_suite": [],
     "palier_suite": [],
-    "results_lus": [],
+    "results_lus": [
+     [
+      820,
+      826
+     ]
+    ],
+    "fin_dense": true,
     "hud_amont": [],
     "tri3": "fait",
     "date": "2026-12-22",
-    "tri4": "inutile"
+    "tri4": "fait"
    }
   }
  },
  "fichiers_logs_ocr": [
-  "9Kdg4w54C1s_recherche_50_bot.txt",
-  "9Kdg4w54C1s_recherche_51_bot.txt",
-  "9Kdg4w54C1s_recherche_52_bot.txt",
-  "9Kdg4w54C1s_recherche_53_bot.txt",
-  "9Kdg4w54C1s_recherche_54_bot.txt",
-  "9Kdg4w54C1s_recherche_55_bot.txt",
-  "9Kdg4w54C1s_recherche_56_bot.txt",
-  "9Kdg4w54C1s_recherche_57_bot.txt",
-  "9Kdg4w54C1s_recherche_58_bot.txt",
-  "9Kdg4w54C1s_tri3_51_bot.txt",
-  "9Kdg4w54C1s_tri3_53_bot.txt",
-  "9Kdg4w54C1s_tri3_55_bot.txt",
-  "9Kdg4w54C1s_tri3_57_bot.txt"
+  "x4gKvSe9vzc_recherche_818.txt",
+  "x4gKvSe9vzc_recherche_819.txt",
+  "x4gKvSe9vzc_recherche_820.txt",
+  "x4gKvSe9vzc_recherche_820_gb_results_partiel.txt",
+  "x4gKvSe9vzc_recherche_821.txt",
+  "x4gKvSe9vzc_recherche_821_gb_results_partiel.txt",
+  "x4gKvSe9vzc_recherche_822.txt",
+  "x4gKvSe9vzc_recherche_822_gb_results_partiel.txt",
+  "x4gKvSe9vzc_recherche_823.txt",
+  "x4gKvSe9vzc_recherche_823_gb_results_partiel.txt",
+  "x4gKvSe9vzc_recherche_824.txt",
+  "x4gKvSe9vzc_recherche_824_gb_results_partiel.txt",
+  "x4gKvSe9vzc_recherche_825.txt",
+  "x4gKvSe9vzc_recherche_825_gb_results_partiel.txt",
+  "x4gKvSe9vzc_recherche_826.txt",
+  "x4gKvSe9vzc_recherche_826_gb_results_partiel.txt",
+  "x4gKvSe9vzc_suite_hud_815_gb_combat_incertain.txt",
+  "x4gKvSe9vzc_tri3_798_gb_combat_incertain.txt",
+  "x4gKvSe9vzc_tri3_804_gb_combat_incertain.txt",
+  "x4gKvSe9vzc_tri3_806_gb_combat_incertain.txt",
+  "x4gKvSe9vzc_tri3_808_gb_combat_incertain.txt",
+  "x4gKvSe9vzc_tri3_810_gb_combat_incertain.txt",
+  "x4gKvSe9vzc_tri3_814_gb_combat_incertain.txt",
+  "x4gKvSe9vzc_tri3_818_gb_combat_incertain.txt",
+  "x4gKvSe9vzc_tri3_820_gb_results_partiel.txt",
+  "x4gKvSe9vzc_tri3_822_gb_results_partiel.txt",
+  "x4gKvSe9vzc_tri3_824_gb_results_partiel.txt",
+  "x4gKvSe9vzc_tri3_826_gb_results_partiel.txt",
+  "x4gKvSe9vzc_tri4_510_gb_combat_incertain.txt",
+  "x4gKvSe9vzc_tri4_640_gb_combat_incertain.txt",
+  "x4gKvSe9vzc_tri4_650_gb_combat_incertain.txt",
+  "x4gKvSe9vzc_tri4_700_gb_combat_incertain.txt",
+  "x4gKvSe9vzc_tri4_810_gb_combat_incertain.txt"
  ],
  "textes_recherche": {
-  "9Kdg4w54C1s_recherche_50_bot.txt": "Results © Play Time 00:16\nHobgoblin Leade ‘> | eo Lo7VN\n* a ‘\nPhase 1 10:05.061 ~— ya\nZ\nPhase 2 00:08: f 7 - om dai\nPhase 3 00:16,558 . 4\n\\ =\naa rr\non % a ¢ I\naie a\n® “danburrito —— C= =e\n| ©0016558 7 ~ ae |\n",
-  "9Kdg4w54C1s_recherche_51_bot.txt": "Hobgoblin Leader \\ al ~~\n“ ~S . ys %\nPhase 1 0:05.06 = y) a\nZ = As\n\nPhase 2 00\n\nPhase 3 00:16.558 . 4\n\n\\ >»\n=r & hf\n",
-  "9Kdg4w54C1s_recherche_52_bot.txt": "Dineciilec © Play Time 00:16\nHobgoblin Leader ke e ~<\n%, w\nx 4\nPhase 1 ‘ 00:05.066 AZ\nPhase 2 00:0 6 a . my\nPhase 3 00:16.558 Y =\n‘ »~\nmy '\n| 00:16.558 ota @ |\nPaceElv ee « oF\n| © 00:16.673 ae\n",
-  "9Kdg4w54C1s_recherche_53_bot.txt": "Dac - @ Play Time 00:16\n\nHobgoblin Leade oe “ ,\n~~ SS P \\x w\n\nPhase 1 00:05.066 A -\n\nPhase 2 00:08 -— »\nPhase 3 00:16.558 , v3\n\n. »\n7 ) & | .\nil -\n\n| 7 © 00:16.558 Nua a |\n\nPaceElv er ° ore Cf :\n\n© 00:16.679 ees ein\nRetry Exit\n",
-  "9Kdg4w54C1s_recherche_54_bot.txt": "— ‘ wet @ Play Time 00:16\nHobgoblin Leader a ~~ .\n*, PX &\nPhase 1 00:05.066 T= \"4 ail\nPhase 2 00:0 f “ o -\nPhase 3 00:16.558 Y\n. 7 ~\nead 1 & {\nry ia\n\n$$$ S$ as,\n\ndanburrito oa oO ap oe ae\n| 7 00:16.558 & : Ree af\npacce IS CG ors :\n| © 00:16.679 oaks ek) Retry Exit\n",
-  "9Kdg4w54C1s_recherche_55_bot.txt": "mami - ia\nHobgoblin Leader co we\n: , Ae &\nPhase 1 00:05.06 in ; Zz\nPhase 2 00:0! p , - = -\nPhase 3 00:16.558 . y =\n: ~\n\"\\_ a\neS C % | Battle\ndanburrito OSaR OA cogs | ee a\n/ 7 © 00:16.558 a reg |\nPaceElv eo % ogn es\n| © 00:16.679 Rahs “ha ee\nRetry Exit\n",
-  "9Kdg4w54C1s_recherche_56_bot.txt": "lac tec | © Play Time 00:16\n¢ 1 Leader mis a Pa .\nVat N\nHobgoblin Leader ek \\\n~ “I Aa &\nPhase 1 00:05.066 7 ~~\n/ Z\nPhase 2 00:08 _— »\nPhase 3 00:16.558 ‘ Ys\n\" ~\n\\ ‘ ‘\n= =\n= =. Battle\ndanburrito oO RB OBER O po 4 a\n| © 00:16.558 Nt ; |\n| PaceElv oR ie Ce ,\n© 00:16.679 oaks sits\n— Retry Exit\n",
-  "9Kdg4w54C1s_recherche_57_bot.txt": "Rac aS ‘ @ Play Time 00:16\na CP\nHobgoblin Leade AN XY \\\n2 A> w\nPhase 1 00:05.066 d —~ ae\nPhase 2 00:08 _— »\nPhase 3 00:18.558 Y =\n~\nag 7 > {\nil -\n7 © 00:16.558 ai reg ¢\n|* veel oR Se Cf :\n00:16.679 oaks lai\n— Retiy Exit\n",
-  "9Kdg4w54C1s_recherche_58_bot.txt": "—— | = © Play Time 00:16\nvleader TC ~\nHobgoblin Leader ’ aaN\n= 5 N aw w\nPhase 1 00:05.068 —) \\ al\n, F = e al\nPhase 2 00:08.986 :\nPhase 3 00:16.558 Ys\n. é\n' t\n| 7 © 00:16.558 ee Cs id\nPaceElv Ka ie v 7\n© 00:16.679 oes ee) Retty Exit\n"
+  "x4gKvSe9vzc_recherche_818.txt": "‘ \\ fi: Tiempo de progre ‘\n\\\n% : iF ”\nSe han registrado,tus puntos.\n7 ET) § ey ay :\n5 i __ 1 =—— Ty eh SY,\nhae. 7 f “| S <7 al 7 *\n",
+  "x4gKvSe9vzc_recherche_819.txt": "- \\\nPuntuacion del jugador w\n1 ,\nLS\n\nPuntuaci6n de sucesor ms _ = =\nr WT} . , rw _ ——\ncs Jee a xaos ee\n\nbb 4 | j dee ~ | S\n\nRango de cazador { x ‘a ) scan iA ~— —_—\na i/ og\n\n<> ie 85,954.941,791693 y, : - la cf, ‘\n\nJ ¢\naD ? ——\nRe) 4 _ a\nil ea a :\n\n2\" 6 WW Veereeoet ¥\n= A Hy wal —_ Halt -aqul para continuar.\n\n, j gi Puntuacién final Conteo de ira ef J\n—, 4 =\n\nAB) i 137,716,095,870,689 209 Y\n\nReintentar Salir\n",
+  "x4gKvSe9vzc_recherche_820.txt": "d 5 = —\nPuntuaci6n del jugador \\ —\nPuntuacién de sucesor ° ys fi) = :\n™ 4 ror ‘ Ae 7 =\nRango de cazador b/ Cy, A? e >> — —\nr Wes : 1\n<1 sei 85,954,941.373,899 < qx 4\n= Nf :\n4 3) Gee 7 —\n\" \\ 4 x Puntuacién final Conteo de ira Q) BG\nia ad” acho 137,716,095,870,689 209\n2026-12-22 13-27-13 xe sO) sz > oe«ve -\n",
+  "x4gKvSe9vzc_recherche_820_gb_results_partiel.txt": "Puntuaci6n del jugador 4 =\na : / | | —2\nPuntuaci6n de sucesor a > Mie a —\nRango de cazador \\ Ww Ves \\ a ————\nr Wee . »\\\nOe a oak\nAP 3h) te > ~\\ >\nme \" =\n\"2 IN p Pe, Puntuacién final Conteo de ira 2?) B\nAE sai 737,716,095,870,689 209\nReintentar Salir\n",
+  "x4gKvSe9vzc_recherche_821.txt": "” , 7 |\nPuntuaci6n del jugador \\ _\nPuntuacién de sucesor ys Am 2 :\nWH my \\ ( iy ~< * \"\n. X a yf \\ o~ __\nRango de cazador b/ cy vies \\ , > NN - SS\nr W t x 7 - q\n<> Nagy’ 85954941473 693 i — Lx ae |\nin “eae a» 5 . Be “As y\nbE NY Z pause Sgn! Conteo de ira Q) eA\n. aS 137,716,095,870,689 209\n2026-12-22 13-27-13 xe oO) ar as ees =\n",
+  "x4gKvSe9vzc_recherche_821_gb_results_partiel.txt": "7 ’ , A\nPuntuaci6n del jugador \\ —\nPuntuaci6n de sucesor ys Am Zi -\nWe uy ¥ Ben - a —\nRango de cazador b/ cy hey F > Ss — SS\nr W t x 7 - q\n<1) ey. 85.954,941,373693 i —< La “4\nBS oe , ——\nee. Pera\n2 Z x pause Sogn! Conteo de ira Q) eA\nCSS 137,716,095,870,689 209\n2026-12-22 13-27-13 xe 2) sr ® oe vg =\n",
+  "x4gKvSe9vzc_recherche_822.txt": "Q@ © reproductor mitimedta - 0 x\n/ Ti d H\nveal  ~% 4 VE iempo de progreso 03:00\n: ; y a]\nPuntuaci6n del jugador \\ —\nyy iS\nPuntuaci6n de sucesor ] ys Pag a Zz =\nBs 4 Aon A ; <a / >—\nRango de cazador b/ Cy, Vis ‘ g >> N ————\n7 Wes [ = aX |\nVoy 65,954,941,379;693 7 = 5\n| ei Lp ) :\nit Py —4/ a= oN a, \\ em 4\nom | - P — eye, af\n‘ N 4 Puntuacion final Conteo de ira @\n> ie —_ —_— - $8\na Sl iii 137,716,095,870,689 209\n2026-12-22 13-27-13 xe TO are oes ~\n",
+  "x4gKvSe9vzc_recherche_822_gb_results_partiel.txt": "QD © reproductor mutimedta - 0 x\na - ; rd he Tiempo de progreso 03:00\né ; f 7]\nPuntuaci6n del jugador \\ —\nPuntuaci6n de sucesor ] ys Abin Zz =\n= ST y 0 ie _ Can\n™ A. ro y ht — >,\nRango de cazador iS, Vis ‘ : >> N ——\nr Tes [ _ TX ,\n. 65,954,941,373/693 7 +b = 5\nei) Se ’ ) 4 :\ni Ph > 4 a EN -\ni ry =f) n= S—\\ \\-— 4\n¢ Ss a Puntuacion final Conteo de ira @\ni a — — a $B\nSS 137,716,095,870,689 209\n2026-12-22 13-27-13 xe oO) are oes ~\n",
+  "x4gKvSe9vzc_recherche_823.txt": "QD © heprocuctor mutimedts - 0 x\n/ Ti di i:\n— 7 VE iempo de progreso 13:00\n’ é , / |\nPuntuaci6n del jugador \\ —\nPuntuacién de sucesor yS, \\ Za\nBs wl & re » d . Se ———,\nRango de cazador \\ if ? Vis » | F > S — —\nwy 85,954,941,373693 My i . ;\n| ei 4; ;\nPa a J y =\nip “ V4 —>, é : «\n= = - ON Se a ae “Negiat i\nei \\N 3% meus 'Siin=! Conteo de ira @ (ef\nSS 187,716,095,870,689 209\n2026-12-22 13-27-13 xD >» er ® oe«va~\n",
+  "x4gKvSe9vzc_recherche_823_gb_results_partiel.txt": "Q@ © reproductor mitimedta - 0 x\n’ Ti d H\nvag es 4 f @© Tiempo de progreso 03:00\n7. ‘ , y a]\nPuntuaci6n del jugador \\ —\nPuntuaci6n de sucesor ys “Zz Za\n= =, ; ST (Aina _ al\nRango de cazador \\ if ? Vis » | F > S — —\nr Were _ \\\n<> wy 65.954,941,973.693 Wa ‘a aX i .\nbs = ~ \\ y * r\ni y Pi - 4 A ot “a ~ ail\n3 q j7 ‘ . , , re \\\na | us ~ ao. / , ’\nBe Q Z% Puntuacion final Conteo de ira @\nSS 137,716,095,870,689 209\n2026-12-22 13-27-13 x Oe >» er ® eee ~\n",
+  "x4gKvSe9vzc_recherche_824.txt": "Q © reprosuctor matimecia - 0 x\n‘ Ti di E\n— 4 fe lempo de progreso 03:00\n: ‘ , y 77>\nPuntuaci6n del jugador \\ —_\n|\nPuntuaci6n de sucesor a 4 : Wi os =\n6,220 y vi} As; (ea ———. ee\n_ / | 6 ta #4 .\nRango de cazador \\ w/ y . \\ ipa ey ey .\n[” ee f Z. . ) \\\n7 ,\n‘ Aan ; ¥ :\n| oO Puntuaci6n final Conteo deira @ GS\nAS 137,716,095,870,689 209 vy\n2026-12-2213-27-13 x WoO) s > 8 aes ~\n",
+  "x4gKvSe9vzc_recherche_824_gb_results_partiel.txt": "Q © reprosuctor matimecia - 0 x\n— ‘ 4 fe Tiempo de progreso 03:00\n’ é ; y 77>\nPuntuaci6n del jugador \\ —_\n|\nPuntuaci6n de sucesor a 4 : Wi os =\nRango de cazador \\ w/ y . \\ ipa ey ey .\nr 4 N \\ :\nSy hy |\n#| J = P~ ~ -\nV ak ie :\na | Puntuaci6n final Conteo deira @ GS\nASD iii et 137,716,095,870,689 209 Y\n2026-12-2213-27-13 x WoO) s > 8 aes ~\n",
+  "x4gKvSe9vzc_recherche_825.txt": "— ‘ 4 fe Tiempo de progreso 03:00\nPuntuaci6n del jugador \\ —_\n3\n—— sucesor a yS yf ri, =\nRY i,\nRango de cazador Cv / WT ‘ aug Pa —— =a\nOy ay [SERA ee\n34 BD ’ hi Pw Or i 2 ew”\n“§ Cea oe\n= v) 7 Puntuaci6n final Conteo de ira @\nAu ee &\n1) 37,716,095,870,689 209\n2026-12-2213-27-13 x WoO) s > 8 Bc aAge\n",
+  "x4gKvSe9vzc_recherche_825_gb_results_partiel.txt": "Q © reprosuctor matimecia - 0 x\n‘ Ti d I\n— 4 fe lempo de progreso 13:00\n’ é ; / |\nPuntuaci6n del jugador \\ —_\nLew 7469,950,468,51 ;\nPuntuaci6n de sucesor a 4 : Wi os =\n6,220 y ) As; (ea — ee\nBe la | @ ~~ = >\nRango de cazador \\ w/ 7 : \\ ipa ey ey .\n[” Ce f Z. . ) \\\n<. baa ax 4 ™ ~ Ta-~—-\nv. . 5 ; Py Ml ga | ®< 2. Dee. F\n’ I ag .. oa ~ ; eS M4 t\ne om) - £ S 2 a nal | id\n2 ain y\nFF PE Puntuaci6n final Conteo de ira @ GS\nA ei eit 137,716,095,870,689 209 vy\n2026-12-22 13-27-13 x KH TA sre eoaac\n",
+  "x4gKvSe9vzc_recherche_826.txt": "QD © heprocuctor mutimedts - 0 x\n; Ti di K\n— 4 f © Tiempo de progreso 03:00\nL , ’ / |\nPuntuaci6n del jugador \\ —\nPuntuacién de sucesor ot \\ z=\nRango de cazador b/ ; Vis ‘Ss P > . — -\n= —_65,954,941,973 1693 a 7 ‘ - ‘\nFi 4 CS = ~ SS\n¢ i Pi i> 4 a a _ ~\n‘fl Lp LO ———<<— 2. me \\ ngs\nay an ©. a! Pa 7, Sead v\ni= ee Rad Za .\nFa\\\\ Sy:\nF ’ 7 y Puntuacién final Conteo de ira @ ef\nLSE aa elt de 187,716,095,870,689 209 d\n2026-12-22 13-27-13 xD >» am & oe«va~\n",
+  "x4gKvSe9vzc_recherche_826_gb_results_partiel.txt": ", = 4\n\nPuntuaci6n del jugador \\ =\nPuneuee ae , ai 4 ‘ Y hy)\nRango de cazador \\ Ww ps \\ fag re ~—\nox a Ty) A ee\n\naa ‘ > x ne\ny a iD \\ tz 22 es 5.) Coney,\n( bf . ».. _— ~~ i | 1 A i \\ ¥ é\n; by y if tj \\ ai Conteo de ira 2\nreve ginseng)\n\nmasz soe gue Go ape\n"
  }
 }
