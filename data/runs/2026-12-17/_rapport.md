@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-22 02:45 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-22 08:03 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -15,15 +15,14 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Sous-titres en attente : 8 avant la règle → 2 après (6 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Relectures posées (règles plus anciennes, top 10 provisoire sans Results lu) : rBjpPz-vxUs (manuelle), XA92VSDkb7w (manuelle), YSRX0x-tGa0 (manuelle), E3zOkiBGZxs (manuelle), UHQGFrt-HzE (manuelle), 9HA0Wl0BOmY (manuelle), Zu6nAZKRKQM (manuelle), 9JjZfUx-WCI (manuelle)
 
-- Semaine : 26 en cours (dont 0 pour le PC), 48 terminée(s), 197 rejetée(s)
-- Classements : bot 17, gb 14, poc 3
+- Semaine : 30 en cours (dont 5 pour le PC), 43 terminée(s), 198 rejetée(s)
+- Classements : bot 17, gb 13, poc 3
 
-## À vérifier (18)
+## À vérifier (16)
 - bot · aaaaaaaaaaaa · 13.491 · E3zOkiBGZxs · boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
 - bot · 𐐂露依Rui ルイ 𐐚 · 13.651 · xjj7qO82Gcc · boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
 - bot · 리히온 · 13.0 · 4-wVIHALUc0 · score provisoire (titre) : 13초; chrono incomplet : rang prudent; boss non contrôlé
 - bot · MOBgame · 13.0 · SJGCu1iH6W8 · score provisoire (titre) : 13秒; chrono incomplet : rang prudent; boss non contrôlé
-- bot · Yuta · 14.151 · UHQGFrt-HzE · score provisoire (titre) : 14.151 sec; boss non contrôlé
 - bot · SNG · 15.101 · XA92VSDkb7w · score provisoire (titre) : 15,101s; boss non contrôlé
 - bot · Keos · 16.0 · WpZJOGbdQ2Y · score provisoire (titre) : 16 seconds; chrono incomplet : rang prudent; boss non contrôlé
 - bot · AWE · 19.923 · IaPWuVwHBLU · score provisoire (titre) : 19.923; boss non contrôlé
@@ -31,7 +30,6 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - bot · LOST AJ · 22.934 · 9UwDG-D2oeI · boss non contrôlé; BOT ja : temps de jeu non lu
 - bot · Raksefon · 22.0 · Mn7FOktdS7A · score provisoire (description) : 22 sec; chrono incomplet : rang prudent; boss non contrôlé
 - gb · RaidenShadow · 302 · BrD0Ha2r4Ao · écart OCR zone/image : rage_count; écart OCR zone/image : stage; RC rejeté du vote (hors courbe dégâts, attendu ≈ 155) : 158; lecture fusionnée (7 images); conflit de lecture : hunter_rank_3; RC incohérent avec les dégâts : lu 158, attendu ≈ 155; RC de la zone amputé du 1er chiffre : texte entier retenu; final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 2856880923085 (1 combinaison exacte); lecture fusionnée (4 images); RC incohérent avec les dégâts : lu 144, attendu ≈ 140; élément associé titre + chasseurs
-- gb · The Phoenix Domain · 247 · 3nJb48u-fZE · score provisoire (description) : 247 RC; une seule run trouvée
 - gb · DVSS FF · 200 · 2qFTXXUryJo · écart OCR zone/image : rage_count; final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 84440597483708 (3 combinaisons exactes); lecture fusionnée (10 images); RC cohérent avec les dégâts (attendu ≈ 200); boss différent : Reine des fourmis; une seule run trouvée
 - gb · HS Retro Gaming · 27 · OYteO8qlvO0 · écart OCR zone/image : player_score; écart OCR zone/image : final_score; RC rejeté du vote (inférieur au RC du HUD 20) : 7; RC de la zone amputé du 1er chiffre : texte entier retenu; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; lecture fusionnée (5 images); conflit de lecture : hunter_rank_1; une seule run trouvée
 - poc · Kiyooo · 18000000 · en_FV2u_AyE · palier du titre : rang prudent
