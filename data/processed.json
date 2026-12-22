@@ -26355,11 +26355,11 @@
     "first_seen": "2026-12-20",
     "updated_at": "2026-12-22",
     "last_tri": 4,
-    "status": "en_cours",
+    "status": "termine",
     "modes": [
       "bot"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "pc": {
       "tri2": "fait",
@@ -26372,11 +26372,13 @@
       "palier_suite": [],
       "results_lus": [],
       "hud_amont": [],
-      "tri3": "a_faire",
-      "date": "2026-12-20",
-      "tri4": "a_faire",
+      "tri3": "fait",
+      "date": "2026-12-22",
+      "tri4": "fait",
       "rotation": "absent",
-      "rotation_version": 11
+      "rotation_version": 11,
+      "bot_suite": [],
+      "balayage_bot": true
     },
     "relecture": "2026-12-22",
     "relecture_manuelle": 19
