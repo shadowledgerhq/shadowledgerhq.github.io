@@ -507,6 +507,45 @@
     ]
   },
   {
+    "run_id": "bot-2026-12-17-9UwDG-D2oeI",
+    "week": "2026-12-17",
+    "mode": "bot",
+    "channel_id": "UC0-FmfncaRF6ma6XeHuQIxw",
+    "player": "LOST AJ",
+    "channel": "LOST AJ",
+    "video_id": "9UwDG-D2oeI",
+    "video_ids": [
+      "9UwDG-D2oeI"
+    ],
+    "published_at": "2026-12-19T12:55:36+01:00",
+    "lang": "hi",
+    "score": {
+      "total": 22.934,
+      "runs": [
+        22.934
+      ],
+      "unit": "seconds"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 14,
+    "notes": "boss non contrôlé",
+    "bot_season_week": null,
+    "player_ingame": null,
+    "runs_detail": [
+      {
+        "video_id": "9UwDG-D2oeI",
+        "published_at": "2026-12-19T12:55:36+01:00",
+        "t": 416,
+        "stage": null,
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true
+      }
+    ]
+  },
+  {
     "run_id": "bot-2026-12-17-hCveF6n9bcU",
     "week": "2026-12-17",
     "mode": "bot",
@@ -529,7 +568,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 14,
+    "rank": 15,
     "notes": "boss non contrôlé; lectures instables du même run écartées",
     "bot_season_week": null,
     "player_ingame": null,
@@ -542,6 +581,45 @@
         "team": null,
         "score_source": "debut-fin",
         "exact": true
+      }
+    ]
+  },
+  {
+    "run_id": "bot-2026-12-17-SJGCu1iH6W8",
+    "week": "2026-12-17",
+    "mode": "bot",
+    "channel_id": "UCxh6JiQJrR7B7vCWZETe08A",
+    "player": "MOBgame",
+    "channel": "MOBgame",
+    "video_id": "SJGCu1iH6W8",
+    "video_ids": [
+      "SJGCu1iH6W8"
+    ],
+    "published_at": "2026-12-20T09:00:27+01:00",
+    "lang": "ja",
+    "score": {
+      "total": 13.0,
+      "runs": [
+        13.0
+      ],
+      "unit": "seconds"
+    },
+    "score_source": "titre",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "score provisoire (titre) : 13秒; chrono incomplet : rang prudent; boss non contrôlé",
+    "bot_season_week": null,
+    "player_ingame": null,
+    "runs_detail": [
+      {
+        "video_id": "SJGCu1iH6W8",
+        "published_at": "2026-12-20T09:00:27+01:00",
+        "t": null,
+        "stage": null,
+        "team": null,
+        "score_source": "titre",
+        "exact": false
       }
     ]
   },
@@ -624,45 +702,6 @@
     ]
   },
   {
-    "run_id": "bot-2026-12-17-9UwDG-D2oeI",
-    "week": "2026-12-17",
-    "mode": "bot",
-    "channel_id": "UC0-FmfncaRF6ma6XeHuQIxw",
-    "player": "LOST AJ",
-    "channel": "LOST AJ",
-    "video_id": "9UwDG-D2oeI",
-    "video_ids": [
-      "9UwDG-D2oeI"
-    ],
-    "published_at": "2026-12-19T12:55:36+01:00",
-    "lang": "hi",
-    "score": {
-      "total": 22.934,
-      "runs": [
-        22.934
-      ],
-      "unit": "seconds"
-    },
-    "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "boss non contrôlé; BOT ja : temps de jeu non lu",
-    "bot_season_week": null,
-    "player_ingame": null,
-    "runs_detail": [
-      {
-        "video_id": "9UwDG-D2oeI",
-        "published_at": "2026-12-19T12:55:36+01:00",
-        "t": 414,
-        "stage": null,
-        "team": null,
-        "score_source": "debut-fin",
-        "exact": false
-      }
-    ]
-  },
-  {
     "run_id": "bot-2026-12-17-Mn7FOktdS7A",
     "week": "2026-12-17",
     "mode": "bot",
@@ -697,45 +736,6 @@
         "stage": null,
         "team": null,
         "score_source": "description",
-        "exact": false
-      }
-    ]
-  },
-  {
-    "run_id": "bot-2026-12-17-SJGCu1iH6W8",
-    "week": "2026-12-17",
-    "mode": "bot",
-    "channel_id": "UCxh6JiQJrR7B7vCWZETe08A",
-    "player": "MOBgame",
-    "channel": "MOBgame",
-    "video_id": "SJGCu1iH6W8",
-    "video_ids": [
-      "SJGCu1iH6W8"
-    ],
-    "published_at": "2026-12-20T09:00:27+01:00",
-    "lang": "ja",
-    "score": {
-      "total": 13.0,
-      "runs": [
-        13.0
-      ],
-      "unit": "seconds"
-    },
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "score provisoire (titre) : 13秒; chrono incomplet : rang prudent; boss non contrôlé; écart improbable : à confirmer par l'écran",
-    "bot_season_week": null,
-    "player_ingame": null,
-    "runs_detail": [
-      {
-        "video_id": "SJGCu1iH6W8",
-        "published_at": "2026-12-20T09:00:27+01:00",
-        "t": null,
-        "stage": null,
-        "team": null,
-        "score_source": "titre",
         "exact": false
       }
     ]

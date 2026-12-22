@@ -244,3 +244,16 @@ error: could not apply 85ad96c7... données: rapport PC daily 2 | git fetch : fa
 - Conflit git résolu automatiquement
 - Résumé GB : 2qFTXXUryJo · DVSS FF · Results lu (230-289 s) · 200 RC sûr · dark
 - Résumé GB : 3KMIQhfvYmg · SNG · Results lu (490-549 s) · 196 RC sûr · light
+
+<!-- passage-pc pc-daily 2026-12-22T23:00:19.899718+00:00 -->
+## Passage pc-daily — 2026-12-23 00:00 (Paris)
+
+- Top 10 couvert : non (13 vidéos candidates au top 10 restantes)
+- **Passage complet : non** (vidéos restantes à traiter)
+- Vidéos traitées ce passage : 1 · en_cours restantes : 46 (dont 19 à traiter par le PC)
+- Erreurs bloquantes : aucune
+- Lancement : manuel
+- Durée du passage : 2 min
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
+- Sous-titres en attente : 1 avant la règle → 1 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
