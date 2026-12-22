@@ -1,28 +1,22 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-22 16:02 (Paris)
+# Rapport — semaine 2026-12-17 — passage pc-daily — 2026-12-22 16:01 (Paris)
 
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
-
-## Passage pc-daily — 2026-12-22 08:00 (Paris)
-
-- Top 10 couvert : non (4 vidéos candidates au top 10 restantes)
+- Top 10 couvert : non (6 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
-- Vidéos traitées ce passage : 2 · en_cours restantes : 29 (dont 4 à traiter par le PC)
+- Vidéos traitées ce passage : 1 · en_cours restantes : 39 (dont 14 à traiter par le PC)
 - Erreurs bloquantes : aucune
 - Lancement : planificateur
-- Durée du passage : 2 min
+- Durée du passage : 4 min
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
-- Sous-titres en attente : 1 avant la règle → 2 après (4 inutiles : hors sujet ou score déjà lu ; 1 rejetée(s) sur le titre)
+- Sous-titres en attente : 16 avant la règle → 6 après (10 inutiles : hors sujet ou score déjà lu ; 3 rejetée(s) sur le titre)
 - Conflit git résolu automatiquement
-- Relectures posées (règles plus anciennes, top 10 provisoire sans Results lu) : YSRX0x-tGa0 (manuelle), xjj7qO82Gcc (manuelle), UHQGFrt-HzE (manuelle), XA92VSDkb7w (manuelle), WpZJOGbdQ2Y (manuelle), 9JjZfUx-WCI (manuelle)
-- Résumé GB : 2qFTXXUryJo · DVSS FF · Results lu (230-289 s) · 200 RC à vérifier · final_score relu par gabarits de chiffres
+- Résumé GB : 2qFTXXUryJo · DVSS FF · Results lu (230-289 s) · 200 RC sûr · dark
 - Résumé GB : 3KMIQhfvYmg · SNG · Results lu (490-549 s) · 196 RC sûr · light
 
-- Semaine : 43 en cours (dont 17 pour le PC), 44 terminée(s), 205 rejetée(s)
+- Semaine : 39 en cours (dont 14 pour le PC), 45 terminée(s), 208 rejetée(s)
 - Classements : bot 19, gb 13, poc 3
 
-## À vérifier (8)
-- bot · danburrito · 16.0 · 9Kdg4w54C1s · score provisoire (titre) : 0:16; chrono incomplet : rang prudent; boss non contrôlé
+## À vérifier (7)
 - bot · AWE · 19.923 · IaPWuVwHBLU · score provisoire (titre) : 19.923; boss non contrôlé
 - bot · LATOYA Gaming · 22.416 · ayt6MCQovz0 · score provisoire (titre) : 22.416; boss non contrôlé
 - bot · LOST AJ · 22.934 · 9UwDG-D2oeI · boss non contrôlé; BOT ja : temps de jeu non lu
@@ -43,4 +37,8 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- 9 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
+- régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
+- 5 vidéo(s) reportée(s) pour les images (limite 25)
+- filtre avant téléchargement : 1 vidéo(s) sans mode ni score rejetée(s) sans téléchargement (Rk7CAfFhqCA)
+- 39 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
