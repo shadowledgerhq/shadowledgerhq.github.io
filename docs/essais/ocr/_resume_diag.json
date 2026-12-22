@@ -1,15 +1,17 @@
 {
  "semaine": "2026-12-17",
  "alertes": [
-  "2 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)"
+  "régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s",
+  "20 vidéo(s) reportée(s) pour les images (limite 25)",
+  "IaPWuVwHBLU : YouTube en pause sur le réseau (anti-bot signalé par pc-lycee, encore 30 min) ; reportée au prochain passage"
  ],
  "lectures": [
   {
-   "video_id": "9JjZfUx-WCI",
-   "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
-   "channel_title": "SNG",
-   "published_at": "2026-12-21T05:00:24Z",
-   "lang": "en",
+   "video_id": "IgudiMPVIKc",
+   "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
+   "channel_title": "HS Retro Gaming",
+   "published_at": "2026-12-20T16:00:33Z",
+   "lang": "en-US",
    "mode": "poc",
    "regles": 21,
    "bot_season_week": null,
@@ -20,361 +22,25 @@
    "t": null,
    "stage": null,
    "team": null,
-   "score": 17520000,
+   "score": 4370000,
    "score_source": "titre",
    "exact": false,
    "confidence": "a_verifier",
    "detail": {
     "poc_texte": "palier",
-    "palier": 18
+    "palier": 5
    },
    "notes": [
     "palier et % du titre"
    ]
-  },
-  {
-   "video_id": "xjj7qO82Gcc",
-   "channel_id": "UCpumN785NVCPhvCN-l_3FiA",
-   "channel_title": "𐐂露依Rui ルイ 𐐚",
-   "published_at": "2026-12-17T23:03:38Z",
-   "lang": "zh",
-   "mode": "bot",
-   "regles": 21,
-   "bot_season_week": "S21-1",
-   "player_ingame": null,
-   "damage": null,
-   "gate": null,
-   "hunter_mode": null,
-   "t": 36,
-   "stage": null,
-   "team": null,
-   "score": 13.651,
-   "score_source": "video-complete",
-   "exact": true,
-   "confidence": "sur",
-   "detail": {
-    "phases": [
-     3.389,
-     7.111,
-     13.651
-    ],
-    "play_time": 13,
-    "armes_sjw_vides": true,
-    "v27": true,
-    "v27_sur": true,
-    "par_t": [
-     36,
-     83,
-     84,
-     85
-    ]
-   },
-   "notes": [
-    "boss non contrôlé"
-   ]
-  },
-  {
-   "video_id": "XA92VSDkb7w",
-   "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
-   "channel_title": "SNG",
-   "published_at": "2026-12-18T14:10:35Z",
-   "lang": "en",
-   "mode": "bot",
-   "regles": 21,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": null,
-   "gate": null,
-   "hunter_mode": null,
-   "t": null,
-   "stage": null,
-   "team": null,
-   "score": 15.101,
-   "score_source": "titre",
-   "exact": false,
-   "confidence": "a_verifier",
-   "detail": {},
-   "notes": [
-    "score provisoire (titre) : 15,101s"
-   ]
-  },
-  {
-   "video_id": "XA92VSDkb7w",
-   "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
-   "channel_title": "SNG",
-   "published_at": "2026-12-18T14:10:35Z",
-   "lang": "en",
-   "mode": "bot",
-   "regles": 21,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": null,
-   "gate": null,
-   "hunter_mode": null,
-   "t": 229,
-   "stage": null,
-   "team": null,
-   "score": 14.007,
-   "score_source": "video-complete",
-   "exact": false,
-   "confidence": "a_verifier",
-   "detail": {
-    "phases": [
-     4.117,
-     7.793,
-     15.101,
-     14.007
-    ],
-    "play_time": 15,
-    "armes_sjw_vides": false,
-    "sans_score": true
-   },
-   "notes": [
-    "contrôle BOT : écran BOT illisible (phases, chrono ou Play Time)"
-   ]
-  },
-  {
-   "video_id": "XA92VSDkb7w",
-   "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
-   "channel_title": "SNG",
-   "published_at": "2026-12-18T14:10:35Z",
-   "lang": "en",
-   "mode": "bot",
-   "regles": 21,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": null,
-   "gate": null,
-   "hunter_mode": null,
-   "t": 229,
-   "stage": null,
-   "team": null,
-   "score": 15.101,
-   "score_source": "video-complete",
-   "exact": false,
-   "confidence": "a_verifier",
-   "detail": {
-    "phases": [
-     4.117,
-     7.793,
-     15.101
-    ],
-    "play_time": 15,
-    "armes_sjw_vides": false,
-    "sans_score": true
-   },
-   "notes": [
-    "contrôle BOT : écran BOT illisible (phases, chrono ou Play Time)"
-   ]
-  },
-  {
-   "video_id": "XA92VSDkb7w",
-   "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
-   "channel_title": "SNG",
-   "published_at": "2026-12-18T14:10:35Z",
-   "lang": "en",
-   "mode": "bot",
-   "regles": 21,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": null,
-   "gate": null,
-   "hunter_mode": null,
-   "t": 230,
-   "stage": null,
-   "team": null,
-   "score": 7.793,
-   "score_source": "video-complete",
-   "exact": false,
-   "confidence": "a_verifier",
-   "detail": {
-    "phases": [
-     4.117,
-     7.793
-    ],
-    "play_time": 15,
-    "armes_sjw_vides": false,
-    "sans_score": true
-   },
-   "notes": [
-    "contrôle BOT : écran BOT illisible (phases, chrono ou Play Time)"
-   ]
-  },
-  {
-   "video_id": "WpZJOGbdQ2Y",
-   "channel_id": "UCjHQXaVhgDfEYtZ_FgMhmUw",
-   "channel_title": "Keos",
-   "published_at": "2026-12-20T11:25:02Z",
-   "lang": "en",
-   "mode": "bot",
-   "regles": 21,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": null,
-   "gate": null,
-   "hunter_mode": null,
-   "t": null,
-   "stage": null,
-   "team": null,
-   "score": 16.0,
-   "score_source": "titre",
-   "exact": false,
-   "confidence": "a_verifier",
-   "detail": {},
-   "notes": [
-    "score provisoire (titre) : 16 seconds"
-   ]
-  },
-  {
-   "video_id": "WpZJOGbdQ2Y",
-   "channel_id": "UCjHQXaVhgDfEYtZ_FgMhmUw",
-   "channel_title": "Keos",
-   "published_at": "2026-12-20T11:25:02Z",
-   "lang": "en",
-   "mode": "bot",
-   "regles": 21,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": null,
-   "gate": null,
-   "hunter_mode": null,
-   "t": 30,
-   "stage": null,
-   "team": null,
-   "score": 16.41,
-   "score_source": "video-complete",
-   "exact": false,
-   "confidence": "a_verifier",
-   "detail": {
-    "phases": [
-     8.586,
-     16.41
-    ],
-    "play_time": 16,
-    "sans_score": true
-   },
-   "notes": [
-    "contrôle BOT : écran BOT illisible (phases, chrono ou Play Time)"
-   ]
   }
  ],
  "processed": {
-  "xjj7qO82Gcc": {
+  "IgudiMPVIKc": {
    "week": "2026-12-17",
-   "channel_id": "UCpumN785NVCPhvCN-l_3FiA",
-   "published_at": "2026-12-17T23:03:38Z",
-   "first_seen": "2026-12-18",
-   "updated_at": "2026-12-22",
-   "last_tri": 4,
-   "status": "termine",
-   "modes": [
-    "bot"
-   ],
-   "pc_needed": false,
-   "regles": 21,
-   "pc": {
-    "sous_titres": "inutile",
-    "tri2": "fait",
-    "image_taille": [
-     1920,
-     1080
-    ],
-    "ecran_jeu": true,
-    "hud_suite": [],
-    "palier_suite": [],
-    "results_lus": [],
-    "hud_amont": [],
-    "tri3": "fait",
-    "date": "2026-12-22",
-    "tri4": "fait",
-    "rotation": "fait",
-    "rotation_version": 11,
-    "bot_suite": [
-     83
-    ],
-    "balayage_bot": true
-   },
-   "relecture": "2026-12-22",
-   "relecture_manuelle": 19
-  },
-  "XA92VSDkb7w": {
-   "week": "2026-12-17",
-   "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
-   "published_at": "2026-12-18T14:10:35Z",
-   "first_seen": "2026-12-18",
-   "updated_at": "2026-12-22",
-   "last_tri": 4,
-   "status": "termine",
-   "modes": [
-    "bot"
-   ],
-   "pc_needed": false,
-   "regles": 21,
-   "pc": {
-    "tri2": "fait",
-    "image_taille": [
-     1920,
-     1080
-    ],
-    "ecran_jeu": true,
-    "hud_suite": [],
-    "palier_suite": [],
-    "results_lus": [],
-    "hud_amont": [],
-    "tri3": "fait",
-    "date": "2026-12-22",
-    "tri4": "fait",
-    "sous_titres": "inutile",
-    "bot_suite": [
-     268,
-     230
-    ],
-    "balayage_bot": true
-   },
-   "relecture": "2026-12-22",
-   "relecture_manuelle": 19
-  },
-  "WpZJOGbdQ2Y": {
-   "week": "2026-12-17",
-   "channel_id": "UCjHQXaVhgDfEYtZ_FgMhmUw",
-   "published_at": "2026-12-20T11:25:02Z",
+   "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
+   "published_at": "2026-12-20T16:00:33Z",
    "first_seen": "2026-12-20",
-   "updated_at": "2026-12-22",
-   "last_tri": 4,
-   "status": "termine",
-   "modes": [
-    "bot"
-   ],
-   "pc_needed": false,
-   "regles": 21,
-   "pc": {
-    "tri2": "fait",
-    "sous_titres": "inutile",
-    "image_taille": [
-     1280,
-     576
-    ],
-    "ecran_jeu": true,
-    "hud_suite": [],
-    "palier_suite": [],
-    "results_lus": [],
-    "hud_amont": [],
-    "tri3": "fait",
-    "date": "2026-12-22",
-    "tri4": "fait",
-    "bot_suite": [
-     35
-    ],
-    "balayage_bot": true
-   },
-   "relecture": "2026-12-22",
-   "relecture_manuelle": 19
-  },
-  "9JjZfUx-WCI": {
-   "week": "2026-12-17",
-   "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
-   "published_at": "2026-12-21T05:00:24Z",
-   "first_seen": "2026-12-21",
    "updated_at": "2026-12-22",
    "last_tri": 4,
    "status": "termine",
@@ -399,77 +65,15 @@
     "tri4": "fait",
     "rotation": "fait",
     "rotation_version": 11,
-    "sous_titres": "inutile",
     "bot_suite": [],
     "balayage_poc": true
    },
    "relecture": "2026-12-22",
-   "relecture_manuelle": 19,
-   "relecture_dernier": true
+   "relecture_manuelle": 19
   }
  },
  "fichiers_logs_ocr": [
-  "9JjZfUx-WCI_balayage_156_poc_palier.txt",
-  "9JjZfUx-WCI_balayage_348_poc_palier.txt",
-  "9JjZfUx-WCI_palier_157_poc_palier.txt",
-  "9JjZfUx-WCI_palier_158_poc_palier.txt",
-  "9JjZfUx-WCI_palier_159_poc_palier.txt",
-  "9JjZfUx-WCI_palier_160_poc_palier.txt",
-  "9JjZfUx-WCI_palier_349_poc_palier.txt",
-  "9JjZfUx-WCI_palier_350_poc_palier.txt",
-  "9JjZfUx-WCI_palier_351_poc_palier.txt",
-  "9JjZfUx-WCI_palier_352_poc_palier.txt",
-  "9JjZfUx-WCI_tri4_350_poc_palier.txt",
-  "WpZJOGbdQ2Y_recherche_34_bot.txt",
-  "WpZJOGbdQ2Y_recherche_35_bot.txt",
-  "WpZJOGbdQ2Y_recherche_36_bot.txt",
-  "WpZJOGbdQ2Y_recherche_37_bot.txt",
-  "WpZJOGbdQ2Y_recherche_38_bot.txt",
-  "WpZJOGbdQ2Y_tri3_35_bot.txt",
-  "WpZJOGbdQ2Y_tri3_37_bot.txt",
-  "WpZJOGbdQ2Y_tri4_30_bot.txt",
-  "XA92VSDkb7w_recherche_229_bot.txt",
-  "XA92VSDkb7w_recherche_230_bot.txt",
-  "XA92VSDkb7w_recherche_231_bot.txt",
-  "XA92VSDkb7w_recherche_232_bot.txt",
-  "XA92VSDkb7w_recherche_233_bot.txt",
-  "XA92VSDkb7w_recherche_234_bot.txt",
-  "XA92VSDkb7w_recherche_235_bot.txt",
-  "XA92VSDkb7w_recherche_236_bot.txt",
-  "XA92VSDkb7w_recherche_269_bot.txt",
-  "XA92VSDkb7w_recherche_270_bot.txt",
-  "XA92VSDkb7w_recherche_271_bot.txt",
-  "XA92VSDkb7w_tri3_268_bot.txt",
-  "XA92VSDkb7w_tri3_270_bot.txt",
-  "XA92VSDkb7w_tri3_272_bot.txt",
-  "XA92VSDkb7w_tri4_230_bot.txt",
-  "xjj7qO82Gcc_recherche_36_bot.txt",
-  "xjj7qO82Gcc_recherche_83_bot.txt",
-  "xjj7qO82Gcc_recherche_84_bot.txt",
-  "xjj7qO82Gcc_recherche_85_bot.txt",
-  "xjj7qO82Gcc_tri3_83_bot.txt",
-  "xjj7qO82Gcc_tri3_85_bot.txt"
+  "IgudiMPVIKc_tri3_183_poc_palier.txt"
  ],
- "textes_recherche": {
-  "WpZJOGbdQ2Y_recherche_34_bot.txt": "—— © play Time 00:16\nHobgoblin Leader ~\nPhase 1 00:04.239 ss\"\nPhase 2 00:08.566 € 3 ) ~\nPhase 3 00:16.410 a / y. , a\ny\n~\nHIKARU OESR OER O\nwv er\n",
-  "WpZJOGbdQ2Y_recherche_35_bot.txt": "Hobgoblin Leader \\\n\nPhase 1 00:04.239 >. 2)\n\nPhase 2 00:08.566 |\n\nPhase 3 00:16.410 _ / E\nA oe\n",
-  "WpZJOGbdQ2Y_recherche_36_bot.txt": "Hobgoblin Leader S Pe\n\nPhase 1 00:04.239 a. ro \"\n\nPhase 2 00:08.566 C f) ) o'\n\nPhase 3 00:16.410 ah / / - :\nSGiKeos eit ‘es F phan as\n\nCl\n\nl@tees see ty\n",
-  "WpZJOGbdQ2Y_recherche_37_bot.txt": "| Hobgoblin Leader > ; :\nPhase 1 00:04.239 ga ao .\nPhase 2 00:08.588 € () J\nPhase 3 00:16.410 / S :\neee [A\nSoc eu Mc\n",
-  "WpZJOGbdQ2Y_recherche_38_bot.txt": "| Hobgoblin Leader \\ s\nPhase 1 00:04.239 ea a\nPhase 2 00:08.588 , f) ’\nPhase 3 00:16.410 ‘ = y J oe :\n————— Ga\nCe Mae ae\n",
-  "XA92VSDkb7w_recherche_229_bot.txt": "RN\nDac I ] +e FET a © Play Time 00:15\nNOSUILS TEX =\n\nQE : ’\nes ° ) ,—\nHobgoblin Leader Ss ‘ a q . OFS\nPhase 1 00:04.117 y BE Sia\nase 04. = a NS RSET Za os °\nPhase 2 00:07.793 y  ——s\nPhase 3 00:15.101 y Z —\n~ a\n; BER options\nMusuetDefez Oa Oe OR\ncS > alge <b a\n| D o omxo07 “I ae 4\ndae Retry Exit\nHeveccdaemeuad Ao BO HLT D EFM sense\n",
-  "XA92VSDkb7w_recherche_230_bot.txt": "R e su ts i a © Play Time 00:15\nHobgoblin Leader N eee ye\nPhase 1 00:04.117 ae a ==\n—n Aa 7 SSE ghia i\nNv, C4 & = a!\nPhase 2 00:07.793 4 Ze\nB zy =\nPhase 3 0:15.11 y 4 Oo\n~\nve n * © & eee\nMucuetDefez re Oar ORR ptions\n| ® oe onor A. 8g 1%\n® SNG ine & oe 9G L]\n© 00:5.101 ty SBS :\ni Retry Exit\nHeveccagsBmeuwads a ee a ed\n",
-  "XA92VSDkb7w_recherche_231_bot.txt": "DAC = a © Play Time 00:15\nobgoblin Leader QV ¥\nHobgoblin Leader \\ Re Zi »\noT nl\n“2 - gee a. :\nPhase 1 00:04.117 =) << SAI) a) - :\nPhase 2 00:07.793 y p ) — OF_——ae\nv/ Zs =a <A\nPhase 3 00:15.101 ys Fs ——\n»>\nestn Oasr © 3 options\nMucueiDefez SUP PO\n| D suo NS Te\n@ en ae! ve\n© 00:15.101 Sg Sls\nRetry Exit\nHe vecceS@mewads Py er a aL\n",
-  "XA92VSDkb7w_recherche_232_bot.txt": "pac I 4 a © Play Time 00:15\nNRESUIT <a\nobgoblin Leader CURIE fa i i\nHobgoblin Leader SS Re & Za er]\nPhase 1 00:04.117 JF ee\n204, = 4 7 NI SUBSE ta\ngg\nPhase 2 00:07.793 y gam <a\nWw “EZ 2S\nPhase 3 00:15.101 y / y ~ —\n>\nOasA Osc 6 A onions\nMucuetDefez SUP POS\n| ® oun A. gs\n© 0035.01 Se\nRetry Exit\nHevecocdeS@meuwadt Asivialeletalalolzicla lees\n",
-  "XA92VSDkb7w_recherche_233_bot.txt": "= 4 a © Play Time 00:15\nResuit am\nobgoblin Leader COPIES fl i\nHobgoblin Leader \\ . -) Ss\nPhase 1 00:04.117 a Ao SS —-)Sli h\nPhase 2 00:07.793 y Ce\nVv. - a=\nZ NN — -\nPhase 3 00:15.101 y —\n>\n- %B pare\n& MucuetDefez cae os oes. Options\n© 00:14.007 ty ee\n: ate 5\n& © 00:15.101 “as “ oh\n— Retry Exit\nHevecoceBmeuwas As¥ eS ee Gs FFM wun\n",
-  "XA92VSDkb7w_recherche_234_bot.txt": "pac I 4 a © Play Time 00:15\nNReESUIT <a: .\nobgoblin Lead er TF mee :\nHobgoblin Leader S Ree & Za er]\nPhase 1 00:04.117 VM“ C—O\n:04. = 47 WINS SERIE “A\ngy\nPhase 2 00:07.793 j gam <a\nWw “EZ 2S\nPhase 3 00:15.101 . dé ~ ——\n»>\n@SER @55R © A onions\nMucuetDefez SUP POS\n| ® oun NS ae\n© 005.101 et Saag\nRetry Exit\nmeveccdae@mewed Mainialeralafelele aa aces\n",
-  "XA92VSDkb7w_recherche_235_bot.txt": "D = 7 = © Play Time 00:15\nnmeESUITS y we ,\nobgoblin Leader Sete a .\nHobgoblin Leader N\\ ss ar ase\n00:04.117 J Z -\nPhase 1 04. ~ 4 Se a Se RS js ——\n4 “4 ,  ——_\nPhase 2 00:07.793 y zz Fe\nge <i ——s\nPhase 3 00:15.101 y ’ Se\n»>\n. Pca aa\nty MucueDefez cae bs he =\n© 00:14.007 St) as\n7) 5\ni CES) ; Retry Exit\nEieeeusses Ae¥ aS ed FT 8 umn\nHeveccagsmeuads\n",
-  "XA92VSDkb7w_recherche_236_bot.txt": "DAc Fe < © Play Time 00:15\nResu LS. Y “Ja\n\nobgoblin Leader (WE a *\nHobgoblin Leader NN s & Ze\nPhase 1 00:04.117 = Ay SESS SSB , i\nPhase 2 00:07.793 y oz - ee\nPhase 3 00:15,101 Y w= —\n\n»>\nMucuetDefez OESR O SF CREA options\na re\n\n© coon Ne -seee\n: ag] Zi\n\ni = Retry Exit\n\nHeveccG@mewas RaleinlOae) 6/015 Oa ail\n",
-  "XA92VSDkb7w_recherche_269_bot.txt": "[ p \"i ] tS La Soe = ‘ © Play Time 00:15\nHobgoblin Leader \\ eo 5 ;' i =\nPhase 1 00:04.117 Ca ~ an ONY BOOS i aes wee\n\n1 — aN -\nb > Ss\nPhase 3 00:15.101 S \\ —\n/ — an\ni\nfe]\n2 : @&&\nMusuetDefez OSA O arn OGSA oa\n| ® © 00:14.007 aah “! s\n__\n= = SS > > | rn\nP ? 4 he\n= = Retry Exit\n",
-  "XA92VSDkb7w_recherche_270_bot.txt": "=e Ye —t <=\nHobgoblin Leader a a . SS\nPhase 1 00:04.117 ™ Y a NOI TI aS Z3 F ==\n<< f, —oeel ee a ’\nPhase 2 00:07.793 7G Ms ——  <~ FF =\nPhase 3 00:15.101 y 4 Fal\nee —\ny >» y CU\n4 = E\nai\nMucuetDefez bss oe, 3 options\n© 00:14.007 rags alae\n= ae D\nY 00:15.101 ae. a ie ‘ :\n: = Retry Exit\n",
-  "XA92VSDkb7w_recherche_271_bot.txt": "Results — Aza. @ Play Time 00:15\nHobgoblin Leader ey Ye PS ss\nPhase 1 00:04.117 = - MQ IIB) J) — -~— t=\nPhase 2 00:07.793 y ——— OS\nPhase 3 00:15.101 y 4 (Pe ————\ny »> =\nVig m\nfe /\nMucuetDefez gay A) OG ptions\n| oy, © 00:14.007 ath al (ecu\n> mig S\n7 © 00:15.101 Roe iu\nRetry Exit\n",
-  "xjj7qO82Gcc_recherche_36_bot.txt": "Ye =) 3 ; ; — © #77578 00:13\n* a Ps €\nPhase 1 | J ~ a 4\n— Z P P ate”\nPhase 2 i] -\n_ a wae\nPhase 3 00:13.651 x\n\\ \"Nas\nt ’\nt ’ “/\nma | a 2\n(@ wre >\n=\nBH ERA\n",
-  "xjj7qO82Gcc_recherche_83_bot.txt": "ae Cc SK “\n; nN A> =e\nPhase 1 \\ 00:0 19 “A\nPhase 2 10:0 ~ 2\nPhase 3 00:13.651 ’\n_— 4\ni a he / P\nrn 4\n© i> 2S\n",
-  "xjj7qO82Gcc_recherche_84_bot.txt": "aa ”, = © MtTSRS 00:13\ncanoe \\\\ &\n\nPhase 1 nn:N9.98 . ZB\n\n— A < P\nPhase 2 10 v - =\nPhase 3 00:13.651 .\n\\ as\nys \\ ‘ 7\n@ ene\n\nfoamy] -\n\nvs BoD MS ” =\n",
-  "xjj7qO82Gcc_recherche_85_bot.txt": "4 = gp : © M7 FSR 00:13\n; LAP\nECHR Cs ¢\n‘ —~ 2 €\nPhase 1 00:03.3 be , FE\ney AY, a\nPhase 2 } ‘od\n‘~ { ; ——_\nPhase 3 00:13.651 . Y\n——\n’ >»\n/\n(@ unm )\n[Asm «oSgreen eye | LJ\n: 4y, O00 *h) a ‘ ) aie’ j G Ll\nSs | ie\n"
- }
+ "textes_recherche": {}
 }
