@@ -4,6 +4,10 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
 ## Passage pc-daily — 2026-12-23 00:00 (Paris)
 
+Dernier passage du PC (`_rapport_pc.md`, recopié) :
+
+## Passage pc-daily — 2026-12-23 00:02 (Paris)
+
 - Top 10 couvert : non (12 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
 - Vidéos traitées ce passage : 0 · en_cours restantes : 43 (dont 17 à traiter par le PC)
