@@ -118,31 +118,59 @@ def joueur(r):
 
 
 COLS_POC = ["Run 1", "Run 1 score", "Run 2", "Run 2 score"]      # 06/12 : POC, un seul élément par colonne de run
-COLS_GB = ["Run 1", "Run 1 RC", "Run 1 dégâts", "Run 2", "Run 2 RC", "Run 2 dégâts", "Total RC", "Total dégâts"]
+COUPLE_DEFAUT = ("dark", "fire")
+AUTRES = ("Autre run", "Autre run 2")      # 22/12 : runs d'élément inconnu/hors couple de la semaine, visibles et signalées
 
 
-def placement_gb(r):
-    """06/12 (Alexis) : GB, Run 1 = run Ténèbres, Run 2 = run Feu (pas l'ordre de la vidéo). {1: idx|None, 2: idx|None}.
-    Prudent : élément inconnu/autre ou doublon -> premier emplacement libre dans l'ordre de la vidéo ; au-delà de 2 runs, ignorées."""
+def noms_gb(couple=COUPLE_DEFAUT):
+    """Noms de colonnes de run GB : un par élément du couple (`Ténèbres`, `Lumière`…), puis `Autre run`, `Autre run 2`."""
+    return [ELEMENT_FR.get(e, str(e)) for e in couple] + list(AUTRES)
+
+
+def cols_gb(couple=COUPLE_DEFAUT, autres=0):
+    noms = noms_gb(couple)[:2] + list(AUTRES[:autres])
+    return [c for n in noms for c in (n, n + " RC", n + " dégâts")] + ["Total RC", "Total dégâts"]
+
+
+COLS_GB = cols_gb(COUPLE_DEFAUT, 2)
+TOUS_NOMS_GB = {c for e in ELEMENT_FR for c in cols_gb((e, e), 2)} | set(COLS_GB)
+
+
+def couple_semaine(semaine, runs_gb=(), racine=RACINE):
+    """Couple d'éléments GB de la semaine : `config.gb.faiblesses_boss[semaine].elements` ; sans config, `dark` + l'élément le plus lu dans les
+    runs de la semaine (sinon `light`) ; pas d'invention d'un couple fixe pour les autres semaines."""
+    cfg = _json(Path(racine) / "pipeline" / "config" / "etape1.json", {})
+    el = ((((cfg.get("gb") or {}).get("faiblesses_boss") or {}).get(semaine) or {}).get("elements"))
+    if isinstance(el, list) and len(el) == 2:
+        return tuple(el)
+    vus = {}
+    for r in runs_gb:
+        for d in r.get("runs_detail") or []:
+            e = d.get("element")
+            if e in ELEMENT_FR and e != "dark":
+                vus[e] = vus.get(e, 0) + 1
+    return ("dark", max(vus, key=vus.get) if vus else "light")
+
+
+def placement_gb(r, couple=COUPLE_DEFAUT):
+    """22/12 : une colonne par élément du couple de la semaine. {0: idx|None, 1: idx|None, 2: idx|None, 3: idx|None} : 0/1 = les deux éléments du couple,
+    2/3 = `Autre run` / `Autre run 2` (élément inconnu, hors couple ou doublon : jamais cachées). Au-delà, ignorées."""
     rcs = (r.get("score") or {}).get("runs") or []
     det = r.get("runs_detail") or []
     det = det if len(det) == len(rcs) else [{}] * len(rcs)
-    slots, reste = {1: None, 2: None}, []
+    slots, reste = {0: None, 1: None, 2: None, 3: None}, []
     for i, x in enumerate(det):
-        k = {"dark": 1, "fire": 2}.get(x.get("element"))
-        if k and slots[k] is None:
+        k = couple.index(x.get("element")) if x.get("element") in couple else None
+        if k is not None and slots[k] is None:
             slots[k] = i
         else:
             reste.append(i)
-    for i in reste:
-        for k in (1, 2):
-            if slots[k] is None:
-                slots[k] = i
-                break
+    for i, k in zip(reste, (2, 3)):
+        slots[k] = i
     return slots
 
 
-def fiabilite_degats(r):
+def fiabilite_degats(r, couple=COUPLE_DEFAUT):
     """Texte court de fiabilité des dégâts GB (colonne « Détail dégâts »), séparé des valeurs numériques :
     `R1 lu (1) · R2 exact` (lu (n) = lu à l'écran sur n images, non recoupé ; — = inconnu). Ne change aucune donnée."""
     rcs = (r.get("score") or {}).get("runs") or []
@@ -150,8 +178,9 @@ def fiabilite_degats(r):
     if len(det) != len(rcs):
         return ""
     out = []
-    pl = placement_gb(r)
-    for i in (1, 2):
+    pl = placement_gb(r, couple)
+    noms = noms_gb(couple)
+    for i in range(4):
         if pl[i] is None:
             continue
         x = det[pl[i]]
@@ -164,20 +193,21 @@ def fiabilite_degats(r):
             t = "lu" + (f" ({n})" if n else "")          # lu à l'écran, non recoupé
         else:
             t = "≈ arrondi"
-        out.append(f"R{i} {t}")
+        out.append(f"{noms[i]} {t}")
     return " · ".join(out)
 
 
-def degats_num(r):
+def degats_num(r, couple=COUPLE_DEFAUT):
     """Valeurs numériques GB pour Excel : {colonne: (nombre|None, approx)} ; approx=True -> affiché `≈ 1 234` (arrondi titre/HUD)."""
     rcs = (r.get("score") or {}).get("runs") or []
     det = r.get("runs_detail") or []
     out = {}
-    pl = placement_gb(r)
-    for i in (1, 2):
+    pl = placement_gb(r, couple)
+    noms = noms_gb(couple)
+    for i in range(4):
         x = det[pl[i]] if pl[i] is not None and len(det) == len(rcs) else {}
         dm = x.get("damage") if pl[i] is not None else None
-        out[f"Run {i} dégâts"] = (None if dm is None else int(round(dm)), dm is not None and not (x.get("damage_exact") or x.get("damage_lu")))
+        out[f"{noms[i]} dégâts"] = (None if dm is None else int(round(dm)), dm is not None and not (x.get("damage_exact") or x.get("damage_lu")))
     v, exact = degats_gb(r)
     lus = degats_lus(r)
     if exact:
@@ -201,13 +231,13 @@ def degats_txt(v, exact, lu=False, images=None):
     return f"≈ {arrondi(v)} (arrondi)"
 
 
-def colonnes_mode(mode, nb_videos, avec_detail=True):
-    cols = ["Rang", "Joueur"] + (COLS_GB if mode == "gb" else ["Score"] + (COLS_POC if avec_detail and mode == "poc" else ["Détail des runs"] if avec_detail else [])) + ["Statut"] + (["Détail dégâts"] if mode == "gb" else []) + ["Publiée (Paris)"]
+def colonnes_mode(mode, nb_videos, avec_detail=True, couple=COUPLE_DEFAUT, autres=0):
+    cols = ["Rang", "Joueur"] + (cols_gb(couple, autres) if mode == "gb" else ["Score"] + (COLS_POC if avec_detail and mode == "poc" else ["Détail des runs"] if avec_detail else [])) + ["Statut"] + (["Détail dégâts"] if mode == "gb" else []) + ["Publiée (Paris)"]
     cols += ["Vidéo"] + [f"Vidéo {i}" for i in range(2, nb_videos + 1)] + ["Notes"]
     return cols
 
 
-def ligne(r, mode, nb_videos, gele=False):
+def ligne(r, mode, nb_videos, gele=False, couple=COUPLE_DEFAUT):
     """Dictionnaire colonne -> valeur d'une ligne de classement."""
     sc = r.get("score") or {}
     total = sc.get("total")
@@ -221,19 +251,21 @@ def ligne(r, mode, nb_videos, gele=False):
         lus = degats_lus(r)
         d["Total dégâts"] = degats_txt(v, exact) if exact or lus is None else f"{entier_espaces(lus)} (lu, non recoupé)"
         d["_degats_exact"] = exact
-        d["_num"] = degats_num(r)
-        d["Détail dégâts"] = fiabilite_degats(r)
+        d["_num"] = degats_num(r, couple)
+        d["Détail dégâts"] = fiabilite_degats(r, couple)
         d["Total RC"] = total
         rcs = sc.get("runs") or []
         det = r.get("runs_detail") or []
-        pl = placement_gb(r)
-        for i in (1, 2):
+        pl = placement_gb(r, couple)
+        noms = noms_gb(couple)
+        for i in range(4):
             j = pl[i]
+            n = noms[i]
             x = det[j] if j is not None and len(det) == len(rcs) else {}
-            d[f"Run {i}"] = etiquette_run(x, "gb") if j is not None else None
-            d[f"Run {i} RC"] = rcs[j] if j is not None else None
+            d[n] = etiquette_run(x, "gb") if j is not None else None
+            d[f"{n} RC"] = rcs[j] if j is not None else None
             dm = x.get("damage")
-            d[f"Run {i} dégâts"] = degats_txt(dm, bool(x.get("damage_exact")), bool(x.get("damage_lu")), x.get("damage_images")) if j is not None else None
+            d[f"{n} dégâts"] = degats_txt(dm, bool(x.get("damage_exact")), bool(x.get("damage_lu")), x.get("damage_images")) if j is not None else None
     if mode == "poc":
         rcs = sc.get("runs") or []
         det = r.get("runs_detail") or []
@@ -273,13 +305,13 @@ def ordre(runs, couvert=True):
     return sorted(runs, key=lambda r: (r.get("rank") is None, r.get("rank") or 0, _valeur(r), str(r.get("player") or "")))
 
 
-def lignes_mode(runs, mode=None, gele=False, couvert=True):
+def lignes_mode(runs, mode=None, gele=False, couvert=True, couple=COUPLE_DEFAUT):
     """Liste de lignes (dictionnaires) dans l'ordre d'affichage (sans la ligne de séparation « À vérifier »). v36 : Top 10 non couvert -> ordre commun,
     et le rang officiel n'est affiché que s'aucune ligne provisoire (non sûre) ne le précède : « 1er » jamais devant un meilleur provisoire."""
     mode = mode or (runs[0].get("mode") if runs else "poc")
     nb = max([len(r.get("video_ids") or [1]) for r in runs] + [1])
     ordonnees = ordre(runs, False)       # 05/12 (Alexis) : un seul classement trié par score, « sûr » et « à vérifier » mélangés, statut en colonne
-    lignes = [ligne(r, mode, nb, gele) for r in ordonnees]
+    lignes = [ligne(r, mode, nb, gele, couple) for r in ordonnees]
     for i, d in enumerate(lignes, 1):
         d["Rang"] = i
         d["_commun"] = True
@@ -475,9 +507,11 @@ def exporter(semaine, sortie=None, racine=RACINE):
         ws = wb.create_sheet(_titre_feuille(cle))
         ws.sheet_properties.tabColor = {"poc": "EF4444", "bot": BLEU, "gb": OR, "hotm": VIOLET}.get(mode, VIOLET)
         nb = max([len(r.get("video_ids") or [1]) for r in runs] + [1])
-        lignes = lignes_mode(runs, mode, gele, couvert)
-        cols = colonnes_mode(mode, nb, avec_detail=any(d.get("Détail des runs") for d in lignes))      # colonne vide supprimée
-        larg = [L.get(c, L["Vidéo"] if c.startswith("Vidéo") else 20) for c in cols]
+        couple = couple_semaine(semaine, runs, racine) if mode == "gb" else COUPLE_DEFAUT
+        lignes = lignes_mode(runs, mode, gele, couvert, couple)
+        autres = sum(any(d.get(n) is not None for d in lignes) for n in AUTRES) if mode == "gb" else 0
+        cols = colonnes_mode(mode, nb, avec_detail=any(d.get("Détail des runs") for d in lignes), couple=couple, autres=autres)      # colonne vide supprimée
+        larg = [L.get(c, L["Vidéo"] if c.startswith("Vidéo") else 12 if c.endswith(" RC") else 23 if c.endswith(" dégâts") else 16 if c in TOUS_NOMS_GB else 20) for c in cols]
         larg = [max(w, len(c) + 4) for w, c in zip(larg, cols)]
         larg = [14 if c.startswith("Vidéo") else w for w, c in zip(larg, cols)]       # liens vidéo : colonnes de même largeur             # marge à droite des titres : le bouton de filtre ne les masque pas
         if "Joueur" in cols:
@@ -516,7 +550,7 @@ def exporter(semaine, sortie=None, racine=RACINE):
             classes += rang is not None
             for j, t in enumerate(cols, 2):
                 c = ws.cell(k, j, d.get(t))
-                if c.value is None and (t in COLS_GB or t in COLS_POC or t == "Score" or t.startswith("Vidéo")):
+                if c.value is None and (t in TOUS_NOMS_GB or t in COLS_POC or t == "Score" or t.startswith("Vidéo")):
                     c.value = "—"                                          # vide uniforme (run 2 absente, valeur inconnue)
                 if mode == "gb" and t in d.get("_num", {}):          # nombre réel (tri/filtre) ; la fiabilité est dans « Détail dégâts »
                     nb_, approx = d["_num"][t]
@@ -526,8 +560,10 @@ def exporter(semaine, sortie=None, racine=RACINE):
                 c.fill = fond(TOP10 if top10 else (PANNEAU if k % 2 == 0 else PANNEAU2))
                 c.border = Border(bottom=trait, left=Side(style="thick", color=VIOLET) if (top10 and j == 2) else None)
                 c.font = police(TEXTE if sur else "C3CAE0", 11, t in ("Rang", "Joueur", "Score", "Total RC") and sur)
-                if t in ("Run 1", "Run 2") and str(d.get(t) or "").endswith("(titre)"):
+                if t in noms_gb(couple) and str(d.get(t) or "").endswith("(titre)"):
                     c.font = police("E0B25A", 11, False, True)          # élément déduit du titre seul : ambre italique (≠ élément lu à l'écran)
+                if mode == "gb" and t in AUTRES and c.value not in (None, "—"):
+                    c.font = police(AMBRE, 11, True)              # run d'élément inconnu/hors couple : signalée en ambre
                 c.alignment = Alignment(vertical="center", horizontal="center", wrap_text=t == "Détail des runs")
                 lim = int(larg[i_notes] * 0.85)
                 if t == "Notes" and c.value and len(str(c.value)) > lim:       # 06/12 : notes coupées proprement, texte complet en commentaire
@@ -557,7 +593,7 @@ def exporter(semaine, sortie=None, racine=RACINE):
                 elif t.endswith("dégâts") or t == "Total dégâts":
                     if isinstance(c.value, (int, float)):
                         c.number_format = "#,##0"
-                elif t in ("Total RC", "Run 1 RC", "Run 2 RC") and isinstance(c.value, (int, float)):
+                elif (t == "Total RC" or (mode == "gb" and t.endswith(" RC"))) and isinstance(c.value, (int, float)):
                     c.number_format = '0" RC"'
             if rang in PODIUM and sur:
                 medaille, couleur = PODIUM[rang]
