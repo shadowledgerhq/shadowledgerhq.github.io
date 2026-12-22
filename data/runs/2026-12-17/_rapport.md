@@ -1,4 +1,8 @@
-# Rapport — semaine 2026-12-17 — passage pc-daily — 2026-12-22 16:01 (Paris)
+# Rapport — semaine 2026-12-17 — passage daily — 2026-12-22 16:06 (Paris)
+
+Dernier passage du PC (`_rapport_pc.md`, recopié) :
+
+## Passage pc-daily — 2026-12-22 16:01 (Paris)
 
 - Top 10 couvert : non (6 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
@@ -13,15 +17,19 @@
 - Résumé GB : 2qFTXXUryJo · DVSS FF · Results lu (230-289 s) · 200 RC sûr · dark
 - Résumé GB : 3KMIQhfvYmg · SNG · Results lu (490-549 s) · 196 RC sûr · light
 
-- Semaine : 39 en cours (dont 14 pour le PC), 45 terminée(s), 208 rejetée(s)
-- Classements : bot 19, gb 13, poc 3
+- Quota : 1564 unités
+- Ce passage : 12 vidéo(s) nouvelle(s), 0 rejetée(s), 3 score(s) provisoire(s)
+- Semaine : 51 en cours (dont 26 pour le PC), 45 terminée(s), 208 rejetée(s)
+- Classements : bot 19, gb 15, poc 3
 
-## À vérifier (7)
+## À vérifier (9)
 - bot · AWE · 19.923 · IaPWuVwHBLU · score provisoire (titre) : 19.923; boss non contrôlé
 - bot · LATOYA Gaming · 22.416 · ayt6MCQovz0 · score provisoire (titre) : 22.416; boss non contrôlé
 - bot · LOST AJ · 22.934 · 9UwDG-D2oeI · boss non contrôlé; BOT ja : temps de jeu non lu
 - bot · Raksefon · 22.0 · Mn7FOktdS7A · score provisoire (description) : 22 sec; chrono incomplet : rang prudent; boss non contrôlé
 - bot · MOBgame · 13.0 · SJGCu1iH6W8 · score provisoire (titre) : 13秒; chrono incomplet : rang prudent; boss non contrôlé; écart improbable : à confirmer par l'écran
+- gb · The Phoenix Domain · 315 · REayrXBnnLg · score provisoire (titre) : 315 RC; description : 157 RC; RC incohérent avec les dégâts : lu 315, attendu ≈ 167; une seule run trouvée
+- gb · Arise Nexus · 203 · wMrHhwvPT4I · score provisoire (titre) : 203 RC; une seule run trouvée
 - gb · HS Retro Gaming · 27 · OYteO8qlvO0 · écart OCR zone/image : player_score; écart OCR zone/image : final_score; RC rejeté du vote (inférieur au RC du HUD 20) : 7; RC de la zone amputé du 1er chiffre : texte entier retenu; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; lecture fusionnée (5 images); conflit de lecture : hunter_rank_1; une seule run trouvée
 - poc · HS Retro Gaming · 4362165 · IgudiMPVIKc · palier : lu sur une seule image ou lectures différentes (animation ?)
 
@@ -37,8 +45,4 @@
 - rien
 
 ## Erreurs et alertes
-- 9 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
-- régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
-- 5 vidéo(s) reportée(s) pour les images (limite 25)
-- filtre avant téléchargement : 1 vidéo(s) sans mode ni score rejetée(s) sans téléchargement (Rk7CAfFhqCA)
-- 39 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- rien
