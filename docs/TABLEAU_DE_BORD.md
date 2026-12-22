@@ -1,29 +1,29 @@
-# Tableau de bord — mis à jour le 2026-12-21 (UTC)
+# Tableau de bord — mis à jour le 2026-12-22 (UTC)
 
 Colonne « Début » = base figée du 17/12 (référence : semaine 10/12 gelée). « Aujourd'hui » = semaine 2026-12-17 en cours. Aucun maquillage : « = aucun progrès » ou « ▼ pire » sont affichés tels quels ; la barre « sûr » n'est jamais assouplie.
 
 | Indicateur | Début (17/12) | Aujourd'hui | Tendance |
 |---|---|---|---|
-| Vidéos sûres GB (%) | 42.1 % (8/19) | 30.8 % (4/13) | ▼ pire (-11.3) |
-| Vidéos sûres POC (%) | 0.0 % (0/4) | 0.0 % (0/2) | = aucun progrès |
-| Vidéos sûres BOT (%) | — (aucune ligne) | 7.7 % (1/13) | — pas de donnée comparable |
-| File en cours (« en_cours », semaines ≥ 10/12) | 24 | 63 | ▼ pire (+39) |
-| Délai médian publication → lecture (jours, vidéos terminées) | 1.0 | 0.0 | ▲ mieux (-1) |
-| Vidéos lues par jour (3 PC, dernier jour complet UTC) | 3 | 22 (2026-12-20) | ▲ mieux (+19) |
-| Passages avec blocage anti-bot (dernier jour complet UTC) | 6 | 0 (2026-12-20) | ▲ mieux (-6) |
-| Builds GB complets / lignes (sem. 10/12 vs sem. courante) | 0 / 20 | 0 / 13 | = aucun progrès |
+| Vidéos sûres GB (%) | 42.1 % (8/19) | 76.9 % (10/13) | ▲ mieux (+34.8) |
+| Vidéos sûres POC (%) | 0.0 % (0/4) | 0.0 % (0/3) | = aucun progrès |
+| Vidéos sûres BOT (%) | — (aucune ligne) | 38.9 % (7/18) | — pas de donnée comparable |
+| File en cours (« en_cours », semaines ≥ 10/12) | 24 | 64 | ▼ pire (+40) |
+| Délai médian publication → lecture (jours, vidéos terminées) | 1.0 | 1 | = aucun progrès |
+| Vidéos lues par jour (3 PC, dernier jour complet UTC) | 3 | 29 (2026-12-21) | ▲ mieux (+26) |
+| Passages avec blocage anti-bot (dernier jour complet UTC) | 6 | 0 (2026-12-21) | ▲ mieux (-6) |
+| Builds GB complets / lignes (sem. 10/12 vs sem. courante) | 0 / 20 | 0 / 20 | = aucun progrès |
 | Tests pytest (échecs) | 1 | 1 | = aucun progrès |
 
 ## Par PC (UTC)
 
 | PC | Passages | Vidéos lues | Passages anti-bot |
 |---|---|---|---|
-| pc-perso (2026-12-20) | 3 | 5 | 0 |
-| pc-lycee (2026-12-20) | 5 | 1 | 0 |
-| pc-boulot (2026-12-20) | 8 | 16 | 0 |
-| pc-perso (2026-12-21) | 1 | 1 | 0 |
-| pc-lycee (2026-12-21) | 0 | 0 | 0 |
-| pc-boulot (2026-12-21) | 1 | 2 | 0 |
+| pc-perso (2026-12-21) | 3 | 13 | 0 |
+| pc-lycee (2026-12-21) | 7 | 2 | 0 |
+| pc-boulot (2026-12-21) | 8 | 14 | 0 |
+| pc-perso (2026-12-22) | 1 | 2 | 0 |
+| pc-lycee (2026-12-22) | 0 | 0 | 0 |
+| pc-boulot (2026-12-22) | 2 | 16 | 0 |
 
 ## Historique des taux « sûr » (référence)
 
