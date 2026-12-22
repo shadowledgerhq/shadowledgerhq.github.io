@@ -6776,10 +6776,10 @@
     "damage": null,
     "gate": null,
     "hunter_mode": null,
-    "t": 530,
+    "t": 543,
     "stage": null,
     "team": null,
-    "score": 7,
+    "score": 44,
     "score_source": "debut-fin",
     "exact": false,
     "confidence": "a_verifier",
@@ -6797,8 +6797,8 @@
         null
       ],
       "hunter_ranks_lus": 3,
-      "n_images": 11,
-      "successor_score": 201203409682061,
+      "n_images": 13,
+      "successor_score": null,
       "successeur_present": true,
       "gabarits": {
         "successor_score": [
@@ -6831,7 +6831,16 @@
           71111
         ],
         "hunter_rank_2": [
-          0
+          0,
+          10315168204
+        ],
+        "hunter_rank_6": [
+          319151,
+          6319151,
+          1276319151
+        ],
+        "hunter_rank_3": [
+          1711
         ]
       },
       "votes": {
@@ -6884,6 +6893,10 @@
           ],
           [
             44,
+            2
+          ],
+          [
+            42,
             1
           ]
         ],
@@ -6894,6 +6907,10 @@
           ],
           [
             20283808652,
+            1
+          ],
+          [
+            47392112045,
             1
           ]
         ],
@@ -6920,7 +6937,7 @@
           ]
         ]
       },
-      "rc_images": 1,
+      "rc_images": 2,
       "final_images": 0,
       "rc_t": {
         "7": 530,
@@ -6930,7 +6947,8 @@
         "5": 540,
         "404": 541,
         "15": 542,
-        "44": 543
+        "44": 543,
+        "42": 545
       },
       "sequence": {
         "rage_count": [
@@ -6961,6 +6979,14 @@
           [
             543,
             44
+          ],
+          [
+            544,
+            44
+          ],
+          [
+            545,
+            42
           ]
         ],
         "final_score": []
@@ -7039,14 +7065,28 @@
           {
             "rage_count": 44
           }
+        ],
+        [
+          544,
+          {
+            "rage_count": 44
+          }
+        ],
+        [
+          545,
+          {
+            "rage_count": 42,
+            "hunter_rank_1": 47392112045
+          }
         ]
       ],
       "t_debut": 530,
-      "t_fin": 543
+      "t_fin": 545
     },
     "notes": [
       "RC lu par gabarits de chiffres (tesseract vide)",
-      "lecture fusionnée (11 images)",
+      "écart OCR zone/image : rage_count",
+      "lecture fusionnée (13 images)",
       "conflit de lecture : successor_score",
       "conflit de lecture : rage_count",
       "conflit de lecture : hunter_rank_1"
@@ -7078,7 +7118,7 @@
       "new_record": false,
       "player_score": null,
       "hunter_ranks": [
-        47392112045,
+        47382120,
         10100204,
         47392112045,
         10315168204,
@@ -7086,17 +7126,13 @@
         276319151
       ],
       "hunter_ranks_lus": 6,
-      "n_images": 11,
+      "n_images": 9,
       "successor_score": null,
       "successeur_present": false,
       "votes": {
         "rage_count": [
           [
-            44,
-            2
-          ],
-          [
-            42,
+            2,
             1
           ],
           [
@@ -7104,28 +7140,12 @@
             1
           ],
           [
+            44,
+            1
+          ],
+          [
             1,
             4
-          ]
-        ],
-        "hunter_rank_2": [
-          [
-            10100204,
-            1
-          ],
-          [
-            10315168,
-            1
-          ]
-        ],
-        "hunter_rank_1": [
-          [
-            47392112045,
-            1
-          ],
-          [
-            47382120,
-            1
           ]
         ],
         "hunter_rank_4": [
@@ -7150,6 +7170,22 @@
             1
           ]
         ],
+        "hunter_rank_1": [
+          [
+            47382120,
+            1
+          ]
+        ],
+        "hunter_rank_2": [
+          [
+            10100204,
+            1
+          ],
+          [
+            10315168,
+            1
+          ]
+        ],
         "hunter_rank_3": [
           [
             47392112045,
@@ -7166,24 +7202,20 @@
       "rc_images": 4,
       "final_images": 0,
       "rc_t": {
-        "404": 544,
-        "15": 542,
-        "44": 543,
-        "442": 545,
         "2": 546,
+        "404": 544,
         "4": 548,
+        "44": 543,
         "1": 551,
+        "15": 542,
+        "442": 545,
         "42": 545
       },
       "sequence": {
         "rage_count": [
           [
-            544,
-            44
-          ],
-          [
-            545,
-            42
+            546,
+            2
           ],
           [
             547,
@@ -7214,21 +7246,9 @@
       },
       "par_t": [
         [
-          544,
-          {
-            "rage_count": 44
-          }
-        ],
-        [
-          545,
-          {
-            "rage_count": 42,
-            "hunter_rank_1": 47392112045
-          }
-        ],
-        [
           546,
           {
+            "rage_count": 2,
             "hunter_rank_4": 10315168204,
             "hunter_rank_5": 1732738786
           }
@@ -7290,8 +7310,16 @@
       "t_debut": 542,
       "t_fin": 554,
       "gabarits": {
-        "player_score": [
-          11582269159
+        "hunter_rank_3": [
+          1711,
+          92112045,
+          4392112045,
+          7392112045,
+          47392112045
+        ],
+        "hunter_rank_5": [
+          339882559,
+          1732738766
         ],
         "hunter_rank_1": [
           7112,
@@ -7305,6 +7333,9 @@
         "successor_score": [
           20283809652061
         ],
+        "player_score": [
+          11582269159
+        ],
         "hunter_rank_6": [
           319151,
           6319151,
@@ -7312,17 +7343,6 @@
         ],
         "hunter_rank_2": [
           10315168204
-        ],
-        "hunter_rank_3": [
-          1711,
-          92112045,
-          4392112045,
-          7392112045,
-          47392112045
-        ],
-        "hunter_rank_5": [
-          339882559,
-          1732738766
         ]
       },
       "duree_video_s": 715
@@ -7331,11 +7351,10 @@
       "écart OCR zone/image : rage_count",
       "RC lu par gabarits de chiffres (tesseract vide)",
       "rage_count relu par gabarits de chiffres",
-      "lecture fusionnée (11 images)",
+      "lecture fusionnée (9 images)",
       "conflit de lecture : rage_count",
-      "conflit de lecture : hunter_rank_2",
-      "conflit de lecture : hunter_rank_1",
-      "conflit de lecture : successor_score"
+      "conflit de lecture : successor_score",
+      "conflit de lecture : hunter_rank_2"
     ]
   },
   {
