@@ -937,114 +937,6 @@
     ]
   },
   {
-    "video_id": "9Kdg4w54C1s",
-    "channel_id": "UC3c-byo2-3Q0msvNiGlnmmg",
-    "channel_title": "danburrito",
-    "published_at": "2026-12-22T01:21:17Z",
-    "lang": "en-US",
-    "mode": "bot",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 50,
-    "stage": null,
-    "team": null,
-    "score": 16.558,
-    "score_source": "video-complete",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "phases": [
-        5.066,
-        8.986,
-        16.558
-      ],
-      "play_time": 16,
-      "armes_sjw_vides": true,
-      "v27": true,
-      "v27_sur": true,
-      "par_t": [
-        50
-      ]
-    },
-    "notes": [
-      "boss non contrôlé",
-      "temps instable (animation ?)"
-    ]
-  },
-  {
-    "video_id": "9Kdg4w54C1s",
-    "channel_id": "UC3c-byo2-3Q0msvNiGlnmmg",
-    "channel_title": "danburrito",
-    "published_at": "2026-12-22T01:21:17Z",
-    "lang": "en-US",
-    "mode": "bot",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 51,
-    "stage": null,
-    "team": null,
-    "score": 8.986,
-    "score_source": "video-complete",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "phases": [
-        5.066,
-        8.986
-      ],
-      "play_time": 16,
-      "armes_sjw_vides": true,
-      "v27": true,
-      "v27_sur": false,
-      "par_t": [
-        51,
-        53,
-        54,
-        55,
-        56,
-        57,
-        58
-      ]
-    },
-    "notes": [
-      "boss non contrôlé",
-      "contrôle BOT : temps de jeu 16 ≠ dernière phase tronquée 8"
-    ]
-  },
-  {
-    "video_id": "9Kdg4w54C1s",
-    "channel_id": "UC3c-byo2-3Q0msvNiGlnmmg",
-    "channel_title": "danburrito",
-    "published_at": "2026-12-22T01:21:17Z",
-    "lang": "en-US",
-    "mode": "bot",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 16.0,
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {},
-    "notes": [
-      "score provisoire (titre) : 0:16"
-    ]
-  },
-  {
     "video_id": "ayt6MCQovz0",
     "channel_id": "UCxWr6z4N0E0g6dNJ3gl4Anw",
     "channel_title": "LATOYA Gaming",
@@ -15808,6 +15700,84 @@
       "boss non contrôlé",
       "lectures instables du même run écartées",
       "écart titre/écran : titre 20.0"
+    ]
+  },
+  {
+    "video_id": "9Kdg4w54C1s",
+    "channel_id": "UC3c-byo2-3Q0msvNiGlnmmg",
+    "channel_title": "danburrito",
+    "published_at": "2026-12-22T01:21:17Z",
+    "lang": "en-US",
+    "mode": "bot",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 55,
+    "stage": null,
+    "team": null,
+    "score": 16.558,
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "phases": [
+        5.066,
+        8.986,
+        16.558
+      ],
+      "play_time": 16,
+      "armes_sjw_vides": true
+    },
+    "notes": [
+      "écart titre/écran : titre 16.0"
+    ]
+  },
+  {
+    "video_id": "9Kdg4w54C1s",
+    "channel_id": "UC3c-byo2-3Q0msvNiGlnmmg",
+    "channel_title": "danburrito",
+    "published_at": "2026-12-22T01:21:17Z",
+    "lang": "en-US",
+    "mode": "bot",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 51,
+    "stage": null,
+    "team": null,
+    "score": 8.986,
+    "score_source": "video-complete",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "phases": [
+        5.066,
+        8.986
+      ],
+      "play_time": 16,
+      "armes_sjw_vides": true,
+      "v27": true,
+      "v27_sur": false,
+      "par_t": [
+        51,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "sans_score": true
+    },
+    "notes": [
+      "boss non contrôlé",
+      "contrôle BOT : temps de jeu 16 ≠ dernière phase tronquée 8"
     ]
   }
 ]
