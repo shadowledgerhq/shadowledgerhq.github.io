@@ -2,129 +2,73 @@
  "semaine": "2026-12-17",
  "alertes": [
   "disque : 4.2 Go libres (alerte sous 15 Go)",
-  "1 vidéo(s) reportée(s) au prochain passage (limite 25)",
-  "13 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
+  "12 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
   "régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s",
-  "13 vidéo(s) reportée(s) pour les images (limite 25)"
+  "8 vidéo(s) reportée(s) pour les images (limite 25)",
+  "REayrXBnnLg : langue hi non supportée : libellés hi inconnus (aucun écran GB reconnu)"
  ],
- "lectures": [
-  {
-   "video_id": "Zu6nAZKRKQM",
-   "channel_id": "UCAso4mN7aT8e4-ppLuFA_0A",
-   "channel_title": "Adam_777",
-   "published_at": "2026-12-21T09:54:35Z",
-   "lang": "en",
-   "mode": "bot",
-   "regles": 21,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": null,
-   "gate": null,
-   "hunter_mode": null,
-   "t": 46,
-   "stage": null,
-   "team": null,
-   "score": 17.909,
-   "score_source": "debut-fin",
-   "exact": false,
-   "confidence": "a_verifier",
-   "detail": {
-    "phases": [
-     3.48,
-     6.939,
-     17.909
-    ],
-    "play_time": 20,
-    "armes_sjw_vides": true,
-    "sans_score": true
-   },
-   "notes": [
-    "contrôle BOT : écran BOT illisible (phases, chrono ou Play Time)"
-   ]
-  },
-  {
-   "video_id": "Zu6nAZKRKQM",
-   "channel_id": "UCAso4mN7aT8e4-ppLuFA_0A",
-   "channel_title": "Adam_777",
-   "published_at": "2026-12-21T09:54:35Z",
-   "lang": "en",
-   "mode": "bot",
-   "regles": 21,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": null,
-   "gate": null,
-   "hunter_mode": null,
-   "t": 46,
-   "stage": null,
-   "team": null,
-   "score": 20.353,
-   "score_source": "debut-fin",
-   "exact": true,
-   "confidence": "sur",
-   "detail": {
-    "phases": [
-     3.48,
-     6.939,
-     20.353
-    ],
-    "play_time": 20,
-    "armes_sjw_vides": true,
-    "v27": true,
-    "v27_sur": true,
-    "par_t": [
-     46,
-     48,
-     50
-    ]
-   },
-   "notes": [
-    "boss non contrôlé",
-    "lectures instables du même run écartées",
-    "écart titre/écran : titre 20.0"
-   ]
-  }
- ],
+ "lectures": [],
  "processed": {
-  "Zu6nAZKRKQM": {
+  "REayrXBnnLg": {
    "week": "2026-12-17",
-   "channel_id": "UCAso4mN7aT8e4-ppLuFA_0A",
-   "published_at": "2026-12-21T09:54:35Z",
-   "first_seen": "2026-12-21",
+   "channel_id": "UCXeHUviylBa-oaWln1cGBXQ",
+   "published_at": "2026-12-22T14:00:32Z",
+   "first_seen": "2026-12-22",
    "updated_at": "2026-12-22",
    "last_tri": 4,
-   "status": "termine",
+   "status": "en_cours",
    "modes": [
-    "bot"
+    "gb"
    ],
    "pc_needed": false,
    "regles": 21,
    "pc": {
     "tri2": "fait",
+    "decision_tri3": {
+     "video_min": 0.6,
+     "telechargement_s": 28
+    },
     "image_taille": [
-     1920,
-     1080
+     1080,
+     1920
     ],
     "ecran_jeu": true,
     "hud_suite": [],
+    "bot_suite": [],
     "palier_suite": [],
-    "results_lus": [],
+    "results_lus": [
+     [
+      22,
+      37
+     ]
+    ],
+    "fin_dense": true,
+    "balayage": true,
     "hud_amont": [],
     "tri3": "fait",
     "date": "2026-12-22",
-    "tri4": "inutile",
-    "sous_titres": "inutile",
-    "bot_suite": []
-   },
-   "relecture": "2026-12-22",
-   "relecture_manuelle": 19,
-   "relecture_dernier": true
+    "tri4": "fait",
+    "libelles_inconnus": "hi"
+   }
   }
  },
  "fichiers_logs_ocr": [
-  "Zu6nAZKRKQM_tri3_46_bot.txt",
-  "Zu6nAZKRKQM_tri3_48_bot.txt",
-  "Zu6nAZKRKQM_tri3_50_bot.txt"
+  "REayrXBnnLg_balayage_21_gb_results_partiel.txt",
+  "REayrXBnnLg_recherche_22_gb_results_partiel.txt",
+  "REayrXBnnLg_recherche_23_gb_results_partiel.txt",
+  "REayrXBnnLg_recherche_27.txt",
+  "REayrXBnnLg_recherche_27_gb_results_partiel.txt",
+  "REayrXBnnLg_recherche_28.txt",
+  "REayrXBnnLg_recherche_28_gb_results_partiel.txt",
+  "REayrXBnnLg_tri3_22_gb_results_partiel.txt",
+  "REayrXBnnLg_tri3_26_gb_results_partiel.txt"
  ],
- "textes_recherche": {}
+ "textes_recherche": {
+  "REayrXBnnLg_recherche_22_gb_results_partiel.txt": "LIGHT : 6.22 T (157 RC)\nDARK : 6.99 T (158 RC)\n\"<> 71\nRage Rewards\nTap the screen to continue.\n",
+  "REayrXBnnLg_recherche_23_gb_results_partiel.txt": "LIGHT : 6.22 T (157 RC)\nDARK : 6.99 T (158 RC)\nRage Rewards\nTap the screen to continue.\n",
+  "REayrXBnnLg_recherche_27.txt": "LIGHT : 6.22 T (157 RC)\nDARK : 6.99 T (158 RC)\n\"<> 7\nRage Rewards\nTap the screen to continue.\n",
+  "REayrXBnnLg_recherche_27_gb_results_partiel.txt": "LIGHT : 6.22 T (157 RC)\nDARK : 6.99 T (158 RC)\n\"<> 7\nRage Rewards\nTap the screen to continue.\n",
+  "REayrXBnnLg_recherche_28.txt": "LIGHT : 6.22 T (157 RC)\nDARK : 6.99 T (158 RC)\n\"<> 7\nRage Rewards\nTap the screen to continue.\n",
+  "REayrXBnnLg_recherche_28_gb_results_partiel.txt": "LIGHT : 6.22 T (157 RC)\nDARK : 6.99 T (158 RC)\n\"<> 7\nRage Rewards\nTap the screen to continue.\n"
+ }
 }
