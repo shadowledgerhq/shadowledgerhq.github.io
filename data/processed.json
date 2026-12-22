@@ -27320,7 +27320,9 @@
       "bot_suite": [
         704
       ],
-      "balayage_bot": true
+      "balayage_bot": true,
+      "rotation": "erreur",
+      "rotation_version": 11
     },
     "relecture": "2026-12-22",
     "relecture_manuelle": 19
@@ -28533,14 +28535,16 @@
     "first_seen": "2026-12-22",
     "updated_at": "2026-12-22",
     "last_tri": 1,
-    "status": "en_cours",
+    "status": "rejete",
     "modes": [],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
-    "hors_sujet_probable": true,
     "notes": [
       "actualités probables (titre)"
-    ]
+    ],
+    "pc": {
+      "tri2": "fait"
+    }
   },
   "o6Kw54Xe7Ok": {
     "week": "2026-12-17",
