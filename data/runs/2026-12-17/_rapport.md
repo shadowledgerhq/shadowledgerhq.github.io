@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-22 02:43 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-22 02:45 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -15,11 +15,10 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Sous-titres en attente : 8 avant la règle → 2 après (6 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Relectures posées (règles plus anciennes, top 10 provisoire sans Results lu) : rBjpPz-vxUs (manuelle), XA92VSDkb7w (manuelle), YSRX0x-tGa0 (manuelle), E3zOkiBGZxs (manuelle), UHQGFrt-HzE (manuelle), 9HA0Wl0BOmY (manuelle), Zu6nAZKRKQM (manuelle), 9JjZfUx-WCI (manuelle)
 
-- Semaine : 27 en cours (dont 1 pour le PC), 47 terminée(s), 197 rejetée(s)
+- Semaine : 26 en cours (dont 0 pour le PC), 48 terminée(s), 197 rejetée(s)
 - Classements : bot 17, gb 14, poc 3
 
-## À vérifier (19)
-- bot · LichStream · 12.98 · rBjpPz-vxUs · score provisoire (miniature) : 12.980; titre arrondi : 12s; boss non contrôlé
+## À vérifier (18)
 - bot · aaaaaaaaaaaa · 13.491 · E3zOkiBGZxs · boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
 - bot · 𐐂露依Rui ルイ 𐐚 · 13.651 · xjj7qO82Gcc · boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
 - bot · 리히온 · 13.0 · 4-wVIHALUc0 · score provisoire (titre) : 13초; chrono incomplet : rang prudent; boss non contrôlé
