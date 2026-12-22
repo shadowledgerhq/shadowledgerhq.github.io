@@ -6,7 +6,7 @@
   "mode": "bot",
   "gate": null,
   "hunter_mode": null,
-  "rank": 4,
+  "rank": 6,
   "line_provisional": false,
   "provisional_rank": null,
   "player": "Adam_777",
@@ -602,9 +602,11 @@
     "shadows": true,
     "successor": "fac"
   },
-  "plafonds": [],
+  "plafonds": [
+    "analyse en cours"
+  ],
   "erreurs": [],
-  "notes": "images bot/artefacts absentes; images bot/competences absentes; hunter_1 reconnu par sa carte, icône lue : aucune (191 correspondances); hunter_2 reconnu par sa carte, icône lue : aucune (51 correspondances); arme de hunter_1 déduite de l'arme exclusive du chasseur : unbreakable-will (icône non lue); arme de hunter_2 déduite de l'arme exclusive du chasseur : iron-resolve (icône non lue); shadow_1 reconnu par sa carte, icône lue : aucune (160 correspondances); shadow_2 reconnu par sa carte, icône lue : aucune (49 correspondances); shadow_3 reconnu par sa carte, icône lue : aucune (47 correspondances); successor reconnu par sa carte, icône lue : aucune (14 correspondances); compétences de SJW non lues (méthode en cours); reconnaissance faible : sjw_weapons; reconnaissance faible : cores; reconnaissance faible : weapons",
+  "notes": "images bot/artefacts absentes; images bot/competences absentes; hunter_1 reconnu par sa carte, icône lue : aucune (191 correspondances); hunter_2 reconnu par sa carte, icône lue : aucune (51 correspondances); arme de hunter_1 déduite de l'arme exclusive du chasseur : unbreakable-will (icône non lue); arme de hunter_2 déduite de l'arme exclusive du chasseur : iron-resolve (icône non lue); shadow_1 reconnu par sa carte, icône lue : aucune (160 correspondances); shadow_2 reconnu par sa carte, icône lue : aucune (49 correspondances); shadow_3 reconnu par sa carte, icône lue : aucune (47 correspondances); successor reconnu par sa carte, icône lue : aucune (14 correspondances); compétences de SJW non lues (méthode en cours); analyse en cours; reconnaissance faible : sjw_weapons; reconnaissance faible : cores; reconnaissance faible : weapons",
   "sources": [
     {
       "type": "video",

@@ -6,16 +6,16 @@
   "mode": "gb",
   "gate": null,
   "hunter_mode": null,
-  "rank": null,
-  "line_provisional": true,
-  "provisional_rank": 10,
+  "rank": 9,
+  "line_provisional": false,
+  "provisional_rank": null,
   "player": "DVSS FF",
   "channel_id": "UCWLVs0WLW5xd7qYX8dB85Dg",
   "video_id": "2qFTXXUryJo",
   "t_result": 225,
   "t_composition": null,
   "team": null,
-  "element": null,
+  "element": "dark",
   "rules": {
     "week": "2026-12-17",
     "sjw": true,
@@ -25,7 +25,7 @@
     "successor": true
   },
   "status": "pas_de_build",
-  "confidence": "a_verifier",
+  "confidence": "sur",
   "sjw": null,
   "hunters": [
     {
@@ -521,7 +521,7 @@
   },
   "plafonds": [],
   "erreurs": [],
-  "notes": "ligne non classée (score provisoire); images gb/personnages absentes; images gb/artefacts absentes; images gb/competences absentes; images gb/benedictions absentes; zones gb/noyaux non définies; composition non filmée; images de composition non disponibles",
+  "notes": "images gb/personnages absentes; images gb/artefacts absentes; images gb/competences absentes; images gb/benedictions absentes; zones gb/noyaux non définies; composition non filmée; images de composition non disponibles",
   "sources": [
     {
       "type": "video",
