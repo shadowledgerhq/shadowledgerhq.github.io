@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-22 23:09 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-22 23:16 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -17,13 +17,12 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : 2qFTXXUryJo · DVSS FF · Results lu (230-289 s) · 200 RC sûr · dark
 - Résumé GB : 3KMIQhfvYmg · SNG · Results lu (490-549 s) · 196 RC sûr · light
 
-- Semaine : 49 en cours (dont 23 pour le PC), 48 terminée(s), 212 rejetée(s)
+- Semaine : 48 en cours (dont 22 pour le PC), 49 terminée(s), 212 rejetée(s)
 - Classements : bot 19, gb 14, poc 3
 
-## À vérifier (8)
+## À vérifier (7)
 - bot · danburrito · 16.558 · 9Kdg4w54C1s · boss non contrôlé; temps instable (animation ?)
 - bot · AWE · 19.923 · IaPWuVwHBLU · score provisoire (titre) : 19.923; boss non contrôlé
-- bot · LATOYA Gaming · 22.416 · ayt6MCQovz0 · score provisoire (titre) : 22.416; boss non contrôlé
 - bot · LOST AJ · 22.934 · 9UwDG-D2oeI · boss non contrôlé; BOT ja : temps de jeu non lu
 - bot · Raksefon · 22.0 · Mn7FOktdS7A · score provisoire (description) : 22 sec; chrono incomplet : rang prudent; boss non contrôlé
 - bot · MOBgame · 13.0 · SJGCu1iH6W8 · score provisoire (titre) : 13秒; chrono incomplet : rang prudent; boss non contrôlé; écart improbable : à confirmer par l'écran
