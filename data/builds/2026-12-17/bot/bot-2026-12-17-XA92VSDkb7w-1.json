@@ -6,13 +6,13 @@
   "mode": "bot",
   "gate": null,
   "hunter_mode": null,
-  "rank": null,
-  "line_provisional": true,
-  "provisional_rank": 9,
+  "rank": 9,
+  "line_provisional": false,
+  "provisional_rank": null,
   "player": "SNG",
   "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
   "video_id": "XA92VSDkb7w",
-  "t_result": null,
+  "t_result": 231,
   "t_composition": [
     28,
     36
@@ -516,7 +516,7 @@
   },
   "plafonds": [],
   "erreurs": [],
-  "notes": "ligne non classée (score provisoire); images bot/artefacts absentes; images bot/competences absentes; images bot/benedictions absentes; images bot/noyaux absentes; shadow_1 reconnu par sa carte, icône lue : aucune (115 correspondances); shadow_2 reconnu par sa carte, icône lue : kaisel (25 correspondances); shadow_3 reconnu par sa carte, icône lue : aucune (38 correspondances); successor reconnu par sa carte, icône lue : aucune (14 correspondances); compétences de SJW non lues (méthode en cours); reconnaissance faible : sjw_weapons; reconnaissance faible : shadows",
+  "notes": "images bot/artefacts absentes; images bot/competences absentes; images bot/benedictions absentes; images bot/noyaux absentes; shadow_1 reconnu par sa carte, icône lue : aucune (115 correspondances); shadow_2 reconnu par sa carte, icône lue : kaisel (25 correspondances); shadow_3 reconnu par sa carte, icône lue : aucune (38 correspondances); successor reconnu par sa carte, icône lue : aucune (14 correspondances); compétences de SJW non lues (méthode en cours); reconnaissance faible : sjw_weapons; reconnaissance faible : shadows",
   "sources": [
     {
       "type": "video",

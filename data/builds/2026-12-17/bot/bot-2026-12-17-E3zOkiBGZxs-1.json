@@ -6,9 +6,9 @@
   "mode": "bot",
   "gate": null,
   "hunter_mode": null,
-  "rank": null,
-  "line_provisional": true,
-  "provisional_rank": 5,
+  "rank": 4,
+  "line_provisional": false,
+  "provisional_rank": null,
   "player": "aaaaaaaaaaaa",
   "channel_id": "UCYNsWXOKkyjkkm-pFvt0vAQ",
   "video_id": "E3zOkiBGZxs",
@@ -28,7 +28,7 @@
     "successor": null
   },
   "status": "build_partiel",
-  "confidence": "a_verifier",
+  "confidence": "sur",
   "sjw": {
     "weapons": [
       {
@@ -596,7 +596,7 @@
   },
   "plafonds": [],
   "erreurs": [],
-  "notes": "ligne non classée (score provisoire); images bot/artefacts absentes; images bot/competences absentes; images bot/benedictions absentes; shadow_1 reconnu par sa carte, icône lue : aucune (139 correspondances); shadow_2 reconnu par sa carte, icône lue : aucune (49 correspondances); shadow_3 reconnu par sa carte, icône lue : aucune (35 correspondances); successor reconnu par sa carte, icône lue : aucune (14 correspondances); compétences de SJW non lues (méthode en cours)",
+  "notes": "images bot/artefacts absentes; images bot/competences absentes; images bot/benedictions absentes; shadow_1 reconnu par sa carte, icône lue : aucune (139 correspondances); shadow_2 reconnu par sa carte, icône lue : aucune (49 correspondances); shadow_3 reconnu par sa carte, icône lue : aucune (35 correspondances); successor reconnu par sa carte, icône lue : aucune (14 correspondances); compétences de SJW non lues (méthode en cours)",
   "sources": [
     {
       "type": "video",
