@@ -22678,12 +22678,11 @@
       "palier_suite": [],
       "results_lus": [],
       "hud_amont": [],
-      "tri3": "fait",
+      "tri3": "a_faire",
       "date": "2026-12-22",
-      "tri4": "inutile",
+      "tri4": "a_faire",
       "rotation": "fait",
-      "rotation_version": 11,
-      "bot_suite": []
+      "rotation_version": 11
     },
     "relecture": "2026-12-22",
     "relecture_manuelle": 19
@@ -23502,6 +23501,7 @@
     "pc_needed": true,
     "regles": 21,
     "pc": {
+      "sous_titres": "inutile",
       "tri2": "fait",
       "image_taille": [
         1920,
@@ -26130,11 +26130,10 @@
       "palier_suite": [],
       "results_lus": [],
       "hud_amont": [],
-      "tri3": "fait",
+      "tri3": "a_faire",
       "date": "2026-12-22",
-      "tri4": "inutile",
-      "sous_titres": "inutile",
-      "bot_suite": []
+      "tri4": "a_faire",
+      "sous_titres": "inutile"
     },
     "relecture": "2026-12-22",
     "relecture_manuelle": 19
@@ -27241,7 +27240,7 @@
     "first_seen": "2026-12-21",
     "updated_at": "2026-12-22",
     "last_tri": 4,
-    "status": "en_cours",
+    "status": "termine",
     "modes": [
       "poc"
     ],
@@ -27258,12 +27257,14 @@
       "palier_suite": [],
       "results_lus": [],
       "hud_amont": [],
-      "tri3": "a_faire",
+      "tri3": "fait",
       "date": "2026-12-22",
-      "tri4": "a_faire",
+      "tri4": "fait",
       "rotation": "fait",
       "rotation_version": 11,
-      "sous_titres": "inutile"
+      "sous_titres": "inutile",
+      "bot_suite": [],
+      "balayage_poc": true
     },
     "relecture": "2026-12-22",
     "relecture_manuelle": 19,
