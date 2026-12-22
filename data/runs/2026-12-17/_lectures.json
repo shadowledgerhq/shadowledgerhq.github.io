@@ -12511,94 +12511,6 @@
     ]
   },
   {
-    "video_id": "rBjpPz-vxUs",
-    "channel_id": "UCT4oJLgv1SAqGbrkfU00ptA",
-    "channel_title": "LichStream",
-    "published_at": "2026-12-21T17:36:29Z",
-    "lang": "en",
-    "mode": "bot",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 12.0,
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {},
-    "notes": [
-      "score provisoire (titre) : 12s"
-    ]
-  },
-  {
-    "video_id": "rBjpPz-vxUs",
-    "channel_id": "UCT4oJLgv1SAqGbrkfU00ptA",
-    "channel_title": "LichStream",
-    "published_at": "2026-12-21T17:36:29Z",
-    "lang": "en",
-    "mode": "bot",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 12.98,
-    "score_source": "miniature",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "texte_miniature": true,
-      "votes_miniature": 2,
-      "brut_miniature": "12.980"
-    },
-    "notes": [
-      "score provisoire (miniature) : 12.980"
-    ]
-  },
-  {
-    "video_id": "rBjpPz-vxUs",
-    "channel_id": "UCT4oJLgv1SAqGbrkfU00ptA",
-    "channel_title": "LichStream",
-    "published_at": "2026-12-21T17:36:29Z",
-    "lang": "en",
-    "mode": "bot",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 107,
-    "stage": null,
-    "team": null,
-    "score": 12.98,
-    "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "phases": [
-        3.117,
-        6.236,
-        12.98
-      ],
-      "play_time": 12,
-      "armes_sjw_vides": true,
-      "sans_score": true
-    },
-    "notes": [
-      "contrôle BOT : écran BOT illisible (phases, chrono ou Play Time)"
-    ]
-  },
-  {
     "video_id": "YSRX0x-tGa0",
     "channel_id": "UCFdJyPY7ZqE5WfQJAkOsRuQ",
     "channel_title": "X SLA",
@@ -14647,6 +14559,80 @@
     "notes": [
       "boss non contrôlé",
       "contrôle BOT : temps de jeu 14 ≠ dernière phase tronquée 13"
+    ]
+  },
+  {
+    "video_id": "rBjpPz-vxUs",
+    "channel_id": "UCT4oJLgv1SAqGbrkfU00ptA",
+    "channel_title": "LichStream",
+    "published_at": "2026-12-21T17:36:29Z",
+    "lang": "en",
+    "mode": "bot",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 62,
+    "stage": null,
+    "team": null,
+    "score": 18.952,
+    "score_source": "video-complete",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "phases": [
+        3.416,
+        6.811,
+        18.952
+      ],
+      "play_time": 18,
+      "armes_sjw_vides": true,
+      "v27": true,
+      "v27_sur": true,
+      "par_t": [
+        62,
+        63,
+        64
+      ]
+    },
+    "notes": [
+      "boss non contrôlé"
+    ]
+  },
+  {
+    "video_id": "rBjpPz-vxUs",
+    "channel_id": "UCT4oJLgv1SAqGbrkfU00ptA",
+    "channel_title": "LichStream",
+    "published_at": "2026-12-21T17:36:29Z",
+    "lang": "en",
+    "mode": "bot",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 107,
+    "stage": null,
+    "team": null,
+    "score": 12.98,
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "phases": [
+        3.117,
+        6.236,
+        12.98
+      ],
+      "play_time": 12,
+      "armes_sjw_vides": true,
+      "sans_score": true
+    },
+    "notes": [
+      "contrôle BOT : écran BOT illisible (phases, chrono ou Play Time)"
     ]
   }
 ]
