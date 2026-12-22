@@ -108,6 +108,34 @@ def _nettoyer(png):
     cv2.imwrite(str(png), cv2.copyMakeBorder(255 - garde, 10, 10, 10, 10, cv2.BORDER_CONSTANT, value=255))
 
 
+def _lectures_gabarits(png, zones):
+    """22/12 (semaine 17/12 : 3 POC non sûres sur 3 alors que l'écran se lit à l'œil, tesseract confondait des chiffres) : les nombres à virgules
+    des zones (contributions, total, Rank Score) sont AUSSI lus par les gabarits de chiffres du jeu (`chiffres_gb`), police identique à celle du
+    Results GB. Chaque valeur candidate devient un texte « 1,234,567 » ajouté aux lectures de tesseract : le vote et les contrôles (a)(b)(c)
+    (somme des contributions = total) décident comme avant, la barre « sûr » est inchangée. Sans OpenCV : rien."""
+    try:
+        import chiffres_gb
+        cv2, _ = chiffres_gb._cv()
+        if cv2 is None:
+            return {}
+        img = cv2.imread(str(png))
+        tpl = chiffres_gb.gabarits()
+        if img is None or not tpl:
+            return {}
+        h_img, l_img = img.shape[:2]
+        sortie = {}
+        for nom, (x, y, w, h, _extra) in zones.items():
+            if nom not in ("player", "successor", "hunter_1", "hunter_2", "hunter_3", "total", "rank_score"):
+                continue
+            x0, y0, x1, y1 = max(0, int(x)), max(0, int(y)), min(l_img, int(x + w)), min(h_img, int(y + h))
+            if x1 - x0 < 10 or y1 - y0 < 10:
+                continue
+            sortie[nom] = [f"{v:,}" for v in chiffres_gb.lire_nombre(img[y0:y1, x0:x1], tpl)]
+        return sortie
+    except Exception:
+        return {}
+
+
 def _lire_zone(outils, png, x, y, largeur, hauteur, extra, psm=7, variantes=VARIANTES, langues="eng", timeout=40):
     """Textes d'une zone (pixels) sous chaque prétraitement ; "" si une lecture échoue."""
     textes = []
@@ -282,12 +310,18 @@ def lire(outils, png, texte=None):
     if pt:                                   # temps de jeu : à droite du mot « Time » (mm:ss, secondes < 60)
         zones["play_time"] = (pt[1] + pt[3] + 5 * u, pt[2] - 8 * u, 150 * u, 38 * u, CHIFFRES_TEMPS)
     brut = {nom: [] for nom in zones}
+    gab = _lectures_gabarits(png, zones)
+    for nom, textes in gab.items():       # 22/12 : même police que le Results GB -> gabarits de chiffres, votes en plus
+        brut[nom] += textes
+    gab_rang = [int(re.sub(r"\D", "", t)) for t in gab.get("rank_score", [])]
     noms_contrib = [n for n in zones if n in ("player", "successor", "hunter_1", "hunter_2", "hunter_3", "total")]
 
     def calculer(elargi):
         cand = {n: _candidats(_un_nombre(brut[n], elargi=elargi), 8) for n in noms_contrib}
         if "rank_score" in zones:
             cand["rank_score"] = _candidats(_un_nombre(brut["rank_score"]), 8)
+            # 22/12 : un Rank Score que les gabarits lisent aussi passe devant (tesseract lisait 17 261 076 pour 17 261 078, contrôle (a) à ±100 aveugle)
+            cand["rank_score"] = [v for v in cand["rank_score"] if v in gab_rang] + [v for v in cand["rank_score"] if v not in gab_rang]
             for k in ("goal", "t1", "t2", "reste"):
                 if k in brut:
                     cand[k] = _candidats([pourcentage(t) for t in brut[k]], 4)
@@ -353,7 +387,9 @@ def _choisir(cand, successeur, tier=None):
             ecart_a = abs(rk - 1_000_000 * (tier - 1 + g / 100)) if tier is not None else None
             if exige_a and (ecart_a is None or ecart_a > TOLERANCE_RANK):
                 continue
-            meilleurs.append((round(abs(g - (a + b)), 4), ecart_a if ecart_a is not None else 0, (rk, g, a, b)))
+            # 22/12 : (a) valide à ±100 près, donc l'écart à la formule ne départage pas deux lectures de Rank Score (17 261 076 / 17 261 078) :
+            # on prend l'ordre des candidats (gabarits puis votes) ; sans (a) exigé (palier non lu), écart à la formule comme avant
+            meilleurs.append((round(abs(g - (a + b)), 4), rangs.index(rk) if exige_a else (ecart_a if ecart_a is not None else 0), (rk, g, a, b)))
         if meilleurs:
             pris = min(meilleurs, key=lambda m: m[:2])[2]       # lecture la plus cohérente d'abord (écart (b), puis (a))
             break

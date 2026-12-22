@@ -1028,6 +1028,57 @@
     "damage": null,
     "gate": null,
     "hunter_mode": null,
+    "t": 343,
+    "stage": null,
+    "team": null,
+    "score": 13.916,
+    "score_source": "video-complete",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "phases": [
+        3.197,
+        7.314,
+        13.916
+      ],
+      "play_time": 14,
+      "armes_sjw_vides": false,
+      "v27": true,
+      "v27_sur": false,
+      "par_t": [
+        343,
+        417,
+        418,
+        419,
+        420,
+        421,
+        422,
+        423,
+        424,
+        425,
+        426,
+        427,
+        428
+      ]
+    },
+    "notes": [
+      "boss non contrôlé",
+      "contrôle BOT : temps de jeu 14 ≠ dernière phase tronquée 13"
+    ]
+  },
+  {
+    "video_id": "4-wVIHALUc0",
+    "channel_id": "UCXTmMgefIJnkOksH7acBrXQ",
+    "channel_title": "리히온",
+    "published_at": "2026-12-19T10:19:17Z",
+    "lang": "ko",
+    "mode": "bot",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
     "t": null,
     "stage": null,
     "team": null,
@@ -1078,16 +1129,61 @@
     "damage": null,
     "gate": null,
     "hunter_mode": null,
-    "t": null,
+    "t": 37,
     "stage": null,
     "team": null,
     "score": 14.151,
-    "score_source": "titre",
+    "score_source": "video-complete",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "phases": [
+        3.485,
+        7.448,
+        14.151
+      ],
+      "play_time": 14,
+      "v27": true,
+      "v27_sur": true,
+      "par_t": [
+        37,
+        41
+      ]
+    },
+    "notes": [
+      "boss non contrôlé",
+      "lectures instables du même run écartées"
+    ]
+  },
+  {
+    "video_id": "UHQGFrt-HzE",
+    "channel_id": "UCRyghiMbSKcN8axMkaIBSjg",
+    "channel_title": "Yuta",
+    "published_at": "2026-12-19T20:11:36Z",
+    "lang": "en",
+    "mode": "bot",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 39,
+    "stage": null,
+    "team": null,
+    "score": 14.205,
+    "score_source": "debut-fin",
     "exact": false,
     "confidence": "a_verifier",
-    "detail": {},
+    "detail": {
+      "phases": [
+        14.205
+      ],
+      "play_time": 14,
+      "sans_score": true
+    },
     "notes": [
-      "score provisoire (titre) : 14.151 sec"
+      "contrôle BOT : écran BOT illisible (phases, chrono ou Play Time)"
     ]
   },
   {
@@ -1153,6 +1249,54 @@
     "damage": null,
     "gate": null,
     "hunter_mode": null,
+    "t": 183,
+    "stage": null,
+    "team": 1,
+    "score": 4362165,
+    "score_source": "video-complete",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "poc_palier",
+      "tier": 5,
+      "total_contribution": 14813504,
+      "goal_progress": 36.21,
+      "team_pct": [
+        97.17,
+        null
+      ],
+      "play_time": "02:00",
+      "player": 5380,
+      "successor": null,
+      "hunters": [
+        9837644,
+        694046,
+        4276434
+      ],
+      "v40": true,
+      "v40_sur": false,
+      "par_t": [
+        183
+      ],
+      "sans_score": true
+    },
+    "notes": [
+      "contrôle POC palier : b : Goal Progress ou pourcentage d'équipe illisible"
+    ]
+  },
+  {
+    "video_id": "IgudiMPVIKc",
+    "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
+    "channel_title": "HS Retro Gaming",
+    "published_at": "2026-12-20T16:00:33Z",
+    "lang": "en-US",
+    "mode": "poc",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
     "t": null,
     "stage": null,
     "team": null,
@@ -1194,6 +1338,104 @@
     },
     "notes": [
       "palier du titre : rang prudent"
+    ]
+  },
+  {
+    "video_id": "9JjZfUx-WCI",
+    "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
+    "channel_title": "SNG",
+    "published_at": "2026-12-21T05:00:24Z",
+    "lang": "en",
+    "mode": "poc",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 156,
+    "stage": null,
+    "team": 1,
+    "score": 17261078,
+    "score_source": "video-complete",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "ecran": "poc_palier",
+      "tier": 18,
+      "total_contribution": 13738365637344,
+      "goal_progress": 26.1,
+      "team_pct": [
+        26.1,
+        0.0
+      ],
+      "play_time": "02:00",
+      "player": 2416012635357,
+      "successor": 1687250208244,
+      "hunters": [
+        8770618244342,
+        603763472090,
+        260721077311
+      ],
+      "v40": true,
+      "v40_sur": true,
+      "par_t": [
+        156,
+        157,
+        158,
+        159,
+        160
+      ]
+    },
+    "notes": []
+  },
+  {
+    "video_id": "9JjZfUx-WCI",
+    "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
+    "channel_title": "SNG",
+    "published_at": "2026-12-21T05:00:24Z",
+    "lang": "en",
+    "mode": "poc",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 350,
+    "stage": null,
+    "team": 2,
+    "score": 17524937,
+    "score_source": "video-complete",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "ecran": "poc_palier",
+      "tier": 18,
+      "total_contribution": 13459465369116,
+      "goal_progress": 52.49,
+      "team_pct": [
+        26.11,
+        26.38
+      ],
+      "play_time": "02:00",
+      "player": 12658839393066,
+      "successor": 0,
+      "hunters": [
+        336468720652,
+        249820825573,
+        214336429825
+      ],
+      "v40": true,
+      "v40_sur": true,
+      "par_t": [
+        350,
+        351,
+        352
+      ]
+    },
+    "notes": [
+      "Goal Progress recalculé sur les équipes"
     ]
   },
   {
@@ -12114,6 +12356,57 @@
     "damage": null,
     "gate": null,
     "hunter_mode": null,
+    "t": 141,
+    "stage": null,
+    "team": null,
+    "score": 18863797,
+    "score_source": "video-complete",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "poc_palier",
+      "tier": null,
+      "total_contribution": 68246103954635,
+      "goal_progress": 86.37,
+      "team_pct": [
+        1.32,
+        85.05
+      ],
+      "play_time": null,
+      "player": 8940,
+      "successor": 3601867992,
+      "hunters": [
+        1,
+        731493829295,
+        340651946
+      ],
+      "v40": true,
+      "v40_sur": false,
+      "par_t": [
+        141,
+        142
+      ],
+      "sans_score": true
+    },
+    "notes": [
+      "contrôle POC palier : a : palier, Rank Score ou Goal Progress illisible",
+      "contrôle POC palier : c : somme 735436358174 ≠ Total Contribution 68246103954635",
+      "contrôle POC palier : équipe illisible"
+    ]
+  },
+  {
+    "video_id": "en_FV2u_AyE",
+    "channel_id": "UCa-6iKTRS2I5NUVZDJaYP-g",
+    "channel_title": "Kiyooo",
+    "published_at": "2026-12-17T21:25:57Z",
+    "lang": "en",
+    "mode": "poc",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
     "t": null,
     "stage": null,
     "team": null,
@@ -12594,37 +12887,6 @@
     ]
   },
   {
-    "video_id": "UHQGFrt-HzE",
-    "channel_id": "UCRyghiMbSKcN8axMkaIBSjg",
-    "channel_title": "Yuta",
-    "published_at": "2026-12-19T20:11:36Z",
-    "lang": "en",
-    "mode": "bot",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 39,
-    "stage": null,
-    "team": null,
-    "score": 14.205,
-    "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "phases": [
-        14.205
-      ],
-      "play_time": 14,
-      "sans_score": true
-    },
-    "notes": [
-      "contrôle BOT : écran BOT illisible (phases, chrono ou Play Time)"
-    ]
-  },
-  {
     "video_id": "Zu6nAZKRKQM",
     "channel_id": "UCAso4mN7aT8e4-ppLuFA_0A",
     "channel_title": "Adam_777",
@@ -12717,18 +12979,18 @@
     "team": null,
     "score": 13.491,
     "score_source": "video-complete",
-    "exact": false,
-    "confidence": "a_verifier",
+    "exact": true,
+    "confidence": "sur",
     "detail": {
       "phases": [
         3.646,
         6.958,
         13.491
       ],
-      "play_time": null,
+      "play_time": 13,
       "armes_sjw_vides": true,
       "v27": true,
-      "v27_sur": false,
+      "v27_sur": true,
       "par_t": [
         40,
         42,
@@ -12738,8 +13000,7 @@
       ]
     },
     "notes": [
-      "boss non contrôlé",
-      "BOT ja : temps de jeu non lu"
+      "boss non contrôlé"
     ]
   },
   {
@@ -14308,58 +14569,6 @@
     ]
   },
   {
-    "video_id": "4-wVIHALUc0",
-    "channel_id": "UCXTmMgefIJnkOksH7acBrXQ",
-    "channel_title": "리히온",
-    "published_at": "2026-12-19T10:19:17Z",
-    "lang": "ko",
-    "mode": "bot",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 343,
-    "stage": null,
-    "team": null,
-    "score": 13.916,
-    "score_source": "video-complete",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "phases": [
-        3.197,
-        7.314,
-        13.916
-      ],
-      "play_time": 14,
-      "armes_sjw_vides": false,
-      "v27": true,
-      "v27_sur": false,
-      "par_t": [
-        343,
-        417,
-        418,
-        419,
-        420,
-        421,
-        422,
-        423,
-        424,
-        425,
-        426,
-        427,
-        428
-      ],
-      "sans_score": true
-    },
-    "notes": [
-      "boss non contrôlé",
-      "contrôle BOT : temps de jeu 14 ≠ dernière phase tronquée 13"
-    ]
-  },
-  {
     "video_id": "rBjpPz-vxUs",
     "channel_id": "UCT4oJLgv1SAqGbrkfU00ptA",
     "channel_title": "LichStream",
@@ -14487,73 +14696,13 @@
     "damage": null,
     "gate": null,
     "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 15.101,
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {},
-    "notes": [
-      "score provisoire (titre) : 15,101s"
-    ]
-  },
-  {
-    "video_id": "XA92VSDkb7w",
-    "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
-    "channel_title": "SNG",
-    "published_at": "2026-12-18T14:10:35Z",
-    "lang": "en",
-    "mode": "bot",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 229,
-    "stage": null,
-    "team": null,
-    "score": 14.007,
-    "score_source": "video-complete",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "phases": [
-        4.117,
-        7.793,
-        15.101,
-        14.007
-      ],
-      "play_time": 15,
-      "armes_sjw_vides": false,
-      "sans_score": true
-    },
-    "notes": [
-      "contrôle BOT : écran BOT illisible (phases, chrono ou Play Time)"
-    ]
-  },
-  {
-    "video_id": "XA92VSDkb7w",
-    "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
-    "channel_title": "SNG",
-    "published_at": "2026-12-18T14:10:35Z",
-    "lang": "en",
-    "mode": "bot",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 229,
+    "t": 231,
     "stage": null,
     "team": null,
     "score": 15.101,
     "score_source": "video-complete",
-    "exact": false,
-    "confidence": "a_verifier",
+    "exact": true,
+    "confidence": "sur",
     "detail": {
       "phases": [
         4.117,
@@ -14562,11 +14711,9 @@
       ],
       "play_time": 15,
       "armes_sjw_vides": false,
-      "sans_score": true
+      "par_t": []
     },
-    "notes": [
-      "contrôle BOT : écran BOT illisible (phases, chrono ou Play Time)"
-    ]
+    "notes": []
   },
   {
     "video_id": "XA92VSDkb7w",
@@ -14595,7 +14742,42 @@
       ],
       "play_time": 15,
       "armes_sjw_vides": false,
-      "sans_score": true
+      "par_t": []
+    },
+    "notes": [
+      "contrôle BOT : écran BOT illisible (phases, chrono ou Play Time)"
+    ]
+  },
+  {
+    "video_id": "XA92VSDkb7w",
+    "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
+    "channel_title": "SNG",
+    "published_at": "2026-12-18T14:10:35Z",
+    "lang": "en",
+    "mode": "bot",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 235,
+    "stage": null,
+    "team": null,
+    "score": 14.007,
+    "score_source": "video-complete",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "phases": [
+        4.117,
+        7.793,
+        15.101,
+        14.007
+      ],
+      "play_time": 15,
+      "armes_sjw_vides": false,
+      "par_t": []
     },
     "notes": [
       "contrôle BOT : écran BOT illisible (phases, chrono ou Play Time)"
@@ -14639,16 +14821,33 @@
     "damage": null,
     "gate": null,
     "hunter_mode": null,
-    "t": null,
+    "t": 30,
     "stage": null,
     "team": null,
-    "score": 16.0,
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {},
+    "score": 16.41,
+    "score_source": "video-complete",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "phases": [
+        4.239,
+        8.566,
+        16.41
+      ],
+      "play_time": 16,
+      "v27": true,
+      "v27_sur": true,
+      "par_t": [
+        30,
+        34,
+        35,
+        36,
+        37,
+        38
+      ]
+    },
     "notes": [
-      "score provisoire (titre) : 16 seconds"
+      "boss non contrôlé"
     ]
   },
   {
@@ -14664,77 +14863,16 @@
     "damage": null,
     "gate": null,
     "hunter_mode": null,
-    "t": 30,
-    "stage": null,
-    "team": null,
-    "score": 16.41,
-    "score_source": "video-complete",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "phases": [
-        8.586,
-        16.41
-      ],
-      "play_time": 16,
-      "sans_score": true
-    },
-    "notes": [
-      "contrôle BOT : écran BOT illisible (phases, chrono ou Play Time)"
-    ]
-  },
-  {
-    "video_id": "9HA0Wl0BOmY",
-    "channel_id": "UCWOEmw563xHM0ZUlzZlG30A",
-    "channel_title": "LIT",
-    "published_at": "2026-12-17T15:48:35Z",
-    "lang": "en-US",
-    "mode": "bot",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
     "t": null,
     "stage": null,
     "team": null,
-    "score": 20.706,
+    "score": 16.0,
     "score_source": "titre",
     "exact": false,
     "confidence": "a_verifier",
     "detail": {},
     "notes": [
-      "score provisoire (titre) : 20.706s"
-    ]
-  },
-  {
-    "video_id": "9HA0Wl0BOmY",
-    "channel_id": "UCWOEmw563xHM0ZUlzZlG30A",
-    "channel_title": "LIT",
-    "published_at": "2026-12-17T15:48:35Z",
-    "lang": "en-US",
-    "mode": "bot",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 20.706,
-    "score_source": "miniature",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "texte_miniature": true,
-      "votes_miniature": 3,
-      "brut_miniature": "20.706"
-    },
-    "notes": [
-      "score provisoire (miniature) : 20.706"
+      "score provisoire (titre) : 16 seconds"
     ]
   },
   {
@@ -14754,20 +14892,28 @@
     "stage": null,
     "team": null,
     "score": 20.706,
-    "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
+    "score_source": "video-complete",
+    "exact": true,
+    "confidence": "sur",
     "detail": {
       "phases": [
         3.252,
+        6.943,
         20.706
       ],
       "play_time": 20,
       "armes_sjw_vides": true,
-      "sans_score": true
+      "v27": true,
+      "v27_sur": true,
+      "par_t": [
+        47,
+        48,
+        49
+      ]
     },
     "notes": [
-      "contrôle BOT : écran BOT illisible (phases, chrono ou Play Time)"
+      "boss non contrôlé",
+      "lectures instables du même run écartées"
     ]
   },
   {

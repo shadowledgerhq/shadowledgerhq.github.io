@@ -1,0 +1,82 @@
+"""22/12 : non-régression des échecs de lecture TRANSFORMÉS en succès. Chaque cas = une image réelle archivée (docs/essais/ocr) dont les valeurs ont
+été vérifiées À L'ŒIL (valeurs écrites ici). Pour ajouter un cas : image + valeurs vues à l'écran dans CAS_BOT ; un échec = la lecture a régressé.
+Gabarits seulement (OpenCV, sans tesseract) : tourne partout."""
+import sys
+from pathlib import Path
+
+import pytest
+
+RACINE = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(RACINE / "pipeline"))
+cv2 = pytest.importorskip("cv2")
+import chrono_gabarits
+import ocr_ecrans
+from donnees import charger_config
+
+CONFIG = charger_config()
+OCR = RACINE / "docs/essais/ocr"
+
+# (image, phases lues à l'écran, temps de jeu affiché, pourquoi c'était un échec)
+CAS_BOT = [
+    ("E3zOkiBGZxs_recherche_43_bot.jpg", ["00:03.646", "00:06.958", "00:13.491"], "00:13", "client japonais : temps de jeu non lu (21/12)"),
+    ("XA92VSDkb7w_tri3_270_bot.jpg", ["00:04.117", "00:07.793", "00:15.101"], "00:15", "capture VLC avec bandes et fenêtre : phases illisibles (22/12)"),
+    ("4-wVIHALUc0_recherche_343_bot.jpg", ["00:03.197", "00:07.314", "00:13.916"], "00:14", "client coréen : Play Time 14 pour 13.916 (22/12)"),
+]
+
+
+@pytest.mark.parametrize("nom,phases,temps_jeu,_pourquoi", CAS_BOT, ids=[c[0][:11] for c in CAS_BOT])
+def test_bot_image_reelle_lue_par_gabarits(nom, phases, temps_jeu, _pourquoi):
+    f = OCR / nom
+    if not f.exists():
+        pytest.skip("image archivée absente")
+    lu = chrono_gabarits.lire_image(f, CONFIG)
+    assert lu, "écran non trouvé par les gabarits"
+    assert [v[0] for v in lu["phases"]] == phases
+    assert lu["temps_jeu"][0] == temps_jeu
+
+
+def _lec(t, confiance, notes, score=15.101, v27=False):
+    return {"video_id": "v", "mode": "bot", "score": score, "score_source": "video-complete", "t": t, "damage": None, "team": None,
+            "exact": confiance == "sur", "confidence": confiance, "notes": list(notes), "detail": {"phases": [4.117, 7.793, score]}}
+
+
+def test_lecture_sure_plus_tardive_ne_est_pas_ecrasee_par_une_non_sure_plus_ancienne():
+    """XA92VSDkb7w : même score lu à t=229 sans zone (`a_verifier`) puis à t=231 confirmé : la lecture `sûr` est gardée."""
+    ancienne = _lec(229, "a_verifier", ["contrôle BOT : écran BOT illisible (phases, chrono ou Play Time)"])
+    sure = _lec(231, "sur", [])
+    sortie = ocr_ecrans.dedoublonner_lectures([ancienne, sure])
+    assert [(l["t"], l["confidence"]) for l in sortie] == [(231, "sur")]
+
+
+def test_deux_lectures_non_sures_gardent_la_plus_ancienne():
+    a, b = _lec(229, "a_verifier", ["x"]), _lec(231, "a_verifier", ["x"])
+    assert [l["t"] for l in ocr_ecrans.dedoublonner_lectures([b, a])] == [229]
+
+
+def test_la_barre_sur_n_est_pas_assouplie_par_le_remplacement():
+    """Le remplacement ne rend jamais `sûr` une lecture qui ne l'est pas : seule une lecture déjà `sûr` peut remplacer."""
+    sortie = ocr_ecrans.dedoublonner_lectures([_lec(229, "a_verifier", ["x"]), _lec(231, "a_verifier", ["y"])])
+    assert all(l["confidence"] != "sur" for l in sortie)
+
+
+# POC : écran de palier réel, valeurs lues à l'œil (22/12 : tesseract lisait Rank Score 17 261 076 et une contribution fausse -> 3 POC sur 3 non sûres)
+CAS_POC = [("9JjZfUx-WCI_palier_158_poc_palier.jpg", 18, 1, 17261078, 13738365637344)]
+
+
+@pytest.mark.parametrize("nom,tier,equipe,rank,total", CAS_POC, ids=[c[0][:11] for c in CAS_POC])
+def test_poc_palier_image_reelle(nom, tier, equipe, rank, total):
+    import shutil
+    import tempfile
+    import pc
+    import poc_palier
+    f = OCR / nom
+    if not f.exists() or not shutil.which("tesseract"):
+        pytest.skip("image archivée ou tesseract absent")
+    outils = pc.Outils(CONFIG["pc"])
+    outils.cache = None
+    with tempfile.TemporaryDirectory() as tmp:
+        png = Path(tmp) / "a.png"
+        cv2.imwrite(str(png), cv2.imread(str(f)))
+        e = poc_palier.lire(outils, png, f.with_suffix(".txt").read_text("utf-8"))
+    assert (e["tier"], e["team"], e["rank_score"], e["total_contribution"]) == (tier, equipe, rank, total)
+    assert poc_palier.controles(e)[0]

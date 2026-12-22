@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage daily — 2026-12-22 12:03 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-22 12:42 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -18,27 +18,19 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : 2qFTXXUryJo · DVSS FF · Results lu (230-289 s) · 200 RC à vérifier · final_score relu par gabarits de chiffres
 - Résumé GB : 3KMIQhfvYmg · SNG · Results lu (490-549 s) · 196 RC sûr · light
 
-- Quota : 1564 unités
-- Ce passage : 4 vidéo(s) nouvelle(s), 2 rejetée(s), 1 score(s) provisoire(s)
 - Semaine : 47 en cours (dont 21 pour le PC), 44 terminée(s), 201 rejetée(s)
 - Classements : bot 19, gb 13, poc 3
 
-## À vérifier (16)
-- bot · aaaaaaaaaaaa · 13.491 · E3zOkiBGZxs · boss non contrôlé; BOT ja : temps de jeu non lu; semaine confirmée (titre)
-- bot · 리히온 · 13.0 · 4-wVIHALUc0 · score provisoire (titre) : 13초; chrono incomplet : rang prudent; boss non contrôlé
-- bot · MOBgame · 13.0 · SJGCu1iH6W8 · score provisoire (titre) : 13秒; chrono incomplet : rang prudent; boss non contrôlé
-- bot · Yuta · 14.151 · UHQGFrt-HzE · score provisoire (titre) : 14.151 sec; boss non contrôlé
-- bot · SNG · 15.101 · XA92VSDkb7w · score provisoire (titre) : 15,101s; boss non contrôlé
-- bot · Keos · 16.0 · WpZJOGbdQ2Y · score provisoire (titre) : 16 seconds; chrono incomplet : rang prudent; boss non contrôlé
+## À vérifier (10)
 - bot · danburrito · 16.0 · 9Kdg4w54C1s · score provisoire (titre) : 0:16; chrono incomplet : rang prudent; boss non contrôlé
 - bot · AWE · 19.923 · IaPWuVwHBLU · score provisoire (titre) : 19.923; boss non contrôlé
-- bot · LIT · 20.706 · 9HA0Wl0BOmY · score provisoire (titre) : 20.706s; boss non contrôlé
 - bot · LATOYA Gaming · 22.416 · ayt6MCQovz0 · score provisoire (titre) : 22.416; boss non contrôlé
 - bot · LOST AJ · 22.934 · 9UwDG-D2oeI · boss non contrôlé; BOT ja : temps de jeu non lu
 - bot · Raksefon · 22.0 · Mn7FOktdS7A · score provisoire (description) : 22 sec; chrono incomplet : rang prudent; boss non contrôlé
+- bot · 리히온 · 13.0 · 4-wVIHALUc0 · score provisoire (titre) : 13초; chrono incomplet : rang prudent; boss non contrôlé; écart improbable : à confirmer par l'écran
+- bot · MOBgame · 13.0 · SJGCu1iH6W8 · score provisoire (titre) : 13秒; chrono incomplet : rang prudent; boss non contrôlé; écart improbable : à confirmer par l'écran
 - gb · HS Retro Gaming · 27 · OYteO8qlvO0 · écart OCR zone/image : player_score; écart OCR zone/image : final_score; RC rejeté du vote (inférieur au RC du HUD 20) : 7; RC de la zone amputé du 1er chiffre : texte entier retenu; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; lecture fusionnée (5 images); conflit de lecture : hunter_rank_1; une seule run trouvée
 - poc · Kiyooo · 18000000 · en_FV2u_AyE · palier du titre : rang prudent
-- poc · SNG · 17520000 · 9JjZfUx-WCI · palier et % du titre
 - poc · HS Retro Gaming · 4370000 · IgudiMPVIKc · palier et % du titre
 
 ## Alertes boss

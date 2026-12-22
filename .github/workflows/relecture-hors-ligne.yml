@@ -1,0 +1,57 @@
+# 22/12 : « chaque échec de lecture devient un succès » sans Claude ni YouTube. Quand des écrans Results/RESULT/palier sont archivés (docs/essais/ocr,
+# poussés par les PC), les vidéos NON SÛRES de la semaine en cours sont RELUES avec le code actuel (gabarits, zones, tesseract) ; le classement est
+# recalculé et la liste des non sûres avec leur cause est écrite (docs/controle/non-sures-<semaine>.md, lue par le contrôle de 08h30).
+# La barre « sûr » est celle du code, inchangée : seules des images déjà archivées sont relues. Les poussées du bot ne relancent pas de workflow.
+name: Relecture hors ligne des non sûres
+on:
+  push:
+    branches: [main]
+    paths: ["docs/essais/ocr/**", "pipeline/**"]
+  workflow_dispatch:
+    inputs:
+      semaine:
+        description: "Semaine AAAA-MM-JJ (vide = semaine en cours)"
+        required: false
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: classement-lectures
+  cancel-in-progress: false
+jobs:
+  relecture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Outils (tesseract, ffmpeg, OpenCV)
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q tesseract-ocr tesseract-ocr-jpn tesseract-ocr-kor tesseract-ocr-fra tesseract-ocr-por tesseract-ocr-rus tesseract-ocr-spa ffmpeg
+          pip install -q opencv-python-headless pillow numpy
+      - name: Relecture des non sûres (BOT, POC, GB) puis classement et rapport
+        env:
+          SEMAINE: ${{ inputs.semaine }}
+        run: |
+          cd pipeline
+          if [ -z "$SEMAINE" ]; then SEMAINE=$(python3 -c "from semaine import id_semaine, maintenant; print(id_semaine(maintenant()))"); fi
+          echo "semaine $SEMAINE"
+          cd ..
+          for MODE in bot poc gb; do
+            python3 pipeline/relire_images.py --semaine "$SEMAINE" --mode $MODE --non-sures --ecrire || echo "relecture $MODE en échec (non bloquant)"
+          done
+          python3 pipeline/classement_lectures.py data/runs/$SEMAINE/_lectures.json
+          python3 pipeline/rapport_non_sures.py "$SEMAINE" --ecrire
+      - name: Commit et push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data docs/controle
+          if git diff --cached --quiet; then echo "Rien à enregistrer."; exit 0; fi
+          git commit -m "données: relecture hors ligne des non sûres $(date -u +%Y-%m-%d)"
+          python3 pipeline/pousser_github.py

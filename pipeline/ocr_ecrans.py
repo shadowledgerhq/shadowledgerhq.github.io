@@ -1251,6 +1251,10 @@ def dedoublonner_lectures(lectures):
             vues.add(cle)
             sortie.append(l)
             gardees[cle] = l
+        elif l["mode"] == "bot" and l["confidence"] == "sur" and gardees[cle]["confidence"] != "sur":
+            # 22/12 (XA92VSDkb7w) : même score lu plus tôt sans zone (`a_verifier`) et plus tard par zones, confirmé (`sûr`) : la lecture
+            # `sûr` remplace l'autre (elle a passé la barre ; la plus tôt ne doit pas l'écraser). Aucun assouplissement.
+            sortie[sortie.index(gardees[cle])] = gardees[cle] = l
         elif l["mode"] == "bot" and (l.get("detail") or {}).get("armes_sjw_vides") is not None:
             g = gardees[cle].setdefault("detail", {})          # v26 : la zone des armes lue sur une image doublon n'est pas perdue
             if g.get("armes_sjw_vides") is None:
