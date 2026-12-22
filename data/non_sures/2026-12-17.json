@@ -11,23 +11,13 @@
  },
  {
   "mode": "poc",
-  "video_id": "en_FV2u_AyE",
-  "joueur": "Kiyooo",
-  "cause": "ecran_archive_non_lu",
-  "libelle": "écran archivé mais aucune lecture exploitable (score du titre seulement)",
-  "statut": "rejouable",
-  "images": 4,
-  "score_source": "titre"
- },
- {
-  "mode": "poc",
   "video_id": "IgudiMPVIKc",
   "joueur": "HS Retro Gaming",
-  "cause": "ecran_archive_non_lu",
-  "libelle": "écran archivé mais aucune lecture exploitable (score du titre seulement)",
+  "cause": "instable",
+  "libelle": "même temps lu sur une seule image / lectures différentes",
   "statut": "rejouable",
   "images": 1,
-  "score_source": "titre"
+  "score_source": "video-complete"
  },
  {
   "mode": "bot",

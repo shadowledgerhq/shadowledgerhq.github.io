@@ -707,29 +707,28 @@
     "detail": {
       "ecran": "poc_palier",
       "tier": 5,
-      "total_contribution": 14813504,
+      "total_contribution": 2714813504,
       "goal_progress": 36.21,
       "team_pct": [
-        97.17,
-        null
+        36.21,
+        0.0
       ],
       "play_time": "02:00",
-      "player": 5380,
+      "player": 544005380,
       "successor": null,
       "hunters": [
-        9837644,
-        694046,
-        4276434
+        819837644,
+        746694046,
+        604276434
       ],
       "v40": true,
-      "v40_sur": false,
+      "v40_sur": true,
       "par_t": [
         183
-      ],
-      "sans_score": true
+      ]
     },
     "notes": [
-      "contrôle POC palier : b : Goal Progress ou pourcentage d'équipe illisible"
+      "palier : lu sur une seule image ou lectures différentes (animation ?)"
     ]
   },
   {
@@ -878,41 +877,36 @@
     "hunter_mode": null,
     "t": 141,
     "stage": null,
-    "team": null,
+    "team": 2,
     "score": 18863797,
     "score_source": "video-complete",
-    "exact": false,
-    "confidence": "a_verifier",
+    "exact": true,
+    "confidence": "sur",
     "detail": {
       "ecran": "poc_palier",
-      "tier": null,
-      "total_contribution": 68246103954635,
+      "tier": 19,
+      "total_contribution": 68246103954639,
       "goal_progress": 86.37,
       "team_pct": [
         1.32,
         85.05
       ],
       "play_time": null,
-      "player": 8940,
-      "successor": 3601867992,
+      "player": 1523497798940,
+      "successor": 303601867992,
       "hunters": [
-        1,
+        65538169806466,
         731493829295,
-        340651946
+        149340651946
       ],
       "v40": true,
-      "v40_sur": false,
+      "v40_sur": true,
       "par_t": [
         141,
         142
-      ],
-      "sans_score": true
+      ]
     },
-    "notes": [
-      "contrôle POC palier : a : palier, Rank Score ou Goal Progress illisible",
-      "contrôle POC palier : c : somme 735436358174 ≠ Total Contribution 68246103954635",
-      "contrôle POC palier : équipe illisible"
-    ]
+    "notes": []
   },
   {
     "video_id": "en_FV2u_AyE",
