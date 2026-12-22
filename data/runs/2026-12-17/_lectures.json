@@ -1851,31 +1851,33 @@
     "team": null,
     "score": 158,
     "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
+    "exact": true,
+    "confidence": "sur",
     "detail": {
       "damage_exact": true,
       "play_time": "03:00",
       "new_record": false,
       "player_score": 2581180733462,
       "hunter_ranks": [
-        970376658209,
-        null,
-        1793312223598,
-        null,
-        376805997944,
-        null
+        1793912229598,
+        1606276594555,
+        176805227247,
+        139787455965,
+        105529780773,
+        80735720328
       ],
-      "hunter_ranks_lus": 3,
+      "hunter_ranks_lus": 6,
       "n_images": 7,
-      "successor_score": null,
-      "successeur_present": false,
+      "successor_score": 370376658209,
+      "successeur_present": true,
       "gabarits": {
         "hunter_rank_5": [
           227247,
+          780773,
           5227247,
           6227247,
-          9227247
+          9227247,
+          105529780773
         ],
         "player_score": [
           733462,
@@ -1885,25 +1887,45 @@
           6854604400137
         ],
         "hunter_rank_1": [
-          370376658209
+          1793912229,
+          370376658209,
+          1793912229598
         ],
         "hunter_rank_3": [
           22591,
           222591,
+          5227247,
           1793912229,
+          76805227247,
+          176805227247,
+          1176805227247,
           1793912229598
         ],
         "hunter_rank_4": [
-          1606276594
+          455965,
+          7455965,
+          17455965,
+          1606276594,
+          39787455965,
+          139787455965
+        ],
+        "hunter_rank_2": [
+          4555,
+          27594555,
+          1601276594555,
+          1606276594555,
+          11606276594555
+        ],
+        "successor_score": [
+          370376658209
+        ],
+        "hunter_rank_6": [
+          1711,
+          720328,
+          80735720328
         ]
       },
       "votes": {
-        "stage": [
-          [
-            "Hormiga reina",
-            6
-          ]
-        ],
         "player_score": [
           [
             2581180793462,
@@ -1912,12 +1934,6 @@
           [
             2581180733462,
             5
-          ]
-        ],
-        "final_score": [
-          [
-            6854604400137,
-            6
           ]
         ],
         "rage_count": [
@@ -1934,36 +1950,96 @@
         ],
         "hunter_rank_1": [
           [
-            970376650209,
-            1
-          ],
-          [
-            970376658208,
-            2
-          ],
-          [
             970376658203,
             1
           ],
           [
-            970376658209,
+            1799912229598,
+            2
+          ],
+          [
+            1793912229598,
+            1
+          ]
+        ],
+        "stage": [
+          [
+            "Hormiga reina",
+            6
+          ]
+        ],
+        "successor_score": [
+          [
+            370376658209,
             3
+          ],
+          [
+            970376658209,
+            2
+          ],
+          [
+            310376658209,
+            1
+          ]
+        ],
+        "final_score": [
+          [
+            6854604400137,
+            6
+          ]
+        ],
+        "hunter_rank_2": [
+          [
+            1606276594555,
+            4
+          ],
+          [
+            1606276584555,
+            2
           ]
         ],
         "hunter_rank_3": [
           [
-            1793312223598,
+            76805227247,
             1
           ],
           [
-            3012200,
+            176805227247,
+            3
+          ],
+          [
+            6805227247,
+            2
+          ]
+        ],
+        "hunter_rank_4": [
+          [
+            7455965,
             1
+          ],
+          [
+            199787455965,
+            2
+          ],
+          [
+            139787455965,
+            3
           ]
         ],
         "hunter_rank_5": [
           [
-            376805997944,
+            405529780773,
+            4
+          ],
+          [
+            105529780773,
             1
+          ]
+        ],
+        "hunter_rank_6": [
+          [
+            80735720328,
+            5
           ]
         ]
       },
@@ -2036,10 +2112,13 @@
           {
             "stage": "Hormiga reina",
             "player_score": 2581180793462,
+            "successor_score": 370376658209,
             "final_score": 6854604400137,
             "rage_count": 158,
             "play_time": "03:00",
-            "hunter_rank_1": 970376650209
+            "hunter_rank_2": 1606276594555,
+            "hunter_rank_3": 76805227247,
+            "hunter_rank_4": 7455965
           }
         ],
         [
@@ -2047,10 +2126,16 @@
           {
             "stage": "Hormiga reina",
             "player_score": 2581180733462,
+            "successor_score": 970376658209,
             "final_score": 6854604400137,
             "rage_count": 158,
             "play_time": "03:00",
-            "hunter_rank_1": 970376658208
+            "hunter_rank_1": 1799912229598,
+            "hunter_rank_2": 1606276584555,
+            "hunter_rank_3": 176805227247,
+            "hunter_rank_4": 199787455965,
+            "hunter_rank_5": 405529780773,
+            "hunter_rank_6": 80735720328
           }
         ],
         [
@@ -2058,10 +2143,16 @@
           {
             "stage": "Hormiga reina",
             "player_score": 2581180733462,
+            "successor_score": 970376658209,
             "final_score": 6854604400137,
             "rage_count": 158,
             "play_time": "03:00",
-            "hunter_rank_1": 970376658208
+            "hunter_rank_1": 1799912229598,
+            "hunter_rank_2": 1606276584555,
+            "hunter_rank_3": 176805227247,
+            "hunter_rank_4": 199787455965,
+            "hunter_rank_5": 405529780773,
+            "hunter_rank_6": 80735720328
           }
         ],
         [
@@ -2078,12 +2169,16 @@
           {
             "stage": "Hormiga reina",
             "player_score": 2581180733462,
+            "successor_score": 310376658209,
             "final_score": 6854604400137,
             "rage_count": 158,
             "play_time": "03:00",
-            "hunter_rank_1": 970376658209,
-            "hunter_rank_3": 1793312223598,
-            "hunter_rank_5": 376805997944
+            "hunter_rank_1": 1793912229598,
+            "hunter_rank_2": 1606276594555,
+            "hunter_rank_3": 176805227247,
+            "hunter_rank_4": 139787455965,
+            "hunter_rank_5": 105529780773,
+            "hunter_rank_6": 80735720328
           }
         ],
         [
@@ -2091,10 +2186,15 @@
           {
             "stage": "Hormiga reina",
             "player_score": 2581180733462,
+            "successor_score": 370376658209,
             "final_score": 6854604400137,
             "rage_count": 158,
             "play_time": "03:00",
-            "hunter_rank_1": 970376658209
+            "hunter_rank_2": 1606276594555,
+            "hunter_rank_3": 6805227247,
+            "hunter_rank_4": 139787455965,
+            "hunter_rank_5": 405529780773,
+            "hunter_rank_6": 80735720328
           }
         ],
         [
@@ -2102,11 +2202,15 @@
           {
             "stage": "Hormiga reina",
             "player_score": 2581180733462,
+            "successor_score": 370376658209,
             "final_score": 6854604400137,
             "rage_count": 158,
             "play_time": "03:00",
-            "hunter_rank_1": 970376658209,
-            "hunter_rank_3": 3012200
+            "hunter_rank_2": 1606276594555,
+            "hunter_rank_3": 6805227247,
+            "hunter_rank_4": 139787455965,
+            "hunter_rank_5": 405529780773,
+            "hunter_rank_6": 80735720328
           }
         ]
       ],
@@ -2165,8 +2269,8 @@
       "écart OCR zone/image : rage_count",
       "écart OCR zone/image : stage",
       "RC rejeté du vote (hors courbe dégâts, attendu ≈ 155) : 158",
-      "lecture fusionnée (7 images)",
-      "conflit de lecture : hunter_rank_3"
+      "somme exacte par gabarits de chiffres : Final Score 6854604400137 (1 combinaison exacte)",
+      "lecture fusionnée (7 images)"
     ]
   },
   {
@@ -2900,15 +3004,13 @@
       "successor_score": null,
       "successeur_present": false,
       "gabarits": {
-        "hunter_rank_5": [
-          123507299133
-        ],
         "player_score": [
           1217691554480
         ],
-        "final_score": [
-          923085,
-          2856880923085
+        "hunter_rank_1": [
+          254441,
+          4254441,
+          720804254441
         ],
         "hunter_rank_2": [
           51418,
@@ -2919,29 +3021,37 @@
           1408351851410,
           1408351851418
         ],
-        "hunter_rank_1": [
-          254441,
-          4254441,
-          720804254441
-        ],
         "hunter_rank_3": [
           8457005663,
           208457005663,
           1208457005663
         ],
+        "hunter_rank_4": [
+          5360446,
+          141985360446
+        ],
+        "hunter_rank_5": [
+          123507299133
+        ],
         "hunter_rank_6": [
           36083597504,
           136083597504
         ],
-        "hunter_rank_4": [
-          5360446,
-          141985360446
+        "final_score": [
+          923085,
+          2856880923085
         ]
       },
       "votes": {
         "stage": [
           [
             "Hormiga reina",
+            4
+          ]
+        ],
+        "final_score": [
+          [
+            2856880923085,
             4
           ]
         ],
@@ -2998,16 +3108,10 @@
             36083597504,
             4
           ]
-        ],
-        "final_score": [
-          [
-            2856880923085,
-            3
-          ]
         ]
       },
       "rc_images": 4,
-      "final_images": 3,
+      "final_images": 4,
       "rc_t": {
         "144": 216
       },
@@ -3032,6 +3136,10 @@
         ],
         "final_score": [
           [
+            216,
+            2856880923085
+          ],
+          [
             217,
             2856880923085
           ],
@@ -3050,6 +3158,7 @@
           216,
           {
             "stage": "Hormiga reina",
+            "final_score": 2856880923085,
             "rage_count": 144,
             "play_time": "03:00",
             "hunter_rank_1": 720804254441,
@@ -3144,8 +3253,8 @@
     },
     "notes": [
       "écart OCR zone/image : stage",
-      "RC de la zone amputé du 1er chiffre : texte entier retenu",
       "final_score relu par gabarits de chiffres",
+      "RC de la zone amputé du 1er chiffre : texte entier retenu",
       "somme exacte par gabarits de chiffres : Final Score 2856880923085 (1 combinaison exacte)",
       "lecture fusionnée (4 images)"
     ]

@@ -15,7 +15,8 @@ Usages (jamais de valeur inventée : on choisit parmi des valeurs LUES, on signa
 import math
 import statistics
 
-DEFAUT = {"actif": False, "pente": 40.82, "ordonnee": -365.99, "tolerance": 1.5, "paires_min": 3, "degats_min": 1e11}
+DEFAUT = {"actif": False, "pente": 40.82, "ordonnee": -365.99, "tolerance": 1.5, "paires_min": 3, "degats_min": 1e11,
+          "degats_bas": 1.5e13, "tolerance_bas": 8.0}
 NOTE_CHOISI = "RC choisi par cohérence avec les dégâts : {rc} (attendu ≈ {att})"
 NOTE_INCOHERENT = "RC incohérent avec les dégâts : lu {rc}, attendu ≈ {att}"
 NOTE_COHERENT = "RC cohérent avec les dégâts (attendu ≈ {att})"
@@ -56,6 +57,14 @@ def calibrer(lectures, config):
     return r["ordonnee"] + statistics.median(proches)
 
 
+def tolerance_pour(degats, config, base=None):
+    """22/12 (choix d'Alexis) : sous `degats_bas` la courbe log-linéaire n'est pas fiable (23 paires : ±0,3 RC au-dessus de 1,5e13,
+    de -7 à +4 en dessous) : tolérance élargie à `tolerance_bas`. Les erreurs d'OCR grossières (1, 4, 7, 194 pour ~141) restent hors tolérance."""
+    r = reglages(config)
+    t = r["tolerance"] if base is None else base
+    return max(t, r["tolerance_bas"]) if degats < r["degats_bas"] else t
+
+
 def attendu(degats, ordonnee, config):
     r = reglages(config)
     return ordonnee + r["pente"] * math.log10(degats)
@@ -87,7 +96,7 @@ def resoudre_conflit(l, lectures, ordonnee, config):
     hud = _hud_points(lectures, l["video_id"])
     if deg is not None:
         att = attendu(deg, ordonnee, config)
-        bons = [c for c in candidats if abs(c - att) <= r["tolerance"]]
+        bons = [c for c in candidats if abs(c - att) <= tolerance_pour(deg, config)]
     elif hud is not None:
         att = attendu(hud, ordonnee, config)
         bons = [c for c in candidats if c >= att - r["tolerance"]]
@@ -118,7 +127,7 @@ def controler(l, ordonnee, config):
     notes = _sans_notes(l.get("notes") or [])
     choisi = [n for n in (l.get("notes") or []) if n.startswith("RC choisi par cohérence")]
     nd = {**d, "rc_attendu": round(att, 1)}
-    if abs(l["score"] - att) <= r["tolerance"]:
+    if abs(l["score"] - att) <= tolerance_pour(deg, config):
         return {**l, "detail": nd, "notes": notes + (choisi or [NOTE_COHERENT.format(att=round(att))])}
     sortie = {**l, "detail": nd, "notes": notes + [NOTE_INCOHERENT.format(rc=l["score"], att=round(att))]}
     if l.get("confidence") == "sur":
