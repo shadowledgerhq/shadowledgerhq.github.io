@@ -1,20 +1,23 @@
 {
   "pc": "pc-lycee",
   "role": "renfort",
-  "passage": "2026-12-21T22:00:34Z",
+  "passage": "2026-12-22T08:00:26Z",
   "semaine": "2026-12-17",
-  "traitees": 1,
+  "traitees": 0,
   "ecartees_sans_mode": 0,
-  "uptime_h": 196.8,
-  "fin": "2026-12-21T22:08:52Z",
-  "passage_paris": "21/12 23:00",
+  "uptime_h": 206.6,
+  "fin": "2026-12-22T08:01:36Z",
+  "passage_paris": "22/12 09:00",
   "alertes": [
-    "disque : 5.6 Go libres (alerte sous 15 Go)"
+    "disque : 5.7 Go libres (alerte sous 15 Go)",
+    "14 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
+    "sUgN5GBOO98 : 429 / anti-bot YouTube (téléchargement : vérification « not a bot » (cookies refusés ou expirés ?)), reportée au prochain passage",
+    "429 / anti-bot YouTube : images arrêtées pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h)"
   ],
-  "file_vue": 1,
+  "file_vue": 8,
   "verrouillees": 0,
   "laissees": 0,
-  "raison_zero": null,
-  "en_attente_disque": 0,
-  "head": "8cffea42"
+  "raison_zero": "YouTube en pause ou occupé (anti-bot / jeton)",
+  "en_attente_disque": 22,
+  "head": "8e8469bf"
 }
