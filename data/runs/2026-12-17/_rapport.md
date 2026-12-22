@@ -2,20 +2,19 @@
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
-## Passage pc-daily — 2026-12-22 08:00 (Paris)
+## Passage pc-daily — 2026-12-22 16:01 (Paris)
 
-- Top 10 couvert : non (4 vidéos candidates au top 10 restantes)
+- Top 10 couvert : non (6 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
-- Vidéos traitées ce passage : 2 · en_cours restantes : 29 (dont 4 à traiter par le PC)
+- Vidéos traitées ce passage : 1 · en_cours restantes : 39 (dont 14 à traiter par le PC)
 - Erreurs bloquantes : aucune
 - Lancement : planificateur
-- Durée du passage : 2 min
+- Durée du passage : 4 min
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
-- Sous-titres en attente : 1 avant la règle → 2 après (4 inutiles : hors sujet ou score déjà lu ; 1 rejetée(s) sur le titre)
+- Sous-titres en attente : 16 avant la règle → 6 après (10 inutiles : hors sujet ou score déjà lu ; 3 rejetée(s) sur le titre)
 - Conflit git résolu automatiquement
-- Relectures posées (règles plus anciennes, top 10 provisoire sans Results lu) : YSRX0x-tGa0 (manuelle), xjj7qO82Gcc (manuelle), UHQGFrt-HzE (manuelle), XA92VSDkb7w (manuelle), WpZJOGbdQ2Y (manuelle), 9JjZfUx-WCI (manuelle)
-- Résumé GB : 2qFTXXUryJo · DVSS FF · Results lu (230-289 s) · 200 RC à vérifier · final_score relu par gabarits de chiffres
+- Résumé GB : 2qFTXXUryJo · DVSS FF · Results lu (230-289 s) · 200 RC sûr · dark
 - Résumé GB : 3KMIQhfvYmg · SNG · Results lu (490-549 s) · 196 RC sûr · light
 
 - Semaine : 39 en cours (dont 14 pour le PC), 45 terminée(s), 208 rejetée(s)
@@ -27,6 +26,8 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - bot · LOST AJ · 22.934 · 9UwDG-D2oeI · boss non contrôlé; BOT ja : temps de jeu non lu
 - bot · Raksefon · 22.0 · Mn7FOktdS7A · score provisoire (description) : 22 sec; chrono incomplet : rang prudent; boss non contrôlé
 - bot · MOBgame · 13.0 · SJGCu1iH6W8 · score provisoire (titre) : 13秒; chrono incomplet : rang prudent; boss non contrôlé; écart improbable : à confirmer par l'écran
+- gb · The Phoenix Domain · 315 · REayrXBnnLg · score provisoire (titre) : 315 RC; description : 157 RC; RC incohérent avec les dégâts : lu 315, attendu ≈ 167; une seule run trouvée
+- gb · Arise Nexus · 203 · wMrHhwvPT4I · score provisoire (titre) : 203 RC; une seule run trouvée
 - gb · HS Retro Gaming · 27 · OYteO8qlvO0 · écart OCR zone/image : player_score; écart OCR zone/image : final_score; RC rejeté du vote (inférieur au RC du HUD 20) : 7; RC de la zone amputé du 1er chiffre : texte entier retenu; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; lecture fusionnée (5 images); conflit de lecture : hunter_rank_1; une seule run trouvée
 - poc · HS Retro Gaming · 4362165 · IgudiMPVIKc · palier : lu sur une seule image ou lectures différentes (animation ?)
 
