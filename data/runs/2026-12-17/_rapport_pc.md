@@ -285,3 +285,18 @@ error: could not apply 85ad96c7... données: rapport PC daily 2 | git fetch : fa
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
 - Sous-titres en attente : 4 avant la règle → 1 après (3 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Conflit git résolu automatiquement
+
+<!-- passage-pc pc-daily 2026-12-23T07:23:24.246402+00:00 -->
+## Passage pc-daily — 2026-12-23 08:23 (Paris)
+
+- Top 10 couvert : non (23 vidéos candidates au top 10 restantes)
+- **Passage complet : non** (vidéos restantes à traiter)
+- Vidéos traitées ce passage : 2 · en_cours restantes : 62 (dont 34 à traiter par le PC)
+- Erreurs bloquantes : aucune
+- Lancement : planificateur
+- Durée du passage : 12 min
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
+- Sous-titres en attente : 31 avant la règle → 15 après (21 inutiles : hors sujet ou score déjà lu ; 3 rejetée(s) sur le titre)
+- Conflit git résolu automatiquement
+- Résumé GB : wMrHhwvPT4I · Arise Nexus · Results lu (272-274 s) · 203 RC sûr · dark

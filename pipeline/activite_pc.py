@@ -69,7 +69,7 @@ def main():
                 continue
             res[p]["passages"][t.strftime("%Y%m%d%H%M")] = t
             res[p]["traitees_json"] += d.get("traitees", 0) or 0
-            errs = [x for x in d.get("alertes") or [] if ERR.search(x)]
+            errs = [x for x in d.get("alertes") or [] if ERR.search(x) and not x.startswith("régime prudent") and "réussie" not in x]   # 23/12 : info, pas un échec
             if errs:
                 res[p]["echecs"].append(f"{paris(t)} {errs[0][:70]}")
     # 3. blocs du rapport PC (pc perso : un bloc par passage, y compris ceux sans instantané)

@@ -38,7 +38,7 @@ def main():
         if n:
             t = datetime.fromisoformat(n["passage"].replace("Z", "+00:00"))
             ps = f"passage {t.astimezone(PARIS).strftime('%d/%m %H:%M')} (Paris), {n.get('traitees', 0)} vidéo(s), poussé"
-            errs = [a for a in n.get("alertes") or [] if re.search(r"yt-dlp|ffmpeg|tesseract|anti-bot|429|git|erreur|introuvable", a, re.I)]
+            errs = [a for a in n.get("alertes") or [] if re.search(r"yt-dlp|ffmpeg|tesseract|anti-bot|429|git|erreur|introuvable", a, re.I) and not a.startswith("régime prudent") and "réussie" not in a]   # 23/12 : info, pas un échec
             if errs:
                 alertes.append(f"{nom} : {errs[0][:90]}")
         else:
