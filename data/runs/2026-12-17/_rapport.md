@@ -1,8 +1,8 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-23 19:15 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-23 19:16 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
-## Passage pc-daily — 2026-12-23 18:01 (Paris)
+## Passage pc-daily — 2026-12-23 18:50 (Paris)
 
 - Top 10 couvert : non (7 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
@@ -20,7 +20,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : RIWOAXskFQY · Debom - Guide King · Results lu (897-974 s) · 371 RC sûr · dark
 - Résumé GB : … et 6 autre(s) vidéo(s)
 
-- Semaine : 42 en cours (dont 9 pour le PC), 62 terminée(s), 263 rejetée(s)
+- Semaine : 38 en cours (dont 5 pour le PC), 62 terminée(s), 267 rejetée(s)
 - Classements : bot 19, gb 19, poc 3
 
 ## À vérifier (6)
@@ -43,7 +43,4 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- 2 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
-- g3OrPq9I3qg : images tri 4 partielles (budget 15 min), reprises au prochain passage
-- filtre avant téléchargement : 1 vidéo(s) sans mode ni score rejetée(s) sans téléchargement (QxXStJST7LM)
-- 42 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- rien
