@@ -1,6 +1,17 @@
 [
  {
   "mode": "gb",
+  "video_id": "jPHESmPiuXQ",
+  "joueur": "El Monarca F2P ",
+  "cause": "element",
+  "libelle": "règle d'élément de la semaine",
+  "statut": "regle",
+  "images": 12,
+  "score_source": "debut-fin",
+  "recherche": "complet, pas de planche de fin"
+ },
+ {
+  "mode": "gb",
   "video_id": "t2IhxFCiAkw",
   "joueur": "The Phoenix Domain",
   "cause": "final_illisible",
@@ -49,9 +60,9 @@
   "joueur": "Raksefon",
   "cause": "chrono_incomplet",
   "libelle": "BOT : chrono incomplet (phases manquantes)",
-  "statut": "images_absentes",
-  "images": 0,
+  "statut": "rejouable",
+  "images": 20,
   "score_source": "description",
-  "recherche": "pas fait, pas de planche de fin"
+  "recherche": "complet, planche de fin à regarder"
  }
 ]

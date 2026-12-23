@@ -19076,6 +19076,92 @@
     "regles": 21,
     "bot_season_week": null,
     "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 500,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat",
+      "hud_points": 6800411542,
+      "chrono_hud": 108,
+      "separateur_perdu": false,
+      "hud_rage_count": 124,
+      "elements_hud": [
+        null,
+        null,
+        null
+      ],
+      "t_debut": 500,
+      "t_fin": 500,
+      "elements_hud_par_t": {
+        "500": [
+          null,
+          null,
+          null
+        ]
+      }
+    },
+    "notes": [
+      "HUD : Boss Rage Count x124, chrono 108"
+    ]
+  },
+  {
+    "video_id": "jPHESmPiuXQ",
+    "channel_id": "UC7_M4cwu-cBQWEvXPXTedMQ",
+    "channel_title": "El Monarca F2P ",
+    "published_at": "2026-12-23T08:08:01Z",
+    "lang": "es",
+    "mode": "bot",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 865,
+    "stage": null,
+    "team": null,
+    "score": 44.238,
+    "score_source": "video-complete",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "phases": [
+        14.955,
+        44.238
+      ],
+      "play_time": null,
+      "armes_sjw_vides": false,
+      "v27": true,
+      "v27_sur": false,
+      "par_t": [
+        865
+      ],
+      "borne_basse": 44.238,
+      "sans_score": true
+    },
+    "notes": [
+      "boss non contrôlé",
+      "BOT ja : temps de jeu non lu",
+      "phases incomplètes (2/3) : borne basse 44.238"
+    ]
+  },
+  {
+    "video_id": "jPHESmPiuXQ",
+    "channel_id": "UC7_M4cwu-cBQWEvXPXTedMQ",
+    "channel_title": "El Monarca F2P ",
+    "published_at": "2026-12-23T08:08:01Z",
+    "lang": "es",
+    "mode": "gb",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
     "damage": 15365155804699,
     "gate": null,
     "hunter_mode": null,
@@ -19144,7 +19230,11 @@
         "rage_count": [
           [
             170,
-            11
+            10
+          ],
+          [
+            171,
+            1
           ]
         ],
         "play_time": [
@@ -19180,7 +19270,11 @@
           ],
           [
             299515576,
-            7
+            6
+          ],
+          [
+            299515578,
+            1
           ]
         ],
         "hunter_rank_5": [
@@ -19208,11 +19302,15 @@
           ],
           [
             2368637667,
-            3
+            2
           ],
           [
             2368632687,
             4
+          ],
+          [
+            2388632667,
+            1
           ]
         ],
         "stage": [
@@ -19228,20 +19326,25 @@
           ],
           [
             195629743,
-            7
+            6
+          ],
+          [
+            195623743,
+            1
           ]
         ],
         "hunter_rank_3": [
           [
             402188743,
-            2
+            3
           ]
         ]
       },
-      "rc_images": 11,
+      "rc_images": 10,
       "final_images": 10,
       "rc_t": {
-        "170": 384
+        "170": 384,
+        "171": 390
       },
       "sequence": {
         "rage_count": [
@@ -19267,7 +19370,7 @@
           ],
           [
             390,
-            170
+            171
           ],
           [
             391,
@@ -19411,13 +19514,13 @@
           390,
           {
             "stage": "Hormiga reina",
-            "player_score": 2368637667,
+            "player_score": 2388632667,
             "final_score": 15365155804699,
-            "rage_count": 170,
+            "rage_count": 171,
             "play_time": "03:00",
-            "hunter_rank_4": 299515576,
+            "hunter_rank_4": 299515578,
             "hunter_rank_5": 250042908,
-            "hunter_rank_6": 195629743
+            "hunter_rank_6": 195623743
           }
         ],
         [
@@ -19481,6 +19584,7 @@
             "final_score": 15365155804699,
             "rage_count": 170,
             "play_time": "03:00",
+            "hunter_rank_3": 402188743,
             "hunter_rank_4": 299515576,
             "hunter_rank_5": 250042908,
             "hunter_rank_6": 195629743
@@ -19513,30 +19617,7 @@
       ],
       "t_debut": 384,
       "t_fin": 399,
-      "hud_rage_count": 142,
-      "elements_hud_images": [
-        [
-          null,
-          null,
-          null
-        ],
-        [
-          null,
-          null,
-          null
-        ],
-        [
-          null,
-          null,
-          null
-        ],
-        [
-          null,
-          null,
-          null
-        ]
-      ],
-      "elements_hud": []
+      "hud_rage_count": 142
     },
     "notes": [
       "bandes noires : zones recalées",
@@ -19548,6 +19629,7 @@
       "RC rejeté du vote (inférieur au RC du HUD 142) : 8",
       "lecture fusionnée (16 images)",
       "compteur animé",
+      "RC discordant écarté : 171 (t=390)",
       "contrôle sans Hunter Rank"
     ]
   },
@@ -19561,39 +19643,128 @@
     "regles": 21,
     "bot_season_week": null,
     "player_ingame": null,
-    "damage": null,
+    "damage": 18570755092060,
     "gate": null,
     "hunter_mode": null,
-    "t": 500,
-    "stage": null,
+    "t": 400,
+    "stage": "Hormiga reina",
     "team": null,
-    "score": null,
-    "score_source": null,
+    "score": 173,
+    "score_source": "debut-fin",
     "exact": false,
     "confidence": "a_verifier",
     "detail": {
-      "ecran": "combat",
-      "hud_points": 6800411542,
-      "chrono_hud": 108,
-      "separateur_perdu": false,
-      "hud_rage_count": 124,
-      "elements_hud": [
+      "damage_exact": true,
+      "play_time": "13:00",
+      "new_record": false,
+      "player_score": 1549084391,
+      "hunter_ranks": [
         null,
         null,
-        null
+        null,
+        null,
+        null,
+        279156671
       ],
-      "t_debut": 500,
-      "t_fin": 500,
-      "elements_hud_par_t": {
-        "500": [
-          null,
-          null,
-          null
+      "hunter_ranks_lus": 1,
+      "n_images": 1,
+      "successor_score": null,
+      "successeur_present": false,
+      "gabarits": {
+        "player_score": [
+          84391,
+          1649084391
+        ],
+        "hunter_rank_2": [
+          1511
+        ],
+        "hunter_rank_5": [
+          5845,
+          375315845
+        ],
+        "final_score": [
+          92111
         ]
-      }
+      },
+      "votes": {
+        "stage": [
+          [
+            "Hormiga reina",
+            1
+          ]
+        ],
+        "player_score": [
+          [
+            1549084391,
+            1
+          ]
+        ],
+        "final_score": [
+          [
+            18570755092060,
+            1
+          ]
+        ],
+        "rage_count": [
+          [
+            173,
+            1
+          ]
+        ],
+        "play_time": [
+          [
+            "13:00",
+            1
+          ]
+        ],
+        "hunter_rank_6": [
+          [
+            279156671,
+            1
+          ]
+        ]
+      },
+      "rc_images": 1,
+      "final_images": 1,
+      "rc_t": {
+        "173": 400
+      },
+      "sequence": {
+        "rage_count": [
+          [
+            400,
+            173
+          ]
+        ],
+        "final_score": [
+          [
+            400,
+            18570755092060
+          ]
+        ]
+      },
+      "par_t": [
+        [
+          400,
+          {
+            "stage": "Hormiga reina",
+            "player_score": 1549084391,
+            "final_score": 18570755092060,
+            "rage_count": 173,
+            "play_time": "13:00",
+            "hunter_rank_6": 279156671
+          }
+        ]
+      ],
+      "t_debut": 400,
+      "t_fin": 400,
+      "hud_rage_count": 142
     },
     "notes": [
-      "HUD : Boss Rage Count x124, chrono 108"
+      "bandes noires : zones recalées",
+      "contrôle sans Hunter Rank : Rage Count lu sur une seule image",
+      "contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run",
+      "contrôle sans Hunter Rank : 1 Hunter Rank lu(s) (3 au moins sans HUD de fin de run)"
     ]
   }
 ]

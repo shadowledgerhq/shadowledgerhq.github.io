@@ -332,7 +332,7 @@
     "exact": true,
     "confidence": "sur",
     "rank": 6,
-    "notes": "écart OCR zone/image : player_score; final_score relu par gabarits de chiffres; lecture fusionnée (3 images); contrôle sans Hunter Rank; RC cohérent avec les dégâts (attendu ≈ 188); écart OCR zone/image : final_score; écart OCR zone/image : rage_count; somme exacte par gabarits de chiffres : Final Score 33810272157166 (1 combinaison exacte); lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 183); élément associé titre + chasseurs",
+    "notes": "écart OCR zone/image : player_score; final_score relu par gabarits de chiffres; lecture fusionnée (3 images); contrôle sans Hunter Rank; RC cohérent avec les dégâts (attendu ≈ 189); écart OCR zone/image : final_score; écart OCR zone/image : rage_count; somme exacte par gabarits de chiffres : Final Score 33810272157166 (1 combinaison exacte); lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 183); élément associé titre + chasseurs",
     "runs_detail": [
       {
         "video_id": "RIWOAXskFQY",
@@ -880,7 +880,7 @@
     "exact": true,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "bandes noires : zones recalées; final_score relu par gabarits de chiffres; RC rejeté du vote (hors courbe dégâts, attendu ≈ 169) : 8; RC lu par gabarits de chiffres (tesseract vide); écart OCR zone/image : rage_count; rage_count relu par gabarits de chiffres; RC rejeté du vote (inférieur au RC du HUD 142) : 8; lecture fusionnée (16 images); compteur animé; contrôle sans Hunter Rank; RC cohérent avec les dégâts (attendu ≈ 169); une seule run; à vérifier : élément de la run non identifié",
+    "notes": "bandes noires : zones recalées; final_score relu par gabarits de chiffres; RC rejeté du vote (hors courbe dégâts, attendu ≈ 169) : 8; RC lu par gabarits de chiffres (tesseract vide); écart OCR zone/image : rage_count; rage_count relu par gabarits de chiffres; RC rejeté du vote (inférieur au RC du HUD 142) : 8; lecture fusionnée (16 images); compteur animé; RC discordant écarté : 171 (t=390); contrôle sans Hunter Rank; RC cohérent avec les dégâts (attendu ≈ 169); une seule run; à vérifier : élément de la run non identifié",
     "runs_detail": [
       {
         "video_id": "jPHESmPiuXQ",
@@ -924,7 +924,7 @@
     "exact": true,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "écart OCR zone/image : player_score; écart OCR zone/image : rage_count; rage_count relu par gabarits de chiffres; écart OCR zone/image : final_score; somme exacte par gabarits de chiffres : Final Score 6992729418480 (1 combinaison exacte); lecture fusionnée (6 images); compteur animé; Final Score implausible écarté : 6992729418480; RC cohérent avec les dégâts (attendu ≈ 155); une seule run; à vérifier : élément de la run non identifié",
+    "notes": "écart OCR zone/image : player_score; écart OCR zone/image : rage_count; rage_count relu par gabarits de chiffres; écart OCR zone/image : final_score; somme exacte par gabarits de chiffres : Final Score 6992729418480 (1 combinaison exacte); lecture fusionnée (6 images); compteur animé; Final Score implausible écarté : 6992729418480; RC cohérent avec les dégâts (attendu ≈ 156); une seule run; à vérifier : élément de la run non identifié",
     "runs_detail": [
       {
         "video_id": "t2IhxFCiAkw",
