@@ -2563,7 +2563,7 @@ if __name__ == "__main__":
         try:
             if not a.no_git:
                 Git().tirer()
-            prioritaires = pc_prioritaires.a_lire(Donnees().lire(pc_prioritaires.LUES, {}))
+            prioritaires = pc_prioritaires.a_lire(Donnees().lire(pc_prioritaires.LUES, {}), auto=Donnees().lire(pc_prioritaires.AUTO, {}))
         except Exception as e:
             print(f"Vidéos prioritaires ignorées : {e}", file=sys.stderr)
     if prioritaires:

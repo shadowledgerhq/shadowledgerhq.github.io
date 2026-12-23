@@ -21,6 +21,7 @@ import preuves_gb
 import verifications
 import elements
 import gb
+import nb_runs
 import regles_deduites
 from bot_saison import controler_semaine_bot
 from donnees import Donnees, ajouter_rejet, charger_config, mettre_a_jour_index
@@ -317,7 +318,7 @@ def ligne_joueur(runs_j, cle, config):
     if _inconnue(cle, config):
         notes.append("porte HOTM illisible")
         ok = False
-    if mode == "gb" and ok and any(not r.get("element") for r in choix):      # v56 : pas d'élément lu = jamais « sûr » (GB)
+    if mode == "gb" and ok and any(not r.get("element") or r.get("element_source") == "chapitre" for r in choix):      # v56 : pas d'élément lu = jamais « sûr » (GB)
         notes.append("à vérifier : élément de la run non identifié")
         ok = False
     if mode == "gb" and ok:          # 06/12 (Alexis) : « sûr » exige les dégâts EXACTS de CHAQUE run comptée
@@ -681,6 +682,12 @@ def calculer(week, d=None, config=None, horloge=None):
     titres_v = {v: m.get("title", "") for v, m in d.videos(week).items()}      # v30 : éléments des runs (titre, chasseurs vus)
     db_hunters = {h["id"]: h.get("element") for h in d.lire("db/hunters.json", []) if isinstance(h, dict) and "id" in h}
     elements.annoter(runs, titres_v, config, db_hunters, elements.charger_builds(d.data, week))
+    videos_semaine = d.videos(week)
+    for r in runs:          # 23/12 : élément d'après les chapitres de la description (sépare les 2 runs ; ne suffit jamais à « sûr »)
+        if r["mode"] == "gb" and not r.get("element") and elements._filmee(r):
+            el = nb_runs.element_du_chapitre((videos_semaine.get(r["video_id"]) or {}).get("chapitres"), r.get("t"), r["score"], config)
+            if el:
+                r["element"], r["element_source"] = el, "chapitre"
     elements.controler_mode_titre(runs, titres_v, config)
     elements.controler_faiblesses(runs, week, config)      # v54 : élément hors des faiblesses du boss = autre semaine probable
 
@@ -714,6 +721,7 @@ def calculer(week, d=None, config=None, horloge=None):
             processed[vid].update(status="rejete", updated_at=date, pc_needed=False)
 
     # Lignes par classement.
+    a_relire = {}           # 23/12 : vidéos dont les signaux contredisent le nombre de runs lues
     par_cle = defaultdict(lambda: defaultdict(list))
     for r in runs:
         par_cle[r["_cle"]][r["channel_id"]].append(r)
@@ -730,6 +738,12 @@ def calculer(week, d=None, config=None, horloge=None):
                 if mieux:
                     sur = False
                     notes.append(f"meilleur temps vu à l'écran mais non confirmé : {mieux['score']} ({mieux['video_id']})")
+            if choix and choix[0]["mode"] == "gb":      # 23/12 : 1 ou 2 runs ? Toute contradiction est signalée, jamais tue
+                contradictions = nb_runs.controler(choix, videos_semaine, lectures_semaine, config)
+                if contradictions:
+                    sur = False
+                    notes += [f"à vérifier : {c}" for c in contradictions]
+                    a_relire.update({r["video_id"]: " ; ".join(contradictions) for r in choix})
             if cle in non_controle:
                 notes.append("boss non contrôlé")
             lignes.append(construire_ligne(choix, sur, notes, cle, week))
@@ -746,6 +760,8 @@ def calculer(week, d=None, config=None, horloge=None):
         else:  # classement devenu vide (ou mode retiré du classement, ex. gb.json) : pas de fichier
             (dossier / f"{cle}.json").unlink()
     d.ecrire(f"runs/{week}/_boss.json", boss)
+    if week == id_semaine(instant):         # relues d'office par le prochain passage daily d'un PC (pc_prioritaires)
+        d.ecrire("priorite_auto.json", a_relire)
     regles_deduites.mettre_a_jour(d, week, d.lectures(week), date)     # v24 : éléments autorisés déduits des écrans
     d.ecrire(f"rejected/{week}.json", rejected)
     d.ecrire("processed.json", processed)
