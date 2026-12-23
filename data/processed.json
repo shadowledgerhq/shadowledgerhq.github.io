@@ -26386,7 +26386,7 @@
     "channel_id": "UCxh6JiQJrR7B7vCWZETe08A",
     "published_at": "2026-12-20T08:00:27Z",
     "first_seen": "2026-12-20",
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-23",
     "last_tri": 4,
     "status": "termine",
     "modes": [
@@ -26406,15 +26406,25 @@
       "results_lus": [],
       "hud_amont": [],
       "tri3": "fait",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "tri4": "fait",
       "rotation": "absent",
       "rotation_version": 11,
+      "hauteurs": [
+        144,
+        180,
+        240,
+        360,
+        480,
+        720,
+        1080,
+        1242
+      ],
       "bot_suite": [],
       "balayage_bot": true
     },
-    "relecture": "2026-12-22",
-    "relecture_manuelle": 19
+    "relecture": "2026-12-23",
+    "relecture_manuelle": 20
   },
   "E5rjNqEACnI": {
     "week": "2026-12-17",
@@ -27476,13 +27486,13 @@
     "channel_id": "UCj2aj6EQ7-iBzfM3UFSjXRg",
     "published_at": "2026-12-21T06:23:33Z",
     "first_seen": "2026-12-21",
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-23",
     "last_tri": 4,
-    "status": "termine",
+    "status": "en_cours",
     "modes": [
       "bot"
     ],
-    "pc_needed": false,
+    "pc_needed": true,
     "regles": 21,
     "pc": {
       "tri2": "fait",
@@ -27490,18 +27500,16 @@
       "palier_suite": [],
       "results_lus": [],
       "hud_amont": [],
-      "tri3": "fait",
+      "tri3": "a_faire",
       "date": "2026-12-22",
-      "tri4": "fait",
+      "tri4": "a_faire",
       "image_taille": [
         608,
         1080
-      ],
-      "bot_suite": [],
-      "balayage_bot": true
+      ]
     },
-    "relecture": "2026-12-22",
-    "relecture_manuelle": 19
+    "relecture": "2026-12-23",
+    "relecture_manuelle": 20
   },
   "35beL0NKY14": {
     "week": "2026-12-17",
