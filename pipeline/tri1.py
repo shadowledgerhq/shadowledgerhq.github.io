@@ -57,11 +57,38 @@ def notes_alerte_reset(meta, config):
     return ["publiée juste après le reset : semaine précédente ?"] if ecart.total_seconds() < heures * 3600 else []
 
 
+_AUTRE_MODE = re.compile(r"(?<![a-z0-9])boi(?![a-z0-9])|battlefield of (?:infinity|chaos)|\d\s?r\s+infinity|무한의\s?전장|無限の戦場", re.IGNORECASE)
+_MODE_SUIVI = re.compile(r"(?<![a-z0-9])(?:poc|gb|bot)(?![a-z0-9])|guild boss|power of calamity|battlefield of time|권좌|길드|시간의\s?전장", re.IGNORECASE)
+_LIGNE_CHAPITRE = re.compile(r"\s*\d{1,2}(?::\d{2}){1,2}\s")
+_RC_DOUBLE = re.compile(r"(?<!\d)(\d{2,3})\(\d\)\s?(?=rc(?![a-z]))", re.IGNORECASE)
+
+
+def texte_des_modes_suivis(texte):
+    """23/12 (Willian DgJ9oZz6L_Y, « PoC 19,20R / BoI Sjw 34R / GB 108T 204(5)RC ») : vidéo à plusieurs modes. Retire ce qui parle
+    d'un mode non suivi (segment entre « / » ou « | » espacés, ligne) : « 34R » du BoI n'est pas un palier du POC. Un chapitre sans
+    mode suivi qui suit un chapitre non suivi (« 8:16 22R Start ») est retiré aussi. « 204(5)RC » = 204 (le plus prudent)."""
+    sortie, hors = [], False
+    for ligne in _RC_DOUBLE.sub(r"\1", texte or "").split("\n"):
+        if _LIGNE_CHAPITRE.match(ligne):
+            if _AUTRE_MODE.search(ligne):
+                hors = True
+            elif _MODE_SUIVI.search(ligne):
+                hors = False
+            if hors:
+                continue
+        else:
+            hors = False
+        sortie.append(" / ".join(x for x in re.split(r"\s+[/|]\s+", ligne) if not _AUTRE_MODE.search(x)))
+    return "\n".join(sortie)
+
+
 def lectures_texte(meta, textes, config):
     """`textes` : liste de (source, texte) dans l'ordre de priorité.
     Retourne (lectures, modes_non_geres). Une lecture au plus par mode : la première
     source qui donne un score ; les autres valeurs vont dans `notes`."""
     lectures, non_geres = [], []
+    textes = [(source, texte_des_modes_suivis(texte)) for source, texte in textes]
+    meta = {**meta, "title": texte_des_modes_suivis(meta.get("title"))}
     for mode in meta.get("mode_guess", []):
         lec = None
         if mode == "poc" and poc_palier.semaine_refonte(meta, config):      # v40 : POC refonte, règles de texte propres
