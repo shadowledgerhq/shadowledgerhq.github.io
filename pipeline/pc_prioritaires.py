@@ -5,6 +5,7 @@ from pathlib import Path
 
 CONFIG = Path(__file__).resolve().parent / "config" / "videos_prioritaires.json"
 LUES = "priorite_lues.json"
+AUTO = "priorite_auto.json"     # 23/12 : écrit par classement.py (nombre de runs GB contredit par les signaux)
 
 
 def lire_config(chemin=None):
@@ -15,9 +16,10 @@ def lire_config(chemin=None):
     return c.get("version", 1), [v for v in c.get("videos", []) if isinstance(v, str)]
 
 
-def a_lire(lues, chemin=None):
+def a_lire(lues, chemin=None, auto=()):
     """Vidéos de la liste pas encore lues pour la version courante (`lues` : {id: version})."""
     version, videos = lire_config(chemin)
+    videos = videos + list(auto or ())
     return [v for v in dict.fromkeys(videos) if (lues or {}).get(v) != version]
 
 
