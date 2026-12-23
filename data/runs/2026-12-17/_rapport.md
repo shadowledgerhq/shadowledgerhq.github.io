@@ -16,8 +16,8 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Conflit git résolu automatiquement
 - Résumé GB : wMrHhwvPT4I · Arise Nexus · Results lu (272-274 s) · 203 RC sûr · dark
 
-- Semaine : 42 en cours (dont 10 pour le PC), 56 terminée(s), 237 rejetée(s)
-- Classements : bot 19, gb 16, poc 3
+- Semaine : 41 en cours (dont 9 pour le PC), 57 terminée(s), 237 rejetée(s)
+- Classements : bot 19, gb 17, poc 3
 
 ## À vérifier (4)
 - bot · MOBgame · 13.0 · SJGCu1iH6W8 · score provisoire (titre) : 13秒; chrono incomplet : rang prudent; boss non contrôlé
