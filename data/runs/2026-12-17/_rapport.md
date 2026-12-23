@@ -16,7 +16,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Conflit git résolu automatiquement
 - Résumé GB : wMrHhwvPT4I · Arise Nexus · Results lu (272-274 s) · 203 RC sûr · dark
 
-- Semaine : 44 en cours (dont 12 pour le PC), 57 terminée(s), 241 rejetée(s)
+- Semaine : 39 en cours (dont 7 pour le PC), 58 terminée(s), 245 rejetée(s)
 - Classements : bot 19, gb 18, poc 3
 
 ## À vérifier (5)
