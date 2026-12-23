@@ -2,13 +2,13 @@
 
 **À corriger :** pc perso : YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 2 v ; pc lycée : YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 2 v ; pc boulot : YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 2 v
 
-_Mis à jour le 23/12 08:23 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 23/12 08:36 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
-- Dernière activité : 23/12 08:23 (il y a 0 min)
+- Dernière activité : 23/12 08:23 (il y a 13 min)
 - Prochain passage attendu : 23/12 16:00 (Paris)
-- Dernier passage : début 23/12 08:00, fin 23/12 08:23 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 4 ; lues 1 ; prises par un autre PC 1
+- Dernier passage : début 23/12 08:23, fin 23/12 08:36 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 14 ; lues 2
 - Erreurs du dernier passage :
   - YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
 
@@ -21,7 +21,7 @@ _Mis à jour le 23/12 08:23 (Paris). Page automatique : ne pas modifier. Guide :
   - YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
 
 ## pc boulot (renfort)
-- Dernière activité : 23/12 08:01 (il y a 22 min)
+- Dernière activité : 23/12 08:01 (il y a 35 min)
 - Prochain passage attendu : 23/12 10:00 (Paris)
 - Dernier passage : début 23/12 08:01, fin 23/12 08:04 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 15 ; lues 2
@@ -29,6 +29,6 @@ _Mis à jour le 23/12 08:23 (Paris). Page automatique : ne pas modifier. Guide :
   - YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
 
 ## Verrous
-- Vidéos en cours de lecture maintenant : 1
+- Vidéos en cours de lecture maintenant : 0
 - Verrous bloqués (PC éteint en route) : 0
 - Jeton YouTube : libre
