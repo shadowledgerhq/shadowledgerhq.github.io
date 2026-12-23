@@ -27497,11 +27497,11 @@
     "first_seen": "2026-12-21",
     "updated_at": "2026-12-23",
     "last_tri": 4,
-    "status": "en_cours",
+    "status": "termine",
     "modes": [
       "bot"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "pc": {
       "tri2": "fait",
@@ -27509,14 +27509,29 @@
       "palier_suite": [],
       "results_lus": [],
       "hud_amont": [],
-      "tri3": "a_faire",
-      "date": "2026-12-22",
-      "tri4": "a_faire",
-      "image_taille": [
-        608,
-        1080
+      "tri3": "fait",
+      "date": "2026-12-23",
+      "tri4": "inutile",
+      "sous_titres": "inutile",
+      "hauteurs": [
+        180,
+        256,
+        426,
+        640,
+        854,
+        1080,
+        1280,
+        1920,
+        2560
       ],
-      "sous_titres": "inutile"
+      "image_taille": [
+        1080,
+        1920
+      ],
+      "ecran_jeu": true,
+      "bot_suite": [
+        41
+      ]
     },
     "relecture": "2026-12-23",
     "relecture_manuelle": 20
