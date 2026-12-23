@@ -1,31 +1,30 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-23 16:05 (Paris)
+# Rapport — semaine 2026-12-17 — passage pc-daily — 2026-12-23 16:12 (Paris)
 
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
-
-## Passage pc-daily — 2026-12-23 08:23 (Paris)
-
-- Top 10 couvert : non (23 vidéos candidates au top 10 restantes)
+- Top 10 couvert : non (5 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
-- Vidéos traitées ce passage : 2 · en_cours restantes : 62 (dont 34 à traiter par le PC)
+- Vidéos traitées ce passage : 0 · en_cours restantes : 39 (dont 5 à traiter par le PC)
 - Erreurs bloquantes : aucune
-- Lancement : planificateur
-- Durée du passage : 12 min
+- Lancement : manuel
+- Durée du passage : 0 min
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
-- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
-- Sous-titres en attente : 31 avant la règle → 15 après (21 inutiles : hors sujet ou score déjà lu ; 3 rejetée(s) sur le titre)
-- Conflit git résolu automatiquement
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : B6BntkEloH4 14.4 min → 39 s
+- Sous-titres en attente : 4 avant la règle → 4 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Résumé GB : H_uJrVAuP2E · aucun Results lu · pas classée
 - Résumé GB : wMrHhwvPT4I · Arise Nexus · Results lu (272-274 s) · 203 RC sûr · dark
+- Résumé GB : RIWOAXskFQY · Debom - Guide King · Results lu (897-974 s) · 371 RC sûr · dark
+- Résumé GB : B6BntkEloH4 · aucun Results lu · pas classée
+- Résumé GB : JXvYZ-B0UME · aucun Results lu · pas classée
+- Résumé GB : … et 2 autre(s) vidéo(s)
 
-- Semaine : 40 en cours (dont 6 pour le PC), 60 terminée(s), 260 rejetée(s)
-- Classements : bot 19, gb 19, poc 3
+- Semaine : 39 en cours (dont 5 pour le PC), 60 terminée(s), 261 rejetée(s)
+- Classements : bot 19, gb 17, poc 3
 
-## À vérifier (7)
+## À vérifier (6)
 - bot · MOBgame · 13.0 · SJGCu1iH6W8 · score provisoire (titre) : 13秒; chrono incomplet : rang prudent; boss non contrôlé
 - bot · Raksefon · 22.0 · Mn7FOktdS7A · score provisoire (description) : 22 sec; chrono incomplet : rang prudent; boss non contrôlé
 - gb · SNG · 405 · 3KMIQhfvYmg · écart OCR zone/image : final_score; écart OCR zone/image : rage_count; écart OCR zone/image : player_score; final_score relu par gabarits de chiffres; lecture fusionnée (8 images); contrôle sans Hunter Rank : Hunter Rank lus non décroissants; RC cohérent avec les dégâts (attendu ≈ 208); somme exacte par gabarits de chiffres : Final Score 68767970293934 (2 combinaisons exactes); lecture fusionnée (3 images); RC cohérent avec les dégâts (attendu ≈ 196); élément associé titre + chasseurs
 - gb · El Monarca F2P  · 170 · jPHESmPiuXQ · bandes noires : zones recalées; final_score relu par gabarits de chiffres; RC rejeté du vote (hors courbe dégâts, attendu ≈ 169) : 8; RC lu par gabarits de chiffres (tesseract vide); écart OCR zone/image : rage_count; rage_count relu par gabarits de chiffres; RC rejeté du vote (inférieur au RC du HUD 142) : 8; lecture fusionnée (16 images); compteur animé; RC discordant écarté : 171 (t=390); contrôle sans Hunter Rank; RC cohérent avec les dégâts (attendu ≈ 169); une seule run; à vérifier : élément de la run non identifié
-- gb · The Phoenix Domain · 158 · t2IhxFCiAkw · écart OCR zone/image : player_score; écart OCR zone/image : rage_count; rage_count relu par gabarits de chiffres; écart OCR zone/image : final_score; somme exacte par gabarits de chiffres : Final Score 6992729418480 (1 combinaison exacte); lecture fusionnée (6 images); compteur animé; Final Score implausible écarté : 6992729418480; RC cohérent avec les dégâts (attendu ≈ 156); une seule run trouvée
-- gb · HS Retro Gaming · 27 · OYteO8qlvO0 · écart OCR zone/image : player_score; écart OCR zone/image : final_score; RC rejeté du vote (inférieur au RC du HUD 20) : 7; RC de la zone amputé du 1er chiffre : texte entier retenu; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; lecture fusionnée (5 images); conflit de lecture : hunter_rank_1; une seule run trouvée
+- gb · HS Retro Gaming · 27 · OYteO8qlvO0 · écart OCR zone/image : player_score; écart OCR zone/image : final_score; RC rejeté du vote (inférieur au RC du HUD 20) : 7; RC de la zone amputé du 1er chiffre : texte entier retenu; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; lecture fusionnée (5 images); conflit de lecture : hunter_rank_1; une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (titre : Ténèbres / Vent)
 - poc · HS Retro Gaming · 4362165 · IgudiMPVIKc · palier : lu sur une seule image ou lectures différentes (animation ?)
 
 ## Alertes boss
@@ -40,4 +39,4 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- 39 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])

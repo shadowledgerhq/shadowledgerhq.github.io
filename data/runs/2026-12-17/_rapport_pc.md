@@ -300,3 +300,22 @@ error: could not apply 85ad96c7... données: rapport PC daily 2 | git fetch : fa
 - Sous-titres en attente : 31 avant la règle → 15 après (21 inutiles : hors sujet ou score déjà lu ; 3 rejetée(s) sur le titre)
 - Conflit git résolu automatiquement
 - Résumé GB : wMrHhwvPT4I · Arise Nexus · Results lu (272-274 s) · 203 RC sûr · dark
+
+<!-- passage-pc pc-daily 2026-12-23T15:12:10.898818+00:00 -->
+## Passage pc-daily — 2026-12-23 16:12 (Paris)
+
+- Top 10 couvert : non (5 vidéos candidates au top 10 restantes)
+- **Passage complet : non** (vidéos restantes à traiter)
+- Vidéos traitées ce passage : 0 · en_cours restantes : 39 (dont 5 à traiter par le PC)
+- Erreurs bloquantes : aucune
+- Lancement : manuel
+- Durée du passage : 0 min
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : B6BntkEloH4 14.4 min → 39 s
+- Sous-titres en attente : 4 avant la règle → 4 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Résumé GB : H_uJrVAuP2E · aucun Results lu · pas classée
+- Résumé GB : wMrHhwvPT4I · Arise Nexus · Results lu (272-274 s) · 203 RC sûr · dark
+- Résumé GB : RIWOAXskFQY · Debom - Guide King · Results lu (897-974 s) · 371 RC sûr · dark
+- Résumé GB : B6BntkEloH4 · aucun Results lu · pas classée
+- Résumé GB : JXvYZ-B0UME · aucun Results lu · pas classée
+- Résumé GB : … et 2 autre(s) vidéo(s)
