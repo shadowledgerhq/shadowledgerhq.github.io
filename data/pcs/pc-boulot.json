@@ -1,21 +1,21 @@
 {
   "pc": "pc-boulot",
   "role": "renfort",
-  "passage": "2026-12-22T21:01:40Z",
+  "passage": "2026-12-23T07:00:22Z",
   "semaine": "2026-12-17",
   "traitees": 0,
-  "ecartees_sans_mode": 1,
-  "uptime_h": 20.1,
-  "fin": "2026-12-22T21:02:11Z",
-  "passage_paris": "22/12 22:01",
+  "ecartees_sans_mode": 0,
+  "uptime_h": 30.1,
+  "fin": "2026-12-23T07:01:34Z",
+  "passage_paris": "23/12 08:00",
   "alertes": [
     "régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s",
-    "23 vidéo(s) reportée(s) pour les images (limite 25)"
+    "INCOHÉRENT : file vue 0 mais 30 vidéo(s) en attente sur le disque du PC (dépôt pas à jour, passage arrêté tôt ou règle de file ?)"
   ],
-  "file_vue": 25,
-  "verrouillees": 1,
+  "file_vue": 0,
+  "verrouillees": 0,
   "laissees": 0,
-  "raison_zero": null,
-  "en_attente_disque": 24,
-  "head": "30935fa3"
+  "raison_zero": "INCOHÉRENT : file vue 0 mais 30 vidéo(s) en attente sur le disque du PC (dépôt pas à jour, passage arrêté tôt ou règle de file ?)",
+  "en_attente_disque": 30,
+  "head": "47ec878c"
 }
