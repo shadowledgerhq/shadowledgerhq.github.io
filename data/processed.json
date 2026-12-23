@@ -29319,13 +29319,13 @@
     "published_at": "2026-12-22T06:47:48Z",
     "first_seen": "2026-12-23",
     "updated_at": "2026-12-23",
-    "last_tri": 4,
+    "last_tri": 3,
     "status": "en_cours",
     "modes": [
       "gb",
       "poc"
     ],
-    "pc_needed": false,
+    "pc_needed": true,
     "regles": 21,
     "pc": {
       "tri2": "fait",
@@ -30351,12 +30351,31 @@
     "published_at": "2026-12-23T15:18:08Z",
     "first_seen": "2026-12-23",
     "updated_at": "2026-12-23",
-    "last_tri": 1,
+    "last_tri": 3,
     "status": "en_cours",
     "modes": [
       "gb"
     ],
     "pc_needed": true,
-    "regles": 22
+    "regles": 22,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "libelles_inconnus_t": [],
+      "hud_suite": [],
+      "bot_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "fin_dense": true,
+      "balayage": true,
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-23",
+      "essais": 1,
+      "tri4": "partiel"
+    }
   }
 }
