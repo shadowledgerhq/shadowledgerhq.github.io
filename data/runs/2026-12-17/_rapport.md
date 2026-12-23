@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-23 00:22 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-23 01:21 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -18,9 +18,8 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Semaine : 48 en cours (dont 22 pour le PC), 50 terminée(s), 221 rejetée(s)
 - Classements : bot 19, gb 14, poc 3
 
-## À vérifier (6)
+## À vérifier (5)
 - bot · MOBgame · 13.0 · SJGCu1iH6W8 · score provisoire (titre) : 13秒; chrono incomplet : rang prudent; boss non contrôlé
-- bot · danburrito · 16.558 · 9Kdg4w54C1s · boss non contrôlé; temps instable (animation ?)
 - bot · AWE · 19.923 · IaPWuVwHBLU · score provisoire (titre) : 19.923; boss non contrôlé
 - bot · Raksefon · 22.0 · Mn7FOktdS7A · score provisoire (description) : 22 sec; chrono incomplet : rang prudent; boss non contrôlé
 - gb · HS Retro Gaming · 27 · OYteO8qlvO0 · écart OCR zone/image : player_score; écart OCR zone/image : final_score; RC rejeté du vote (inférieur au RC du HUD 20) : 7; RC de la zone amputé du 1er chiffre : texte entier retenu; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; lecture fusionnée (5 images); conflit de lecture : hunter_rank_1; une seule run trouvée

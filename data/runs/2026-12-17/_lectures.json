@@ -15544,8 +15544,8 @@
     "team": null,
     "score": 16.558,
     "score_source": "video-complete",
-    "exact": false,
-    "confidence": "a_verifier",
+    "exact": true,
+    "confidence": "sur",
     "detail": {
       "phases": [
         5.066,
@@ -15557,44 +15557,7 @@
       "v27": true,
       "v27_sur": true,
       "par_t": [
-        50
-      ]
-    },
-    "notes": [
-      "boss non contrôlé",
-      "temps instable (animation ?)"
-    ]
-  },
-  {
-    "video_id": "9Kdg4w54C1s",
-    "channel_id": "UC3c-byo2-3Q0msvNiGlnmmg",
-    "channel_title": "danburrito",
-    "published_at": "2026-12-22T01:21:17Z",
-    "lang": "en-US",
-    "mode": "bot",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 51,
-    "stage": null,
-    "team": null,
-    "score": 8.986,
-    "score_source": "video-complete",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "phases": [
-        5.066,
-        8.986
-      ],
-      "play_time": 16,
-      "armes_sjw_vides": true,
-      "v27": true,
-      "v27_sur": false,
-      "par_t": [
+        50,
         51,
         53,
         54,
@@ -15606,7 +15569,7 @@
     },
     "notes": [
       "boss non contrôlé",
-      "contrôle BOT : temps de jeu 16 ≠ dernière phase tronquée 8"
+      "lectures instables du même run écartées"
     ]
   },
   {
