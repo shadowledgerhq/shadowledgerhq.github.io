@@ -109,3 +109,25 @@ def fusionner(chemin, distant, local, config=None):
     if chemin.startswith("data/rejected/"):
         return fusionner_liste(distant, local) if isinstance(local, list) and (distant is None or isinstance(distant, list)) else None
     return None
+
+
+def garder_anciennes(lectures, anciennes):
+    """23/12 (t2IhxFCiAkw, 3GYVkqple8A, xAgOOPS2cbc : 7 lectures effacées par une relecture prioritaire sans résultat) : retourne
+    `lectures` + les anciennes lectures d'écran qu'aucune nouvelle ne remplace. Une ancienne avec score est remplacée par une nouvelle
+    lecture d'écran de la même vidéo et du même mode, à 60 s ou moins ou de même score ; une ancienne sans score (HUD), dès que la vidéo
+    a une nouvelle lecture d'écran. Rien n'est ni fusionné ni compté deux fois."""
+    def ecran(l):
+        return l.get("score_source") in ("debut-fin", "video-complete", "record") or (l.get("detail") or {}).get("ecran") in ("combat", "combat_sans_chrono")
+
+    neuves = [l for l in lectures if ecran(l)]
+
+    def remplacee(a):
+        memes = [n for n in neuves if n["video_id"] == a["video_id"]]
+        if a.get("score") is None:
+            return bool(memes)
+        return any(n.get("mode") == a.get("mode") and n.get("score") is not None
+                   and (n["score"] == a["score"] or (isinstance(n.get("t"), (int, float)) and isinstance(a.get("t"), (int, float))
+                                                     and abs(n["t"] - a["t"]) <= 60))
+                   for n in memes)
+
+    return lectures + [a for a in anciennes if a not in lectures and not remplacee(a)]

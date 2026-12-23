@@ -59,3 +59,12 @@ def test_element_des_chapitres_ne_rend_pas_sur():
     r = {"mode": "gb", "exact": True, "confidence": "sur", "score": 158, "damage": 5, "video_id": "v", "channel_id": "c", "t": 1,
          "team": None, "element": "dark", "element_source": "chapitre", "score_source": "video-complete", "notes": [], "detail": {}}
     assert not classement.ligne_joueur([r], "gb", CONFIG)[1]
+
+
+def test_relecture_sans_resultat_ne_perd_rien():
+    """23/12 : la relecture prioritaire avait effacé les 2 runs de t2IhxFCiAkw."""
+    import fusion_pc
+    a, b = results(254, 157, 62, "a_verifier"), results(502, 158, 69)
+    assert fusion_pc.garder_anciennes([], [a, b]) == [a, b]
+    neuve = results(503, 158, 69)
+    assert fusion_pc.garder_anciennes([neuve], [a, b]) == [neuve, a]      # la 2e run non relue est gardée
