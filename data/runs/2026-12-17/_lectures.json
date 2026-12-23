@@ -13478,14 +13478,14 @@
       "new_record": true,
       "player_score": 22963822940525,
       "hunter_ranks": [
-        null,
+        61773007401002,
         94277568755488,
         1456336334851,
         32837342699,
         949497811102,
         382463482174
       ],
-      "hunter_ranks_lus": 5,
+      "hunter_ranks_lus": 6,
       "n_images": 8,
       "successor_score": null,
       "successeur_present": true,
@@ -13548,6 +13548,28 @@
             8
           ]
         ],
+        "successor_score": [
+          [
+            15470887710294,
+            1
+          ],
+          [
+            415470887710294,
+            2
+          ],
+          [
+            915470887710294,
+            1
+          ],
+          [
+            415470867710294,
+            1
+          ],
+          [
+            15470867710294,
+            1
+          ]
+        ],
         "final_score": [
           [
             137906201778135,
@@ -13564,20 +13586,6 @@
           [
             "03:00",
             8
-          ]
-        ],
-        "successor_score": [
-          [
-            15470887710294,
-            3
-          ],
-          [
-            415470887710294,
-            2
-          ],
-          [
-            15470867710294,
-            1
           ]
         ],
         "hunter_rank_2": [
@@ -13599,7 +13607,11 @@
         "hunter_rank_4": [
           [
             32837342699,
-            7
+            5
+          ],
+          [
+            32837342698,
+            2
           ]
         ],
         "hunter_rank_5": [
@@ -13616,6 +13628,12 @@
           [
             982463482174,
             2
+          ]
+        ],
+        "hunter_rank_1": [
+          [
+            61773007401002,
+            5
           ]
         ]
       },
@@ -13730,6 +13748,7 @@
             "final_score": 137906201778135,
             "rage_count": 209,
             "play_time": "03:00",
+            "hunter_rank_1": 61773007401002,
             "hunter_rank_2": 94277568755488,
             "hunter_rank_3": 1456336334851,
             "hunter_rank_4": 32837342699,
@@ -13742,13 +13761,14 @@
           {
             "stage": "Queen Ant",
             "player_score": 22963822940525,
-            "successor_score": 15470887710294,
+            "successor_score": 915470887710294,
             "final_score": 137906201778135,
             "rage_count": 209,
             "play_time": "03:00",
+            "hunter_rank_1": 61773007401002,
             "hunter_rank_2": 94277568755488,
             "hunter_rank_3": 1456336334851,
-            "hunter_rank_4": 32837342699,
+            "hunter_rank_4": 32837342698,
             "hunter_rank_5": 949497811102,
             "hunter_rank_6": 382463482174
           }
@@ -13758,10 +13778,11 @@
           {
             "stage": "Queen Ant",
             "player_score": 22963822940525,
-            "successor_score": 15470887710294,
+            "successor_score": 415470887710294,
             "final_score": 137906201778135,
             "rage_count": 209,
             "play_time": "03:00",
+            "hunter_rank_1": 61773007401002,
             "hunter_rank_2": 94277568755488,
             "hunter_rank_3": 1456336334851,
             "hunter_rank_4": 32837342699,
@@ -13774,13 +13795,14 @@
           {
             "stage": "Queen Ant",
             "player_score": 22963822940525,
-            "successor_score": 415470887710294,
+            "successor_score": 415470867710294,
             "final_score": 137906201778135,
             "rage_count": 209,
             "play_time": "03:00",
+            "hunter_rank_1": 61773007401002,
             "hunter_rank_2": 94277568755488,
             "hunter_rank_3": 1456336334851,
-            "hunter_rank_4": 32837342699,
+            "hunter_rank_4": 32837342698,
             "hunter_rank_5": 949497811102,
             "hunter_rank_6": 382463482174
           }
@@ -13809,6 +13831,7 @@
             "final_score": 137906201778135,
             "rage_count": 209,
             "play_time": "03:00",
+            "hunter_rank_1": 61773007401002,
             "hunter_rank_2": 94277568755488,
             "hunter_rank_3": 1456336334851,
             "hunter_rank_4": 32837342699,
@@ -13879,6 +13902,8 @@
       "écart OCR zone/image : player_score",
       "final_score relu par gabarits de chiffres",
       "lecture fusionnée (8 images)",
+      "contrôle GB : Successor Score illisible",
+      "contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score",
       "contrôle sans Hunter Rank : Hunter Rank lus non décroissants"
     ]
   },
@@ -14016,11 +14041,11 @@
         ],
         "hunter_rank_6": [
           [
-            987797580318,
+            387797580318,
             1
           ],
           [
-            387797580318,
+            987797580318,
             2
           ]
         ]
@@ -14103,7 +14128,7 @@
             "hunter_rank_2": 4420555586478,
             "hunter_rank_4": 1345427055673,
             "hunter_rank_5": 945010783344,
-            "hunter_rank_6": 387797580318
+            "hunter_rank_6": 987797580318
           }
         ]
       ],
