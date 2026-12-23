@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-23 11:34 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-23 11:45 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -17,7 +17,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : wMrHhwvPT4I · Arise Nexus · Results lu (272-274 s) · 203 RC sûr · dark
 
 - Semaine : 45 en cours (dont 13 pour le PC), 56 terminée(s), 241 rejetée(s)
-- Classements : bot 19, gb 16, poc 3
+- Classements : bot 19, gb 17, poc 3
 
 ## À vérifier (4)
 - bot · MOBgame · 13.0 · SJGCu1iH6W8 · score provisoire (titre) : 13秒; chrono incomplet : rang prudent; boss non contrôlé
