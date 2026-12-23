@@ -1,4 +1,8 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-23 08:42 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-23 08:49 (Paris)
+
+Dernier passage du PC (`_rapport_pc.md`, recopié) :
+
+## Passage pc-daily — 2026-12-23 08:23 (Paris)
 
 - Top 10 couvert : non (23 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
@@ -13,13 +17,14 @@
 - Résumé GB : wMrHhwvPT4I · Arise Nexus · Results lu (272-274 s) · 203 RC sûr · dark
 
 - Semaine : 62 en cours (dont 34 pour le PC), 48 terminée(s), 225 rejetée(s)
-- Classements : bot 19, gb 15, poc 2
+- Classements : bot 19, gb 15, poc 3
 
-## À vérifier (4)
+## À vérifier (5)
 - bot · MOBgame · 13.0 · SJGCu1iH6W8 · score provisoire (titre) : 13秒; chrono incomplet : rang prudent; boss non contrôlé
 - bot · AWE · 17.923 · nfQUiwDXOBw · score provisoire (titre) : 17.923; boss non contrôlé
 - bot · Raksefon · 22.0 · Mn7FOktdS7A · score provisoire (description) : 22 sec; chrono incomplet : rang prudent; boss non contrôlé
 - gb · HS Retro Gaming · 27 · OYteO8qlvO0 · écart OCR zone/image : player_score; écart OCR zone/image : final_score; RC rejeté du vote (inférieur au RC du HUD 20) : 7; RC de la zone amputé du 1er chiffre : texte entier retenu; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; lecture fusionnée (5 images); conflit de lecture : hunter_rank_1; une seule run trouvée
+- poc · HS Retro Gaming · 4362165 · IgudiMPVIKc · palier : lu sur une seule image ou lectures différentes (animation ?)
 
 ## Alertes boss
 - bot : boss non contrôlé (< 3 vidéos)
@@ -33,7 +38,4 @@
 - rien
 
 ## Erreurs et alertes
-- 22 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
-- régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
-- 12 vidéo(s) reportée(s) pour les images (limite 25)
-- 62 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- rien
