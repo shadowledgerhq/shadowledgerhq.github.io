@@ -935,132 +935,6 @@
     ]
   },
   {
-    "run_id": "gb-2026-12-17-3a8eTdCS2YY",
-    "week": "2026-12-17",
-    "mode": "gb",
-    "channel_id": "UCQtYfW7nKdHB0GIVUfVhx4A",
-    "player": "WERAD",
-    "channel": "WERAD",
-    "video_id": "3a8eTdCS2YY",
-    "video_ids": [
-      "3a8eTdCS2YY"
-    ],
-    "published_at": "2026-12-23T14:22:16+01:00",
-    "lang": "en",
-    "score": {
-      "total": 221,
-      "runs": [
-        221
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "score provisoire (titre) : 221RC; RC incohérent avec les dégâts : lu 221, attendu ≈ 218; une seule run trouvée",
-    "runs_detail": [
-      {
-        "video_id": "3a8eTdCS2YY",
-        "published_at": "2026-12-23T14:22:16+01:00",
-        "t": null,
-        "stage": null,
-        "team": null,
-        "score_source": "titre",
-        "exact": false,
-        "damage": 243000000000000,
-        "damage_exact": false,
-        "damage_lu": false,
-        "element": null,
-        "element_source": null
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-17-ZgvjmzmerXE",
-    "week": "2026-12-17",
-    "mode": "gb",
-    "channel_id": "UCm8tXb_j_04L6YIz24lfxhw",
-    "player": "Kalem",
-    "channel": "Kalem",
-    "video_id": "ZgvjmzmerXE",
-    "video_ids": [
-      "ZgvjmzmerXE"
-    ],
-    "published_at": "2026-12-19T03:21:38+01:00",
-    "lang": "es",
-    "score": {
-      "total": 213,
-      "runs": [
-        213
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "score provisoire (titre) : 213 irás; une seule run trouvée",
-    "runs_detail": [
-      {
-        "video_id": "ZgvjmzmerXE",
-        "published_at": "2026-12-19T03:21:38+01:00",
-        "t": null,
-        "stage": null,
-        "team": null,
-        "score_source": "titre",
-        "exact": false,
-        "damage": null,
-        "damage_exact": null,
-        "damage_lu": false,
-        "element": null,
-        "element_source": null
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-17-DgJ9oZz6L_Y",
-    "week": "2026-12-17",
-    "mode": "gb",
-    "channel_id": "UCkLBHBaIjBkSPu2M45s0LsA",
-    "player": "Willian",
-    "channel": "Willian",
-    "video_id": "DgJ9oZz6L_Y",
-    "video_ids": [
-      "DgJ9oZz6L_Y"
-    ],
-    "published_at": "2026-12-23T21:08:49+01:00",
-    "lang": "en",
-    "score": {
-      "total": 205,
-      "runs": [
-        205
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "description",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "score provisoire (description) : 205RC; autres candidats : 221RC; RC incohérent avec les dégâts : lu 205, attendu ≈ 218; une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (chapitres : Ténèbres / Lumière ; titre : Ténèbres / Lumière)",
-    "runs_detail": [
-      {
-        "video_id": "DgJ9oZz6L_Y",
-        "published_at": "2026-12-23T21:08:49+01:00",
-        "t": null,
-        "stage": null,
-        "team": null,
-        "score_source": "description",
-        "exact": false,
-        "damage": 240000000000000,
-        "damage_exact": false,
-        "damage_lu": false,
-        "element": null,
-        "element_source": null
-      }
-    ]
-  },
-  {
     "run_id": "gb-2026-12-17-jPHESmPiuXQ",
     "week": "2026-12-17",
     "mode": "gb",
@@ -1128,7 +1002,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "écart OCR zone/image : player_score; écart OCR zone/image : final_score; RC rejeté du vote (inférieur au RC du HUD 20) : 7; RC de la zone amputé du 1er chiffre : texte entier retenu; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; lecture fusionnée (5 images); conflit de lecture : hunter_rank_1; une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (titre : Ténèbres / Vent); écart improbable : à confirmer par l'écran",
+    "notes": "écart OCR zone/image : player_score; écart OCR zone/image : final_score; RC rejeté du vote (inférieur au RC du HUD 20) : 7; RC de la zone amputé du 1er chiffre : texte entier retenu; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; lecture fusionnée (5 images); conflit de lecture : hunter_rank_1; une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (titre : Ténèbres / Vent)",
     "runs_detail": [
       {
         "video_id": "OYteO8qlvO0",
