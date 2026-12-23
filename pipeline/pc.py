@@ -48,6 +48,7 @@ import elements
 import elements_hud
 import hunters_results
 import ordre_pc
+import fusion_pc
 import pc_prioritaires
 import pc_builds_auto
 import pc_cache
@@ -829,7 +830,6 @@ class Git:
         """Fusion (pas de rebase) avec `-X theirs` (= la version distante l'emporte sur les conflits de texte), puis, pour les
         fichiers modifiés par le PC : tris 3-4 (`PROPRES_PC`) = version du PC ; `processed.json` et `_lectures.json` = fusion
         par vidéo (`fusion_pc`) ; le reste (classements, vidéos, rapport GitHub…) reste distant : le passage le recalcule."""
-        import fusion_pc
         locale = self._run("rev-parse", "HEAD").strip()
         try:
             self._run("fetch", "origin", "main")
@@ -1791,6 +1791,7 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
         metas.setdefault(w, ouvrir_semaine(d, w))
     cpt = {w: {"st": 0, "img": 0} for w in semaines}             # sous-titres et images traités, par semaine
     regles_st, posees = {w: None for w in semaines}, {w: [] for w in semaines}
+    a_remplacer = {w: [] for w in semaines}      # 23/12 : lectures d'écran à relire, gardées sur disque tant que rien ne les remplace
     ctx = {"st": maximum or pc_cfg["max_videos"],
            "img": min(maximum, cfg_img["max_videos"]) if maximum else cfg_img["max_videos"], "budget": False, "arret": False}
     ouvertes = [w for w in semaines if not metas[w].get("frozen")]
@@ -1816,10 +1817,11 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
                 if v in processed:
                     processed[v].pop("pc", None)
                     processed[v].update(status="en_cours", pc_needed=True)
-                    lectures = [l for l in lectures if not (l["video_id"] == v and _est_ecran(l))]
+                    a_remplacer[w] += [l for l in lectures if l["video_id"] == v and _est_ecran(l)]
+                    lectures = [l for l in lectures if l not in a_remplacer[w]]
         if not renfort:
             lectures, regles_st[w] = regle_sous_titres(d, w, processed, videos, lectures, config, jour, seulement)      # v38 : rejet titre, marquage, sous-titres inutiles
-            d.ecrire(f"runs/{w}/_lectures.json", lectures)
+            d.ecrire(f"runs/{w}/_lectures.json", fusion_pc.garder_anciennes(lectures, a_remplacer[w]))
             d.ecrire("processed.json", processed)
 
     def phase(w, genre):
@@ -1828,15 +1830,15 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
         if ctx["arret"] or img_429:
             return
         processed, videos, lectures = d.processed(), d.videos(w), d.lectures(w)
+        lectures = [l for l in lectures if l not in a_remplacer[w]]
         etiquette = f" [{w}]" if len(semaines) > 1 else ""
 
         def sauver():
-            import fusion_pc
             if fusion_pc.reprendre_disque(processed, d.processed()):       # 06/12 : ajouts/relectures arrivés par git pendant le passage
                 journal("  processed.json : entrées ajoutées ou relues pendant le passage reprises du disque")
             if fusion_pc.reprendre_lectures_disque(lectures, d.lectures(w), videos):       # 21/12 : lectures de texte des vidéos ajoutées pendant le passage
                 journal("  _lectures.json : lectures de vidéos ajoutées pendant le passage reprises du disque")
-            d.ecrire(f"runs/{w}/_lectures.json", lectures)
+            d.ecrire(f"runs/{w}/_lectures.json", fusion_pc.garder_anciennes(lectures, a_remplacer[w]))
             d.ecrire("processed.json", processed)
 
         def titre(vid):
