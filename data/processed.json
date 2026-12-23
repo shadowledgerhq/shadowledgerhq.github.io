@@ -29178,7 +29178,7 @@
     "published_at": "2026-12-22T06:47:48Z",
     "first_seen": "2026-12-23",
     "updated_at": "2026-12-23",
-    "last_tri": 1,
+    "last_tri": 3,
     "status": "en_cours",
     "modes": [
       "gb",
@@ -29186,12 +29186,64 @@
     ],
     "pc_needed": true,
     "regles": 21,
-    "hors_sujet_probable": true,
-    "notes": [
-      "actualités probables (titre)"
-    ],
     "pc": {
-      "sous_titres": "inutile"
+      "sous_titres": "inutile",
+      "tri2": "fait",
+      "decision_tri3": {
+        "video_min": 14.4,
+        "telechargement_s": 39
+      },
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "libelles_inconnus_t": [],
+      "ecran_jeu": true,
+      "hud_suite": [],
+      "bot_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "results_vides": [
+        [
+          87,
+          117
+        ],
+        [
+          122,
+          152
+        ],
+        [
+          174,
+          204
+        ],
+        [
+          255,
+          285
+        ],
+        [
+          445,
+          475
+        ],
+        [
+          557,
+          587
+        ],
+        [
+          649,
+          679
+        ],
+        [
+          733,
+          763
+        ]
+      ],
+      "fin_dense": true,
+      "balayage": true,
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-23",
+      "essais": 1,
+      "tri4": "partiel"
     }
   },
   "bYCydZ85o48": {
