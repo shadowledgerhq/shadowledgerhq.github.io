@@ -37,3 +37,18 @@ def planche_fin(outils, chemin, duree_s, vid, dossier=None, journal=print):
     except Exception as e:      # noqa: BLE001
         journal(f"  planche de fin non produite : {str(e)[:80]}")
         return None
+
+
+def planche_entiere(outils, chemin, duree_s, vid, dossier=None, journal=print):
+    """23/12 (WERAD 3a8eTdCS2YY : écran Results ni à la fin ni trouvé) : toute la vidéo en 36 vignettes (6 x 6), pour voir OÙ est
+    l'écran. Mêmes garanties que `planche_fin` : ne lève jamais, aucune lecture n'en est tirée."""
+    sortie = Path(dossier or DOSSIER) / f"{vid}_entiere.jpg"
+    try:
+        sortie.parent.mkdir(parents=True, exist_ok=True)
+        pas = max(1.0, duree_s / 36)
+        outils._lancer([outils.cfg["images"]["ffmpeg"], "-nostdin", "-v", "error", "-y", "-i", str(chemin),
+                        "-vf", f"fps=1/{pas:.3f},scale=480:-2,tile=6x6", "-frames:v", "1", "-q:v", "5", str(sortie)], 300)
+        return sortie if sortie.exists() else None
+    except Exception as e:      # noqa: BLE001
+        journal(f"  planche entière non produite : {str(e)[:80]}")
+        return None

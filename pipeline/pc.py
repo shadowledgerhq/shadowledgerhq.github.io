@@ -1384,6 +1384,9 @@ def traiter_images(vid, meta, outils, config, lectures, pc, jour, journal=lambda
                 # planche des 40 dernières secondes publiée (docs/essais/ocr/fin), pour vérifier à l'œil avant toute conclusion
                 if tri == 4 and minutes and not any(l["video_id"] == vid and l.get("confidence") == "sur" for l in lectures):
                     pc_preuve_fin.planche_fin(outils, chemin, minutes * 60, vid, journal=journal)
+                    if "gb" in meta.get("mode_guess", []) and not any(l["video_id"] == vid and l.get("score") is not None
+                                                                     and l.get("score_source") in SOURCES_RESULTATS for l in lectures):
+                        pc_preuve_fin.planche_entiere(outils, chemin, minutes * 60, vid, journal=journal)   # aucun Results lu : où est-il ?
                 n_ecrans = len(nouvelles)
                 journal(f"  tri {tri} : {st['images']} image(s), {st['candidates']} lue(s) à l'OCR complet, "
                         f"{n_ecrans} écran(s) lu(s), {st['lentes']} trop lente(s), {st['doublons']} doublon(s), "
