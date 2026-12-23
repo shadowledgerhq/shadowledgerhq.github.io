@@ -1,5 +1,44 @@
 [
   {
+    "run_id": "bot-2026-12-17-4aW3LZryqhY",
+    "week": "2026-12-17",
+    "mode": "bot",
+    "channel_id": "UCFdJyPY7ZqE5WfQJAkOsRuQ",
+    "player": "X SLA",
+    "channel": "X SLA",
+    "video_id": "4aW3LZryqhY",
+    "video_ids": [
+      "4aW3LZryqhY"
+    ],
+    "published_at": "2026-12-23T07:30:43+01:00",
+    "lang": "en",
+    "score": {
+      "total": 11.963,
+      "runs": [
+        11.963
+      ],
+      "unit": "seconds"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 1,
+    "notes": "boss non contrôlé",
+    "bot_season_week": null,
+    "player_ingame": null,
+    "runs_detail": [
+      {
+        "video_id": "4aW3LZryqhY",
+        "published_at": "2026-12-23T07:30:43+01:00",
+        "t": 28,
+        "stage": null,
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true
+      }
+    ]
+  },
+  {
     "run_id": "bot-2026-12-17-rBjpPz-vxUs",
     "week": "2026-12-17",
     "mode": "bot",
@@ -22,7 +61,7 @@
     "score_source": "video-complete",
     "exact": true,
     "confidence": "sur",
-    "rank": 1,
+    "rank": 2,
     "notes": "boss non contrôlé",
     "bot_season_week": null,
     "player_ingame": null,
@@ -61,7 +100,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 2,
+    "rank": 3,
     "notes": "boss non contrôlé",
     "bot_season_week": null,
     "player_ingame": null,
@@ -100,7 +139,7 @@
     "score_source": "video-complete",
     "exact": true,
     "confidence": "sur",
-    "rank": 3,
+    "rank": 4,
     "notes": "boss non contrôlé; écart titre/écran : titre 44.0",
     "bot_season_week": null,
     "player_ingame": null,
@@ -139,7 +178,7 @@
     "score_source": "video-complete",
     "exact": true,
     "confidence": "sur",
-    "rank": 4,
+    "rank": 5,
     "notes": "boss non contrôlé; semaine confirmée (titre)",
     "bot_season_week": "S21-1",
     "player_ingame": null,
@@ -151,45 +190,6 @@
         "stage": null,
         "team": null,
         "score_source": "video-complete",
-        "exact": true
-      }
-    ]
-  },
-  {
-    "run_id": "bot-2026-12-17-YSRX0x-tGa0",
-    "week": "2026-12-17",
-    "mode": "bot",
-    "channel_id": "UCFdJyPY7ZqE5WfQJAkOsRuQ",
-    "player": "X SLA",
-    "channel": "X SLA",
-    "video_id": "YSRX0x-tGa0",
-    "video_ids": [
-      "YSRX0x-tGa0"
-    ],
-    "published_at": "2026-12-17T11:59:08+01:00",
-    "lang": "ko",
-    "score": {
-      "total": 13.525,
-      "runs": [
-        13.525
-      ],
-      "unit": "seconds"
-    },
-    "score_source": "debut-fin",
-    "exact": true,
-    "confidence": "sur",
-    "rank": 5,
-    "notes": "boss non contrôlé",
-    "bot_season_week": null,
-    "player_ingame": null,
-    "runs_detail": [
-      {
-        "video_id": "YSRX0x-tGa0",
-        "published_at": "2026-12-17T11:59:08+01:00",
-        "t": 30,
-        "stage": null,
-        "team": null,
-        "score_source": "debut-fin",
         "exact": true
       }
     ]
