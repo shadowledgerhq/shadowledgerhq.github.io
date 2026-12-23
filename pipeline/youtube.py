@@ -75,6 +75,9 @@ def deviner_modes(texte, config):
             if re.search(motif, texte):
                 modes.add(mode)
                 break
+    # 23/12 (WERAD « Ant_Dark_243T_221RC_Optimization ») : « 221RC » suffit, le Rage Count n'existe qu'au GB
+    if re.search(r"(?<![a-z0-9.,])\d{2,3}\s?rc(?![a-z])", texte):
+        modes.add("gb")
     return modes
 
 
