@@ -222,5 +222,37 @@
       true,
       "6 lecture(s) 3.094→11.963 s ; croissant True ; dernier ≤ chrono True ; phases [3.221, 6.864, 11.963] (True)"
     ]
+  ],
+  "vL0Y33RT-jg": [
+    [
+      "durée ≥ chrono − 0,5 s",
+      true,
+      "durée 22.5 s, chrono 11.881 s (×1.9)"
+    ],
+    [
+      "fin avant la composition",
+      null,
+      "fin 33.0 s, composition 0 s"
+    ],
+    [
+      "≥ 1 événement SJW",
+      true,
+      "1 événement(s)"
+    ],
+    [
+      "≥ 1 événement par chasseur actif identifié",
+      null,
+      "actifs identifiés [], avec événement []"
+    ],
+    [
+      "aucune recharge relancée trop tôt",
+      true,
+      "ok"
+    ],
+    [
+      "t_game croissant, ≤ chrono, phases dans la fenêtre",
+      true,
+      "4 lecture(s) 1.311→6.92 s ; croissant True ; dernier ≤ chrono True ; phases [3.191, 6.906, 11.881] (True)"
+    ]
   ]
 }

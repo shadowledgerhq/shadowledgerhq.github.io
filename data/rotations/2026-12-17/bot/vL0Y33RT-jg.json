@@ -1,0 +1,83 @@
+{
+  "spec": 1,
+  "video_id": "vL0Y33RT-jg",
+  "week": "2026-12-17",
+  "mode": "bot",
+  "gate": null,
+  "run_id": "bot-2026-12-17-vL0Y33RT-jg",
+  "runs": [
+    {
+      "run_index": 1,
+      "run_start_t": 10.5,
+      "run_end_t": 33.0,
+      "duration_s": 22.5,
+      "events": [
+        {
+          "t": 11.4,
+          "t_run": 0.9,
+          "hunter": "inconnu",
+          "slot": "tag",
+          "skill_id": null,
+          "trigger": "inconnu",
+          "cooldown_read": null,
+          "t_game": 1.311,
+          "source": "portrait",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 13.0,
+          "t_run": 2.5,
+          "hunter": "sjw",
+          "slot": "sjw_skill_1",
+          "skill_id": null,
+          "trigger": null,
+          "cooldown_read": 14.0,
+          "t_game": 2.814,
+          "source": "hud-recharge",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 15.8,
+          "t_run": 5.3,
+          "hunter": "inconnu",
+          "slot": "tag",
+          "skill_id": null,
+          "trigger": "inconnu",
+          "cooldown_read": null,
+          "t_game": 5.811,
+          "source": "portrait",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 24.9,
+          "t_run": 14.4,
+          "hunter": "inconnu",
+          "slot": "tag",
+          "skill_id": null,
+          "trigger": "inconnu",
+          "cooldown_read": null,
+          "t_game": 6.92,
+          "source": "portrait",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 29.4,
+          "t_run": 18.9,
+          "hunter": "inconnu",
+          "slot": "tag",
+          "skill_id": null,
+          "trigger": "inconnu",
+          "cooldown_read": null,
+          "t_game": null,
+          "source": "portrait",
+          "confidence": "a_verifier"
+        }
+      ],
+      "limites": [
+        "chasseurs-inconnus"
+      ],
+      "sans_hud_s": 10.5,
+      "recharges_entamees": 2
+    }
+  ]
+}
