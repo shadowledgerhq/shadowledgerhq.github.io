@@ -84,10 +84,10 @@
       "unit": "rage_count"
     },
     "score_source": "debut-fin",
-    "exact": false,
+    "exact": true,
     "confidence": "sur",
     "rank": 2,
-    "notes": "lecture fusionnée (17 images); contrôle sans Hunter Rank; Hunter Rank incohérents ignorés (HUD); RC cohérent avec les dégâts (attendu ≈ 208); lecture fusionnée (3 images); conflit de lecture : hunter_rank_2; RC cohérent avec les dégâts (attendu ≈ 196); run 2/2 (RC 196) : promu sûr (preuves convergentes v54) : RC 196 sur 3 images + Final Score sur 3 images + courbe RC/dégâts (attendu ≈ 196); élément associé titre + chasseurs; run 2/2 (RC 196) : exact : Final Score lu sur 3 images",
+    "notes": "lecture fusionnée (17 images); contrôle sans Hunter Rank; Hunter Rank incohérents ignorés (HUD); RC cohérent avec les dégâts (attendu ≈ 208); lecture fusionnée (3 images); RC cohérent avec les dégâts (attendu ≈ 196); élément associé titre + chasseurs",
     "runs_detail": [
       {
         "video_id": "x4gKvSe9vzc",
@@ -112,7 +112,7 @@
         "stage": "Hormiga reina",
         "team": null,
         "score_source": "debut-fin",
-        "exact": false,
+        "exact": true,
         "damage": 67683111572332,
         "damage_exact": true,
         "damage_lu": true,
