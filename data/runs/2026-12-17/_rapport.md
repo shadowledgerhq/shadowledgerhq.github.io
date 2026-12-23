@@ -1,29 +1,25 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-23 08:32 (Paris)
+# Rapport — semaine 2026-12-17 — passage pc-daily — 2026-12-23 08:23 (Paris)
 
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
-
-## Passage pc-daily — 2026-12-23 08:00 (Paris)
-
-- Top 10 couvert : non (25 vidéos candidates au top 10 restantes)
+- Top 10 couvert : non (23 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
-- Vidéos traitées ce passage : 1 · en_cours restantes : 66 (dont 39 à traiter par le PC)
+- Vidéos traitées ce passage : 2 · en_cours restantes : 62 (dont 34 à traiter par le PC)
 - Erreurs bloquantes : aucune
-- Lancement : manuel
-- Durée du passage : 21 min
+- Lancement : planificateur
+- Durée du passage : 12 min
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
-- Sous-titres en attente : 4 avant la règle → 1 après (3 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Sous-titres en attente : 31 avant la règle → 15 après (21 inutiles : hors sujet ou score déjà lu ; 3 rejetée(s) sur le titre)
 - Conflit git résolu automatiquement
+- Résumé GB : wMrHhwvPT4I · Arise Nexus · Results lu (272-274 s) · 203 RC sûr · dark
 
-- Semaine : 63 en cours (dont 35 pour le PC), 47 terminée(s), 225 rejetée(s)
-- Classements : bot 19, gb 14, poc 3
+- Semaine : 62 en cours (dont 34 pour le PC), 48 terminée(s), 225 rejetée(s)
+- Classements : bot 19, gb 15, poc 2
 
-## À vérifier (5)
+## À vérifier (4)
 - bot · MOBgame · 13.0 · SJGCu1iH6W8 · score provisoire (titre) : 13秒; chrono incomplet : rang prudent; boss non contrôlé
 - bot · AWE · 17.923 · nfQUiwDXOBw · score provisoire (titre) : 17.923; boss non contrôlé
 - bot · Raksefon · 22.0 · Mn7FOktdS7A · score provisoire (description) : 22 sec; chrono incomplet : rang prudent; boss non contrôlé
 - gb · HS Retro Gaming · 27 · OYteO8qlvO0 · écart OCR zone/image : player_score; écart OCR zone/image : final_score; RC rejeté du vote (inférieur au RC du HUD 20) : 7; RC de la zone amputé du 1er chiffre : texte entier retenu; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; lecture fusionnée (5 images); conflit de lecture : hunter_rank_1; une seule run trouvée
-- poc · HS Retro Gaming · 4362165 · IgudiMPVIKc · palier : lu sur une seule image ou lectures différentes (animation ?)
 
 ## Alertes boss
 - bot : boss non contrôlé (< 3 vidéos)
@@ -37,4 +33,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- 22 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
+- régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
+- 12 vidéo(s) reportée(s) pour les images (limite 25)
+- 62 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])

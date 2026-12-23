@@ -517,6 +517,50 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-17-wMrHhwvPT4I",
+    "week": "2026-12-17",
+    "mode": "gb",
+    "channel_id": "UC_8QmRbvacNZzfcba8wzfJA",
+    "player": "Arise Nexus",
+    "channel": "Arise Nexus",
+    "video_id": "wMrHhwvPT4I",
+    "video_ids": [
+      "wMrHhwvPT4I"
+    ],
+    "published_at": "2026-12-22T12:34:34+01:00",
+    "lang": "en",
+    "score": {
+      "total": 203,
+      "runs": [
+        203
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 10,
+    "notes": "écart OCR zone/image : player_score; écart OCR zone/image : rage_count; final_score relu par gabarits de chiffres; écart OCR zone/image : final_score; somme exacte par gabarits de chiffres : Final Score 101167714499713 (1 combinaison exacte); lecture fusionnée (7 images); RC cohérent avec les dégâts (attendu ≈ 203); une seule run",
+    "runs_detail": [
+      {
+        "video_id": "wMrHhwvPT4I",
+        "published_at": "2026-12-22T12:34:34+01:00",
+        "t": 272,
+        "stage": "Queen Ant",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 101167714499713,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 6,
+        "element": "dark",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 178
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-17-2qFTXXUryJo",
     "week": "2026-12-17",
     "mode": "gb",
@@ -539,7 +583,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 10,
+    "rank": 11,
     "notes": "écart OCR zone/image : rage_count; final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 84440597483708 (3 combinaisons exactes); lecture fusionnée (10 images); RC cohérent avec les dégâts (attendu ≈ 200); une seule run",
     "runs_detail": [
       {
@@ -582,7 +626,7 @@
     "score_source": "video-complete",
     "exact": true,
     "confidence": "sur",
-    "rank": 11,
+    "rank": 12,
     "notes": "écart OCR zone/image : player_score; écart OCR zone/image : final_score; somme exacte par gabarits de chiffres : Final Score 68767970293934 (2 combinaisons exactes); lecture fusionnée (3 images); RC cohérent avec les dégâts (attendu ≈ 196); une seule run",
     "runs_detail": [
       {
@@ -626,7 +670,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 12,
+    "rank": 13,
     "notes": "écart OCR zone/image : rage_count; somme exacte par gabarits de chiffres : Final Score 62424009633365 (2 combinaisons exactes); lecture fusionnée (12 images); RC cohérent avec les dégâts (attendu ≈ 194); une seule run",
     "runs_detail": [
       {
@@ -670,7 +714,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 13,
+    "rank": 14,
     "notes": "format non standard; écart OCR zone/image : player_score; final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 59267738065050 (1 combinaison exacte); lecture fusionnée (6 images); RC cohérent avec les dégâts (attendu ≈ 193); une seule run",
     "runs_detail": [
       {
