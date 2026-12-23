@@ -9,8 +9,8 @@
     {
       "run_index": 1,
       "run_start_t": 45.0,
-      "run_end_t": 172.5,
-      "duration_s": 127.5,
+      "run_end_t": 183.0,
+      "duration_s": 138.0,
       "events": [
         {
           "t": 48.0,
@@ -65,7 +65,7 @@
           "t_run": 15.0,
           "hunter": "sjw",
           "slot": "sjw_ultimate",
-          "skill_id": null,
+          "skill_id": "rune--heaven-annihilation",
           "trigger": null,
           "cooldown_read": 49.0,
           "t_game": null,
@@ -97,18 +97,6 @@
           "confidence": "a_verifier"
         },
         {
-          "t": 69.0,
-          "t_run": 24.0,
-          "hunter": "inconnu",
-          "slot": "skill_1",
-          "skill_id": null,
-          "trigger": null,
-          "cooldown_read": 12.0,
-          "t_game": null,
-          "source": "hud-recharge",
-          "confidence": "a_verifier"
-        },
-        {
           "t": 75.5,
           "t_run": 30.5,
           "hunter": "inconnu",
@@ -133,18 +121,6 @@
           "confidence": "a_verifier"
         },
         {
-          "t": 84.5,
-          "t_run": 39.5,
-          "hunter": "inconnu",
-          "slot": "ultimate",
-          "skill_id": null,
-          "trigger": null,
-          "cooldown_read": 10.0,
-          "t_game": null,
-          "source": "hud-recharge",
-          "confidence": "a_verifier"
-        },
-        {
           "t": 85.0,
           "t_run": 40.0,
           "hunter": "inconnu",
@@ -161,7 +137,7 @@
           "t_run": 40.5,
           "hunter": "sjw",
           "slot": "sjw_skill_2",
-          "skill_id": null,
+          "skill_id": "deaths-dance--eruption",
           "trigger": null,
           "cooldown_read": 12.0,
           "t_game": null,
@@ -175,19 +151,7 @@
           "slot": "sjw_skill_1",
           "skill_id": null,
           "trigger": null,
-          "cooldown_read": 16.0,
-          "t_game": null,
-          "source": "hud-recharge",
-          "confidence": "a_verifier"
-        },
-        {
-          "t": 90.0,
-          "t_run": 45.0,
-          "hunter": "inconnu",
-          "slot": "ultimate",
-          "skill_id": null,
-          "trigger": null,
-          "cooldown_read": 7.0,
+          "cooldown_read": 15.0,
           "t_game": null,
           "source": "hud-recharge",
           "confidence": "a_verifier"
@@ -205,22 +169,10 @@
           "confidence": "a_verifier"
         },
         {
-          "t": 94.0,
-          "t_run": 49.0,
-          "hunter": "sjw",
-          "slot": "sjw_skill_1",
-          "skill_id": null,
-          "trigger": null,
-          "cooldown_read": 36.0,
-          "t_game": null,
-          "source": "hud-recharge",
-          "confidence": "a_verifier"
-        },
-        {
-          "t": 94.0,
-          "t_run": 49.0,
-          "hunter": "sjw",
-          "slot": "sjw_skill_2",
+          "t": 90.5,
+          "t_run": 45.5,
+          "hunter": "inconnu",
+          "slot": "ultimate",
           "skill_id": null,
           "trigger": null,
           "cooldown_read": 9.0,
@@ -265,18 +217,6 @@
           "confidence": "a_verifier"
         },
         {
-          "t": 99.5,
-          "t_run": 54.5,
-          "hunter": "inconnu",
-          "slot": "ultimate",
-          "skill_id": null,
-          "trigger": null,
-          "cooldown_read": 8.0,
-          "t_game": null,
-          "source": "hud-recharge",
-          "confidence": "a_verifier"
-        },
-        {
           "t": 100.0,
           "t_run": 55.0,
           "hunter": "inconnu",
@@ -293,7 +233,7 @@
           "t_run": 56.5,
           "hunter": "sjw",
           "slot": "sjw_skill_2",
-          "skill_id": null,
+          "skill_id": "deaths-dance--eruption",
           "trigger": null,
           "cooldown_read": 12.0,
           "t_game": null,
@@ -328,10 +268,34 @@
           "t": 110.0,
           "t_run": 65.0,
           "hunter": "inconnu",
+          "slot": "skill_1",
+          "skill_id": null,
+          "trigger": null,
+          "cooldown_read": 16.0,
+          "t_game": null,
+          "source": "hud-recharge",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 110.0,
+          "t_run": 65.0,
+          "hunter": "inconnu",
           "slot": "ultimate",
           "skill_id": null,
           "trigger": null,
           "cooldown_read": 10.0,
+          "t_game": null,
+          "source": "hud-recharge",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 111.5,
+          "t_run": 66.5,
+          "hunter": "sjw",
+          "slot": "sjw_skill_1",
+          "skill_id": null,
+          "trigger": null,
+          "cooldown_read": 15.0,
           "t_game": null,
           "source": "hud-recharge",
           "confidence": "a_verifier"
@@ -353,7 +317,7 @@
           "t_run": 68.0,
           "hunter": "sjw",
           "slot": "sjw_skill_2",
-          "skill_id": null,
+          "skill_id": "deaths-dance--eruption",
           "trigger": null,
           "cooldown_read": 10.0,
           "t_game": null,
@@ -385,6 +349,18 @@
           "confidence": "a_verifier"
         },
         {
+          "t": 119.0,
+          "t_run": 74.0,
+          "hunter": "inconnu",
+          "slot": "skill_1",
+          "skill_id": null,
+          "trigger": null,
+          "cooldown_read": 10.0,
+          "t_game": null,
+          "source": "hud-recharge",
+          "confidence": "a_verifier"
+        },
+        {
           "t": 127.5,
           "t_run": 82.5,
           "hunter": "inconnu",
@@ -413,7 +389,7 @@
           "t_run": 84.5,
           "hunter": "sjw",
           "slot": "sjw_ultimate",
-          "skill_id": null,
+          "skill_id": "rune--heaven-annihilation",
           "trigger": null,
           "cooldown_read": 49.0,
           "t_game": null,
@@ -445,11 +421,23 @@
           "confidence": "a_verifier"
         },
         {
+          "t": 136.0,
+          "t_run": 91.0,
+          "hunter": "sjw",
+          "slot": "sjw_skill_1",
+          "skill_id": null,
+          "trigger": null,
+          "cooldown_read": 15.0,
+          "t_game": null,
+          "source": "hud-recharge",
+          "confidence": "a_verifier"
+        },
+        {
           "t": 138.5,
           "t_run": 93.5,
           "hunter": "sjw",
           "slot": "sjw_skill_2",
-          "skill_id": null,
+          "skill_id": "deaths-dance--eruption",
           "trigger": null,
           "cooldown_read": 10.0,
           "t_game": null,
@@ -466,30 +454,6 @@
           "cooldown_read": null,
           "t_game": null,
           "source": "portrait",
-          "confidence": "a_verifier"
-        },
-        {
-          "t": 141.0,
-          "t_run": 96.0,
-          "hunter": "inconnu",
-          "slot": "ultimate",
-          "skill_id": null,
-          "trigger": null,
-          "cooldown_read": 10.0,
-          "t_game": null,
-          "source": "hud-recharge",
-          "confidence": "a_verifier"
-        },
-        {
-          "t": 144.5,
-          "t_run": 99.5,
-          "hunter": "inconnu",
-          "slot": "skill_1",
-          "skill_id": null,
-          "trigger": null,
-          "cooldown_read": 15.0,
-          "t_game": null,
-          "source": "hud-recharge",
           "confidence": "a_verifier"
         },
         {
@@ -505,25 +469,13 @@
           "confidence": "a_verifier"
         },
         {
-          "t": 148.0,
-          "t_run": 103.0,
-          "hunter": "inconnu",
-          "slot": "ultimate",
-          "skill_id": null,
-          "trigger": null,
-          "cooldown_read": 14.0,
-          "t_game": null,
-          "source": "hud-recharge",
-          "confidence": "a_verifier"
-        },
-        {
           "t": 148.5,
           "t_run": 103.5,
           "hunter": "sjw",
           "slot": "sjw_skill_2",
-          "skill_id": null,
+          "skill_id": "deaths-dance--eruption",
           "trigger": null,
-          "cooldown_read": 12.0,
+          "cooldown_read": 10.0,
           "t_game": null,
           "source": "hud-recharge",
           "confidence": "a_verifier"
@@ -553,6 +505,18 @@
           "confidence": "a_verifier"
         },
         {
+          "t": 152.0,
+          "t_run": 107.0,
+          "hunter": "sjw",
+          "slot": "sjw_skill_2",
+          "skill_id": "deaths-dance--eruption",
+          "trigger": null,
+          "cooldown_read": 10.0,
+          "t_game": null,
+          "source": "hud-recharge",
+          "confidence": "a_verifier"
+        },
+        {
           "t": 153.0,
           "t_run": 108.0,
           "hunter": "inconnu",
@@ -562,6 +526,18 @@
           "cooldown_read": null,
           "t_game": null,
           "source": "portrait",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 154.0,
+          "t_run": 109.0,
+          "hunter": "sjw",
+          "slot": "sjw_skill_1",
+          "skill_id": null,
+          "trigger": null,
+          "cooldown_read": 15.0,
+          "t_game": null,
+          "source": "hud-recharge",
           "confidence": "a_verifier"
         },
         {
@@ -577,6 +553,30 @@
           "confidence": "a_verifier"
         },
         {
+          "t": 157.5,
+          "t_run": 112.5,
+          "hunter": "inconnu",
+          "slot": "ultimate",
+          "skill_id": null,
+          "trigger": null,
+          "cooldown_read": 7.0,
+          "t_game": null,
+          "source": "hud-recharge",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 159.0,
+          "t_run": 114.0,
+          "hunter": "sjw",
+          "slot": "sjw_skill_1",
+          "skill_id": null,
+          "trigger": null,
+          "cooldown_read": 10.0,
+          "t_game": null,
+          "source": "hud-recharge",
+          "confidence": "a_verifier"
+        },
+        {
           "t": 161.5,
           "t_run": 116.5,
           "hunter": "inconnu",
@@ -586,6 +586,18 @@
           "cooldown_read": null,
           "t_game": null,
           "source": "portrait",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 162.5,
+          "t_run": 117.5,
+          "hunter": "sjw",
+          "slot": "sjw_skill_2",
+          "skill_id": "deaths-dance--eruption",
+          "trigger": null,
+          "cooldown_read": 12.0,
+          "t_game": null,
+          "source": "hud-recharge",
           "confidence": "a_verifier"
         },
         {
@@ -611,13 +623,24 @@
           "t_game": null,
           "source": "hud-recharge",
           "confidence": "a_verifier"
+        },
+        {
+          "t": 171.0,
+          "t_run": 126.0,
+          "hunter": "sjw",
+          "slot": "sjw_skill_2",
+          "skill_id": "deaths-dance--eruption",
+          "trigger": null,
+          "cooldown_read": 12.0,
+          "t_game": null,
+          "source": "hud-recharge",
+          "confidence": "a_verifier"
         }
       ],
       "limites": [
-        "bornes-incertaines",
         "chasseurs-inconnus"
       ],
-      "sans_hud_s": 21.0,
+      "sans_hud_s": 31.5,
       "recharges_entamees": 39
     }
   ]
