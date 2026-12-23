@@ -584,7 +584,14 @@ def departs_chapitres(meta, res_t, duree_s, config):
         return []
     avant, maxi = gb_cfg.get("chapitres_avant_s", 30), gb_cfg.get("chapitres_max", 8)
     sortie = []
-    for b, _ in (meta.get("chapitres") or [])[1:]:
+    chapitres = meta.get("chapitres") or []
+    # 23/12 (vidéo à plusieurs modes) : si des libellés nomment le GB, seules les fins de CES chapitres comptent (`chapitres_max` sinon
+    # consommé par le POC ou le BoI, et l'écran Results du GB jamais cherché)
+    mot_gb = re.compile(r"(?<![a-z0-9])gb(?![a-z0-9])|guild boss|길드", re.IGNORECASE)
+    fins_gb = {suivant for (_, lib), (suivant, _) in zip(chapitres, chapitres[1:]) if mot_gb.search(lib)}
+    for b, _ in chapitres[1:]:
+        if fins_gb and b not in fins_gb:
+            continue
         if duree_s and b >= duree_s:
             break
         if b < gb_cfg.get("chapitres_debut_min_s", 60) or any(b - avant - 60 <= r <= b + 15 for r in res_t):      # aucune run finie avant 1 min

@@ -31,7 +31,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - gb · Zefir  · 170 · IeWBY4NrppY · score provisoire (titre) : 170 rc; une seule run trouvée
 - gb · Raju Bhai  777 · 126 · ueaC--L7nHk · format non standard; Final Score implausible écarté : 1417557465; lecture fusionnée (11 images); compteur animé; conflit de lecture : player_score; une seule run trouvée; écart improbable : à confirmer par l'écran
 - gb · IaMsZ · 7 · fcckmS10DdI · lecture fusionnée (16 images); contrôle sans Hunter Rank : boss illisible; contrôle sans Hunter Rank : Final Score illisible; contrôle sans Hunter Rank : Play Time illisible; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); une seule run trouvée; écart improbable : à confirmer par l'écran
-- poc · Willian · 32000000 · NB29gMTRK3s · palier du titre : rang prudent
+- poc · Willian · 18400000 · NB29gMTRK3s · palier et % du titre (corrigé le 24/12)
 - poc · Arise Nexus · 17000000 · TVCe9v_Goko · palier du titre : rang prudent
 - poc · SNG · 16910000 · 67kcsl2I3A8 · palier et % du titre
 - poc · Solo Player  · 2000000 · 1uCqMZRiCi0 · palier du titre : rang prudent
