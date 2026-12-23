@@ -19780,16 +19780,31 @@
     "damage": null,
     "gate": null,
     "hunter_mode": null,
-    "t": null,
+    "t": 39,
     "stage": null,
     "team": null,
     "score": 11.881,
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {},
+    "score_source": "video-complete",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "phases": [
+        3.191,
+        6.906,
+        11.881
+      ],
+      "play_time": 11,
+      "armes_sjw_vides": true,
+      "v27": true,
+      "v27_sur": true,
+      "par_t": [
+        39,
+        40,
+        41
+      ]
+    },
     "notes": [
-      "score provisoire (titre) : 11.881"
+      "boss non contrôlé"
     ]
   }
 ]
