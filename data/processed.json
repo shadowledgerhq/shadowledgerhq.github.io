@@ -26938,14 +26938,16 @@
     "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
     "published_at": "2026-12-20T16:00:33Z",
     "first_seen": "2026-12-20",
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-23",
     "last_tri": 4,
-    "status": "termine",
+    "status": "en_cours",
     "modes": [
       "poc"
     ],
     "pc_needed": false,
     "regles": 21,
+    "relecture": "2026-12-22",
+    "relecture_manuelle": 19,
     "pc": {
       "tri2": "fait",
       "hauteurs": [
@@ -26973,9 +26975,7 @@
       "tri4": "fait",
       "rotation": "fait",
       "rotation_version": 11
-    },
-    "relecture": "2026-12-22",
-    "relecture_manuelle": 19
+    }
   },
   "OYteO8qlvO0": {
     "week": "2026-12-17",
@@ -27669,17 +27669,17 @@
     "first_seen": "2026-12-21",
     "updated_at": "2026-12-22",
     "last_tri": 4,
-    "status": "termine",
+    "status": "en_cours",
     "modes": [
       "bot"
     ],
-    "pc_needed": false,
+    "pc_needed": true,
     "regles": 21,
+    "relecture": "2026-12-22",
+    "relecture_manuelle": 19,
     "pc": {
       "sous_titres": "inutile"
-    },
-    "relecture": "2026-12-22",
-    "relecture_manuelle": 19
+    }
   },
   "9ZxR8HJb49g": {
     "week": "2026-12-17",
@@ -28427,13 +28427,13 @@
     "channel_id": "UCEnZSic9jYjDfGLyfRy7UgA",
     "published_at": "2026-12-22T04:15:34Z",
     "first_seen": "2026-12-22",
-    "updated_at": "2026-12-23",
-    "last_tri": 4,
+    "updated_at": "2026-12-22",
+    "last_tri": 3,
     "status": "en_cours",
     "modes": [
       "gb"
     ],
-    "pc_needed": false,
+    "pc_needed": true,
     "regles": 21,
     "pc": {
       "tri2": "fait",
