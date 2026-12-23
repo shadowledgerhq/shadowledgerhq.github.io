@@ -54,6 +54,47 @@ def images_archivees(vid, mode):
     return len(list(OCR.glob(f"{vid}_{SUFFIXE_IMAGE[mode]}")))
 
 
+def balayage(vid, mode):
+    """Ce qu'on sait de la recherche de l'écran : `complet`, `coupé`, `pas fait` (processed.json) + présence de la planche de fin."""
+    f = RACINE / "data" / "processed.json"
+    d = json.loads(f.read_text("utf-8")) if f.exists() else {}
+    etat = ((d.get("videos", d).get(vid) or {}).get("pc") or {})
+    cle = "balayage" if mode == "gb" else f"balayage_{mode}"
+    fait = "coupé" if etat.get(f"{cle}_incomplet") else ("complet" if etat.get(cle) else "pas fait")
+    planche = OCR / "fin" / f"{vid}_fin.jpg"
+    return fait + (", planche de fin à regarder" if planche.exists() else ", pas de planche de fin")
+
+
+def controler_acquis(semaine, ecrire=False):
+    """23/12 : une ligne déjà « sûre » qui ne l'est plus = un échec qui REVIENT. Registre `data/non_sures/sures_acquises.json`
+    (semaine|mode|vidéo -> chaîne), jamais purgé à la main. Une vidéo remplacée par une autre ligne sûre du même joueur n'est pas une
+    régression. Retourne la liste des régressions."""
+    base, registre = RACINE / "data" / "runs" / semaine, RACINE / "data" / "non_sures" / "sures_acquises.json"
+    acquis = json.loads(registre.read_text("utf-8")) if registre.exists() else {}
+    regressions = []
+    for mode in MODES:
+        f = base / f"{mode}.json"
+        if not f.exists():
+            continue
+        lignes = json.loads(f.read_text("utf-8"))
+        lignes = lignes if isinstance(lignes, list) else lignes.get("lignes", [])
+        joueur = lambda l: l.get("channel_id") or l.get("channel") or l.get("player")
+        sures = [l for l in lignes if l.get("confidence") == "sur"]
+        videos_sures = {v for l in sures for v in (l.get("video_ids") or [l["video_id"]])}
+        joueurs_surs = {joueur(l) for l in sures}
+        for cle, j in sorted(acquis.items()):
+            w, m, vid = cle.split("|")
+            if (w, m) == (semaine, mode) and vid not in videos_sures and j not in joueurs_surs:
+                regressions.append({"mode": mode, "video_id": vid, "joueur": j})
+        for l in sures:
+            for v in l.get("video_ids") or [l["video_id"]]:
+                acquis[f"{semaine}|{mode}|{v}"] = joueur(l)
+    if ecrire:
+        registre.parent.mkdir(exist_ok=True)
+        registre.write_text(json.dumps(acquis, ensure_ascii=False, indent=1, sort_keys=True) + "\n", "utf-8")
+    return regressions
+
+
 def non_sures(semaine):
     base = RACINE / "data" / "runs" / semaine
     sortie = []
@@ -75,22 +116,26 @@ def non_sures(semaine):
             code = code if not (code == "titre_seul" and n) else "ecran_archive_non_lu"
             statut = "regle" if regle else ("rejouable" if n else "images_absentes")
             sortie.append({"mode": mode, "video_id": l["video_id"], "joueur": l.get("player") or l.get("channel"), "cause": code,
-                           "libelle": libelle, "statut": statut, "images": n, "score_source": l.get("score_source")})
+                           "libelle": libelle, "statut": statut, "images": n, "score_source": l.get("score_source"),
+                           "recherche": balayage(l["video_id"], mode)})
     return sortie
 
 
-def markdown(semaine, lignes):
+def markdown(semaine, lignes, regressions=()):
     c = Counter((l["mode"], l["statut"]) for l in lignes)
     out = [f"# Vidéos non sûres, semaine {semaine}", "",
            "Généré par `pipeline/rapport_non_sures.py` (aucun appel YouTube). Barre « sûr » inchangée.", "",
+           f"**RÉGRESSIONS (lignes déjà sûres qui ne le sont plus) : {len(regressions)}**"
+           + "".join(f"\n- ALERTE {r['mode']} {r['video_id']} ({r['joueur']})" for r in regressions), "",
+           "`images_absentes` ne veut PAS dire « écran absent de la vidéo » : ne jamais le conclure sans balayage complet ET planche de fin regardée.", "",
            "| Mode | non sûres | rejouables hors ligne | images absentes | règle (pas un défaut de lecture) |", "|---|---|---|---|---|"]
     for m in MODES:
         out.append(f"| {m.upper()} | {sum(v for (mm, _), v in c.items() if mm == m)} | {c[(m, 'rejouable')]} | {c[(m, 'images_absentes')]} | {c[(m, 'regle')]} |")
     inconnues = [l for l in lignes if l["cause"] == "inconnue"]
     out += ["", f"**Causes jamais vues : {len(inconnues)}**" + (" (à traiter : chercher la cause sur les images, corriger, ajouter un test)" if inconnues else ""), "",
-            "| Mode | Vidéo | Joueur | Cause | Statut | Images |", "|---|---|---|---|---|---|"]
+            "| Mode | Vidéo | Joueur | Cause | Statut | Images | Recherche de l'écran |", "|---|---|---|---|---|---|---|"]
     for l in sorted(lignes, key=lambda x: (x["mode"], x["statut"], x["video_id"])):
-        out.append(f"| {l['mode']} | {l['video_id']} | {l['joueur']} | {l['libelle']} | {l['statut']} | {l['images']} |")
+        out.append(f"| {l['mode']} | {l['video_id']} | {l['joueur']} | {l['libelle']} | {l['statut']} | {l['images']} | {l['recherche']} |")
     return "\n".join(out) + "\n"
 
 
@@ -99,7 +144,7 @@ def main(argv):
     args = [a for a in argv if not a.startswith("--")]
     semaine = args[0] if args else sorted(p.name for p in (RACINE / "data" / "runs").iterdir() if p.is_dir())[-1]
     lignes = non_sures(semaine)
-    texte = markdown(semaine, lignes)
+    texte = markdown(semaine, lignes, controler_acquis(semaine, ecrire))
     print(texte)
     if ecrire:
         (RACINE / "docs" / "controle" / f"non-sures-{semaine}.md").write_text(texte, "utf-8")

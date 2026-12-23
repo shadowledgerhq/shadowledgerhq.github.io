@@ -1,0 +1,64 @@
+# 23/12 : un échec de lecture corrigé ne doit pas revenir sans alerte. Toute la suite de tests (dont les cas réels : test_cas_figes,
+# test_non_regression_lectures) tourne à chaque changement du code ; le résultat est écrit dans docs/controle/tests-etat.md (lu à 08h30) et un
+# échec rougit le workflow (mail GitHub). Les fusions automatiques ne déclenchent pas `push` : workflow_run.
+name: Tests
+on:
+  workflow_run:
+    workflows: ["Fusion automatique des branches Claude"]
+    types: [completed]
+  push:
+    branches: [main]
+    paths: ["pipeline/**", ".github/workflows/tests.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: tests
+  cancel-in-progress: false
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Code déjà testé ?
+        id: deja
+        run: |
+          ARBRE=$(git rev-parse HEAD:pipeline)
+          echo "arbre=$ARBRE" >> "$GITHUB_OUTPUT"
+          if [ "${{ github.event_name }}" != "workflow_dispatch" ] && grep -qs "$ARBRE" docs/controle/tests-etat.md; then
+            echo "oui=1" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/setup-python@v5
+        if: steps.deja.outputs.oui != '1'
+        with:
+          python-version: "3.12"
+      - name: Tests
+        if: steps.deja.outputs.oui != '1'
+        id: pytest
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q tesseract-ocr tesseract-ocr-jpn tesseract-ocr-kor tesseract-ocr-fra tesseract-ocr-por tesseract-ocr-rus tesseract-ocr-spa ffmpeg
+          pip install -q opencv-python-headless pillow numpy pytest pyyaml openpyxl python-pptx
+          set +e
+          python3 -m pytest -q -rfE -p no:cacheprovider pipeline/tests > /tmp/pt.txt 2>&1
+          CODE=$?
+          tail -40 /tmp/pt.txt
+          {
+            echo "# Tests ($(date -u +%Y-%m-%dT%H:%MZ))"
+            echo
+            if [ $CODE -eq 0 ]; then echo "OK"; else echo "**ALERTE : échec des tests (un correctif est peut-être revenu en arrière)**"; fi
+            echo
+            echo "Arbre pipeline testé : ${{ steps.deja.outputs.arbre }}"
+            echo
+            echo '```'
+            grep -E "^(FAILED|ERROR)|passed|failed" /tmp/pt.txt | tail -30
+            echo '```'
+          } > docs/controle/tests-etat.md
+          git checkout -q -- . ':!docs/controle/tests-etat.md'
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/controle/tests-etat.md
+          git commit -q -m "contrôle: résultat des tests $(date -u +%Y-%m-%d)" && git pull -q --rebase origin main && git push -q origin HEAD:main
+          exit $CODE

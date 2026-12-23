@@ -57,6 +57,7 @@ import pc_pause
 import pc_rejets
 import pc_rapport
 import pc_reparer
+import pc_preuve_fin
 import pc_reseau
 import rapport_pc
 import relectures
@@ -916,6 +917,8 @@ class Git:
     def pousser(self, message):
         self.verifier_json()
         chemins = ["data"]
+        if (Path(self.racine) / "docs" / "essais" / "ocr" / "fin").exists():
+            chemins.append("docs/essais/ocr/fin")                        # 23/12 : planches de fin des vidéos non sûres
         if (Path(self.racine) / "docs" / "essais" / "ocr" / "libelles_inconnus").exists():
             chemins.append("docs/essais/ocr/libelles_inconnus")          # v24 : écrans de score à libellés inconnus
         if (Path(self.racine) / "docs" / "essais" / "composition" / "auto").exists():
@@ -1294,17 +1297,17 @@ def traiter_images(vid, meta, outils, config, lectures, pc, jour, journal=lambda
                 # 21/12 : BOT sans chrono sûr / POC sans écran de palier après le tri 4 : toute la vidéo balayée, une fois
                 if tri == 4 and minutes and "bot" in meta.get("mode_guess", []) and not pc.get("balayage_bot") and horloge() <= fin \
                         and not any(l["video_id"] == vid and l["mode"] == "bot" and l["confidence"] == "sur" for l in lectures):
-                    pc["balayage_bot"] = True
                     trouvees, n_img, _ = balayer_bot(vid, meta, outils, config, chemin, tmp, minutes * 60, langs, journal, ocr_debug, source,
                                                      deja=suivis_b, fin=fin, horloge=horloge)
+                    complet = pc_preuve_fin.balayage_fini(pc, "balayage_bot", horloge() <= fin) and complet
                     st["images"] += n_img
                     lectures = fusionner_ecrans(lectures, vid, trouvees, config, duree_s=minutes * 60)
                     nouvelles += trouvees
                 if tri == 4 and minutes and "poc" in meta.get("mode_guess", []) and not pc.get("balayage_poc") and horloge() <= fin \
                         and not any(l["video_id"] == vid and (l.get("detail") or {}).get("v40") for l in lectures):
-                    pc["balayage_poc"] = True
                     trouvees, n_img, _ = balayer_palier(vid, meta, outils, config, chemin, tmp, minutes * 60, langs, journal, ocr_debug, source,
                                                         fin=fin, horloge=horloge)
+                    complet = pc_preuve_fin.balayage_fini(pc, "balayage_poc", horloge() <= fin) and complet
                     st["images"] += n_img
                     lectures = fusionner_ecrans(lectures, vid, trouvees, config, duree_s=minutes * 60)
                     nouvelles += trouvees
@@ -1377,6 +1380,10 @@ def traiter_images(vid, meta, outils, config, lectures, pc, jour, journal=lambda
                     st["images"] += t_r - debut_a
                     journal(f"  HUD de fin cherché de {debut_a} à {t_r} s : {len(suite)} lecture(s)")
                     lectures = fusionner_ecrans(lectures, vid, suite, config, duree_s=minutes * 60)
+                # 23/12 (SJGCu1iH6W8 déclarée « sans écran Results » alors qu'il existait) : vidéo toujours sans lecture sûre après le tri 4 ->
+                # planche des 40 dernières secondes publiée (docs/essais/ocr/fin), pour vérifier à l'œil avant toute conclusion
+                if tri == 4 and minutes and not any(l["video_id"] == vid and l.get("confidence") == "sur" for l in lectures):
+                    pc_preuve_fin.planche_fin(outils, chemin, minutes * 60, vid, journal=journal)
                 n_ecrans = len(nouvelles)
                 journal(f"  tri {tri} : {st['images']} image(s), {st['candidates']} lue(s) à l'OCR complet, "
                         f"{n_ecrans} écran(s) lu(s), {st['lentes']} trop lente(s), {st['doublons']} doublon(s), "
