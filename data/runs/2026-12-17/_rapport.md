@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-23 13:43 (Paris)
+# Rapport — semaine 2026-12-17 — passage midi — 2026-12-23 13:59 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -16,7 +16,9 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Conflit git résolu automatiquement
 - Résumé GB : wMrHhwvPT4I · Arise Nexus · Results lu (272-274 s) · 203 RC sûr · dark
 
-- Semaine : 37 en cours (dont 5 pour le PC), 59 terminée(s), 246 rejetée(s)
+- Quota : 1566 unités
+- Ce passage : 16 vidéo(s) nouvelle(s), 0 rejetée(s), 1 score(s) provisoire(s)
+- Semaine : 53 en cours (dont 21 pour le PC), 59 terminée(s), 246 rejetée(s)
 - Classements : bot 19, gb 19, poc 3
 
 ## À vérifier (6)
