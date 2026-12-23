@@ -302,7 +302,7 @@
         "damage_images": 3,
         "element": "light",
         "element_source": "titre+ecran",
-        "hud_rage_count": 164
+        "hud_rage_count": 156
       }
     ]
   },
@@ -793,50 +793,6 @@
         "element": "dark",
         "element_source": "titre",
         "hud_rage_count": 169
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-17-t2IhxFCiAkw",
-    "week": "2026-12-17",
-    "mode": "gb",
-    "channel_id": "UCXeHUviylBa-oaWln1cGBXQ",
-    "player": "The Phoenix Domain",
-    "channel": "The Phoenix Domain",
-    "video_id": "t2IhxFCiAkw",
-    "video_ids": [
-      "t2IhxFCiAkw"
-    ],
-    "published_at": "2026-12-22T13:00:33+01:00",
-    "lang": "en",
-    "score": {
-      "total": 158,
-      "runs": [
-        158
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "debut-fin",
-    "exact": true,
-    "confidence": "sur",
-    "rank": 16,
-    "notes": "écart OCR zone/image : player_score; écart OCR zone/image : rage_count; écart OCR zone/image : final_score; rage_count relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 6992729418480 (1 combinaison exacte); lecture fusionnée (7 images); compteur animé; RC cohérent avec les dégâts (attendu ≈ 155); une seule run",
-    "runs_detail": [
-      {
-        "video_id": "t2IhxFCiAkw",
-        "published_at": "2026-12-22T13:00:33+01:00",
-        "t": 498,
-        "stage": "Queen Ant",
-        "team": null,
-        "score_source": "debut-fin",
-        "exact": true,
-        "damage": 6992729418480,
-        "damage_exact": true,
-        "damage_lu": true,
-        "damage_images": 6,
-        "element": "dark",
-        "element_source": "titre+ecran",
-        "hud_rage_count": 131
       }
     ]
   },
