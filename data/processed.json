@@ -29319,13 +29319,13 @@
     "published_at": "2026-12-22T06:47:48Z",
     "first_seen": "2026-12-23",
     "updated_at": "2026-12-23",
-    "last_tri": 3,
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "gb",
       "poc"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "pc": {
       "tri2": "fait",
@@ -29382,8 +29382,9 @@
       "hud_amont": [],
       "tri3": "fait",
       "date": "2026-12-23",
-      "essais": 1,
-      "tri4": "partiel"
+      "essais": 2,
+      "tri4": "fait",
+      "balayage_poc_incomplet": 1
     }
   },
   "bYCydZ85o48": {
@@ -30292,7 +30293,8 @@
     "pc_needed": false,
     "regles": 22,
     "pc": {
-      "sous_titres": "inutile"
+      "sous_titres": "inutile",
+      "tri2": "fait"
     }
   },
   "nitdZciZ0TQ": {
@@ -30307,7 +30309,8 @@
     "pc_needed": false,
     "regles": 22,
     "pc": {
-      "sous_titres": "inutile"
+      "sous_titres": "inutile",
+      "tri2": "fait"
     }
   },
   "ZjYXE_4UQcY": {
@@ -30322,7 +30325,8 @@
     "pc_needed": false,
     "regles": 22,
     "pc": {
-      "sous_titres": "inutile"
+      "sous_titres": "inutile",
+      "tri2": "fait"
     }
   },
   "vQdfyvzn0c4": {
@@ -30337,7 +30341,8 @@
     "pc_needed": false,
     "regles": 22,
     "pc": {
-      "sous_titres": "inutile"
+      "sous_titres": "inutile",
+      "tri2": "fait"
     }
   },
   "g3OrPq9I3qg": {
@@ -30346,31 +30351,12 @@
     "published_at": "2026-12-23T15:18:08Z",
     "first_seen": "2026-12-23",
     "updated_at": "2026-12-23",
-    "last_tri": 3,
+    "last_tri": 1,
     "status": "en_cours",
     "modes": [
       "gb"
     ],
     "pc_needed": true,
-    "regles": 22,
-    "pc": {
-      "tri2": "fait",
-      "image_taille": [
-        1920,
-        1080
-      ],
-      "libelles_inconnus_t": [],
-      "hud_suite": [],
-      "bot_suite": [],
-      "palier_suite": [],
-      "results_lus": [],
-      "fin_dense": true,
-      "balayage": true,
-      "hud_amont": [],
-      "tri3": "fait",
-      "date": "2026-12-23",
-      "essais": 1,
-      "tri4": "partiel"
-    }
+    "regles": 22
   }
 }
