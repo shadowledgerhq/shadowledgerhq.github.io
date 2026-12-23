@@ -506,6 +506,9 @@ def lire_bot_suite(vid, meta, outils, config, chemin, tmp, t0, duree_s, langs, o
     return lectures, n
 
 
+FIN_GARDEE_S = 40      # secondes de fin de vidéo gardées par le balayage BOT des vidéos en diagnostic
+
+
 def balayer_bot(vid, meta, outils, config, chemin, tmp, duree_s, langs, journal, ocr_debug, source, deja=(), fin=None, horloge=time.monotonic):
     """21/12 : aucun chrono BOT `sûr` après le tri 4 : TOUTE la vidéo à 1 image / `bot.balayage_pas_s` (2) s, 720p, au test rapide des gabarits
     (`chrono_gabarits.ressemble`, sans tesseract). Chaque écran RESULT trouvé est lu par `lire_bot_suite`. `deja` : instants déjà lus.
@@ -515,6 +518,8 @@ def balayer_bot(vid, meta, outils, config, chemin, tmp, duree_s, langs, journal,
         depasse = fin is not None and horloge() > fin
         if not depasse and not any(-4 <= t - x <= 10 for x in list(deja) + trouves):
             n += 1
+            if vid in GARDER_VIDE and t >= duree_s - FIN_GARDEE_S:      # 23/12 (SJGCu1iH6W8) : écran RESULT non reconnu -> l'image de la fin est
+                _garder(ocr_debug, vid, "fin", t, " ", png, "bot")         # gardée quand même (vidéos en diagnostic), sinon rien à corriger
             if chrono_gabarits.ressemble(png, config):
                 trouves.append(t)
                 ls, n2 = lire_bot_suite(vid, meta, outils, config, chemin, tmp, t, duree_s, langs, ocr_debug, source)

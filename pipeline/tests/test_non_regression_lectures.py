@@ -108,3 +108,18 @@ def test_bot_ligne_doree_en_haut_le_bandeau_est_celui_du_joueur():
     assert "00:16.558" in lu["bandeau"] and "00:16.679" not in lu["bandeau"]
     assert sum(1 for v in lu["phases"][2] if v == "00:16.558") >= 2
     assert "00:16.558" in chrono_gabarits.lire_image(bas, CONFIG)["bandeau"]
+
+
+def test_bot_ecran_ipad_4_3_japonais_lu():
+    """23/12 (SJGCu1iH6W8) : écran RESULT en 4:3 jamais reconnu (capture d'Alexis) ; il doit l'être, seul et encadré de bandes noires latérales."""
+    import tempfile
+    im = cv2.imread(str(Path(__file__).parent / "fixtures" / "bot_result_ipad_ja_SJGC.png"))
+    s = cv2.resize(im, None, fx=1080 / im.shape[0], fy=1080 / im.shape[0], interpolation=cv2.INTER_CUBIC)
+    cadre = cv2.copyMakeBorder(s, 0, 0, (1920 - s.shape[1]) // 2, 1920 - s.shape[1] - (1920 - s.shape[1]) // 2, cv2.BORDER_CONSTANT, value=0)
+    with tempfile.TemporaryDirectory() as tmp:
+        for image in (im, cadre):
+            f = Path(tmp) / "a.png"
+            cv2.imwrite(str(f), image)
+            lu = chrono_gabarits.lire_image(f, CONFIG)
+            assert lu and [v[0] for v in lu["phases"]] == ["00:03.732", "00:07.390", "00:13.786"]
+            assert lu["bandeau"][0] == "00:13.786" and lu["temps_jeu"][0] == "00:13"
