@@ -36,3 +36,5 @@ Règles :
 - **Jamais de déclassement sur un seul indice** : « autre semaine » exige une preuve d'écran (boss ou date lus sur le Results) ; une vidéo publiée après le reset est de la semaine par défaut. Un indice faible n'est jamais la base d'un second (élément supposé ⇒ « semaine supposée » interdit). Contrôle : `python3 pipeline/check_fiches.py` (aussi en CI).
 - Légendes ajoutées par l'auteur de la vidéo (titre, texte incrusté) : au mieux un score provisoire, à confirmer sur l'écran RESULT.
 - *Décisions d'Alexis à partir du 13/11/2026 (discussion 1 — Classements).* Détail complet : `docs/SPEC_ETAPE1.md` du dépôt (état actuel, fait foi ; historique dans `docs/archives/`).
+
+- 23/12 (Alexis), GB « 1 ou 2 runs » : signaux recoupés (écrans Results distincts, RC total ou somme de dégâts du titre, éléments du titre et des chapitres, `pipeline/nb_runs.py`). Une 2e run annoncée mais non lue, ou un total qui ne tombe pas juste, rend la ligne « à vérifier » et relance la lecture (`data/priorite_auto.json`). Un élément tiré des chapitres sépare les runs mais ne suffit jamais à « sûr ».
