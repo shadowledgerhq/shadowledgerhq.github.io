@@ -19874,21 +19874,21 @@
     "damage": 67683111572332,
     "gate": null,
     "hunter_mode": null,
-    "t": 499,
+    "t": 498,
     "stage": "Hormiga reina",
     "team": null,
     "score": 196,
     "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
+    "exact": true,
+    "confidence": "sur",
     "detail": {
       "damage_exact": true,
       "play_time": "03:00",
       "new_record": false,
-      "player_score": 15774031789056,
+      "player_score": 18774031789056,
       "hunter_ranks": [
         42823494848836,
-        822565031127,
+        922565031127,
         881965524722,
         null,
         null,
@@ -19914,14 +19914,11 @@
           67683111572332
         ],
         "hunter_rank_3": [
-          4722,
           24722,
-          5524722,
-          65524722,
+          81965524722,
           1881965524722
         ]
       },
-      "duree_video_s": 670,
       "votes": {
         "stage": [
           [
@@ -19931,38 +19928,38 @@
         ],
         "player_score": [
           [
-            15774031789056,
-            2
+            18774031789056,
+            3
           ]
         ],
         "final_score": [
           [
             67683111572332,
-            2
+            3
           ]
         ],
         "rage_count": [
           [
             196,
-            2
+            3
           ]
         ],
         "play_time": [
           [
             "03:00",
-            2
+            3
           ]
         ],
         "hunter_rank_1": [
           [
             42823494848836,
-            2
+            3
           ]
         ],
         "hunter_rank_2": [
           [
-            822565031127,
-            1
+            922565031127,
+            2
           ]
         ],
         "hunter_rank_3": [
@@ -19972,13 +19969,17 @@
           ]
         ]
       },
-      "rc_images": 2,
-      "final_images": 2,
+      "rc_images": 3,
+      "final_images": 3,
       "rc_t": {
-        "196": 499
+        "196": 498
       },
       "sequence": {
         "rage_count": [
+          [
+            498,
+            196
+          ],
           [
             499,
             196
@@ -19989,6 +19990,10 @@
           ]
         ],
         "final_score": [
+          [
+            498,
+            67683111572332
+          ],
           [
             499,
             67683111572332
@@ -20003,26 +20008,32 @@
         [
           498,
           {
-            "stage": "Hormiga reina"
+            "stage": "Hormiga reina",
+            "player_score": 18774031789056,
+            "final_score": 67683111572332,
+            "rage_count": 196,
+            "play_time": "03:00",
+            "hunter_rank_1": 42823494848836,
+            "hunter_rank_2": 922565031127
           }
         ],
         [
           499,
           {
             "stage": "Hormiga reina",
-            "player_score": 15774031789056,
+            "player_score": 18774031789056,
             "final_score": 67683111572332,
             "rage_count": 196,
             "play_time": "03:00",
             "hunter_rank_1": 42823494848836,
-            "hunter_rank_2": 822565031127
+            "hunter_rank_2": 922565031127
           }
         ],
         [
           500,
           {
             "stage": "Hormiga reina",
-            "player_score": 15774031789056,
+            "player_score": 18774031789056,
             "final_score": 67683111572332,
             "rage_count": 196,
             "play_time": "03:00",
@@ -20113,7 +20124,7 @@
     },
     "notes": [
       "lecture fusionnée (3 images)",
-      "contrôle sans Hunter Rank : Hunter Rank lus non décroissants"
+      "contrôle sans Hunter Rank"
     ]
   },
   {
