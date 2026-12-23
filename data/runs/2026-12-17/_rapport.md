@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage daily — 2026-12-23 03:19 (Paris)
+# Rapport — semaine 2026-12-17 — passage daily — 2026-12-23 08:02 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -16,13 +16,13 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Relectures posées (règles plus anciennes, top 10 provisoire sans Results lu) : SJGCu1iH6W8 (manuelle), IaPWuVwHBLU (manuelle)
 
 - Quota : 1564 unités
-- Ce passage : 8 vidéo(s) nouvelle(s), 0 rejetée(s), 0 score(s) provisoire(s)
-- Semaine : 56 en cours (dont 30 pour le PC), 50 terminée(s), 221 rejetée(s)
+- Ce passage : 7 vidéo(s) nouvelle(s), 1 rejetée(s), 2 score(s) provisoire(s)
+- Semaine : 63 en cours (dont 37 pour le PC), 50 terminée(s), 222 rejetée(s)
 - Classements : bot 19, gb 14, poc 3
 
 ## À vérifier (5)
 - bot · MOBgame · 13.0 · SJGCu1iH6W8 · score provisoire (titre) : 13秒; chrono incomplet : rang prudent; boss non contrôlé
-- bot · AWE · 19.923 · IaPWuVwHBLU · score provisoire (titre) : 19.923; boss non contrôlé
+- bot · AWE · 17.923 · nfQUiwDXOBw · score provisoire (titre) : 17.923; boss non contrôlé
 - bot · Raksefon · 22.0 · Mn7FOktdS7A · score provisoire (description) : 22 sec; chrono incomplet : rang prudent; boss non contrôlé
 - gb · HS Retro Gaming · 27 · OYteO8qlvO0 · écart OCR zone/image : player_score; écart OCR zone/image : final_score; RC rejeté du vote (inférieur au RC du HUD 20) : 7; RC de la zone amputé du 1er chiffre : texte entier retenu; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; lecture fusionnée (5 images); conflit de lecture : hunter_rank_1; une seule run trouvée
 - poc · HS Retro Gaming · 4362165 · IgudiMPVIKc · palier : lu sur une seule image ou lectures différentes (animation ?)
@@ -39,4 +39,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- requête « solo leveling drago gb run » : API search HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
