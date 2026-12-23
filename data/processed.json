@@ -26942,11 +26942,11 @@
     "first_seen": "2026-12-20",
     "updated_at": "2026-12-23",
     "last_tri": 4,
-    "status": "en_cours",
+    "status": "termine",
     "modes": [
       "poc"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "relecture": "2026-12-23",
     "relecture_manuelle": 20,
@@ -26967,14 +26967,17 @@
       ],
       "ecran_jeu": true,
       "hud_suite": [],
-      "palier_suite": [],
+      "palier_suite": [
+        183
+      ],
       "results_lus": [],
       "hud_amont": [],
-      "tri3": "a_faire",
+      "tri3": "fait",
       "date": "2026-12-23",
-      "tri4": "a_faire",
+      "tri4": "fait",
       "rotation": "fait",
-      "rotation_version": 11
+      "rotation_version": 11,
+      "bot_suite": []
     }
   },
   "OYteO8qlvO0": {
@@ -29515,9 +29518,6 @@
     "modes": [],
     "pc_needed": false,
     "regles": 21,
-    "notes": [
-      "actualités probables (titre)"
-    ],
     "pc": {
       "sous_titres": "inutile",
       "tri2": "fait"
