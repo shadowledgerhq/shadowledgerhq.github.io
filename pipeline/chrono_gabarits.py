@@ -120,7 +120,11 @@ def trouver(img, config):
         z = _zones(config, RATIO, 0, pleine)
         if _note(img, z) >= 2:
             return z
-        cadre = _cadre_noir(img)
+        cotes = _cadre_cotes(img)
+        if cotes and 1.0 <= (cotes[2] * W) / H < RATIO - 0.05:
+            etroit = _etroit(img, config, cotes)
+            if etroit:
+                return etroit
         if cadre:
             large = _large(img, config, W / (cadre[3] * H), cadre)
             if large:
@@ -130,7 +134,65 @@ def trouver(img, config):
         return _large(img, config, ratio, pleine)
     if ratio < 1:
         return _vertical(img, config)
+    if 1.0 <= ratio < RATIO - 0.05:
+        return _etroit(img, config, pleine)
     return None
+
+
+# 23/12 (SJGCu1iH6W8, iPad) : écran RESULT en 4:3 (rapport ~1,46), calé sur la capture fournie par Alexis (952x653 : Phase1 03.732, Phase2 07.390, Phase3
+# 13.786, temps de jeu 13, MOByt 1er, cadre doré sur la 1re ligne). Les zones du 16:9 ne tombent pas sur les chiffres : recherche d'un petit jeu de zones.
+ETROIT_PHASES = [0.205, 0.235, 0.115, 0.060]          # x, y de la 1re phase, largeur, hauteur (fractions du cadre)
+ETROIT_PAS = 0.066                                    # écart entre les lignes de phase
+ETROIT_TEMPS = [0.895, 0.035, 0.085, 0.055]
+ETROIT_BANDEAU = [0.098, 0.808, 0.075, 0.045]
+ETROIT_LIGNE2 = 0.106
+
+
+def _zones_etroit(dx, dy, echelle, cadre):
+    x, y, l, h = ETROIT_PHASES
+    phases = [_dans([x + dx, y + dy + k * ETROIT_PAS * echelle, l, h], cadre) for k in range(3)]
+    return {"phases": phases, "temps_jeu": _dans(ETROIT_TEMPS, cadre), "bandeau": _dans(ETROIT_BANDEAU, cadre)}
+
+
+def _etroit(img, config, cadre):
+    """Écran plus étroit que le 16:9 (iPad, 4:3) : jeu de zones retenu = le plus de phases croissantes lues, la 3e en turquoise d'abord, puis le milieu
+    des essais équivalents. Aucun jeu à moins de 2 phases lues (jamais une preuve sans chiffres)."""
+    essais = []
+    for echelle in (0.9, 1.0, 1.1):
+        for dy in [i * 0.01 for i in range(-4, 5)]:
+            for dx in (-0.03, -0.015, 0.0, 0.015, 0.03):
+                z = _zones_etroit(dx, dy, echelle, cadre)
+                n = _note(img, z)
+                if n >= 2:
+                    essais.append((n, bool(lire_zone(img, z["phases"][2], une_vue=3)), z))
+    if not essais:
+        return None
+    haut = max((n, t) for n, t, _ in essais)
+    bons = [z for n, t, z in essais if (n, t) == haut]
+    z = bons[len(bons) // 2]
+    # ligne du joueur (cadre doré) : 1re ligne du classement, ou 2e si c'est elle qui est dorée
+    x0, y0, cl, ch = cadre
+    H, W = img.shape[:2]
+    bx, by = ETROIT_BANDEAU[0], ETROIT_BANDEAU[1]
+
+    def dore(a, b):
+        c = img[int((y0 + a * ch) * H):int((y0 + b * ch) * H), int((x0 + 0.030 * cl) * W):int((x0 + 0.037 * cl) * W)].astype(int)
+        return int(((c[:, :, 2] > 180) & (c[:, :, 2] - c[:, :, 0] > 40)).sum()) if c.size else 0
+    if dore(by + ETROIT_LIGNE2 - 0.043, by + ETROIT_LIGNE2 + 0.06) >= 30 and dore(by - 0.043, by + 0.06) == 0:
+        z["bandeau"] = _dans([bx, by + ETROIT_LIGNE2, ETROIT_BANDEAU[2], ETROIT_BANDEAU[3]], cadre)
+    return z
+
+
+def _cadre_cotes(img):
+    """(x, y, l, h) du jeu quand des bandes noires SYMÉTRIQUES l'encadrent à gauche et à droite (tablette dans une vidéo 16:9), sinon None."""
+    _, np = chiffres_gb._cv()
+    noire = (img.max(axis=2) > 18).mean(axis=0) <= 0.3
+    W = img.shape[1]
+    g = int(np.argmin(noire)) if noire[0] else 0
+    d = int(np.argmin(noire[::-1])) if noire[-1] else 0
+    if min(g, d) < 0.04 * W or abs(g - d) > 0.03 * W or (W - g - d) / W < 0.6:
+        return None
+    return (g / W, 0.0, (W - g - d) / W, 1.0)
 
 
 def _cadre_noir(img):
