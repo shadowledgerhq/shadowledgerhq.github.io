@@ -788,31 +788,6 @@
     ]
   },
   {
-    "video_id": "L8rfDExobU8",
-    "channel_id": "UCj2aj6EQ7-iBzfM3UFSjXRg",
-    "channel_title": "AWE",
-    "published_at": "2026-12-23T03:38:48Z",
-    "lang": "es-419",
-    "mode": "bot",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 17.923,
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {},
-    "notes": [
-      "score provisoire (titre) : 17.923"
-    ]
-  },
-  {
     "video_id": "IgudiMPVIKc",
     "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
     "channel_title": "HS Retro Gaming",
@@ -16224,6 +16199,45 @@
       "par_t": [
         30,
         32
+      ]
+    },
+    "notes": [
+      "boss non contrôlé"
+    ]
+  },
+  {
+    "video_id": "L8rfDExobU8",
+    "channel_id": "UCj2aj6EQ7-iBzfM3UFSjXRg",
+    "channel_title": "AWE",
+    "published_at": "2026-12-23T03:38:48Z",
+    "lang": "es-419",
+    "mode": "bot",
+    "regles": 21,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 36,
+    "stage": null,
+    "team": null,
+    "score": 17.935,
+    "score_source": "video-complete",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "phases": [
+        2.859,
+        6.615,
+        17.935
+      ],
+      "play_time": 17,
+      "v27": true,
+      "v27_sur": true,
+      "par_t": [
+        36,
+        37,
+        38
       ]
     },
     "notes": [
