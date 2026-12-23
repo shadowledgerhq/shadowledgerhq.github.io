@@ -1,74 +1,118 @@
 {
  "semaine": "2026-12-17",
  "alertes": [
-  "disque : 4.2 Go libres (alerte sous 15 Go)",
-  "12 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
+  "17 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
   "régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s",
-  "8 vidéo(s) reportée(s) pour les images (limite 25)",
-  "REayrXBnnLg : langue hi non supportée : libellés hi inconnus (aucun écran GB reconnu)"
+  "13 vidéo(s) reportée(s) pour les images (limite 25)",
+  "H_uJrVAuP2E : libellés en inconnus ou écran Results absent (langue en gérée) (aucun écran GB reconnu)"
  ],
- "lectures": [],
+ "lectures": [
+  {
+   "video_id": "SJGCu1iH6W8",
+   "channel_id": "UCxh6JiQJrR7B7vCWZETe08A",
+   "channel_title": "MOBgame",
+   "published_at": "2026-12-20T08:00:27Z",
+   "lang": "ja",
+   "mode": "bot",
+   "regles": 21,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": null,
+   "gate": null,
+   "hunter_mode": null,
+   "t": null,
+   "stage": null,
+   "team": null,
+   "score": 13.0,
+   "score_source": "titre",
+   "exact": false,
+   "confidence": "a_verifier",
+   "detail": {},
+   "notes": [
+    "score provisoire (titre) : 13秒"
+   ]
+  }
+ ],
  "processed": {
-  "REayrXBnnLg": {
+  "SJGCu1iH6W8": {
    "week": "2026-12-17",
-   "channel_id": "UCXeHUviylBa-oaWln1cGBXQ",
-   "published_at": "2026-12-22T14:00:32Z",
-   "first_seen": "2026-12-22",
-   "updated_at": "2026-12-22",
+   "channel_id": "UCxh6JiQJrR7B7vCWZETe08A",
+   "published_at": "2026-12-20T08:00:27Z",
+   "first_seen": "2026-12-20",
+   "updated_at": "2026-12-23",
    "last_tri": 4,
-   "status": "en_cours",
+   "status": "termine",
    "modes": [
-    "gb"
+    "bot"
    ],
    "pc_needed": false,
    "regles": 21,
    "pc": {
     "tri2": "fait",
-    "decision_tri3": {
-     "video_min": 0.6,
-     "telechargement_s": 28
-    },
     "image_taille": [
-     1080,
-     1920
+     1920,
+     1080
     ],
     "ecran_jeu": true,
     "hud_suite": [],
-    "bot_suite": [],
     "palier_suite": [],
-    "results_lus": [
-     [
-      22,
-      37
-     ]
-    ],
-    "fin_dense": true,
-    "balayage": true,
+    "results_lus": [],
     "hud_amont": [],
     "tri3": "fait",
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "tri4": "fait",
-    "libelles_inconnus": "hi"
-   }
+    "rotation": "absent",
+    "rotation_version": 11,
+    "hauteurs": [
+     144,
+     180,
+     240,
+     360,
+     480,
+     720,
+     1080,
+     1242
+    ],
+    "bot_suite": [],
+    "balayage_bot": true
+   },
+   "relecture": "2026-12-23",
+   "relecture_manuelle": 20
   }
  },
  "fichiers_logs_ocr": [
-  "REayrXBnnLg_balayage_21_gb_results_partiel.txt",
-  "REayrXBnnLg_recherche_22_gb_results_partiel.txt",
-  "REayrXBnnLg_recherche_23_gb_results_partiel.txt",
-  "REayrXBnnLg_recherche_27.txt",
-  "REayrXBnnLg_recherche_27_gb_results_partiel.txt",
-  "REayrXBnnLg_recherche_28.txt",
-  "REayrXBnnLg_recherche_28_gb_results_partiel.txt",
-  "REayrXBnnLg_tri3_22_gb_results_partiel.txt",
-  "REayrXBnnLg_tri3_26_gb_results_partiel.txt"
+  "SJGCu1iH6W8_tri3_0.txt",
+  "SJGCu1iH6W8_tri3_100.txt",
+  "SJGCu1iH6W8_tri3_102.txt",
+  "SJGCu1iH6W8_tri3_104.txt",
+  "SJGCu1iH6W8_tri3_106.txt",
+  "SJGCu1iH6W8_tri3_108.txt",
+  "SJGCu1iH6W8_tri3_110.txt",
+  "SJGCu1iH6W8_tri3_112.txt",
+  "SJGCu1iH6W8_tri3_114.txt",
+  "SJGCu1iH6W8_tri3_116.txt",
+  "SJGCu1iH6W8_tri3_118.txt",
+  "SJGCu1iH6W8_tri3_120.txt",
+  "SJGCu1iH6W8_tri3_2.txt",
+  "SJGCu1iH6W8_tri3_4.txt",
+  "SJGCu1iH6W8_tri3_6.txt",
+  "SJGCu1iH6W8_tri3_8.txt",
+  "SJGCu1iH6W8_tri3_92.txt",
+  "SJGCu1iH6W8_tri3_94.txt",
+  "SJGCu1iH6W8_tri3_96.txt",
+  "SJGCu1iH6W8_tri3_98.txt",
+  "SJGCu1iH6W8_tri4_0.txt",
+  "SJGCu1iH6W8_tri4_10.txt",
+  "SJGCu1iH6W8_tri4_100.txt",
+  "SJGCu1iH6W8_tri4_110.txt",
+  "SJGCu1iH6W8_tri4_20.txt",
+  "SJGCu1iH6W8_tri4_30.txt",
+  "SJGCu1iH6W8_tri4_40.txt",
+  "SJGCu1iH6W8_tri4_50.txt",
+  "SJGCu1iH6W8_tri4_60.txt",
+  "SJGCu1iH6W8_tri4_70.txt",
+  "SJGCu1iH6W8_tri4_80.txt",
+  "SJGCu1iH6W8_tri4_90.txt"
  ],
- "textes_recherche": {
-  "REayrXBnnLg_recherche_22_gb_results_partiel.txt": "LIGHT : 6.22 T (157 RC)\nDARK : 6.99 T (158 RC)\n\"<> 71\nRage Rewards\nTap the screen to continue.\n",
-  "REayrXBnnLg_recherche_23_gb_results_partiel.txt": "LIGHT : 6.22 T (157 RC)\nDARK : 6.99 T (158 RC)\nRage Rewards\nTap the screen to continue.\n",
-  "REayrXBnnLg_recherche_27.txt": "LIGHT : 6.22 T (157 RC)\nDARK : 6.99 T (158 RC)\n\"<> 7\nRage Rewards\nTap the screen to continue.\n",
-  "REayrXBnnLg_recherche_27_gb_results_partiel.txt": "LIGHT : 6.22 T (157 RC)\nDARK : 6.99 T (158 RC)\n\"<> 7\nRage Rewards\nTap the screen to continue.\n",
-  "REayrXBnnLg_recherche_28.txt": "LIGHT : 6.22 T (157 RC)\nDARK : 6.99 T (158 RC)\n\"<> 7\nRage Rewards\nTap the screen to continue.\n",
-  "REayrXBnnLg_recherche_28_gb_results_partiel.txt": "LIGHT : 6.22 T (157 RC)\nDARK : 6.99 T (158 RC)\n\"<> 7\nRage Rewards\nTap the screen to continue.\n"
- }
+ "textes_recherche": {}
 }
