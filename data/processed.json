@@ -26946,10 +26946,10 @@
     "modes": [
       "poc"
     ],
-    "pc_needed": false,
+    "pc_needed": true,
     "regles": 21,
-    "relecture": "2026-12-22",
-    "relecture_manuelle": 19,
+    "relecture": "2026-12-23",
+    "relecture_manuelle": 20,
     "pc": {
       "tri2": "fait",
       "hauteurs": [
@@ -26967,14 +26967,12 @@
       ],
       "ecran_jeu": true,
       "hud_suite": [],
-      "bot_suite": [],
       "palier_suite": [],
       "results_lus": [],
       "hud_amont": [],
-      "tri3": "fait",
+      "tri3": "a_faire",
       "date": "2026-12-23",
-      "balayage_poc": true,
-      "tri4": "fait",
+      "tri4": "a_faire",
       "rotation": "fait",
       "rotation_version": 11
     }
@@ -27687,14 +27685,14 @@
     "first_seen": "2026-12-21",
     "updated_at": "2026-12-23",
     "last_tri": 4,
-    "status": "termine",
+    "status": "en_cours",
     "modes": [
       "bot"
     ],
-    "pc_needed": false,
+    "pc_needed": true,
     "regles": 21,
-    "relecture": "2026-12-22",
-    "relecture_manuelle": 19,
+    "relecture": "2026-12-23",
+    "relecture_manuelle": 21,
     "pc": {
       "sous_titres": "inutile",
       "tri2": "fait",
@@ -27712,14 +27710,12 @@
         1080
       ],
       "hud_suite": [],
-      "bot_suite": [],
       "palier_suite": [],
       "results_lus": [],
       "hud_amont": [],
-      "tri3": "fait",
+      "tri3": "a_faire",
       "date": "2026-12-23",
-      "balayage_bot": true,
-      "tri4": "fait"
+      "tri4": "a_faire"
     }
   },
   "9ZxR8HJb49g": {
@@ -29397,13 +29393,36 @@
     "published_at": "2026-12-22T23:27:53Z",
     "first_seen": "2026-12-23",
     "updated_at": "2026-12-23",
-    "last_tri": 1,
+    "last_tri": 3,
     "status": "en_cours",
     "modes": [
       "gb"
     ],
     "pc_needed": true,
-    "regles": 21
+    "regles": 21,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "libelles_inconnus_t": [
+        40
+      ],
+      "hud_suite": [],
+      "bot_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "fin_dense": true,
+      "balayage": true,
+      "hud_amont": [
+        499
+      ],
+      "tri3": "fait",
+      "date": "2026-12-23",
+      "essais": 1,
+      "tri4": "partiel"
+    }
   },
   "Wx8xmFuNCfs": {
     "week": "2026-12-17",
