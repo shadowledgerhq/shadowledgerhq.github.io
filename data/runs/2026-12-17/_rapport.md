@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-23 19:09 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-23 19:10 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -21,7 +21,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : RIWOAXskFQY · Debom - Guide King · Results lu (897-974 s) · 371 RC sûr · dark
 - Résumé GB : … et 5 autre(s) vidéo(s)
 
-- Semaine : 41 en cours (dont 8 pour le PC), 62 terminée(s), 264 rejetée(s)
+- Semaine : 38 en cours (dont 5 pour le PC), 62 terminée(s), 267 rejetée(s)
 - Classements : bot 19, gb 19, poc 3
 
 ## À vérifier (6)
