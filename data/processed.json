@@ -29207,13 +29207,29 @@
     "published_at": "2026-12-22T22:15:48Z",
     "first_seen": "2026-12-23",
     "updated_at": "2026-12-23",
-    "last_tri": 1,
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "bot"
     ],
-    "pc_needed": true,
-    "regles": 21
+    "pc_needed": false,
+    "regles": 21,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        720,
+        1280
+      ],
+      "hud_suite": [],
+      "bot_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-23",
+      "balayage_bot": true,
+      "tri4": "fait"
+    }
   },
   "CN4cLXwZHOA": {
     "week": "2026-12-17",
