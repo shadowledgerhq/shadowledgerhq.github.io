@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage daily — 2026-12-23 08:02 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-23 08:08 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -15,8 +15,6 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Sous-titres en attente : 20 avant la règle → 8 après (11 inutiles : hors sujet ou score déjà lu ; 3 rejetée(s) sur le titre)
 - Relectures posées (règles plus anciennes, top 10 provisoire sans Results lu) : SJGCu1iH6W8 (manuelle), IaPWuVwHBLU (manuelle)
 
-- Quota : 1564 unités
-- Ce passage : 7 vidéo(s) nouvelle(s), 1 rejetée(s), 2 score(s) provisoire(s)
 - Semaine : 63 en cours (dont 37 pour le PC), 50 terminée(s), 222 rejetée(s)
 - Classements : bot 19, gb 14, poc 3
 
@@ -39,7 +37,4 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- requête « solo leveling drago gb run » : API search HTTP 429: {
-  "error": {
-    "code": 429,
-    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
+- rien
