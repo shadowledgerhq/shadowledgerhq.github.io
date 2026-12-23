@@ -26,7 +26,13 @@ def _vues(crop):
     c = crop.astype(np.int16)
     gb = np.minimum(c[:, :, 0], c[:, :, 1])
     turquoise = np.clip(2 * (gb - c[:, :, 2]), 0, 255)
-    return [v.astype(np.uint8) for v in (crop.max(axis=2), crop.min(axis=2), gb, turquoise)]
+    vues = [v.astype(np.uint8) for v in (crop.max(axis=2), crop.min(axis=2), gb, turquoise)]
+    # 23/12 (9Kdg4w54C1s) : la phase 3, en turquoise sur fond de cheveux, n'était lue que dans UNE vue sur 4 (min(G,B)) : l'accord à 2 lectures manquait,
+    # la vidéo restait « instable ». 5e vue : relief local (top-hat) de min(G,B), qui isole le chiffre clair du fond. Le vote (accord >= 2) est inchangé.
+    cv2, _ = chiffres_gb._cv()
+    n = int(crop.shape[0] * 0.45) | 1
+    vues.append(cv2.morphologyEx(vues[2], cv2.MORPH_TOPHAT, cv2.getStructuringElement(cv2.MORPH_RECT, (n, n))))
+    return vues
 
 
 def _format(chaine, groupes):
@@ -176,6 +182,25 @@ def _vertical(img, config, ancre=2):
     return bons[len(bons) // 2]
 
 
+PAS_LIGNES = 96 / 720          # écart vertical (fraction de la hauteur) entre les deux lignes du classement du bas, écran 16:9
+
+
+def _ligne_surlignee(img, bandeau):
+    """23/12 (9Kdg4w54C1s) : le classement du bas montre 2 lignes ; le cadre doré marque celle du joueur, EN BAS ou EN HAUT selon l'instant (animation). Le
+    bandeau (= dernière phase) lu sur l'autre ligne (le temps d'un autre joueur, 16.679 pour 16.558) faisait écarter une phase 3 juste. Retourne le
+    décalage vertical (0 ou -PAS_LIGNES) de la ligne dorée, 0 si le doute persiste (comportement d'avant). Écran 16:9 entier seulement."""
+    H, W = img.shape[:2]
+    if abs(W / H - RATIO) > 0.02:
+        return 0
+    x, y = bandeau[0], bandeau[1]
+
+    def dore(y0, y1):
+        c = img[max(0, int(y0 * H)):int(y1 * H), int((x - 0.060) * W):int((x - 0.054) * W)].astype(int)
+        return int(((c[:, :, 2] > 180) & (c[:, :, 2] - c[:, :, 0] > 40)).sum()) if c.size else 0
+    bas, haut = dore(y - 0.054, y + 0.066), dore(y - 0.054 - PAS_LIGNES, y + 0.066 - PAS_LIGNES)
+    return -PAS_LIGNES if haut >= 30 and bas == 0 else 0
+
+
 def lire_image(png, config):
     """{"zones": …, "phases": [[lectures par vue] × 3], "temps_jeu": [...], "bandeau": [...]} ou None."""
     cv2, _ = chiffres_gb._cv()
@@ -186,6 +211,9 @@ def lire_image(png, config):
         zones = trouver(img, config) if img is not None else None
         if not zones:
             return None
+        dy = _ligne_surlignee(img, zones["bandeau"])
+        if dy:
+            zones["bandeau"] = [zones["bandeau"][0], round(zones["bandeau"][1] + dy, 4), *zones["bandeau"][2:]]
         return {"zones": zones, "phases": [lire_zone(img, z) for z in zones["phases"]],
                 "temps_jeu": lire_zone(img, zones["temps_jeu"], (2, 2)), "bandeau": lire_zone(img, zones["bandeau"])}
     except Exception:

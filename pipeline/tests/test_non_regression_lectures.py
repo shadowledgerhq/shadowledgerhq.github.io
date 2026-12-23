@@ -96,3 +96,15 @@ def test_play_time_arrondi_ou_tronque_accepte_mais_pas_autre_chose():
     assert ecrans.controle_bot_zones([3.197, 7.314, 13.916], 13)[0]
     assert not ecrans.controle_bot_zones([3.197, 7.314, 13.916], 15)[0]
     assert not ecrans.controle_bot_zones([3.197, 7.314, 13.916], 12)[0]
+
+
+def test_bot_ligne_doree_en_haut_le_bandeau_est_celui_du_joueur():
+    """23/12 (9Kdg4w54C1s) : le cadre doré est sur la 1re des 2 lignes du classement (t=53) : le bandeau lu doit être 00:16.558 (le joueur), pas 16.679
+    (l'autre ligne) ; phase 3 turquoise lue par au moins 2 vues. Sur l'image où la ligne dorée est en bas (t=50), le bandeau reste lu en bas."""
+    haut, bas = OCR / "9Kdg4w54C1s_tri3_53_bot.jpg", OCR / "9Kdg4w54C1s_recherche_50_bot.jpg"
+    if not haut.exists() or not bas.exists():
+        pytest.skip("image archivée absente")
+    lu = chrono_gabarits.lire_image(haut, CONFIG)
+    assert "00:16.558" in lu["bandeau"] and "00:16.679" not in lu["bandeau"]
+    assert sum(1 for v in lu["phases"][2] if v == "00:16.558") >= 2
+    assert "00:16.558" in chrono_gabarits.lire_image(bas, CONFIG)["bandeau"]
