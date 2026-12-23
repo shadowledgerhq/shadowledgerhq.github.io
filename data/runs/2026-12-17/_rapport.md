@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage midi — 2026-12-23 15:28 (Paris)
+# Rapport — semaine 2026-12-17 — passage midi — 2026-12-23 15:35 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -17,7 +17,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : wMrHhwvPT4I · Arise Nexus · Results lu (272-274 s) · 203 RC sûr · dark
 
 - Quota : 1566 unités
-- Ce passage : 2 vidéo(s) nouvelle(s), 0 rejetée(s), 0 score(s) provisoire(s)
+- Ce passage : 0 vidéo(s) nouvelle(s), 0 rejetée(s), 0 score(s) provisoire(s)
 - Semaine : 40 en cours (dont 7 pour le PC), 60 terminée(s), 260 rejetée(s)
 - Classements : bot 19, gb 19, poc 3
 
