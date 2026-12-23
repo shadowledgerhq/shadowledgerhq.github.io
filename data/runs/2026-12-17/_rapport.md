@@ -16,12 +16,15 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Conflit git résolu automatiquement
 - Résumé GB : wMrHhwvPT4I · Arise Nexus · Results lu (272-274 s) · 203 RC sûr · dark
 
+- Quota : 1566 unités
+- Ce passage : 0 vidéo(s) nouvelle(s), 0 rejetée(s), 0 score(s) provisoire(s)
 - Semaine : 40 en cours (dont 7 pour le PC), 60 terminée(s), 260 rejetée(s)
-- Classements : bot 19, gb 19, poc 3
+- Classements : bot 19, gb 20, poc 3
 
-## À vérifier (6)
+## À vérifier (7)
 - bot · MOBgame · 13.0 · SJGCu1iH6W8 · score provisoire (titre) : 13秒; chrono incomplet : rang prudent; boss non contrôlé
 - bot · Raksefon · 22.0 · Mn7FOktdS7A · score provisoire (description) : 22 sec; chrono incomplet : rang prudent; boss non contrôlé
+- gb · WERAD · 221 · 3a8eTdCS2YY · score provisoire (titre) : 221RC; RC incohérent avec les dégâts : lu 221, attendu ≈ 218; une seule run trouvée
 - gb · El Monarca F2P  · 170 · jPHESmPiuXQ · bandes noires : zones recalées; final_score relu par gabarits de chiffres; RC rejeté du vote (hors courbe dégâts, attendu ≈ 169) : 8; RC lu par gabarits de chiffres (tesseract vide); écart OCR zone/image : rage_count; rage_count relu par gabarits de chiffres; RC rejeté du vote (inférieur au RC du HUD 142) : 8; lecture fusionnée (16 images); compteur animé; RC discordant écarté : 171 (t=390); contrôle sans Hunter Rank; RC cohérent avec les dégâts (attendu ≈ 169); une seule run; à vérifier : élément de la run non identifié
 - gb · The Phoenix Domain · 158 · t2IhxFCiAkw · écart OCR zone/image : player_score; écart OCR zone/image : rage_count; rage_count relu par gabarits de chiffres; écart OCR zone/image : final_score; somme exacte par gabarits de chiffres : Final Score 6992729418480 (1 combinaison exacte); lecture fusionnée (6 images); compteur animé; Final Score implausible écarté : 6992729418480; RC cohérent avec les dégâts (attendu ≈ 156); une seule run; à vérifier : élément de la run non identifié
 - gb · HS Retro Gaming · 27 · OYteO8qlvO0 · écart OCR zone/image : player_score; écart OCR zone/image : final_score; RC rejeté du vote (inférieur au RC du HUD 20) : 7; RC de la zone amputé du 1er chiffre : texte entier retenu; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; lecture fusionnée (5 images); conflit de lecture : hunter_rank_1; une seule run trouvée
@@ -39,4 +42,4 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- tri 1 relu (règles v22) : 3 vidéo(s) modifiée(s) sur 40
