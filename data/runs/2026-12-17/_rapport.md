@@ -1,14 +1,14 @@
-# Rapport — semaine 2026-12-17 — passage pc-daily — 2026-12-23 22:00 (Paris)
+# Rapport — semaine 2026-12-17 — passage pc-daily — 2026-12-23 22:01 (Paris)
 
 - Top 10 couvert : non (2 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
 - Vidéos traitées ce passage : 0 · en_cours restantes : 38 (dont 3 à traiter par le PC)
 - Erreurs bloquantes : aucune
-- Lancement : manuel
+- Lancement : planificateur
 - Durée du passage : 0 min
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : B6BntkEloH4 14.4 min → 39 s
-- Sous-titres en attente : 2 avant la règle → 2 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Sous-titres en attente : 5 avant la règle → 5 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : H_uJrVAuP2E · aucun Results lu · pas classée
 - Résumé GB : wMrHhwvPT4I · Arise Nexus · Results lu (272-274 s) · 203 RC sûr · dark
 - Résumé GB : t2IhxFCiAkw · The Phoenix Domain · Results lu (229-312 s) · 315 RC sûr · dark
@@ -39,4 +39,5 @@
 - rien
 
 ## Erreurs et alertes
+- 2 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
 - 38 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
