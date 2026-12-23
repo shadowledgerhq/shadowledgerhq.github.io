@@ -6,22 +6,21 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
 - Top 10 couvert : non (7 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
-- Vidéos traitées ce passage : 3 · en_cours restantes : 43 (dont 9 à traiter par le PC)
+- Vidéos traitées ce passage : 2 · en_cours restantes : 42 (dont 8 à traiter par le PC)
 - Erreurs bloquantes : aucune
-- Lancement : manuel
-- Durée du passage : 49 min
+- Lancement : planificateur
+- Durée du passage : 24 min
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : B6BntkEloH4 14.4 min → 39 s
-- Sous-titres en attente : 4 avant la règle → 4 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
-- Conflit git résolu automatiquement
+- Sous-titres en attente : 10 avant la règle → 5 après (5 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : H_uJrVAuP2E · aucun Results lu · pas classée
 - Résumé GB : wMrHhwvPT4I · Arise Nexus · Results lu (272-274 s) · 203 RC sûr · dark
 - Résumé GB : 3GYVkqple8A · LOST AJ · Results lu (778-865 s) · 200 RC sûr · dark
 - Résumé GB : t2IhxFCiAkw · The Phoenix Domain · Results lu (229-312 s) · 315 RC sûr · dark
 - Résumé GB : RIWOAXskFQY · Debom - Guide King · Results lu (897-974 s) · 371 RC sûr · dark
-- Résumé GB : … et 5 autre(s) vidéo(s)
+- Résumé GB : … et 6 autre(s) vidéo(s)
 
-- Semaine : 38 en cours (dont 5 pour le PC), 62 terminée(s), 267 rejetée(s)
+- Semaine : 42 en cours (dont 9 pour le PC), 62 terminée(s), 263 rejetée(s)
 - Classements : bot 19, gb 19, poc 3
 
 ## À vérifier (6)
@@ -44,4 +43,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- 2 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
+- g3OrPq9I3qg : images tri 4 partielles (budget 15 min), reprises au prochain passage
+- filtre avant téléchargement : 1 vidéo(s) sans mode ni score rejetée(s) sans téléchargement (QxXStJST7LM)
+- 42 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])

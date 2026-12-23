@@ -358,3 +358,22 @@ error: could not apply 85ad96c7... données: rapport PC daily 2 | git fetch : fa
 - Résumé GB : t2IhxFCiAkw · The Phoenix Domain · Results lu (229-312 s) · 315 RC sûr · dark
 - Résumé GB : RIWOAXskFQY · Debom - Guide King · Results lu (897-974 s) · 371 RC sûr · dark
 - Résumé GB : … et 5 autre(s) vidéo(s)
+
+<!-- passage-pc pc-daily 2026-12-23T17:50:53.251755+00:00 -->
+## Passage pc-daily — 2026-12-23 18:50 (Paris)
+
+- Top 10 couvert : non (7 vidéos candidates au top 10 restantes)
+- **Passage complet : non** (vidéos restantes à traiter)
+- Vidéos traitées ce passage : 2 · en_cours restantes : 42 (dont 8 à traiter par le PC)
+- Erreurs bloquantes : aucune
+- Lancement : planificateur
+- Durée du passage : 24 min
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : B6BntkEloH4 14.4 min → 39 s
+- Sous-titres en attente : 10 avant la règle → 5 après (5 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Résumé GB : H_uJrVAuP2E · aucun Results lu · pas classée
+- Résumé GB : wMrHhwvPT4I · Arise Nexus · Results lu (272-274 s) · 203 RC sûr · dark
+- Résumé GB : 3GYVkqple8A · LOST AJ · Results lu (778-865 s) · 200 RC sûr · dark
+- Résumé GB : t2IhxFCiAkw · The Phoenix Domain · Results lu (229-312 s) · 315 RC sûr · dark
+- Résumé GB : RIWOAXskFQY · Debom - Guide King · Results lu (897-974 s) · 371 RC sûr · dark
+- Résumé GB : … et 6 autre(s) vidéo(s)
