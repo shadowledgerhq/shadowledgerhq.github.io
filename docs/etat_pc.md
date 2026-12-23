@@ -2,27 +2,27 @@
 
 **Tout va bien.**
 
-_Mis à jour le 23/12 21:02 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 23/12 22:01 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
-- Dernière activité : 23/12 18:50 (il y a 2 h)
-- Prochain passage attendu : 23/12 22:00 (Paris)
+- Dernière activité : 23/12 22:01 (il y a 0 min)
+- Prochain passage attendu : 24/12 01:00 (Paris)
 - Dernier passage : début 23/12 18:50, fin 23/12 19:15 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 9 ; lues 2 ; écartées sans téléchargement 1 ; prises par un autre PC 6
 - Erreurs du dernier passage : aucune
 
 ## pc lycée (renfort)
-- Dernière activité : 23/12 21:01 (il y a 1 min)
+- Dernière activité : 23/12 21:01 (il y a 60 min)
 - Prochain passage attendu : 23/12 23:00 (Paris)
 - Dernier passage : début 23/12 21:01, fin 23/12 21:01 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 1 ; lues 0 ; prises par un autre PC 1 — rien lu : 1 vidéo(s) déjà prises par un autre PC
 - Erreurs du dernier passage : aucune
 
 ## pc boulot (renfort)
-- Dernière activité : 23/12 20:00 (il y a 61 min)
-- Prochain passage attendu : 23/12 22:00 (Paris)
-- Dernier passage : début 23/12 20:00, fin 23/12 20:00 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 3 ; lues 0 ; prises par un autre PC 3 — rien lu : 3 vidéo(s) déjà prises par un autre PC
+- Dernière activité : 23/12 22:00 (il y a 0 min)
+- Prochain passage attendu : 24/12 08:00 (Paris)
+- Dernier passage : début 23/12 22:00, fin 23/12 22:00 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 1 ; lues 0 ; prises par un autre PC 1 — rien lu : 1 vidéo(s) déjà prises par un autre PC
 - Erreurs du dernier passage : aucune
 
 ## Verrous
