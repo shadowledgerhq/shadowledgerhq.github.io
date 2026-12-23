@@ -700,6 +700,49 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-17-3GYVkqple8A",
+    "week": "2026-12-17",
+    "mode": "gb",
+    "channel_id": "UC0-FmfncaRF6ma6XeHuQIxw",
+    "player": "LOST AJ",
+    "channel": "LOST AJ",
+    "video_id": "3GYVkqple8A",
+    "video_ids": [
+      "3GYVkqple8A"
+    ],
+    "published_at": "2026-12-22T14:08:15+01:00",
+    "lang": "hi",
+    "score": {
+      "total": 200,
+      "runs": [
+        200
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 13,
+    "notes": "final_score relu par gabarits de chiffres; écart OCR zone/image : rage_count; écart OCR zone/image : final_score; écart OCR zone/image : hunter_rank_3; Final Score implausible écarté : 85896200206036; écart OCR zone/image : player_score; somme exacte par gabarits de chiffres : Final Score 85896200206036 (1 combinaison exacte); lecture fusionnée (24 images); RC cohérent avec les dégâts (attendu ≈ 200); une seule run",
+    "runs_detail": [
+      {
+        "video_id": "3GYVkqple8A",
+        "published_at": "2026-12-22T14:08:15+01:00",
+        "t": 1029,
+        "stage": "Queen Ant",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 85896200206036,
+        "damage_exact": true,
+        "damage_lu": false,
+        "element": "dark",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 175
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-17-2qFTXXUryJo",
     "week": "2026-12-17",
     "mode": "gb",
@@ -722,7 +765,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 13,
+    "rank": 14,
     "notes": "écart OCR zone/image : rage_count; final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 84440597483708 (3 combinaisons exactes); lecture fusionnée (10 images); RC cohérent avec les dégâts (attendu ≈ 200); une seule run",
     "runs_detail": [
       {
@@ -765,7 +808,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 14,
+    "rank": 15,
     "notes": "écart OCR zone/image : rage_count; somme exacte par gabarits de chiffres : Final Score 62424009633365 (2 combinaisons exactes); lecture fusionnée (12 images); RC cohérent avec les dégâts (attendu ≈ 194); une seule run",
     "runs_detail": [
       {
@@ -809,7 +852,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 15,
+    "rank": 16,
     "notes": "format non standard; écart OCR zone/image : player_score; final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 59267738065050 (1 combinaison exacte); lecture fusionnée (6 images); RC cohérent avec les dégâts (attendu ≈ 193); une seule run",
     "runs_detail": [
       {
@@ -934,48 +977,6 @@
     ]
   },
   {
-    "run_id": "gb-2026-12-17-3GYVkqple8A",
-    "week": "2026-12-17",
-    "mode": "gb",
-    "channel_id": "UC0-FmfncaRF6ma6XeHuQIxw",
-    "player": "LOST AJ",
-    "channel": "LOST AJ",
-    "video_id": "3GYVkqple8A",
-    "video_ids": [
-      "3GYVkqple8A"
-    ],
-    "published_at": "2026-12-22T14:08:15+01:00",
-    "lang": "hi",
-    "score": {
-      "total": 200,
-      "runs": [
-        200
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "debut-fin",
-    "exact": true,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "final_score relu par gabarits de chiffres; écart OCR zone/image : rage_count; écart OCR zone/image : final_score; écart OCR zone/image : hunter_rank_3; Final Score implausible écarté : 85896200206036; écart OCR zone/image : player_score; somme exacte par gabarits de chiffres : Final Score 85896200206036 (1 combinaison exacte); lecture fusionnée (24 images); RC cohérent avec les dégâts (attendu ≈ 200); une seule run; à vérifier : élément de la run non identifié",
-    "runs_detail": [
-      {
-        "video_id": "3GYVkqple8A",
-        "published_at": "2026-12-22T14:08:15+01:00",
-        "t": 1029,
-        "stage": "Queen Ant",
-        "team": null,
-        "score_source": "debut-fin",
-        "exact": true,
-        "damage": 85896200206036,
-        "damage_exact": true,
-        "damage_lu": false,
-        "element": null,
-        "element_source": null
-      }
-    ]
-  },
-  {
     "run_id": "gb-2026-12-17-jPHESmPiuXQ",
     "week": "2026-12-17",
     "mode": "gb",
@@ -1043,7 +1044,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "écart OCR zone/image : player_score; écart OCR zone/image : final_score; RC rejeté du vote (inférieur au RC du HUD 20) : 7; RC de la zone amputé du 1er chiffre : texte entier retenu; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; lecture fusionnée (5 images); conflit de lecture : hunter_rank_1; une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (titre : Ténèbres / Vent); écart improbable : à confirmer par l'écran",
+    "notes": "écart OCR zone/image : player_score; écart OCR zone/image : final_score; RC rejeté du vote (inférieur au RC du HUD 20) : 7; RC de la zone amputé du 1er chiffre : texte entier retenu; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; lecture fusionnée (5 images); conflit de lecture : hunter_rank_1; une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (titre : Ténèbres / Vent)",
     "runs_detail": [
       {
         "video_id": "OYteO8qlvO0",
