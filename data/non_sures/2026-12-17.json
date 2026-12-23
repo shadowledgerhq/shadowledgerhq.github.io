@@ -7,7 +7,8 @@
   "libelle": "GB : conflit de lecture entre images (champ à relire)",
   "statut": "rejouable",
   "images": 12,
-  "score_source": "debut-fin"
+  "score_source": "debut-fin",
+  "recherche": "pas fait, pas de planche de fin"
  },
  {
   "mode": "poc",
@@ -17,7 +18,8 @@
   "libelle": "même temps lu sur une seule image / lectures différentes",
   "statut": "rejouable",
   "images": 1,
-  "score_source": "video-complete"
+  "score_source": "video-complete",
+  "recherche": "complet, pas de planche de fin"
  },
  {
   "mode": "bot",
@@ -27,7 +29,8 @@
   "libelle": "BOT : chrono incomplet (phases manquantes)",
   "statut": "images_absentes",
   "images": 0,
-  "score_source": "titre"
+  "score_source": "titre",
+  "recherche": "complet, pas de planche de fin"
  },
  {
   "mode": "bot",
@@ -37,6 +40,7 @@
   "libelle": "BOT : chrono incomplet (phases manquantes)",
   "statut": "images_absentes",
   "images": 0,
-  "score_source": "description"
+  "score_source": "description",
+  "recherche": "complet, pas de planche de fin"
  }
 ]
