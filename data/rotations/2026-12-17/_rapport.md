@@ -1,5 +1,12 @@
 # Rapport des rotations — semaine 2026-12-17
 
+- bot · 4aW3LZryqhY · run 1 : 7 événement(s), 7 à vérifier, durée 22.2 s, limites : chasseurs-inconnus, recharges-entamees : 3
+  - OK : durée ≥ chrono − 0,5 s (durée 22.2 s, chrono 11.963 s (×1.9))
+  - OK : fin avant la composition (fin 22.7 s, composition 36 s)
+  - OK : ≥ 1 événement SJW (2 événement(s))
+  - NON ÉVALUABLE : ≥ 1 événement par chasseur actif identifié (actifs identifiés [], avec événement [])
+  - OK : aucune recharge relancée trop tôt (ok)
+  - OK : t_game croissant, ≤ chrono, phases dans la fenêtre (6 lecture(s) 3.094→11.963 s ; croissant True ; dernier ≤ chrono True ; phases [3.221, 6.864, 11.963] (True))
 - bot · 9HA0Wl0BOmY · run 1 : 12 événement(s), 12 à vérifier, durée 31.2 s, limites : bornes-incertaines, chasseurs-inconnus, recharges-entamees : 9
   - OK : durée ≥ chrono − 0,5 s (durée 31.2 s, chrono 20.706 s (×1.5))
   - NON ÉVALUABLE : fin avant la composition (fin 39.2 s, composition None s)

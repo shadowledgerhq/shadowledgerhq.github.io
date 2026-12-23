@@ -236,5 +236,30 @@
         }
       ]
     }
+  },
+  "4aW3LZryqhY": {
+    "version": 1,
+    "confidence": "a_verifier",
+    "methode": "baisse des autres boutons",
+    "runs": {
+      "1": [
+        {
+          "t": 3.0,
+          "hunter": "sjw",
+          "slot": "sjw_skill_1",
+          "t_appui": 2.6,
+          "anim_fin": null,
+          "anim_s": null
+        },
+        {
+          "t": 15.0,
+          "hunter": "sjw",
+          "slot": "sjw_skill_1",
+          "t_appui": 14.1,
+          "anim_fin": 15.0,
+          "anim_s": 0.9
+        }
+      ]
+    }
   }
 }
