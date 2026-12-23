@@ -28801,14 +28801,60 @@
     "channel_id": "UC0-FmfncaRF6ma6XeHuQIxw",
     "published_at": "2026-12-22T13:08:15Z",
     "first_seen": "2026-12-22",
-    "updated_at": "2026-12-22",
-    "last_tri": 1,
+    "updated_at": "2026-12-23",
+    "last_tri": 3,
     "status": "en_cours",
     "modes": [
       "gb"
     ],
     "pc_needed": true,
-    "regles": 21
+    "regles": 21,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "libelles_inconnus_t": [],
+      "ecran_jeu": true,
+      "hud_suite": [],
+      "bot_suite": [],
+      "palier_suite": [],
+      "results_lus": [
+        [
+          778,
+          865
+        ],
+        [
+          1029,
+          1041
+        ]
+      ],
+      "results_vides": [
+        [
+          44,
+          74
+        ],
+        [
+          212,
+          242
+        ],
+        [
+          336,
+          366
+        ],
+        [
+          488,
+          518
+        ]
+      ],
+      "fin_dense": true,
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-23",
+      "essais": 1,
+      "tri4": "partiel"
+    }
   },
   "zEQ6QX5QF3s": {
     "week": "2026-12-17",
