@@ -1,10 +1,9 @@
-# Tests (2026-12-23T14:53Z)
+# Tests (2026-12-23T15:27Z)
 
-**ALERTE : échec des tests (un correctif est peut-être revenu en arrière)**
+OK
 
-Arbre pipeline testé : af5cca7f2aa1a07bcd0ff5b4c1af40bcf47dbe98
+Arbre pipeline testé : 3baed95a1d2b3d84f23859903cac0a16c0a3e4f4
 
 ```
-FAILED pipeline/tests/test_tri34.py::test_v13_cas_lGDbzyIJcjY_de_bout_en_bout - assert 22 == 21
-1 failed, 988 passed, 3 skipped, 14 warnings in 485.50s (0:08:05)
+991 passed, 3 skipped, 14 warnings in 495.68s (0:08:15)
 ```
