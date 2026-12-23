@@ -265,6 +265,14 @@ def bot_meilleur_non_confirme(run, lectures):
     return min((l for l in lectures if plausible(l)), key=lambda l: l["score"], default=None)
 
 
+def _autre_results(r, exactes):
+    """GB : `r` est lue sur un écran Results (dégâts présents) d'une vidéo qui a déjà une run exacte, à plus de 60 s de celle-ci."""
+    memes = [e for e in exactes if e["video_id"] == r["video_id"]]
+    return (r.get("score_source") in ("debut-fin", "video-complete") and r.get("damage") is not None
+            and isinstance(r.get("t"), (int, float)) and bool(memes)
+            and all(isinstance(e.get("t"), (int, float)) and abs(r["t"] - e["t"]) > 60 and r.get("score") != e.get("score") for e in memes))
+
+
 def ligne_joueur(runs_j, cle, config):
     mode = runs_j[0]["mode"]
     exactes = [r for r in runs_j if r["exact"]]
@@ -274,6 +282,8 @@ def ligne_joueur(runs_j, cle, config):
     if mode == "gb" and exactes:     # v57 : la run « RC du titre » d'une AUTRE vidéo du même joueur reste une 2e run à vérifier (jamais perdue)
         vids = {r["video_id"] for r in utiles}
         utiles = utiles + [r for r in runs_j if (r.get("detail") or {}).get("fallback_titre") and r["video_id"] not in vids and r not in utiles]
+        # 23/12 (3KMIQhfvYmg « RC: 405 » = 196 sûr + 209 non exact) : un autre écran Results de la MÊME vidéo (> 60 s d'écart) est une 2e run,
+        utiles = utiles + [r for r in runs_j if r not in utiles and _autre_results(r, exactes)]     # même non exacte : jamais masquée
     sures = [r for r in utiles if r["confidence"] == "sur"]
     choix, ok = choisir_runs(sures, mode) if sures else ([], False)
     nb_requis = 2 if mode in ("poc", "gb") else 1
