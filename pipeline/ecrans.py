@@ -380,6 +380,7 @@ def lectures_gb_record(meta, ecran, config, source="record"):
         lec["notes"] += notes_alerte_reset(meta, config)
         lec["notes"] += ecran.get("notes_extra", [])
         detail = {"damage_exact": False, "damage_step": pas, "total_score": total_score,
+                  "total_score_affiche": ecran.get("total_score"),      # 24/12 : gardé même incohérent avec un dégât de groupe mal lu (preuve par somme exacte)
                   "total_rage_count": total, "challenge_count": ecran.get("challenge_count"),
                   "time_left": ecran.get("time_left")}
         if seul:      # un seul groupe joué : le Total Score exact est le Final Score de la run

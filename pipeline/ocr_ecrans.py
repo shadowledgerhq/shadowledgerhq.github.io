@@ -453,9 +453,16 @@ def lire_gb_record(texte):
     temps = tl.group(1).strip() if tl and tl.group(1).strip() else temps_coreen(texte)
     return {"stage": None, "groups": groupes,
             "total_rage_count": _nombre_apres(r"total\s*rage\s*count", texte, r"(\d{1,4})(?!\d)") or _nombre_apres(r"총\s*격\s*노\s*횟\s*수", texte, r"(\d{1,4})(?!\d)"),
-            "total_score": _nombre_apres(r"total\s*score", texte) or _nombre_apres(r"총\s*점\s*수", texte),
+            "total_score": _nombre_apres(r"total\s*score", texte) or _total_coreen(texte),
             "challenge_count": _nombre_apres(r"challenge\s*count", texte, r"(\d+)") or _nombre_apres(r"도\s*전\s*횟\s*수", texte, r"(\d+)"),
             "time_left": temps}
+
+
+def _total_coreen(texte):
+    """24/12 (Eden nP3zgzBMcCE) : `총 점수` partage sa ligne avec `도전 횟수 2` : seul un nombre à séparateurs de milliers (>= 1 000 000),
+    peu après le libellé, est le Total Score (jamais le nombre de défis)."""
+    m = re.search(r"총\s*점\s*수[\s\S]{0,60}?(?<![\d,.])(\d{1,3}(?:[,.]\d{3}){2,})(?![\d,.]*\d)", texte or "")
+    return _entier(m.group(1)) if m else None
 
 
 def temps_coreen(texte):

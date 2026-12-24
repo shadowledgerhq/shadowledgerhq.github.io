@@ -142,6 +142,12 @@ def _ocr_image(outils, png, langs, cfg, st, complet=False, collecte=False):
 ZONES_TEXTE = {"boss", "g1_dmg", "g2_dmg", "time_left"}     # zones lues sans liste de caractères (texte ou lettres)
 
 
+def _zones_etroites(zones, k):
+    """Zones 16:9 (fractions x, y, largeur, hauteur) recalées pour une image un peu plus haute (`k` = rapport / (16/9) < 1)."""
+    return {nom: [z[0], z[1] * k if z[0] < 0.3 else 1 - (1 - z[1]) * k, z[2], z[3] * k] if isinstance(z, list) and len(z) == 4 else z
+            for nom, z in zones.items()}
+
+
 def lire_zones_results(outils, png, config, type_ecran="gb_results", texte=None, langues=None):
     """v13-v15 : écran Results (reconnu, même en animation) ou Personal Record du salon : lecture de zones ciblées,
     recadrées et agrandies, en FRACTIONS de l'image, jamais en pixels (`config.gb.zones` pour le Results : boss,
@@ -154,6 +160,15 @@ def lire_zones_results(outils, png, config, type_ecran="gb_results", texte=None,
     if layout == "successeur":      # ligne « Successor Score » : Hunter Rank décalés, valeur du successeur lue à part
         zones.update({k: v for k, v in (gb_cfg.get("zones_successeur") or {}).items() if isinstance(v, list)})
     taille = outils.dimensions(png)
+    ratio = taille[0] / taille[1] if taille and taille[1] else None
+    if ratio and 1.70 <= ratio < 16 / 9 - gb_cfg.get("format_tolerance", 0.02) and type_ecran in RESULTATS_TYPES:
+        # 24/12 (mTG81dHwgjM, 1256x720) : un peu moins large que 16:9, l'interface est mise à l'échelle sur la LARGEUR : colonne de
+        # gauche ancrée en haut, bloc Final Score / Rage Count ancré en bas
+        zones = _zones_etroites(zones, ratio / (16 / 9))
+        sortie = {"format_ok": True, "_layout": layout}
+        sortie.update(_lire_zones(outils, png, zones, config, langues))
+        _gabarits(sortie, png, config, type_ecran, layout, zones=zones)
+        return sortie
     if taille and taille[1] and abs(taille[0] / taille[1] - 16 / 9) > gb_cfg.get("format_tolerance", 0.02):
         # 21/12 : téléphone (image plus large que 16:9) : zones recalées sur l'image (`format_large`) ; autre format : comme avant
         std = {k: v for k, v in (gb_cfg.get("zones") or {}).items() if isinstance(v, list)}

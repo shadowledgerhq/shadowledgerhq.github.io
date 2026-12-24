@@ -17,7 +17,8 @@ def charger(chemin=None):
 def appliquer(lectures, verifs):
     sortie = []
     for l in lectures:
-        v = next((x for x in verifs if x["video_id"] == l.get("video_id") and x.get("mode", "gb") == l.get("mode")), None)
+        siennes = [x for x in verifs if x["video_id"] == l.get("video_id") and x.get("mode", "gb") == l.get("mode")]      # 24/12 : 2 runs = 2 entrées
+        v = next((x for x in siennes if x["score"] == l.get("score")), siennes[0] if siennes else None)
         if not v or l.get("score") is None or l["score"] != v["score"] or l.get("confidence") == "sur" and "vérifié par Alexis" in "; ".join(l.get("notes") or []):
             sortie.append(l)
             continue
@@ -27,6 +28,8 @@ def appliquer(lectures, verifs):
             d["ligne_validee"] = True
         l2 = {**l, "confidence": "sur", "exact": False, "detail": d,
               "notes": list(l.get("notes") or []) + [f"vérifié par Alexis ({v['source']}, {v['date']})"]}
+        if v.get("team") is not None:          # groupe de la run, quand la validation porte sur les deux
+            l2["team"] = v["team"]
         if v.get("final_score") is not None:
             l2["damage"] = v["final_score"]
             d["damage_exact"] = True

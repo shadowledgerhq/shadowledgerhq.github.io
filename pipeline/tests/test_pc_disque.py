@@ -60,3 +60,27 @@ def test_disque_plein_arret_propre_avec_detail(tmp_path):
 
 def test_desactive(tmp_path):
     assert pc_disque.controler(tmp_path, {"disque": {"actif": False}}, libre=lambda p: 0) == []
+
+
+def test_vieux_temp_purge_recent_garde(tmp_path):
+    tmp = tmp_path / "t"; (tmp / "vieux").mkdir(parents=True); (tmp / "neuf").mkdir(); _vieux(tmp / "vieux", 24 * 8)
+    pc_disque.nettoyer(tmp_path, tmp=tmp)
+    assert not (tmp / "vieux").exists() and (tmp / "neuf").exists()
+
+
+def test_renfort_allege_images_puis_git_add_fonctionne(tmp_path):
+    import subprocess
+    def git(*a):
+        return subprocess.run(["git", "-c", "user.email=t@t", "-c", "user.name=t", *a], cwd=tmp_path, check=True, capture_output=True, text=True).stdout
+    git("init", "-q")
+    (tmp_path / "docs" / "essais" / "ocr").mkdir(parents=True)
+    (tmp_path / "docs" / "essais" / "ocr" / "a.jpg").write_text("a"); (tmp_path / "code.py").write_text("c")
+    git("add", "-A"); git("commit", "-qm", "i")
+    assert pc_disque.alleger(tmp_path)
+    assert not (tmp_path / "docs" / "essais" / "ocr" / "a.jpg").exists() and (tmp_path / "code.py").exists()
+    assert not pc_disque.alleger(tmp_path)                 # une seule fois
+    neuf = tmp_path / "docs" / "essais" / "ocr" / "fin"
+    neuf.mkdir(parents=True); (neuf / "b.jpg").write_text("b")
+    git("add", "--sparse", "docs/essais/ocr/fin"); git("commit", "-qm", "b")
+    assert "docs/essais/ocr/fin/b.jpg" in git("ls-files") and "docs/essais/ocr/a.jpg" in git("ls-files")
+    assert git("status", "--porcelain") == ""
