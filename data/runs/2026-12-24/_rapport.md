@@ -1,4 +1,8 @@
-# Rapport — semaine 2026-12-24 — passage pc-daily — 2026-12-24 16:00 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-24 16:14 (Paris)
+
+Dernier passage du PC (`_rapport_pc.md`, recopié) :
+
+## Passage pc-daily — 2026-12-24 16:00 (Paris)
 
 - Top 10 couvert : non (16 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
@@ -13,13 +17,13 @@
 - Résumé GB : IxSH6hHvgnM · Yuta · aucun Results lu · 203 RC à vérifier · publiée juste après le reset : semaine précédente ?
 - Résumé GB : mTG81dHwgjM · KnightcyanMichael · Results lu (385-392 s) · 168 RC à vérifier · dark · format non standard
 
-- Semaine : 16 en cours (dont 16 pour le PC), 4 terminée(s), 11 rejetée(s)
+- Semaine : 14 en cours (dont 14 pour le PC), 5 terminée(s), 12 rejetée(s)
 - Classements : bot 1, gb 5, poc 1
 
 ## À vérifier (5)
-- gb · Ahmad1195 · 203 · sz8tSseG0Jw · score provisoire (titre) : 203 rc; une seule run trouvée; boss non contrôlé
+- gb · Ahmad1195 · 203 · sz8tSseG0Jw · score provisoire (titre) : 203 rc; RC cohérent avec les dégâts (attendu ≈ 203); une seule run trouvée; boss non contrôlé
 - gb · Yuta · 203 · IxSH6hHvgnM · publiée juste après le reset : semaine précédente ?; score provisoire (titre) : 203 RC; une seule run trouvée; boss non contrôlé
-- gb · Eden(이든) · 177 · c9cCVw5wUK0 · score provisoire (description) : Rage 177; autres candidats : 3 Rage; une seule run trouvée; boss non contrôlé
+- gb · Eden(이든) · 174 · nP3zgzBMcCE · rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; écart OCR zone/image : rage_count; lecture fusionnée (3 images); RC cohérent avec les dégâts (attendu ≈ 174); groupe 2 d'après le Personal Record (RC égal); une seule run; à vérifier : élément de la run non identifié; boss non contrôlé
 - gb · KnightcyanMichael · 168 · mTG81dHwgjM · format non standard; RC rejeté du vote (inférieur au RC du HUD 145) : 13; RC rejeté du vote (inférieur au RC du HUD 145) : 6; RC rejeté du vote (inférieur au RC du HUD 145) : 2; Final Score implausible écarté : 1; lecture fusionnée (15 images); contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); une seule run trouvée; boss non contrôlé
 - poc · Arise Nexus · 16000000 · 9WnsCk8d0JI · palier du titre : rang prudent
 
@@ -35,5 +39,4 @@
 - rien
 
 ## Erreurs et alertes
-- semaine 2026-12-17 : 41 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
-- 16 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- rien
