@@ -22,12 +22,14 @@ import pc_lecture  # noqa: E402
 from donnees import RACINE, charger_config  # noqa: E402
 from relire_gabarits import NOM  # noqa: E402
 
+NOM_RECORD = re.compile(r"^(?P<vid>[\w-]{11})_.+?_(?P<t>\d+(?:\.\d+)?)_gb_record$")
+
 
 def images_par_t(dossier, vid):
     """{t: image} des écrans Results GB archivés de la vidéo ; à `t` égal, le fichier le plus lourd (le mieux défini)."""
     par_t = {}
     for f in sorted(Path(dossier).glob(f"{vid}_*.jpg")):
-        m = NOM.match(f.stem)
+        m = NOM.match(f.stem) or NOM_RECORD.match(f.stem)
         if m and f.with_suffix(".txt").exists():
             t = float(m["t"])
             t = int(t) if t.is_integer() else t
@@ -40,7 +42,7 @@ def lire_image(outils, f, t, meta, config, source):
     """Lectures d'UNE image archivée (texte OCR archivé + zones et gabarits relus maintenant)."""
     texte = f.with_suffix(".txt").read_text("utf-8")
     type_ecran = ocr_ecrans.detecter(texte)
-    if type_ecran not in pc_lecture.RESULTATS_TYPES:
+    if type_ecran not in pc_lecture.RESULTATS_TYPES and type_ecran != "gb_record":
         return []
     with tempfile.TemporaryDirectory() as tmp:           # `recadrer` écrit à côté de l'image : jamais dans docs/essais/ocr
         png = Path(tmp) / f"{f.stem}.png"                 # vrai PNG : `Outils.dimensions` lit l'en-tête PNG (format large non vu sinon)
@@ -49,7 +51,8 @@ def lire_image(outils, f, t, meta, config, source):
         zones = pc_lecture.lire_zones_results(outils, png, config, type_ecran, texte, langs)
         ls = ocr_ecrans.lectures_depuis_texte(texte, meta, config, source, t, zones)
         pc_lecture._chasseurs_results(png, texte, config, meta, ls)
-    return [l for l in ls if pc_lecture._est_results_gb(l)]
+    # 24/12 (Eden) : le Personal Record archivé est relu aussi (il prouve les 2 groupes d'un joueur)
+    return [l for l in ls if pc_lecture._est_results_gb(l) or (type_ecran == "gb_record" and l.get("score_source") == "record")]
 
 
 def relire_video(outils, vid, meta, lectures, config, dossier, neuves=None):
@@ -64,6 +67,8 @@ def relire_video(outils, vid, meta, lectures, config, dossier, neuves=None):
     base = []
     for l in anciennes:                                  # une image relue remplace son ancienne lecture ; les autres images sont gardées
         d = l.get("detail") or {}
+        if l.get("score_source") == "record" and l.get("t") in ts:
+            continue
         if pc_lecture._est_results_gb(l) and d.get("par_t"):
             reste = [p for p in d["par_t"] if p[0] not in ts]
             if not reste:
