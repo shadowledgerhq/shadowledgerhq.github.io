@@ -52,5 +52,98 @@
       "publiée juste après le reset : semaine précédente ?",
       "score provisoire (titre) : 203 RC"
     ]
+  },
+  {
+    "video_id": "IxSH6hHvgnM",
+    "channel_id": "UCRyghiMbSKcN8axMkaIBSjg",
+    "channel_title": "Yuta",
+    "published_at": "2026-12-24T01:51:47Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 110,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat",
+      "hud_points": null,
+      "chrono_hud": 82,
+      "separateur_perdu": false,
+      "hud_rage_count": 149,
+      "elements_hud": [
+        null,
+        null,
+        null
+      ],
+      "t_debut": 6,
+      "t_fin": 110,
+      "elements_hud_par_t": {
+        "6": [
+          null,
+          null,
+          null
+        ],
+        "20": [
+          null,
+          null,
+          null
+        ],
+        "60": [
+          null,
+          null,
+          null
+        ],
+        "110": [
+          null,
+          null,
+          null
+        ]
+      }
+    },
+    "notes": [
+      "HUD : Boss Rage Count x149, chrono 82"
+    ]
+  },
+  {
+    "video_id": "IxSH6hHvgnM",
+    "channel_id": "UCRyghiMbSKcN8axMkaIBSjg",
+    "channel_title": "Yuta",
+    "published_at": "2026-12-24T01:51:47Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 179,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat_sans_chrono",
+      "hud_points": 78395974554497,
+      "hud_rage_count": null,
+      "separateur_perdu": true,
+      "elements_hud": [
+        null,
+        null,
+        null
+      ]
+    },
+    "notes": []
   }
 ]
