@@ -593,6 +593,8 @@ def departs_chapitres(meta, res_t, duree_s, config):
     # consommé par le POC ou le BoI, et l'écran Results du GB jamais cherché)
     mot_gb = re.compile(r"(?<![a-z0-9])gb(?![a-z0-9])|guild boss|길드", re.IGNORECASE)
     fins_gb = {suivant for (_, lib), (suivant, _) in zip(chapitres, chapitres[1:]) if mot_gb.search(lib)}
+    if fins_gb:     # 24/12 (DgJ9oZz6L_Y : « 16:57 GB Light set », Results à 17:00) : la recherche (30 s) doit DÉPASSER le début du chapitre
+        avant = gb_cfg.get("chapitres_avant_gb_s", 20)
     for b, _ in chapitres[1:]:
         if fins_gb and b not in fins_gb:
             continue
