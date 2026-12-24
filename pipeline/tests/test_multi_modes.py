@@ -51,3 +51,16 @@ def test_total_des_deux_groupes_apres_results_nest_pas_un_compteur_anime():
            "notes": [], "exact": False, "confidence": "a_verifier", "detail": {"par_t": par_t}}
     res, = fusionner_results([lec], CONFIG)
     assert res["score"] == 204 and res["damage"] == 103888924851118
+
+
+def test_images_dun_passage_interrompu_publiees(tmp_path, monkeypatch):
+    import pc
+    diag = tmp_path / "diag"
+    diag.mkdir()
+    (diag / "Dg_J9_tri3_1020_gb_results.txt").write_text("x", encoding="utf-8")
+    vus = []
+    monkeypatch.setattr(pc, "DOSSIER_DIAG", diag)
+    monkeypatch.setattr(pc, "publier_essai", lambda *a, **k: vus.append(1) or ["f"])
+    monkeypatch.setattr(pc, "Outils", lambda c: None)
+    pc.publier_diagnostic_auto(CONFIG, lambda ids: vus.append(ids), journal=lambda m: None)
+    assert vus[0] == ["Dg_J9"]
