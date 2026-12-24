@@ -1,4 +1,9 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-24 20:25 (Paris)
+# Rapport — semaine 2026-12-24 — passage pc-daily — 2026-12-24 21:00 (Paris)
+
+- **Passage complet : non** (crash : DisquePlein : disque presque plein : 2.9 Go libres (minimum 3 Go) ; plus gros : .git 0.9 Go, docs 0.8 Go, data 0.2 Go, exports 0.0 Go ; à faire sur ce PC : vider la corbeille et lancer le Nettoyage de disque Window [pc_disque.py:144 controler])
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : crash : DisquePlein : disque presque plein : 2.9 Go libres (minimum 3 Go) ; plus gros : .git 0.9 Go, docs 0.8 Go, data 0.2 Go, exports 0.0 Go ; à faire sur ce PC : vider la corbeille et lancer le Nettoyage de disque Window [pc_disque.py:144 controler]
+- Lancement : planificateur
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 

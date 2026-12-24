@@ -63,3 +63,11 @@ Un bloc par passage PC, le plus récent en bas, jamais effacé. Le passage GitHu
 - Résumé GB : mTG81dHwgjM · KnightcyanMichael · Results lu (385-392 s) · 168 RC à vérifier · dark · format non standard
 - Résumé GB : nP3zgzBMcCE · Eden(이든) · aucun Results lu · 174 RC à vérifier · groupe 2 · rage_count relu par gabarits de chiffres
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
+
+<!-- passage-pc pc-daily 2026-12-24T20:00:33.998215+00:00 -->
+## Passage pc-daily — 2026-12-24 21:00 (Paris)
+
+- **Passage complet : non** (crash : DisquePlein : disque presque plein : 2.9 Go libres (minimum 3 Go) ; plus gros : .git 0.9 Go, docs 0.8 Go, data 0.2 Go, exports 0.0 Go ; à faire sur ce PC : vider la corbeille et lancer le Nettoyage de disque Window [pc_disque.py:144 controler])
+- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : crash : DisquePlein : disque presque plein : 2.9 Go libres (minimum 3 Go) ; plus gros : .git 0.9 Go, docs 0.8 Go, data 0.2 Go, exports 0.0 Go ; à faire sur ce PC : vider la corbeille et lancer le Nettoyage de disque Window [pc_disque.py:144 controler]
+- Lancement : planificateur
