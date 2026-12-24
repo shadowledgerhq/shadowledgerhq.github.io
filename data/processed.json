@@ -30609,7 +30609,7 @@
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 22,
     "pc": {
       "sous_titres": "inutile",
@@ -30621,11 +30621,22 @@
       "ecran_jeu": true,
       "hud_suite": [],
       "palier_suite": [],
-      "results_lus": [],
+      "results_lus": [
+        [
+          249,
+          253
+        ],
+        [
+          219,
+          253
+        ]
+      ],
       "hud_amont": [],
-      "tri3": "a_faire",
+      "tri3": "fait",
       "date": "2026-12-24",
-      "tri4": "a_faire"
+      "tri4": "fait",
+      "bot_suite": [],
+      "fin_dense": true
     },
     "relecture": "2026-12-24",
     "relecture_manuelle": 22
