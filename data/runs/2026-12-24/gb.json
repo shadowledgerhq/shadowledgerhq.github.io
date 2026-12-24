@@ -131,6 +131,48 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-24-E_rYv05YXUU",
+    "week": "2026-12-24",
+    "mode": "gb",
+    "channel_id": "UCQtYfW7nKdHB0GIVUfVhx4A",
+    "player": "WERAD",
+    "channel": "WERAD",
+    "video_id": "E_rYv05YXUU",
+    "video_ids": [
+      "E_rYv05YXUU"
+    ],
+    "published_at": "2026-12-24T17:13:21+01:00",
+    "lang": "en",
+    "score": {
+      "total": 222,
+      "runs": [
+        222
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "titre",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "score provisoire (titre) : 222RC; RC cohérent avec les dégâts (attendu ≈ 222); une seule run trouvée",
+    "runs_detail": [
+      {
+        "video_id": "E_rYv05YXUU",
+        "published_at": "2026-12-24T17:13:21+01:00",
+        "t": null,
+        "stage": null,
+        "team": null,
+        "score_source": "titre",
+        "exact": false,
+        "damage": 249000000000000,
+        "damage_exact": false,
+        "damage_lu": false,
+        "element": null,
+        "element_source": null
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-24-IxSH6hHvgnM",
     "week": "2026-12-24",
     "mode": "gb",
@@ -170,6 +212,48 @@
         "element": null,
         "element_source": null,
         "hud_rage_count": 149
+      }
+    ]
+  },
+  {
+    "run_id": "gb-2026-12-24-NegKacCDl98",
+    "week": "2026-12-24",
+    "mode": "gb",
+    "channel_id": "UCpO5zo-sI9gOFRN-kva5NmQ",
+    "player": "Zefir ",
+    "channel": "Zefir ",
+    "video_id": "NegKacCDl98",
+    "video_ids": [
+      "NegKacCDl98"
+    ],
+    "published_at": "2026-12-24T16:32:18+01:00",
+    "lang": "ru",
+    "score": {
+      "total": 172,
+      "runs": [
+        172
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "titre",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "score provisoire (titre) : 172 rc; une seule run trouvée",
+    "runs_detail": [
+      {
+        "video_id": "NegKacCDl98",
+        "published_at": "2026-12-24T16:32:18+01:00",
+        "t": null,
+        "stage": null,
+        "team": null,
+        "score_source": "titre",
+        "exact": false,
+        "damage": null,
+        "damage_exact": null,
+        "damage_lu": false,
+        "element": null,
+        "element_source": null
       }
     ]
   },
