@@ -84,7 +84,7 @@ def rejeter_incoherents(nouvelles, existantes, vid, config):
         deg = l.get("damage")
         if hud is not None and rc < hud:
             raison = f"inférieur au RC du HUD {hud}"
-        elif ordonnee is not None and isinstance(deg, (int, float)) and deg >= cg["degats_min"] \
+        elif ordonnee is not None and rc not in titres and isinstance(deg, (int, float)) and deg >= cg["degats_min"] \
                 and abs(rc - coherence_gb.attendu(deg, ordonnee, config)) > coherence_gb.tolerance_pour(deg, config, r["tolerance_rejet"]):
             raison = f"hors courbe dégâts, attendu ≈ {round(coherence_gb.attendu(deg, ordonnee, config))}"
         elif titres and rc not in titres and _tronque(rc, titres):
