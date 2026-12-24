@@ -1,19 +1,17 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-24 15:23 (Paris)
+# Rapport — semaine 2026-12-24 — passage pc-daily — 2026-12-24 16:00 (Paris)
 
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
-
-## Passage pc-daily — 2026-12-24 08:41 (Paris)
-
-- Top 10 couvert : non (3 vidéos candidates au top 10 restantes)
+- Top 10 couvert : non (16 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
-- Vidéos traitées ce passage : 1 · en_cours restantes : 6 (dont 6 à traiter par le PC)
+- Vidéos traitées ce passage : 0 · en_cours restantes : 16 (dont 16 à traiter par le PC)
 - Erreurs bloquantes : aucune
-- Lancement : planificateur
-- Durée du passage : 16 min
+- Lancement : manuel
+- Durée du passage : 0 min
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
-- Sous-titres en attente : 9 avant la règle → 0 après (9 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Sous-titres en attente : 0 avant la règle → 0 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Résumé GB : 2UUKUVWqgDo · RaidenShadow · Results lu (211-290 s) · 175 RC sûr · dark
 - Résumé GB : IxSH6hHvgnM · Yuta · aucun Results lu · 203 RC à vérifier · publiée juste après le reset : semaine précédente ?
+- Résumé GB : mTG81dHwgjM · KnightcyanMichael · Results lu (385-392 s) · 168 RC à vérifier · dark · format non standard
 
 - Semaine : 16 en cours (dont 16 pour le PC), 4 terminée(s), 11 rejetée(s)
 - Classements : bot 1, gb 5, poc 1
@@ -37,4 +35,5 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- semaine 2026-12-17 : 41 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- 16 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
