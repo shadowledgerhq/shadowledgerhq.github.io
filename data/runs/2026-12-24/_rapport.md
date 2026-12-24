@@ -1,4 +1,8 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-24 16:42 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-24 16:43 (Paris)
+
+Dernier passage du PC (`_rapport_pc.md`, recopié) :
+
+## Passage pc-daily — 2026-12-24 16:00 (Paris)
 
 - Top 10 couvert : non (10 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
@@ -15,7 +19,7 @@
 - Résumé GB : nP3zgzBMcCE · Eden(이든) · aucun Results lu · 174 RC à vérifier · groupe 2 · rage_count relu par gabarits de chiffres
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 
-- Semaine : 11 en cours (dont 10 pour le PC), 5 terminée(s), 15 rejetée(s)
+- Semaine : 9 en cours (dont 8 pour le PC), 7 terminée(s), 15 rejetée(s)
 - Classements : bot 1, gb 5, poc 1
 
 ## À vérifier (5)
@@ -37,10 +41,4 @@
 - rien
 
 ## Erreurs et alertes
-- 1 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
-- 10 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
-- TAoss9Y0V4o : libellés ko inconnus ou écran Results absent (langue ko gérée) (aucun écran GB reconnu)
-- 1 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
-- filtre avant téléchargement : 4 vidéo(s) sans mode ni score rejetée(s) sans téléchargement (_hw_RuSxvwU, PCBYHabrB1g, emC3dvmmZVw, -_n71LOLW_k)
-- semaine 2026-12-17 : 40 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
-- 11 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- rien
