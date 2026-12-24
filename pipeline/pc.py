@@ -1788,6 +1788,12 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
         ecoulee, alerte_n2 = semaine_ecoulee_ouverte(d, courante, config)
         if alerte_n2:
             alertes.append(alerte_n2)
+    elif passage == "daily" and (config.get("pc") or {}).get("semaine_ecoulee"):
+        # 24/12 : une vidéo prioritaire de la semaine écoulée non gelée doit rester lisible après le reset
+        prec = semaine_precedente(courante)
+        m_prec, processed_prec = d.meta(prec), d.processed()
+        if m_prec and not m_prec.get("frozen") and any(processed_prec.get(v, {}).get("week") == prec for v in seulement):
+            ecoulee = prec
     semaines = ([ecoulee] if ecoulee else []) + [week]
     metas = {week: meta}
     for w in semaines:
@@ -1815,9 +1821,9 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
                         except Exception:
                             pass
                 d.ecrire("processed.json", processed)
-        if refaire and w == week:  # diagnostic : la vidéo choisie est retraitée comme si rien n'avait été fait
+        if refaire:  # diagnostic : la vidéo choisie est retraitée comme si rien n'avait été fait
             for v in (seulement or ()):
-                if v in processed:
+                if v in processed and processed[v].get("week", week) == w:      # 24/12 : aussi la semaine écoulée
                     processed[v].pop("pc", None)
                     processed[v].update(status="en_cours", pc_needed=True)
                     a_remplacer[w] += [l for l in lectures if l["video_id"] == v and _est_ecran(l)]
