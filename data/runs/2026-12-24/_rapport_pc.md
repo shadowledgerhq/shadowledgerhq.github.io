@@ -71,3 +71,18 @@ Un bloc par passage PC, le plus récent en bas, jamais effacé. Le passage GitHu
 - Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
 - Erreurs bloquantes : crash : DisquePlein : disque presque plein : 2.9 Go libres (minimum 3 Go) ; plus gros : .git 0.9 Go, docs 0.8 Go, data 0.2 Go, exports 0.0 Go ; à faire sur ce PC : vider la corbeille et lancer le Nettoyage de disque Window [pc_disque.py:144 controler]
 - Lancement : planificateur
+
+<!-- passage-pc pc-daily 2026-12-24T23:00:47.789618+00:00 -->
+## Passage pc-daily — 2026-12-25 00:00 (Paris)
+
+- Top 10 couvert : non (9 vidéos candidates au top 10 restantes)
+- **Passage complet : non** (vidéos restantes à traiter)
+- Vidéos traitées ce passage : 2 · en_cours restantes : 10 (dont 9 à traiter par le PC)
+- Erreurs bloquantes : aucune
+- Lancement : planificateur
+- Durée du passage : 25 min
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
+- Sous-titres en attente : 10 avant la règle → 2 après (9 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Résumé GB : IxSH6hHvgnM · Yuta · Results lu (189-250 s) · 203 RC à vérifier · water · publiée juste après le reset : semaine précédente ?
+- Résumé GB : NegKacCDl98 · Zefir  · Results lu (6-36 s) · 172 RC à vérifier · score provisoire (titre) : 172 rc
