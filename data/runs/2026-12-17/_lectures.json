@@ -21541,7 +21541,6 @@
         ],
         "hunter_rank_1": [
           1865,
-          8865,
           43877177248865
         ],
         "hunter_rank_2": [
@@ -21549,7 +21548,6 @@
           4542729393517
         ],
         "hunter_rank_3": [
-          7745,
           17745,
           238337,
           1957238337,
@@ -21560,7 +21558,6 @@
           1384732594317
         ],
         "hunter_rank_5": [
-          5733997054,
           1095733997054
         ],
         "hunter_rank_6": [
@@ -21573,6 +21570,7 @@
           74657604797099
         ]
       },
+      "rc_titre": 197,
       "votes": {
         "stage": [
           [
@@ -21606,12 +21604,12 @@
         ],
         "hunter_rank_1": [
           [
-            49877177248065,
-            1
+            49877177248865,
+            2
           ],
           [
-            49877177248865,
-            3
+            43877177248865,
+            2
           ]
         ],
         "hunter_rank_5": [
@@ -21622,18 +21620,12 @@
         ],
         "hunter_rank_6": [
           [
-            948327785316,
+            948927785316,
             2
           ],
           [
-            48327785316,
+            948327785316,
             2
-          ]
-        ],
-        "hunter_rank_3": [
-          [
-            957238407745,
-            1
           ]
         ],
         "hunter_rank_4": [
@@ -21695,10 +21687,9 @@
             "final_score": 74657604797099,
             "rage_count": 197,
             "play_time": "03:00",
-            "hunter_rank_1": 49877177248065,
+            "hunter_rank_1": 49877177248865,
             "hunter_rank_5": 1095733997054,
-            "hunter_rank_6": 948327785316,
-            "hunter_rank_3": 957238407745
+            "hunter_rank_6": 948927785316
           }
         ],
         [
@@ -21711,7 +21702,7 @@
             "play_time": "03:00",
             "hunter_rank_1": 49877177248865,
             "hunter_rank_5": 1095733997054,
-            "hunter_rank_6": 948327785316
+            "hunter_rank_6": 948927785316
           }
         ],
         [
@@ -21722,10 +21713,10 @@
             "final_score": 74657604797099,
             "rage_count": 197,
             "play_time": "03:00",
-            "hunter_rank_1": 49877177248865,
+            "hunter_rank_1": 43877177248865,
             "hunter_rank_4": 1384732594317,
             "hunter_rank_5": 1095733997054,
-            "hunter_rank_6": 48327785316
+            "hunter_rank_6": 948327785316
           }
         ],
         [
@@ -21736,10 +21727,10 @@
             "final_score": 74657604797099,
             "rage_count": 197,
             "play_time": "03:00",
-            "hunter_rank_1": 49877177248865,
+            "hunter_rank_1": 43877177248865,
             "hunter_rank_4": 1384732594317,
             "hunter_rank_5": 1095733997054,
-            "hunter_rank_6": 48327785316
+            "hunter_rank_6": 948327785316
           }
         ]
       ],
@@ -21829,14 +21820,11 @@
         "light",
         "light"
       ],
-      "hud_rage_count": 170,
-      "duree_video_s": 255
+      "hud_rage_count": 170
     },
     "notes": [
       "écart OCR zone/image : rage_count",
       "final_score relu par gabarits de chiffres",
-      "rage_count relu par gabarits de chiffres",
-      "RC rejeté du vote (inférieur au RC du HUD 170) : 117",
       "somme exacte par gabarits de chiffres : Final Score 74657604797099 (1 combinaison exacte)",
       "lecture fusionnée (4 images)"
     ]
