@@ -1,21 +1,24 @@
 {
   "pc": "pc-lycee",
   "role": "renfort",
-  "passage": "2026-12-24T16:28:14Z",
+  "passage": "2026-12-24T18:01:08Z",
   "semaine": "2026-12-24",
   "traitees": 1,
   "ecartees_sans_mode": 2,
-  "uptime_h": 263.2,
-  "fin": "2026-12-24T16:34:38Z",
-  "passage_paris": "24/12 17:28",
+  "uptime_h": 264.9,
+  "fin": "2026-12-24T18:14:41Z",
+  "passage_paris": "24/12 19:01",
   "alertes": [
-    "disque : 3.2 Go libres (alerte sous 15 Go) ; purge auto : logs/ocr : 842 élément(s), 0.55 Go ; cache vidéos (urgence) : 1 élément(s), 0.61 Go",
-    "1 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)"
+    "disque : 3.0 Go libres (alerte sous 15 Go)",
+    "7 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
+    "NM4usogdiw4 : libellés ru inconnus ou écran Results absent (langue ru gérée) ; OCR rus absent de ce PC : lancer outils-pc\\0_demarrer.bat (aucun écran GB reconnu)",
+    "NegKacCDl98 : 429 / anti-bot YouTube (téléchargement : vérification « not a bot » (cookies refusés ou expirés ?)), reportée au prochain passage",
+    "429 / anti-bot YouTube : images arrêtées pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h)"
   ],
   "file_vue": 11,
-  "verrouillees": 8,
+  "verrouillees": 7,
   "laissees": 0,
   "raison_zero": null,
-  "en_attente_disque": 6,
-  "head": "c2f91444"
+  "en_attente_disque": 15,
+  "head": "3396f48a"
 }
