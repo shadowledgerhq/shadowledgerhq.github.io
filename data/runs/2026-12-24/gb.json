@@ -61,6 +61,50 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-24-E_rYv05YXUU",
+    "week": "2026-12-24",
+    "mode": "gb",
+    "channel_id": "UCQtYfW7nKdHB0GIVUfVhx4A",
+    "player": "WERAD",
+    "channel": "WERAD",
+    "video_id": "E_rYv05YXUU",
+    "video_ids": [
+      "E_rYv05YXUU"
+    ],
+    "published_at": "2026-12-24T17:13:21+01:00",
+    "lang": "en",
+    "score": {
+      "total": 222,
+      "runs": [
+        222
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 2,
+    "notes": "final_score relu par gabarits de chiffres; écart OCR zone/image : rage_count; rage_count relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 249337739563799 (1 combinaison exacte); lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 222); une seule run",
+    "runs_detail": [
+      {
+        "video_id": "E_rYv05YXUU",
+        "published_at": "2026-12-24T17:13:21+01:00",
+        "t": 228,
+        "stage": "여왕개미",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 249337739563799,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 4,
+        "element": "dark",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 93
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-24-sz8tSseG0Jw",
     "week": "2026-12-24",
     "mode": "gb",
@@ -83,7 +127,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 2,
+    "rank": 3,
     "notes": "écart OCR zone/image : player_score; final_score relu par gabarits de chiffres; écart OCR zone/image : final_score; écart OCR zone/image : rage_count; Final Score implausible écarté : 100989051; somme exacte par gabarits de chiffres : Final Score 100909051887716 (2 combinaisons exactes); lecture fusionnée (16 images); RC cohérent avec les dégâts (attendu ≈ 203); une seule run",
     "runs_detail": [
       {
@@ -127,7 +171,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 3,
+    "rank": 4,
     "notes": "publiée juste après le reset : semaine précédente ?; rage_count relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 21344819827945 (1 combinaison exacte); lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 175); une seule run",
     "runs_detail": [
       {
@@ -170,7 +214,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 4,
+    "rank": 5,
     "notes": "final_score relu par gabarits de chiffres; format non standard; RC rejeté du vote (inférieur au RC du HUD 145) : 13; RC rejeté du vote (inférieur au RC du HUD 145) : 6; RC rejeté du vote (inférieur au RC du HUD 145) : 2; Final Score implausible écarté : 1; écart OCR zone/image : player_score; rage_count relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 13703930342275 (1 combinaison exacte); lecture fusionnée (15 images); Final Score implausible écarté : 1, 13703930; RC discordant écarté : 161 (t=387); RC cohérent avec les dégâts (attendu ≈ 168); une seule run",
     "runs_detail": [
       {
@@ -188,48 +232,6 @@
         "element": "dark",
         "element_source": "titre",
         "hud_rage_count": 145
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-24-E_rYv05YXUU",
-    "week": "2026-12-24",
-    "mode": "gb",
-    "channel_id": "UCQtYfW7nKdHB0GIVUfVhx4A",
-    "player": "WERAD",
-    "channel": "WERAD",
-    "video_id": "E_rYv05YXUU",
-    "video_ids": [
-      "E_rYv05YXUU"
-    ],
-    "published_at": "2026-12-24T17:13:21+01:00",
-    "lang": "en",
-    "score": {
-      "total": 222,
-      "runs": [
-        222
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "score provisoire (titre) : 222RC; RC cohérent avec les dégâts (attendu ≈ 222); une seule run trouvée",
-    "runs_detail": [
-      {
-        "video_id": "E_rYv05YXUU",
-        "published_at": "2026-12-24T17:13:21+01:00",
-        "t": null,
-        "stage": null,
-        "team": null,
-        "score_source": "titre",
-        "exact": false,
-        "damage": 249000000000000,
-        "damage_exact": false,
-        "damage_lu": false,
-        "element": null,
-        "element_source": null
       }
     ]
   },
