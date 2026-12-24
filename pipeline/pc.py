@@ -53,6 +53,7 @@ import pc_prioritaires
 import pc_builds_auto
 import pc_cache
 import pc_disque
+import pc_langues
 import pc_fin
 import pc_pause
 import pc_rejets
@@ -902,7 +903,7 @@ class Git:
         workflow de fusion automatique la verse dans `main`), puis commit défait localement et fichiers retirés de l'arbre
         de travail. Aucun `pull` ni `rebase` : les résultats d'essai (`data/` modifié par `--no-git`) ne créent jamais de
         conflit. Le contenu arrive dans `main` ; le prochain `git pull` le récupère."""
-        self._run("add", chemin)
+        self._run("add", "--sparse", chemin)      # 24/12 : renfort allégé (images hors de son arbre)
         if not self._index_change(chemin):
             return False
         self._run("commit", "-m", message, "--", chemin)
@@ -927,7 +928,7 @@ class Git:
             chemins.append("docs/essais/ocr/libelles_inconnus")          # v24 : écrans de score à libellés inconnus
         if (Path(self.racine) / "docs" / "essais" / "composition" / "auto").exists():
             chemins.append("docs/essais/composition/auto")               # v33 : images de composition extraites (zones à définir)
-        self._run("add", *chemins)
+        self._run("add", "--sparse", *chemins)
         if not self._index_change(*chemins):
             if self.conflit_resolu:                      # v26 : fusion locale (conflit résolu) pas encore poussée
                 self._pousser_main()
@@ -1722,7 +1723,10 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
     journal, dormir = journal or (lambda m: None), dormir or (lambda s: None)
     alertes, jour = [], instant.astimezone(PARIS).date().isoformat()
     if passage in ("daily", "weekly", "builds") and getattr(outils, "executer", None) is subprocess.run:
-        alertes += pc_disque.controler(RACINE, (config or {}).get("pc"))      # 21/12 : espace libre + purge AVANT d'écrire (OSError 28 du 20/12)
+        alertes += pc_disque.controler(RACINE, (config or {}).get("pc"),      # 21/12 : espace libre + purge AVANT d'écrire (OSError 28 du 20/12)
+                                        renfort=bool(reseau and reseau.role == "renfort"))
+        images_cfg = ((config or {}).get("pc") or {}).get("images") or {}
+        alertes += pc_langues.assurer(images_cfg, images_cfg.get("tesseract"))      # 24/12 : `rus` jamais installé sur le lycée
     if git:
         git.tirer()
     if passage == "weekly" and planifie and git:
