@@ -1,0 +1,34 @@
+{
+  "spec": 1,
+  "video_id": "ZgvjmzmerXE",
+  "week": "2026-12-17",
+  "mode": "gb",
+  "gate": null,
+  "run_id": "gb-2026-12-17-ZgvjmzmerXE",
+  "runs": [
+    {
+      "run_index": 1,
+      "run_start_t": 242.0,
+      "run_end_t": 248.0,
+      "duration_s": 6.0,
+      "events": [
+        {
+          "t": 245.0,
+          "t_run": 3.0,
+          "hunter": "sjw",
+          "slot": "sjw_skill_1",
+          "skill_id": null,
+          "trigger": null,
+          "cooldown_read": 10.0,
+          "t_game": null,
+          "source": "hud-recharge",
+          "confidence": "a_verifier"
+        }
+      ],
+      "limites": [
+        "essais-precedents"
+      ],
+      "sans_hud_s": 2.0
+    }
+  ]
+}
