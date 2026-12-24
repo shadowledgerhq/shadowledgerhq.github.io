@@ -1,0 +1,85 @@
+{
+  "spec": 1,
+  "video_id": "E_rYv05YXUU",
+  "week": "2026-12-24",
+  "mode": "gb",
+  "gate": null,
+  "run_id": "gb-2026-12-24-E_rYv05YXUU",
+  "runs": [
+    {
+      "run_index": 1,
+      "run_start_t": 206.5,
+      "run_end_t": 223.0,
+      "duration_s": 16.5,
+      "events": [
+        {
+          "t": 208.5,
+          "t_run": 2.0,
+          "hunter": "inconnu",
+          "slot": "tag",
+          "skill_id": null,
+          "trigger": "inconnu",
+          "cooldown_read": null,
+          "t_game": null,
+          "source": "portrait",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 209.0,
+          "t_run": 2.5,
+          "hunter": "sjw",
+          "slot": "sjw_skill_2",
+          "skill_id": null,
+          "trigger": null,
+          "cooldown_read": 7.0,
+          "t_game": null,
+          "source": "hud-recharge",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 212.0,
+          "t_run": 5.5,
+          "hunter": "inconnu",
+          "slot": "skill_2",
+          "skill_id": null,
+          "trigger": null,
+          "cooldown_read": 10.0,
+          "t_game": null,
+          "source": "hud-recharge",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 213.5,
+          "t_run": 7.0,
+          "hunter": "sjw",
+          "slot": "sjw_skill_2",
+          "skill_id": null,
+          "trigger": null,
+          "cooldown_read": 12.0,
+          "t_game": null,
+          "source": "hud-recharge",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 221.5,
+          "t_run": 15.0,
+          "hunter": "inconnu",
+          "slot": "tag",
+          "skill_id": null,
+          "trigger": "inconnu",
+          "cooldown_read": null,
+          "t_game": null,
+          "source": "portrait",
+          "confidence": "a_verifier"
+        }
+      ],
+      "limites": [
+        "bornes-incertaines",
+        "essais-precedents",
+        "chasseurs-inconnus"
+      ],
+      "sans_hud_s": 6.5,
+      "recharges_entamees": 1
+    }
+  ]
+}
