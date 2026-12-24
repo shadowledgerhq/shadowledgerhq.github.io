@@ -1,24 +1,27 @@
 {
   "pc": "pc-lycee",
   "role": "renfort",
-  "passage": "2026-12-24T18:01:08Z",
+  "passage": "2026-12-24T22:00:37Z",
   "semaine": "2026-12-24",
-  "traitees": 1,
+  "traitees": 0,
   "ecartees_sans_mode": 2,
-  "uptime_h": 264.9,
-  "fin": "2026-12-24T18:14:41Z",
-  "passage_paris": "24/12 19:01",
+  "uptime_h": 268.8,
+  "fin": "2026-12-24T22:13:56Z",
+  "passage_paris": "24/12 23:00",
   "alertes": [
-    "disque : 3.0 Go libres (alerte sous 15 Go)",
+    "disque : 3.8 Go libres (alerte sous 15 Go) ; images de preuve retirées de ce PC (elles restent sur GitHub) ; hors dépôt : mises à jour Windows 19.0 Go, fichier d'échange 9.0 Go, Firefox 0.2 Go",
+    "régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s",
     "7 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
-    "NM4usogdiw4 : libellés ru inconnus ou écran Results absent (langue ru gérée) ; OCR rus absent de ce PC : lancer outils-pc\\0_demarrer.bat (aucun écran GB reconnu)",
-    "NegKacCDl98 : 429 / anti-bot YouTube (téléchargement : vérification « not a bot » (cookies refusés ou expirés ?)), reportée au prochain passage",
-    "429 / anti-bot YouTube : images arrêtées pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h)"
+    "régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s",
+    "4 vidéo(s) reportée(s) pour les images (limite 25)",
+    "1 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
+    "régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s",
+    "régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s"
   ],
-  "file_vue": 11,
-  "verrouillees": 7,
+  "file_vue": 7,
+  "verrouillees": 1,
   "laissees": 0,
   "raison_zero": null,
-  "en_attente_disque": 15,
-  "head": "3396f48a"
+  "en_attente_disque": 10,
+  "head": "148bb16f"
 }
