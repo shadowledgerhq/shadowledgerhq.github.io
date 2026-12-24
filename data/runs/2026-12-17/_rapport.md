@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-24 16:10 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-24 16:32 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -19,7 +19,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : RzOP_qBQji8 · Kalem · Results lu (251-254 s) · 410 RC sûr · dark
 - Résumé GB : ZgvjmzmerXE · Kalem · Results lu (249-253 s) · 410 RC sûr · dark
 
-- Semaine : 41 en cours (dont 4 pour le PC), 64 terminée(s), 273 rejetée(s)
+- Semaine : 40 en cours (dont 3 pour le PC), 65 terminée(s), 273 rejetée(s)
 - Classements : bot 19, gb 22, poc 4
 
 ## À vérifier (6)
@@ -27,7 +27,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - poc · Willian · 19000000 · DgJ9oZz6L_Y · palier du titre : rang prudent; dégâts du texte : information
 - poc · HS Retro Gaming · 4362165 · IgudiMPVIKc · palier : lu sur une seule image ou lectures différentes (animation ?)
 - gb · Willian · 204 · DgJ9oZz6L_Y · lecture fusionnée (5 images); contrôle sans Hunter Rank : Play Time illisible; contrôle sans Hunter Rank : Player's Score illisible; contrôle sans Hunter Rank : Hunter Rank lus non décroissants; RC cohérent avec les dégâts (attendu ≈ 203); une seule run trouvée
-- gb · El Monarca F2P  · 170 · jPHESmPiuXQ · bandes noires : zones recalées; final_score relu par gabarits de chiffres; RC rejeté du vote (inférieur au RC du HUD 16) : 8; RC lu par gabarits de chiffres (tesseract vide); rage_count relu par gabarits de chiffres; écart OCR zone/image : rage_count; lecture fusionnée (16 images); compteur animé; RC discordant écarté : 171 (t=390); contrôle sans Hunter Rank; RC cohérent avec les dégâts (attendu ≈ 169); une seule run; à vérifier : élément de la run non identifié
+- gb · El Monarca F2P  · 170 · jPHESmPiuXQ · bandes noires : zones recalées; final_score relu par gabarits de chiffres; RC rejeté du vote (inférieur au RC du HUD 16) : 8; RC lu par gabarits de chiffres (tesseract vide); rage_count relu par gabarits de chiffres; écart OCR zone/image : rage_count; RC rejeté du vote (inférieur au RC du HUD 138) : 8; lecture fusionnée (16 images); compteur animé; contrôle sans Hunter Rank; RC cohérent avec les dégâts (attendu ≈ 169); une seule run; à vérifier : élément de la run non identifié
 - gb · HS Retro Gaming · 27 · OYteO8qlvO0 · écart OCR zone/image : player_score; écart OCR zone/image : final_score; RC rejeté du vote (inférieur au RC du HUD 20) : 7; RC de la zone amputé du 1er chiffre : texte entier retenu; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; lecture fusionnée (5 images); conflit de lecture : hunter_rank_1; une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (titre : Ténèbres / Vent)
 
 ## Alertes boss
