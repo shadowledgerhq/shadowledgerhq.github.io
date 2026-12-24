@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-24 22:29 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-24 22:44 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -26,7 +26,6 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 ## À vérifier (2)
 - bot · Raksefon · 22.0 · Mn7FOktdS7A · score provisoire (description) : 22 sec; chrono incomplet : rang prudent; boss non contrôlé
 - gb · Willian · 204 · DgJ9oZz6L_Y · lecture fusionnée (5 images); contrôle sans Hunter Rank : Play Time illisible; contrôle sans Hunter Rank : Player's Score illisible; contrôle sans Hunter Rank : Hunter Rank lus non décroissants; RC cohérent avec les dégâts (attendu ≈ 203); une seule run trouvée
-- gb · El Monarca F2P  · 174 · jPHESmPiuXQ · bandes noires : zones recalées; rage_count relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 19503082503363 (1 combinaison exacte); lecture fusionnée (3 images); RC cohérent avec les dégâts (attendu ≈ 174); groupes inconnus : 2e run non additionnée (173, jPHESmPiuXQ); groupes inconnus : 2e run non additionnée (170, jPHESmPiuXQ); une seule run; à vérifier : 2 runs annoncées, 1 seule lue (RC 170 à 384 s + RC 173 à 400 s + RC 174 à 660 s)
 
 ## Alertes boss
 - bot : boss non contrôlé (< 3 vidéos)
@@ -34,7 +33,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - gb : J6GL7pEm0-Q boss différent (t E e)
 
 ## Personal Record seul (v30)
-- rien
+- S72UBlNiB7I : Personal Record seul : aucune run filmée
 
 ## Semaine BOT (titre S<n>-<w>)
 - rien

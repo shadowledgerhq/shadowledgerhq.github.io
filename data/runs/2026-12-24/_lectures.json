@@ -1153,6 +1153,68 @@
     "regles": 22,
     "bot_season_week": null,
     "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 237,
+    "stage": null,
+    "team": 1,
+    "score": 177,
+    "score_source": "record",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": false,
+      "damage_step": null,
+      "total_score": 42784036575231,
+      "total_score_affiche": 42784036575231,
+      "total_rage_count": 351,
+      "challenge_count": 2,
+      "time_left": "6d"
+    },
+    "notes": []
+  },
+  {
+    "video_id": "nP3zgzBMcCE",
+    "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
+    "channel_title": "Eden(이든)",
+    "published_at": "2026-12-24T10:34:10Z",
+    "lang": "ko",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 19210000000000,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 237,
+    "stage": null,
+    "team": 2,
+    "score": 174,
+    "score_source": "record",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": false,
+      "damage_step": 10000000000.0,
+      "total_score": 42784036575231,
+      "total_score_affiche": 42784036575231,
+      "total_rage_count": 351,
+      "challenge_count": 2,
+      "time_left": "6d"
+    },
+    "notes": []
+  },
+  {
+    "video_id": "nP3zgzBMcCE",
+    "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
+    "channel_title": "Eden(이든)",
+    "published_at": "2026-12-24T10:34:10Z",
+    "lang": "ko",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
     "damage": 19214284839609,
     "gate": null,
     "hunter_mode": null,
@@ -1281,12 +1343,6 @@
             40119119797,
             1
           ]
-        ],
-        "successor_score": [
-          [
-            0,
-            1
-          ]
         ]
       },
       "rc_images": 4,
@@ -1366,8 +1422,7 @@
             "hunter_rank_3": 410256437564,
             "hunter_rank_4": 271618916852,
             "hunter_rank_5": 233584485988,
-            "hunter_rank_6": 40119119797,
-            "successor_score": 0
+            "hunter_rank_6": 40119119797
           }
         ],
         [
@@ -1382,82 +1437,13 @@
         ]
       ],
       "t_debut": 219,
-      "t_fin": 222,
-      "rc_texte": [
-        174
-      ]
+      "t_fin": 222
     },
     "notes": [
       "rage_count relu par gabarits de chiffres",
       "final_score relu par gabarits de chiffres",
       "écart OCR zone/image : rage_count",
       "lecture fusionnée (4 images)"
-    ]
-  },
-  {
-    "video_id": "nP3zgzBMcCE",
-    "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
-    "channel_title": "Eden(이든)",
-    "published_at": "2026-12-24T10:34:10Z",
-    "lang": "ko",
-    "mode": "gb",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": 23960000000000,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 237,
-    "stage": null,
-    "team": 1,
-    "score": 177,
-    "score_source": "record",
-    "exact": true,
-    "confidence": "sur",
-    "detail": {
-      "damage_exact": false,
-      "damage_step": 10000000000.0,
-      "total_score": null,
-      "total_score_affiche": 42784036575231,
-      "total_rage_count": 351,
-      "challenge_count": 2,
-      "time_left": "6d"
-    },
-    "notes": [
-      "contrôle Personal Record : Total Score 42784036575231 incohérent avec les dégâts des groupes"
-    ]
-  },
-  {
-    "video_id": "nP3zgzBMcCE",
-    "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
-    "channel_title": "Eden(이든)",
-    "published_at": "2026-12-24T10:34:10Z",
-    "lang": "ko",
-    "mode": "gb",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": 19210000000000,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 237,
-    "stage": null,
-    "team": 2,
-    "score": 174,
-    "score_source": "record",
-    "exact": true,
-    "confidence": "sur",
-    "detail": {
-      "damage_exact": false,
-      "damage_step": 10000000000.0,
-      "total_score": null,
-      "total_score_affiche": 42784036575231,
-      "total_rage_count": 351,
-      "challenge_count": 2,
-      "time_left": "6d"
-    },
-    "notes": [
-      "contrôle Personal Record : Total Score 42784036575231 incohérent avec les dégâts des groupes"
     ]
   },
   {

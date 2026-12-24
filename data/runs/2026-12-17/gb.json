@@ -25,7 +25,7 @@
     "exact": true,
     "confidence": "sur",
     "rank": 1,
-    "notes": "écart OCR zone/image : player_score; écart OCR zone/image : play_time; final_score relu par gabarits de chiffres; rage_count relu par gabarits de chiffres; écart OCR zone/image : final_score; écart OCR zone/image : rage_count; somme exacte par gabarits de chiffres : Final Score 237175133200541 (4 combinaisons exactes); lecture fusionnée (7 images); compteur animé; RC cohérent avec les dégâts (attendu ≈ 221); Final Score implausible écarté : 3, 5, 101417731; somme exacte par gabarits de chiffres : Final Score 101417731523778 (1 combinaison exacte); lecture fusionnée (16 images); RC discordant écarté : 8 (t=232); RC cohérent avec les dégâts (attendu ≈ 203); groupes inconnus : 2e run non additionnée (194, c-ClT29vmHE); élément associé titre + chasseurs",
+    "notes": "écart OCR zone/image : player_score; écart OCR zone/image : play_time; final_score relu par gabarits de chiffres; rage_count relu par gabarits de chiffres; écart OCR zone/image : final_score; écart OCR zone/image : rage_count; somme exacte par gabarits de chiffres : Final Score 237175133200541 (4 combinaisons exactes); lecture fusionnée (7 images); compteur animé; RC cohérent avec les dégâts (attendu ≈ 221); Final Score implausible écarté : 3, 5, 101417731; somme exacte par gabarits de chiffres : Final Score 101417731523778 (1 combinaison exacte); lecture fusionnée (16 images); RC discordant écarté : 8 (t=232); RC cohérent avec les dégâts (attendu ≈ 203); groupes inconnus : 2e run non additionnée (195, PTZ01Jn55k0); élément associé titre + chasseurs",
     "runs_detail": [
       {
         "video_id": "xtCP8sFU-sA",
@@ -1183,50 +1183,6 @@
         "damage_images": 3,
         "element": "light",
         "element_source": "chapitre"
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-17-jPHESmPiuXQ",
-    "week": "2026-12-17",
-    "mode": "gb",
-    "channel_id": "UC7_M4cwu-cBQWEvXPXTedMQ",
-    "player": "El Monarca F2P ",
-    "channel": "El Monarca F2P ",
-    "video_id": "jPHESmPiuXQ",
-    "video_ids": [
-      "jPHESmPiuXQ"
-    ],
-    "published_at": "2026-12-23T09:08:01+01:00",
-    "lang": "es",
-    "score": {
-      "total": 174,
-      "runs": [
-        174
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "debut-fin",
-    "exact": true,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "bandes noires : zones recalées; rage_count relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 19503082503363 (1 combinaison exacte); lecture fusionnée (3 images); RC cohérent avec les dégâts (attendu ≈ 174); groupes inconnus : 2e run non additionnée (173, jPHESmPiuXQ); groupes inconnus : 2e run non additionnée (170, jPHESmPiuXQ); une seule run; à vérifier : 2 runs annoncées, 1 seule lue (RC 170 à 384 s + RC 173 à 400 s + RC 174 à 660 s)",
-    "runs_detail": [
-      {
-        "video_id": "jPHESmPiuXQ",
-        "published_at": "2026-12-23T09:08:01+01:00",
-        "t": 660,
-        "stage": "Hormiga reina",
-        "team": null,
-        "score_source": "debut-fin",
-        "exact": true,
-        "damage": 19503082503363,
-        "damage_exact": true,
-        "damage_lu": true,
-        "damage_images": 3,
-        "element": "dark",
-        "element_source": "ecran",
-        "hud_rage_count": 154
       }
     ]
   }
