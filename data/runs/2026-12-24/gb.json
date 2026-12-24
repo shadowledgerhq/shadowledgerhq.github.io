@@ -25,7 +25,7 @@
     "exact": true,
     "confidence": "sur",
     "rank": 1,
-    "notes": "RC lu par gabarits de chiffres (tesseract vide); final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 23569751735622 (1 combinaison exacte); lecture fusionnée (5 images); RC cohérent avec les dégâts (attendu ≈ 177); groupe 1 : Personal Record 2 défis, Total Score 42784036575231 = somme exacte des 2 runs; rage_count relu par gabarits de chiffres; écart OCR zone/image : rage_count; lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 174); groupe 2 : Personal Record 2 défis, Total Score 42784036575231 = somme exacte des 2 runs",
+    "notes": "RC lu par gabarits de chiffres (tesseract vide); final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 23569751735622 (1 combinaison exacte); lecture fusionnée (5 images); RC cohérent avec les dégâts (attendu ≈ 178); groupe 1 : Personal Record 2 défis, Total Score 42784036575231 = somme exacte des 2 runs; rage_count relu par gabarits de chiffres; écart OCR zone/image : rage_count; lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 174); groupe 2 : Personal Record 2 défis, Total Score 42784036575231 = somme exacte des 2 runs",
     "runs_detail": [
       {
         "video_id": "c9cCVw5wUK0",
@@ -255,6 +255,48 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-24--wqIHv7OzyE",
+    "week": "2026-12-24",
+    "mode": "gb",
+    "channel_id": "UCkLBHBaIjBkSPu2M45s0LsA",
+    "player": "Willian",
+    "channel": "Willian",
+    "video_id": "-wqIHv7OzyE",
+    "video_ids": [
+      "-wqIHv7OzyE"
+    ],
+    "published_at": "2026-12-24T23:19:29+01:00",
+    "lang": "en",
+    "score": {
+      "total": 222,
+      "runs": [
+        222
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "titre",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "score provisoire (titre) : 222RC; autres candidats : RC 245, 204RC, RC 104; RC cohérent avec les dégâts (attendu ≈ 222); une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (chapitres : Ténèbres / Eau ; titre : Ténèbres / Eau)",
+    "runs_detail": [
+      {
+        "video_id": "-wqIHv7OzyE",
+        "published_at": "2026-12-24T23:19:29+01:00",
+        "t": null,
+        "stage": null,
+        "team": null,
+        "score_source": "titre",
+        "exact": false,
+        "damage": 245000000000000,
+        "damage_exact": false,
+        "damage_lu": false,
+        "element": null,
+        "element_source": null
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-24-IxSH6hHvgnM",
     "week": "2026-12-24",
     "mode": "gb",
@@ -295,6 +337,48 @@
         "element": "water",
         "element_source": "titre",
         "hud_rage_count": 149
+      }
+    ]
+  },
+  {
+    "run_id": "gb-2026-12-24-IL-Dh1MINpw",
+    "week": "2026-12-24",
+    "mode": "gb",
+    "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
+    "player": "SNG",
+    "channel": "SNG",
+    "video_id": "IL-Dh1MINpw",
+    "video_ids": [
+      "IL-Dh1MINpw"
+    ],
+    "published_at": "2026-12-24T22:31:24+01:00",
+    "lang": "en",
+    "score": {
+      "total": 192,
+      "runs": [
+        192
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "titre",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "score provisoire (titre) : RC: 192; une seule run trouvée",
+    "runs_detail": [
+      {
+        "video_id": "IL-Dh1MINpw",
+        "published_at": "2026-12-24T22:31:24+01:00",
+        "t": null,
+        "stage": null,
+        "team": null,
+        "score_source": "titre",
+        "exact": false,
+        "damage": null,
+        "damage_exact": null,
+        "damage_lu": false,
+        "element": null,
+        "element_source": null
       }
     ]
   },
