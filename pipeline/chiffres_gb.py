@@ -32,6 +32,7 @@ CHAMPS = {"joueur": "player_score", "successeur": "successor_score", "final": "f
           **{f"rang_{k}": f"hunter_rank_{k}" for k in range(1, 7)}}
 _cache = {}
 
+PORTRAIT_SUCCESSEUR = 0.3      # part gauche de la zone Successor occupée par le portrait
 
 def _cv():
     try:
@@ -327,6 +328,9 @@ def candidats_image(png, config, successeur=False, cadre=None, mode="bords", tpl
             if nom.startswith("rang_"):      # 21/12 : zone élargie à gauche : la colonne glisse à l'animation et sur téléphone, 1er chiffre coupé
                 large = img[max(0, int(y * H)):int((y + h) * H), max(0, int((x - DEBORD * l) * W)):int((x + l) * W)]
                 vals = sorted(set(vals) | set(lire_nombre(large, tpl)))
+            if nom == "successeur":      # 24/12 (SNG 3KMIQhfvYmg) : les flammes du portrait à gauche font perdre la tête (« 15,4 ») : moitié droite relue
+                droite = img[max(0, int(y * H)):int((y + h) * H), max(0, int((x + PORTRAIT_SUCCESSEUR * l) * W)):int((x + l) * W)]
+                vals = sorted(set(vals) | set(lire_nombre(droite, tpl)))
             if vals:
                 sortie[CHAMPS[nom]] = vals
         return sortie
