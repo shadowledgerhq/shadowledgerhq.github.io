@@ -29902,26 +29902,39 @@
     "first_seen": "2026-12-23",
     "updated_at": "2026-12-24",
     "last_tri": 4,
-    "status": "en_cours",
+    "status": "termine",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "relecture": "2026-12-24",
     "relecture_manuelle": 23,
     "pc": {
-      "results_lus": [],
-      "palier_suite": [],
-      "tri3": "a_faire",
-      "tri4": "a_faire",
-      "fenetres": [
+      "results_lus": [
         [
-          405,
-          864
+          864,
+          872
         ]
       ],
-      "tri2": "fait"
+      "palier_suite": [],
+      "tri3": "fait",
+      "tri4": "inutile",
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "ecran_jeu": true,
+      "hud_suite": [],
+      "bot_suite": [],
+      "fin_dense": true,
+      "hud_amont": [
+        384,
+        400,
+        666
+      ],
+      "date": "2026-12-24"
     }
   },
   "xsTjqg19yDg": {
@@ -31360,7 +31373,10 @@
       "gb"
     ],
     "pc_needed": true,
-    "regles": 22
+    "regles": 22,
+    "pc": {
+      "tri2": "fait"
+    }
   },
   "NegKacCDl98": {
     "week": "2026-12-24",
