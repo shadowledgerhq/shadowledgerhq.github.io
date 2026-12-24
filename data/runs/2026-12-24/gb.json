@@ -1,5 +1,93 @@
 [
   {
+    "run_id": "gb-2026-12-24-sz8tSseG0Jw",
+    "week": "2026-12-24",
+    "mode": "gb",
+    "channel_id": "UCuKvtm3f62VN1_katl-WtsA",
+    "player": "Ahmad1195",
+    "channel": "Ahmad1195",
+    "video_id": "sz8tSseG0Jw",
+    "video_ids": [
+      "sz8tSseG0Jw"
+    ],
+    "published_at": "2026-12-24T13:38:34+01:00",
+    "lang": "en",
+    "score": {
+      "total": 203,
+      "runs": [
+        203
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 1,
+    "notes": "écart OCR zone/image : player_score; final_score relu par gabarits de chiffres; écart OCR zone/image : final_score; écart OCR zone/image : rage_count; Final Score implausible écarté : 100989051; somme exacte par gabarits de chiffres : Final Score 100909051887716 (2 combinaisons exactes); lecture fusionnée (16 images); RC cohérent avec les dégâts (attendu ≈ 203); une seule run",
+    "runs_detail": [
+      {
+        "video_id": "sz8tSseG0Jw",
+        "published_at": "2026-12-24T13:38:34+01:00",
+        "t": 230,
+        "stage": "Queen Ant",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 100909051887716,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 11,
+        "element": "water",
+        "element_source": "titre",
+        "hud_rage_count": 177
+      }
+    ]
+  },
+  {
+    "run_id": "gb-2026-12-24-c9cCVw5wUK0",
+    "week": "2026-12-24",
+    "mode": "gb",
+    "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
+    "player": "Eden(이든)",
+    "channel": "Eden(이든)",
+    "video_id": "c9cCVw5wUK0",
+    "video_ids": [
+      "c9cCVw5wUK0"
+    ],
+    "published_at": "2026-12-24T11:28:40+01:00",
+    "lang": "ko",
+    "score": {
+      "total": 177,
+      "runs": [
+        177
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 2,
+    "notes": "RC lu par gabarits de chiffres (tesseract vide); final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 23569751735622 (1 combinaison exacte); lecture fusionnée (5 images); RC cohérent avec les dégâts (attendu ≈ 177); une seule run",
+    "runs_detail": [
+      {
+        "video_id": "c9cCVw5wUK0",
+        "published_at": "2026-12-24T11:28:40+01:00",
+        "t": 221,
+        "stage": "여왕개미",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 23569751735622,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 5,
+        "element": "dark",
+        "element_source": "ecran",
+        "hud_rage_count": 154
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-24-2UUKUVWqgDo",
     "week": "2026-12-24",
     "mode": "gb",
@@ -22,8 +110,8 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 1,
-    "notes": "publiée juste après le reset : semaine précédente ?; rage_count relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 21344819827945 (1 combinaison exacte); lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 175); une seule run; boss non contrôlé",
+    "rank": 3,
+    "notes": "publiée juste après le reset : semaine précédente ?; rage_count relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 21344819827945 (1 combinaison exacte); lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 175); une seule run",
     "runs_detail": [
       {
         "video_id": "2UUKUVWqgDo",
@@ -39,50 +127,6 @@
         "damage_images": 4,
         "element": "dark",
         "element_source": "titre+ecran"
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-24-sz8tSseG0Jw",
-    "week": "2026-12-24",
-    "mode": "gb",
-    "channel_id": "UCuKvtm3f62VN1_katl-WtsA",
-    "player": "Ahmad1195",
-    "channel": "Ahmad1195",
-    "video_id": "sz8tSseG0Jw",
-    "video_ids": [
-      "sz8tSseG0Jw"
-    ],
-    "published_at": "2026-12-24T13:38:34+01:00",
-    "lang": "en",
-    "score": {
-      "total": 203,
-      "runs": [
-        203
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "debut-fin",
-    "exact": true,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "écart OCR zone/image : player_score; final_score relu par gabarits de chiffres; écart OCR zone/image : final_score; écart OCR zone/image : rage_count; Final Score implausible écarté : 100989051; somme exacte par gabarits de chiffres : Final Score 100909051887716 (2 combinaisons exactes); lecture fusionnée (16 images); RC cohérent avec les dégâts (attendu ≈ 203); une seule run; à vérifier : élément de la run non identifié; boss non contrôlé",
-    "runs_detail": [
-      {
-        "video_id": "sz8tSseG0Jw",
-        "published_at": "2026-12-24T13:38:34+01:00",
-        "t": 230,
-        "stage": "Queen Ant",
-        "team": null,
-        "score_source": "debut-fin",
-        "exact": true,
-        "damage": 100909051887716,
-        "damage_exact": true,
-        "damage_lu": true,
-        "damage_images": 11,
-        "element": null,
-        "element_source": null,
-        "hud_rage_count": 177
       }
     ]
   },
@@ -110,7 +154,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "publiée juste après le reset : semaine précédente ?; score provisoire (titre) : 203 RC; une seule run trouvée; boss non contrôlé",
+    "notes": "publiée juste après le reset : semaine précédente ?; score provisoire (titre) : 203 RC; une seule run trouvée",
     "runs_detail": [
       {
         "video_id": "IxSH6hHvgnM",
@@ -126,50 +170,6 @@
         "element": null,
         "element_source": null,
         "hud_rage_count": 149
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-24-c9cCVw5wUK0",
-    "week": "2026-12-24",
-    "mode": "gb",
-    "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
-    "player": "Eden(이든)",
-    "channel": "Eden(이든)",
-    "video_id": "c9cCVw5wUK0",
-    "video_ids": [
-      "c9cCVw5wUK0"
-    ],
-    "published_at": "2026-12-24T11:28:40+01:00",
-    "lang": "ko",
-    "score": {
-      "total": 177,
-      "runs": [
-        177
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "RC lu par gabarits de chiffres (tesseract vide); final_score relu par gabarits de chiffres; RC rejeté du vote (tronqué par rapport au titre) : 77; somme exacte par gabarits de chiffres : Final Score 23569751735622 (1 combinaison exacte); lecture fusionnée (5 images); conflit de lecture : successor_score; RC cohérent avec les dégâts (attendu ≈ 177); une seule run trouvée; boss non contrôlé",
-    "runs_detail": [
-      {
-        "video_id": "c9cCVw5wUK0",
-        "published_at": "2026-12-24T11:28:40+01:00",
-        "t": 221,
-        "stage": "여왕개미",
-        "team": null,
-        "score_source": "debut-fin",
-        "exact": false,
-        "damage": 23569751735622,
-        "damage_exact": true,
-        "damage_lu": true,
-        "damage_images": 5,
-        "element": "dark",
-        "element_source": "ecran",
-        "hud_rage_count": 154
       }
     ]
   },
@@ -197,7 +197,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "format non standard; RC rejeté du vote (inférieur au RC du HUD 145) : 13; RC rejeté du vote (inférieur au RC du HUD 145) : 6; RC rejeté du vote (inférieur au RC du HUD 145) : 2; Final Score implausible écarté : 1; lecture fusionnée (15 images); contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); une seule run trouvée; boss non contrôlé",
+    "notes": "format non standard; RC rejeté du vote (inférieur au RC du HUD 145) : 13; RC rejeté du vote (inférieur au RC du HUD 145) : 6; RC rejeté du vote (inférieur au RC du HUD 145) : 2; Final Score implausible écarté : 1; lecture fusionnée (15 images); contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); boss différent : . CQ; une seule run trouvée",
     "runs_detail": [
       {
         "video_id": "mTG81dHwgjM",

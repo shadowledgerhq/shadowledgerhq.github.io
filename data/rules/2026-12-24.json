@@ -1,7 +1,20 @@
 {
   "week": "2026-12-24",
   "modes": {
-    "poc": null,
+    "poc": {
+      "successor": true,
+      "deduit": {
+        "source": "écrans",
+        "video_ids": [
+          "9WnsCk8d0JI"
+        ],
+        "elements": {
+          "successor": true
+        },
+        "date": "2026-12-24"
+      },
+      "source": "écrans"
+    },
     "bot": {
       "sjw": true,
       "deduit": {
@@ -23,6 +36,7 @@
         "source": "écrans",
         "video_ids": [
           "2UUKUVWqgDo",
+          "c9cCVw5wUK0",
           "nP3zgzBMcCE",
           "sz8tSseG0Jw"
         ],

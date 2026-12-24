@@ -13,29 +13,34 @@
     "published_at": "2026-12-24T14:43:55+01:00",
     "lang": "en",
     "score": {
-      "total": 16000000,
-      "runs": [],
+      "total": 16717574,
+      "runs": [
+        13044006801310
+      ],
       "unit": "rank_score"
     },
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "palier du titre : rang prudent",
+    "score_source": "video-complete",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 1,
+    "notes": "Goal Progress recalculé sur les équipes",
     "runs_detail": [
       {
         "video_id": "9WnsCk8d0JI",
         "published_at": "2026-12-24T14:43:55+01:00",
-        "t": null,
+        "t": 351,
         "stage": null,
-        "team": null,
-        "score_source": "titre",
-        "exact": false,
+        "team": 1,
+        "score_source": "video-complete",
+        "exact": true,
         "tier": 17,
-        "total_contribution": null,
-        "goal_progress": null,
-        "team_pct": null,
-        "play_time": null,
+        "total_contribution": 13044006801310,
+        "goal_progress": 71.75,
+        "team_pct": [
+          40.26,
+          31.49
+        ],
+        "play_time": "02:00",
         "element": null,
         "element_source": null
       }
