@@ -1,4 +1,8 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-25 00:28 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-25 00:38 (Paris)
+
+Dernier passage du PC (`_rapport_pc.md`, recopié) :
+
+## Passage pc-daily — 2026-12-25 00:00 (Paris)
 
 - Top 10 couvert : oui (0 vidéo candidate au top 10 restante)
 - **Passage complet : oui**
@@ -31,13 +35,4 @@
 - rien
 
 ## Erreurs et alertes
-- langues OCR installées automatiquement : rus
-- régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
-- 1 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
-- régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
-- 9 vidéo(s) reportée(s) pour les images (limite 25)
-- NegKacCDl98 : libellés ru inconnus ou écran Results absent (langue ru gérée) (aucun écran GB reconnu)
-- régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
-- régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
-- semaine 2026-12-17 : 38 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
-- 10 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- rien
