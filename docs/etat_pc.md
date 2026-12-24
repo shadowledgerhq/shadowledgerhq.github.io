@@ -2,7 +2,7 @@
 
 **À corriger :** pc lycée : YouTube bloque (anti-bot) : NegKacCDl98 : 429 / anti-bot YouTube (téléchargement ; pc boulot : YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 2 v
 
-_Mis à jour le 24/12 22:01 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 24/12 22:31 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
 - Dernière activité : 24/12 16:00 (il y a 6 h)
@@ -21,14 +21,14 @@ _Mis à jour le 24/12 22:01 (Paris). Page automatique : ne pas modifier. Guide :
   - YouTube bloque (anti-bot) : 429 / anti-bot YouTube : images arrêtées pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h)
 
 ## pc boulot (renfort)
-- Dernière activité : 24/12 22:00 (il y a 0 min)
+- Dernière activité : 24/12 22:00 (il y a 30 min)
 - Prochain passage attendu : 25/12 08:00 (Paris)
-- Dernier passage : début 24/12 22:00, fin 24/12 22:00 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 0 ; lues 0 — rien lu : INCOHÉRENT : file vue 0 mais 14 vidéo(s) en attente sur le disque du PC (dépôt pas à jour, passage arrêté tôt ou règle de file ?)
+- Dernier passage : début 24/12 22:00, fin 24/12 22:30 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 18 ; lues 3 ; prises par un autre PC 3
 - Erreurs du dernier passage :
   - YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
 
 ## Verrous
-- Vidéos en cours de lecture maintenant : 1
+- Vidéos en cours de lecture maintenant : 0
 - Verrous bloqués (PC éteint en route) : 1 (wd8iuq_2iRw) : ils se libèrent seuls.
-- Jeton YouTube : pc-boulot (en_cours)
+- Jeton YouTube : libre
