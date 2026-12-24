@@ -557,12 +557,27 @@ def balayer_palier(vid, meta, outils, config, chemin, tmp, duree_s, langs, journ
     return lectures, n, trouves
 
 
-def balayer_results(vid, meta, outils, config, chemin, tmp, duree_s, langs, journal, ocr_debug, source, pas=3):
+def balayer_fenetres(vid, meta, outils, config, chemin, tmp, fenetres, duree_s, langs, journal, ocr_debug, source, pas):
+    """24/12 (jPHESmPiuXQ) : balaie les seules `fenetres` [[début, fin], …] et continue APRÈS chaque écran Results trouvé (un 2e combat de
+    la vidéo, alors que `balayer_results` s'arrête au 1er écran et ne tourne que sans aucun Results). Retourne (lectures, nombre d'images)."""
+    lectures, total = [], 0
+    for debut, fin_f in fenetres:
+        t0, fin_f = debut, min(fin_f, duree_s)
+        while t0 < fin_f:
+            trouvees, n, t = balayer_results(vid, meta, outils, config, chemin, tmp, fin_f, langs, journal, ocr_debug, source, pas=pas, debut_s=t0)
+            lectures, total = lectures + trouvees, total + n
+            if t is None:
+                break
+            t0 = max([t] + [(l.get("detail") or {}).get("t_fin", l.get("t") or 0) for l in trouvees]) + pas
+    return lectures, total
+
+
+def balayer_results(vid, meta, outils, config, chemin, tmp, duree_s, langs, journal, ocr_debug, source, pas=3, debut_s=0):
     """v56 : balayage de rattrapage de TOUTE la vidéo à 1 image / `pas` s quand aucun écran Results n'a été trouvé (`pc_fin.balayage_requis`).
     Dès qu'une image est reconnue comme Results, `lire_results_gb` lit toutes ses images voisines (1 image/s, comme d'habitude) ; le vote
     et les contrôles sont ceux de la fusion existante. Retourne (lectures, nombre d'images, t de la 1re image Results | None)."""
     cfg, st, n = config["pc"]["images"], {"candidates": 0, "lentes": 0}, 0
-    for t, png in outils.images(chemin, [(0, int(duree_s), pas)], tmp, prefixe="b_"):
+    for t, png in outils.images(chemin, [(int(debut_s), int(duree_s), pas)], tmp, prefixe="b_"):
         n += 1
         texte = _ocr_image(outils, png, langs, cfg, st, complet=True)
         _garder(ocr_debug, vid, "balayage", t, texte, png)

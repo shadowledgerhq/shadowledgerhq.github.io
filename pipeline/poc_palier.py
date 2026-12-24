@@ -10,6 +10,7 @@ départagent les variantes d'OCR et décident du `sûr`.
 `outils` : `dimensions(png)`, `boites(png)`, `recadrer_px(png, x, y, largeur, hauteur, echelle, seuil)`, `ocr(png, langues, psm, timeout, extra)`
 (`pc.Outils`)."""
 import re
+import tempfile
 import statistics
 from itertools import product
 from pathlib import Path
@@ -186,15 +187,22 @@ def repere(mots, largeur_img, hauteur_img=None):
     contribs = [m for m in gauche if m[0].lower().startswith(("contri", "contr1"))]
     echelles = [m[3] / REF_CONTRIBUTION for m in contribs if m[0].lower().startswith("contribution")] + \
                [m[3] / LARGEUR_ROLE[r] for r, m in nommes if r in LARGEUR_ROLE and m[0].isascii()]
+    par_hauteur = False
     if not echelles and hauteur_img and nommes:      # v46 : libellés coréens (largeurs de mots non étalonnées) : la mise en page suit la hauteur de la vidéo
-        echelles = [hauteur_img / REF_HAUTEUR]
+        echelles, par_hauteur = [hauteur_img / REF_HAUTEUR], True
     if not echelles:
         return None
-    u = max(0.3, statistics.median(echelles))
+    u_mots = max(0.3, statistics.median(echelles))
     meilleur = None
     for nom, decal in DECALAGES.items():
         if nom == "standard" and any(r == "successor" for r, _ in nommes):
             continue
+        u = u_mots
+        if par_hauteur:          # 24/12 (DgJ9oZz6L_Y, coréen) : interface plus grande que la référence à cette hauteur : l'unité est
+            ratios = [(b[2] - a[2]) / (decal[rb] - decal[ra]) for ra, a in nommes for rb, b in nommes      # mesurée entre les libellés
+                      if ra in decal and rb in decal and decal[rb] - decal[ra] > 0]
+            if ratios and 0.75 * u_mots < statistics.median(ratios) < 1.35 * u_mots:
+                u = statistics.median(ratios)
         implicites = [m[2] - decal[r] * u for r, m in nommes if r in decal]
         if not implicites:
             continue
@@ -212,10 +220,10 @@ def repere(mots, largeur_img, hauteur_img=None):
             continue
         ecart = statistics.pstdev(tous)
         if meilleur is None or ecart < meilleur[0] - 1e-6 or (abs(ecart - meilleur[0]) < 1e-6 and nom == "successeur"):
-            meilleur = (ecart, nom, statistics.median(tous))
-    if meilleur is None or meilleur[0] > 14 * u:
+            meilleur = (ecart, nom, statistics.median(tous), u)
+    if meilleur is None or meilleur[0] > 14 * meilleur[3]:
         return None
-    _, nom, y_p = meilleur
+    _, nom, y_p, u = meilleur
     lefts = [m[1] for _, m in nommes]
     x_l = statistics.median(lefts) if lefts else min(m[1] for m in contribs) - 72 * u
     return nom, x_l, y_p, u
@@ -225,6 +233,11 @@ def _ligne_team(mots, hauteur_image, largeur_image=None):
     """(mots Team, y de la ligne) lus sur la ligne du bas, ou None. Team 2 est à 249 unités de Team 1 ; un seul mot lu suffit."""
     c = [m for m in mots if re.fullmatch(r"(?i)team\s*[12]?|[12]\s*팀", m[0]) and m[2] > 0.55 * hauteur_image
          and (not largeur_image or not m[0].endswith("팀") or m[1] < 0.72 * largeur_image)]      # v46 : « 2팀 도전 » (bouton, à droite) écarté
+    if not c and any(re.search(r"[가-힣]", m[0]) for m in mots):
+        # 24/12 (DgJ9oZz6L_Y) : « 1팀 » / « 2팀 » lus « 18 » / « 28 » ; acceptés seulement suivis d'un pourcentage sur la même ligne
+        c = [(m[0][0] + "팀", *m[1:]) for m in mots if m[0] in ("18", "28") and m[2] > 0.55 * hauteur_image
+             and (not largeur_image or m[1] < 0.72 * largeur_image)
+             and any("%" in n[0] and abs(n[2] - m[2]) < 20 and 0 < n[1] - m[1] < 120 for n in mots)]
     if not c:
         return None
     c.sort(key=lambda m: m[1])
@@ -249,6 +262,26 @@ def _un_nombre(textes, elargi=False):
 # --- lecture d'une image ------------------------------------------------------------------------
 
 def lire(outils, png, texte=None):
+    """`_lire`, et si rien n'est trouvé sur un écran à deux « RESULT » superposés (montage du créateur, 24/12 DgJ9oZz6L_Y : la vignette
+    d'un autre essai brouille les ancres), une 2e lecture avec la zone de la vignette noircie (haut droit : le grand écran garde sa
+    colonne gauche et son bloc du bas). Les contrôles (somme exacte) restent les mêmes."""
+    e = _lire(outils, png, texte)
+    if e or not detecter(texte):
+        return e
+    try:
+        from PIL import Image, ImageDraw
+        with Image.open(png) as im:
+            img = im.convert("RGB")
+        ImageDraw.Draw(img).rectangle([int(img.width * 0.345), 0, img.width, int(img.height * 0.69)], fill=0)
+        with tempfile.TemporaryDirectory() as tmp:
+            masque = Path(tmp) / "masque.png"
+            img.save(masque)
+            return _lire(outils, str(masque), texte)
+    except (ImportError, OSError):
+        return e
+
+
+def _lire(outils, png, texte=None):
     """Valeurs de l'écran de palier : dict (None = illisible) ; {} si les libellés ne sont pas trouvés. Ne décide rien : `controles`."""
     taille = outils.dimensions(png)
     if not taille:

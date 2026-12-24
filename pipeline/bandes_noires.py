@@ -54,6 +54,10 @@ def cadre_utile(img):
 
 
 MARGE = 0.012                     # élargissement horizontal (fraction de l'image) de chaque côté, sauf compteurs
+# 24/12 (jPHESmPiuXQ, El Monarca) : bande noire à gauche en plus du haut/bas, l'interface est décalée d'environ 4 % vers la droite et la fin
+# des grands nombres de la colonne de gauche sortait de la zone (« 13.849.624.69 ») : ces zones sont élargies vers la droite.
+MARGE_DROITE = 0.045
+COLONNE_GAUCHE = {"joueur", "rang_1", "rang_2", "rang_3", "rang_4", "rang_5", "rang_6"}
 SANS_MARGE = {"rage", "hud_rage", "g1_rc", "g2_rc", "challenge", "total_rage"}     # compteur court collé à un grand nombre
 
 
@@ -78,5 +82,7 @@ def recaler(zone, cadre, nom=None, mode="bords"):
     l2 = l * ch
     marge = 0 if nom in SANS_MARGE else MARGE
     x2, l2 = max(0.0, x2 - marge), l2 + 2 * marge
+    if ancrage == "gauche" and nom in COLONNE_GAUCHE:
+        l2 += MARGE_DROITE
     l2 = min(l2, 1 - x2)
     return [round(x2, 4), round(cy + y * ch, 4), round(l2, 4), round(h * ch, 4)]
