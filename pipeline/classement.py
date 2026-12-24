@@ -285,6 +285,9 @@ def ligne_joueur(runs_j, cle, config):
         utiles = utiles + [r for r in runs_j if (r.get("detail") or {}).get("fallback_titre") and r["video_id"] not in vids and r not in utiles]
         # 23/12 (3KMIQhfvYmg « RC: 405 » = 196 sûr + 209 non exact) : un autre écran Results de la MÊME vidéo (> 60 s d'écart) est une 2e run,
         utiles = utiles + [r for r in runs_j if r not in utiles and _autre_results(r, exactes)]     # même non exacte : jamais masquée
+        # 24/12 (Kalem ZgvjmzmerXE) : 2e run d'une AUTRE vidéo, AUTRE élément, dégâts exacts lus au Results mais non `sûre` : jamais masquée
+        utiles = utiles + [r for r in runs_j if r not in utiles and (r.get("detail") or {}).get("damage_exact")
+                           and all(r["video_id"] != e["video_id"] and elements.distinctes(r, e) == "oui" for e in exactes)]
     sures = [r for r in utiles if r["confidence"] == "sur"]
     choix, ok = choisir_runs(sures, mode) if sures else ([], False)
     nb_requis = 2 if mode in ("poc", "gb") else 1
