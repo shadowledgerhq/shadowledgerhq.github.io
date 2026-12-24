@@ -1105,7 +1105,7 @@
     "exact": true,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "bandes noires : zones recalées; final_score relu par gabarits de chiffres; RC rejeté du vote (inférieur au RC du HUD 16) : 8; RC lu par gabarits de chiffres (tesseract vide); rage_count relu par gabarits de chiffres; écart OCR zone/image : rage_count; RC rejeté du vote (inférieur au RC du HUD 138) : 8; lecture fusionnée (16 images); compteur animé; RC discordant écarté : 171 (t=388); contrôle sans Hunter Rank; RC cohérent avec les dégâts (attendu ≈ 169); une seule run; à vérifier : élément de la run non identifié",
+    "notes": "bandes noires : zones recalées; final_score relu par gabarits de chiffres; RC rejeté du vote (inférieur au RC du HUD 16) : 8; RC lu par gabarits de chiffres (tesseract vide); rage_count relu par gabarits de chiffres; écart OCR zone/image : rage_count; RC rejeté du vote (inférieur au RC du HUD 138) : 8; lecture fusionnée (16 images); compteur animé; contrôle sans Hunter Rank; RC cohérent avec les dégâts (attendu ≈ 169); une seule run; à vérifier : élément de la run non identifié",
     "runs_detail": [
       {
         "video_id": "jPHESmPiuXQ",
@@ -1118,7 +1118,7 @@
         "damage": 15365155804699,
         "damage_exact": true,
         "damage_lu": true,
-        "damage_images": 11,
+        "damage_images": 10,
         "element": null,
         "element_source": null,
         "hud_rage_count": 137
