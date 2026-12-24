@@ -26,3 +26,17 @@ def test_balayage_fenetres_continue_apres_un_results(monkeypatch):
     monkeypatch.setattr(pc_lecture, "balayer_results", faux)
     lectures, _ = pc_lecture.balayer_fenetres("v", {}, None, {}, "c", "t", [[405, 864]], 874, "", print, None, "video-complete", 3)
     assert [l["t"] for l in lectures] == [500, 700] and appels == [405, 508, 708]
+
+
+def _lec(rc, final, joueur):
+    return {"detail": {"par_t": [[1, {"rage_count": rc, "final_score": final, "player_score": joueur}]], "votes": {
+        "rage_count": [[rc, 1]], "final_score": [[final, 1]], "player_score": [[joueur, 1]]}},
+        "score": rc, "damage": final}
+
+
+def test_deux_results_montes_bout_a_bout_separes():
+    import ocr_ecrans
+    a, b = _lec(174, 19503082503363, 7505361685235), _lec(177, 24037409085611, 5730979001635)
+    assert ocr_ecrans._autre_resultat([a], b)
+    # compteur qui monte : même Player's Score, valeurs pas stables
+    assert not ocr_ecrans._autre_resultat([a], _lec(177, 24037409085611, 7505361685235))

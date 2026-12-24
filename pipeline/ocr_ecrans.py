@@ -876,6 +876,25 @@ def _sans_doublons_anciens(groupe):
     return [l for l in groupe if l not in anciennes]
 
 
+def _autre_resultat(courant, b):
+    """24/12 (jPHESmPiuXQ) : `b` montre un AUTRE écran Results que les images `courant` (essais montés bout à bout, 2 s d'écart) : Rage
+    Count et Final Score (plus de 1 %, pas une troncature) changent ensemble, et soit le Player's Score change aussi, soit les anciennes
+    valeurs étaient déjà stables sur >= 3 images (un compteur qui monte ne s'arrête pas 2 s pour repartir)."""
+    vb = _valeurs_results(b)
+    loin = lambda x, y: abs(x - y) > 0.01 * max(x, y) and not (str(x).endswith(str(y)) or str(y).endswith(str(x)))
+    if vb.get("rage_count") is None or vb.get("final_score") is None:
+        return False
+    paires = [(v.get("rage_count"), v.get("final_score")) for v in map(_valeurs_results, courant)]
+    for a, paire in zip(courant, paires):
+        va = _valeurs_results(a)
+        if None in paire or paire[0] == vb["rage_count"] or not loin(paire[1], vb["final_score"]):
+            continue
+        joueurs = (va.get("player_score"), vb.get("player_score"))
+        if (None not in joueurs and loin(*joueurs)) or paires.count(paire) >= 3:
+            return True
+    return False
+
+
 def fusionner_results(lectures, config=None):
     """v13 : lectures de l'écran Results d'une vidéo, fusionnées CHAMP PAR CHAMP sur les images consécutives d'un même
     écran : au plus `gb.fusion_max_s` (15 s) entre la première et la dernière image, sans HUD de combat entre elles.
@@ -906,7 +925,8 @@ def fusionner_results(lectures, config=None):
     ecrans_res, courant = [], []
     for l in resultats:
         if courant and (l["video_id"] != courant[0]["video_id"] or fin(l) - debut(courant[0]) > fusion_max
-                        or hud_entre(l["video_id"], max(fin(x) for x in courant), debut(l))):
+                        or hud_entre(l["video_id"], max(fin(x) for x in courant), debut(l))
+                        or _autre_resultat(courant, l)):
             ecrans_res.append(courant)
             courant = []
         courant.append(l)
@@ -1061,7 +1081,8 @@ def fusionner_results(lectures, config=None):
                 retenu.update(choix)
                 final = choix["final_score"]
                 rangs = [retenu.get(f"hunter_rank_{k}") for k in range(1, 7)]
-                conflits = [c for c in conflits if c not in ecrans.CHAMPS_SOMME]
+                conflits = [c for c in conflits if c not in ecrans.CHAMPS_SOMME
+                            and not (c == "successor_score" and succ_gab is not None)]      # 24/12 (Kalem) : prouvé par la somme exacte
                 egalite_final = None
         d = {**base["detail"], "player_score": retenu.get("player_score"), "hunter_ranks": rangs,
              "hunter_ranks_lus": sum(r is not None for r in rangs), "play_time": retenu.get("play_time"),

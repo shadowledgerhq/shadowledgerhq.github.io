@@ -23,6 +23,8 @@ def appliquer(lectures, verifs):
             continue
         d = {k: x for k, x in (l.get("detail") or {}).items() if k != "sans_score"}      # le relevé manuel lève un conflit de lecture (ex. Final Score) : sinon la run « sûre » disparaît du classement
         d["verifie_alexis"] = v["date"]
+        if v.get("ligne_validee"):      # 24/12 : ligne validée entière (carte de décision) : élément et nombre de runs ne bloquent plus
+            d["ligne_validee"] = True
         l2 = {**l, "confidence": "sur", "exact": False, "detail": d,
               "notes": list(l.get("notes") or []) + [f"vérifié par Alexis ({v['source']}, {v['date']})"]}
         if v.get("final_score") is not None:

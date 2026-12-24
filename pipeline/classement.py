@@ -218,6 +218,11 @@ def _dominee(r, choix):
             and any(c.get("element") == r["element"] and c["score"] >= r["score"] for c in choix))
 
 
+def ligne_validee(choix):
+    """Ligne dont chaque run a été validée entière par Alexis (`ligne_validee` dans `data/verifications_alexis.json`)."""
+    return bool(choix) and all((r.get("detail") or {}).get("ligne_validee") for r in choix)
+
+
 def degats_exacts_gb(r):
     """06/12 (Alexis, SNG) : dégâts EXACTS d'une run GB = Final Score de l'écran Results contrôlé par l'arithmétique (somme Player's Score
     + 6 Hunter Rank (+ Successor) = Final Score : lecture `exact`), relevé à la main par Alexis (`data/verifications_alexis.json`), ou
@@ -321,7 +326,7 @@ def ligne_joueur(runs_j, cle, config):
     if _inconnue(cle, config):
         notes.append("porte HOTM illisible")
         ok = False
-    if mode == "gb" and ok and any(not r.get("element") or r.get("element_source") == "chapitre" for r in choix):      # v56 : pas d'élément lu = jamais « sûr » (GB)
+    if mode == "gb" and ok and not ligne_validee(choix) and any(not r.get("element") or r.get("element_source") == "chapitre" for r in choix):      # v56 : pas d'élément lu = jamais « sûr » (GB)
         notes.append("à vérifier : élément de la run non identifié")
         ok = False
     if mode == "gb" and ok:          # 06/12 (Alexis) : « sûr » exige les dégâts EXACTS de CHAQUE run comptée
@@ -742,7 +747,7 @@ def calculer(week, d=None, config=None, horloge=None):
                 if mieux:
                     sur = False
                     notes.append(f"meilleur temps vu à l'écran mais non confirmé : {mieux['score']} ({mieux['video_id']})")
-            if choix and choix[0]["mode"] == "gb":      # 23/12 : 1 ou 2 runs ? Toute contradiction est signalée, jamais tue
+            if choix and choix[0]["mode"] == "gb" and not ligne_validee(choix):      # 23/12 : 1 ou 2 runs ? Toute contradiction est signalée, jamais tue
                 contradictions = nb_runs.controler(choix, videos_semaine, lectures_semaine, config)
                 if contradictions:
                     sur = False
