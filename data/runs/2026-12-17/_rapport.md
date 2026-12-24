@@ -1,26 +1,23 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-24 08:39 (Paris)
+# Rapport — semaine 2026-12-17 — passage pc-daily — 2026-12-24 08:00 (Paris)
 
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
-
-## Passage pc-weekly — 2026-12-24 01:00 (Paris)
-
-- Top 10 couvert : non (1 vidéo candidate au top 10 restante)
+- Top 10 couvert : non (3 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
-- Vidéos traitées ce passage : 7 · en_cours restantes : 6 (dont 1 à traiter par le PC)
+- Vidéos traitées ce passage : 4 · en_cours restantes : 41 (dont 4 à traiter par le PC)
 - Erreurs bloquantes : aucune
-- Lancement : planificateur
-- Durée du passage : 71 min
+- Lancement : manuel
+- Durée du passage : 40 min
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
-- Sous-titres en attente : 13 avant la règle → 5 après (8 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
-- Relectures posées (règles plus anciennes, top 10 provisoire sans Results lu) : SJGCu1iH6W8 (manuelle)
+- Semaine écoulée non gelée (traitée avec la semaine 2026-12-24 : candidates top 10 d'abord, budget partagé)
+- Sous-titres en attente : 6 avant la règle → 3 après (3 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Conflit git résolu automatiquement
 - Résumé GB : 3GYVkqple8A · LOST AJ · Results lu (778-865 s) · 200 RC sûr · dark
+- Résumé GB : jPHESmPiuXQ · El Monarca F2P  · Results lu (864-872 s) · 170 RC à vérifier · bandes noires : zones recalées
 - Résumé GB : g3OrPq9I3qg · aucun Results lu · pas classée
-- Résumé GB : DgJ9oZz6L_Y · Willian · aucun Results lu · 204 RC à vérifier · score provisoire (titre) : 204RC
 - Résumé GB : RzOP_qBQji8 · Kalem · Results lu (251-254 s) · 197 RC sûr · light
-- Résumé GB : ZgvjmzmerXE · Results lu (247-253 s) · pas classée
+- Résumé GB : ZgvjmzmerXE · aucun Results lu · pas classée
 
-- Semaine : 42 en cours (dont 7 pour le PC), 63 terminée(s), 273 rejetée(s)
+- Semaine : 41 en cours (dont 6 pour le PC), 64 terminée(s), 273 rejetée(s)
 - Classements : bot 19, gb 22, poc 4
 
 ## À vérifier (7)
@@ -44,4 +41,6 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- jPHESmPiuXQ : images tri 4 partielles (budget 15 min), reprises au prochain passage
+- semaine 2026-12-17 : 41 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- 9 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
