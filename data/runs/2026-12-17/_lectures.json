@@ -873,8 +873,8 @@
     "team": null,
     "score": 221,
     "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
+    "exact": true,
+    "confidence": "sur",
     "detail": {
       "damage_exact": true,
       "play_time": "03:00",
@@ -909,11 +909,14 @@
           2011,
           5200,
           497005200,
+          917576198,
           4497005200,
           1904497005200,
           5224917576191,
+          5224917576198,
           105224917576191,
-          105224917576198
+          105224917576198,
+          1105224917576198
         ],
         "final_score": [
           541,
@@ -930,8 +933,10 @@
           1609942937712
         ],
         "hunter_rank_5": [
+          5201,
           5049906105,
-          1415049906105
+          1415049906105,
+          1904497005201
         ],
         "hunter_rank_6": [
           522656814033,
@@ -1245,7 +1250,8 @@
       "somme exacte par gabarits de chiffres : Final Score 237175133200541 (4 combinaisons exactes)",
       "lecture fusionnée (7 images)",
       "compteur animé",
-      "conflit de lecture : successor_score"
+      "conflit de lecture : successor_score",
+      "somme exacte par gabarits de chiffres : Final Score 237175133200541 (4 combinaisons exactes) ; 8 image(s) gardée(s)"
     ]
   },
   {
@@ -5694,9 +5700,8 @@
     "notes": [
       "somme exacte par gabarits de chiffres : Final Score 34458715205280 (1 combinaison exacte)",
       "somme corrigée : Rage Count lu sur une seule image",
-      "contrôle sans Hunter Rank : Rage Count lu sur une seule image",
-      "contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run",
-      "contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score"
+      "somme exacte par gabarits de chiffres : Final Score 34458715205280 (1 combinaison exacte) ; 1 image(s) gardée(s)",
+      "somme corrigée : Rage Count lu sur une seule image"
     ]
   },
   {
@@ -19051,7 +19056,7 @@
     "team": null,
     "score": 221,
     "score_source": "debut-fin",
-    "exact": true,
+    "exact": false,
     "confidence": "sur",
     "detail": {
       "damage_exact": true,
@@ -19472,7 +19477,8 @@
         "dark",
         "dark"
       ],
-      "hud_rage_count": 186
+      "hud_rage_count": 186,
+      "verifie_alexis": "2026-12-24"
     },
     "notes": [
       "rage_count relu par gabarits de chiffres",
@@ -19480,7 +19486,8 @@
       "écart OCR zone/image : rage_count",
       "RC rejeté du vote (hors courbe dégâts, attendu ≈ 218) : 221",
       "somme exacte par gabarits de chiffres : Final Score 243575467968864 (1 combinaison exacte)",
-      "lecture fusionnée (11 images)"
+      "lecture fusionnée (11 images)",
+      "vérifié par Alexis (RC 221 hors courbe validé comme sûr par Alexis ; écran lu par le pipeline sur 11 images, 2026-12-24)"
     ]
   },
   {
@@ -19493,7 +19500,7 @@
     "regles": 22,
     "bot_season_week": null,
     "player_ingame": null,
-    "damage": null,
+    "damage": 243575467968864,
     "gate": null,
     "hunter_mode": null,
     "t": 243,
@@ -19502,17 +19509,19 @@
     "score": 221,
     "score_source": "record",
     "exact": false,
-    "confidence": "a_verifier",
+    "confidence": "sur",
     "detail": {
-      "damage_exact": false,
+      "damage_exact": true,
       "damage_step": null,
       "total_score": 243575487968864,
       "total_rage_count": 271,
       "challenge_count": 1,
-      "time_left": null
+      "time_left": null,
+      "verifie_alexis": "2026-12-24"
     },
     "notes": [
-      "contrôle Personal Record : Total Rage Count ≠ somme des RC des groupes joués (ou illisible)"
+      "contrôle Personal Record : Total Rage Count ≠ somme des RC des groupes joués (ou illisible)",
+      "vérifié par Alexis (RC 221 hors courbe validé comme sûr par Alexis ; écran lu par le pipeline sur 11 images, 2026-12-24)"
     ]
   },
   {
@@ -21960,8 +21969,8 @@
     "team": null,
     "score": 213,
     "score_source": "video-complete",
-    "exact": false,
-    "confidence": "a_verifier",
+    "exact": true,
+    "confidence": "sur",
     "detail": {
       "damage_exact": true,
       "play_time": "03:00",
@@ -22339,7 +22348,8 @@
       "final_score relu par gabarits de chiffres",
       "somme exacte par gabarits de chiffres : Final Score 162866400990092 (1 combinaison exacte)",
       "lecture fusionnée (7 images)",
-      "conflit de lecture : successor_score"
+      "conflit de lecture : successor_score",
+      "somme exacte par gabarits de chiffres : Final Score 162866400990092 (1 combinaison exacte) ; 9 image(s) gardée(s)"
     ]
   }
 ]

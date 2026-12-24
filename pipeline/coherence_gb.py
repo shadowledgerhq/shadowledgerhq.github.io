@@ -28,7 +28,11 @@ def reglages(config):
 
 
 def _attendu_brut(degats, r):
-    return r["ordonnee"] + r["pente"] * math.log10(degats)
+    brut = r["ordonnee"] + r["pente"] * math.log10(degats)
+    haut = r.get("degats_haut")      # 24/12 (Kalem 213 / 163 T, WERAD 221 / 244 T) : au-delà, la courbe monte plus vite
+    if haut and degats > haut:
+        brut += (r["pente_haut"] - r["pente"]) * math.log10(degats / haut)
+    return brut
 
 
 def _paire(l, r):
@@ -67,7 +71,7 @@ def tolerance_pour(degats, config, base=None):
 
 def attendu(degats, ordonnee, config):
     r = reglages(config)
-    return ordonnee + r["pente"] * math.log10(degats)
+    return _attendu_brut(degats, r) - r["ordonnee"] + ordonnee
 
 
 def _hud_points(lectures, vid):
