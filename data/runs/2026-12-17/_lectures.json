@@ -21165,47 +21165,6 @@
     "channel_title": "El Monarca F2P ",
     "published_at": "2026-12-23T08:08:01Z",
     "lang": "es",
-    "mode": "bot",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 865,
-    "stage": null,
-    "team": null,
-    "score": 44.238,
-    "score_source": "video-complete",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "phases": [
-        14.955,
-        44.238
-      ],
-      "play_time": null,
-      "armes_sjw_vides": false,
-      "v27": true,
-      "v27_sur": false,
-      "par_t": [
-        865
-      ],
-      "borne_basse": 44.238,
-      "sans_score": true
-    },
-    "notes": [
-      "boss non contrôlé",
-      "BOT ja : temps de jeu non lu",
-      "phases incomplètes (2/3) : borne basse 44.238"
-    ]
-  },
-  {
-    "video_id": "jPHESmPiuXQ",
-    "channel_id": "UC7_M4cwu-cBQWEvXPXTedMQ",
-    "channel_title": "El Monarca F2P ",
-    "published_at": "2026-12-23T08:08:01Z",
-    "lang": "es",
     "mode": "gb",
     "regles": 22,
     "bot_season_week": null,
@@ -21264,13 +21223,7 @@
           8743,
           811743,
           1811743,
-          12188743,
-          402188743,
-          3402188743
-        ],
-        "hunter_rank_4": [
-          5571,
-          299515571
+          402188743
         ]
       },
       "duree_video_s": 874,
@@ -21278,17 +21231,13 @@
         "final_score": [
           [
             15365155804699,
-            11
+            10
           ]
         ],
         "rage_count": [
           [
             170,
-            9
-          ],
-          [
-            171,
-            3
+            11
           ]
         ],
         "play_time": [
@@ -21306,7 +21255,7 @@
           ],
           [
             "03:00",
-            9
+            8
           ]
         ],
         "hunter_rank_4": [
@@ -21319,34 +21268,30 @@
             1
           ],
           [
-            299515576,
-            8
+            299515574,
+            1
           ],
           [
-            299515578,
-            1
+            299515576,
+            7
           ]
         ],
         "player_score": [
           [
             2368692667,
-            2
+            3
           ],
           [
             2368637667,
-            3
+            2
+          ],
+          [
+            7368632667,
+            1
           ],
           [
             2368632687,
             4
-          ],
-          [
-            2368697667,
-            1
-          ],
-          [
-            2388632667,
-            1
           ]
         ],
         "hunter_rank_5": [
@@ -21356,7 +21301,7 @@
           ],
           [
             250042908,
-            9
+            8
           ]
         ],
         "stage": [
@@ -21367,30 +21312,26 @@
         ],
         "hunter_rank_6": [
           [
-            195629743,
-            7
-          ],
-          [
             145623743,
             1
           ],
           [
-            195623743,
-            1
+            195629743,
+            7
           ]
         ],
         "hunter_rank_3": [
           [
             402188743,
-            5
+            2
           ]
         ]
       },
-      "rc_images": 9,
-      "final_images": 11,
+      "rc_images": 11,
+      "final_images": 10,
       "rc_t": {
         "170": 384,
-        "171": 388
+        "171": 390
       },
       "sequence": {
         "rage_count": [
@@ -21408,7 +21349,7 @@
           ],
           [
             388,
-            171
+            170
           ],
           [
             389,
@@ -21416,7 +21357,7 @@
           ],
           [
             390,
-            171
+            170
           ],
           [
             391,
@@ -21437,10 +21378,6 @@
           [
             395,
             170
-          ],
-          [
-            398,
-            171
           ]
         ],
         "final_score": [
@@ -21491,10 +21428,6 @@
           [
             395,
             15365155804699
-          ],
-          [
-            398,
-            15365155804699
           ]
         ]
       },
@@ -21542,11 +21475,11 @@
           388,
           {
             "stage": "Hormiga reina",
-            "player_score": 2368697667,
+            "player_score": 2368692667,
             "final_score": 15365155804699,
-            "rage_count": 171,
+            "rage_count": 170,
             "play_time": "03:00",
-            "hunter_rank_4": 299515576,
+            "hunter_rank_4": 299515574,
             "hunter_rank_5": 250042908,
             "hunter_rank_6": 145623743
           }
@@ -21569,13 +21502,13 @@
           390,
           {
             "stage": "Hormiga reina",
-            "player_score": 2388632667,
+            "player_score": 7368632667,
             "final_score": 15365155804699,
-            "rage_count": 171,
+            "rage_count": 170,
             "play_time": "03:00",
-            "hunter_rank_4": 299515578,
+            "hunter_rank_4": 299515576,
             "hunter_rank_5": 250042908,
-            "hunter_rank_6": 195623743
+            "hunter_rank_6": 195629743
           }
         ],
         [
@@ -21613,7 +21546,6 @@
             "final_score": 15365155804699,
             "rage_count": 170,
             "play_time": "03:00",
-            "hunter_rank_3": 402188743,
             "hunter_rank_4": 299515576,
             "hunter_rank_5": 250042908,
             "hunter_rank_6": 195629743
@@ -21640,7 +21572,6 @@
             "final_score": 15365155804699,
             "rage_count": 170,
             "play_time": "03:00",
-            "hunter_rank_3": 402188743,
             "hunter_rank_4": 299515576,
             "hunter_rank_5": 250042908,
             "hunter_rank_6": 195629743
@@ -21661,15 +21592,7 @@
         [
           398,
           {
-            "stage": "Hormiga reina",
-            "player_score": 2368637667,
-            "final_score": 15365155804699,
-            "rage_count": 171,
-            "play_time": "03:00",
-            "hunter_rank_3": 402188743,
-            "hunter_rank_4": 299515576,
-            "hunter_rank_5": 250042908,
-            "hunter_rank_6": 195629743
+            "stage": "Hormiga reina"
           }
         ],
         [
@@ -21681,7 +21604,29 @@
       ],
       "t_debut": 384,
       "t_fin": 399,
-      "hud_rage_count": 137
+      "hud_rage_count": 137,
+      "elements_hud_images": [
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          "light",
+          "light",
+          "light"
+        ],
+        [
+          null,
+          null,
+          null
+        ]
+      ],
+      "elements_hud": [
+        "light",
+        "light",
+        "light"
+      ]
     },
     "notes": [
       "bandes noires : zones recalées",
@@ -21693,7 +21638,6 @@
       "RC rejeté du vote (inférieur au RC du HUD 138) : 8",
       "lecture fusionnée (16 images)",
       "compteur animé",
-      "RC discordant écarté : 171 (t=388)",
       "contrôle sans Hunter Rank"
     ]
   },
@@ -21703,174 +21647,39 @@
     "channel_title": "El Monarca F2P ",
     "published_at": "2026-12-23T08:08:01Z",
     "lang": "es",
-    "mode": "gb",
+    "mode": "bot",
     "regles": 22,
     "bot_season_week": null,
     "player_ingame": null,
-    "damage": 18570755092060,
+    "damage": null,
     "gate": null,
     "hunter_mode": null,
-    "t": 400,
-    "stage": "Hormiga reina",
+    "t": 865,
+    "stage": null,
     "team": null,
-    "score": 173,
-    "score_source": "debut-fin",
+    "score": 44.238,
+    "score_source": "video-complete",
     "exact": false,
     "confidence": "a_verifier",
     "detail": {
-      "damage_exact": true,
-      "play_time": "13:00",
-      "new_record": false,
-      "player_score": 1549084391,
-      "hunter_ranks": [
-        null,
-        null,
-        null,
-        null,
-        975315045,
-        279156671
+      "phases": [
+        14.955,
+        44.238
       ],
-      "hunter_ranks_lus": 2,
-      "n_images": 2,
-      "successor_score": null,
-      "successeur_present": false,
-      "gabarits": {
-        "player_score": [
-          84391,
-          49084391,
-          1649084391,
-          11649084391
-        ],
-        "hunter_rank_2": [
-          1511
-        ],
-        "hunter_rank_5": [
-          5845,
-          375315845
-        ],
-        "final_score": [
-          92111,
-          18570755092060
-        ]
-      },
-      "votes": {
-        "stage": [
-          [
-            "Hormiga reina",
-            2
-          ]
-        ],
-        "player_score": [
-          [
-            1549084391,
-            1
-          ],
-          [
-            1649084391,
-            1
-          ]
-        ],
-        "final_score": [
-          [
-            18570755092060,
-            2
-          ]
-        ],
-        "rage_count": [
-          [
-            173,
-            2
-          ]
-        ],
-        "play_time": [
-          [
-            "13:00",
-            1
-          ],
-          [
-            "03:00",
-            1
-          ]
-        ],
-        "hunter_rank_6": [
-          [
-            279156671,
-            1
-          ],
-          [
-            203156677,
-            1
-          ]
-        ],
-        "hunter_rank_5": [
-          [
-            975315045,
-            1
-          ]
-        ]
-      },
-      "rc_images": 2,
-      "final_images": 2,
-      "rc_t": {
-        "173": 400
-      },
-      "sequence": {
-        "rage_count": [
-          [
-            400,
-            173
-          ],
-          [
-            405,
-            173
-          ]
-        ],
-        "final_score": [
-          [
-            400,
-            18570755092060
-          ],
-          [
-            405,
-            18570755092060
-          ]
-        ]
-      },
+      "play_time": null,
+      "armes_sjw_vides": false,
+      "v27": true,
+      "v27_sur": false,
       "par_t": [
-        [
-          400,
-          {
-            "stage": "Hormiga reina",
-            "player_score": 1549084391,
-            "final_score": 18570755092060,
-            "rage_count": 173,
-            "play_time": "13:00",
-            "hunter_rank_6": 279156671
-          }
-        ],
-        [
-          405,
-          {
-            "stage": "Hormiga reina",
-            "player_score": 1649084391,
-            "final_score": 18570755092060,
-            "rage_count": 173,
-            "play_time": "03:00",
-            "hunter_rank_5": 975315045,
-            "hunter_rank_6": 203156677
-          }
-        ]
+        865
       ],
-      "t_debut": 400,
-      "t_fin": 405,
-      "hud_rage_count": 137
+      "borne_basse": 44.238,
+      "sans_score": true
     },
     "notes": [
-      "bandes noires : zones recalées",
-      "lecture fusionnée (2 images)",
-      "conflit de lecture : player_score",
-      "conflit de lecture : play_time",
-      "conflit de lecture : hunter_rank_6"
+      "boss non contrôlé",
+      "BOT ja : temps de jeu non lu",
+      "phases incomplètes (2/3) : borne basse 44.238"
     ]
   },
   {
