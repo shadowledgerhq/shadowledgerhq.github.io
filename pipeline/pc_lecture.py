@@ -101,6 +101,10 @@ def langues_ocr(meta, cfg):
     for l in (cfg.get("ocr_langues_video") or {}).get(langue_video(meta) or "", "").split("+"):     # ex. vidéo coréenne : + kor
         if l and l not in langs and ("gb" in meta.get("mode_guess", []) or "bot" in meta.get("mode_guess", [])):   # v26 : RESULT BOT japonais
             langs.append(l)
+    # 24/12 (WERAD 3a8eTdCS2YY : titre anglais -> langue « en », client coréen, écran RESULT jamais reconnu) : langue du client par chaîne
+    for l in (cfg.get("ocr_langues_chaines") or {}).get(meta.get("channel_id") or "", "").split("+"):
+        if l and l not in langs:
+            langs.append(l)
     return "+".join(langs) or cfg["ocr_langues"]
 
 
