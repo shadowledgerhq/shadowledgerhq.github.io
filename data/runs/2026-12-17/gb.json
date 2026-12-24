@@ -786,6 +786,50 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-17-RzOP_qBQji8",
+    "week": "2026-12-17",
+    "mode": "gb",
+    "channel_id": "UCm8tXb_j_04L6YIz24lfxhw",
+    "player": "Kalem",
+    "channel": "Kalem",
+    "video_id": "RzOP_qBQji8",
+    "video_ids": [
+      "RzOP_qBQji8"
+    ],
+    "published_at": "2026-12-21T16:42:53+01:00",
+    "lang": "es",
+    "score": {
+      "total": 197,
+      "runs": [
+        197
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 15,
+    "notes": "écart OCR zone/image : rage_count; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; RC rejeté du vote (inférieur au RC du HUD 170) : 117; somme exacte par gabarits de chiffres : Final Score 74657604797099 (1 combinaison exacte); lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 197); une seule run",
+    "runs_detail": [
+      {
+        "video_id": "RzOP_qBQji8",
+        "published_at": "2026-12-21T16:42:53+01:00",
+        "t": 252,
+        "stage": "Hormiga reina",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 74657604797099,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 4,
+        "element": "light",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 170
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-17-dx_bSi5_448",
     "week": "2026-12-17",
     "mode": "gb",
@@ -808,7 +852,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 15,
+    "rank": 16,
     "notes": "écart OCR zone/image : rage_count; somme exacte par gabarits de chiffres : Final Score 62424009633365 (2 combinaisons exactes); lecture fusionnée (12 images); RC cohérent avec les dégâts (attendu ≈ 194); une seule run",
     "runs_detail": [
       {
@@ -852,7 +896,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 16,
+    "rank": 17,
     "notes": "format non standard; écart OCR zone/image : player_score; final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 59267738065050 (1 combinaison exacte); lecture fusionnée (6 images); RC cohérent avec les dégâts (attendu ≈ 193); une seule run",
     "runs_detail": [
       {
@@ -970,48 +1014,6 @@
         "exact": false,
         "damage": 243000000000000,
         "damage_exact": false,
-        "damage_lu": false,
-        "element": null,
-        "element_source": null
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-17-ZgvjmzmerXE",
-    "week": "2026-12-17",
-    "mode": "gb",
-    "channel_id": "UCm8tXb_j_04L6YIz24lfxhw",
-    "player": "Kalem",
-    "channel": "Kalem",
-    "video_id": "ZgvjmzmerXE",
-    "video_ids": [
-      "ZgvjmzmerXE"
-    ],
-    "published_at": "2026-12-19T03:21:38+01:00",
-    "lang": "es",
-    "score": {
-      "total": 213,
-      "runs": [
-        213
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "score provisoire (titre) : 213 irás; une seule run trouvée",
-    "runs_detail": [
-      {
-        "video_id": "ZgvjmzmerXE",
-        "published_at": "2026-12-19T03:21:38+01:00",
-        "t": null,
-        "stage": null,
-        "team": null,
-        "score_source": "titre",
-        "exact": false,
-        "damage": null,
-        "damage_exact": null,
         "damage_lu": false,
         "element": null,
         "element_source": null
