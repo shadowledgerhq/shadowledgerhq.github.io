@@ -579,8 +579,9 @@ def controler_elements_recommandes(runs, week, config, dossier=None):
     (jamais sur la couleur d'un élément d'équipe) : si le couple lu est toujours le même et diffère de celui de la semaine, la vidéo est
     d'une autre semaine (rejet `semaine_precedente`, preuve d'écran citée). Retourne (runs gardés, [(run, détail)] écartés)."""
     import elements_recommandes
-    attendus = ((((config or {}).get("gb") or {}).get("faiblesses_boss") or {}).get(week) or {}).get("elements")
-    if not attendus:
+    semaine = (((config or {}).get("gb") or {}).get("faiblesses_boss") or {}).get(week) or {}
+    attendus = semaine.get("elements")
+    if not attendus or semaine.get("a_confirmer"):      # 24/12 : couple déduit de la notice, pas encore vu à l'écran : jamais de rejet
         return runs, []
     dossier = dossier or Path(__file__).resolve().parents[1] / "docs" / "essais" / "ocr"
     ecartees, rejet = [], {}
