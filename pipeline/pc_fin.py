@@ -71,6 +71,7 @@ def rejeter_incoherents(nouvelles, existantes, vid, config):
     cg = coherence_gb.reglages(config)
     titres = {l["score"] for l in existantes if l.get("video_id") == vid and l.get("mode") == "gb" and l.get("score") is not None
               and l.get("score_source") in ("titre", "description")}
+    titres |= {(l.get("detail") or {}).get("rc_titre") for l in list(existantes) + list(nouvelles) if l.get("video_id") == vid} - {None}
     huds = [(l.get("detail") or {}).get("hud_rage_count") for l in list(existantes) + list(nouvelles)
             if l.get("video_id") == vid and (l.get("detail") or {}).get("ecran") in ("combat", "combat_sans_chrono")]
     hud = max([h for h in huds if isinstance(h, int)], default=None)
