@@ -415,3 +415,22 @@ error: could not apply 85ad96c7... données: rapport PC daily 2 | git fetch : fa
 - Résumé GB : RIWOAXskFQY · Debom - Guide King · Results lu (897-974 s) · 371 RC sûr · dark
 - Résumé GB : B6BntkEloH4 · aucun Results lu · pas classée
 - Résumé GB : … et 5 autre(s) vidéo(s)
+
+<!-- passage-pc pc-weekly 2026-12-24T00:00:15.858659+00:00 -->
+## Passage pc-weekly — 2026-12-24 01:00 (Paris)
+
+- Top 10 couvert : non (1 vidéo candidate au top 10 restante)
+- **Passage complet : non** (vidéos restantes à traiter)
+- Vidéos traitées ce passage : 7 · en_cours restantes : 6 (dont 1 à traiter par le PC)
+- Erreurs bloquantes : aucune
+- Lancement : planificateur
+- Durée du passage : 71 min
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
+- Sous-titres en attente : 13 avant la règle → 5 après (8 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Relectures posées (règles plus anciennes, top 10 provisoire sans Results lu) : SJGCu1iH6W8 (manuelle)
+- Résumé GB : 3GYVkqple8A · LOST AJ · Results lu (778-865 s) · 200 RC sûr · dark
+- Résumé GB : g3OrPq9I3qg · aucun Results lu · pas classée
+- Résumé GB : DgJ9oZz6L_Y · Willian · aucun Results lu · 204 RC à vérifier · score provisoire (titre) : 204RC
+- Résumé GB : RzOP_qBQji8 · Kalem · Results lu (251-254 s) · 197 RC sûr · light
+- Résumé GB : ZgvjmzmerXE · Results lu (247-253 s) · pas classée
