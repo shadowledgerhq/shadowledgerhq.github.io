@@ -1,23 +1,21 @@
 # Rapport — semaine 2026-12-24 — passage classement — 2026-12-24 16:42 (Paris)
 
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
-
-## Passage pc-daily — 2026-12-24 16:00 (Paris)
-
-- Top 10 couvert : non (16 vidéos candidates au top 10 restantes)
+- Top 10 couvert : non (10 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
-- Vidéos traitées ce passage : 0 · en_cours restantes : 16 (dont 16 à traiter par le PC)
+- Vidéos traitées ce passage : 2 · en_cours restantes : 11 (dont 10 à traiter par le PC)
 - Erreurs bloquantes : aucune
-- Lancement : manuel
-- Durée du passage : 0 min
+- Lancement : planificateur
+- Durée du passage : 41 min
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
-- Sous-titres en attente : 0 avant la règle → 0 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Sous-titres en attente : 15 avant la règle → 1 après (15 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : 2UUKUVWqgDo · RaidenShadow · Results lu (211-290 s) · 175 RC sûr · dark
 - Résumé GB : IxSH6hHvgnM · Yuta · aucun Results lu · 203 RC à vérifier · publiée juste après le reset : semaine précédente ?
 - Résumé GB : mTG81dHwgjM · KnightcyanMichael · Results lu (385-392 s) · 168 RC à vérifier · dark · format non standard
+- Résumé GB : nP3zgzBMcCE · Eden(이든) · aucun Results lu · 174 RC à vérifier · groupe 2 · rage_count relu par gabarits de chiffres
+- Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 
-- Semaine : 9 en cours (dont 8 pour le PC), 7 terminée(s), 15 rejetée(s)
+- Semaine : 11 en cours (dont 10 pour le PC), 5 terminée(s), 15 rejetée(s)
 - Classements : bot 1, gb 5, poc 1
 
 ## À vérifier (5)
@@ -39,4 +37,10 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- 1 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
+- 10 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
+- TAoss9Y0V4o : libellés ko inconnus ou écran Results absent (langue ko gérée) (aucun écran GB reconnu)
+- 1 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
+- filtre avant téléchargement : 4 vidéo(s) sans mode ni score rejetée(s) sans téléchargement (_hw_RuSxvwU, PCBYHabrB1g, emC3dvmmZVw, -_n71LOLW_k)
+- semaine 2026-12-17 : 40 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- 11 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])

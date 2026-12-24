@@ -491,3 +491,22 @@ error: could not apply 85ad96c7... données: rapport PC daily 2 | git fetch : fa
 - Résumé GB : g3OrPq9I3qg · aucun Results lu · pas classée
 - Résumé GB : RzOP_qBQji8 · Kalem · Results lu (251-254 s) · 410 RC sûr · dark
 - Résumé GB : ZgvjmzmerXE · Kalem · Results lu (249-253 s) · 410 RC sûr · dark
+
+<!-- passage-pc pc-daily 2026-12-24T15:00:49.193609+00:00 -->
+## Passage pc-daily — 2026-12-24 16:00 (Paris)
+
+- Top 10 couvert : non (1 vidéo candidate au top 10 restante)
+- **Passage complet : non** (vidéos restantes à traiter)
+- Vidéos traitées ce passage : 2 · en_cours restantes : 40 (dont 1 à traiter par le PC)
+- Erreurs bloquantes : aucune
+- Lancement : planificateur
+- Durée du passage : 41 min
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
+- Semaine écoulée non gelée (traitée avec la semaine 2026-12-24 : candidates top 10 d'abord, budget partagé)
+- Sous-titres en attente : 3 avant la règle → 3 après (1 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Résumé GB : 3GYVkqple8A · LOST AJ · Results lu (778-865 s) · 200 RC sûr · dark
+- Résumé GB : jPHESmPiuXQ · El Monarca F2P  · Results lu (864-872 s) · 170 RC à vérifier · bandes noires : zones recalées
+- Résumé GB : g3OrPq9I3qg · aucun Results lu · pas classée
+- Résumé GB : RzOP_qBQji8 · Kalem · Results lu (251-254 s) · 410 RC sûr · dark
+- Résumé GB : ZgvjmzmerXE · Kalem · Results lu (249-253 s) · 410 RC sûr · dark
