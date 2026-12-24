@@ -26,7 +26,7 @@ def classer_teinte(h, teintes):
 
 def lire_losanges(img, cfg):
     """[élément | None] pour chaque losange de `cfg` (`config.elements_hud`). Teinte moyenne (vecteur) des pixels vifs de la zone ;
-    moins de `pixels_min` pixels vifs : None ; élément de `non_calibres` : None. Format non 16:9 ou bandes noires : [None] * n (zones non appliquées)."""
+    moins de `pixels_min` pixels vifs : None ; élément de `non_calibres` : None. Format non 16:9, ou bandes noires sans zones mesurées (`zones_bandes`) : [None] * n."""
     zones = cfg.get("zones") or []
     im = _image(img)
     if im is None:
@@ -35,8 +35,12 @@ def lire_losanges(img, cfg):
     if abs(w / h - 16 / 9) > 0.02:
         return [None] * len(zones)
     import bandes_noires
-    if bandes_noires.cadre_utile(im):
-        return [None] * len(zones)      # 06/12 : jeu filmé avec bandes noires : losanges hors zone, élément jamais lu (fiabilite-donnees)
+    cadre = bandes_noires.cadre_utile(im)
+    if cadre:
+        # 06/12 : bandes noires = losanges hors des zones 16:9, élément jamais lu ; 24/12 : sauf cadre dont les zones ont été mesurées
+        zones = next((z["zones"] for z in cfg.get("zones_bandes") or [] if all(abs(a - b) <= 0.01 for a, b in zip(cadre, z["cadre"]))), None)
+        if not zones:
+            return [None] * len(cfg.get("zones") or [])
     sortie = []
     for x, y, lw, lh in zones:
         x0, y0 = int(x * w), int(y * h)

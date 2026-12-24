@@ -14,6 +14,7 @@
     "teintes": {"fire": [[345, 360], [0, 12]], "light": [[32, 62]], "wind": [[78, 140]], "water": [[190, 235]], "dark": [[245, 310]]}, "non_fiables_avant_relecture": ["water", "dark"], "_recalage_05_12": "05/12/2026 : le violet des Ténèbres mesuré à 247-252° (HUD d'Ahmad1195 qXP0zbsJjxw, Ténèbres confirmé par Alexis) tombait dans la plage Eau [190, 250] : Ténèbres lu « Eau ». Eau [190, 235] et Ténèbres [245, 310] (235-245 = ambigu, None) ; l'eau n'a toujours aucun échantillon [À CALIBRER]. Les étiquettes water/dark déjà stockées (ancienne plage) ne servent pas de preuve (non_fiables_avant_relecture) tant que la vidéo n'est pas relue.",
     "non_calibres": ["water"],
     "_non_calibres": "Éléments dont la plage n'a été mesurée sur aucune image confirmée : jamais rendus (None). Retirer un élément de cette liste seulement avec l'ID de la vidéo de calibrage et la confirmation de l'élément (titre + éléments recommandés de la semaine).",
+    "zones_bandes": [{"_doc": "24/12 : téléphone large (bandes haut/bas), panneau d'équipe collé au bord droit ; losanges mesurés sur jPHESmPiuXQ_tri4_460 et 500 (violet 246-253°). Autre cadre : élément non lu.", "cadre": [0.0, 0.1, 1.0, 0.8], "zones": [[0.9148, 0.2472, 0.0063, 0.0111], [0.9148, 0.3208, 0.0063, 0.0111], [0.9148, 0.3958, 0.0063, 0.0111]]}],
     "sat_min": 0.45, "val_min": 0.5, "pixels_min": 8
   },
   "ecrans_exclus": {
