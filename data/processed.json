@@ -28810,12 +28810,57 @@
     "first_seen": "2026-12-22",
     "updated_at": "2026-12-24",
     "last_tri": 4,
-    "status": "en_cours",
+    "status": "termine",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
-    "regles": 21
+    "pc_needed": false,
+    "regles": 21,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "ecran_jeu": true,
+      "hud_suite": [
+        1018
+      ],
+      "bot_suite": [],
+      "palier_suite": [],
+      "results_lus": [
+        [
+          778,
+          865
+        ],
+        [
+          1029,
+          1041
+        ]
+      ],
+      "results_vides": [
+        [
+          44,
+          74
+        ],
+        [
+          212,
+          242
+        ],
+        [
+          336,
+          366
+        ],
+        [
+          488,
+          518
+        ]
+      ],
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-24",
+      "tri4": "fait"
+    }
   },
   "zEQ6QX5QF3s": {
     "week": "2026-12-17",
@@ -29845,12 +29890,49 @@
     "first_seen": "2026-12-23",
     "updated_at": "2026-12-23",
     "last_tri": 4,
-    "status": "en_cours",
+    "status": "termine",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
-    "regles": 21
+    "pc_needed": false,
+    "regles": 21,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "ecran_jeu": true,
+      "hud_suite": [
+        376
+      ],
+      "bot_suite": [],
+      "palier_suite": [],
+      "results_lus": [
+        [
+          864,
+          872
+        ],
+        [
+          380,
+          439
+        ]
+      ],
+      "fin_dense": true,
+      "balayage": true,
+      "hud_amont": [
+        384
+      ],
+      "tri3": "fait",
+      "date": "2026-12-23",
+      "results_vides": [
+        [
+          605,
+          635
+        ]
+      ],
+      "tri4": "fait"
+    }
   },
   "xsTjqg19yDg": {
     "week": "2026-12-17",
@@ -30157,7 +30239,7 @@
     "channel_id": "UCQtYfW7nKdHB0GIVUfVhx4A",
     "published_at": "2026-12-23T13:22:16Z",
     "first_seen": "2026-12-23",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-23",
     "last_tri": 4,
     "status": "termine",
     "modes": [],
@@ -30466,12 +30548,36 @@
     "first_seen": "2026-12-24",
     "updated_at": "2026-12-24",
     "last_tri": 4,
-    "status": "en_cours",
+    "status": "termine",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
-    "regles": 22
+    "pc_needed": false,
+    "regles": 22,
+    "pc": {
+      "sous_titres": "inutile",
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "ecran_jeu": true,
+      "hud_suite": [
+        225
+      ],
+      "bot_suite": [],
+      "palier_suite": [],
+      "results_lus": [
+        [
+          251,
+          254
+        ]
+      ],
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-24",
+      "tri4": "fait"
+    }
   },
   "ZgvjmzmerXE": {
     "week": "2026-12-17",
