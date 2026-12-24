@@ -1,31 +1,5 @@
 [
   {
-    "video_id": "IxSH6hHvgnM",
-    "channel_id": "UCRyghiMbSKcN8axMkaIBSjg",
-    "channel_title": "Yuta",
-    "published_at": "2026-12-24T01:51:47Z",
-    "lang": "en",
-    "mode": "gb",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 203,
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {},
-    "notes": [
-      "publiée juste après le reset : semaine précédente ?",
-      "score provisoire (titre) : 203 RC"
-    ]
-  },
-  {
     "video_id": "NegKacCDl98",
     "channel_id": "UCpO5zo-sI9gOFRN-kva5NmQ",
     "channel_title": "Zefir ",
@@ -49,99 +23,6 @@
     "notes": [
       "score provisoire (titre) : 172 rc"
     ]
-  },
-  {
-    "video_id": "IxSH6hHvgnM",
-    "channel_id": "UCRyghiMbSKcN8axMkaIBSjg",
-    "channel_title": "Yuta",
-    "published_at": "2026-12-24T01:51:47Z",
-    "lang": "en",
-    "mode": "gb",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 110,
-    "stage": null,
-    "team": null,
-    "score": null,
-    "score_source": null,
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "ecran": "combat",
-      "hud_points": null,
-      "chrono_hud": 82,
-      "separateur_perdu": false,
-      "hud_rage_count": 149,
-      "elements_hud": [
-        null,
-        null,
-        null
-      ],
-      "t_debut": 6,
-      "t_fin": 110,
-      "elements_hud_par_t": {
-        "6": [
-          null,
-          null,
-          null
-        ],
-        "20": [
-          null,
-          null,
-          null
-        ],
-        "60": [
-          null,
-          null,
-          null
-        ],
-        "110": [
-          null,
-          null,
-          null
-        ]
-      }
-    },
-    "notes": [
-      "HUD : Boss Rage Count x149, chrono 82"
-    ]
-  },
-  {
-    "video_id": "IxSH6hHvgnM",
-    "channel_id": "UCRyghiMbSKcN8axMkaIBSjg",
-    "channel_title": "Yuta",
-    "published_at": "2026-12-24T01:51:47Z",
-    "lang": "en",
-    "mode": "gb",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 179,
-    "stage": null,
-    "team": null,
-    "score": null,
-    "score_source": null,
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "ecran": "combat_sans_chrono",
-      "hud_points": 78395974554497,
-      "hud_rage_count": null,
-      "separateur_perdu": true,
-      "elements_hud": [
-        null,
-        null,
-        null
-      ]
-    },
-    "notes": []
   },
   {
     "video_id": "2UUKUVWqgDo",
@@ -3812,6 +3693,293 @@
       "final_score relu par gabarits de chiffres",
       "écart OCR zone/image : rage_count",
       "lecture fusionnée (4 images)"
+    ]
+  },
+  {
+    "video_id": "IxSH6hHvgnM",
+    "channel_id": "UCRyghiMbSKcN8axMkaIBSjg",
+    "channel_title": "Yuta",
+    "published_at": "2026-12-24T01:51:47Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 179,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat_sans_chrono",
+      "hud_points": 78395974554497,
+      "hud_rage_count": null,
+      "separateur_perdu": true,
+      "elements_hud": [
+        null,
+        null,
+        null
+      ]
+    },
+    "notes": []
+  },
+  {
+    "video_id": "IxSH6hHvgnM",
+    "channel_id": "UCRyghiMbSKcN8axMkaIBSjg",
+    "channel_title": "Yuta",
+    "published_at": "2026-12-24T01:51:47Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 203,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat",
+      "hud_points": null,
+      "chrono_hud": 5.6,
+      "separateur_perdu": false,
+      "hud_rage_count": 149,
+      "elements_hud": [
+        null,
+        null,
+        null
+      ],
+      "t_debut": 6,
+      "t_fin": 203,
+      "elements_hud_par_t": {
+        "20": [
+          null,
+          null,
+          null
+        ],
+        "60": [
+          null,
+          null,
+          null
+        ],
+        "110": [
+          null,
+          null,
+          null
+        ],
+        "6": [
+          null,
+          null,
+          null
+        ],
+        "203": [
+          null,
+          null,
+          null
+        ]
+      }
+    },
+    "notes": [
+      "HUD : Boss Rage Count x149, chrono 5.6"
+    ]
+  },
+  {
+    "video_id": "IxSH6hHvgnM",
+    "channel_id": "UCRyghiMbSKcN8axMkaIBSjg",
+    "channel_title": "Yuta",
+    "published_at": "2026-12-24T01:51:47Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 97739556304794,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 219,
+    "stage": "Queen Ant",
+    "team": null,
+    "score": 203,
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "damage_exact": true,
+      "play_time": "03:00",
+      "new_record": false,
+      "player_score": 76981969609698,
+      "hunter_ranks": [
+        null,
+        null,
+        null,
+        null,
+        31089525555,
+        7393375048
+      ],
+      "hunter_ranks_lus": 2,
+      "n_images": 2,
+      "successor_score": null,
+      "successeur_present": false,
+      "gabarits": {
+        "player_score": [
+          76981969609698
+        ],
+        "hunter_rank_1": [
+          51445
+        ],
+        "hunter_rank_5": [
+          31089525555
+        ],
+        "hunter_rank_6": [
+          393375048,
+          7393375048
+        ],
+        "final_score": [
+          97739556304794
+        ]
+      },
+      "rc_titre": 203,
+      "rc_texte": [
+        203
+      ],
+      "duree_video_s": 251,
+      "votes": {
+        "stage": [
+          [
+            "Queen Ant",
+            1
+          ]
+        ],
+        "player_score": [
+          [
+            76981969609698,
+            1
+          ]
+        ],
+        "final_score": [
+          [
+            97739556304794,
+            1
+          ]
+        ],
+        "rage_count": [
+          [
+            203,
+            1
+          ]
+        ],
+        "play_time": [
+          [
+            "03:00",
+            1
+          ]
+        ],
+        "hunter_rank_5": [
+          [
+            31089525555,
+            1
+          ]
+        ],
+        "hunter_rank_6": [
+          [
+            7393375048,
+            1
+          ]
+        ]
+      },
+      "rc_images": 1,
+      "final_images": 1,
+      "rc_t": {
+        "203": 219
+      },
+      "sequence": {
+        "rage_count": [
+          [
+            219,
+            203
+          ]
+        ],
+        "final_score": [
+          [
+            219,
+            97739556304794
+          ]
+        ]
+      },
+      "par_t": [
+        [
+          218,
+          {}
+        ],
+        [
+          219,
+          {
+            "stage": "Queen Ant",
+            "player_score": 76981969609698,
+            "final_score": 97739556304794,
+            "rage_count": 203,
+            "play_time": "03:00",
+            "hunter_rank_5": 31089525555,
+            "hunter_rank_6": 7393375048
+          }
+        ]
+      ],
+      "t_debut": 218,
+      "t_fin": 219,
+      "elements_hud_images": [
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ]
+      ],
+      "elements_hud": [],
+      "hud_rage_count": 149
+    },
+    "notes": [
+      "publiée juste après le reset : semaine précédente ?",
+      "format non standard",
+      "écart OCR zone/image : final_score",
+      "final_score relu par gabarits de chiffres",
+      "lecture fusionnée (2 images)",
+      "contrôle sans Hunter Rank : Rage Count lu sur une seule image",
+      "contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run",
+      "contrôle sans Hunter Rank : 2 Hunter Rank lu(s) (3 au moins sans HUD de fin de run)"
     ]
   }
 ]
