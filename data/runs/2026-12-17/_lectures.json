@@ -20127,31 +20127,6 @@
     ]
   },
   {
-    "video_id": "RzOP_qBQji8",
-    "channel_id": "UCm8tXb_j_04L6YIz24lfxhw",
-    "channel_title": "Kalem",
-    "published_at": "2026-12-21T15:42:53Z",
-    "lang": "es",
-    "mode": "gb",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 197,
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {},
-    "notes": [
-      "score provisoire (titre) : 197 irás"
-    ]
-  },
-  {
     "video_id": "ZgvjmzmerXE",
     "channel_id": "UCm8tXb_j_04L6YIz24lfxhw",
     "channel_title": "Kalem",
@@ -20310,6 +20285,546 @@
     "notes": [
       "palier du titre : rang prudent",
       "dégâts du texte : information"
+    ]
+  },
+  {
+    "video_id": "RzOP_qBQji8",
+    "channel_id": "UCm8tXb_j_04L6YIz24lfxhw",
+    "channel_title": "Kalem",
+    "published_at": "2026-12-21T15:42:53Z",
+    "lang": "es",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 40,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat_sans_chrono",
+      "hud_points": 6066142857,
+      "hud_rage_count": 7,
+      "separateur_perdu": false,
+      "elements_hud": [
+        "light",
+        "light",
+        "light"
+      ]
+    },
+    "notes": []
+  },
+  {
+    "video_id": "RzOP_qBQji8",
+    "channel_id": "UCm8tXb_j_04L6YIz24lfxhw",
+    "channel_title": "Kalem",
+    "published_at": "2026-12-21T15:42:53Z",
+    "lang": "es",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 225,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat",
+      "hud_points": null,
+      "chrono_hud": 4.86,
+      "separateur_perdu": false,
+      "hud_rage_count": 169,
+      "elements_hud": [
+        "light",
+        "light",
+        "light"
+      ],
+      "t_debut": 90,
+      "t_fin": 235,
+      "elements_hud_par_t": {
+        "90": [
+          "light",
+          "light",
+          "light"
+        ],
+        "210": [
+          "light",
+          "light",
+          "light"
+        ],
+        "220": [
+          "light",
+          "light",
+          "light"
+        ],
+        "225": [
+          "light",
+          "light",
+          "light"
+        ],
+        "227": [
+          "light",
+          "light",
+          "light"
+        ],
+        "231": [
+          "light",
+          "light",
+          "light"
+        ],
+        "233": [
+          "light",
+          "light",
+          "light"
+        ],
+        "235": [
+          "light",
+          "light",
+          "light"
+        ]
+      },
+      "points_deduits": {
+        "t": 227,
+        "points": 84922527085253,
+        "separateur_perdu": false
+      }
+    },
+    "notes": [
+      "HUD : Boss Rage Count x169, chrono 4.86"
+    ]
+  },
+  {
+    "video_id": "RzOP_qBQji8",
+    "channel_id": "UCm8tXb_j_04L6YIz24lfxhw",
+    "channel_title": "Kalem",
+    "published_at": "2026-12-21T15:42:53Z",
+    "lang": "es",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 237,
+    "stage": "Hormiga reina",
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat",
+      "hud_points": 69907955071688,
+      "chrono_hud": 52.89,
+      "separateur_perdu": true,
+      "hud_rage_count": 170,
+      "elements_hud": [
+        "light",
+        "light",
+        "light"
+      ],
+      "t_debut": 237,
+      "t_fin": 237,
+      "elements_hud_par_t": {
+        "237": [
+          "light",
+          "light",
+          "light"
+        ]
+      }
+    },
+    "notes": [
+      "HUD : Boss Rage Count x170, chrono 52.89"
+    ]
+  },
+  {
+    "video_id": "RzOP_qBQji8",
+    "channel_id": "UCm8tXb_j_04L6YIz24lfxhw",
+    "channel_title": "Kalem",
+    "published_at": "2026-12-21T15:42:53Z",
+    "lang": "es",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 74657604797099,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 252,
+    "stage": "Hormiga reina",
+    "team": null,
+    "score": 197,
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": true,
+      "play_time": "03:00",
+      "new_record": false,
+      "player_score": 21261665440285,
+      "hunter_ranks": [
+        43877177248865,
+        4542729393517,
+        1957238337745,
+        1384732594317,
+        1095733997054,
+        538327785316
+      ],
+      "hunter_ranks_lus": 6,
+      "n_images": 4,
+      "successor_score": null,
+      "successeur_present": false,
+      "gabarits": {
+        "player_score": [
+          21261665440285
+        ],
+        "final_score": [
+          797099,
+          74657604797099
+        ],
+        "hunter_rank_1": [
+          8865,
+          43877177248865
+        ],
+        "hunter_rank_2": [
+          542729393517,
+          4542729393517
+        ],
+        "hunter_rank_3": [
+          7745,
+          17745,
+          1957238337745
+        ],
+        "hunter_rank_4": [
+          732594317,
+          1384732594317
+        ],
+        "hunter_rank_5": [
+          5733997054,
+          1095733997054
+        ],
+        "hunter_rank_6": [
+          785316,
+          538327785316
+        ]
+      },
+      "duree_video_s": 255,
+      "votes": {
+        "stage": [
+          [
+            "Hormiga reina",
+            4
+          ]
+        ],
+        "player_score": [
+          [
+            21261665440285,
+            4
+          ]
+        ],
+        "final_score": [
+          [
+            74657604797099,
+            4
+          ]
+        ],
+        "play_time": [
+          [
+            "03:00",
+            4
+          ]
+        ],
+        "hunter_rank_1": [
+          [
+            49877177248065,
+            1
+          ],
+          [
+            49877177248865,
+            3
+          ]
+        ],
+        "hunter_rank_3": [
+          [
+            957238407745,
+            1
+          ]
+        ],
+        "hunter_rank_5": [
+          [
+            1095733997054,
+            4
+          ]
+        ],
+        "hunter_rank_6": [
+          [
+            948327785316,
+            2
+          ],
+          [
+            48327785316,
+            2
+          ]
+        ],
+        "rage_count": [
+          [
+            197,
+            3
+          ]
+        ],
+        "hunter_rank_4": [
+          [
+            1384732594317,
+            2
+          ]
+        ]
+      },
+      "rc_images": 3,
+      "final_images": 4,
+      "rc_t": {
+        "197": 252
+      },
+      "sequence": {
+        "rage_count": [
+          [
+            252,
+            197
+          ],
+          [
+            253,
+            197
+          ],
+          [
+            254,
+            197
+          ]
+        ],
+        "final_score": [
+          [
+            251,
+            74657604797099
+          ],
+          [
+            252,
+            74657604797099
+          ],
+          [
+            253,
+            74657604797099
+          ],
+          [
+            254,
+            74657604797099
+          ]
+        ]
+      },
+      "par_t": [
+        [
+          251,
+          {
+            "stage": "Hormiga reina",
+            "player_score": 21261665440285,
+            "final_score": 74657604797099,
+            "play_time": "03:00",
+            "hunter_rank_1": 49877177248065,
+            "hunter_rank_3": 957238407745,
+            "hunter_rank_5": 1095733997054,
+            "hunter_rank_6": 948327785316
+          }
+        ],
+        [
+          252,
+          {
+            "stage": "Hormiga reina",
+            "player_score": 21261665440285,
+            "final_score": 74657604797099,
+            "rage_count": 197,
+            "play_time": "03:00",
+            "hunter_rank_1": 49877177248865,
+            "hunter_rank_5": 1095733997054,
+            "hunter_rank_6": 948327785316
+          }
+        ],
+        [
+          253,
+          {
+            "stage": "Hormiga reina",
+            "player_score": 21261665440285,
+            "final_score": 74657604797099,
+            "rage_count": 197,
+            "play_time": "03:00",
+            "hunter_rank_1": 49877177248865,
+            "hunter_rank_4": 1384732594317,
+            "hunter_rank_5": 1095733997054,
+            "hunter_rank_6": 48327785316
+          }
+        ],
+        [
+          254,
+          {
+            "stage": "Hormiga reina",
+            "player_score": 21261665440285,
+            "final_score": 74657604797099,
+            "rage_count": 197,
+            "play_time": "03:00",
+            "hunter_rank_1": 49877177248865,
+            "hunter_rank_4": 1384732594317,
+            "hunter_rank_5": 1095733997054,
+            "hunter_rank_6": 48327785316
+          }
+        ]
+      ],
+      "t_debut": 251,
+      "t_fin": 254,
+      "rc_texte": [
+        197
+      ],
+      "elements_hud_images": [
+        [
+          "light",
+          "light",
+          "light"
+        ],
+        [
+          "light",
+          "light",
+          "light"
+        ],
+        [
+          "light",
+          "light",
+          "light"
+        ],
+        [
+          "light",
+          "light",
+          "light"
+        ],
+        [
+          "light",
+          "light",
+          "light"
+        ],
+        [
+          "light",
+          "light",
+          "light"
+        ],
+        [
+          "light",
+          "light",
+          "light"
+        ],
+        [
+          "light",
+          "light",
+          "light"
+        ],
+        [
+          "light",
+          "light",
+          "light"
+        ],
+        [
+          "light",
+          "light",
+          "light"
+        ],
+        [
+          "light",
+          "light",
+          "light"
+        ],
+        [
+          "light",
+          "light",
+          "light"
+        ],
+        [
+          "light",
+          "light",
+          "light"
+        ],
+        [
+          "light",
+          "light",
+          "light"
+        ],
+        [
+          "light",
+          "light",
+          "light"
+        ]
+      ],
+      "elements_hud": [
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light",
+        "light"
+      ],
+      "hud_rage_count": 170
+    },
+    "notes": [
+      "écart OCR zone/image : rage_count",
+      "rage_count relu par gabarits de chiffres",
+      "final_score relu par gabarits de chiffres",
+      "RC rejeté du vote (inférieur au RC du HUD 170) : 117",
+      "somme exacte par gabarits de chiffres : Final Score 74657604797099 (1 combinaison exacte)",
+      "lecture fusionnée (4 images)"
     ]
   }
 ]
