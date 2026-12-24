@@ -97,6 +97,8 @@ def poser_manuelles(d, week, config, processed, jour):
         tris = v.get("tris", [3, 4])
         pc["tri3"] = "a_faire" if 3 in tris else "fait"
         pc["tri4"] = "a_faire" if 4 in tris else pc.get("tri4", "a_faire")
+        if v.get("fenetres"):
+            pc["fenetres"] = v["fenetres"]
         if v.get("forcer_tri4"):
             pc["forcer_tri4"] = True
         if v.get("dernier"):

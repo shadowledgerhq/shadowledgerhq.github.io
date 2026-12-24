@@ -62,6 +62,7 @@
   "relectures_manuelles": {
     "_doc": "SPEC v39 §4 et v40 §8 : relectures demandées par la discussion 1, UNE FOIS par version (`processed[vid].relecture_manuelle`). `tris` : tris à refaire ; `forcer_tri4` : tri 4 complet même au-delà de `pc.images.max_minutes` et sans décision « actualités » ; `leve_rejet` : remise en_cours d'une vidéo rejetée (retirée de data/rejected) ; `dernier` : traitée après toutes les autres, jamais comptée dans « Top 10 couvert ».",
     "version": 19,
+    "_v23": "24/12 : jPHESmPiuXQ, combat Ténèbres vu à 450-500 s après les 2 écrans Results (170 puis 173 RC, équipe Lumière) et aucun écran après : balayage de 405 à 864 s",
     "_v22": "24/12 : ZgvjmzmerXE, écran Results lu (213 RC) puis jeté : RC hors courbe (attendu 211) alors que le titre dit 213",
     "_v19": "21/12 : BOT relues avec les gabarits de chiffres (chrono_gabarits), le balayage de toute la vidéo et les Shorts en 1080p ; POC avec le balayage du palier (1 img/3 s) ; DVSS (client français). Trois vagues de 6 ou 7 (`vague` : posée quand il reste au plus 2 vidéos à lire dans les précédentes, contre la rafale qui a causé l'anti-bot du 15/12), meilleurs temps d'abord",
     "_v18": "21/12 : BOT à client anglais (zones jamais lues : `_bot_texte_complet`), images voisines à 1 img/s (`lire_bot_suite`) et images BOT/POC enfin archivées ; 8 vidéos seulement (anti-bot du 15/12 : rafale après v17), les meilleurs temps d'abord ; E3zOkiBGZxs (temps de jeu masqué) et UHQGFrt-HzE (téléphone) surtout pour obtenir des images de calage",
@@ -109,7 +110,8 @@
     {"id": "Mn7FOktdS7A", "semaine": "2026-12-17", "tris": [3, 4], "vague": 3, "version": 21},
     {"id": "9JjZfUx-WCI", "semaine": "2026-12-17", "tris": [3, 4], "vague": 2},
     {"id": "IgudiMPVIKc", "semaine": "2026-12-17", "tris": [3, 4], "vague": 3, "version": 20},
-    {"id": "ZgvjmzmerXE", "semaine": "2026-12-17", "tris": [3, 4], "version": 22}
+    {"id": "ZgvjmzmerXE", "semaine": "2026-12-17", "tris": [3, 4], "version": 22},
+    {"id": "jPHESmPiuXQ", "semaine": "2026-12-17", "tris": [3, 4], "version": 23, "fenetres": [[405, 864]]}
   ]
   },
   "poc": {"_doc": "Titre citant un autre mode (mode à 4 chasseurs contre Igris/Kargalgan, notes Netmarble db/netmarble_notes.json) : note + contradiction, jamais un rejet sur le titre seul.", "autres_modes_titre": ["deep containment zone"]},

@@ -957,6 +957,11 @@ def fusionner_results(lectures, config=None):
                 for valeur, n in liste:
                     votes.setdefault(champ, {})
                     votes[champ][valeur] = votes[champ].get(valeur, 0) + n
+        # 24/12 (jPHESmPiuXQ) : un combat de Guild Boss dure 3 minutes au plus ; « 13:00 » est l'icône d'horloge lue comme un « 1 » devant
+        # « 03:00 » : une durée impossible ne compte pas dans le vote (sinon faux conflit et run jamais « sûre »)
+        possibles = {v: n for v, n in votes.get("play_time", {}).items() if str(v) <= "03:00"}
+        if possibles:
+            votes["play_time"] = possibles
         # v15 : compteurs animés (Rage Count, Final Score) : lectures croissantes dans le temps, dernière valeur lue sur
         # ≥ 2 images à la fin = valeur finale ; les valeurs plus petites sont des étapes de l'animation, pas des discordances
         sequence, animes = {}, []

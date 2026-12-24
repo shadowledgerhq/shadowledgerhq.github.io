@@ -67,7 +67,7 @@ from tri1 import lectures_texte
 from pc_planif import (FICHIER_RELANCE, FICHIER_REPORT, NOM_TACHE_RELANCE, empecher_veille, planifier_windows,  # noqa: F401  (ré-exports)
                        programmer_relance, programmer_report, relance_manquee, reporter_relance_verrou)
 from pc_rejets import (annoter_non_verifies, regle_sous_titres, rejeter_actualites, rejeter_sans_score, rejeter_titre)  # noqa: F401  (ré-exports)
-from pc_lecture import (ARCHIVE_RESULTATS, OcrTropLent, langue_video, SOURCES_RESULTATS, MARQUEURS_ECRAN, ZONES_TEXTE, RESULTATS_TYPES, ZONES_TYPES, _elements_hud, _chasseurs_results, _est_results_gb, langues_ocr, ressemble_ecran, _ocr_image, lire_zones_results, zone_armes_bot, _bot_texte_complet, recadrer_bot, lire_zones_bot, _garder, palier_confirme, lire_palier, lire_palier_suite, lire_results_gb, lire_bot_suite, balayer_bot, balayer_palier, departs_guides, departs_chapitres, balayer_results, GARDER_VIDE)  # noqa: F401  (ré-exports)
+from pc_lecture import (ARCHIVE_RESULTATS, OcrTropLent, langue_video, SOURCES_RESULTATS, MARQUEURS_ECRAN, ZONES_TEXTE, RESULTATS_TYPES, ZONES_TYPES, _elements_hud, _chasseurs_results, _est_results_gb, langues_ocr, ressemble_ecran, _ocr_image, lire_zones_results, zone_armes_bot, _bot_texte_complet, recadrer_bot, lire_zones_bot, _garder, palier_confirme, lire_palier, lire_palier_suite, lire_results_gb, lire_bot_suite, balayer_bot, balayer_palier, departs_guides, departs_chapitres, balayer_fenetres, balayer_results, GARDER_VIDE)  # noqa: F401  (ré-exports)
 from pc_rapport import (raison_zero, bloquante, entete_etat, lignes_exports_deplaces, resume_gb, semaine_du_passage, signaler_crash, signaler_echec)  # noqa: F401  (ré-exports)
 
 
@@ -604,11 +604,15 @@ class Outils:
         return hashlib.md5(Path(png).read_bytes()).hexdigest()
 
     def dimensions(self, png):
-        """(largeur, hauteur) d'une image PNG lue dans son en-tête ; None si illisible."""
+        """(largeur, hauteur) d'une image (PNG lue dans son en-tête, JPEG archivé via Pillow) ; None si illisible."""
         try:
             tete = Path(png).read_bytes()[:24]
-            return struct.unpack(">II", tete[16:24]) if tete[:8] == b"\x89PNG\r\n\x1a\n" else None
-        except (OSError, struct.error):
+            if tete[:8] == b"\x89PNG\r\n\x1a\n":
+                return struct.unpack(">II", tete[16:24])
+            from PIL import Image      # 24/12 : la relecture hors ligne du palier POC ne lisait aucun JPEG archivé
+            with Image.open(png) as im:
+                return im.size
+        except (ImportError, OSError, struct.error):
             return None
 
     def ocr(self, png, langues=None, psm=6, timeout=120, extra=None):
@@ -1351,6 +1355,12 @@ def traiter_images(vid, meta, outils, config, lectures, pc, jour, journal=lambda
                     pc["balayage"] = True
                     trouvees, n_img, _ = balayer_results(vid, meta, outils, config, chemin, tmp, minutes * 60, langs, journal, ocr_debug, source,
                                                          pas=pc_fin.reglages(config)["balayage_pas_s"])
+                    st["images"] += n_img
+                    lectures = fusionner_ecrans(lectures, vid, trouvees, config, duree_s=minutes * 60)
+                    nouvelles += trouvees
+                if pc.get("fenetres") and minutes and horloge() <= fin:      # 24/12 : fenêtres demandées (relectures_manuelles)
+                    trouvees, n_img = balayer_fenetres(vid, meta, outils, config, chemin, tmp, pc.pop("fenetres"), minutes * 60, langs, journal,
+                                                       ocr_debug, source, pas=pc_fin.reglages(config)["balayage_pas_s"])
                     st["images"] += n_img
                     lectures = fusionner_ecrans(lectures, vid, trouvees, config, duree_s=minutes * 60)
                     nouvelles += trouvees
