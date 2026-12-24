@@ -23,7 +23,7 @@
     "exact": true,
     "confidence": "sur",
     "rank": 1,
-    "notes": "publiée juste après le reset : semaine précédente ?; rage_count relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 21344819827945 (1 combinaison exacte); lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 176); une seule run; boss non contrôlé",
+    "notes": "publiée juste après le reset : semaine précédente ?; rage_count relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 21344819827945 (1 combinaison exacte); lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 175); une seule run",
     "runs_detail": [
       {
         "video_id": "2UUKUVWqgDo",
@@ -62,25 +62,27 @@
       ],
       "unit": "rage_count"
     },
-    "score_source": "titre",
-    "exact": false,
+    "score_source": "debut-fin",
+    "exact": true,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "score provisoire (titre) : 203 rc; RC cohérent avec les dégâts (attendu ≈ 203); une seule run trouvée; boss non contrôlé",
+    "notes": "écart OCR zone/image : player_score; final_score relu par gabarits de chiffres; écart OCR zone/image : final_score; écart OCR zone/image : rage_count; Final Score implausible écarté : 100989051; somme exacte par gabarits de chiffres : Final Score 100909051887716 (2 combinaisons exactes); lecture fusionnée (16 images); RC cohérent avec les dégâts (attendu ≈ 203); une seule run; à vérifier : élément de la run non identifié",
     "runs_detail": [
       {
         "video_id": "sz8tSseG0Jw",
         "published_at": "2026-12-24T13:38:34+01:00",
-        "t": null,
-        "stage": null,
+        "t": 230,
+        "stage": "Queen Ant",
         "team": null,
-        "score_source": "titre",
-        "exact": false,
-        "damage": 100000000000000,
-        "damage_exact": false,
-        "damage_lu": false,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 100909051887716,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 11,
         "element": null,
-        "element_source": null
+        "element_source": null,
+        "hud_rage_count": 177
       }
     ]
   },
@@ -108,7 +110,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "publiée juste après le reset : semaine précédente ?; score provisoire (titre) : 203 RC; une seule run trouvée; boss non contrôlé",
+    "notes": "publiée juste après le reset : semaine précédente ?; score provisoire (titre) : 203 RC; une seule run trouvée",
     "runs_detail": [
       {
         "video_id": "IxSH6hHvgnM",
@@ -151,7 +153,7 @@
     "exact": true,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; écart OCR zone/image : rage_count; lecture fusionnée (3 images); RC cohérent avec les dégâts (attendu ≈ 174); groupe 2 d'après le Personal Record (RC égal); une seule run; à vérifier : élément de la run non identifié; boss non contrôlé",
+    "notes": "rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; écart OCR zone/image : rage_count; lecture fusionnée (3 images); RC cohérent avec les dégâts (attendu ≈ 174); groupe 2 d'après le Personal Record (RC égal); une seule run; à vérifier : élément de la run non identifié",
     "runs_detail": [
       {
         "video_id": "nP3zgzBMcCE",
@@ -195,7 +197,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "format non standard; RC rejeté du vote (inférieur au RC du HUD 145) : 13; RC rejeté du vote (inférieur au RC du HUD 145) : 6; RC rejeté du vote (inférieur au RC du HUD 145) : 2; Final Score implausible écarté : 1; lecture fusionnée (15 images); contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); une seule run trouvée; boss non contrôlé",
+    "notes": "format non standard; RC rejeté du vote (inférieur au RC du HUD 145) : 13; RC rejeté du vote (inférieur au RC du HUD 145) : 6; RC rejeté du vote (inférieur au RC du HUD 145) : 2; Final Score implausible écarté : 1; lecture fusionnée (15 images); contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); boss différent : . CQ; une seule run trouvée",
     "runs_detail": [
       {
         "video_id": "mTG81dHwgjM",
