@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-24 14:22 (Paris)
+# Rapport — semaine 2026-12-24 — passage daily — 2026-12-24 15:01 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -15,16 +15,22 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Sous-titres en attente : 9 avant la règle → 0 après (9 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : IxSH6hHvgnM · Yuta · aucun Results lu · 203 RC à vérifier · publiée juste après le reset : semaine précédente ?
 
-- Semaine : 1 en cours (dont 1 pour le PC), 4 terminée(s), 11 rejetée(s)
-- Classements : bot 1, gb 3
+- Quota : 1767 unités
+- Ce passage : 15 vidéo(s) nouvelle(s), 0 rejetée(s), 4 score(s) provisoire(s)
+- Semaine : 16 en cours (dont 16 pour le PC), 4 terminée(s), 11 rejetée(s)
+- Classements : bot 1, gb 5, poc 1
 
-## À vérifier (2)
+## À vérifier (5)
+- gb · Ahmad1195 · 203 · sz8tSseG0Jw · score provisoire (titre) : 203 rc; une seule run trouvée; boss non contrôlé
 - gb · Yuta · 203 · IxSH6hHvgnM · publiée juste après le reset : semaine précédente ?; score provisoire (titre) : 203 RC; une seule run trouvée; boss non contrôlé
+- gb · Eden(이든) · 177 · c9cCVw5wUK0 · score provisoire (description) : Rage 177; autres candidats : 3 Rage; une seule run trouvée; boss non contrôlé
 - gb · KnightcyanMichael · 168 · mTG81dHwgjM · format non standard; RC rejeté du vote (inférieur au RC du HUD 145) : 13; RC rejeté du vote (inférieur au RC du HUD 145) : 6; RC rejeté du vote (inférieur au RC du HUD 145) : 2; Final Score implausible écarté : 1; lecture fusionnée (15 images); contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); une seule run trouvée; boss non contrôlé
+- poc · Arise Nexus · 16000000 · 9WnsCk8d0JI · palier du titre : rang prudent
 
 ## Alertes boss
 - bot : boss non contrôlé (< 3 vidéos)
 - gb : boss non contrôlé (< 3 vidéos)
+- poc : boss non contrôlé (< 3 vidéos)
 
 ## Personal Record seul (v30)
 - rien
@@ -33,4 +39,4 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- semaine 2026-12-17 en attente de gel (passage PC hebdomadaire)
