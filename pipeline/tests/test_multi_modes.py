@@ -36,3 +36,8 @@ def test_chapitre_boi_sans_nom_de_mode_ignore():
 
 def test_results_gb_cherche_seulement_a_la_fin_du_chapitre_gb():
     assert departs_chapitres(META, [], 1089, CONFIG) == [(1017 - CONFIG["gb"].get("chapitres_avant_s", 30), True)]
+
+
+def test_element_du_poc_nannonce_pas_une_2e_run_gb():
+    from nb_runs import annonces
+    assert annonces(META, [], CONFIG) == []

@@ -65,6 +65,9 @@ def element_du_chapitre(chapitres, t, rc, config):
 def annonces(video, lectures, config):
     """Signaux qui disent « 2 runs » pour une vidéo : [(signal, preuve)]."""
     titre, chapitres = (video or {}).get("title", ""), (video or {}).get("chapitres") or []
+    # 24/12 (vidéo à plusieurs modes) : l'élément d'un segment POC ou BoI n'annonce pas une 2e run GB
+    titre = " / ".join(x for x in re.split(r"\s+[/|]\s+", titre) if not re.search(r"(?<![a-z0-9])(?:poc|boi|bot)(?![a-z0-9])", x, re.I))
+    chapitres = [c for c in chapitres if re.search(r"(?<![a-z0-9])gb(?![a-z0-9])|guild boss|길드", c[1], re.I)] or chapitres
     mini = ((config or {}).get("gb") or {}).get("rc_total_min", RC_TOTAL_MIN)
     sortie = []
     ecr = ecrans_distincts(lectures)

@@ -52,6 +52,8 @@ def resoudre(racine):
             if pc_version is None:
                 continue
             fusion = fusion_pc.fusionner(chemin, github, pc_version)
+            if fusion is not None and chemin.endswith("_lectures.json"):      # 24/12 : ajouts de main jamais perdus
+                fusion = fusion_pc.ajouter_nouvelles(fusion, pc_version, _json(racine, base, chemin))
             if fusion is not None:
                 (Path(racine) / chemin).write_text(json.dumps(fusion, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
                 traites.append(chemin)

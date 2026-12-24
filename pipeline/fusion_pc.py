@@ -95,6 +95,14 @@ def fusionner_lectures(distant, local, config=None):
     return res
 
 
+def ajouter_nouvelles(fusion, autre, base):
+    """24/12 (DgJ9oZz6L_Y + 5 vidéos GB effacées) : deux passages GitHub en parallèle ; la fusion ne reprenait de `main` que les lectures
+    d'écran, donc les lectures de TEXTE ajoutées entre-temps disparaissaient. Ajoute les lectures de `autre` dont la (vidéo, mode)
+    n'existe ni dans `fusion` ni dans `base` (un retrait voulu, présent dans `base`, reste retiré)."""
+    connues = {(l.get("video_id"), l.get("mode")) for l in list(fusion) + list(base or [])}
+    return fusion + [l for l in autre or [] if (l.get("video_id"), l.get("mode")) not in connues]
+
+
 def fusionner_liste(distant, local):
     res = list(distant or [])
     return res + [x for x in (local or []) if x not in res]

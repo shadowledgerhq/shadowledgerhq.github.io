@@ -72,3 +72,11 @@ if __name__ == "__main__":
     test_conflit_pc_puis_github_resolu_automatiquement()
     test_sans_conflit_simple_rebase()
     print("OK")
+
+
+def test_lectures_de_texte_ajoutees_sur_main_gardees():
+    from fusion_pc import ajouter_nouvelles
+    base = [{"video_id": "a", "mode": "gb"}, {"video_id": "r", "mode": "gb"}]
+    autre = base + [{"video_id": "b", "mode": "poc", "score_source": "titre"}]
+    res = ajouter_nouvelles([{"video_id": "a", "mode": "gb"}], autre, base)
+    assert [(l["video_id"], l["mode"]) for l in res] == [("a", "gb"), ("b", "poc")]

@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-24 00:37 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-24 01:47 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -21,14 +21,18 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : … et 5 autre(s) vidéo(s)
 
 - Semaine : 46 en cours (dont 12 pour le PC), 62 terminée(s), 269 rejetée(s)
-- Classements : bot 19, gb 19, poc 3
+- Classements : bot 19, gb 22, poc 4
 
-## À vérifier (6)
+## À vérifier (10)
 - bot · MOBgame · 13.0 · SJGCu1iH6W8 · score provisoire (titre) : 13秒; chrono incomplet : rang prudent; boss non contrôlé
 - bot · Raksefon · 22.0 · Mn7FOktdS7A · score provisoire (description) : 22 sec; chrono incomplet : rang prudent; boss non contrôlé
 - gb · SNG · 405 · 3KMIQhfvYmg · écart OCR zone/image : final_score; écart OCR zone/image : rage_count; écart OCR zone/image : player_score; final_score relu par gabarits de chiffres; lecture fusionnée (8 images); contrôle GB : Successor Score illisible; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; contrôle sans Hunter Rank : Hunter Rank lus non décroissants; RC cohérent avec les dégâts (attendu ≈ 208); somme exacte par gabarits de chiffres : Final Score 68767970293934 (2 combinaisons exactes); lecture fusionnée (3 images); RC cohérent avec les dégâts (attendu ≈ 196); élément associé titre + chasseurs
+- gb · WERAD · 221 · 3a8eTdCS2YY · score provisoire (titre) : 221RC; RC incohérent avec les dégâts : lu 221, attendu ≈ 218; une seule run trouvée
+- gb · Kalem · 213 · ZgvjmzmerXE · score provisoire (titre) : 213 irás; une seule run trouvée
+- gb · Willian · 204 · DgJ9oZz6L_Y · score provisoire (titre) : 204RC; RC cohérent avec les dégâts (attendu ≈ 204); une seule run trouvée
 - gb · El Monarca F2P  · 170 · jPHESmPiuXQ · bandes noires : zones recalées; final_score relu par gabarits de chiffres; RC rejeté du vote (hors courbe dégâts, attendu ≈ 169) : 8; RC lu par gabarits de chiffres (tesseract vide); écart OCR zone/image : rage_count; rage_count relu par gabarits de chiffres; RC rejeté du vote (inférieur au RC du HUD 142) : 8; lecture fusionnée (16 images); compteur animé; RC discordant écarté : 171 (t=390); contrôle sans Hunter Rank; RC cohérent avec les dégâts (attendu ≈ 169); une seule run; à vérifier : élément de la run non identifié
-- gb · HS Retro Gaming · 27 · OYteO8qlvO0 · écart OCR zone/image : player_score; écart OCR zone/image : final_score; RC rejeté du vote (inférieur au RC du HUD 20) : 7; RC de la zone amputé du 1er chiffre : texte entier retenu; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; lecture fusionnée (5 images); conflit de lecture : hunter_rank_1; une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (titre : Ténèbres / Vent)
+- gb · HS Retro Gaming · 27 · OYteO8qlvO0 · écart OCR zone/image : player_score; écart OCR zone/image : final_score; RC rejeté du vote (inférieur au RC du HUD 20) : 7; RC de la zone amputé du 1er chiffre : texte entier retenu; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; lecture fusionnée (5 images); conflit de lecture : hunter_rank_1; une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (titre : Ténèbres / Vent); écart improbable : à confirmer par l'écran
+- poc · Willian · 19000000 · DgJ9oZz6L_Y · palier du titre : rang prudent; dégâts du texte : information
 - poc · HS Retro Gaming · 4362165 · IgudiMPVIKc · palier : lu sur une seule image ou lectures différentes (animation ?)
 
 ## Alertes boss
