@@ -45,3 +45,21 @@ Un bloc par passage PC, le plus récent en bas, jamais effacé. Le passage GitHu
 - Résumé GB : 2UUKUVWqgDo · RaidenShadow · Results lu (211-290 s) · 175 RC sûr · dark
 - Résumé GB : IxSH6hHvgnM · Yuta · aucun Results lu · 203 RC à vérifier · publiée juste après le reset : semaine précédente ?
 - Résumé GB : mTG81dHwgjM · KnightcyanMichael · Results lu (385-392 s) · 168 RC à vérifier · dark · format non standard
+
+<!-- passage-pc pc-daily 2026-12-24T15:00:49.193609+00:00 -->
+## Passage pc-daily — 2026-12-24 16:00 (Paris)
+
+- Top 10 couvert : non (10 vidéos candidates au top 10 restantes)
+- **Passage complet : non** (vidéos restantes à traiter)
+- Vidéos traitées ce passage : 2 · en_cours restantes : 11 (dont 10 à traiter par le PC)
+- Erreurs bloquantes : aucune
+- Lancement : planificateur
+- Durée du passage : 41 min
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
+- Sous-titres en attente : 15 avant la règle → 1 après (15 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Résumé GB : 2UUKUVWqgDo · RaidenShadow · Results lu (211-290 s) · 175 RC sûr · dark
+- Résumé GB : IxSH6hHvgnM · Yuta · aucun Results lu · 203 RC à vérifier · publiée juste après le reset : semaine précédente ?
+- Résumé GB : mTG81dHwgjM · KnightcyanMichael · Results lu (385-392 s) · 168 RC à vérifier · dark · format non standard
+- Résumé GB : nP3zgzBMcCE · Eden(이든) · aucun Results lu · 174 RC à vérifier · groupe 2 · rage_count relu par gabarits de chiffres
+- Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
