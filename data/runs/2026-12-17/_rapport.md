@@ -1,4 +1,8 @@
-# Rapport — semaine 2026-12-17 — passage pc-weekly — 2026-12-24 01:00 (Paris)
+# Rapport — semaine 2026-12-17 — passage weekly — 2026-12-24 03:59 (Paris)
+
+Dernier passage du PC (`_rapport_pc.md`, recopié) :
+
+## Passage pc-weekly — 2026-12-24 01:00 (Paris)
 
 - Top 10 couvert : non (1 vidéo candidate au top 10 restante)
 - **Passage complet : non** (vidéos restantes à traiter)
@@ -16,16 +20,17 @@
 - Résumé GB : RzOP_qBQji8 · Kalem · Results lu (251-254 s) · 197 RC sûr · light
 - Résumé GB : ZgvjmzmerXE · Results lu (247-253 s) · pas classée
 
-- Semaine : 6 en cours (dont 1 pour le PC), 65 terminée(s), 306 rejetée(s)
+- Quota : 1767 unités
+- Ce passage : 1 vidéo(s) nouvelle(s), 0 rejetée(s), 0 score(s) provisoire(s)
+- Semaine : 40 en cours (dont 4 pour le PC), 65 terminée(s), 273 rejetée(s)
 - Classements : bot 19, gb 22, poc 4
 
-## À vérifier (8)
+## À vérifier (7)
 - bot · Raksefon · 22.0 · Mn7FOktdS7A · score provisoire (description) : 22 sec; chrono incomplet : rang prudent; boss non contrôlé
-- gb · SNG · 405 · 3KMIQhfvYmg · écart OCR zone/image : final_score; écart OCR zone/image : rage_count; écart OCR zone/image : player_score; final_score relu par gabarits de chiffres; lecture fusionnée (8 images); contrôle GB : Successor Score illisible; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; contrôle sans Hunter Rank : Hunter Rank lus non décroissants; RC cohérent avec les dégâts (attendu ≈ 208); somme exacte par gabarits de chiffres : Final Score 68767970293934 (2 combinaisons exactes); lecture fusionnée (3 images); RC cohérent avec les dégâts (attendu ≈ 196); élément associé titre + chasseurs
 - gb · WERAD · 221 · 3a8eTdCS2YY · score provisoire (titre) : 221RC; RC incohérent avec les dégâts : lu 221, attendu ≈ 218; une seule run trouvée
-- gb · Willian · 204 · DgJ9oZz6L_Y · score provisoire (titre) : 204RC; RC cohérent avec les dégâts (attendu ≈ 204); une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (chapitres : Ténèbres / Lumière ; titre : Ténèbres / Lumière)
+- gb · Willian · 204 · DgJ9oZz6L_Y · score provisoire (titre) : 204RC; RC cohérent avec les dégâts (attendu ≈ 204); une seule run trouvée
 - gb · El Monarca F2P  · 170 · jPHESmPiuXQ · bandes noires : zones recalées; final_score relu par gabarits de chiffres; RC rejeté du vote (hors courbe dégâts, attendu ≈ 169) : 8; RC lu par gabarits de chiffres (tesseract vide); écart OCR zone/image : rage_count; rage_count relu par gabarits de chiffres; RC rejeté du vote (inférieur au RC du HUD 142) : 8; lecture fusionnée (16 images); compteur animé; RC discordant écarté : 171 (t=390); contrôle sans Hunter Rank; RC cohérent avec les dégâts (attendu ≈ 169); une seule run; à vérifier : élément de la run non identifié
-- gb · HS Retro Gaming · 27 · OYteO8qlvO0 · écart OCR zone/image : player_score; écart OCR zone/image : final_score; RC rejeté du vote (inférieur au RC du HUD 20) : 7; RC de la zone amputé du 1er chiffre : texte entier retenu; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; lecture fusionnée (5 images); conflit de lecture : hunter_rank_1; une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (titre : Ténèbres / Vent); écart improbable : à confirmer par l'écran
+- gb · HS Retro Gaming · 27 · OYteO8qlvO0 · écart OCR zone/image : player_score; écart OCR zone/image : final_score; RC rejeté du vote (inférieur au RC du HUD 20) : 7; RC de la zone amputé du 1er chiffre : texte entier retenu; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; lecture fusionnée (5 images); conflit de lecture : hunter_rank_1; une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (titre : Ténèbres / Vent)
 - poc · Willian · 19000000 · DgJ9oZz6L_Y · palier du titre : rang prudent; dégâts du texte : information
 - poc · HS Retro Gaming · 4362165 · IgudiMPVIKc · palier : lu sur une seule image ou lectures différentes (animation ?)
 
@@ -41,9 +46,60 @@
 - rien
 
 ## Erreurs et alertes
-- passage GitHub hebdomadaire absent après 60 min d'attente : semaine traitée sans sa dernière recherche
-- g3OrPq9I3qg : libellés es inconnus ou écran Results absent (langue es gérée) (aucun écran GB reconnu)
-- DgJ9oZz6L_Y : images tri 4 partielles (budget 15 min), reprises au prochain passage
-- filtre avant téléchargement : 4 vidéo(s) sans mode ni score rejetée(s) sans téléchargement (xn2HBaOVHqY, DVJ-V4L9IWg, n7jDY7KHnIY, 8JF1T171iz4)
-- 39 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
-- semaine 2026-12-17 gelée (33 vidéo(s) rejetée(s) pas_de_score)
+- requête « solo leveling arise POC » : API search HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
+- requête « 나혼렙 재앙의 권좌 » : API search HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
+- requête « 재왕의 권좌 » : API search HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
+- requête « 俺アラ 災厄 » : API search HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
+- requête « solo leveling arise BOT » : API search HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
+- requête « 나혼렙 시간의 전장 » : API search HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
+- requête « 俺アラ 時の戦場 » : API search HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
+- requête « solo leveling arise guild boss » : API search HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
+- requête « 나혼렙 길드 보스 » : API search HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
+- requête « 俺アラ ギルドボス » : API search HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
+- requête « sololeveling dargo » : API search HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
+- requête « solo leveling drago gb run » : API search HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
+- requête « jefe de gremio solo leveling arise » : API search HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
+- requête « chefe de guilda solo leveling arise » : API search HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
+- tri 1 relu (règles v22) : 0 vidéo(s) modifiée(s) sur 36
