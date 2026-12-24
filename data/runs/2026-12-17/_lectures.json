@@ -660,31 +660,6 @@
     ]
   },
   {
-    "video_id": "SJGCu1iH6W8",
-    "channel_id": "UCxh6JiQJrR7B7vCWZETe08A",
-    "channel_title": "MOBgame",
-    "published_at": "2026-12-20T08:00:27Z",
-    "lang": "ja",
-    "mode": "bot",
-    "regles": 21,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 13.0,
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {},
-    "notes": [
-      "score provisoire (titre) : 13秒"
-    ]
-  },
-  {
     "video_id": "G3P9u64t45s",
     "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
     "channel_title": "SNG",
@@ -21129,6 +21104,46 @@
     },
     "notes": [
       "HUD : Boss Rage Count x167, chrono 62"
+    ]
+  },
+  {
+    "video_id": "SJGCu1iH6W8",
+    "channel_id": "UCxh6JiQJrR7B7vCWZETe08A",
+    "channel_title": "MOBgame",
+    "published_at": "2026-12-20T08:00:27Z",
+    "lang": "ja",
+    "mode": "bot",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 108,
+    "stage": null,
+    "team": null,
+    "score": 13.786,
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "phases": [
+        3.732,
+        7.39,
+        13.786
+      ],
+      "play_time": 13,
+      "armes_sjw_vides": false,
+      "v27": true,
+      "v27_sur": true,
+      "par_t": [
+        108,
+        109,
+        110
+      ]
+    },
+    "notes": [
+      "boss non contrôlé"
     ]
   }
 ]

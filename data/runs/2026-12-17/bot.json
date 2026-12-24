@@ -234,6 +234,45 @@
     ]
   },
   {
+    "run_id": "bot-2026-12-17-SJGCu1iH6W8",
+    "week": "2026-12-17",
+    "mode": "bot",
+    "channel_id": "UCxh6JiQJrR7B7vCWZETe08A",
+    "player": "MOBgame",
+    "channel": "MOBgame",
+    "video_id": "SJGCu1iH6W8",
+    "video_ids": [
+      "SJGCu1iH6W8"
+    ],
+    "published_at": "2026-12-20T09:00:27+01:00",
+    "lang": "ja",
+    "score": {
+      "total": 13.786,
+      "runs": [
+        13.786
+      ],
+      "unit": "seconds"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 7,
+    "notes": "boss non contrôlé",
+    "bot_season_week": null,
+    "player_ingame": null,
+    "runs_detail": [
+      {
+        "video_id": "SJGCu1iH6W8",
+        "published_at": "2026-12-20T09:00:27+01:00",
+        "t": 108,
+        "stage": null,
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true
+      }
+    ]
+  },
+  {
     "run_id": "bot-2026-12-17-4-wVIHALUc0",
     "week": "2026-12-17",
     "mode": "bot",
@@ -256,7 +295,7 @@
     "score_source": "video-complete",
     "exact": true,
     "confidence": "sur",
-    "rank": 7,
+    "rank": 8,
     "notes": "boss non contrôlé; écart titre/écran : titre 13.0",
     "bot_season_week": null,
     "player_ingame": null,
@@ -295,7 +334,7 @@
     "score_source": "video-complete",
     "exact": true,
     "confidence": "sur",
-    "rank": 8,
+    "rank": 9,
     "notes": "boss non contrôlé; lectures instables du même run écartées",
     "bot_season_week": null,
     "player_ingame": null,
@@ -334,7 +373,7 @@
     "score_source": "video-complete",
     "exact": true,
     "confidence": "sur",
-    "rank": 9,
+    "rank": 10,
     "notes": "boss non contrôlé",
     "bot_season_week": null,
     "player_ingame": null,
@@ -373,7 +412,7 @@
     "score_source": "video-complete",
     "exact": true,
     "confidence": "sur",
-    "rank": 10,
+    "rank": 11,
     "notes": "boss non contrôlé; écart titre/écran : titre 16.0",
     "bot_season_week": null,
     "player_ingame": null,
@@ -412,7 +451,7 @@
     "score_source": "video-complete",
     "exact": true,
     "confidence": "sur",
-    "rank": 11,
+    "rank": 12,
     "notes": "boss non contrôlé; lectures instables du même run écartées",
     "bot_season_week": null,
     "player_ingame": null,
@@ -451,7 +490,7 @@
     "score_source": "video-complete",
     "exact": true,
     "confidence": "sur",
-    "rank": 12,
+    "rank": 13,
     "notes": "boss non contrôlé",
     "bot_season_week": null,
     "player_ingame": null,
@@ -490,7 +529,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 13,
+    "rank": 14,
     "notes": "boss non contrôlé; lectures instables du même run écartées; écart titre/écran : titre 20.0",
     "bot_season_week": null,
     "player_ingame": null,
@@ -529,7 +568,7 @@
     "score_source": "video-complete",
     "exact": true,
     "confidence": "sur",
-    "rank": 14,
+    "rank": 15,
     "notes": "boss non contrôlé; lectures instables du même run écartées",
     "bot_season_week": null,
     "player_ingame": null,
@@ -568,7 +607,7 @@
     "score_source": "video-complete",
     "exact": true,
     "confidence": "sur",
-    "rank": 15,
+    "rank": 16,
     "notes": "boss non contrôlé; lectures instables du même run écartées",
     "bot_season_week": null,
     "player_ingame": null,
@@ -607,7 +646,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 16,
+    "rank": 17,
     "notes": "boss non contrôlé",
     "bot_season_week": null,
     "player_ingame": null,
@@ -646,7 +685,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 17,
+    "rank": 18,
     "notes": "boss non contrôlé; lectures instables du même run écartées",
     "bot_season_week": null,
     "player_ingame": null,
@@ -659,45 +698,6 @@
         "team": null,
         "score_source": "debut-fin",
         "exact": true
-      }
-    ]
-  },
-  {
-    "run_id": "bot-2026-12-17-SJGCu1iH6W8",
-    "week": "2026-12-17",
-    "mode": "bot",
-    "channel_id": "UCxh6JiQJrR7B7vCWZETe08A",
-    "player": "MOBgame",
-    "channel": "MOBgame",
-    "video_id": "SJGCu1iH6W8",
-    "video_ids": [
-      "SJGCu1iH6W8"
-    ],
-    "published_at": "2026-12-20T09:00:27+01:00",
-    "lang": "ja",
-    "score": {
-      "total": 13.0,
-      "runs": [
-        13.0
-      ],
-      "unit": "seconds"
-    },
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "score provisoire (titre) : 13秒; chrono incomplet : rang prudent; boss non contrôlé",
-    "bot_season_week": null,
-    "player_ingame": null,
-    "runs_detail": [
-      {
-        "video_id": "SJGCu1iH6W8",
-        "published_at": "2026-12-20T09:00:27+01:00",
-        "t": null,
-        "stage": null,
-        "team": null,
-        "score_source": "titre",
-        "exact": false
       }
     ]
   },

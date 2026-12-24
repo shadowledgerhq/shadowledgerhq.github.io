@@ -26390,11 +26390,11 @@
     "first_seen": "2026-12-20",
     "updated_at": "2026-12-24",
     "last_tri": 4,
-    "status": "en_cours",
+    "status": "termine",
     "modes": [
       "bot"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 21,
     "pc": {
       "tri2": "fait",
@@ -26407,9 +26407,9 @@
       "palier_suite": [],
       "results_lus": [],
       "hud_amont": [],
-      "tri3": "a_faire",
-      "date": "2026-12-23",
-      "tri4": "a_faire",
+      "tri3": "fait",
+      "date": "2026-12-24",
+      "tri4": "inutile",
       "rotation": "absent",
       "rotation_version": 11,
       "hauteurs": [
@@ -26422,7 +26422,10 @@
         1080,
         1242
       ],
-      "sous_titres": "inutile"
+      "sous_titres": "inutile",
+      "bot_suite": [
+        108
+      ]
     },
     "relecture": "2026-12-24",
     "relecture_manuelle": 21
@@ -30366,13 +30369,13 @@
     "channel_id": "UCZ9gbw4Sb9wyLiq82VZrkXQ",
     "published_at": "2026-12-23T15:18:08Z",
     "first_seen": "2026-12-23",
-    "updated_at": "2026-12-23",
-    "last_tri": 3,
+    "updated_at": "2026-12-24",
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 22,
     "pc": {
       "tri2": "fait",
@@ -30380,7 +30383,6 @@
         1920,
         1080
       ],
-      "libelles_inconnus_t": [],
       "hud_suite": [],
       "bot_suite": [],
       "palier_suite": [],
@@ -30389,9 +30391,10 @@
       "balayage": true,
       "hud_amont": [],
       "tri3": "fait",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "essais": 1,
-      "tri4": "partiel"
+      "tri4": "fait",
+      "libelles_inconnus": "es"
     }
   },
   "ZLL3AMLv6wE": {

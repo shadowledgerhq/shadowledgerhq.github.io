@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-24 02:30 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-24 02:49 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -20,11 +20,10 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : B6BntkEloH4 · aucun Results lu · pas classée
 - Résumé GB : … et 5 autre(s) vidéo(s)
 
-- Semaine : 42 en cours (dont 8 pour le PC), 64 terminée(s), 271 rejetée(s)
+- Semaine : 39 en cours (dont 3 pour le PC), 65 terminée(s), 273 rejetée(s)
 - Classements : bot 19, gb 22, poc 4
 
-## À vérifier (9)
-- bot · MOBgame · 13.0 · SJGCu1iH6W8 · score provisoire (titre) : 13秒; chrono incomplet : rang prudent; boss non contrôlé
+## À vérifier (8)
 - bot · Raksefon · 22.0 · Mn7FOktdS7A · score provisoire (description) : 22 sec; chrono incomplet : rang prudent; boss non contrôlé
 - gb · SNG · 405 · 3KMIQhfvYmg · écart OCR zone/image : final_score; écart OCR zone/image : rage_count; écart OCR zone/image : player_score; final_score relu par gabarits de chiffres; lecture fusionnée (8 images); contrôle GB : Successor Score illisible; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; contrôle sans Hunter Rank : Hunter Rank lus non décroissants; RC cohérent avec les dégâts (attendu ≈ 208); somme exacte par gabarits de chiffres : Final Score 68767970293934 (2 combinaisons exactes); lecture fusionnée (3 images); RC cohérent avec les dégâts (attendu ≈ 196); élément associé titre + chasseurs
 - gb · WERAD · 221 · 3a8eTdCS2YY · score provisoire (titre) : 221RC; RC incohérent avec les dégâts : lu 221, attendu ≈ 218; une seule run trouvée
