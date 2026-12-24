@@ -1,27 +1,22 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-24 08:41 (Paris)
+# Rapport — semaine 2026-12-17 — passage pc-daily — 2026-12-24 08:41 (Paris)
 
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
-
-## Passage pc-daily — 2026-12-24 08:00 (Paris)
-
-- Top 10 couvert : non (3 vidéos candidates au top 10 restantes)
+- Top 10 couvert : non (2 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
-- Vidéos traitées ce passage : 4 · en_cours restantes : 41 (dont 4 à traiter par le PC)
+- Vidéos traitées ce passage : 1 · en_cours restantes : 41 (dont 3 à traiter par le PC)
 - Erreurs bloquantes : aucune
-- Lancement : manuel
-- Durée du passage : 40 min
+- Lancement : planificateur
+- Durée du passage : 16 min
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
 - Semaine écoulée non gelée (traitée avec la semaine 2026-12-24 : candidates top 10 d'abord, budget partagé)
-- Sous-titres en attente : 6 avant la règle → 3 après (3 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
-- Conflit git résolu automatiquement
+- Sous-titres en attente : 4 avant la règle → 4 après (2 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : 3GYVkqple8A · LOST AJ · Results lu (778-865 s) · 200 RC sûr · dark
 - Résumé GB : jPHESmPiuXQ · El Monarca F2P  · Results lu (864-872 s) · 170 RC à vérifier · bandes noires : zones recalées
 - Résumé GB : g3OrPq9I3qg · aucun Results lu · pas classée
 - Résumé GB : RzOP_qBQji8 · Kalem · Results lu (251-254 s) · 197 RC sûr · light
 - Résumé GB : ZgvjmzmerXE · aucun Results lu · pas classée
 
-- Semaine : 41 en cours (dont 6 pour le PC), 64 terminée(s), 273 rejetée(s)
+- Semaine : 41 en cours (dont 5 pour le PC), 64 terminée(s), 273 rejetée(s)
 - Classements : bot 19, gb 22, poc 4
 
 ## À vérifier (7)
@@ -45,4 +40,9 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- 2 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
+- 3 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
+- 3 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
+- filtre avant téléchargement : 2 vidéo(s) sans mode ni score rejetée(s) sans téléchargement (9vWW3g1YVS4, D-gPFnxy8wU)
+- semaine 2026-12-17 : 41 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- 6 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
