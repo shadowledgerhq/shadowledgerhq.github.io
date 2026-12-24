@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-24 12:13 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-24 12:22 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -15,12 +15,12 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Sous-titres en attente : 9 avant la règle → 0 après (9 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : IxSH6hHvgnM · Yuta · aucun Results lu · 203 RC à vérifier · publiée juste après le reset : semaine précédente ?
 
-- Semaine : 5 en cours (dont 5 pour le PC), 2 terminée(s), 9 rejetée(s)
-- Classements : bot 1, gb 2
+- Semaine : 2 en cours (dont 2 pour le PC), 4 terminée(s), 10 rejetée(s)
+- Classements : bot 1, gb 3
 
 ## À vérifier (2)
 - gb · Yuta · 203 · IxSH6hHvgnM · publiée juste après le reset : semaine précédente ?; score provisoire (titre) : 203 RC; une seule run trouvée; boss non contrôlé
-- bot · X SLA · 21.0 · B0iE1lO8uB4 · score provisoire (titre) : 21s; chrono incomplet : rang prudent; boss non contrôlé
+- gb · KnightcyanMichael · 168 · mTG81dHwgjM · format non standard; RC rejeté du vote (inférieur au RC du HUD 145) : 13; RC rejeté du vote (inférieur au RC du HUD 145) : 6; RC rejeté du vote (inférieur au RC du HUD 145) : 2; Final Score implausible écarté : 1; lecture fusionnée (15 images); contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); une seule run trouvée; boss non contrôlé
 
 ## Alertes boss
 - bot : boss non contrôlé (< 3 vidéos)

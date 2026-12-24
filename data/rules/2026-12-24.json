@@ -2,7 +2,20 @@
   "week": "2026-12-24",
   "modes": {
     "poc": null,
-    "bot": null,
+    "bot": {
+      "sjw": true,
+      "deduit": {
+        "source": "écrans",
+        "video_ids": [
+          "B0iE1lO8uB4"
+        ],
+        "elements": {
+          "sjw": true
+        },
+        "date": "2026-12-24"
+      },
+      "source": "écrans"
+    },
     "gb": {
       "sjw": true,
       "successor": true,

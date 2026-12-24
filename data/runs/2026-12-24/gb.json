@@ -84,5 +84,49 @@
         "hud_rage_count": 149
       }
     ]
+  },
+  {
+    "run_id": "gb-2026-12-24-mTG81dHwgjM",
+    "week": "2026-12-24",
+    "mode": "gb",
+    "channel_id": "UCv1bY_IKpNu6WSvA64Z9blA",
+    "player": "KnightcyanMichael",
+    "channel": "KnightcyanMichael",
+    "video_id": "mTG81dHwgjM",
+    "video_ids": [
+      "mTG81dHwgjM"
+    ],
+    "published_at": "2026-12-24T10:37:27+01:00",
+    "lang": "vi",
+    "score": {
+      "total": 168,
+      "runs": [
+        168
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "format non standard; RC rejeté du vote (inférieur au RC du HUD 145) : 13; RC rejeté du vote (inférieur au RC du HUD 145) : 6; RC rejeté du vote (inférieur au RC du HUD 145) : 2; Final Score implausible écarté : 1; lecture fusionnée (15 images); contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); une seule run trouvée; boss non contrôlé",
+    "runs_detail": [
+      {
+        "video_id": "mTG81dHwgjM",
+        "published_at": "2026-12-24T10:37:27+01:00",
+        "t": 386.0,
+        "stage": ". CQ",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": false,
+        "damage": 13703930,
+        "damage_exact": false,
+        "damage_lu": true,
+        "damage_images": 1,
+        "element": "dark",
+        "element_source": "titre",
+        "hud_rage_count": 145
+      }
+    ]
   }
 ]

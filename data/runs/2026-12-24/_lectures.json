@@ -516,7 +516,7 @@
     "stage": null,
     "team": null,
     "score": 21.998,
-    "score_source": "debut-fin",
+    "score_source": "video-complete",
     "exact": true,
     "confidence": "sur",
     "detail": {
@@ -727,15 +727,11 @@
           ],
           [
             1186,
-            2
-          ],
-          [
-            4,
             3
           ],
           [
-            7,
-            1
+            4,
+            4
           ]
         ],
         "final_score": [
@@ -753,11 +749,11 @@
         "play_time": [
           [
             "03:00",
-            3
+            4
           ],
           [
             "03:01",
-            3
+            2
           ]
         ]
       },
@@ -786,7 +782,7 @@
       },
       "par_t": [
         [
-          385.0,
+          385,
           {}
         ],
         [
@@ -807,9 +803,10 @@
           }
         ],
         [
-          387.0,
+          387,
           {
-            "play_time": "03:01"
+            "player_score": 1186,
+            "play_time": "03:00"
           }
         ],
         [
@@ -834,7 +831,7 @@
           }
         ],
         [
-          389.0,
+          389,
           {
             "player_score": 4
           }
@@ -856,9 +853,9 @@
           }
         ],
         [
-          391.0,
+          391,
           {
-            "player_score": 7
+            "player_score": 4
           }
         ],
         [
@@ -868,7 +865,7 @@
           }
         ],
         [
-          392.0,
+          392,
           {}
         ],
         [
@@ -876,7 +873,7 @@
           {}
         ]
       ],
-      "t_debut": 385.0,
+      "t_debut": 385,
       "t_fin": 392.5,
       "elements_hud_images": [
         [
@@ -951,7 +948,9 @@
       "Final Score implausible écarté : 1",
       "lecture fusionnée (15 images)",
       "Final Score implausible écarté : 1",
-      "conflit de lecture : play_time"
+      "contrôle sans Hunter Rank : Rage Count lu sur une seule image",
+      "contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run",
+      "contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run)"
     ]
   }
 ]
