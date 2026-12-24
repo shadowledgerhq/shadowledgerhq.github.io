@@ -1,5 +1,7 @@
 # Nouveautés à signaler (calculé le 2026-12-24, fenêtre 2 j)
 
+- [Notices] 12/24 (Thu) data Patch Notice (Completed) (2026-12-24) https://forum.netmarble.com/slv_en/view/32/111971
+  > https://forum.netmarble.com/slv_en/view/32/111971 Log In Solo Leveling:ARISE Official Forum 1,663,765 All Posts OFFICIAL CHANNELS Enter Redeem Code Official Website YouTube Twitter(X) Facebook Instagr
 - [Developer Notes] Developer Note: Follow-Up on the December Update (2026-12-23) https://forum.netmarble.com/slv_en/view/13/111927
   > https://forum.netmarble.com/slv_en/view/13/111927 Log In Solo Leveling:ARISE Official Forum 1,663,731 All Posts OFFICIAL CHANNELS Enter Redeem Code Official Website YouTube Twitter(X) Facebook Instagr
 - [Updates] 12/24 (Thu) Holiday Shop Update Notice (2026-12-23) https://forum.netmarble.com/slv_en/view/14/111915

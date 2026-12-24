@@ -1,6 +1,7 @@
 # Veille Netmarble : notes à traiter
 Ligne supprimée une fois la note intégrée à `patches.json`.
 
+- 2026-12-24 · **Notices** · date non lue (à vérifier), vue le 2026-12-24 · [12/24 (Thu) data Patch Notice (Completed)](https://forum.netmarble.com/slv_en/view/32/111971) — à traiter (discussion 9)
 - 2026-12-23 · **Developer Notes** · date non lue (à vérifier), vue le 2026-12-23 · [Developer Note: Follow-Up on the December Update](https://forum.netmarble.com/slv_en/view/13/111927) — à traiter (discussion 9)
 - 2026-12-23 · **Updates** · date non lue (à vérifier), vue le 2026-12-23 · [12/24 (Thu) Holiday Shop Update Notice](https://forum.netmarble.com/slv_en/view/14/111915) — à traiter (discussion 9)
 - 2026-12-23 · **Notices** · date non lue (à vérifier), vue le 2026-12-23 · [12/23 (Wed) data Patch Notice (Completed)](https://forum.netmarble.com/slv_en/view/32/111931) — à traiter (discussion 9)
