@@ -29902,12 +29902,41 @@
     "first_seen": "2026-12-23",
     "updated_at": "2026-12-24",
     "last_tri": 4,
-    "status": "en_cours",
+    "status": "termine",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
-    "regles": 21
+    "pc_needed": false,
+    "regles": 21,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "ecran_jeu": true,
+      "hud_suite": [],
+      "bot_suite": [],
+      "palier_suite": [],
+      "results_lus": [
+        [
+          864,
+          872
+        ],
+        [
+          380,
+          439
+        ]
+      ],
+      "fin_dense": true,
+      "hud_amont": [
+        384,
+        400
+      ],
+      "tri3": "fait",
+      "date": "2026-12-24",
+      "tri4": "fait"
+    }
   },
   "xsTjqg19yDg": {
     "week": "2026-12-17",
