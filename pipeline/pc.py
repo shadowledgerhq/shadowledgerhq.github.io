@@ -2241,7 +2241,10 @@ def archive_results_actif(config):
 def publier_diagnostic_auto(config, resume_fn, git=None, journal=print):
     """v54 : après un passage, publie (docs/essais/ocr) les pièces des vidéos de `diagnostic_auto` présentes dans logs/ocr_diag, puis vide ce
     dossier (une seule publication par lecture). Ne lève jamais : un échec est journalisé, le passage reste valide."""
-    ids = sorted(v for v in diagnostic_auto_ids(config) | ARCHIVE_RESULTATS if list(DOSSIER_DIAG.glob(f"{v}_*")))
+    # 24/12 (DgJ9oZz6L_Y : écran Results lu, images jamais publiées) : TOUTES les vidéos présentes dans le dossier, pas seulement celles de
+    # ce passage : un passage interrompu y laisse ses images, que la publication suivante effaçait sans les copier
+    ids = sorted({m.group(1) for f in DOSSIER_DIAG.glob("*.txt")
+                  if (m := re.match(r"(.+?)_(?:tri[34]|recherche|balayage|suite_hud|hud_amont|palier|fin)_", f.name))})
     if not ids:
         return []
     try:
