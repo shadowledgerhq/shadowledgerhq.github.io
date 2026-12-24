@@ -393,7 +393,7 @@
     "exact": true,
     "confidence": "sur",
     "rank": 7,
-    "notes": "écart OCR zone/image : player_score; final_score relu par gabarits de chiffres; lecture fusionnée (3 images); contrôle sans Hunter Rank; RC cohérent avec les dégâts (attendu ≈ 188); écart OCR zone/image : final_score; écart OCR zone/image : rage_count; somme exacte par gabarits de chiffres : Final Score 33810272157166 (1 combinaison exacte); lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 183); élément associé titre + chasseurs",
+    "notes": "écart OCR zone/image : player_score; final_score relu par gabarits de chiffres; lecture fusionnée (3 images); contrôle sans Hunter Rank; RC cohérent avec les dégâts (attendu ≈ 189); écart OCR zone/image : final_score; écart OCR zone/image : rage_count; somme exacte par gabarits de chiffres : Final Score 33810272157166 (1 combinaison exacte); lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 183); élément associé titre + chasseurs",
     "runs_detail": [
       {
         "video_id": "RIWOAXskFQY",
@@ -575,7 +575,7 @@
     "exact": true,
     "confidence": "sur",
     "rank": 10,
-    "notes": "écart OCR zone/image : player_score; écart OCR zone/image : rage_count; écart OCR zone/image : final_score; rage_count relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 6992729418480 (2 combinaisons exactes); lecture fusionnée (7 images); compteur animé; RC cohérent avec les dégâts (attendu ≈ 155); final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 6220725794360 (1 combinaison exacte); lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 153); élément associé titre + chasseurs",
+    "notes": "écart OCR zone/image : player_score; écart OCR zone/image : rage_count; écart OCR zone/image : final_score; rage_count relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 6992729418480 (2 combinaisons exactes); lecture fusionnée (7 images); compteur animé; RC cohérent avec les dégâts (attendu ≈ 156); final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 6220725794360 (1 combinaison exacte); lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 153); élément associé titre + chasseurs",
     "runs_detail": [
       {
         "video_id": "t2IhxFCiAkw",
@@ -935,49 +935,6 @@
     ]
   },
   {
-    "run_id": "gb-2026-12-17-DgJ9oZz6L_Y",
-    "week": "2026-12-17",
-    "mode": "gb",
-    "channel_id": "UCkLBHBaIjBkSPu2M45s0LsA",
-    "player": "Willian",
-    "channel": "Willian",
-    "video_id": "DgJ9oZz6L_Y",
-    "video_ids": [
-      "DgJ9oZz6L_Y"
-    ],
-    "published_at": "2026-12-23T21:08:49+01:00",
-    "lang": "en",
-    "score": {
-      "total": 425,
-      "runs": [
-        425
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "lecture fusionnée (5 images); compteur animé; contrôle sans Hunter Rank : Play Time illisible; contrôle sans Hunter Rank : Player's Score illisible; contrôle sans Hunter Rank : Hunter Rank lus non décroissants; RC incohérent avec les dégâts : lu 425, attendu ≈ 203; une seule run trouvée",
-    "runs_detail": [
-      {
-        "video_id": "DgJ9oZz6L_Y",
-        "published_at": "2026-12-23T21:08:49+01:00",
-        "t": 1025,
-        "stage": "여왕개미",
-        "team": null,
-        "score_source": "debut-fin",
-        "exact": false,
-        "damage": 103888924851118,
-        "damage_exact": true,
-        "damage_lu": true,
-        "damage_images": 3,
-        "element": "light",
-        "element_source": "chapitre"
-      }
-    ]
-  },
-  {
     "run_id": "gb-2026-12-17-ZgvjmzmerXE",
     "week": "2026-12-17",
     "mode": "gb",
@@ -1079,6 +1036,49 @@
         "element": "dark",
         "element_source": "titre+ecran",
         "hud_rage_count": 186
+      }
+    ]
+  },
+  {
+    "run_id": "gb-2026-12-17-DgJ9oZz6L_Y",
+    "week": "2026-12-17",
+    "mode": "gb",
+    "channel_id": "UCkLBHBaIjBkSPu2M45s0LsA",
+    "player": "Willian",
+    "channel": "Willian",
+    "video_id": "DgJ9oZz6L_Y",
+    "video_ids": [
+      "DgJ9oZz6L_Y"
+    ],
+    "published_at": "2026-12-23T21:08:49+01:00",
+    "lang": "en",
+    "score": {
+      "total": 204,
+      "runs": [
+        204
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "lecture fusionnée (5 images); contrôle sans Hunter Rank : Play Time illisible; contrôle sans Hunter Rank : Player's Score illisible; contrôle sans Hunter Rank : Hunter Rank lus non décroissants; RC cohérent avec les dégâts (attendu ≈ 203); une seule run trouvée",
+    "runs_detail": [
+      {
+        "video_id": "DgJ9oZz6L_Y",
+        "published_at": "2026-12-23T21:08:49+01:00",
+        "t": 1025,
+        "stage": "여왕개미",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": false,
+        "damage": 103888924851118,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 3,
+        "element": "light",
+        "element_source": "chapitre"
       }
     ]
   },
