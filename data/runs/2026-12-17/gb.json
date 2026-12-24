@@ -86,7 +86,7 @@
     "exact": true,
     "confidence": "sur",
     "rank": 2,
-    "notes": "écart OCR zone/image : rage_count; final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 162866400990092 (1 combinaison exacte); lecture fusionnée (7 images); conflit de lecture : successor_score; somme exacte par gabarits de chiffres : Final Score 162866400990092 (1 combinaison exacte) ; 9 image(s) gardée(s); RC cohérent avec les dégâts (attendu ≈ 213); rage_count relu par gabarits de chiffres; RC rejeté du vote (inférieur au RC du HUD 170) : 117; somme exacte par gabarits de chiffres : Final Score 74657604797099 (1 combinaison exacte); lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 197); élément associé titre + chasseurs",
+    "notes": "écart OCR zone/image : rage_count; final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 162866400990092 (1 combinaison exacte); lecture fusionnée (7 images); conflit de lecture : successor_score; somme exacte par gabarits de chiffres : Final Score 162866400990092 (1 combinaison exacte) ; 9 image(s) gardée(s); RC cohérent avec les dégâts (attendu ≈ 213); somme exacte par gabarits de chiffres : Final Score 74657604797099 (1 combinaison exacte); lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 197); élément associé titre + chasseurs",
     "runs_detail": [
       {
         "video_id": "ZgvjmzmerXE",
@@ -1052,9 +1052,9 @@
     "published_at": "2026-12-23T21:08:49+01:00",
     "lang": "en",
     "score": {
-      "total": 425,
+      "total": 204,
       "runs": [
-        425
+        204
       ],
       "unit": "rage_count"
     },
@@ -1062,7 +1062,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "lecture fusionnée (5 images); compteur animé; contrôle sans Hunter Rank : Play Time illisible; contrôle sans Hunter Rank : Player's Score illisible; contrôle sans Hunter Rank : Hunter Rank lus non décroissants; RC incohérent avec les dégâts : lu 425, attendu ≈ 203; une seule run trouvée",
+    "notes": "lecture fusionnée (5 images); contrôle sans Hunter Rank : Play Time illisible; contrôle sans Hunter Rank : Player's Score illisible; contrôle sans Hunter Rank : Hunter Rank lus non décroissants; RC cohérent avec les dégâts (attendu ≈ 203); une seule run trouvée",
     "runs_detail": [
       {
         "video_id": "DgJ9oZz6L_Y",

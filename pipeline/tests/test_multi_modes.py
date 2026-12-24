@@ -41,3 +41,13 @@ def test_results_gb_cherche_seulement_a_la_fin_du_chapitre_gb():
 def test_element_du_poc_nannonce_pas_une_2e_run_gb():
     from nb_runs import annonces
     assert annonces(META, [], CONFIG) == []
+
+
+def test_total_des_deux_groupes_apres_results_nest_pas_un_compteur_anime():
+    from ocr_ecrans import fusionner_results
+    complet = {"rage_count": 204, "final_score": 103888924851118}
+    par_t = [[1020, complet], [1021, complet], [1022, complet], [1025, {"rage_count": 425}], [1026, {"rage_count": 425}]]
+    lec = {"video_id": "v", "mode": "gb", "score_source": "debut-fin", "t": 1025, "score": 425, "damage": 103888924851118,
+           "notes": [], "exact": False, "confidence": "a_verifier", "detail": {"par_t": par_t}}
+    res, = fusionner_results([lec], CONFIG)
+    assert res["score"] == 204 and res["damage"] == 103888924851118

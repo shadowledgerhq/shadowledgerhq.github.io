@@ -938,6 +938,15 @@ def fusionner_results(lectures, config=None):
         amputes = {v for v in lus_rc if any(w > v and str(w).endswith(str(v)) for w in lus_rc)}
         if amputes:
             par_t = {t_i: {c: x for c, x in vals.items() if not (c == "rage_count" and x in amputes)} for t_i, vals in par_t.items()}
+        # 24/12 (Willian DgJ9oZz6L_Y : 204 RC lu avec son Final Score sur 3 images, puis 425 = total des 2 groupes sur l'écran suivant,
+        # pris pour la fin d'un compteur animé) : après >= 2 images « RC + Final Score » d'accord, une image qui ne porte QUE un RC plus
+        # haut n'est plus l'écran Results (un compteur qui monte garde les autres lignes)
+        complets = [(t_i, v["rage_count"]) for t_i, v in par_t.items() if "rage_count" in v and "final_score" in v]
+        for val in {v for _, v in complets}:
+            ts = [t_i for t_i, v in complets if v == val]
+            if len(ts) >= 2:
+                par_t = {t_i: {} if t_i > max(ts) and set(x) == {"rage_count"} and x["rage_count"] > val else x
+                         for t_i, x in par_t.items()}
         votes = {}
         for vals in par_t.values():
             for champ, v in vals.items():
@@ -991,7 +1000,7 @@ def fusionner_results(lectures, config=None):
                     conflits.append(champ)
         rc, final = retenu.get("rage_count"), retenu.get("final_score")
         avec_rc = [l for l in groupe if l.get("score") == rc]
-        base = min(avec_rc, key=lambda l: l["t"] or 0)
+        base = min(avec_rc or groupe, key=lambda l: l["t"] or 0)      # relecture : le RC retenu peut changer
         rc_t = {}                                   # valeur de Rage Count -> première image où elle est lue
 
         def noter(valeur, t_v):
