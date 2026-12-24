@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-24 22:57 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-24 23:14 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -9,7 +9,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Erreurs bloquantes : crash : DisquePlein : disque presque plein : 2.9 Go libres (minimum 3 Go) ; plus gros : .git 0.9 Go, docs 0.8 Go, data 0.2 Go, exports 0.0 Go ; à faire sur ce PC : vider la corbeille et lancer le Nettoyage de disque Window [pc_disque.py:144 controler]
 - Lancement : planificateur
 
-- Semaine : 12 en cours (dont 11 pour le PC), 10 terminée(s), 21 rejetée(s)
+- Semaine : 12 en cours (dont 11 pour le PC), 9 terminée(s), 22 rejetée(s)
 - Classements : bot 1, gb 7, poc 1
 
 ## À vérifier (3)
