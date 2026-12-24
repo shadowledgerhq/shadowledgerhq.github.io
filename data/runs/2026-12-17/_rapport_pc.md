@@ -510,3 +510,18 @@ error: could not apply 85ad96c7... données: rapport PC daily 2 | git fetch : fa
 - Résumé GB : g3OrPq9I3qg · aucun Results lu · pas classée
 - Résumé GB : RzOP_qBQji8 · Kalem · Results lu (251-254 s) · 410 RC sûr · dark
 - Résumé GB : ZgvjmzmerXE · Kalem · Results lu (249-253 s) · 410 RC sûr · dark
+
+<!-- passage-pc pc-daily 2026-12-24T23:00:47.789618+00:00 -->
+## Passage pc-daily — 2026-12-25 00:00 (Paris)
+
+- Top 10 couvert : oui (0 vidéo candidate au top 10 restante)
+- **Passage complet : oui**
+- Vidéos traitées ce passage : 2 · en_cours restantes : 38 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : aucune
+- Lancement : planificateur
+- Durée du passage : 25 min
+- Critère de gel n° 3 : 1/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
+- Semaine écoulée non gelée (traitée avec la semaine 2026-12-24 : candidates top 10 d'abord, budget partagé)
+- Sous-titres en attente : 2 avant la règle → 3 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Résumé GB : DgJ9oZz6L_Y · Willian · aucun Results lu · 204 RC à vérifier · light · contrôle sans Hunter Rank : Play Time illisible

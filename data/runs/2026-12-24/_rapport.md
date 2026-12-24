@@ -1,13 +1,16 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-25 00:14 (Paris)
+# Rapport — semaine 2026-12-24 — passage pc-daily — 2026-12-25 00:00 (Paris)
 
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
-
-## Passage pc-daily — 2026-12-24 21:00 (Paris)
-
-- **Passage complet : non** (crash : DisquePlein : disque presque plein : 2.9 Go libres (minimum 3 Go) ; plus gros : .git 0.9 Go, docs 0.8 Go, data 0.2 Go, exports 0.0 Go ; à faire sur ce PC : vider la corbeille et lancer le Nettoyage de disque Window [pc_disque.py:144 controler])
-- Vidéos traitées ce passage : 0 · en_cours restantes : 0 (dont 0 à traiter par le PC)
-- Erreurs bloquantes : crash : DisquePlein : disque presque plein : 2.9 Go libres (minimum 3 Go) ; plus gros : .git 0.9 Go, docs 0.8 Go, data 0.2 Go, exports 0.0 Go ; à faire sur ce PC : vider la corbeille et lancer le Nettoyage de disque Window [pc_disque.py:144 controler]
+- Top 10 couvert : non (9 vidéos candidates au top 10 restantes)
+- **Passage complet : non** (vidéos restantes à traiter)
+- Vidéos traitées ce passage : 2 · en_cours restantes : 10 (dont 9 à traiter par le PC)
+- Erreurs bloquantes : aucune
 - Lancement : planificateur
+- Durée du passage : 25 min
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
+- Sous-titres en attente : 10 avant la règle → 2 après (9 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Résumé GB : IxSH6hHvgnM · Yuta · Results lu (189-250 s) · 203 RC à vérifier · water · publiée juste après le reset : semaine précédente ?
+- Résumé GB : NegKacCDl98 · Zefir  · Results lu (6-36 s) · 172 RC à vérifier · score provisoire (titre) : 172 rc
 
 - Semaine : 10 en cours (dont 9 pour le PC), 10 terminée(s), 23 rejetée(s)
 - Classements : bot 1, gb 7, poc 1
@@ -28,4 +31,13 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- langues OCR installées automatiquement : rus
+- régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
+- 1 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
+- régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
+- 9 vidéo(s) reportée(s) pour les images (limite 25)
+- NegKacCDl98 : libellés ru inconnus ou écran Results absent (langue ru gérée) (aucun écran GB reconnu)
+- régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
+- régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
+- semaine 2026-12-17 : 38 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- 10 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
