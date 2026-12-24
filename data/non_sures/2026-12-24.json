@@ -14,11 +14,11 @@
   "mode": "gb",
   "video_id": "IxSH6hHvgnM",
   "joueur": "Yuta",
-  "cause": "ecran_archive_non_lu",
-  "libelle": "écran archivé mais aucune lecture exploitable (score du titre seulement)",
+  "cause": "instable",
+  "libelle": "même temps lu sur une seule image / lectures différentes",
   "statut": "rejouable",
   "images": 12,
-  "score_source": "titre",
+  "score_source": "debut-fin",
   "recherche": "pas fait, planche de fin à regarder"
  },
  {
@@ -30,6 +30,6 @@
   "statut": "images_absentes",
   "images": 0,
   "score_source": "titre",
-  "recherche": "pas fait, pas de planche de fin"
+  "recherche": "complet, planche de fin à regarder"
  }
 ]
