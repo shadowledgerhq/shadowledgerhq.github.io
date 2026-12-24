@@ -30559,12 +30559,44 @@
     "first_seen": "2026-12-24",
     "updated_at": "2026-12-24",
     "last_tri": 4,
-    "status": "en_cours",
+    "status": "termine",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
-    "regles": 22
+    "pc_needed": false,
+    "regles": 22,
+    "pc": {
+      "tri2": "fait",
+      "hauteurs": [
+        144,
+        180,
+        240,
+        360,
+        480,
+        720,
+        1080
+      ],
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "ecran_jeu": true,
+      "hud_suite": [
+        225
+      ],
+      "bot_suite": [],
+      "palier_suite": [],
+      "results_lus": [
+        [
+          251,
+          254
+        ]
+      ],
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-24",
+      "tri4": "fait"
+    }
   },
   "ZgvjmzmerXE": {
     "week": "2026-12-17",

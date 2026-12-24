@@ -20843,168 +20843,6 @@
     ]
   },
   {
-    "video_id": "jPHESmPiuXQ",
-    "channel_id": "UC7_M4cwu-cBQWEvXPXTedMQ",
-    "channel_title": "El Monarca F2P ",
-    "published_at": "2026-12-23T08:08:01Z",
-    "lang": "es",
-    "mode": "bot",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 865,
-    "stage": null,
-    "team": null,
-    "score": 44.238,
-    "score_source": "video-complete",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "phases": [
-        14.955,
-        44.238
-      ],
-      "play_time": null,
-      "armes_sjw_vides": false,
-      "v27": true,
-      "v27_sur": false,
-      "par_t": [
-        865
-      ],
-      "borne_basse": 44.238,
-      "sans_score": true
-    },
-    "notes": [
-      "boss non contrôlé",
-      "BOT ja : temps de jeu non lu",
-      "phases incomplètes (2/3) : borne basse 44.238"
-    ]
-  },
-  {
-    "video_id": "ZgvjmzmerXE",
-    "channel_id": "UCm8tXb_j_04L6YIz24lfxhw",
-    "channel_title": "Kalem",
-    "published_at": "2026-12-19T02:21:38Z",
-    "lang": "es",
-    "mode": "gb",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 70,
-    "stage": null,
-    "team": null,
-    "score": null,
-    "score_source": null,
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "ecran": "combat_sans_chrono",
-      "hud_points": 12834713784,
-      "hud_rage_count": 131,
-      "separateur_perdu": false,
-      "elements_hud": [
-        "dark",
-        "dark",
-        "dark"
-      ]
-    },
-    "notes": []
-  },
-  {
-    "video_id": "ZgvjmzmerXE",
-    "channel_id": "UCm8tXb_j_04L6YIz24lfxhw",
-    "channel_title": "Kalem",
-    "published_at": "2026-12-19T02:21:38Z",
-    "lang": "es",
-    "mode": "gb",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 160,
-    "stage": null,
-    "team": null,
-    "score": null,
-    "score_source": null,
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "ecran": "combat",
-      "hud_points": null,
-      "chrono_hud": 62,
-      "separateur_perdu": false,
-      "hud_rage_count": 167,
-      "elements_hud": [
-        "dark",
-        "dark",
-        "dark"
-      ],
-      "t_debut": 40,
-      "t_fin": 160,
-      "elements_hud_par_t": {
-        "40": [
-          "dark",
-          "dark",
-          "dark"
-        ],
-        "130": [
-          "dark",
-          "dark",
-          "dark"
-        ],
-        "160": [
-          "dark",
-          "dark",
-          "dark"
-        ]
-      }
-    },
-    "notes": [
-      "HUD : Boss Rage Count x167, chrono 62"
-    ]
-  },
-  {
-    "video_id": "DgJ9oZz6L_Y",
-    "channel_id": "UCkLBHBaIjBkSPu2M45s0LsA",
-    "channel_title": "Willian",
-    "published_at": "2026-12-23T20:08:49Z",
-    "lang": "en",
-    "mode": "gb",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 991,
-    "stage": null,
-    "team": null,
-    "score": null,
-    "score_source": null,
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "ecran": "combat_sans_chrono",
-      "hud_points": 86609003975,
-      "hud_rage_count": 172,
-      "separateur_perdu": false,
-      "elements_hud": [
-        "light",
-        "light",
-        "light"
-      ]
-    },
-    "notes": []
-  },
-  {
     "video_id": "RzOP_qBQji8",
     "channel_id": "UCm8tXb_j_04L6YIz24lfxhw",
     "channel_title": "Kalem",
@@ -21406,9 +21244,6 @@
       ],
       "t_debut": 251,
       "t_fin": 254,
-      "rc_texte": [
-        197
-      ],
       "elements_hud_images": [
         [
           "light",
@@ -21543,5 +21378,167 @@
       "somme exacte par gabarits de chiffres : Final Score 74657604797099 (1 combinaison exacte)",
       "lecture fusionnée (4 images)"
     ]
+  },
+  {
+    "video_id": "jPHESmPiuXQ",
+    "channel_id": "UC7_M4cwu-cBQWEvXPXTedMQ",
+    "channel_title": "El Monarca F2P ",
+    "published_at": "2026-12-23T08:08:01Z",
+    "lang": "es",
+    "mode": "bot",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 865,
+    "stage": null,
+    "team": null,
+    "score": 44.238,
+    "score_source": "video-complete",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "phases": [
+        14.955,
+        44.238
+      ],
+      "play_time": null,
+      "armes_sjw_vides": false,
+      "v27": true,
+      "v27_sur": false,
+      "par_t": [
+        865
+      ],
+      "borne_basse": 44.238,
+      "sans_score": true
+    },
+    "notes": [
+      "boss non contrôlé",
+      "BOT ja : temps de jeu non lu",
+      "phases incomplètes (2/3) : borne basse 44.238"
+    ]
+  },
+  {
+    "video_id": "ZgvjmzmerXE",
+    "channel_id": "UCm8tXb_j_04L6YIz24lfxhw",
+    "channel_title": "Kalem",
+    "published_at": "2026-12-19T02:21:38Z",
+    "lang": "es",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 70,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat_sans_chrono",
+      "hud_points": 12834713784,
+      "hud_rage_count": 131,
+      "separateur_perdu": false,
+      "elements_hud": [
+        "dark",
+        "dark",
+        "dark"
+      ]
+    },
+    "notes": []
+  },
+  {
+    "video_id": "ZgvjmzmerXE",
+    "channel_id": "UCm8tXb_j_04L6YIz24lfxhw",
+    "channel_title": "Kalem",
+    "published_at": "2026-12-19T02:21:38Z",
+    "lang": "es",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 160,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat",
+      "hud_points": null,
+      "chrono_hud": 62,
+      "separateur_perdu": false,
+      "hud_rage_count": 167,
+      "elements_hud": [
+        "dark",
+        "dark",
+        "dark"
+      ],
+      "t_debut": 40,
+      "t_fin": 160,
+      "elements_hud_par_t": {
+        "40": [
+          "dark",
+          "dark",
+          "dark"
+        ],
+        "130": [
+          "dark",
+          "dark",
+          "dark"
+        ],
+        "160": [
+          "dark",
+          "dark",
+          "dark"
+        ]
+      }
+    },
+    "notes": [
+      "HUD : Boss Rage Count x167, chrono 62"
+    ]
+  },
+  {
+    "video_id": "DgJ9oZz6L_Y",
+    "channel_id": "UCkLBHBaIjBkSPu2M45s0LsA",
+    "channel_title": "Willian",
+    "published_at": "2026-12-23T20:08:49Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 991,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat_sans_chrono",
+      "hud_points": 86609003975,
+      "hud_rage_count": 172,
+      "separateur_perdu": false,
+      "elements_hud": [
+        "light",
+        "light",
+        "light"
+      ]
+    },
+    "notes": []
   }
 ]
