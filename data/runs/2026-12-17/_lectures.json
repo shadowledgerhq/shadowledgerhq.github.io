@@ -4211,12 +4211,6 @@
       },
       "duree_video_s": 338,
       "votes": {
-        "stage": [
-          [
-            "Queen Ant",
-            5
-          ]
-        ],
         "player_score": [
           [
             27181776281901,
@@ -4255,6 +4249,16 @@
             13
           ]
         ],
+        "hunter_rank_3": [
+          [
+            757388230808,
+            10
+          ],
+          [
+            57388230808,
+            2
+          ]
+        ],
         "hunter_rank_4": [
           [
             2195967586601,
@@ -4269,26 +4273,18 @@
         ],
         "hunter_rank_6": [
           [
-            992950654925,
-            1
-          ],
-          [
             592950654925,
             12
+          ],
+          [
+            992950654925,
+            1
           ]
         ],
-        "hunter_rank_3": [
+        "stage": [
           [
-            757388230808,
-            9
-          ],
-          [
-            57388230808,
-            2
-          ],
-          [
-            957388230808,
-            1
+            "Queen Ant",
+            5
           ]
         ]
       },
@@ -4628,7 +4624,7 @@
             "rage_count": 203,
             "play_time": "03:00",
             "hunter_rank_1": 62259700866753,
-            "hunter_rank_3": 957388230808,
+            "hunter_rank_3": 757388230808,
             "hunter_rank_4": 2195967586601,
             "hunter_rank_5": 1300951532525,
             "hunter_rank_6": 592950654925
@@ -4645,83 +4641,7 @@
       ],
       "t_debut": 220,
       "t_fin": 235,
-      "hud_rage_count": 175,
-      "elements_hud_images": [
-        [
-          "light",
-          "light",
-          "light"
-        ],
-        [
-          "light",
-          "light",
-          "light"
-        ],
-        [
-          "light",
-          "light",
-          "light"
-        ],
-        [
-          "light",
-          "light",
-          "light"
-        ],
-        [
-          "light",
-          "light",
-          "light"
-        ],
-        [
-          "light",
-          "light",
-          "light"
-        ],
-        [
-          "light",
-          "light",
-          "light"
-        ],
-        [
-          "light",
-          "light",
-          "light"
-        ],
-        [
-          "light",
-          "light",
-          "light"
-        ]
-      ],
-      "elements_hud": [
-        "light",
-        "light",
-        "light",
-        "light",
-        "light",
-        "light",
-        "light",
-        "light",
-        "light",
-        "light",
-        "light",
-        "light",
-        "light",
-        "light",
-        "light",
-        "light",
-        "light",
-        "light",
-        "light",
-        "light",
-        "light",
-        "light",
-        "light",
-        "light",
-        "light",
-        "light",
-        "light"
-      ]
+      "hud_rage_count": 175
     },
     "notes": [
       "écart OCR zone/image : player_score",
