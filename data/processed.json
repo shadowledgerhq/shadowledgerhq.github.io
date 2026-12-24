@@ -30602,11 +30602,11 @@
     "first_seen": "2026-12-24",
     "updated_at": "2026-12-24",
     "last_tri": 4,
-    "status": "en_cours",
+    "status": "termine",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 22,
     "pc": {
       "sous_titres": "inutile",
@@ -30623,9 +30623,7 @@
       "tri3": "a_faire",
       "date": "2026-12-24",
       "tri4": "a_faire"
-    },
-    "relecture": "2026-12-24",
-    "relecture_manuelle": 22
+    }
   },
   "2UUKUVWqgDo": {
     "week": "2026-12-24",
@@ -30676,7 +30674,7 @@
     "last_tri": 1,
     "status": "rejete",
     "modes": [],
-    "pc_needed": false,
+    "pc_needed": true,
     "regles": 22,
     "pc": {
       "tri2": "fait"
@@ -30709,6 +30707,73 @@
     "modes": [
       "bot"
     ],
+    "pc_needed": true,
+    "regles": 22
+  },
+  "1y-NCyYU64A": {
+    "week": "2026-12-24",
+    "channel_id": "UCZ9gbw4Sb9wyLiq82VZrkXQ",
+    "published_at": "2026-12-24T02:42:44Z",
+    "first_seen": "2026-12-24",
+    "updated_at": "2026-12-24",
+    "last_tri": 0,
+    "status": "rejete",
+    "modes": [],
+    "pc_needed": false
+  },
+  "9vWW3g1YVS4": {
+    "week": "2026-12-24",
+    "channel_id": "UCxWr6z4N0E0g6dNJ3gl4Anw",
+    "published_at": "2026-12-24T06:00:08Z",
+    "first_seen": "2026-12-24",
+    "updated_at": "2026-12-24",
+    "last_tri": 1,
+    "status": "en_cours",
+    "modes": [],
+    "pc_needed": true,
+    "regles": 22
+  },
+  "RIp2jpXeYo4": {
+    "week": "2026-12-24",
+    "channel_id": "UCxWr6z4N0E0g6dNJ3gl4Anw",
+    "published_at": "2026-12-24T02:25:04Z",
+    "first_seen": "2026-12-24",
+    "updated_at": "2026-12-24",
+    "last_tri": 1,
+    "status": "en_cours",
+    "modes": [],
+    "pc_needed": true,
+    "regles": 22,
+    "hors_sujet_probable": true,
+    "notes": [
+      "actualités probables (titre)"
+    ]
+  },
+  "fKF7O3-aYj8": {
+    "week": "2026-12-24",
+    "channel_id": "UCxh6JiQJrR7B7vCWZETe08A",
+    "published_at": "2026-12-24T05:59:29Z",
+    "first_seen": "2026-12-24",
+    "updated_at": "2026-12-24",
+    "last_tri": 1,
+    "status": "en_cours",
+    "modes": [],
+    "pc_needed": true,
+    "regles": 22,
+    "hors_sujet_probable": true,
+    "notes": [
+      "actualités probables (titre)"
+    ]
+  },
+  "Mksj7K2W220": {
+    "week": "2026-12-24",
+    "channel_id": "UCf2mudjqYhmDcsuM8LXIQCQ",
+    "published_at": "2026-12-24T06:02:07Z",
+    "first_seen": "2026-12-24",
+    "updated_at": "2026-12-24",
+    "last_tri": 1,
+    "status": "en_cours",
+    "modes": [],
     "pc_needed": true,
     "regles": 22
   }
