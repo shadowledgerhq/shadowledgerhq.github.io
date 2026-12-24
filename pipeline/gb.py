@@ -130,6 +130,35 @@ def _degats_texte(record):
     return f"{deg / m:.{max(0, round(math.log10(m / pas)))}f}{unite}"
 
 
+def groupes_par_somme(runs, records):
+    """24/12 (Eden c9cCVw5wUK0 + nP3zgzBMcCE) : un Personal Record qui affiche 2 défis, Total Score = somme EXACTE des Final Score de
+    deux runs `Results` du même joueur ET Total Rage Count = somme de leurs RC, prouve que ce sont ses 2 groupes (égalité à l'unité près
+    sur 13-15 chiffres : pas de hasard possible). Le numéro de groupe vient du RC lu au record, sinon de l'ordre. Retourne la liste."""
+    runs = list(runs)
+    for x in records:
+        d = x.get("detail") or {}
+        total, rc = d.get("total_score_affiche") or d.get("total_score"), d.get("total_rage_count")
+        if d.get("challenge_count") != 2 or not total or total < 10**9 or not rc:
+            continue
+        cand = [i for i, r in enumerate(runs) if _est_results(r) and r.get("channel_id") == x.get("channel_id") and r.get("damage")
+                and (r.get("detail") or {}).get("damage_exact")]
+        paire = next(((i, j) for k, i in enumerate(cand) for j in cand[k + 1:]
+                      if runs[i]["damage"] + runs[j]["damage"] == total and runs[i]["score"] + runs[j]["score"] == rc), None)
+        if not paire:
+            continue
+        i, j = paire
+        if x.get("team") in (1, 2) and x.get("score") == runs[j]["score"]:
+            gj = x["team"]
+        elif x.get("team") in (1, 2) and x.get("score") == runs[i]["score"]:
+            gj = 3 - x["team"]
+        else:
+            gj = 2
+        for k, g in ((i, 3 - gj), (j, gj)):
+            runs[k] = {**runs[k], "team": g, "notes": [n for n in runs[k].get("notes", []) if not str(n).startswith("groupe ")]
+                       + [f"groupe {g} : Personal Record 2 défis, Total Score {total} = somme exacte des 2 runs"]}
+    return runs
+
+
 def attribuer_groupes(runs, titres=None):
     """SPEC v30 §4.7 : le Personal Record ne classe plus aucune run. Il sert seulement à attribuer un groupe (`team`) à une run
     `Results` de la MÊME vidéo : si le RC du Results est égal au RC d'UN SEUL groupe du Personal Record contrôlé (`sûr`), ce groupe
@@ -149,6 +178,7 @@ def attribuer_groupes(runs, titres=None):
                 r = {**r, "team": g, "notes": list(r.get("notes", [])) + [f"groupe {g} d'après le Personal Record (RC égal)"]}
                 r = _rc_confirme_par_record(r, [x for x in records if x["video_id"] == r["video_id"]])
         sortie.append(r)
+    sortie = groupes_par_somme(sortie, records)
     avec_results = {r["video_id"] for r in sortie if _est_results(r)}
     seules = sorted({x["video_id"] for x in records} - avec_results)
     for v in list(seules):          # v57 : Personal Record seul + dégâts du titre = une ligne « à vérifier »

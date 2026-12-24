@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-24 22:13 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-24 22:15 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -12,15 +12,13 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Semaine : 14 en cours (dont 13 pour le PC), 8 terminée(s), 21 rejetée(s)
 - Classements : bot 1, gb 7, poc 1
 
-## À vérifier (3)
+## À vérifier (2)
 - gb · Yuta · 203 · IxSH6hHvgnM · publiée juste après le reset : semaine précédente ?; score provisoire (titre) : 203 RC; une seule run trouvée
 - gb · Zefir  · 172 · NegKacCDl98 · score provisoire (titre) : 172 rc; une seule run trouvée
-- gb · KnightcyanMichael · 168 · mTG81dHwgjM · format non standard; RC rejeté du vote (inférieur au RC du HUD 145) : 13; RC rejeté du vote (inférieur au RC du HUD 145) : 6; RC rejeté du vote (inférieur au RC du HUD 145) : 2; Final Score implausible écarté : 1; lecture fusionnée (15 images); contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); boss différent : . CQ; une seule run trouvée
 
 ## Alertes boss
 - bot : boss non contrôlé (< 3 vidéos)
 - poc : boss non contrôlé (< 3 vidéos)
-- gb : mTG81dHwgjM boss différent (. CQ)
 
 ## Personal Record seul (v30)
 - rien
