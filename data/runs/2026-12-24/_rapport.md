@@ -1,9 +1,7 @@
-# Rapport — semaine 2026-12-24 — passage daily — 2026-12-24 03:21 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-24 03:22 (Paris)
 
 Aucun passage du PC pour cette semaine (`_rapport_pc.md` absent).
 
-- Quota : 1766 unités
-- Ce passage : 5 vidéo(s) nouvelle(s), 0 rejetée(s), 2 score(s) provisoire(s)
 - Semaine : 5 en cours (dont 5 pour le PC), 0 terminée(s), 0 rejetée(s)
 - Classements : gb 2
 
@@ -21,36 +19,4 @@ Aucun passage du PC pour cette semaine (`_rapport_pc.md` absent).
 - rien
 
 ## Erreurs et alertes
-- requête « 재왕의 권좌 » : API search HTTP 429: {
-  "error": {
-    "code": 429,
-    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
-- requête « 俺アラ 災厄 » : API search HTTP 429: {
-  "error": {
-    "code": 429,
-    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
-- requête « solo leveling arise BOT » : API search HTTP 429: {
-  "error": {
-    "code": 429,
-    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
-- requête « 나혼렙 시간의 전장 » : API search HTTP 429: {
-  "error": {
-    "code": 429,
-    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
-- requête « 나혼렙 길드 보스 » : API search HTTP 429: {
-  "error": {
-    "code": 429,
-    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
-- requête « sololeveling dargo » : API search HTTP 429: {
-  "error": {
-    "code": 429,
-    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
-- requête « jefe de gremio solo leveling arise » : API search HTTP 429: {
-  "error": {
-    "code": 429,
-    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
-- requête « chefe de guilda solo leveling arise » : API search HTTP 429: {
-  "error": {
-    "code": 429,
-    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
-- semaine 2026-12-17 en attente de gel (passage PC hebdomadaire)
+- rien
