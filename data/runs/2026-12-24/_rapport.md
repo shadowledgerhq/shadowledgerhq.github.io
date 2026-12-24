@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-24 17:52 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-24 18:11 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -19,11 +19,13 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : nP3zgzBMcCE · Eden(이든) · aucun Results lu · 174 RC à vérifier · groupe 2 · rage_count relu par gabarits de chiffres
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 
-- Semaine : 6 en cours (dont 6 pour le PC), 7 terminée(s), 18 rejetée(s)
-- Classements : bot 1, gb 5, poc 1
+- Semaine : 18 en cours (dont 18 pour le PC), 7 terminée(s), 18 rejetée(s)
+- Classements : bot 1, gb 7, poc 1
 
-## À vérifier (2)
+## À vérifier (4)
+- gb · WERAD · 222 · E_rYv05YXUU · score provisoire (titre) : 222RC; RC cohérent avec les dégâts (attendu ≈ 222); une seule run trouvée
 - gb · Yuta · 203 · IxSH6hHvgnM · publiée juste après le reset : semaine précédente ?; score provisoire (titre) : 203 RC; une seule run trouvée
+- gb · Zefir  · 172 · NegKacCDl98 · score provisoire (titre) : 172 rc; une seule run trouvée
 - gb · KnightcyanMichael · 168 · mTG81dHwgjM · format non standard; RC rejeté du vote (inférieur au RC du HUD 145) : 13; RC rejeté du vote (inférieur au RC du HUD 145) : 6; RC rejeté du vote (inférieur au RC du HUD 145) : 2; Final Score implausible écarté : 1; lecture fusionnée (15 images); contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 0 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); boss différent : . CQ; une seule run trouvée
 
 ## Alertes boss
