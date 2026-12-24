@@ -152,6 +152,7 @@ goto probleme
 set PYTHONIOENCODING=utf-8
 set PYTHONUTF8=1
 py -3 -m pip install --quiet --disable-pip-version-check -r requirements-pc.txt
+powershell -NoProfile -ExecutionPolicy Bypass -File "pipeline\pc\nettoyer_maj_windows.ps1"
 echo.
 echo [6/6] Passage complet...
 py -3 pipeline\pc.py daily

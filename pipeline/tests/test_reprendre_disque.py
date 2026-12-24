@@ -26,3 +26,12 @@ if __name__ == "__main__":
     for nom, fn in sorted(globals().items()):
         if nom.startswith("test_"):
             fn(); print("ok", nom)
+
+
+def test_jeton_relecture_pose_pendant_le_passage():
+    import fusion_pc
+    memoire = {"v": {"status": "en_cours", "pc_needed": False}}
+    assert fusion_pc.reprendre_disque(memoire, {"v": {"status": "en_cours", "pc_needed": True, "relecture": "2026-12-24"}}) == 1
+    assert memoire["v"]["pc_needed"] is True
+    memoire = {"v": {"relecture": "2026-12-24", "pc_needed": False}}
+    assert fusion_pc.reprendre_disque(memoire, {"v": {"relecture": "2026-12-24", "pc_needed": True}}) == 0

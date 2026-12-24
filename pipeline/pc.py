@@ -1726,7 +1726,8 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
         alertes += pc_disque.controler(RACINE, (config or {}).get("pc"),      # 21/12 : espace libre + purge AVANT d'écrire (OSError 28 du 20/12)
                                         renfort=bool(reseau and reseau.role == "renfort"))
         images_cfg = ((config or {}).get("pc") or {}).get("images") or {}
-        alertes += pc_langues.assurer(images_cfg, images_cfg.get("tesseract"))      # 24/12 : `rus` jamais installé sur le lycée
+        exe = trouver_outil(images_cfg.get("tesseract") or "tesseract")      # hors PATH sous Windows
+        alertes += pc_langues.assurer(images_cfg, exe[0] if exe else None)      # 24/12 : `rus` jamais installé sur le lycée
     if git:
         git.tirer()
     if passage == "weekly" and planifie and git:
