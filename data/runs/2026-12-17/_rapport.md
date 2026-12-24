@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-24 09:40 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-24 09:52 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -25,12 +25,12 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
 ## À vérifier (7)
 - bot · Raksefon · 22.0 · Mn7FOktdS7A · score provisoire (description) : 22 sec; chrono incomplet : rang prudent; boss non contrôlé
+- poc · Willian · 19000000 · DgJ9oZz6L_Y · palier du titre : rang prudent; dégâts du texte : information
+- poc · HS Retro Gaming · 4362165 · IgudiMPVIKc · palier : lu sur une seule image ou lectures différentes (animation ?)
 - gb · WERAD · 221 · 3a8eTdCS2YY · rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; écart OCR zone/image : rage_count; RC rejeté du vote (hors courbe dégâts, attendu ≈ 218) : 221; somme exacte par gabarits de chiffres : Final Score 243575467968864 (1 combinaison exacte); lecture fusionnée (11 images); RC incohérent avec les dégâts : lu 221, attendu ≈ 218; une seule run trouvée
 - gb · Willian · 204 · DgJ9oZz6L_Y · score provisoire (titre) : 204RC; RC cohérent avec les dégâts (attendu ≈ 204); une seule run trouvée
 - gb · El Monarca F2P  · 170 · jPHESmPiuXQ · bandes noires : zones recalées; final_score relu par gabarits de chiffres; RC rejeté du vote (inférieur au RC du HUD 16) : 8; RC lu par gabarits de chiffres (tesseract vide); rage_count relu par gabarits de chiffres; écart OCR zone/image : rage_count; lecture fusionnée (16 images); compteur animé; RC discordant écarté : 171 (t=390); contrôle sans Hunter Rank; RC cohérent avec les dégâts (attendu ≈ 169); une seule run; à vérifier : élément de la run non identifié
 - gb · HS Retro Gaming · 27 · OYteO8qlvO0 · écart OCR zone/image : player_score; écart OCR zone/image : final_score; RC rejeté du vote (inférieur au RC du HUD 20) : 7; RC de la zone amputé du 1er chiffre : texte entier retenu; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; lecture fusionnée (5 images); conflit de lecture : hunter_rank_1; une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (titre : Ténèbres / Vent)
-- poc · Willian · 19000000 · DgJ9oZz6L_Y · palier du titre : rang prudent; dégâts du texte : information
-- poc · HS Retro Gaming · 4362165 · IgudiMPVIKc · palier : lu sur une seule image ou lectures différentes (animation ?)
 
 ## Alertes boss
 - bot : boss non contrôlé (< 3 vidéos)

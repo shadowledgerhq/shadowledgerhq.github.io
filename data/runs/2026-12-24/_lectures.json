@@ -225,14 +225,14 @@
       "damage_exact": true,
       "play_time": "03:00",
       "new_record": false,
-      "player_score": 449199058184,
+      "player_score": 4449199058184,
       "hunter_ranks": [
-        745223149768,
-        16540529634995,
+        7745223149768,
+        6540529634995,
         666211391769,
         365249483439,
         248939325946,
-        1124908223088
+        124908223088
       ],
       "hunter_ranks_lus": 6,
       "n_images": 4,
@@ -250,11 +250,11 @@
         "hunter_rank_1": [
           5223149768,
           745223149768,
-          7745223149768
+          7745223149768,
+          17745223149768
         ],
         "hunter_rank_2": [
-          6540529634995,
-          16540529634995
+          6540529634995
         ],
         "hunter_rank_3": [
           666211391769
@@ -268,7 +268,6 @@
           248939325946
         ],
         "hunter_rank_6": [
-          8223088,
           908223088,
           124908223088,
           1124908223088
@@ -277,13 +276,7 @@
           1204559560756
         ]
       },
-      "degats_texte": [
-        21300000000000
-      ],
-      "rc_texte": [
-        167
-      ],
-      "duree_video_s": 291,
+      "rc_titre": 167,
       "votes": {
         "stage": [
           [
@@ -315,6 +308,12 @@
             4
           ]
         ],
+        "successor_score": [
+          [
+            204559560756,
+            1
+          ]
+        ],
         "hunter_rank_1": [
           [
             7745223149768,
@@ -324,11 +323,11 @@
         "hunter_rank_2": [
           [
             6540529694995,
-            1
+            2
           ],
           [
             6540529634995,
-            2
+            1
           ]
         ],
         "hunter_rank_3": [
@@ -345,28 +344,18 @@
         ],
         "hunter_rank_5": [
           [
+            148935325946,
+            1
+          ],
+          [
             198539325946,
-            1
-          ],
-          [
-            8535325946,
-            1
-          ],
-          [
-            48935325946,
-            1
+            2
           ]
         ],
         "hunter_rank_6": [
           [
             124908223088,
             3
-          ]
-        ],
-        "successor_score": [
-          [
-            204559560756,
-            1
           ]
         ]
       },
@@ -429,6 +418,7 @@
           {
             "stage": "Hormiga reina",
             "player_score": 4449199058184,
+            "successor_score": 204559560756,
             "final_score": 21344819827945,
             "rage_count": 175,
             "play_time": "03:00",
@@ -436,7 +426,7 @@
             "hunter_rank_2": 6540529694995,
             "hunter_rank_3": 666211391769,
             "hunter_rank_4": 365249483499,
-            "hunter_rank_5": 198539325946,
+            "hunter_rank_5": 148935325946,
             "hunter_rank_6": 124908223088
           }
         ],
@@ -445,15 +435,13 @@
           {
             "stage": "Hormiga reina",
             "player_score": 4449199058184,
-            "successor_score": 204559560756,
             "final_score": 21344819827945,
             "rage_count": 175,
             "play_time": "03:00",
-            "hunter_rank_1": 7745223149768,
-            "hunter_rank_2": 6540529634995,
+            "hunter_rank_2": 6540529694995,
             "hunter_rank_3": 666211391769,
             "hunter_rank_4": 365249483499,
-            "hunter_rank_5": 8535325946,
+            "hunter_rank_5": 198539325946,
             "hunter_rank_6": 124908223088
           }
         ],
@@ -465,10 +453,11 @@
             "final_score": 21344819827945,
             "rage_count": 175,
             "play_time": "03:00",
+            "hunter_rank_1": 7745223149768,
             "hunter_rank_2": 6540529634995,
             "hunter_rank_3": 666211391769,
             "hunter_rank_4": 365249483499,
-            "hunter_rank_5": 48935325946,
+            "hunter_rank_5": 198539325946,
             "hunter_rank_6": 124908223088
           }
         ]
@@ -505,10 +494,8 @@
     },
     "notes": [
       "publiée juste après le reset : semaine précédente ?",
-      "écart OCR zone/image : rage_count",
       "rage_count relu par gabarits de chiffres",
-      "écart titre/écran : titre 167",
-      "somme exacte par gabarits de chiffres : Final Score 21344819827945 (2 combinaisons exactes)",
+      "somme exacte par gabarits de chiffres : Final Score 21344819827945 (1 combinaison exacte)",
       "lecture fusionnée (4 images)"
     ]
   }

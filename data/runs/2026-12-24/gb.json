@@ -1,5 +1,48 @@
 [
   {
+    "run_id": "gb-2026-12-24-2UUKUVWqgDo",
+    "week": "2026-12-24",
+    "mode": "gb",
+    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
+    "player": "RaidenShadow",
+    "channel": "RaidenShadow",
+    "video_id": "2UUKUVWqgDo",
+    "video_ids": [
+      "2UUKUVWqgDo"
+    ],
+    "published_at": "2026-12-24T03:03:25+01:00",
+    "lang": "pt-BR",
+    "score": {
+      "total": 175,
+      "runs": [
+        175
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 1,
+    "notes": "publiée juste après le reset : semaine précédente ?; rage_count relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 21344819827945 (1 combinaison exacte); lecture fusionnée (4 images); une seule run; boss non contrôlé",
+    "runs_detail": [
+      {
+        "video_id": "2UUKUVWqgDo",
+        "published_at": "2026-12-24T03:03:25+01:00",
+        "t": 235,
+        "stage": "Hormiga reina",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 21344819827945,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 4,
+        "element": "dark",
+        "element_source": "titre+ecran"
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-24-IxSH6hHvgnM",
     "week": "2026-12-24",
     "mode": "gb",
@@ -39,48 +82,6 @@
         "element": null,
         "element_source": null,
         "hud_rage_count": 149
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-24-2UUKUVWqgDo",
-    "week": "2026-12-24",
-    "mode": "gb",
-    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
-    "player": "RaidenShadow",
-    "channel": "RaidenShadow",
-    "video_id": "2UUKUVWqgDo",
-    "video_ids": [
-      "2UUKUVWqgDo"
-    ],
-    "published_at": "2026-12-24T03:03:25+01:00",
-    "lang": "pt-BR",
-    "score": {
-      "total": 167,
-      "runs": [
-        167
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "publiée juste après le reset : semaine précédente ?; score provisoire (titre) : Rage: 167; une seule run trouvée; boss non contrôlé",
-    "runs_detail": [
-      {
-        "video_id": "2UUKUVWqgDo",
-        "published_at": "2026-12-24T03:03:25+01:00",
-        "t": null,
-        "stage": null,
-        "team": null,
-        "score_source": "titre",
-        "exact": false,
-        "damage": 21300000000000,
-        "damage_exact": false,
-        "damage_lu": false,
-        "element": null,
-        "element_source": null
       }
     ]
   }

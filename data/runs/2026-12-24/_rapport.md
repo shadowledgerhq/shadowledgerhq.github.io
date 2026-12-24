@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-24 09:13 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-24 09:53 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -15,12 +15,11 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Sous-titres en attente : 9 avant la règle → 0 après (9 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : IxSH6hHvgnM · Yuta · aucun Results lu · 203 RC à vérifier · publiée juste après le reset : semaine précédente ?
 
-- Semaine : 6 en cours (dont 6 pour le PC), 1 terminée(s), 3 rejetée(s)
+- Semaine : 4 en cours (dont 4 pour le PC), 2 terminée(s), 4 rejetée(s)
 - Classements : gb 2
 
-## À vérifier (2)
+## À vérifier (1)
 - gb · Yuta · 203 · IxSH6hHvgnM · publiée juste après le reset : semaine précédente ?; score provisoire (titre) : 203 RC; une seule run trouvée; boss non contrôlé
-- gb · RaidenShadow · 167 · 2UUKUVWqgDo · publiée juste après le reset : semaine précédente ?; score provisoire (titre) : Rage: 167; une seule run trouvée; boss non contrôlé
 
 ## Alertes boss
 - gb : boss non contrôlé (< 3 vidéos)

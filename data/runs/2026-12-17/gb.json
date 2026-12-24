@@ -86,7 +86,7 @@
     "exact": true,
     "confidence": "sur",
     "rank": 2,
-    "notes": "écart OCR zone/image : final_score; écart OCR zone/image : rage_count; écart OCR zone/image : player_score; final_score relu par gabarits de chiffres; lecture fusionnée (8 images); contrôle GB : Successor Score illisible; somme exacte par gabarits de chiffres : Final Score 137906201778135 (3 combinaisons exactes) ; 6 image(s) gardée(s); RC cohérent avec les dégâts (attendu ≈ 208); somme exacte par gabarits de chiffres : Final Score 68767970293934 (2 combinaisons exactes); lecture fusionnée (3 images); RC cohérent avec les dégâts (attendu ≈ 196); élément associé titre + chasseurs",
+    "notes": "écart OCR zone/image : final_score; écart OCR zone/image : rage_count; écart OCR zone/image : player_score; final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 137906201778135 (3 combinaisons exactes); lecture fusionnée (8 images); RC cohérent avec les dégâts (attendu ≈ 208); somme exacte par gabarits de chiffres : Final Score 68767970293934 (2 combinaisons exactes); lecture fusionnée (3 images); RC cohérent avec les dégâts (attendu ≈ 196); élément associé titre + chasseurs",
     "runs_detail": [
       {
         "video_id": "3KMIQhfvYmg",
@@ -870,7 +870,7 @@
     "exact": true,
     "confidence": "sur",
     "rank": 16,
-    "notes": "écart OCR zone/image : rage_count; final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 74657604797099 (1 combinaison exacte); lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 197); une seule run",
+    "notes": "écart OCR zone/image : rage_count; final_score relu par gabarits de chiffres; rage_count relu par gabarits de chiffres; RC rejeté du vote (inférieur au RC du HUD 170) : 117; somme exacte par gabarits de chiffres : Final Score 74657604797099 (1 combinaison exacte); lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 197); une seule run",
     "runs_detail": [
       {
         "video_id": "RzOP_qBQji8",
