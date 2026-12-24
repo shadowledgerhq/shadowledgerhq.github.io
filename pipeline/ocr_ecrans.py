@@ -9,6 +9,7 @@ import re
 import unicodedata
 
 import ecrans
+import scores
 import poc_palier
 
 _ENT = r"(\d{1,3}(?:[,.   ]\d{3})+|\d+)"        # 15 763 121 797 048 | 94,600 | 165
@@ -676,6 +677,12 @@ def lectures_depuis_texte(texte, meta, config, source, t=None, zones=None):
     lectures = [l for l in lectures if l]
     for l in lectures:
         l["regles"] = config.get("tri1_version")      # v13 : version des règles, aussi sur les lectures d'écran
+    if type_ecran in ("gb_results", "gb_results_partiel"):
+        # 24/12 (Kalem ZgvjmzmerXE) : le RC du titre voyage avec la lecture d'écran : la lecture de texte peut avoir déjà disparu
+        ex = scores.extraire((meta or {}).get("title", ""), "gb", config, "titre")
+        if isinstance(ex, dict) and isinstance(ex.get("valeur"), int):
+            for l in lectures:
+                l.setdefault("detail", {})["rc_titre"] = ex["valeur"]
     return lectures
 
 
