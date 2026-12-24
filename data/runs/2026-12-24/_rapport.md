@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-24 17:15 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-24 17:30 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -19,7 +19,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : nP3zgzBMcCE · Eden(이든) · aucun Results lu · 174 RC à vérifier · groupe 2 · rage_count relu par gabarits de chiffres
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 
-- Semaine : 8 en cours (dont 8 pour le PC), 7 terminée(s), 16 rejetée(s)
+- Semaine : 6 en cours (dont 6 pour le PC), 7 terminée(s), 18 rejetée(s)
 - Classements : bot 1, gb 5, poc 1
 
 ## À vérifier (2)
