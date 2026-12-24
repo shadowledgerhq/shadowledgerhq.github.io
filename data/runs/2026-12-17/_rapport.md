@@ -1,4 +1,8 @@
-# Rapport — semaine 2026-12-17 — passage pc-daily — 2026-12-24 08:41 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-24 09:12 (Paris)
+
+Dernier passage du PC (`_rapport_pc.md`, recopié) :
+
+## Passage pc-daily — 2026-12-24 08:41 (Paris)
 
 - Top 10 couvert : non (2 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
@@ -16,15 +20,16 @@
 - Résumé GB : RzOP_qBQji8 · Kalem · Results lu (251-254 s) · 197 RC sûr · light
 - Résumé GB : ZgvjmzmerXE · aucun Results lu · pas classée
 
-- Semaine : 41 en cours (dont 5 pour le PC), 64 terminée(s), 273 rejetée(s)
+- Semaine : 41 en cours (dont 4 pour le PC), 64 terminée(s), 273 rejetée(s)
 - Classements : bot 19, gb 22, poc 4
 
-## À vérifier (7)
+## À vérifier (8)
 - bot · Raksefon · 22.0 · Mn7FOktdS7A · score provisoire (description) : 22 sec; chrono incomplet : rang prudent; boss non contrôlé
 - gb · WERAD · 221 · 3a8eTdCS2YY · rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; écart OCR zone/image : rage_count; RC rejeté du vote (hors courbe dégâts, attendu ≈ 218) : 221; somme exacte par gabarits de chiffres : Final Score 243575467968864 (1 combinaison exacte); lecture fusionnée (11 images); RC incohérent avec les dégâts : lu 221, attendu ≈ 218; une seule run trouvée
+- gb · Kalem · 213 · ZgvjmzmerXE · RC du titre seul : aucune lecture exploitable de l'écran Results (à vérifier, jamais sûr); groupes inconnus : 2e run non additionnée (197, RzOP_qBQji8); une seule run trouvée
 - gb · Willian · 204 · DgJ9oZz6L_Y · score provisoire (titre) : 204RC; RC cohérent avec les dégâts (attendu ≈ 204); une seule run trouvée
 - gb · El Monarca F2P  · 170 · jPHESmPiuXQ · bandes noires : zones recalées; final_score relu par gabarits de chiffres; RC rejeté du vote (inférieur au RC du HUD 16) : 8; RC lu par gabarits de chiffres (tesseract vide); rage_count relu par gabarits de chiffres; lecture fusionnée (16 images); compteur animé; contrôle sans Hunter Rank; RC cohérent avec les dégâts (attendu ≈ 169); une seule run; à vérifier : élément de la run non identifié
-- gb · HS Retro Gaming · 27 · OYteO8qlvO0 · écart OCR zone/image : player_score; écart OCR zone/image : final_score; RC rejeté du vote (inférieur au RC du HUD 20) : 7; RC de la zone amputé du 1er chiffre : texte entier retenu; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; lecture fusionnée (5 images); conflit de lecture : hunter_rank_1; une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (titre : Ténèbres / Vent)
+- gb · HS Retro Gaming · 27 · OYteO8qlvO0 · écart OCR zone/image : player_score; écart OCR zone/image : final_score; RC rejeté du vote (inférieur au RC du HUD 20) : 7; RC de la zone amputé du 1er chiffre : texte entier retenu; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; lecture fusionnée (5 images); conflit de lecture : hunter_rank_1; une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (titre : Ténèbres / Vent); écart improbable : à confirmer par l'écran
 - poc · Willian · 19000000 · DgJ9oZz6L_Y · palier du titre : rang prudent; dégâts du texte : information
 - poc · HS Retro Gaming · 4362165 · IgudiMPVIKc · palier : lu sur une seule image ou lectures différentes (animation ?)
 
@@ -40,9 +45,4 @@
 - rien
 
 ## Erreurs et alertes
-- 2 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
-- 3 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
-- 3 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
-- filtre avant téléchargement : 2 vidéo(s) sans mode ni score rejetée(s) sans téléchargement (9vWW3g1YVS4, D-gPFnxy8wU)
-- semaine 2026-12-17 : 41 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
-- 6 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- rien
