@@ -8,7 +8,7 @@
   "hunter_mode": null,
   "rank": null,
   "line_provisional": true,
-  "provisional_rank": 1,
+  "provisional_rank": 2,
   "player": "Yuta",
   "channel_id": "UCRyghiMbSKcN8axMkaIBSjg",
   "video_id": "IxSH6hHvgnM",
@@ -16,7 +16,14 @@
   "t_composition": null,
   "team": null,
   "element": null,
-  "rules": null,
+  "rules": {
+    "week": "2026-12-24",
+    "sjw": true,
+    "sjw_skills": null,
+    "blessings": null,
+    "shadows": null,
+    "successor": true
+  },
   "status": "pas_de_build",
   "confidence": "a_verifier",
   "sjw": null,
@@ -467,10 +474,10 @@
   "statues": null,
   "gems": null,
   "found": {
-    "sjw": null,
-    "sjw_weapons": null,
-    "sjw_artifacts": null,
-    "sjw_cores": null,
+    "sjw": false,
+    "sjw_weapons": false,
+    "sjw_artifacts": false,
+    "sjw_cores": false,
     "sjw_stats": null,
     "sjw_skills": null,
     "blessings": null,
@@ -480,7 +487,7 @@
     "cores": false,
     "stats": null,
     "shadows": null,
-    "successor": null,
+    "successor": false,
     "subjugation_support": null,
     "successor_stats": null,
     "statues": null,
@@ -497,10 +504,10 @@
   "found_at": {},
   "unmatched": [],
   "attendus": {
-    "sjw": "fac",
-    "sjw_weapons": "fac",
-    "sjw_artifacts": "fac",
-    "sjw_cores": "fac",
+    "sjw": true,
+    "sjw_weapons": true,
+    "sjw_artifacts": true,
+    "sjw_cores": true,
     "sjw_stats": "fac",
     "sjw_skills": "fac",
     "blessings": "fac",
@@ -510,12 +517,9 @@
     "cores": true,
     "stats": "fac",
     "shadows": "fac",
-    "successor": "fac"
+    "successor": true
   },
-  "plafonds": [
-    "règles gb inconnues",
-    "analyse en cours"
-  ],
+  "plafonds": [],
   "erreurs": [],
   "notes": "ligne non classée (score provisoire); images gb/personnages absentes; images gb/artefacts absentes; images gb/competences absentes; images gb/benedictions absentes; zones gb/noyaux non définies; composition non filmée; images de composition non disponibles",
   "sources": [
