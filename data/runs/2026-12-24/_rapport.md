@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-24 11:12 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-24 11:24 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -15,8 +15,6 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Sous-titres en attente : 9 avant la règle → 0 après (9 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : IxSH6hHvgnM · Yuta · aucun Results lu · 203 RC à vérifier · publiée juste après le reset : semaine précédente ?
 
-- Quota : 1766 unités
-- Ce passage : 4 vidéo(s) nouvelle(s), 2 rejetée(s), 1 score(s) provisoire(s)
 - Semaine : 5 en cours (dont 5 pour le PC), 2 terminée(s), 9 rejetée(s)
 - Classements : bot 1, gb 2
 
@@ -35,4 +33,4 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- semaine 2026-12-17 en attente de gel (passage PC hebdomadaire)
+- rien
