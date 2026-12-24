@@ -2,13 +2,13 @@
 
 **Tout va bien.**
 
-_Mis à jour le 24/12 08:41 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 24/12 08:58 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
-- Dernière activité : 24/12 08:41 (il y a 0 min)
+- Dernière activité : 24/12 08:41 (il y a 16 min)
 - Prochain passage attendu : 24/12 16:00 (Paris)
-- Dernier passage : début 24/12 08:00, fin 24/12 08:40 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 6 ; lues 4 ; prises par un autre PC 2
+- Dernier passage : début 24/12 08:41, fin 24/12 08:57 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 5 ; lues 2 ; écartées sans téléchargement 2 ; prises par un autre PC 1
 - Erreurs du dernier passage : aucune
 
 ## pc lycée (renfort)
@@ -19,13 +19,13 @@ _Mis à jour le 24/12 08:41 (Paris). Page automatique : ne pas modifier. Guide :
 - Erreurs du dernier passage : aucune
 
 ## pc boulot (renfort)
-- Dernière activité : 24/12 08:00 (il y a 41 min)
+- Dernière activité : 24/12 08:00 (il y a 57 min)
 - Prochain passage attendu : 24/12 10:00 (Paris)
 - Dernier passage : début 24/12 08:00, fin 24/12 08:01 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 2 ; lues 0 ; écartées sans téléchargement 1 ; prises par un autre PC 1
 - Erreurs du dernier passage : aucune
 
 ## Verrous
-- Vidéos en cours de lecture maintenant : 1
+- Vidéos en cours de lecture maintenant : 0
 - Verrous bloqués (PC éteint en route) : 1 (wd8iuq_2iRw) : ils se libèrent seuls.
-- Jeton YouTube : pc-perso (en_cours)
+- Jeton YouTube : libre
