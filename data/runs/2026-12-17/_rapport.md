@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-17 — passage classement — 2026-12-24 18:23 (Paris)
+# Rapport — semaine 2026-12-17 — passage classement — 2026-12-24 18:31 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -23,8 +23,9 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Semaine : 40 en cours (dont 4 pour le PC), 65 terminée(s), 273 rejetée(s)
 - Classements : bot 19, gb 22, poc 4
 
-## À vérifier (4)
+## À vérifier (5)
 - bot · Raksefon · 22.0 · Mn7FOktdS7A · score provisoire (description) : 22 sec; chrono incomplet : rang prudent; boss non contrôlé
+- gb · Kalem · 410 · ZgvjmzmerXE · écart OCR zone/image : rage_count; final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 162866400990092 (1 combinaison exacte); lecture fusionnée (7 images); conflit de lecture : successor_score; RC cohérent avec les dégâts (attendu ≈ 213); somme exacte par gabarits de chiffres : Final Score 74657604797099 (1 combinaison exacte); lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 197); élément associé titre + chasseurs
 - gb · Willian · 204 · DgJ9oZz6L_Y · lecture fusionnée (5 images); contrôle sans Hunter Rank : Play Time illisible; contrôle sans Hunter Rank : Player's Score illisible; contrôle sans Hunter Rank : Hunter Rank lus non décroissants; RC cohérent avec les dégâts (attendu ≈ 203); une seule run trouvée
 - gb · El Monarca F2P  · 173 · jPHESmPiuXQ · bandes noires : zones recalées; somme exacte par gabarits de chiffres : Final Score 18570755092060 (1 combinaison exacte); lecture fusionnée (2 images); RC cohérent avec les dégâts (attendu ≈ 173); groupes inconnus : 2e run non additionnée (170, jPHESmPiuXQ); une seule run; à vérifier : élément de la run non identifié; à vérifier : 2 runs annoncées, 1 seule lue (RC 170 à 384 s + RC 173 à 400 s)
 - gb · HS Retro Gaming · 27 · OYteO8qlvO0 · écart OCR zone/image : player_score; écart OCR zone/image : final_score; RC rejeté du vote (inférieur au RC du HUD 20) : 7; RC de la zone amputé du 1er chiffre : texte entier retenu; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; lecture fusionnée (5 images); conflit de lecture : hunter_rank_1; une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (titre : Ténèbres / Vent)

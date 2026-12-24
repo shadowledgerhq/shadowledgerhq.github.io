@@ -750,10 +750,6 @@
           [
             "03:00",
             4
-          ],
-          [
-            "03:01",
-            2
           ]
         ]
       },
@@ -996,11 +992,11 @@
     "team": null,
     "score": 174,
     "score_source": "video-complete",
-    "exact": false,
-    "confidence": "a_verifier",
+    "exact": true,
+    "confidence": "sur",
     "detail": {
       "damage_exact": true,
-      "play_time": "09:00",
+      "play_time": "03:00",
       "new_record": false,
       "player_score": 9292614189276,
       "hunter_ranks": [
@@ -1013,8 +1009,8 @@
       ],
       "hunter_ranks_lus": 6,
       "n_images": 4,
-      "successor_score": 0,
-      "successeur_present": true,
+      "successor_score": null,
+      "successeur_present": false,
       "gabarits": {
         "player_score": [
           89276,
@@ -1076,10 +1072,6 @@
           ]
         ],
         "play_time": [
-          [
-            "09:00",
-            2
-          ],
           [
             "03:00",
             2
@@ -1220,9 +1212,7 @@
       "rage_count relu par gabarits de chiffres",
       "final_score relu par gabarits de chiffres",
       "écart OCR zone/image : rage_count",
-      "somme exacte par gabarits de chiffres : Final Score 19214284839609 (1 combinaison exacte)",
-      "lecture fusionnée (4 images)",
-      "conflit de lecture : play_time"
+      "lecture fusionnée (4 images)"
     ]
   },
   {
