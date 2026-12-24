@@ -2,18 +2,18 @@
 
 **À corriger :** pc lycée : YouTube bloque (anti-bot) : NegKacCDl98 : 429 / anti-bot YouTube (téléchargement ; pc boulot : YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 2 v
 
-_Mis à jour le 24/12 22:31 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 24/12 23:12 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
-- Dernière activité : 24/12 16:00 (il y a 6 h)
+- Dernière activité : 24/12 16:00 (il y a 7 h)
 - Prochain passage attendu : 25/12 00:00 (Paris)
 - Dernier passage : début 24/12 16:00, fin 24/12 16:42 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 8 ; lues 4 ; écartées sans téléchargement 4
 - Erreurs du dernier passage : aucune
 
 ## pc lycée (renfort)
-- Dernière activité : 24/12 19:01 (il y a 3 h)
-- Prochain passage attendu : 24/12 23:00 (Paris)
+- Dernière activité : 24/12 23:12 (il y a 0 min)
+- Prochain passage attendu : 25/12 09:00 (Paris)
 - Dernier passage : début 24/12 19:01, fin 24/12 19:14 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 11 ; lues 1 ; écartées sans téléchargement 2 ; prises par un autre PC 7
 - Erreurs du dernier passage :
@@ -21,7 +21,7 @@ _Mis à jour le 24/12 22:31 (Paris). Page automatique : ne pas modifier. Guide :
   - YouTube bloque (anti-bot) : 429 / anti-bot YouTube : images arrêtées pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h)
 
 ## pc boulot (renfort)
-- Dernière activité : 24/12 22:00 (il y a 30 min)
+- Dernière activité : 24/12 22:00 (il y a 72 min)
 - Prochain passage attendu : 25/12 08:00 (Paris)
 - Dernier passage : début 24/12 22:00, fin 24/12 22:30 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 18 ; lues 3 ; prises par un autre PC 3
