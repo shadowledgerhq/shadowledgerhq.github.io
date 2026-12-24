@@ -1096,33 +1096,32 @@
     "published_at": "2026-12-23T09:08:01+01:00",
     "lang": "es",
     "score": {
-      "total": 173,
+      "total": 177,
       "runs": [
-        173
+        177
       ],
       "unit": "rage_count"
     },
     "score_source": "debut-fin",
-    "exact": true,
+    "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "bandes noires : zones recalées; somme exacte par gabarits de chiffres : Final Score 18570755092060 (1 combinaison exacte); lecture fusionnée (2 images); RC cohérent avec les dégâts (attendu ≈ 173); groupes inconnus : 2e run non additionnée (170, jPHESmPiuXQ); une seule run; à vérifier : élément de la run non identifié; à vérifier : 2 runs annoncées, 1 seule lue (RC 170 à 384 s + RC 173 à 400 s)",
+    "notes": "bandes noires : zones recalées; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; RC lu par gabarits de chiffres (tesseract vide); écart OCR zone/image : rage_count; somme exacte par gabarits de chiffres : Final Score 19503082503363 (4 combinaisons exactes); lecture fusionnée (16 images); compteur animé; RC incohérent avec les dégâts : lu 177, attendu ≈ 174; groupes inconnus : 2e run non additionnée (173, jPHESmPiuXQ); groupes inconnus : 2e run non additionnée (170, jPHESmPiuXQ); une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (RC 170 à 384 s + RC 173 à 400 s + RC 177 à 666 s)",
     "runs_detail": [
       {
         "video_id": "jPHESmPiuXQ",
         "published_at": "2026-12-23T09:08:01+01:00",
-        "t": 400,
+        "t": 666,
         "stage": "Hormiga reina",
         "team": null,
         "score_source": "debut-fin",
-        "exact": true,
-        "damage": 18570755092060,
-        "damage_exact": true,
-        "damage_lu": true,
-        "damage_images": 2,
-        "element": null,
-        "element_source": null,
-        "hud_rage_count": 137
+        "exact": false,
+        "damage": 19503082503363,
+        "damage_exact": false,
+        "damage_lu": false,
+        "element": "dark",
+        "element_source": "ecran",
+        "hud_rage_count": 154
       }
     ]
   },
