@@ -31004,12 +31004,38 @@
     "published_at": "2026-12-24T09:37:27Z",
     "first_seen": "2026-12-24",
     "updated_at": "2026-12-24",
-    "last_tri": 1,
-    "status": "en_cours",
+    "last_tri": 4,
+    "status": "termine",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
-    "regles": 22
+    "pc_needed": false,
+    "regles": 22,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        1256,
+        720
+      ],
+      "ecran_jeu": true,
+      "hud_suite": [
+        380
+      ],
+      "bot_suite": [],
+      "palier_suite": [],
+      "results_lus": [
+        [
+          385,
+          392
+        ]
+      ],
+      "fin_dense": true,
+      "hud_amont": [
+        386
+      ],
+      "tri3": "fait",
+      "date": "2026-12-24",
+      "tri4": "fait"
+    }
   }
 }

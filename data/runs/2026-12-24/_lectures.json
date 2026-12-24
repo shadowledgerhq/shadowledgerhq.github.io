@@ -538,5 +538,420 @@
     "notes": [
       "boss non contrôlé"
     ]
+  },
+  {
+    "video_id": "mTG81dHwgjM",
+    "channel_id": "UCv1bY_IKpNu6WSvA64Z9blA",
+    "channel_title": "KnightcyanMichael",
+    "published_at": "2026-12-24T09:37:27Z",
+    "lang": "vi",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 50,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat_sans_chrono",
+      "hud_points": 260659673255,
+      "hud_rage_count": 53,
+      "separateur_perdu": false,
+      "elements_hud": [
+        null,
+        null,
+        null
+      ]
+    },
+    "notes": []
+  },
+  {
+    "video_id": "mTG81dHwgjM",
+    "channel_id": "UCv1bY_IKpNu6WSvA64Z9blA",
+    "channel_title": "KnightcyanMichael",
+    "published_at": "2026-12-24T09:37:27Z",
+    "lang": "vi",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 380,
+    "stage": "Queen Ant",
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat",
+      "hud_points": null,
+      "chrono_hud": 0.06,
+      "separateur_perdu": false,
+      "hud_rage_count": 145,
+      "elements_hud": [
+        null,
+        null,
+        null
+      ],
+      "t_debut": 10,
+      "t_fin": 380,
+      "elements_hud_par_t": {
+        "10": [
+          null,
+          null,
+          null
+        ],
+        "200": [
+          null,
+          null,
+          null
+        ],
+        "290": [
+          null,
+          null,
+          null
+        ],
+        "310": [
+          null,
+          null,
+          null
+        ],
+        "350": [
+          null,
+          null,
+          null
+        ],
+        "360": [
+          null,
+          null,
+          null
+        ],
+        "363": [
+          null,
+          null,
+          null
+        ],
+        "365": [
+          null,
+          null,
+          null
+        ],
+        "368": [
+          null,
+          null,
+          null
+        ],
+        "371": [
+          null,
+          null,
+          null
+        ],
+        "380": [
+          null,
+          null,
+          null
+        ]
+      }
+    },
+    "notes": [
+      "HUD : Boss Rage Count x145, chrono 0.06"
+    ]
+  },
+  {
+    "video_id": "mTG81dHwgjM",
+    "channel_id": "UCv1bY_IKpNu6WSvA64Z9blA",
+    "channel_title": "KnightcyanMichael",
+    "published_at": "2026-12-24T09:37:27Z",
+    "lang": "vi",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 13703930,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 386.0,
+    "stage": ". CQ",
+    "team": null,
+    "score": 168,
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "damage_exact": true,
+      "play_time": "03:00",
+      "new_record": true,
+      "player_score": 4,
+      "hunter_ranks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "hunter_ranks_lus": 0,
+      "n_images": 15,
+      "successor_score": null,
+      "successeur_present": false,
+      "duree_video_s": 393,
+      "votes": {
+        "stage": [
+          [
+            ". CQ",
+            1
+          ]
+        ],
+        "player_score": [
+          [
+            9667,
+            1
+          ],
+          [
+            1186679382381,
+            1
+          ],
+          [
+            86878,
+            1
+          ],
+          [
+            1186,
+            2
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            7,
+            1
+          ]
+        ],
+        "final_score": [
+          [
+            13703930,
+            1
+          ]
+        ],
+        "rage_count": [
+          [
+            168,
+            1
+          ]
+        ],
+        "play_time": [
+          [
+            "03:00",
+            3
+          ],
+          [
+            "03:01",
+            3
+          ]
+        ]
+      },
+      "rc_images": 1,
+      "final_images": 1,
+      "rc_t": {
+        "168": 386.0
+      },
+      "sequence": {
+        "rage_count": [
+          [
+            386.0,
+            168
+          ]
+        ],
+        "final_score": [
+          [
+            386.0,
+            13703930
+          ],
+          [
+            388.5,
+            1
+          ]
+        ]
+      },
+      "par_t": [
+        [
+          385.0,
+          {}
+        ],
+        [
+          386.0,
+          {
+            "stage": ". CQ",
+            "player_score": 9667,
+            "final_score": 13703930,
+            "rage_count": 168,
+            "play_time": "03:00"
+          }
+        ],
+        [
+          386.5,
+          {
+            "player_score": 1186679382381,
+            "play_time": "03:01"
+          }
+        ],
+        [
+          387.0,
+          {
+            "play_time": "03:01"
+          }
+        ],
+        [
+          387.5,
+          {
+            "player_score": 86878,
+            "play_time": "03:00"
+          }
+        ],
+        [
+          388.0,
+          {
+            "player_score": 1186,
+            "play_time": "03:00"
+          }
+        ],
+        [
+          388.5,
+          {
+            "final_score": 1,
+            "play_time": "03:01"
+          }
+        ],
+        [
+          389.0,
+          {
+            "player_score": 4
+          }
+        ],
+        [
+          389.5,
+          {}
+        ],
+        [
+          390.0,
+          {
+            "player_score": 1186
+          }
+        ],
+        [
+          390.5,
+          {
+            "player_score": 4
+          }
+        ],
+        [
+          391.0,
+          {
+            "player_score": 7
+          }
+        ],
+        [
+          391.5,
+          {
+            "player_score": 4
+          }
+        ],
+        [
+          392.0,
+          {}
+        ],
+        [
+          392.5,
+          {}
+        ]
+      ],
+      "t_debut": 385.0,
+      "t_fin": 392.5,
+      "elements_hud_images": [
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ]
+      ],
+      "elements_hud": [],
+      "hud_rage_count": 145
+    },
+    "notes": [
+      "format non standard",
+      "RC rejeté du vote (inférieur au RC du HUD 145) : 13",
+      "RC rejeté du vote (inférieur au RC du HUD 145) : 6",
+      "RC rejeté du vote (inférieur au RC du HUD 145) : 2",
+      "Final Score implausible écarté : 1",
+      "lecture fusionnée (15 images)",
+      "Final Score implausible écarté : 1",
+      "conflit de lecture : play_time"
+    ]
   }
 ]
