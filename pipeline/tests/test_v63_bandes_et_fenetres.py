@@ -29,9 +29,7 @@ def test_balayage_fenetres_continue_apres_un_results(monkeypatch):
 
 
 def _lec(rc, final, joueur):
-    return {"detail": {"par_t": [[1, {"rage_count": rc, "final_score": final, "player_score": joueur}]], "votes": {
-        "rage_count": [[rc, 1]], "final_score": [[final, 1]], "player_score": [[joueur, 1]]}},
-        "score": rc, "damage": final}
+    return {"score": rc, "damage": final, "detail": {"player_score": joueur}}
 
 
 def test_deux_results_montes_bout_a_bout_separes():
