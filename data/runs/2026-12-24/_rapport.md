@@ -1,4 +1,8 @@
-# Rapport — semaine 2026-12-24 — passage pc-daily — 2026-12-24 16:00 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-24 16:02 (Paris)
+
+Dernier passage du PC (`_rapport_pc.md`, recopié) :
+
+## Passage pc-daily — 2026-12-24 16:00 (Paris)
 
 - Top 10 couvert : non (16 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
@@ -13,7 +17,7 @@
 - Résumé GB : IxSH6hHvgnM · Yuta · aucun Results lu · 203 RC à vérifier · publiée juste après le reset : semaine précédente ?
 - Résumé GB : mTG81dHwgjM · KnightcyanMichael · Results lu (385-392 s) · 168 RC à vérifier · dark · format non standard
 
-- Semaine : 16 en cours (dont 16 pour le PC), 4 terminée(s), 11 rejetée(s)
+- Semaine : 15 en cours (dont 15 pour le PC), 4 terminée(s), 12 rejetée(s)
 - Classements : bot 1, gb 5, poc 1
 
 ## À vérifier (5)
@@ -35,5 +39,4 @@
 - rien
 
 ## Erreurs et alertes
-- semaine 2026-12-17 : 41 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
-- 16 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- rien
