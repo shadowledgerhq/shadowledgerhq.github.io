@@ -62,6 +62,7 @@
   "relectures_manuelles": {
     "_doc": "SPEC v39 §4 et v40 §8 : relectures demandées par la discussion 1, UNE FOIS par version (`processed[vid].relecture_manuelle`). `tris` : tris à refaire ; `forcer_tri4` : tri 4 complet même au-delà de `pc.images.max_minutes` et sans décision « actualités » ; `leve_rejet` : remise en_cours d'une vidéo rejetée (retirée de data/rejected) ; `dernier` : traitée après toutes les autres, jamais comptée dans « Top 10 couvert ».",
     "version": 19,
+    "_v26": "25/12 : qKZfD0KWuQY, écran Results en chinois traditionnel (216 RC) visible sur la planche vers 495 s, jamais reconnu",
     "_v25": "25/12 : IxSH6hHvgnM, écran net visible moins de 2 s après la popup Rage Rewards (vers 220 s) : relu à 2 images/s",
     "_v24": "24/12 : IxSH6hHvgnM (Yuta), écran Results visible sur les planches vers 212-225 s (203 RC, popup Rage Rewards) mais jamais lu : balayage de 195 à 245 s",
     "_v23": "24/12 : jPHESmPiuXQ, combat Ténèbres vu à 450-500 s après les 2 écrans Results (170 puis 173 RC, équipe Lumière) et aucun écran après : balayage de 405 à 864 s",
@@ -114,7 +115,8 @@
     {"id": "IgudiMPVIKc", "semaine": "2026-12-17", "tris": [3, 4], "vague": 3, "version": 20},
     {"id": "ZgvjmzmerXE", "semaine": "2026-12-17", "tris": [3, 4], "version": 22},
     {"id": "jPHESmPiuXQ", "semaine": "2026-12-17", "tris": [3, 4], "version": 23, "fenetres": [[405, 864]]},
-    {"id": "IxSH6hHvgnM", "semaine": "2026-12-24", "tris": [3, 4], "version": 25, "fenetres": [[214, 228]]}
+    {"id": "IxSH6hHvgnM", "semaine": "2026-12-24", "tris": [3, 4], "version": 25, "fenetres": [[214, 228]]},
+      {"id": "qKZfD0KWuQY", "semaine": "2026-12-24", "tris": [3, 4], "version": 26, "fenetres": [[180, 290], [465, 525]]}
   ]
   },
   "poc": {"_doc": "Titre citant un autre mode (mode à 4 chasseurs contre Igris/Kargalgan, notes Netmarble db/netmarble_notes.json) : note + contradiction, jamais un rejet sur le titre seul.", "autres_modes_titre": ["deep containment zone"]},
@@ -209,7 +211,9 @@
              "results": {"signaux": ["Результат", "Счет игрока", "Ранг охотника", "Итоговый счет", "Счетчик состояний ярости", "Новый рекорд", "Время прогресса", "Ваши очки зарегистрированы", "Повторить"], "successeur": ["Счет наследника", "наследника"]}},
       "fr": {"_source": "captures 2qFTXXUryJo (21/12/2026, docs/essais/ocr) : HUD « Points » / « Quantité de rage du boss x162 » / « Équipe A ». Libellés du Results SUPPOSÉS (aucune capture) [À VÉRIFIER] : ils servent seulement à reconnaître l'écran (2 requis), jamais à valider un score",
              "hud": {"points": ["Points"], "rage": ["Quantité de rage du boss", "Quantité de rage"], "equipe": ["Équipe A", "Équipe B"], "rage_x": true},
-             "results": {"signaux": ["Score du joueur", "Rang de chasseur", "Score final", "Quantité de rage", "Nouveau record", "Temps de progression", "Récompense de rage", "Appuyez pour continuer", "Réessayer"], "successeur": ["Score du successeur"]}}
+             "results": {"signaux": ["Score du joueur", "Rang de chasseur", "Score final", "Quantité de rage", "Nouveau record", "Temps de progression", "Récompense de rage", "Appuyez pour continuer", "Réessayer"], "successeur": ["Score du successeur"]}},
+      "zh": {"_source": "écran Results en chinois traditionnel de qKZfD0KWuQY (25/12/2026, docs/essais/ocr/fin). HUD non renseigné",
+             "results": {"signaux": ["玩家得分", "繼承者分數", "獵人排名", "最終得分", "暴怒次數", "達成新紀錄", "進行時間", "重新挑戰"], "successeur": ["繼承者分數"]}}
     },
     "hud_nouvelle_run_s": 20,
     "chrono_fin_s": 15,
@@ -339,7 +343,7 @@
       "tesseract": "tesseract",
       "ocr_langues": "eng+kor+jpn",
       "ocr_langues_mode": {"bot": "eng", "gb": "eng", "poc": "kor+eng", "hotm": "kor+eng"},
-      "ocr_langues_video": {"ko": "kor", "ja": "jpn", "ru": "rus"},
+      "ocr_langues_video": {"ko": "kor", "ja": "jpn", "ru": "rus", "zh": "chi_tra"},
       "ocr_langues_chaines": {"UCQtYfW7nKdHB0GIVUfVhx4A": "kor"},
       "ocr_rapide": true,
       "ocr_largeur_rapide": 960,

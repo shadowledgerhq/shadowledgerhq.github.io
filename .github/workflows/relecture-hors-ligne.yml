@@ -36,7 +36,7 @@ jobs:
       - name: Outils (tesseract, ffmpeg, OpenCV)
         run: |
           sudo apt-get update -q
-          sudo apt-get install -y -q tesseract-ocr tesseract-ocr-jpn tesseract-ocr-kor tesseract-ocr-fra tesseract-ocr-por tesseract-ocr-rus tesseract-ocr-spa ffmpeg
+          sudo apt-get install -y -q tesseract-ocr tesseract-ocr-jpn tesseract-ocr-kor tesseract-ocr-fra tesseract-ocr-por tesseract-ocr-rus tesseract-ocr-spa tesseract-ocr-chi-tra ffmpeg
           pip install -q opencv-python-headless pillow numpy
       - name: Relecture des non sûres (BOT, POC, GB) puis classement et rapport
         env:
