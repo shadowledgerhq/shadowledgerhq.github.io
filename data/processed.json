@@ -30741,12 +30741,39 @@
     "first_seen": "2026-12-24",
     "updated_at": "2026-12-25",
     "last_tri": 4,
-    "status": "en_cours",
+    "status": "termine",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 22,
+    "pc": {
+      "sous_titres": "inutile",
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        878
+      ],
+      "ecran_jeu": true,
+      "hud_suite": [],
+      "palier_suite": [],
+      "results_lus": [
+        [
+          189,
+          250
+        ]
+      ],
+      "hud_amont": [
+        219
+      ],
+      "tri3": "fait",
+      "date": "2026-12-25",
+      "tri4": "fait",
+      "rotation": "absent",
+      "rotation_version": 11,
+      "bot_suite": [],
+      "fin_dense": true
+    },
     "relecture": "2026-12-24",
     "relecture_manuelle": 24
   },
@@ -31495,6 +31522,23 @@
     ],
     "pc_needed": true,
     "regles": 22,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "hud_suite": [],
+      "bot_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "fin_dense": true,
+      "balayage": true,
+      "hud_amont": [],
+      "tri3": "a_faire",
+      "date": "2026-12-24",
+      "tri4": "a_faire"
+    },
     "relecture": "2026-12-24"
   },
   "7LUSv-mzmQc": {
@@ -31631,7 +31675,7 @@
     "published_at": "2026-12-24T22:19:29Z",
     "first_seen": "2026-12-25",
     "updated_at": "2026-12-25",
-    "last_tri": 3,
+    "last_tri": 1,
     "status": "en_cours",
     "modes": [
       "gb",
@@ -31719,39 +31763,7 @@
     "pc_needed": false,
     "regles": 22,
     "pc": {
-      "tri2": "fait",
-      "hauteurs": [
-        144,
-        180,
-        240,
-        360,
-        480,
-        720,
-        1080
-      ],
-      "image_taille": [
-        1920,
-        1080
-      ],
-      "ecran_jeu": true,
-      "hud_suite": [],
-      "bot_suite": [
-        579
-      ],
-      "palier_suite": [],
-      "results_lus": [
-        [
-          587,
-          588
-        ]
-      ],
-      "hud_amont": [],
-      "tri3": "fait",
-      "date": "2026-12-25",
-      "balayage_bot": true,
-      "tri4": "fait",
-      "rotation": "fait",
-      "rotation_version": 11
+      "sous_titres": "inutile"
     }
   },
   "MP0SlhxH59A": {
