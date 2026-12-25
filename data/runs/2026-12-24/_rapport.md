@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-25 14:27 (Paris)
+# Rapport — semaine 2026-12-24 — passage daily — 2026-12-25 14:28 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -19,12 +19,19 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : NegKacCDl98 · Zefir  · Results lu (6-36 s) · 172 RC à vérifier · final_score relu par gabarits de chiffres
 - Résumé GB : -wqIHv7OzyE · Willian · Results lu (527-616 s) · 221 RC à vérifier · dark · rage_count relu par gabarits de chiffres
 
-- Semaine : 20 en cours (dont 17 pour le PC), 13 terminée(s), 34 rejetée(s)
-- Classements : bot 3, gb 9, poc 1
+- Quota : 1767 unités
+- Ce passage : 7 vidéo(s) nouvelle(s), 0 rejetée(s), 5 score(s) provisoire(s)
+- Semaine : 26 en cours (dont 23 pour le PC), 13 terminée(s), 35 rejetée(s)
+- Classements : bot 5, gb 12, poc 1
 
-## À vérifier (3)
+## À vérifier (8)
+- bot · aaaaaaaaaaaa · 22.029 · vcY4EsrspDI · score provisoire (titre) : 22.029; semaine confirmée (titre); boss non contrôlé
+- bot · 𐐂露依Rui ルイ 𐐚 · 22.032 · IbBF4KlPteg · score provisoire (titre) : 22.032秒; semaine confirmée (titre); boss non contrôlé
 - bot · 리히온 · 33.0 · vr_GWhoQ3NU · score provisoire (titre) : 33초; chrono incomplet : rang prudent; boss non contrôlé
 - gb · Willian · 221 · -wqIHv7OzyE · rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 240297862988786 (1 combinaison exacte); lecture fusionnée (5 images); RC cohérent avec les dégâts (attendu ≈ 221); une seule run; à vérifier : élément de la run non identifié; à vérifier : 2 runs annoncées, 1 seule lue (chapitres : Ténèbres / Eau ; titre : Ténèbres / Eau)
+- gb · 𐐂露依Rui ルイ 𐐚 · 216 · qKZfD0KWuQY · score provisoire (titre) : 216RC; autres candidats : RC 274; RC incohérent avec les dégâts : lu 216, attendu ≈ 224; une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (titre : Eau / Ténèbres)
+- gb · Arise Nexus · 199 · gddIP437qdg · score provisoire (titre) : 199 RC; une seule run trouvée
+- gb · AriseOnHunt · 184 · WZO9bMXbLTQ · score provisoire (titre) : RC 184; une seule run trouvée
 - gb · Zefir  · 172 · NegKacCDl98 · final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 17504986484720 (1 combinaison exacte); lecture fusionnée (7 images); boss non contrôlé; RC cohérent avec les dégâts (attendu ≈ 172); une seule run; à vérifier : élément de la run non identifié
 
 ## Alertes boss
