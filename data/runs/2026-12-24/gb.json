@@ -422,23 +422,24 @@
       ],
       "unit": "rage_count"
     },
-    "score_source": "titre",
-    "exact": false,
+    "score_source": "debut-fin",
+    "exact": true,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "score provisoire (titre) : 216RC; autres candidats : RC 274; RC incohérent avec les dégâts : lu 216, attendu ≈ 224; une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (titre : Eau / Ténèbres)",
+    "notes": "somme exacte par gabarits de chiffres : Final Score 190298166732401 (1 combinaison exacte); lecture fusionnée (4 images); boss non contrôlé; RC cohérent avec les dégâts (attendu ≈ 216); groupes inconnus : 2e run non additionnée (200, qKZfD0KWuQY); une seule run; à vérifier : élément de la run non identifié; à vérifier : 2 runs annoncées, 1 seule lue (RC 200 à 213 s + RC 216 à 501 s ; titre : Eau / Ténèbres)",
     "runs_detail": [
       {
         "video_id": "qKZfD0KWuQY",
         "published_at": "2026-12-25T13:10:43+01:00",
-        "t": null,
+        "t": 501,
         "stage": null,
         "team": null,
-        "score_source": "titre",
-        "exact": false,
-        "damage": 274000000000000,
-        "damage_exact": false,
-        "damage_lu": false,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 190298166732401,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 4,
         "element": null,
         "element_source": null
       }
