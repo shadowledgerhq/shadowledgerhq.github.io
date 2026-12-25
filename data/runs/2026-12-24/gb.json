@@ -211,6 +211,50 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-24-IxSH6hHvgnM",
+    "week": "2026-12-24",
+    "mode": "gb",
+    "channel_id": "UCRyghiMbSKcN8axMkaIBSjg",
+    "player": "Yuta",
+    "channel": "Yuta",
+    "video_id": "IxSH6hHvgnM",
+    "video_ids": [
+      "IxSH6hHvgnM"
+    ],
+    "published_at": "2026-12-24T02:51:47+01:00",
+    "lang": "en",
+    "score": {
+      "total": 203,
+      "runs": [
+        203
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 5,
+    "notes": "publiée juste après le reset : semaine précédente ?; format non standard; écart OCR zone/image : final_score; final_score relu par gabarits de chiffres; écart OCR zone/image : player_score; lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 202); une seule run",
+    "runs_detail": [
+      {
+        "video_id": "IxSH6hHvgnM",
+        "published_at": "2026-12-24T02:51:47+01:00",
+        "t": 219,
+        "stage": "Queen Ant",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 97739556304794,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 3,
+        "element": "water",
+        "element_source": "titre",
+        "hud_rage_count": 149
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-24-mTG81dHwgjM",
     "week": "2026-12-24",
     "mode": "gb",
@@ -233,7 +277,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 5,
+    "rank": 6,
     "notes": "final_score relu par gabarits de chiffres; format non standard; RC rejeté du vote (inférieur au RC du HUD 145) : 13; RC rejeté du vote (inférieur au RC du HUD 145) : 6; RC rejeté du vote (inférieur au RC du HUD 145) : 2; Final Score implausible écarté : 1; écart OCR zone/image : player_score; rage_count relu par gabarits de chiffres; Final Score implausible écarté : 1, 13703930; somme exacte par gabarits de chiffres : Final Score 13703930342275 (1 combinaison exacte); lecture fusionnée (15 images); RC discordant écarté : 161 (t=387); RC cohérent avec les dégâts (attendu ≈ 168); une seule run",
     "runs_detail": [
       {
@@ -295,50 +339,6 @@
         "element": "dark",
         "element_source": "chapitre",
         "hud_rage_count": 170
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-24-IxSH6hHvgnM",
-    "week": "2026-12-24",
-    "mode": "gb",
-    "channel_id": "UCRyghiMbSKcN8axMkaIBSjg",
-    "player": "Yuta",
-    "channel": "Yuta",
-    "video_id": "IxSH6hHvgnM",
-    "video_ids": [
-      "IxSH6hHvgnM"
-    ],
-    "published_at": "2026-12-24T02:51:47+01:00",
-    "lang": "en",
-    "score": {
-      "total": 203,
-      "runs": [
-        203
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "publiée juste après le reset : semaine précédente ?; format non standard; écart OCR zone/image : final_score; final_score relu par gabarits de chiffres; lecture fusionnée (2 images); contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 2 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); RC cohérent avec les dégâts (attendu ≈ 202); une seule run trouvée",
-    "runs_detail": [
-      {
-        "video_id": "IxSH6hHvgnM",
-        "published_at": "2026-12-24T02:51:47+01:00",
-        "t": 219,
-        "stage": "Queen Ant",
-        "team": null,
-        "score_source": "debut-fin",
-        "exact": false,
-        "damage": 97739556304794,
-        "damage_exact": false,
-        "damage_lu": true,
-        "damage_images": 1,
-        "element": "water",
-        "element_source": "titre",
-        "hud_rage_count": 149
       }
     ]
   },
