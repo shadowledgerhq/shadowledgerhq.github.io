@@ -356,17 +356,18 @@
     "published_at": "2026-12-24T23:19:29+01:00",
     "lang": "en",
     "score": {
-      "total": 221,
+      "total": 425,
       "runs": [
-        221
+        221,
+        204
       ],
       "unit": "rage_count"
     },
     "score_source": "debut-fin",
-    "exact": true,
+    "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 240297862988786 (1 combinaison exacte); lecture fusionnée (5 images); RC cohérent avec les dégâts (attendu ≈ 221); une seule run; à vérifier : élément de la run non identifié; à vérifier : 2 runs annoncées, 1 seule lue (chapitres : Ténèbres / Eau ; titre : Ténèbres / Eau)",
+    "notes": "rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 240297862988786 (1 combinaison exacte); lecture fusionnée (5 images); RC cohérent avec les dégâts (attendu ≈ 221); contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 1 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); contrôle sans Hunter Rank : Player's Score illisible; RC cohérent avec les dégâts (attendu ≈ 204); run 2/2 (RC 204) : promu sûr (preuves convergentes v54) : RC 204 = titre/description + RC lu à l'écran (1 image(s)) + courbe RC/dégâts (attendu ≈ 204) ; ligne à vérifier car l'autre run n'est pas confirmée; élément associé titre + chasseurs; à vérifier : élément de la run non identifié",
     "runs_detail": [
       {
         "video_id": "-wqIHv7OzyE",
@@ -383,6 +384,21 @@
         "element": "dark",
         "element_source": "chapitre",
         "hud_rage_count": 170
+      },
+      {
+        "video_id": "-wqIHv7OzyE",
+        "published_at": "2026-12-24T23:19:29+01:00",
+        "t": 260,
+        "stage": "여왕개미",
+        "team": null,
+        "score_source": "video-complete",
+        "exact": false,
+        "damage": 104086145657885,
+        "damage_exact": false,
+        "damage_lu": true,
+        "damage_images": 1,
+        "element": "water",
+        "element_source": "chapitre"
       }
     ]
   },
