@@ -6,13 +6,13 @@
   "mode": "gb",
   "gate": null,
   "hunter_mode": null,
-  "rank": null,
-  "line_provisional": true,
-  "provisional_rank": 5,
+  "rank": 5,
+  "line_provisional": false,
+  "provisional_rank": null,
   "player": "KnightcyanMichael",
   "channel_id": "UCv1bY_IKpNu6WSvA64Z9blA",
   "video_id": "mTG81dHwgjM",
-  "t_result": 386.0,
+  "t_result": 385,
   "t_composition": null,
   "team": null,
   "element": "dark",
@@ -25,7 +25,7 @@
     "successor": true
   },
   "status": "pas_de_build",
-  "confidence": "a_verifier",
+  "confidence": "sur",
   "sjw": null,
   "hunters": [
     {
@@ -521,7 +521,7 @@
   },
   "plafonds": [],
   "erreurs": [],
-  "notes": "ligne non classée (score provisoire); images gb/personnages absentes; images gb/artefacts absentes; images gb/competences absentes; images gb/benedictions absentes; zones gb/noyaux non définies; composition non filmée; images de composition non disponibles",
+  "notes": "images gb/personnages absentes; images gb/artefacts absentes; images gb/competences absentes; images gb/benedictions absentes; zones gb/noyaux non définies; composition non filmée; images de composition non disponibles",
   "sources": [
     {
       "type": "video",

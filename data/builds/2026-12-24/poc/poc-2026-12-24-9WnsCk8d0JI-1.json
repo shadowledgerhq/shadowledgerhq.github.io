@@ -6,20 +6,27 @@
   "mode": "poc",
   "gate": null,
   "hunter_mode": null,
-  "rank": null,
-  "line_provisional": true,
-  "provisional_rank": 1,
+  "rank": 1,
+  "line_provisional": false,
+  "provisional_rank": null,
   "player": "Arise Nexus",
   "channel_id": "UC_8QmRbvacNZzfcba8wzfJA",
   "video_id": "9WnsCk8d0JI",
-  "t_result": null,
+  "t_result": 351,
   "t_composition": [
     2,
     184
   ],
-  "team": null,
+  "team": 1,
   "element": null,
-  "rules": null,
+  "rules": {
+    "week": "2026-12-24",
+    "sjw": null,
+    "sjw_skills": null,
+    "blessings": null,
+    "shadows": true,
+    "successor": true
+  },
   "status": "build_partiel",
   "confidence": "a_verifier",
   "sjw": {
@@ -446,7 +453,7 @@
     "cores": false,
     "stats": null,
     "shadows": true,
-    "successor": null,
+    "successor": false,
     "subjugation_support": null,
     "successor_stats": null,
     "statues": null,
@@ -570,15 +577,13 @@
     "artifacts": true,
     "cores": true,
     "stats": "fac",
-    "shadows": "fac",
-    "successor": "fac",
+    "shadows": true,
+    "successor": true,
     "subjugation_support": "fac"
   },
-  "plafonds": [
-    "règles poc inconnues"
-  ],
+  "plafonds": [],
   "erreurs": [],
-  "notes": "ligne non classée (score provisoire); images poc/noyaux absentes; set complété par la colonne : necklace (hunter_1); set complété par la colonne : earrings (hunter_2); set complété par la colonne : earrings (hunter_3); hunter_1 reconnu par sa carte, icône lue : aucune (121 correspondances); hunter_3 reconnu par sa carte, icône lue : aucune (81 correspondances); arme prankster écartée sur hunter_1 (arme exclusive de charlotte); arme prankster écartée sur hunter_2 (arme exclusive de charlotte); arme prankster écartée sur hunter_3 (arme exclusive de charlotte); arme de hunter_3 relue parmi les armes de yoo-soohyun : overdrive; shadow_1 reconnu par sa carte, icône lue : beste (267 correspondances); shadow_2 reconnu par sa carte, icône lue : brute (93 correspondances); shadow_3 reconnu par sa carte, icône lue : aucune (89 correspondances); équipe de la run inconnue; compétences de SJW non lues (méthode en cours); règles poc inconnues; reconnaissance faible : shadows; reconnaissance faible : sjw_artifacts; reconnaissance faible : artifacts; reconnaissance faible : sjw_skills",
+  "notes": "images poc/noyaux absentes; set complété par la colonne : earrings (hunter_2); set complété par la colonne : necklace (hunter_1); set complété par la colonne : earrings (hunter_3); hunter_1 reconnu par sa carte, icône lue : aucune (121 correspondances); hunter_3 reconnu par sa carte, icône lue : aucune (81 correspondances); arme prankster écartée sur hunter_1 (arme exclusive de charlotte); arme prankster écartée sur hunter_2 (arme exclusive de charlotte); arme prankster écartée sur hunter_3 (arme exclusive de charlotte); arme de hunter_3 relue parmi les armes de yoo-soohyun : overdrive; shadow_1 reconnu par sa carte, icône lue : beste (267 correspondances); shadow_2 reconnu par sa carte, icône lue : brute (93 correspondances); shadow_3 reconnu par sa carte, icône lue : aucune (89 correspondances); équipe de la composition non lue; compétences de SJW non lues (méthode en cours); reconnaissance faible : shadows; reconnaissance faible : sjw_artifacts; reconnaissance faible : artifacts; reconnaissance faible : sjw_skills",
   "sources": [
     {
       "type": "video",
