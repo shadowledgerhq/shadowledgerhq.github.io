@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-25 08:13 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-25 08:16 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -16,8 +16,6 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : IxSH6hHvgnM · Yuta · Results lu (189-250 s) · 203 RC à vérifier · water · publiée juste après le reset : semaine précédente ?
 - Résumé GB : NegKacCDl98 · Zefir  · Results lu (6-36 s) · 172 RC à vérifier · score provisoire (titre) : 172 rc
 
-- Quota : 1767 unités
-- Ce passage : 5 vidéo(s) nouvelle(s), 2 rejetée(s), 1 score(s) provisoire(s)
 - Semaine : 25 en cours (dont 24 pour le PC), 11 terminée(s), 27 rejetée(s)
 - Classements : bot 3, gb 9, poc 1
 
@@ -40,7 +38,4 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- requête « jefe de gremio solo leveling arise » : API search HTTP 429: {
-  "error": {
-    "code": 429,
-    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
+- rien
