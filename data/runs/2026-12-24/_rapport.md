@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-25 06:08 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-25 08:11 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -16,7 +16,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : IxSH6hHvgnM · Yuta · Results lu (189-250 s) · 203 RC à vérifier · water · publiée juste après le reset : semaine précédente ?
 - Résumé GB : NegKacCDl98 · Zefir  · Results lu (6-36 s) · 172 RC à vérifier · score provisoire (titre) : 172 rc
 
-- Semaine : 21 en cours (dont 20 pour le PC), 10 terminée(s), 25 rejetée(s)
+- Semaine : 20 en cours (dont 19 pour le PC), 11 terminée(s), 25 rejetée(s)
 - Classements : bot 2, gb 9, poc 1
 
 ## À vérifier (5)
@@ -24,7 +24,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - gb · Yuta · 203 · IxSH6hHvgnM · publiée juste après le reset : semaine précédente ?; format non standard; écart OCR zone/image : final_score; final_score relu par gabarits de chiffres; lecture fusionnée (2 images); contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 2 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); RC cohérent avec les dégâts (attendu ≈ 203); une seule run trouvée
 - gb · SNG · 192 · IL-Dh1MINpw · score provisoire (titre) : RC: 192; une seule run trouvée
 - gb · Zefir  · 172 · NegKacCDl98 · final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 17504986484720 (1 combinaison exacte); lecture fusionnée (7 images); boss non contrôlé; RC cohérent avec les dégâts (attendu ≈ 172); une seule run; à vérifier : élément de la run non identifié
-- bot · 리히온 · 33.0 · vr_GWhoQ3NU · score provisoire (titre) : 33초; chrono incomplet : rang prudent; boss non contrôlé
+- bot · 리히온 · 33.0 · vr_GWhoQ3NU · score provisoire (titre) : 33초; titre/miniature en désaccord; chrono incomplet : rang prudent; boss non contrôlé
 
 ## Alertes boss
 - bot : boss non contrôlé (< 3 vidéos)
