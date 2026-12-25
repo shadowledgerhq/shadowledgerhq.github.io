@@ -226,6 +226,50 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-24-f-3nMaXA0sE",
+    "week": "2026-12-24",
+    "mode": "gb",
+    "channel_id": "UCg1gEdOeqWsJ-TVwL03cgPg",
+    "player": "gwking57",
+    "channel": "gwking57",
+    "video_id": "f-3nMaXA0sE",
+    "video_ids": [
+      "f-3nMaXA0sE"
+    ],
+    "published_at": "2026-12-24T18:00:24+01:00",
+    "lang": "pt-BR",
+    "score": {
+      "total": 212,
+      "runs": [
+        212
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 5,
+    "notes": "final_score relu par gabarits de chiffres; écart OCR zone/image : rage_count; somme exacte par gabarits de chiffres : Final Score 155371999825324 (1 combinaison exacte); lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 212); une seule run",
+    "runs_detail": [
+      {
+        "video_id": "f-3nMaXA0sE",
+        "published_at": "2026-12-24T18:00:24+01:00",
+        "t": 219,
+        "stage": "Hormiga reina",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 155371999825324,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 4,
+        "element": "dark",
+        "element_source": "titre+ecran",
+        "hud_rage_count": null
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-24-sz8tSseG0Jw",
     "week": "2026-12-24",
     "mode": "gb",
@@ -248,7 +292,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 5,
+    "rank": 6,
     "notes": "écart OCR zone/image : player_score; final_score relu par gabarits de chiffres; écart OCR zone/image : final_score; écart OCR zone/image : rage_count; Final Score implausible écarté : 100989051; somme exacte par gabarits de chiffres : Final Score 100909051887716 (2 combinaisons exactes); lecture fusionnée (16 images); RC cohérent avec les dégâts (attendu ≈ 203); une seule run",
     "runs_detail": [
       {
@@ -292,8 +336,8 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 6,
-    "notes": "publiée juste après le reset : semaine précédente ?; format non standard; écart OCR zone/image : final_score; final_score relu par gabarits de chiffres; écart OCR zone/image : player_score; somme exacte par gabarits de chiffres : Final Score 97739556304794 (1 combinaison exacte); lecture fusionnée (5 images); RC cohérent avec les dégâts (attendu ≈ 203); une seule run",
+    "rank": 7,
+    "notes": "publiée juste après le reset : semaine précédente ?; format non standard; écart OCR zone/image : final_score; final_score relu par gabarits de chiffres; écart OCR zone/image : player_score; somme exacte par gabarits de chiffres : Final Score 97739556304794 (1 combinaison exacte); lecture fusionnée (5 images); RC cohérent avec les dégâts (attendu ≈ 202); une seule run",
     "runs_detail": [
       {
         "video_id": "IxSH6hHvgnM",
@@ -336,7 +380,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 7,
+    "rank": 8,
     "notes": "final_score relu par gabarits de chiffres; écart OCR zone/image : stage; écart OCR zone/image : final_score; écart OCR zone/image : player_score; lecture fusionnée (15 images); RC cohérent avec les dégâts (attendu ≈ 192); une seule run",
     "runs_detail": [
       {
@@ -380,7 +424,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 8,
+    "rank": 9,
     "notes": "final_score relu par gabarits de chiffres; format non standard; RC rejeté du vote (inférieur au RC du HUD 145) : 13; RC rejeté du vote (inférieur au RC du HUD 145) : 6; RC rejeté du vote (inférieur au RC du HUD 145) : 2; Final Score implausible écarté : 1; écart OCR zone/image : player_score; rage_count relu par gabarits de chiffres; Final Score implausible écarté : 1, 13703930; somme exacte par gabarits de chiffres : Final Score 13703930342275 (1 combinaison exacte); lecture fusionnée (15 images); RC discordant écarté : 161 (t=387); RC cohérent avec les dégâts (attendu ≈ 168); une seule run",
     "runs_detail": [
       {
