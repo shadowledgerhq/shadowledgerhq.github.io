@@ -25,87 +25,6 @@
     ]
   },
   {
-    "video_id": "vr_GWhoQ3NU",
-    "channel_id": "UCXTmMgefIJnkOksH7acBrXQ",
-    "channel_title": "리히온",
-    "published_at": "2026-12-24T23:15:26Z",
-    "lang": "ko",
-    "mode": "bot",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 39.585,
-    "score_source": "miniature",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "texte_miniature": true,
-      "votes_miniature": 2,
-      "brut_miniature": "00:39.585"
-    },
-    "notes": [
-      "score provisoire (miniature) : 39.585"
-    ]
-  },
-  {
-    "video_id": "vr_GWhoQ3NU",
-    "channel_id": "UCXTmMgefIJnkOksH7acBrXQ",
-    "channel_title": "리히온",
-    "published_at": "2026-12-24T23:15:26Z",
-    "lang": "ko",
-    "mode": "bot",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 330,
-    "stage": null,
-    "team": null,
-    "score": 27.403,
-    "score_source": "video-complete",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "phases": [
-        10.033,
-        18.954,
-        27.403
-      ],
-      "play_time": 36,
-      "armes_sjw_vides": false,
-      "v27": true,
-      "v27_sur": false,
-      "par_t": [
-        330,
-        331,
-        384,
-        525,
-        579,
-        580,
-        581,
-        582,
-        583,
-        584,
-        585,
-        586,
-        587
-      ],
-      "sans_score": true
-    },
-    "notes": [
-      "boss non contrôlé",
-      "contrôle BOT : temps de jeu 36 ≠ dernière phase tronquée 27"
-    ]
-  },
-  {
     "video_id": "NegKacCDl98",
     "channel_id": "UCpO5zo-sI9gOFRN-kva5NmQ",
     "channel_title": "Zefir ",
@@ -5599,6 +5518,58 @@
     },
     "notes": [
       "contrôle Personal Record : Total Rage Count ≠ somme des RC des groupes joués (ou illisible)"
+    ]
+  },
+  {
+    "video_id": "vr_GWhoQ3NU",
+    "channel_id": "UCXTmMgefIJnkOksH7acBrXQ",
+    "channel_title": "리히온",
+    "published_at": "2026-12-24T23:15:26Z",
+    "lang": "ko",
+    "mode": "bot",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 330,
+    "stage": null,
+    "team": null,
+    "score": 27.403,
+    "score_source": "video-complete",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "phases": [
+        10.033,
+        18.954,
+        27.403
+      ],
+      "play_time": 36,
+      "armes_sjw_vides": false,
+      "v27": true,
+      "v27_sur": false,
+      "par_t": [
+        330,
+        331,
+        384,
+        525,
+        579,
+        580,
+        581,
+        582,
+        583,
+        584,
+        585,
+        586,
+        587
+      ],
+      "sans_score": true
+    },
+    "notes": [
+      "boss non contrôlé",
+      "contrôle BOT : temps de jeu 36 ≠ dernière phase tronquée 27"
     ]
   }
 ]
