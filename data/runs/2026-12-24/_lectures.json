@@ -5242,43 +5242,28 @@
     ]
   },
   {
-    "video_id": "vcY4EsrspDI",
-    "channel_id": "UCYNsWXOKkyjkkm-pFvt0vAQ",
-    "channel_title": "aaaaaaaaaaaa",
-    "published_at": "2026-12-25T11:57:01Z",
-    "lang": "ja",
-    "mode": "bot",
+    "video_id": "WZO9bMXbLTQ",
+    "channel_id": "UCere_szLL4h7dYCdJwnb1sQ",
+    "channel_title": "AriseOnHunt",
+    "published_at": "2026-12-25T10:30:15Z",
+    "lang": "en",
+    "mode": "gb",
     "regles": 22,
-    "bot_season_week": "S21-2",
+    "bot_season_week": null,
     "player_ingame": null,
     "damage": null,
     "gate": null,
     "hunter_mode": null,
-    "t": 50,
+    "t": null,
     "stage": null,
     "team": null,
-    "score": 22.029,
-    "score_source": "video-complete",
-    "exact": true,
-    "confidence": "sur",
-    "detail": {
-      "phases": [
-        8.192,
-        15.375,
-        22.029
-      ],
-      "play_time": 22,
-      "armes_sjw_vides": false,
-      "v27": true,
-      "v27_sur": true,
-      "par_t": [
-        50,
-        53,
-        54
-      ]
-    },
+    "score": 184,
+    "score_source": "titre",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {},
     "notes": [
-      "boss non contrôlé"
+      "score provisoire (titre) : RC 184"
     ]
   },
   {
@@ -5762,34 +5747,19 @@
       "t_fin": 561,
       "elements_hud_images": [
         [
-          "dark",
-          "dark",
-          "dark"
-        ],
-        [
-          "dark",
-          "dark",
-          null
-        ],
-        [
-          "dark",
-          "dark",
+          null,
+          null,
           null
         ],
         [
           null,
-          "dark",
-          "dark"
-        ],
-        [
-          "dark",
-          "dark",
-          "dark"
+          null,
+          null
         ],
         [
           null,
-          "dark",
-          "dark"
+          null,
+          null
         ],
         [
           "dark",
@@ -5800,23 +5770,9 @@
       "elements_hud": [
         "dark",
         "dark",
-        "dark",
-        "dark",
-        "dark",
-        "dark",
-        "dark",
-        "dark",
-        "dark",
-        "dark",
-        "dark",
-        "dark",
-        "dark",
-        "dark",
-        "dark",
-        "dark",
         "dark"
       ],
-      "hud_rage_count": 192
+      "hud_rage_count": 170
     },
     "notes": [
       "rage_count relu par gabarits de chiffres",
@@ -5895,6 +5851,34 @@
     },
     "notes": [
       "boss non contrôlé"
+    ]
+  },
+  {
+    "video_id": "-30o59czVGs",
+    "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
+    "channel_title": "HS Retro Gaming",
+    "published_at": "2026-12-25T14:00:25Z",
+    "lang": "en-US",
+    "mode": "poc",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": null,
+    "stage": null,
+    "team": null,
+    "score": 4600000,
+    "score_source": "titre",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "poc_texte": "palier",
+      "palier": 5
+    },
+    "notes": [
+      "palier et % du titre"
     ]
   },
   {
@@ -7584,9 +7568,17 @@
           "dark",
           "dark",
           "dark"
+        ],
+        [
+          "dark",
+          "dark",
+          "dark"
         ]
       ],
       "elements_hud": [
+        "dark",
+        "dark",
+        "dark",
         "dark",
         "dark",
         "dark",
@@ -7939,6 +7931,46 @@
       "final_score relu par gabarits de chiffres",
       "rage_count relu par gabarits de chiffres",
       "lecture fusionnée (5 images)",
+      "boss non contrôlé"
+    ]
+  },
+  {
+    "video_id": "vcY4EsrspDI",
+    "channel_id": "UCYNsWXOKkyjkkm-pFvt0vAQ",
+    "channel_title": "aaaaaaaaaaaa",
+    "published_at": "2026-12-25T11:57:01Z",
+    "lang": "ja",
+    "mode": "bot",
+    "regles": 22,
+    "bot_season_week": "S21-2",
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 50,
+    "stage": null,
+    "team": null,
+    "score": 22.029,
+    "score_source": "video-complete",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "phases": [
+        8.192,
+        15.375,
+        22.029
+      ],
+      "play_time": 22,
+      "armes_sjw_vides": false,
+      "v27": true,
+      "v27_sur": true,
+      "par_t": [
+        50,
+        53,
+        54
+      ]
+    },
+    "notes": [
       "boss non contrôlé"
     ]
   },
