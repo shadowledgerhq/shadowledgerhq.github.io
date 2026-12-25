@@ -9,6 +9,6 @@
 - Surveiller le retard du weekly GitHub jeudi prochain
 - Vérifier le disque du pc lycée
 ## Besoin d'Alexis
-- pc lycée : « SLA - reparer et lancer » puis « Oui »
+- pc lycée : rien à faire (pas de raccourci sur le Bureau)
 ## Demandes de modif du skill
 - rien

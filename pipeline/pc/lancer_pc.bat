@@ -14,6 +14,8 @@ rem 10/12 : premier passage apres un demarrage de Windows (< 2 h) : releve des a
 powershell -NoProfile -ExecutionPolicy Bypass -Command "if ((Get-Date) - (Get-CimInstance Win32_OperatingSystem).LastBootUpTime -lt (New-TimeSpan -Hours 2)) { & '%~dp0diagnostic_arret.ps1' -Sortie 'data\pcs\diagnostic-%COMPUTERNAME%.txt' }" >> logs\pc.log 2>&1
 rem 05/12 : nouveaux horaires des taches appliques tout seuls (une fois, quand taches_version change ; aucune question posee)
 powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0installer_reseau.ps1" -Auto >> logs\pc.log 2>&1
+rem 25/12 : rien sur le Bureau : anciens raccourcis du projet retires tout seuls
+powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0nettoyer_bureau.ps1" >> logs\pc.log 2>&1
 set /a essai=0
 :verif
 py -3 -c "import sys; sys.path.insert(0,'pipeline'); import pc" >> logs\pc.log 2>&1

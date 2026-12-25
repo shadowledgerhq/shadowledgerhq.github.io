@@ -64,8 +64,9 @@ def test_desactive(tmp_path):
 
 def test_vieux_temp_purge_recent_garde(tmp_path):
     tmp = tmp_path / "t"; (tmp / "vieux").mkdir(parents=True); (tmp / "neuf").mkdir(); _vieux(tmp / "vieux", 24 * 8)
+    (tmp / "sla_reparer_et_lancer.bat").write_text("x"); _vieux(tmp / "sla_reparer_et_lancer.bat", 24 * 30)
     pc_disque.nettoyer(tmp_path, tmp=tmp)
-    assert not (tmp / "vieux").exists() and (tmp / "neuf").exists()
+    assert not (tmp / "vieux").exists() and (tmp / "neuf").exists() and (tmp / "sla_reparer_et_lancer.bat").exists()
 
 
 def test_renfort_allege_images_puis_git_add_fonctionne(tmp_path):

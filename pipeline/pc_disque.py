@@ -146,7 +146,7 @@ def nettoyer(racine, cfg=None, tmp=None, maintenant=None, urgence=False):
     tmp = tmp or tempfile.gettempdir()
     retirer(_orphelins(tmp, 0 if urgence else c["tmp_heures"], maintenant), "temp orphelins")
     try:
-        vieux = [p for p in Path(tmp).iterdir() if maintenant - _mtime(p) > c["temp_vieux_jours"] * 86400]
+        vieux = [p for p in Path(tmp).iterdir() if not p.name.startswith("sla_") and maintenant - _mtime(p) > c["temp_vieux_jours"] * 86400]
     except OSError:
         vieux = []
     retirer(vieux, f"temp de plus de {c['temp_vieux_jours']} jours")

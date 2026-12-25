@@ -16,6 +16,12 @@ Les PC prennent les horaires seuls au passage suivant. Répartition de la lectur
 
 ## 2. Où lancer les commandes
 
+**Rien sur le Bureau** (25/12) : aucun raccourci ni fichier du projet ; ceux qui existent sont retirés au passage suivant. Pour lancer à la main sans raccourci : Win+R, puis le chemin complet du `.bat`, par exemple sur le pc lycée :
+
+```
+C:\Users\Eleve\shadowledgerhq.github.io\outils-pc\0_reparer_et_lancer.bat
+```
+
 Dossier du dépôt (le même nom de dossier sur les 3 PC) :
 - **perso** : `%USERPROFILE%\Documents\shadowledgerhq.github.io`
 - **lycée** : `%USERPROFILE%\shadowledgerhq.github.io` (pas dans Documents)
