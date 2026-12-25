@@ -1,24 +1,19 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-26 00:15 (Paris)
+# Rapport — semaine 2026-12-24 — passage pc-daily — 2026-12-26 00:13 (Paris)
 
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
-
-## Passage pc-daily — 2026-12-26 00:00 (Paris)
-
-- Top 10 couvert : non (12 vidéos candidates au top 10 restantes)
+- Top 10 couvert : non (26 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
-- Vidéos traitées ce passage : 2 · en_cours restantes : 21 (dont 18 à traiter par le PC)
+- Vidéos traitées ce passage : 1 · en_cours restantes : 36 (dont 33 à traiter par le PC)
 - Erreurs bloquantes : aucune
-- Lancement : manuel
-- Durée du passage : 12 min
+- Lancement : planificateur
+- Durée du passage : 3 min
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
-- Sous-titres en attente : 2 avant la règle → 2 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Sous-titres en attente : 14 avant la règle → 5 après (13 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Conflit git résolu automatiquement
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 - Résumé GB : NM4usogdiw4 · aucun Results lu · pas classée
 
-- Quota : 1769 unités
-- Ce passage : 16 vidéo(s) nouvelle(s), 1 rejetée(s), 1 score(s) provisoire(s)
-- Semaine : 37 en cours (dont 34 pour le PC), 20 terminée(s), 44 rejetée(s)
+- Semaine : 36 en cours (dont 33 pour le PC), 21 terminée(s), 44 rejetée(s)
 - Classements : bot 6, gb 13, poc 3
 
 ## À vérifier (8)
@@ -42,4 +37,6 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
+- 19 vidéo(s) reportée(s) pour les images (limite 25)
+- 36 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
