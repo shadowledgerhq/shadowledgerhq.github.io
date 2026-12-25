@@ -2,10 +2,10 @@
 
 **À corriger :** pc perso : YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 2 v ; pc lycée : YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 2 v ; pc boulot : YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 2 v
 
-_Mis à jour le 25/12 18:08 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 25/12 19:29 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
-- Dernière activité : 25/12 16:05 (il y a 2 h)
+- Dernière activité : 25/12 16:05 (il y a 3 h)
 - Prochain passage attendu : 26/12 00:00 (Paris)
 - Dernier passage : début 25/12 16:04, fin 25/12 16:19 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 10 ; lues 1 ; prises par un autre PC 1
@@ -13,15 +13,15 @@ _Mis à jour le 25/12 18:08 (Paris). Page automatique : ne pas modifier. Guide :
   - YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
 
 ## pc lycée (renfort)
-- Dernière activité : 25/12 17:15 (il y a 53 min)
-- Prochain passage attendu : 25/12 19:00 (Paris)
-- Dernier passage : début 25/12 17:08, fin 25/12 17:16 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 9 ; lues 0 ; écartées sans téléchargement 1 ; prises par un autre PC 1
+- Dernière activité : 25/12 19:08 (il y a 21 min)
+- Prochain passage attendu : 25/12 21:00 (Paris)
+- Dernier passage : début 25/12 19:00, fin 25/12 19:29 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 1 ; lues 1
 - Erreurs du dernier passage :
   - YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
 
 ## pc boulot (renfort)
-- Dernière activité : 25/12 18:00 (il y a 8 min)
+- Dernière activité : 25/12 18:00 (il y a 89 min)
 - Prochain passage attendu : 25/12 20:00 (Paris)
 - Dernier passage : début 25/12 18:00, fin 25/12 18:08 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 30 ; lues 1 ; prises par un autre PC 1
