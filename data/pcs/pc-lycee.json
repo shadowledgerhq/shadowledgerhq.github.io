@@ -1,24 +1,23 @@
 {
   "pc": "pc-lycee",
   "role": "renfort",
-  "passage": "2026-12-25T13:05:11Z",
+  "passage": "2026-12-25T14:00:28Z",
   "semaine": "2026-12-24",
-  "traitees": 1,
-  "ecartees_sans_mode": 1,
-  "uptime_h": 284.1,
-  "fin": "2026-12-25T13:27:15Z",
-  "passage_paris": "25/12 14:05",
+  "traitees": 2,
+  "ecartees_sans_mode": 0,
+  "uptime_h": 285.3,
+  "fin": "2026-12-25T14:39:11Z",
+  "passage_paris": "25/12 15:00",
   "alertes": [
-    "disque : 8.3 Go libres (alerte sous 15 Go) ; hors dépôt : mises à jour Windows 13.2 Go, fichier d'échange 9.0 Go, Firefox 0.2 Go",
-    "10 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
+    "disque : 6.4 Go libres (alerte sous 15 Go) ; hors dépôt : mises à jour Windows 14.3 Go, fichier d'échange 9.0 Go, Firefox 0.2 Go",
     "régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s",
-    "7 vidéo(s) reportée(s) pour les images (limite 25)",
-    "vr_GWhoQ3NU : images tri 4 partielles (budget 15 min), reprises au prochain passage"
+    "-wqIHv7OzyE : images tri 4 abandonnées après 2 essais (budget dépassé)",
+    "qKZfD0KWuQY : langue zh non supportée : libellés zh inconnus (aucun écran GB reconnu)"
   ],
-  "file_vue": 9,
+  "file_vue": 2,
   "verrouillees": 0,
   "laissees": 0,
   "raison_zero": null,
-  "en_attente_disque": 16,
-  "head": "7966340d"
+  "en_attente_disque": 21,
+  "head": "50a26f91"
 }
