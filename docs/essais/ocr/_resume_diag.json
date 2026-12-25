@@ -1,18 +1,17 @@
 {
  "semaine": "2026-12-24",
  "alertes": [
-  "14 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
+  "9 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
   "régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s",
-  "8 vidéo(s) reportée(s) pour les images (limite 25)",
-  "23 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])"
+  "11 vidéo(s) reportée(s) pour les images (limite 25)"
  ],
  "lectures": [
   {
-   "video_id": "vcY4EsrspDI",
-   "channel_id": "UCYNsWXOKkyjkkm-pFvt0vAQ",
-   "channel_title": "aaaaaaaaaaaa",
-   "published_at": "2026-12-25T11:57:01Z",
-   "lang": "ja",
+   "video_id": "IbBF4KlPteg",
+   "channel_id": "UCpumN785NVCPhvCN-l_3FiA",
+   "channel_title": "𐐂露依Rui ルイ 𐐚",
+   "published_at": "2026-12-25T13:05:32Z",
+   "lang": "zh",
    "mode": "bot",
    "regles": 22,
    "bot_season_week": "S21-2",
@@ -20,28 +19,26 @@
    "damage": null,
    "gate": null,
    "hunter_mode": null,
-   "t": 50,
+   "t": 114,
    "stage": null,
    "team": null,
-   "score": 22.029,
-   "score_source": "video-complete",
+   "score": 22.032,
+   "score_source": "debut-fin",
    "exact": true,
    "confidence": "sur",
    "detail": {
     "phases": [
-     8.192,
-     15.375,
-     22.029
+     8.636,
+     15.326,
+     22.032
     ],
     "play_time": 22,
     "armes_sjw_vides": false,
     "v27": true,
     "v27_sur": true,
     "par_t": [
-     50,
-     52,
-     53,
-     54
+     114,
+     115
     ]
    },
    "notes": [
@@ -50,13 +47,13 @@
   }
  ],
  "processed": {
-  "vcY4EsrspDI": {
+  "IbBF4KlPteg": {
    "week": "2026-12-24",
-   "channel_id": "UCYNsWXOKkyjkkm-pFvt0vAQ",
-   "published_at": "2026-12-25T11:57:01Z",
+   "channel_id": "UCpumN785NVCPhvCN-l_3FiA",
+   "published_at": "2026-12-25T13:05:32Z",
    "first_seen": "2026-12-25",
    "updated_at": "2026-12-25",
-   "last_tri": 4,
+   "last_tri": 3,
    "status": "termine",
    "modes": [
     "bot"
@@ -64,7 +61,6 @@
    "pc_needed": false,
    "regles": 22,
    "pc": {
-    "sous_titres": "inutile",
     "tri2": "fait",
     "image_taille": [
      1920,
@@ -73,28 +69,26 @@
     "ecran_jeu": true,
     "hud_suite": [],
     "bot_suite": [
-     50
+     115
     ],
     "palier_suite": [],
     "results_lus": [],
     "hud_amont": [],
     "tri3": "fait",
     "date": "2026-12-25",
-    "tri4": "fait",
+    "tri4": "inutile",
     "rotation": "fait",
     "rotation_version": 11
    }
   }
  },
  "fichiers_logs_ocr": [
-  "vcY4EsrspDI_recherche_52_bot.txt",
-  "vcY4EsrspDI_recherche_53_bot.txt",
-  "vcY4EsrspDI_recherche_54_bot.txt",
-  "vcY4EsrspDI_tri4_50_bot.txt"
+  "IbBF4KlPteg_recherche_114_bot.txt",
+  "IbBF4KlPteg_recherche_115_bot.txt",
+  "IbBF4KlPteg_tri3_115_bot.txt"
  ],
  "textes_recherche": {
-  "vcY4EsrspDI_recherche_52_bot.txt": "hk q\n_R ‘ © #8 08-22\n\nツイ ン ヘ ッ ド オー ガ 6 ry\n\nPhase1 」 oo: 2 aw | 6\n\nPhase2 0 NN で = oo } パ\n\nPhase3 00: 1 ~ ex N =\n\n(SA W ォ フ ショ ン\n\ncggzggo | we\nSe eS ann\n/w// 。 / リリ\n",
-  "vcY4EsrspDI_recherche_53_bot.txt": "k\nj , 進行 時 間 00:22\nSj\nYALA EAB . Ne\n< : W\nPhase1 00:08.192 ] Po. - | )\n| 』\nPhase2 。 nil5 Ne = / wa\nPhase3 00: : M RM て . ンー た\n( yy ? | ad > W\n回 CC の MM に o 8\n",
-  "vcY4EsrspDI_recherche_54_bot.txt": ") PJ ja i\nツイ ン ヘ ッ ド オー に\nPhase2 00:15:13) NN =< DA \\\n\\ ‘\nPhase3 00:22) yy 6 x @Y NN a\n(3 mmz フ ショ ン )\n\n。 の 1 : we\nBocas wee ~ =\n/w// 。 / Nurs at\n"
+  "IbBF4KlPteg_recherche_114_bot.txt": "“a é © 479508 00:22\nSRA . 9, ~\nPhase 1 00:08.636\nPhase 2 00:15.326 on —\n- ee ,\nPhase 3 00:22.032 . es\nss a)\nRUT Oe OF pe ha\n© 00:22.032 & >a be aye |\n",
+  "IbBF4KlPteg_recherche_115_bot.txt": "Ss —\n’ ) © wt 47508 00:22\nRA @ &) if,\n4 4 1\nPhase 1 00:08.636 kK |\nPhase 2 00:15.326 . |\nPhase 3 “022.032 . , P\n? 5 -- “= ~ a)\nF rh n° <n’ ib , P +? y ; ‘\n4\nE =e vain (@ anime )\n> WILLIAN & ase .\n© 00:21.598 lat\nca oo Lee =\"\nie SEP “dy. sy y ‘ BH mand\n"
  }
 }
