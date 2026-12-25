@@ -6,13 +6,13 @@
   "mode": "bot",
   "gate": null,
   "hunter_mode": null,
-  "rank": null,
-  "line_provisional": true,
-  "provisional_rank": 2,
+  "rank": 3,
+  "line_provisional": false,
+  "provisional_rank": null,
   "player": "LIT",
   "channel_id": "UCWOEmw563xHM0ZUlzZlG30A",
   "video_id": "64FnN1OZYRk",
-  "t_result": null,
+  "t_result": 56,
   "t_composition": [
     6,
     14
@@ -605,11 +605,9 @@
     "shadows": true,
     "successor": "fac"
   },
-  "plafonds": [
-    "analyse en cours"
-  ],
+  "plafonds": [],
   "erreurs": [],
-  "notes": "ligne non classée (score provisoire); images bot/noyaux absentes; compétence skill_1 : glyphe illisible; set complété par la colonne : helmet (hunter_2); set complété par la colonne : boots (hunter_1); set complété par la colonne : earrings (hunter_1); set complété par la colonne : necklace (hunter_3); hunter_1 reconnu par sa carte, icône lue : aucune (150 correspondances); hunter_3 reconnu par sa carte, icône lue : aucune (66 correspondances); arme prankster écartée sur hunter_3 (arme exclusive de charlotte); arme de hunter_3 déduite de l'arme exclusive du chasseur : glorious-demise (icône non lue); shadow_3 reconnu par sa carte, icône lue : aucune (97 correspondances); successor reconnu par sa carte, icône lue : aucune (15 correspondances); pièce isolée : necklace (sjw); pièce isolée : helmet (hunter_1); compétences de SJW non lues (méthode en cours); analyse en cours; reconnaissance faible : weapons; reconnaissance faible : shadows; reconnaissance faible : sjw_artifacts; reconnaissance faible : artifacts; reconnaissance faible : sjw_skills; reconnaissance faible : blessings",
+  "notes": "images bot/noyaux absentes; compétence skill_1 : glyphe illisible; set complété par la colonne : helmet (hunter_2); set complété par la colonne : necklace (hunter_3); set complété par la colonne : boots (hunter_1); set complété par la colonne : earrings (hunter_1); hunter_1 reconnu par sa carte, icône lue : aucune (150 correspondances); hunter_3 reconnu par sa carte, icône lue : aucune (66 correspondances); arme prankster écartée sur hunter_3 (arme exclusive de charlotte); arme de hunter_3 déduite de l'arme exclusive du chasseur : glorious-demise (icône non lue); shadow_3 reconnu par sa carte, icône lue : aucune (97 correspondances); successor reconnu par sa carte, icône lue : aucune (15 correspondances); pièce isolée : necklace (sjw); pièce isolée : helmet (hunter_1); compétences de SJW non lues (méthode en cours); reconnaissance faible : weapons; reconnaissance faible : shadows; reconnaissance faible : sjw_artifacts; reconnaissance faible : artifacts; reconnaissance faible : sjw_skills; reconnaissance faible : blessings",
   "sources": [
     {
       "type": "video",

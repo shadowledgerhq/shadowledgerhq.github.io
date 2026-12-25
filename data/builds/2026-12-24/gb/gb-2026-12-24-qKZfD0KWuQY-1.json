@@ -1,6 +1,6 @@
 {
   "spec": 20,
-  "run_id": "gb-2026-12-24-NegKacCDl98",
+  "run_id": "gb-2026-12-24-qKZfD0KWuQY",
   "run_index": 1,
   "week": "2026-12-24",
   "mode": "gb",
@@ -8,12 +8,15 @@
   "hunter_mode": null,
   "rank": null,
   "line_provisional": true,
-  "provisional_rank": 8,
-  "player": "Zefir ",
-  "channel_id": "UCpO5zo-sI9gOFRN-kva5NmQ",
-  "video_id": "NegKacCDl98",
-  "t_result": 6,
-  "t_composition": null,
+  "provisional_rank": 5,
+  "player": "𐐂露依Rui ルイ 𐐚",
+  "channel_id": "UCpumN785NVCPhvCN-l_3FiA",
+  "video_id": "qKZfD0KWuQY",
+  "t_result": null,
+  "t_composition": [
+    218,
+    512
+  ],
   "team": null,
   "element": null,
   "rules": {
@@ -24,16 +27,153 @@
     "shadows": null,
     "successor": true
   },
-  "status": "pas_de_build",
+  "status": "build_partiel",
   "confidence": "a_verifier",
-  "sjw": null,
+  "sjw": {
+    "weapons": [
+      {
+        "id": null,
+        "level": null
+      },
+      {
+        "id": null,
+        "level": null
+      }
+    ],
+    "artifacts": [
+      {
+        "slot": "helmet",
+        "set_id": "set-of-the-architects-blue-poison",
+        "level": null
+      },
+      {
+        "slot": "chestplate",
+        "set_id": "set-of-the-architects-blue-poison",
+        "level": null
+      },
+      {
+        "slot": "gloves",
+        "set_id": "set-of-the-architects-blue-poison",
+        "level": null
+      },
+      {
+        "slot": "boots",
+        "set_id": "set-of-the-architects-blue-poison",
+        "level": null
+      },
+      {
+        "slot": "necklace",
+        "set_id": null,
+        "level": null
+      },
+      {
+        "slot": "bracelet",
+        "set_id": "set-of-the-architects-blue-poison",
+        "level": null
+      },
+      {
+        "slot": "ring",
+        "set_id": "set-of-the-architects-blue-poison",
+        "level": null
+      },
+      {
+        "slot": "earrings",
+        "set_id": "set-of-the-architects-blue-poison",
+        "level": null
+      }
+    ],
+    "cores": [
+      {
+        "slot": "mind",
+        "id": null,
+        "level": null
+      },
+      {
+        "slot": "body",
+        "id": null,
+        "level": null
+      },
+      {
+        "slot": "spirit",
+        "id": null,
+        "level": null
+      }
+    ],
+    "stats": {},
+    "skills": [
+      {
+        "slot": "skill_1",
+        "id": null,
+        "level": null
+      },
+      {
+        "slot": "skill_2",
+        "id": null,
+        "level": null
+      },
+      {
+        "slot": "ultimate",
+        "id": "rune--surging-tide",
+        "level": null
+      },
+      {
+        "slot": "qte_1",
+        "id": null,
+        "level": null
+      },
+      {
+        "slot": "qte_2",
+        "id": "qte--frappe-de-glace",
+        "level": null
+      },
+      {
+        "slot": "qte_3",
+        "id": "qte--frappe-de-glace",
+        "level": null
+      }
+    ],
+    "blessings": [
+      {
+        "id": "architects-plan",
+        "level": null
+      },
+      {
+        "id": "life",
+        "level": null
+      },
+      {
+        "id": "finisher-touch",
+        "level": null
+      },
+      {
+        "id": "kasakas-steel-scales",
+        "level": null
+      },
+      {
+        "id": null,
+        "level": null
+      },
+      {
+        "id": "r-sonance-darme",
+        "level": null
+      },
+      {
+        "id": "reawakening",
+        "level": null
+      },
+      {
+        "id": "aggressive-defense",
+        "level": null
+      }
+    ]
+  },
   "hunters": [
     {
       "position": 1,
       "team_slot": "A1",
       "id": null,
       "weapon": {
-        "id": null,
+        "id": "unexpected-luck",
         "level": null
       },
       "artifacts": [
@@ -444,6 +584,15 @@
     }
   ],
   "set_bonuses": {
+    "sjw": [
+      {
+        "set_id": "set-of-the-architects-blue-poison",
+        "pieces": 7,
+        "tiers": [
+          4
+        ]
+      }
+    ],
     "hunter_1": [],
     "hunter_2": [],
     "hunter_3": [],
@@ -474,7 +623,7 @@
   "statues": null,
   "gems": null,
   "found": {
-    "sjw": false,
+    "sjw": true,
     "sjw_weapons": false,
     "sjw_artifacts": false,
     "sjw_cores": false,
@@ -494,15 +643,174 @@
     "gems": null
   },
   "counts": {
+    "sjw_weapons": "0/2",
+    "sjw_artifacts": "7/8",
+    "sjw_cores": "0/3",
+    "sjw_stats": "0/15",
+    "sjw_skills": "3/6",
+    "blessings": "7/8",
     "hunters": "0/6",
-    "weapons": "0/6",
+    "weapons": "1/6",
     "artifacts": "0/48",
     "cores": "0/18",
     "stats": "0/90",
     "shadows": "0/3"
   },
   "found_at": {},
-  "unmatched": [],
+  "unmatched": [
+    {
+      "element": "sjw_weapons",
+      "owner": "sjw",
+      "slot": 0,
+      "best_id": "radiru-clans-double-edged-spear",
+      "score": 0.709,
+      "crop": "data/builds/2026-12-24/gb/_crops/gb-2026-12-24-qKZfD0KWuQY-1_sjw_weapons_sjw_0.jpg"
+    },
+    {
+      "element": "sjw_weapons",
+      "owner": "sjw",
+      "slot": 1,
+      "best_id": "moonshadow",
+      "score": 0.65,
+      "crop": "data/builds/2026-12-24/gb/_crops/gb-2026-12-24-qKZfD0KWuQY-1_sjw_weapons_sjw_1.jpg"
+    },
+    {
+      "element": "successor",
+      "owner": "successor",
+      "slot": null,
+      "best_id": "the-monarch-of-shadows",
+      "score": 0.371,
+      "crop": "data/builds/2026-12-24/gb/_crops/gb-2026-12-24-qKZfD0KWuQY-1_successor_successor.jpg"
+    },
+    {
+      "element": "hunters",
+      "owner": "hunter_1",
+      "slot": null,
+      "best_id": "cha-hae-in",
+      "score": 0.661,
+      "crop": "data/builds/2026-12-24/gb/_crops/gb-2026-12-24-qKZfD0KWuQY-1_hunters_hunter_1.jpg"
+    },
+    {
+      "element": "hunters",
+      "owner": "hunter_4",
+      "slot": null,
+      "best_id": "cha-hae-in",
+      "score": 0.702,
+      "crop": "data/builds/2026-12-24/gb/_crops/gb-2026-12-24-qKZfD0KWuQY-1_hunters_hunter_4.jpg"
+    },
+    {
+      "element": "weapons",
+      "owner": "hunter_4",
+      "slot": null,
+      "best_id": "prankster",
+      "score": 0.597,
+      "crop": "data/builds/2026-12-24/gb/_crops/gb-2026-12-24-qKZfD0KWuQY-1_weapons_hunter_4.jpg"
+    },
+    {
+      "element": "hunters",
+      "owner": "hunter_2",
+      "slot": null,
+      "best_id": "go-gunhee",
+      "score": 0.649,
+      "crop": "data/builds/2026-12-24/gb/_crops/gb-2026-12-24-qKZfD0KWuQY-1_hunters_hunter_2.jpg"
+    },
+    {
+      "element": "weapons",
+      "owner": "hunter_2",
+      "slot": null,
+      "best_id": "prankster",
+      "score": 0.514,
+      "crop": "data/builds/2026-12-24/gb/_crops/gb-2026-12-24-qKZfD0KWuQY-1_weapons_hunter_2.jpg"
+    },
+    {
+      "element": "hunters",
+      "owner": "hunter_5",
+      "slot": null,
+      "best_id": "han-song-yi",
+      "score": 0.638,
+      "crop": "data/builds/2026-12-24/gb/_crops/gb-2026-12-24-qKZfD0KWuQY-1_hunters_hunter_5.jpg"
+    },
+    {
+      "element": "weapons",
+      "owner": "hunter_5",
+      "slot": null,
+      "best_id": "prankster",
+      "score": 0.6,
+      "crop": "data/builds/2026-12-24/gb/_crops/gb-2026-12-24-qKZfD0KWuQY-1_weapons_hunter_5.jpg"
+    },
+    {
+      "element": "hunters",
+      "owner": "hunter_3",
+      "slot": null,
+      "best_id": "cha-hae-in",
+      "score": 0.568,
+      "crop": "data/builds/2026-12-24/gb/_crops/gb-2026-12-24-qKZfD0KWuQY-1_hunters_hunter_3.jpg"
+    },
+    {
+      "element": "weapons",
+      "owner": "hunter_3",
+      "slot": null,
+      "best_id": "prankster",
+      "score": 0.599,
+      "crop": "data/builds/2026-12-24/gb/_crops/gb-2026-12-24-qKZfD0KWuQY-1_weapons_hunter_3.jpg"
+    },
+    {
+      "element": "hunters",
+      "owner": "hunter_6",
+      "slot": null,
+      "best_id": "cha-hae-in",
+      "score": 0.642,
+      "crop": "data/builds/2026-12-24/gb/_crops/gb-2026-12-24-qKZfD0KWuQY-1_hunters_hunter_6.jpg"
+    },
+    {
+      "element": "weapons",
+      "owner": "hunter_6",
+      "slot": null,
+      "best_id": "prankster",
+      "score": 0.588,
+      "crop": "data/builds/2026-12-24/gb/_crops/gb-2026-12-24-qKZfD0KWuQY-1_weapons_hunter_6.jpg"
+    },
+    {
+      "element": "sjw_artifacts",
+      "owner": "sjw",
+      "slot": "necklace",
+      "best_id": "set-of-surturs-flame--necklace",
+      "score": 0.588,
+      "crop": "data/builds/2026-12-24/gb/_crops/gb-2026-12-24-qKZfD0KWuQY-1_sjw_artifacts_sjw_necklace.jpg"
+    },
+    {
+      "element": "sjw_skills",
+      "owner": "sjw",
+      "slot": "skill_2",
+      "best_id": "rune--frozen-flow",
+      "score": 3.778,
+      "crop": "data/builds/2026-12-24/gb/_crops/gb-2026-12-24-qKZfD0KWuQY-1_sjw_skills_sjw_skill_2.jpg"
+    },
+    {
+      "element": "sjw_skills",
+      "owner": "sjw",
+      "slot": "skill_1",
+      "best_id": "rune--veiled-strike",
+      "score": 4.118,
+      "crop": "data/builds/2026-12-24/gb/_crops/gb-2026-12-24-qKZfD0KWuQY-1_sjw_skills_sjw_skill_1.jpg"
+    },
+    {
+      "element": "sjw_skills",
+      "owner": "sjw",
+      "slot": "qte_1",
+      "best_id": "qte--eviction",
+      "score": 0.695,
+      "crop": "data/builds/2026-12-24/gb/_crops/gb-2026-12-24-qKZfD0KWuQY-1_sjw_skills_sjw_qte_1.jpg"
+    },
+    {
+      "element": "blessings",
+      "owner": "sjw",
+      "slot": 4,
+      "best_id": "do-or-die",
+      "score": 0.521,
+      "crop": "data/builds/2026-12-24/gb/_crops/gb-2026-12-24-qKZfD0KWuQY-1_blessings_sjw_4.jpg"
+    }
+  ],
   "attendus": {
     "sjw": true,
     "sjw_weapons": true,
@@ -521,12 +829,15 @@
   },
   "plafonds": [],
   "erreurs": [],
-  "notes": "ligne non classée (score provisoire); images gb/personnages absentes; images gb/artefacts absentes; images gb/competences absentes; images gb/benedictions absentes; zones gb/noyaux non définies; composition non filmée; images de composition non disponibles",
+  "notes": "ligne non classée (score provisoire); zones gb/noyaux non définies; compétence qte_1 : famille qte-death: plusieurs icônes de même élément; compétences de SJW non lues (méthode en cours); reconnaissance faible : sjw_artifacts; reconnaissance faible : sjw_skills; reconnaissance faible : blessings",
   "sources": [
     {
       "type": "video",
-      "video_id": "NegKacCDl98",
-      "t": null
+      "video_id": "qKZfD0KWuQY",
+      "t": [
+        218,
+        512
+      ]
     }
   ],
   "dossier": "gb"

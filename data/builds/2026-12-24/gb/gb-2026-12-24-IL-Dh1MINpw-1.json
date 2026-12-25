@@ -6,16 +6,16 @@
   "mode": "gb",
   "gate": null,
   "hunter_mode": null,
-  "rank": null,
-  "line_provisional": true,
-  "provisional_rank": 7,
+  "rank": 6,
+  "line_provisional": false,
+  "provisional_rank": null,
   "player": "SNG",
   "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
   "video_id": "IL-Dh1MINpw",
-  "t_result": null,
+  "t_result": 213,
   "t_composition": null,
   "team": null,
-  "element": null,
+  "element": "water",
   "rules": {
     "week": "2026-12-24",
     "sjw": true,
@@ -25,7 +25,7 @@
     "successor": true
   },
   "status": "pas_de_build",
-  "confidence": "a_verifier",
+  "confidence": "sur",
   "sjw": null,
   "hunters": [
     {
@@ -521,7 +521,7 @@
   },
   "plafonds": [],
   "erreurs": [],
-  "notes": "ligne non classée (score provisoire); images gb/personnages absentes; images gb/artefacts absentes; images gb/competences absentes; images gb/benedictions absentes; zones gb/noyaux non définies; composition non filmée; images de composition non disponibles",
+  "notes": "images gb/personnages absentes; images gb/artefacts absentes; images gb/competences absentes; images gb/benedictions absentes; zones gb/noyaux non définies; composition non filmée; images de composition non disponibles",
   "sources": [
     {
       "type": "video",
