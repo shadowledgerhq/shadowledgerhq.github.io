@@ -45,6 +45,10 @@ def _chasseurs_results(png, texte, config, meta, lectures):
         from PIL import Image
         with Image.open(png) as im:
             img = im.convert("RGB").copy()
+        if img.height > img.width * 1.25:       # 25/12 (Zefir) : Short vertical, jeu 16:9 au centre
+            bande = round(img.width * 9 / 16)
+            haut = (img.height - bande) // 2
+            img = img.crop((0, haut, img.width, haut + bande)).resize((1920, 1080))
         if bandes_noires.cadre_utile(img) or format_large.est_large(*img.size):
             return                  # 06/12 : bandes noires, portraits hors de leurs zones : aucun chasseur reconnu (jamais deviné)
         succ = ocr_ecrans.mise_en_page_results(texte, config) == "successeur"
@@ -148,6 +152,23 @@ def _zones_etroites(zones, k):
             for nom, z in zones.items()}
 
 
+def _bande_centrale(png):
+    """PNG 1920x1080 de la bande 16:9 centrale d'une image verticale, ou None (OpenCV absent, image illisible)."""
+    try:
+        import cv2
+    except ImportError:
+        return None
+    img = cv2.imread(str(png))
+    if img is None:
+        return None
+    h, w = img.shape[:2]
+    bande = round(w * 9 / 16)
+    haut = (h - bande) // 2
+    sortie = f"{png}.centre.png"
+    cv2.imwrite(sortie, cv2.resize(img[haut:haut + bande], (1920, 1080), interpolation=cv2.INTER_CUBIC))
+    return sortie
+
+
 def lire_zones_results(outils, png, config, type_ecran="gb_results", texte=None, langues=None):
     """v13-v15 : écran Results (reconnu, même en animation) ou Personal Record du salon : lecture de zones ciblées,
     recadrées et agrandies, en FRACTIONS de l'image, jamais en pixels (`config.gb.zones` pour le Results : boss,
@@ -161,6 +182,15 @@ def lire_zones_results(outils, png, config, type_ecran="gb_results", texte=None,
         zones.update({k: v for k, v in (gb_cfg.get("zones_successeur") or {}).items() if isinstance(v, list)})
     taille = outils.dimensions(png)
     ratio = taille[0] / taille[1] if taille and taille[1] else None
+    if ratio and ratio < 0.8 and type_ecran in RESULTATS_TYPES:
+        # 25/12 (Zefir NegKacCDl98, Short 1080x1920) : le jeu 16:9 est au centre, le haut et le bas sont la vidéo floutée (pas des
+        # bandes noires) : la bande centrale est découpée, agrandie en 1920x1080 et lue comme un Results normal
+        recadre = _bande_centrale(png)
+        if recadre:
+            try:
+                return lire_zones_results(outils, recadre, config, type_ecran, texte, langues)
+            finally:
+                Path(recadre).unlink(missing_ok=True)
     if ratio and 1.70 <= ratio < 16 / 9 - gb_cfg.get("format_tolerance", 0.02) and type_ecran in RESULTATS_TYPES:
         # 24/12 (mTG81dHwgjM, 1256x720) : un peu moins large que 16:9, l'interface est mise à l'échelle sur la LARGEUR : colonne de
         # gauche ancrée en haut, bloc Final Score / Rage Count ancré en bas
@@ -464,6 +494,7 @@ def lire_results_gb(vid, meta, outils, config, chemin, tmp, t0, duree_s, langs, 
     if fenetre <= 0:
         return [], 0, None, int(t0)
     st, n, trouve, dernier, lectures, zones_lues = {"candidates": 0, "lentes": 0}, 0, None if cherche else t0, int(t0), [], 0
+    popup, nets = None, []      # dernier t sous « Rage Rewards » ; t des écrans Results sans popup
     for t, png in outils.images(chemin, [(int(t0), fenetre, pas)], tmp, prefixe=f"r{int(t0)}_"):
         if (trouve is None and t > t0 + cherche_s) or (trouve is not None and t > trouve + cap):
             Path(png).unlink(missing_ok=True)
@@ -472,6 +503,10 @@ def lire_results_gb(vid, meta, outils, config, chemin, tmp, t0, duree_s, langs, 
         texte = _ocr_image(outils, png, langs, cfg, st, complet=True)
         _garder(ocr_debug, vid, "recherche", t, texte, png)
         type_ecran = ocr_ecrans.detecter(texte)
+        if "rage rewards" in (texte or "").lower() and type_ecran in RESULTATS_TYPES:
+            popup = t
+        elif type_ecran in RESULTATS_TYPES:
+            nets.append(t)
         if trouve is None and type_ecran in RESULTATS_TYPES:
             trouve = t
             journal(f"  écran Results trouvé à {t} s")
@@ -486,6 +521,27 @@ def lire_results_gb(vid, meta, outils, config, chemin, tmp, t0, duree_s, langs, 
                      if _est_results_gb(l) or (l["mode"] == "gb" and l["score_source"] == "record")      # + Personal Record du salon
                      or (l.get("detail") or {}).get("ecran") == "combat_sans_chrono"]                     # + HUD au chrono illisible (SPEC v19)
         Path(png).unlink(missing_ok=True)
+    if popup is not None and not any(x > popup for x in nets):
+        # 25/12 (Yuta IxSH6hHvgnM) : la popup est fermée et l'écran quitté en moins de 2 s : à 1 image/s l'écran net n'est jamais vu.
+        # On relit les 3 secondes qui suivent à 2 images/s
+        faits = set()
+        for t_img, png in outils.images(chemin, [(popup + 0.5, 3, 0.5)], tmp, prefixe=f"rn{int(popup)}_"):
+            t = int(t_img)                  # `t` reste entier partout ; une seule image nette comptée par seconde
+            if t in faits:
+                Path(png).unlink(missing_ok=True)
+                continue
+            n += 1
+            texte = _ocr_image(outils, png, langs, cfg, st, complet=True)
+            _garder(ocr_debug, vid, "recherche", t, texte, png)
+            type_ecran = ocr_ecrans.detecter(texte)
+            if type_ecran in RESULTATS_TYPES and "rage rewards" not in texte.lower():
+                zones = lire_zones_results(outils, png, config, type_ecran, texte, langs)
+                ls = ocr_ecrans.lectures_depuis_texte(texte, meta, config, source, t, zones)
+                _elements_hud(png, config, ls)
+                _chasseurs_results(png, texte, config, meta, ls)
+                lectures += [l for l in ls if _est_results_gb(l)]
+                faits.add(t)
+            Path(png).unlink(missing_ok=True)
     if trouve is None:
         journal(f"  écran Results non trouvé entre {int(t0)} et {dernier} s")
     else:

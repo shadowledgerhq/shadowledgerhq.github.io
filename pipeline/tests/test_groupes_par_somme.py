@@ -1,3 +1,5 @@
+import pytest
+
 import gb
 import pc_lecture
 
@@ -27,3 +29,14 @@ def test_rien_sans_egalite_exacte():
 def test_zones_image_un_peu_moins_large_que_16_9():
     z = pc_lecture._zones_etroites({"joueur": [0.1, 0.2, 0.1, 0.1], "final": [0.3, 0.9, 0.2, 0.05]}, 0.98)
     assert z["joueur"][1] < 0.2 and z["final"][1] > 0.9 - 0.01
+
+
+def test_bande_centrale_d_un_short_vertical(tmp_path):
+    cv2 = pytest.importorskip("cv2")
+    np = pytest.importorskip("numpy")
+    img = np.zeros((1920, 1080, 3), np.uint8)
+    img[656:1264] = 255
+    f = tmp_path / "a.png"
+    cv2.imwrite(str(f), img)
+    sortie = cv2.imread(pc_lecture._bande_centrale(f))
+    assert sortie.shape[:2] == (1080, 1920) and sortie.mean() > 250

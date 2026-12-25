@@ -62,6 +62,7 @@
   "relectures_manuelles": {
     "_doc": "SPEC v39 §4 et v40 §8 : relectures demandées par la discussion 1, UNE FOIS par version (`processed[vid].relecture_manuelle`). `tris` : tris à refaire ; `forcer_tri4` : tri 4 complet même au-delà de `pc.images.max_minutes` et sans décision « actualités » ; `leve_rejet` : remise en_cours d'une vidéo rejetée (retirée de data/rejected) ; `dernier` : traitée après toutes les autres, jamais comptée dans « Top 10 couvert ».",
     "version": 19,
+    "_v25": "25/12 : IxSH6hHvgnM, écran net visible moins de 2 s après la popup Rage Rewards (vers 220 s) : relu à 2 images/s",
     "_v24": "24/12 : IxSH6hHvgnM (Yuta), écran Results visible sur les planches vers 212-225 s (203 RC, popup Rage Rewards) mais jamais lu : balayage de 195 à 245 s",
     "_v23": "24/12 : jPHESmPiuXQ, combat Ténèbres vu à 450-500 s après les 2 écrans Results (170 puis 173 RC, équipe Lumière) et aucun écran après : balayage de 405 à 864 s",
     "_v22": "24/12 : ZgvjmzmerXE, écran Results lu (213 RC) puis jeté : RC hors courbe (attendu 211) alors que le titre dit 213",
@@ -113,7 +114,7 @@
     {"id": "IgudiMPVIKc", "semaine": "2026-12-17", "tris": [3, 4], "vague": 3, "version": 20},
     {"id": "ZgvjmzmerXE", "semaine": "2026-12-17", "tris": [3, 4], "version": 22},
     {"id": "jPHESmPiuXQ", "semaine": "2026-12-17", "tris": [3, 4], "version": 23, "fenetres": [[405, 864]]},
-    {"id": "IxSH6hHvgnM", "semaine": "2026-12-24", "tris": [3, 4], "version": 24, "fenetres": [[195, 245]]}
+    {"id": "IxSH6hHvgnM", "semaine": "2026-12-24", "tris": [3, 4], "version": 25, "fenetres": [[214, 228]]}
   ]
   },
   "poc": {"_doc": "Titre citant un autre mode (mode à 4 chasseurs contre Igris/Kargalgan, notes Netmarble db/netmarble_notes.json) : note + contradiction, jamais un rejet sur le titre seul.", "autres_modes_titre": ["deep containment zone"]},

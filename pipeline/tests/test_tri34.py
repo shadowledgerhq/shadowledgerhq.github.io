@@ -148,9 +148,9 @@ class OutilsImages:
         if "#" in png:
             base, zone = png.split("#")
             vid, t = base.split("@")
-            return self.zones.get((vid, int(t)), {}).get(zone, "")
+            return self.zones.get((vid, int(float(t))), {}).get(zone, "")
         vid, t = png.split("@")
-        return self.textes.get(vid, {}).get(int(t), "")
+        return self.textes.get(vid, {}).get(int(float(t)), "")
 
 
 def test_passage_images_suffisant_puis_gel():
@@ -560,7 +560,7 @@ def test_v13_cas_lGDbzyIJcjY_de_bout_en_bout():
                 if "#" in png:
                     base, zone = png.split("#")
                     vid, t = base.split("@")
-                    return self.zones.get((vid, int(t)), {}).get(zone, "")
+                    return self.zones.get((vid, int(float(t))), {}).get(zone, "")
                 return super().ocr(png, langues, psm, timeout)
         HUD_FIN = HUD_238.replace("1593,669,209", "1596,246,179")
         o = Faux({"a": {228: HUD_228, 238: HUD_FIN, 252: RESULTS_252}})
@@ -572,7 +572,7 @@ def test_v13_cas_lGDbzyIJcjY_de_bout_en_bout():
         r0 = bil["resultats"][0]
         assert r0["rage_count"] == 19 and r0["final_score"] == 1601097999 and r0["hud_points"] == 1596246179
         assert r0["ecart_hud_final_pct"] == round((1601097999 - 1596246179) / 1596246179 * 100, 3)
-        assert [a[2] for a in o.appels if a[0] == "img" and a[3] != "f" and not a[3].startswith("h")] == [((252, 2, 1),), ((222, 30, 1),)]   # 10/12 : HUD amont aussi lu quand < 2 images HUD donnent l'élément
+        assert [a[2] for a in o.appels if a[0] == "img" and a[3] != "f" and not a[3].startswith("h")] == [((252, 2, 1),), ((253.5, 3, 0.5),), ((222, 30, 1),)]   # 25/12 : relecture après la popup ; 10/12 : HUD amont aussi lu quand < 2 images HUD donnent l'élément
         assert [a[2] for a in o.appels if a[0] == "img" and a[3].startswith("h")] == [((239, 2, 1),)]       # v21 : 2 images après le HUD de fin (chrono 1.00 s)
         lec = [l for l in d.lectures(SEM) if l["video_id"] == "a" and l["mode"] == "gb" and l.get("score") is not None]
         assert len(lec) == 1
@@ -633,7 +633,7 @@ def _cas_v28(rc_titre=None):
                 if "#" in png:
                     base, zone = png.split("#")
                     vid, t = base.split("@")
-                    return self.zones.get((vid, int(t)), {}).get(zone, "")
+                    return self.zones.get((vid, int(float(t))), {}).get(zone, "")
                 return super().ocr(png, langues, psm, timeout)
         HUD_FIN = HUD_238.replace("1593,669,209", "1596,246,179")
         o = Faux({"a": {252: RESULTS_252}})
