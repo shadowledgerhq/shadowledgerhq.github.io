@@ -75,7 +75,17 @@ def relire_video(outils, vid, meta, lectures, config, dossier, neuves=None):
                 continue
             l = {**l, "detail": {**d, "par_t": reste}}
         base.append(l)
-    return ocr_ecrans.fusionner_results(base + neuves, config)
+    return garder_les_sures(anciennes, ocr_ecrans.fusionner_results(base + neuves, config))
+
+
+def _sures(lectures):
+    return {(l.get("score"), l.get("damage")) for l in lectures if pc_lecture._est_results_gb(l) and l.get("confidence") == "sur"}
+
+
+def garder_les_sures(avant, apres):
+    """25/12 (RaidenShadow sbOEhAEoOFM) : le PC avait lu 164 RC sûr sur 4 images ; la relecture hors ligne des JPEG archivés a lu 184 sur
+    3 d'entre elles (popup de récompense) et l'a remplacé. Une relecture ne défait JAMAIS une lecture sûre : (RC, dégâts) doivent survivre."""
+    return apres if _sures(avant) <= _sures(apres) else avant
 
 
 def images_bot(dossier, vid):
