@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-26 00:15 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-26 00:18 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -16,15 +16,13 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 - Résumé GB : NM4usogdiw4 · aucun Results lu · pas classée
 
-- Quota : 1769 unités
-- Ce passage : 16 vidéo(s) nouvelle(s), 1 rejetée(s), 1 score(s) provisoire(s)
 - Semaine : 37 en cours (dont 34 pour le PC), 20 terminée(s), 44 rejetée(s)
 - Classements : bot 6, gb 13, poc 3
 
 ## À vérifier (8)
 - bot · Keos · 26.0 · Rq2FuYFvhEo · score provisoire (titre) : 26 Seconds; chrono incomplet : rang prudent; boss non contrôlé
 - bot · 리히온 · 33.0 · vr_GWhoQ3NU · score provisoire (titre) : 33초; chrono incomplet : rang prudent; boss non contrôlé
-- gb · Willian · 425 · -wqIHv7OzyE · rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 240297862988786 (1 combinaison exacte); lecture fusionnée (5 images); RC cohérent avec les dégâts (attendu ≈ 221); contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 1 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); contrôle sans Hunter Rank : Player's Score illisible; RC cohérent avec les dégâts (attendu ≈ 204); run 2/2 (RC 204) : promu sûr (preuves convergentes v54) : RC 204 = titre/description + RC lu à l'écran (1 image(s)) + courbe RC/dégâts (attendu ≈ 204) ; ligne à vérifier car l'autre run n'est pas confirmée; groupes distingués par le titre (Dark / Water); à vérifier : dégâts exacts manquants run 2/2 (RC 204) : Final Score lu (1 image) sans somme de contrôle (Player's Score illisible)
+- gb · Willian · 425 · -wqIHv7OzyE · rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 240297862988786 (1 combinaison exacte); lecture fusionnée (5 images); RC cohérent avec les dégâts (attendu ≈ 221); contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 1 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); contrôle sans Hunter Rank : Player's Score illisible; RC cohérent avec les dégâts (attendu ≈ 204); run 2/2 (RC 204) : promu sûr (preuves convergentes v54) : RC 204 = titre/description + RC lu à l'écran (1 image(s)) + courbe RC/dégâts (attendu ≈ 204) ; ligne à vérifier car l'autre run n'est pas confirmée; élément associé titre + chasseurs; à vérifier : dégâts exacts manquants run 2/2 (RC 204) : Final Score lu (1 image) sans somme de contrôle (Player's Score illisible)
 - gb · Arise Nexus · 199 · gddIP437qdg · écart OCR zone/image : player_score; final_score relu par gabarits de chiffres; rage_count relu par gabarits de chiffres; écart OCR zone/image : rage_count; Final Score implausible écarté : 80134385953423; somme exacte par gabarits de chiffres : Final Score 80134385953423 (1 combinaison exacte); lecture fusionnée (7 images); RC cohérent avec les dégâts (attendu ≈ 199); groupe 1 d'après le Personal Record (RC égal); élément du titre contredit par l'écran; autre semaine probable : élément fire hors des faiblesses du boss (dark / water); une seule run
 - gb · AriseOnHunt · 184 · WZO9bMXbLTQ · score provisoire (titre) : RC 184; une seule run trouvée
 - gb · Zefir  · 172 · NegKacCDl98 · final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 17504986484720 (1 combinaison exacte); lecture fusionnée (7 images); boss non contrôlé; RC cohérent avec les dégâts (attendu ≈ 172); groupes inconnus : 2e run non additionnée (172, NM4usogdiw4); une seule run; à vérifier : élément de la run non identifié

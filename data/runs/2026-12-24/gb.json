@@ -470,7 +470,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 240297862988786 (1 combinaison exacte); lecture fusionnée (5 images); RC cohérent avec les dégâts (attendu ≈ 221); contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 1 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); contrôle sans Hunter Rank : Player's Score illisible; RC cohérent avec les dégâts (attendu ≈ 204); run 2/2 (RC 204) : promu sûr (preuves convergentes v54) : RC 204 = titre/description + RC lu à l'écran (1 image(s)) + courbe RC/dégâts (attendu ≈ 204) ; ligne à vérifier car l'autre run n'est pas confirmée; groupes distingués par le titre (Dark / Water); à vérifier : dégâts exacts manquants run 2/2 (RC 204) : Final Score lu (1 image) sans somme de contrôle (Player's Score illisible)",
+    "notes": "rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 240297862988786 (1 combinaison exacte); lecture fusionnée (5 images); RC cohérent avec les dégâts (attendu ≈ 221); contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 1 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); contrôle sans Hunter Rank : Player's Score illisible; RC cohérent avec les dégâts (attendu ≈ 204); run 2/2 (RC 204) : promu sûr (preuves convergentes v54) : RC 204 = titre/description + RC lu à l'écran (1 image(s)) + courbe RC/dégâts (attendu ≈ 204) ; ligne à vérifier car l'autre run n'est pas confirmée; élément associé titre + chasseurs; à vérifier : dégâts exacts manquants run 2/2 (RC 204) : Final Score lu (1 image) sans somme de contrôle (Player's Score illisible)",
     "runs_detail": [
       {
         "video_id": "-wqIHv7OzyE",
@@ -485,8 +485,8 @@
         "damage_lu": true,
         "damage_images": 5,
         "element": "dark",
-        "element_source": "titre",
-        "hud_rage_count": 170
+        "element_source": "titre+ecran",
+        "hud_rage_count": 192
       },
       {
         "video_id": "-wqIHv7OzyE",
@@ -501,7 +501,7 @@
         "damage_lu": true,
         "damage_images": 1,
         "element": "water",
-        "element_source": "titre"
+        "element_source": "titre+ecran"
       }
     ]
   },
