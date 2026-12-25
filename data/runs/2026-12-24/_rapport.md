@@ -16,10 +16,13 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 - Résumé GB : NM4usogdiw4 · aucun Results lu · pas classée
 
-- Semaine : 21 en cours (dont 18 pour le PC), 20 terminée(s), 43 rejetée(s)
-- Classements : bot 5, gb 13, poc 3
+- Quota : 1769 unités
+- Ce passage : 16 vidéo(s) nouvelle(s), 1 rejetée(s), 1 score(s) provisoire(s)
+- Semaine : 37 en cours (dont 34 pour le PC), 20 terminée(s), 44 rejetée(s)
+- Classements : bot 6, gb 13, poc 3
 
-## À vérifier (7)
+## À vérifier (8)
+- bot · Keos · 26.0 · Rq2FuYFvhEo · score provisoire (titre) : 26 Seconds; chrono incomplet : rang prudent; boss non contrôlé
 - bot · 리히온 · 33.0 · vr_GWhoQ3NU · score provisoire (titre) : 33초; chrono incomplet : rang prudent; boss non contrôlé
 - gb · Willian · 425 · -wqIHv7OzyE · rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 240297862988786 (1 combinaison exacte); lecture fusionnée (5 images); RC cohérent avec les dégâts (attendu ≈ 221); contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 1 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); contrôle sans Hunter Rank : Player's Score illisible; RC cohérent avec les dégâts (attendu ≈ 204); run 2/2 (RC 204) : promu sûr (preuves convergentes v54) : RC 204 = titre/description + RC lu à l'écran (1 image(s)) + courbe RC/dégâts (attendu ≈ 204) ; ligne à vérifier car l'autre run n'est pas confirmée; groupes distingués par le titre (Dark / Water); à vérifier : dégâts exacts manquants run 2/2 (RC 204) : Final Score lu (1 image) sans somme de contrôle (Player's Score illisible)
 - gb · Arise Nexus · 199 · gddIP437qdg · écart OCR zone/image : player_score; final_score relu par gabarits de chiffres; rage_count relu par gabarits de chiffres; écart OCR zone/image : rage_count; Final Score implausible écarté : 80134385953423; somme exacte par gabarits de chiffres : Final Score 80134385953423 (1 combinaison exacte); lecture fusionnée (7 images); RC cohérent avec les dégâts (attendu ≈ 199); groupe 1 d'après le Personal Record (RC égal); élément du titre contredit par l'écran; autre semaine probable : élément fire hors des faiblesses du boss (dark / water); une seule run
