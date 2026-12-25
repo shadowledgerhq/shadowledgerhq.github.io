@@ -13,7 +13,7 @@ _Mis à jour le 25/12 14:01 (Paris). Page automatique : ne pas modifier. Guide :
   - YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
 
 ## pc lycée (renfort)
-- Dernière activité : 25/12 13:21 (il y a 39 min)
+- Dernière activité : 25/12 13:21 (il y a 40 min)
 - Prochain passage attendu : 25/12 15:00 (Paris)
 - Dernier passage : début 25/12 13:10, fin 25/12 13:21 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 10 ; lues 0 ; écartées sans téléchargement 1 ; prises par un autre PC 1
@@ -21,10 +21,10 @@ _Mis à jour le 25/12 14:01 (Paris). Page automatique : ne pas modifier. Guide :
   - YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
 
 ## pc boulot (renfort)
-- Dernière activité : 25/12 14:00 (il y a 0 min)
+- Dernière activité : 25/12 14:00 (il y a 1 min)
 - Prochain passage attendu : 25/12 16:00 (Paris)
 - Dernier passage : début 25/12 14:00, fin 25/12 14:00 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 1 ; lues 0 ; prises par un autre PC 1 — rien lu : 1 vidéo(s) déjà prises par un autre PC
+- Vidéos : file vue au départ 19 ; lues 0 ; écartées sans téléchargement 1 ; prises par un autre PC 1
 - Erreurs du dernier passage :
   - YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
 
