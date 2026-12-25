@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-25 14:08 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-25 14:27 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -23,7 +23,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Classements : bot 3, gb 9, poc 1
 
 ## À vérifier (3)
-- bot · 리히온 · 33.0 · vr_GWhoQ3NU · score provisoire (titre) : 33초; titre/miniature en désaccord; chrono incomplet : rang prudent; boss non contrôlé
+- bot · 리히온 · 33.0 · vr_GWhoQ3NU · score provisoire (titre) : 33초; chrono incomplet : rang prudent; boss non contrôlé
 - gb · Willian · 221 · -wqIHv7OzyE · rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 240297862988786 (1 combinaison exacte); lecture fusionnée (5 images); RC cohérent avec les dégâts (attendu ≈ 221); une seule run; à vérifier : élément de la run non identifié; à vérifier : 2 runs annoncées, 1 seule lue (chapitres : Ténèbres / Eau ; titre : Ténèbres / Eau)
 - gb · Zefir  · 172 · NegKacCDl98 · final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 17504986484720 (1 combinaison exacte); lecture fusionnée (7 images); boss non contrôlé; RC cohérent avec les dégâts (attendu ≈ 172); une seule run; à vérifier : élément de la run non identifié
 
