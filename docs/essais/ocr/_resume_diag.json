@@ -1,50 +1,89 @@
 {
  "semaine": "2026-12-24",
  "alertes": [
-  "disque : 3.4 Go libres (alerte sous 15 Go) ; purge auto : logs/ocr : 258 élément(s), 0.23 Go ; cache vidéos (urgence) : 1 élément(s), 0.08 Go ; hors dépôt : mises à jour Windows 19.0 Go, fichier d'échange 9.0 Go, Firefox 0.2 Go",
-  "10 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
+  "3 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
   "régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s",
-  "10 vidéo(s) reportée(s) pour les images (limite 25)",
-  "NM4usogdiw4 : libellés ru inconnus ou écran Results absent (langue ru gérée) (aucun écran GB reconnu)"
+  "16 vidéo(s) reportée(s) pour les images (limite 25)"
  ],
- "lectures": [],
+ "lectures": [
+  {
+   "video_id": "64FnN1OZYRk",
+   "channel_id": "UCWOEmw563xHM0ZUlzZlG30A",
+   "channel_title": "LIT",
+   "published_at": "2026-12-25T06:04:13Z",
+   "lang": "en-US",
+   "mode": "bot",
+   "regles": 22,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": null,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 56,
+   "stage": null,
+   "team": null,
+   "score": 24.904,
+   "score_source": "debut-fin",
+   "exact": true,
+   "confidence": "sur",
+   "detail": {
+    "phases": [
+     9.422,
+     16.615,
+     24.904
+    ],
+    "play_time": 24,
+    "armes_sjw_vides": false,
+    "v27": true,
+    "v27_sur": true,
+    "par_t": [
+     56,
+     58
+    ]
+   },
+   "notes": [
+    "boss non contrôlé"
+   ]
+  }
+ ],
  "processed": {
-  "NM4usogdiw4": {
+  "64FnN1OZYRk": {
    "week": "2026-12-24",
-   "channel_id": "UCpO5zo-sI9gOFRN-kva5NmQ",
-   "published_at": "2026-12-24T15:03:21Z",
-   "first_seen": "2026-12-24",
+   "channel_id": "UCWOEmw563xHM0ZUlzZlG30A",
+   "published_at": "2026-12-25T06:04:13Z",
+   "first_seen": "2026-12-25",
    "updated_at": "2026-12-25",
-   "last_tri": 4,
-   "status": "en_cours",
+   "last_tri": 3,
+   "status": "termine",
    "modes": [
-    "gb"
+    "bot"
    ],
    "pc_needed": false,
    "regles": 22,
    "pc": {
+    "sous_titres": "inutile",
     "tri2": "fait",
     "image_taille": [
      1920,
      1080
     ],
+    "ecran_jeu": true,
     "hud_suite": [],
     "bot_suite": [],
     "palier_suite": [],
     "results_lus": [],
-    "fin_dense": true,
-    "balayage": true,
     "hud_amont": [],
     "tri3": "fait",
     "date": "2026-12-25",
-    "tri4": "fait",
-    "libelles_inconnus": "ru"
-   },
-   "relecture": "2026-12-24"
+    "tri4": "inutile",
+    "rotation": "fait",
+    "rotation_version": 11
+   }
   }
  },
  "fichiers_logs_ocr": [
-  "NM4usogdiw4_tri4_160_gb_combat_incertain.txt"
+  "64FnN1OZYRk_tri3_56_bot.txt",
+  "64FnN1OZYRk_tri3_58_bot.txt"
  ],
  "textes_recherche": {}
 }
