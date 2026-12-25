@@ -106,6 +106,31 @@
     ]
   },
   {
+    "video_id": "Rq2FuYFvhEo",
+    "channel_id": "UCjHQXaVhgDfEYtZ_FgMhmUw",
+    "channel_title": "Keos",
+    "published_at": "2026-12-25T17:20:41Z",
+    "lang": "en",
+    "mode": "bot",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": null,
+    "stage": null,
+    "team": null,
+    "score": 26.0,
+    "score_source": "titre",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {},
+    "notes": [
+      "score provisoire (titre) : 26 Seconds"
+    ]
+  },
+  {
     "video_id": "vr_GWhoQ3NU",
     "channel_id": "UCXTmMgefIJnkOksH7acBrXQ",
     "channel_title": "리히온",
@@ -5243,46 +5268,6 @@
     ]
   },
   {
-    "video_id": "vcY4EsrspDI",
-    "channel_id": "UCYNsWXOKkyjkkm-pFvt0vAQ",
-    "channel_title": "aaaaaaaaaaaa",
-    "published_at": "2026-12-25T11:57:01Z",
-    "lang": "ja",
-    "mode": "bot",
-    "regles": 22,
-    "bot_season_week": "S21-2",
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 50,
-    "stage": null,
-    "team": null,
-    "score": 22.029,
-    "score_source": "video-complete",
-    "exact": true,
-    "confidence": "sur",
-    "detail": {
-      "phases": [
-        8.192,
-        15.375,
-        22.029
-      ],
-      "play_time": 22,
-      "armes_sjw_vides": false,
-      "v27": true,
-      "v27_sur": true,
-      "par_t": [
-        50,
-        53,
-        54
-      ]
-    },
-    "notes": [
-      "boss non contrôlé"
-    ]
-  },
-  {
     "video_id": "-wqIHv7OzyE",
     "channel_id": "UCkLBHBaIjBkSPu2M45s0LsA",
     "channel_title": "Willian",
@@ -7944,28 +7929,43 @@
     ]
   },
   {
-    "video_id": "Rq2FuYFvhEo",
-    "channel_id": "UCjHQXaVhgDfEYtZ_FgMhmUw",
-    "channel_title": "Keos",
-    "published_at": "2026-12-25T17:20:41Z",
-    "lang": "en",
+    "video_id": "vcY4EsrspDI",
+    "channel_id": "UCYNsWXOKkyjkkm-pFvt0vAQ",
+    "channel_title": "aaaaaaaaaaaa",
+    "published_at": "2026-12-25T11:57:01Z",
+    "lang": "ja",
     "mode": "bot",
     "regles": 22,
-    "bot_season_week": null,
+    "bot_season_week": "S21-2",
     "player_ingame": null,
     "damage": null,
     "gate": null,
     "hunter_mode": null,
-    "t": null,
+    "t": 50,
     "stage": null,
     "team": null,
-    "score": 26.0,
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {},
+    "score": 22.029,
+    "score_source": "video-complete",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "phases": [
+        8.192,
+        15.375,
+        22.029
+      ],
+      "play_time": 22,
+      "armes_sjw_vides": false,
+      "v27": true,
+      "v27_sur": true,
+      "par_t": [
+        50,
+        53,
+        54
+      ]
+    },
     "notes": [
-      "score provisoire (titre) : 26 Seconds"
+      "boss non contrôlé"
     ]
   }
 ]
