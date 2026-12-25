@@ -1,10 +1,38 @@
 [
   {
-    "video_id": "NegKacCDl98",
-    "channel_id": "UCpO5zo-sI9gOFRN-kva5NmQ",
-    "channel_title": "Zefir ",
-    "published_at": "2026-12-24T15:32:18Z",
-    "lang": "ru",
+    "video_id": "-wqIHv7OzyE",
+    "channel_id": "UCkLBHBaIjBkSPu2M45s0LsA",
+    "channel_title": "Willian",
+    "published_at": "2026-12-24T22:19:29Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 245000000000000,
+    "gate": null,
+    "hunter_mode": null,
+    "t": null,
+    "stage": null,
+    "team": null,
+    "score": 222,
+    "score_source": "titre",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "damage_exact": false
+    },
+    "notes": [
+      "score provisoire (titre) : 222RC",
+      "autres candidats : RC 245, 204RC, RC 104"
+    ]
+  },
+  {
+    "video_id": "IL-Dh1MINpw",
+    "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
+    "channel_title": "SNG",
+    "published_at": "2026-12-24T21:31:24Z",
+    "lang": "en",
     "mode": "gb",
     "regles": 22,
     "bot_season_week": null,
@@ -15,13 +43,67 @@
     "t": null,
     "stage": null,
     "team": null,
-    "score": 172,
+    "score": 192,
     "score_source": "titre",
     "exact": false,
     "confidence": "a_verifier",
     "detail": {},
     "notes": [
-      "score provisoire (titre) : 172 rc"
+      "score provisoire (titre) : RC: 192"
+    ]
+  },
+  {
+    "video_id": "vr_GWhoQ3NU",
+    "channel_id": "UCXTmMgefIJnkOksH7acBrXQ",
+    "channel_title": "리히온",
+    "published_at": "2026-12-24T23:15:26Z",
+    "lang": "ko",
+    "mode": "bot",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": null,
+    "stage": null,
+    "team": null,
+    "score": 33.0,
+    "score_source": "titre",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {},
+    "notes": [
+      "score provisoire (titre) : 33초"
+    ]
+  },
+  {
+    "video_id": "vr_GWhoQ3NU",
+    "channel_id": "UCXTmMgefIJnkOksH7acBrXQ",
+    "channel_title": "리히온",
+    "published_at": "2026-12-24T23:15:26Z",
+    "lang": "ko",
+    "mode": "bot",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": null,
+    "stage": null,
+    "team": null,
+    "score": 39.585,
+    "score_source": "miniature",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "texte_miniature": true,
+      "votes_miniature": 2,
+      "brut_miniature": "00:39.585"
+    },
+    "notes": [
+      "score provisoire (miniature) : 39.585"
     ]
   },
   {
@@ -341,7 +423,10 @@
         ]
       ],
       "t_debut": 6,
-      "t_fin": 12
+      "t_fin": 12,
+      "rc_texte": [
+        172
+      ]
     },
     "notes": [
       "final_score relu par gabarits de chiffres",
@@ -3643,68 +3728,6 @@
     "regles": 22,
     "bot_season_week": null,
     "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 237,
-    "stage": null,
-    "team": 1,
-    "score": 177,
-    "score_source": "record",
-    "exact": true,
-    "confidence": "sur",
-    "detail": {
-      "damage_exact": false,
-      "damage_step": null,
-      "total_score": 42784036575231,
-      "total_score_affiche": 42784036575231,
-      "total_rage_count": 351,
-      "challenge_count": 2,
-      "time_left": "6d"
-    },
-    "notes": []
-  },
-  {
-    "video_id": "nP3zgzBMcCE",
-    "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
-    "channel_title": "Eden(이든)",
-    "published_at": "2026-12-24T10:34:10Z",
-    "lang": "ko",
-    "mode": "gb",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": 19210000000000,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 237,
-    "stage": null,
-    "team": 2,
-    "score": 174,
-    "score_source": "record",
-    "exact": true,
-    "confidence": "sur",
-    "detail": {
-      "damage_exact": false,
-      "damage_step": 10000000000.0,
-      "total_score": 42784036575231,
-      "total_score_affiche": 42784036575231,
-      "total_rage_count": 351,
-      "challenge_count": 2,
-      "time_left": "6d"
-    },
-    "notes": []
-  },
-  {
-    "video_id": "nP3zgzBMcCE",
-    "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
-    "channel_title": "Eden(이든)",
-    "published_at": "2026-12-24T10:34:10Z",
-    "lang": "ko",
-    "mode": "gb",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
     "damage": 19214284839609,
     "gate": null,
     "hunter_mode": null,
@@ -4001,39 +4024,11 @@
     ]
   },
   {
-    "video_id": "-wqIHv7OzyE",
-    "channel_id": "UCkLBHBaIjBkSPu2M45s0LsA",
-    "channel_title": "Willian",
-    "published_at": "2026-12-24T22:19:29Z",
-    "lang": "en",
-    "mode": "gb",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": 245000000000000,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 222,
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "damage_exact": false
-    },
-    "notes": [
-      "score provisoire (titre) : 222RC",
-      "autres candidats : RC 245, 204RC, RC 104"
-    ]
-  },
-  {
-    "video_id": "IL-Dh1MINpw",
-    "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
-    "channel_title": "SNG",
-    "published_at": "2026-12-24T21:31:24Z",
-    "lang": "en",
+    "video_id": "nP3zgzBMcCE",
+    "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
+    "channel_title": "Eden(이든)",
+    "published_at": "2026-12-24T10:34:10Z",
+    "lang": "ko",
     "mode": "gb",
     "regles": 22,
     "bot_season_week": null,
@@ -4041,71 +4036,54 @@
     "damage": null,
     "gate": null,
     "hunter_mode": null,
-    "t": null,
+    "t": 237,
     "stage": null,
-    "team": null,
-    "score": 192,
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {},
-    "notes": [
-      "score provisoire (titre) : RC: 192"
-    ]
-  },
-  {
-    "video_id": "vr_GWhoQ3NU",
-    "channel_id": "UCXTmMgefIJnkOksH7acBrXQ",
-    "channel_title": "리히온",
-    "published_at": "2026-12-24T23:15:26Z",
-    "lang": "ko",
-    "mode": "bot",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 33.0,
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {},
-    "notes": [
-      "score provisoire (titre) : 33초"
-    ]
-  },
-  {
-    "video_id": "vr_GWhoQ3NU",
-    "channel_id": "UCXTmMgefIJnkOksH7acBrXQ",
-    "channel_title": "리히온",
-    "published_at": "2026-12-24T23:15:26Z",
-    "lang": "ko",
-    "mode": "bot",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 39.585,
-    "score_source": "miniature",
-    "exact": false,
-    "confidence": "a_verifier",
+    "team": 1,
+    "score": 177,
+    "score_source": "record",
+    "exact": true,
+    "confidence": "sur",
     "detail": {
-      "texte_miniature": true,
-      "votes_miniature": 2,
-      "brut_miniature": "00:39.585"
+      "damage_exact": false,
+      "damage_step": null,
+      "total_score": 42784036575231,
+      "total_score_affiche": 42784036575231,
+      "total_rage_count": 351,
+      "challenge_count": 2,
+      "time_left": "6d"
     },
-    "notes": [
-      "score provisoire (miniature) : 39.585"
-    ]
+    "notes": []
+  },
+  {
+    "video_id": "nP3zgzBMcCE",
+    "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
+    "channel_title": "Eden(이든)",
+    "published_at": "2026-12-24T10:34:10Z",
+    "lang": "ko",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 19210000000000,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 237,
+    "stage": null,
+    "team": 2,
+    "score": 174,
+    "score_source": "record",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": false,
+      "damage_step": 10000000000.0,
+      "total_score": 42784036575231,
+      "total_score_affiche": 42784036575231,
+      "total_rage_count": 351,
+      "challenge_count": 2,
+      "time_left": "6d"
+    },
+    "notes": []
   },
   {
     "video_id": "vr_GWhoQ3NU",
