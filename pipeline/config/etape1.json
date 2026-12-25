@@ -6,7 +6,7 @@
     "fire": ["Fire", "Feu", "Fogo", "Fuego", "火", "불", "화속성"],
     "water": ["Water", "Eau", "Água", "Agua", "水", "물", "수속성"],
     "wind": ["Wind", "Vent", "Vento", "Viento", "風", "바람", "풍속성"],
-    "dark": ["Dark", "Darck", "Ténèbres", "Trevas", "Oscuridad", "闇", "암흑", "암속성"]
+    "dark": ["Dark", "Darck", "Ténèbres", "Trevas", "Oscuridad", "闇", "暗", "암흑", "암속성"]
   },
   "elements_hud": {
     "_doc": "SPEC v31 §3.1 : élément de chaque chasseur lu sur la COULEUR du losange en haut à gauche de chaque portrait du panneau d'équipe du HUD de combat (colonne de droite, A팀/B팀). Zones en fractions (x, y, largeur, hauteur) d'une image 16:9, centrées sur (1725 ; 356 / 452 / 548) en 1920x1080 (capture MJ2iz5TFmvM_recherche_202). `teintes` : plages de teinte HSV en degrés ; `sat_min`/`val_min` : pixels vifs seulement ; `pixels_min` : en dessous, losange illisible (null). Teintes mesurées sur les HUD de docs/essais/ocr : fire ~0 (MJ2iz5TFmvM, T5dR6iJAn-Y), light ~44-52 (nh2D7xZ7dOQ, awb-GlVIa7Q, Oj_-5x6700s), wind ~87-120 (lGDbzyIJcjY) ; dark (violet) ~247-252 (qXP0zbsJjxw, semaine du 03/12 Feu + Ténèbres confirmée par Alexis le 05/12, titre « Trevas » de xwvJCnBHrqU lu au même endroit). Erreur du 05/12 : l'ancienne plage théorique water [190, 250] avalait le violet de Ténèbres (toutes les équipes Ténèbres du 03/12 lues « water »). water (bleu) JAMAIS VU sur une image : plage théorique, élément dans `non_calibres` -> lu None (illisible) tant qu'un HUD Eau confirmé n'a pas été mesuré. [water À CALIBRER]",

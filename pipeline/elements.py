@@ -152,11 +152,19 @@ def annoter(runs, titres, config, hunters, builds=None):
             el = element_par_score_du_titre(titres.get(vid, ""), libres[0], config)
             if el:
                 libres[0]["element"], libres[0]["element_source"] = el, "titre"
-        elif len(tit) == 2 and len(rs) == 2 and len(libres) == 1:
+        if len(tit) == 2 and len(rs) == 2 and len(libres) == 2:     # 25/12 (qKZfD0KWuQY « 水200+暗216RC ») : RC cité à côté d'un élément
+            for r in libres:
+                el = element_par_score_du_titre(titres.get(vid, ""), r, config)
+                if el:
+                    r["element"], r["element_source"] = el, "titre"
+            libres = [r for r in rs if r["element"] is None]
+            if len(libres) == 1 and rs[0]["element"] == rs[1]["element"]:
+                libres = []
+        if len(tit) == 2 and len(rs) == 2 and len(libres) == 1:
             connu = next(r["element"] for r in rs if r is not libres[0])
             if connu in tit:
                 libres[0]["element"] = next(e for e in tit if e != connu)
-                libres[0]["element_source"] = "titre+ecran"
+                libres[0]["element_source"] = "titre" if next(r for r in rs if r is not libres[0])["element_source"] == "titre" else "titre+ecran"
 
 
 NOTE_FAIBLESSE = "autre semaine probable : élément {el} hors des faiblesses du boss ({faibles})"
