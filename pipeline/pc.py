@@ -1854,14 +1854,15 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
         if ctx["arret"] or img_429:
             return
         processed, videos, lectures = d.processed(), d.videos(w), d.lectures(w)
+        depart = {fusion_pc.cle_lecture(l) for l in d.lectures(w)}       # 25/12 : repère les lectures arrivées pendant le passage
         lectures = [l for l in lectures if l not in a_remplacer[w]]
         etiquette = f" [{w}]" if len(semaines) > 1 else ""
 
         def sauver():
             if fusion_pc.reprendre_disque(processed, d.processed()):       # 06/12 : ajouts/relectures arrivés par git pendant le passage
                 journal("  processed.json : entrées ajoutées ou relues pendant le passage reprises du disque")
-            if fusion_pc.reprendre_lectures_disque(lectures, d.lectures(w), videos):       # 21/12 : lectures de texte des vidéos ajoutées pendant le passage
-                journal("  _lectures.json : lectures de vidéos ajoutées pendant le passage reprises du disque")
+            if fusion_pc.reprendre_lectures_disque(lectures, d.lectures(w), videos, depart):       # 21/12 et 25/12 : lectures arrivées pendant le passage
+                journal("  _lectures.json : lectures arrivées pendant le passage reprises du disque")
             d.ecrire(f"runs/{w}/_lectures.json", fusion_pc.garder_anciennes(lectures, a_remplacer[w]))
             d.ecrire("processed.json", processed)
 

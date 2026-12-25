@@ -39,6 +39,45 @@
     ]
   },
   {
+    "run_id": "bot-2026-12-24-vcY4EsrspDI",
+    "week": "2026-12-24",
+    "mode": "bot",
+    "channel_id": "UCYNsWXOKkyjkkm-pFvt0vAQ",
+    "player": "aaaaaaaaaaaa",
+    "channel": "aaaaaaaaaaaa",
+    "video_id": "vcY4EsrspDI",
+    "video_ids": [
+      "vcY4EsrspDI"
+    ],
+    "published_at": "2026-12-25T12:57:01+01:00",
+    "lang": "ja",
+    "score": {
+      "total": 22.029,
+      "runs": [
+        22.029
+      ],
+      "unit": "seconds"
+    },
+    "score_source": "video-complete",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 2,
+    "notes": "boss non contrôlé; semaine confirmée (titre)",
+    "bot_season_week": "S21-2",
+    "player_ingame": null,
+    "runs_detail": [
+      {
+        "video_id": "vcY4EsrspDI",
+        "published_at": "2026-12-25T12:57:01+01:00",
+        "t": 50,
+        "stage": null,
+        "team": null,
+        "score_source": "video-complete",
+        "exact": true
+      }
+    ]
+  },
+  {
     "run_id": "bot-2026-12-24-IbBF4KlPteg",
     "week": "2026-12-24",
     "mode": "bot",
@@ -61,7 +100,7 @@
     "score_source": "video-complete",
     "exact": true,
     "confidence": "sur",
-    "rank": 2,
+    "rank": 3,
     "notes": "boss non contrôlé; semaine confirmée (titre)",
     "bot_season_week": "S21-2",
     "player_ingame": null,
@@ -100,7 +139,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 3,
+    "rank": 4,
     "notes": "boss non contrôlé",
     "bot_season_week": null,
     "player_ingame": null,
@@ -113,45 +152,6 @@
         "team": null,
         "score_source": "debut-fin",
         "exact": true
-      }
-    ]
-  },
-  {
-    "run_id": "bot-2026-12-24-vcY4EsrspDI",
-    "week": "2026-12-24",
-    "mode": "bot",
-    "channel_id": "UCYNsWXOKkyjkkm-pFvt0vAQ",
-    "player": "aaaaaaaaaaaa",
-    "channel": "aaaaaaaaaaaa",
-    "video_id": "vcY4EsrspDI",
-    "video_ids": [
-      "vcY4EsrspDI"
-    ],
-    "published_at": "2026-12-25T12:57:01+01:00",
-    "lang": "ja",
-    "score": {
-      "total": 22.029,
-      "runs": [
-        22.029
-      ],
-      "unit": "seconds"
-    },
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "score provisoire (titre) : 22.029; semaine confirmée (titre); boss non contrôlé",
-    "bot_season_week": "S21-2",
-    "player_ingame": null,
-    "runs_detail": [
-      {
-        "video_id": "vcY4EsrspDI",
-        "published_at": "2026-12-25T12:57:01+01:00",
-        "t": null,
-        "stage": null,
-        "team": null,
-        "score_source": "titre",
-        "exact": false
       }
     ]
   },

@@ -69,16 +69,32 @@ def reprendre_disque(processed, disque):
     return n
 
 
-def reprendre_lectures_disque(lectures, disque, connues):
+def cle_lecture(l):
+    return (l.get("video_id"), l.get("mode"), l.get("t"), l.get("score"))
+
+
+def reprendre_lectures_disque(lectures, disque, connues, depart=None):
     """21/12 (Kiyooo en_FV2u_AyE, POC 85 % tier 19, perdue le 18/12 par pc-boulot) : même cause que `reprendre_disque` mais pour
     `_lectures.json` : un passage PC garde `lectures` en mémoire, et un passage GitHub ajoute des vidéos pendant ce temps ; réécrire la
     copie en mémoire effaçait leurs lectures de texte. Avant chaque écriture : on reprend du disque les lectures des vidéos que le PC ne
     connaissait pas (absentes de `connues`, ses `_videos.json`) et qui n'ont encore aucune lecture en mémoire. Modifie `lectures` en
-    place ; retourne le nombre de lectures reprises."""
+    place ; retourne le nombre de lectures reprises.
+
+    25/12 (vcY4EsrspDI, 22.029 sûre effacée par pc-boulot) : une vidéo CONNUE du PC peut recevoir une lecture d'écran d'un autre PC pendant le
+    passage. `depart` = clés (`cle_lecture`) des lectures présentes au chargement : toute lecture d'écran du disque absente de `depart` et de la
+    mémoire est reprise (fusion normale). Une lecture présente au départ puis retirée par ce passage reste retirée. `depart` est complété."""
     deja = {l["video_id"] for l in lectures}
     nouvelles = [l for l in (disque or []) if l.get("video_id") not in connues and l.get("video_id") not in deja]
     lectures.extend(nouvelles)
-    return len(nouvelles)
+    n = len(nouvelles)
+    if depart is not None:
+        presentes = {cle_lecture(l) for l in lectures}
+        ajouts = [l for l in (disque or []) if l.get("t") is not None and cle_lecture(l) not in depart and cle_lecture(l) not in presentes]
+        if ajouts:
+            lectures[:] = fusionner_lectures(lectures, ajouts)
+            n += len(ajouts)
+        depart.update(cle_lecture(l) for l in (disque or []))
+    return n
 
 
 def fusionner_lectures(distant, local, config=None):
