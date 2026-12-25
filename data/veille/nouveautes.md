@@ -10,4 +10,5 @@
   > https://forum.netmarble.com/slv_en/view/14/111915 Log In Solo Leveling:ARISE Official Forum 1,663,731 All Posts OFFICIAL CHANNELS Enter Redeem Code Official Website YouTube Twitter(X) Facebook Instagr
 - [Notices] 12/23 (Wed) data Patch Notice (Completed) (2026-12-23) https://forum.netmarble.com/slv_en/view/32/111931
   > he quantity of Seals of Unity in the top 15% reward for the Battlefield of Time Group Ranking was displayed incorrectly - To add the [Successor of White Flames] category to the Shop ※ In this tab, yo
+- [BOT 2026-12-24] Rq2FuYFvhEo à vérifier : score provisoire (titre) : 26 Seconds; chrono incomplet : rang prudent; boss non contrôlé
 - [BOT 2026-12-24] vr_GWhoQ3NU à vérifier : score provisoire (titre) : 33초; chrono incomplet : rang prudent; boss non contrôlé
