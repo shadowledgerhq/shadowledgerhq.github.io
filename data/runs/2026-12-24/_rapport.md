@@ -1,5 +1,9 @@
 # Rapport — semaine 2026-12-24 — passage classement — 2026-12-25 16:05 (Paris)
 
+Dernier passage du PC (`_rapport_pc.md`, recopié) :
+
+## Passage pc-daily — 2026-12-25 16:00 (Paris)
+
 - Top 10 couvert : non (17 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
 - Vidéos traitées ce passage : 1 · en_cours restantes : 24 (dont 22 à traiter par le PC)
@@ -14,7 +18,7 @@
 - Résumé GB : NegKacCDl98 · Zefir  · Results lu (6-36 s) · 172 RC à vérifier · final_score relu par gabarits de chiffres
 - Résumé GB : -wqIHv7OzyE · Willian · Results lu (527-616 s) · 425 RC à vérifier · dark · rage_count relu par gabarits de chiffres
 
-- Semaine : 24 en cours (dont 22 pour le PC), 14 terminée(s), 36 rejetée(s)
+- Semaine : 24 en cours (dont 20 pour le PC), 14 terminée(s), 36 rejetée(s)
 - Classements : bot 5, gb 12, poc 1
 
 ## À vérifier (8)
@@ -38,7 +42,4 @@
 - rien
 
 ## Erreurs et alertes
-- régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
-- 1 vidéo(s) reportée(s) pour les images (limite 25)
-- TAoss9Y0V4o : libellés ko inconnus ou écran Results absent (langue ko gérée) (aucun écran GB reconnu)
-- 24 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- rien
