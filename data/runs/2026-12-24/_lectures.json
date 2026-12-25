@@ -1128,10 +1128,7 @@
         ]
       ],
       "t_debut": 6,
-      "t_fin": 12,
-      "rc_texte": [
-        172
-      ]
+      "t_fin": 12
     },
     "notes": [
       "final_score relu par gabarits de chiffres",
@@ -4433,6 +4430,68 @@
     "regles": 22,
     "bot_season_week": null,
     "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 237,
+    "stage": null,
+    "team": 1,
+    "score": 177,
+    "score_source": "record",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": false,
+      "damage_step": null,
+      "total_score": 42784036575231,
+      "total_score_affiche": 42784036575231,
+      "total_rage_count": 351,
+      "challenge_count": 2,
+      "time_left": "6d"
+    },
+    "notes": []
+  },
+  {
+    "video_id": "nP3zgzBMcCE",
+    "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
+    "channel_title": "Eden(이든)",
+    "published_at": "2026-12-24T10:34:10Z",
+    "lang": "ko",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 19210000000000,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 237,
+    "stage": null,
+    "team": 2,
+    "score": 174,
+    "score_source": "record",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": false,
+      "damage_step": 10000000000.0,
+      "total_score": 42784036575231,
+      "total_score_affiche": 42784036575231,
+      "total_rage_count": 351,
+      "challenge_count": 2,
+      "time_left": "6d"
+    },
+    "notes": []
+  },
+  {
+    "video_id": "nP3zgzBMcCE",
+    "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
+    "channel_title": "Eden(이든)",
+    "published_at": "2026-12-24T10:34:10Z",
+    "lang": "ko",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
     "damage": 19214284839609,
     "gate": null,
     "hunter_mode": null,
@@ -4727,68 +4786,6 @@
       "écart OCR zone/image : rage_count",
       "lecture fusionnée (4 images)"
     ]
-  },
-  {
-    "video_id": "nP3zgzBMcCE",
-    "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
-    "channel_title": "Eden(이든)",
-    "published_at": "2026-12-24T10:34:10Z",
-    "lang": "ko",
-    "mode": "gb",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 237,
-    "stage": null,
-    "team": 1,
-    "score": 177,
-    "score_source": "record",
-    "exact": true,
-    "confidence": "sur",
-    "detail": {
-      "damage_exact": false,
-      "damage_step": null,
-      "total_score": 42784036575231,
-      "total_score_affiche": 42784036575231,
-      "total_rage_count": 351,
-      "challenge_count": 2,
-      "time_left": "6d"
-    },
-    "notes": []
-  },
-  {
-    "video_id": "nP3zgzBMcCE",
-    "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
-    "channel_title": "Eden(이든)",
-    "published_at": "2026-12-24T10:34:10Z",
-    "lang": "ko",
-    "mode": "gb",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": 19210000000000,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 237,
-    "stage": null,
-    "team": 2,
-    "score": 174,
-    "score_source": "record",
-    "exact": true,
-    "confidence": "sur",
-    "detail": {
-      "damage_exact": false,
-      "damage_step": 10000000000.0,
-      "total_score": 42784036575231,
-      "total_score_affiche": 42784036575231,
-      "total_rage_count": 351,
-      "challenge_count": 2,
-      "time_left": "6d"
-    },
-    "notes": []
   },
   {
     "video_id": "-wqIHv7OzyE",
@@ -5334,7 +5331,7 @@
         7393375048
       ],
       "hunter_ranks_lus": 6,
-      "n_images": 4,
+      "n_images": 5,
       "successor_score": null,
       "successeur_present": false,
       "gabarits": {
@@ -5349,13 +5346,10 @@
           1335420556819
         ],
         "hunter_rank_3": [
-          1311,
+          311,
           11111,
-          11311,
           77463,
-          931038,
           777463930,
-          777463931038,
           777463939038,
           1777463939038
         ],
@@ -5369,6 +5363,7 @@
           7534153454081
         ],
         "hunter_rank_5": [
+          9525555,
           31089525555
         ],
         "hunter_rank_6": [
@@ -5380,7 +5375,6 @@
           97739556304794
         ],
         "hunter_rank_1": [
-          51445,
           65844550,
           8072065844550,
           18072065844550
@@ -5396,11 +5390,15 @@
         ],
         "player_score": [
           [
-            76981969609698,
-            2
+            6981969609698,
+            1
           ],
           [
-            78381969608698,
+            76981969609698,
+            1
+          ],
+          [
+            76981963609698,
             1
           ]
         ],
@@ -5448,7 +5446,7 @@
         ],
         "hunter_rank_3": [
           [
-            777463939038,
+            77463939038,
             1
           ]
         ],
@@ -5496,6 +5494,10 @@
       },
       "par_t": [
         [
+          217,
+          {}
+        ],
+        [
           218,
           {}
         ],
@@ -5503,7 +5505,7 @@
           219,
           {
             "stage": "Queen Ant",
-            "player_score": 76981969609698,
+            "player_score": 6981969609698,
             "final_score": 97739556304794,
             "rage_count": 203,
             "play_time": "03:00",
@@ -5521,7 +5523,7 @@
             "play_time": "03:00",
             "hunter_rank_1": 18072065844550,
             "hunter_rank_2": 1335420556819,
-            "hunter_rank_3": 777463939038,
+            "hunter_rank_3": 77463939038,
             "hunter_rank_4": 534153454086,
             "hunter_rank_5": 31089525555,
             "hunter_rank_6": 7393375048
@@ -5531,14 +5533,14 @@
           221,
           {
             "stage": "Queen Ant",
-            "player_score": 78381969608698,
+            "player_score": 76981963609698,
             "final_score": 97739556304794,
             "rage_count": 203,
             "play_time": "03:00"
           }
         ]
       ],
-      "t_debut": 218,
+      "t_debut": 217,
       "t_fin": 221,
       "elements_hud_images": [
         [
@@ -5573,8 +5575,7 @@
         ]
       ],
       "elements_hud": [],
-      "hud_rage_count": 149,
-      "duree_video_s": 251
+      "hud_rage_count": 149
     },
     "notes": [
       "publiée juste après le reset : semaine précédente ?",
@@ -5582,7 +5583,8 @@
       "écart OCR zone/image : final_score",
       "final_score relu par gabarits de chiffres",
       "écart OCR zone/image : player_score",
-      "lecture fusionnée (4 images)"
+      "somme exacte par gabarits de chiffres : Final Score 97739556304794 (1 combinaison exacte)",
+      "lecture fusionnée (5 images)"
     ]
   }
 ]
