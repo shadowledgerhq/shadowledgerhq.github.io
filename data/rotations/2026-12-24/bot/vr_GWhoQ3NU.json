@@ -1,0 +1,36 @@
+{
+  "spec": 1,
+  "video_id": "vr_GWhoQ3NU",
+  "week": "2026-12-24",
+  "mode": "bot",
+  "gate": null,
+  "run_id": "bot-2026-12-24-vr_GWhoQ3NU",
+  "runs": [
+    {
+      "run_index": 1,
+      "run_start_t": 106.0,
+      "run_end_t": 120.0,
+      "duration_s": 14.0,
+      "events": [
+        {
+          "t": 109.0,
+          "t_run": 3.0,
+          "hunter": "inconnu",
+          "slot": "skill_2",
+          "skill_id": null,
+          "trigger": null,
+          "cooldown_read": 2.0,
+          "t_game": null,
+          "source": "hud-recharge",
+          "confidence": "a_verifier"
+        }
+      ],
+      "limites": [
+        "bornes-incertaines",
+        "essais-precedents",
+        "chasseurs-inconnus"
+      ],
+      "sans_hud_s": 0
+    }
+  ]
+}
