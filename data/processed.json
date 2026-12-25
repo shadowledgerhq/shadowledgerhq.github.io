@@ -32216,11 +32216,11 @@
     "first_seen": "2026-12-25",
     "updated_at": "2026-12-25",
     "last_tri": 4,
-    "status": "en_cours",
+    "status": "termine",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 22,
     "pc": {
       "tri2": "fait",
@@ -32242,22 +32242,22 @@
       "ecran_jeu": true,
       "hud_suite": [],
       "palier_suite": [],
-      "results_lus": [],
-      "hud_amont": [],
-      "tri3": "a_faire",
-      "date": "2026-12-25",
-      "tri4": "a_faire",
-      "libelles_inconnus": "zh",
-      "fenetres": [
+      "results_lus": [
         [
-          180,
-          290
+          188,
+          273
         ],
         [
-          465,
-          525
+          474,
+          556
         ]
-      ]
+      ],
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-25",
+      "tri4": "inutile",
+      "bot_suite": [],
+      "fin_dense": true
     },
     "relecture": "2026-12-25",
     "relecture_manuelle": 26
