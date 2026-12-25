@@ -87,7 +87,7 @@
     "exact": true,
     "confidence": "sur",
     "rank": 2,
-    "notes": "publiée juste après le reset : semaine précédente ?; rage_count relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 21344819827945 (1 combinaison exacte); lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 175); écart OCR zone/image : stage; somme exacte par gabarits de chiffres : Final Score 10803279145793 (1 combinaison exacte); RC cohérent avec les dégâts (attendu ≈ 163); élément associé titre + chasseurs",
+    "notes": "publiée juste après le reset : semaine précédente ?; rage_count relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 21344819827945 (1 combinaison exacte); lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 176); écart OCR zone/image : stage; somme exacte par gabarits de chiffres : Final Score 10803279145793 (1 combinaison exacte); RC cohérent avec les dégâts (attendu ≈ 163); élément associé titre + chasseurs",
     "runs_detail": [
       {
         "video_id": "2UUKUVWqgDo",
@@ -234,7 +234,7 @@
     "exact": true,
     "confidence": "sur",
     "rank": 5,
-    "notes": "publiée juste après le reset : semaine précédente ?; format non standard; écart OCR zone/image : final_score; final_score relu par gabarits de chiffres; écart OCR zone/image : player_score; somme exacte par gabarits de chiffres : Final Score 97739556304794 (1 combinaison exacte); lecture fusionnée (5 images); RC cohérent avec les dégâts (attendu ≈ 202); une seule run",
+    "notes": "publiée juste après le reset : semaine précédente ?; format non standard; écart OCR zone/image : final_score; final_score relu par gabarits de chiffres; écart OCR zone/image : player_score; somme exacte par gabarits de chiffres : Final Score 97739556304794 (1 combinaison exacte); lecture fusionnée (5 images); RC cohérent avec les dégâts (attendu ≈ 203); une seule run",
     "runs_detail": [
       {
         "video_id": "IxSH6hHvgnM",
@@ -464,25 +464,26 @@
       ],
       "unit": "rage_count"
     },
-    "score_source": "titre",
-    "exact": false,
+    "score_source": "video-complete",
+    "exact": true,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "score provisoire (titre) : 199 RC; une seule run trouvée",
+    "notes": "écart OCR zone/image : player_score; final_score relu par gabarits de chiffres; rage_count relu par gabarits de chiffres; écart OCR zone/image : rage_count; Final Score implausible écarté : 80134385953423; somme exacte par gabarits de chiffres : Final Score 80134385953423 (1 combinaison exacte); lecture fusionnée (6 images); RC cohérent avec les dégâts (attendu ≈ 199); groupe 1 d'après le Personal Record (RC égal); élément du titre contredit par l'écran; autre semaine probable : élément fire hors des faiblesses du boss (dark / water); une seule run",
     "runs_detail": [
       {
         "video_id": "gddIP437qdg",
         "published_at": "2026-12-25T11:50:49+01:00",
-        "t": null,
-        "stage": null,
-        "team": null,
-        "score_source": "titre",
-        "exact": false,
-        "damage": null,
-        "damage_exact": null,
+        "t": 210,
+        "stage": "Queen Ant",
+        "team": 1,
+        "score_source": "video-complete",
+        "exact": true,
+        "damage": 80134385953423,
+        "damage_exact": true,
         "damage_lu": false,
-        "element": null,
-        "element_source": null
+        "element": "fire",
+        "element_source": "ecran",
+        "hud_rage_count": 169
       }
     ]
   },
