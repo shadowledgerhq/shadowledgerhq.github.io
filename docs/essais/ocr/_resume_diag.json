@@ -1,96 +1,59 @@
 {
  "semaine": "2026-12-24",
  "alertes": [
-  "disque : 8.3 Go libres (alerte sous 15 Go) ; hors dépôt : mises à jour Windows 13.2 Go, fichier d'échange 9.0 Go, Firefox 0.2 Go",
-  "10 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
+  "14 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
   "régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s",
-  "7 vidéo(s) reportée(s) pour les images (limite 25)",
-  "vr_GWhoQ3NU : images tri 4 partielles (budget 15 min), reprises au prochain passage"
+  "8 vidéo(s) reportée(s) pour les images (limite 25)",
+  "23 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])"
  ],
  "lectures": [
   {
-   "video_id": "vr_GWhoQ3NU",
-   "channel_id": "UCXTmMgefIJnkOksH7acBrXQ",
-   "channel_title": "리히온",
-   "published_at": "2026-12-24T23:15:26Z",
-   "lang": "ko",
+   "video_id": "vcY4EsrspDI",
+   "channel_id": "UCYNsWXOKkyjkkm-pFvt0vAQ",
+   "channel_title": "aaaaaaaaaaaa",
+   "published_at": "2026-12-25T11:57:01Z",
+   "lang": "ja",
    "mode": "bot",
    "regles": 22,
-   "bot_season_week": null,
+   "bot_season_week": "S21-2",
    "player_ingame": null,
    "damage": null,
    "gate": null,
    "hunter_mode": null,
-   "t": null,
+   "t": 50,
    "stage": null,
    "team": null,
-   "score": 33.0,
-   "score_source": "titre",
-   "exact": false,
-   "confidence": "a_verifier",
-   "detail": {},
-   "notes": [
-    "score provisoire (titre) : 33초"
-   ]
-  },
-  {
-   "video_id": "vr_GWhoQ3NU",
-   "channel_id": "UCXTmMgefIJnkOksH7acBrXQ",
-   "channel_title": "리히온",
-   "published_at": "2026-12-24T23:15:26Z",
-   "lang": "ko",
-   "mode": "bot",
-   "regles": 22,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": null,
-   "gate": null,
-   "hunter_mode": null,
-   "t": 330,
-   "stage": null,
-   "team": null,
-   "score": 27.403,
+   "score": 22.029,
    "score_source": "video-complete",
-   "exact": false,
-   "confidence": "a_verifier",
+   "exact": true,
+   "confidence": "sur",
    "detail": {
     "phases": [
-     10.033,
-     18.954,
-     27.403
+     8.192,
+     15.375,
+     22.029
     ],
-    "play_time": 36,
+    "play_time": 22,
     "armes_sjw_vides": false,
     "v27": true,
-    "v27_sur": false,
+    "v27_sur": true,
     "par_t": [
-     330,
-     331,
-     384,
-     525,
-     579,
-     580,
-     581,
-     582,
-     583,
-     584,
-     585,
-     586,
-     587
-    ],
-    "sans_score": true
+     50,
+     52,
+     53,
+     54
+    ]
    },
    "notes": [
-    "boss non contrôlé",
-    "contrôle BOT : temps de jeu 36 ≠ dernière phase tronquée 27"
+    "boss non contrôlé"
    ]
   }
  ],
  "processed": {
-  "vr_GWhoQ3NU": {
+  "vcY4EsrspDI": {
    "week": "2026-12-24",
-   "channel_id": "UCXTmMgefIJnkOksH7acBrXQ",
-   "published_at": "2026-12-24T23:15:26Z",
+   "channel_id": "UCYNsWXOKkyjkkm-pFvt0vAQ",
+   "published_at": "2026-12-25T11:57:01Z",
    "first_seen": "2026-12-25",
    "updated_at": "2026-12-25",
    "last_tri": 4,
@@ -107,65 +70,31 @@
      1920,
      1080
     ],
-    "libelles_inconnus_t": [
-     6,
-     563,
-     567
-    ],
     "ecran_jeu": true,
     "hud_suite": [],
     "bot_suite": [
-     579
+     50
     ],
     "palier_suite": [],
-    "results_lus": [
-     [
-      587,
-      588
-     ]
-    ],
+    "results_lus": [],
     "hud_amont": [],
     "tri3": "fait",
     "date": "2026-12-25",
-    "balayage_bot_incomplet": 1,
-    "essais": 1,
-    "tri4": "partiel"
+    "tri4": "fait",
+    "rotation": "fait",
+    "rotation_version": 11
    }
   }
  },
  "fichiers_logs_ocr": [
-  "vr_GWhoQ3NU_recherche_330_bot.txt",
-  "vr_GWhoQ3NU_recherche_331_bot.txt",
-  "vr_GWhoQ3NU_recherche_384_bot.txt",
-  "vr_GWhoQ3NU_recherche_525_bot.txt",
-  "vr_GWhoQ3NU_recherche_579_bot.txt",
-  "vr_GWhoQ3NU_recherche_580_bot.txt",
-  "vr_GWhoQ3NU_recherche_581_bot.txt",
-  "vr_GWhoQ3NU_recherche_582_bot.txt",
-  "vr_GWhoQ3NU_recherche_583_bot.txt",
-  "vr_GWhoQ3NU_recherche_584_bot.txt",
-  "vr_GWhoQ3NU_recherche_585_bot.txt",
-  "vr_GWhoQ3NU_recherche_586_bot.txt",
-  "vr_GWhoQ3NU_recherche_587_bot.txt",
-  "vr_GWhoQ3NU_tri3_579_bot.txt",
-  "vr_GWhoQ3NU_tri3_581_bot.txt",
-  "vr_GWhoQ3NU_tri3_583_bot.txt",
-  "vr_GWhoQ3NU_tri3_585_bot.txt",
-  "vr_GWhoQ3NU_tri3_587_gb_results_partiel.txt"
+  "vcY4EsrspDI_recherche_52_bot.txt",
+  "vcY4EsrspDI_recherche_53_bot.txt",
+  "vcY4EsrspDI_recherche_54_bot.txt",
+  "vcY4EsrspDI_tri4_50_bot.txt"
  ],
  "textes_recherche": {
-  "vr_GWhoQ3NU_recherche_330_bot.txt": "ah]\n트윈 헤드 오우거 ow D ] .\n‘aaa …\nPhase 1) 00:10.033 ㆍ 햄 련 ae |\nPhase 2 00:18.954 wi\n; 11 12m i i\nPhase 3 be [ 10:27.403 에 \" a\n= — @ “ee 호 ~ . ~\n주 VEN FN . . Be] a\n\nNo127218/2 SR OG OBR OO)\n\n20000 SS ㅣ\n",
-  "vr_GWhoQ3NU_recherche_331_bot.txt": "RESULI 개 © 진 행 시간 0036\nzl 헤 2 우 거 22 @\nwv\n트윈 헤드 오우거 a) J | | :\nPhase 1 00:10.033 | |\nx ae Eat ‘ { 4\nPhase 2 00:18.9 ^\nPhase 3 bo \" 00: 9 1\n= ' '\n^ 00020 Ree ‘Oger 958 OF ©). (%& 전 투 옵션 〉\n© 00:23.106 나 ~\n",
-  "vr_GWhoQ3NU_recherche_384_bot.txt": "2) 3 ral | = © 진행 시간 00:33\nA ee\n트윈 헤드 오우거 . 1\nqa\n\nPhase 1 ~00:10.033 |\n\nee\nPhase 2 005 8.954\nPhase 3 00:27.403 16. <=.\n\n= ~, q te. \" i : ~ 스 베 은 ‘\n\n5, Ve, a 가타 Be.) PA\n~ =\n@ 전 투 옵션\n^ [34010 OF ON Ca\n© 00:23.106 버러\n다 시 하기 나가기\n",
-  "vr_GWhoQ3NU_recherche_525_bot.txt": "트윈 헤드 오우거 ., ) . :\n~ 0 ;/ ' bs\n\nPhase ; 00:10.033 | \\ ‘\nPhase 2 10:18.9 P ~\n\n다 년 A : a\nPhase3 00: 봄\n\n¥ ’ = ~\n\n`, of A [ _\nTST\n~ 00000 i 20980 이 G@ 전 투 옵션 )\n© 0028.06 |\n- 기 + _——\n— = — chia! LPI\n",
-  "vr_GWhoQ3NU_recherche_579_bot.txt": "~~ © 진행 시간 00:33\nq 트\n트윈 헤드 오우거 we D b\n) 1\nP 00:10.033 ¥ \\ as)\nPhase 2 01006 | j vg\nPhase ' \" 0:27.403 .\n4 5 cS . ~\nih 1 x < a\n| BtkRuib-1 OSE OFF OSA 9\n'O Sime - - 싸 포 뚜 으 이\nCrees 오스 으 |\n",
-  "vr_GWhoQ3NU_recherche_580_bot.txt": "에 © 진행 시간 00:33\n…Ｌ a FY \\\n『 re\n트윈 헤드 오우거 ad 」 0.\nA 00:10.033 | 개 ㅣ\nPh 00:18.954 hd ~\n: ~ ,\nPhase 3 ： 27.403\n= A os £ 3 ies\n+, 시 18 ' : , ey 24\n^ 4000.20 « OFF O55 < ON G@ 전 투 옵션 )\n© 0023.06 기\n80800 a 다 시 하기 나가기\n",
-  "vr_GWhoQ3NU_recherche_581_bot.txt": "' “ a | © 진행 시간 00:33\n; \"01 ~~ !\n때 —\n트윈 헤드 오우거 a) ~ … 개\nPi 00:10.033 | 개 ㅣ\nPhi 00:18.954 hay ~\nPhase 3 27.403 ; y's\nv >\n= 4 A = + ㆍ a,\n~ ted aig sah\neum geen\n© 00:23.106 az\n",
-  "vr_GWhoQ3NU_recherche_582_bot.txt": "~ © 진행 시간 00:33\n~ ees ~ |\n트 원 헤드 오우거 헤매 누\n개 <\n\nPhase 1 00:10.033 | ~\n\n+ = .\nPhase 2 00:18.954 “때\nPhase 3 27.403 ‘\n\nv\n\n~ 1 Ve ine if ^\n\n^ [7000.00 « Oe ©. %\n\n© 00:23.106 as\non Se S4 1 | @\n| EE ssi ~~ _¥ 14 4 다 시 하기 나가기\n",
-  "vr_GWhoQ3NU_recherche_583_bot.txt": "| ~ © 진행 시간 00:33\n노포 ~ - '\n트윈 헤드 오우거 a D >\n' 배 '\nPhase 1 00:10.033 | 개\nPr < %\nPhase 2 00:18.954 ,\nPhase 3 27.403\neh vie Nite\n© 00000 i AOS 2: 로\n© 0028.06 as\na oe oe SG\n| : Obes 나 & ie SS | y : 다 시 하기 나가기\n",
-  "vr_GWhoQ3NU_recherche_584_bot.txt": "| © 진행 시간 00:33\n트윈 헤드 오우거 wa) . ny\na 0:10.03 oe 7 Si\n\n5 ’\nPh 18 “\n을 「 때\n¥ 7. val\nPhase\n<, 3007 (자고 가여\n© 0028.06 : as\n^ No1272/8|2 0950 OBR OBA OO). | 60 |\n| Y © 0077403 Kae ae ene a]\n",
-  "vr_GWhoQ3NU_recherche_585_bot.txt": "들 ™ © 진행 시간 00:33\ni 0 017 ee ~- '\n트윈 헤드 오우거 Oe 주\nPhase 1 00:10.033 | +\n4a \" | > 님\nPhase 2 00:18.954 ( ae\nPhase 3 27.403\n;\n~~; ㆍ = > ig ㆍ a,\n^ [10000 « A OF °'. =\n© 00:23.106 ~\n^. 40127 리 히 온 오면 OE CE Ah 6G\n| AEE = = nya 다 시 하기 나가기\n",
-  "vr_GWhoQ3NU_recherche_586_bot.txt": "내 © 진행 시간 00:33\n== ee ~ '\n트윈 헤드 오우거 wa) .\nPhase 1 00:10.033 | 개\n가동 : ~, “\nPhase 2 00:18.954 { fea\nPhase 3 27.403 j <\nv ： —\n아저 vers if ^ b\n^ 1700.00 k AOS 2: 로\n© 0028.06 as\net 1 Toe SG\n| : Obes 나 & ie SS | y : 다 시 하기 나가기\n",
-  "vr_GWhoQ3NU_recherche_587_bot.txt": "이 ~ © 진행 시간 00:33\n= a] ~ |\n트윈 헤드 오우거 . ㆍ\n08561 00:10.033 ) | ` ㄴ\n* : ~, 레\nPhase 2 00:18.954 *\nPhase 3 27.403\n이 ‘ ig =\na A | 『 ‘ ~\n~ 1S 아트 : pe ^\n^ 1700.00 k AOS 2: =\n© 00:23.106 as\n» \\40127 리 히 온 Cor OFF oe of is ‘ $B | B)\n| A wie 2 ye 다 시 하기 나가기\n"
+  "vcY4EsrspDI_recherche_52_bot.txt": "hk q\n_R ‘ © #8 08-22\n\nツイ ン ヘ ッ ド オー ガ 6 ry\n\nPhase1 」 oo: 2 aw | 6\n\nPhase2 0 NN で = oo } パ\n\nPhase3 00: 1 ~ ex N =\n\n(SA W ォ フ ショ ン\n\ncggzggo | we\nSe eS ann\n/w// 。 / リリ\n",
+  "vcY4EsrspDI_recherche_53_bot.txt": "k\nj , 進行 時 間 00:22\nSj\nYALA EAB . Ne\n< : W\nPhase1 00:08.192 ] Po. - | )\n| 』\nPhase2 。 nil5 Ne = / wa\nPhase3 00: : M RM て . ンー た\n( yy ? | ad > W\n回 CC の MM に o 8\n",
+  "vcY4EsrspDI_recherche_54_bot.txt": ") PJ ja i\nツイ ン ヘ ッ ド オー に\nPhase2 00:15:13) NN =< DA \\\n\\ ‘\nPhase3 00:22) yy 6 x @Y NN a\n(3 mmz フ ショ ン )\n\n。 の 1 : we\nBocas wee ~ =\n/w// 。 / Nurs at\n"
  }
 }
