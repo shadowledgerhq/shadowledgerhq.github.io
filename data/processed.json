@@ -31180,14 +31180,41 @@
     "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
     "published_at": "2026-12-24T10:14:25Z",
     "first_seen": "2026-12-24",
-    "updated_at": "2026-12-24",
-    "last_tri": 1,
+    "updated_at": "2026-12-25",
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
-    "regles": 22
+    "pc_needed": false,
+    "regles": 22,
+    "pc": {
+      "tri2": "fait",
+      "hauteurs": [
+        144,
+        180,
+        240,
+        360,
+        480,
+        720,
+        1080
+      ],
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "hud_suite": [],
+      "bot_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "fin_dense": true,
+      "balayage": true,
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-25",
+      "tri4": "fait",
+      "libelles_inconnus": "ko"
+    }
   },
   "9WnsCk8d0JI": {
     "week": "2026-12-24",
@@ -31815,11 +31842,7 @@
     "status": "rejete",
     "modes": [],
     "pc_needed": true,
-    "regles": 22,
-    "hors_sujet_probable": true,
-    "notes": [
-      "actualités probables (titre)"
-    ]
+    "regles": 22
   },
   "8eA22EoFLYc": {
     "week": "2026-12-24",
