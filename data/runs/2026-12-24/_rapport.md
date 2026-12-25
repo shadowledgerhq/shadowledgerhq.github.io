@@ -19,8 +19,6 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : NegKacCDl98 · Zefir  · Results lu (6-36 s) · 172 RC à vérifier · final_score relu par gabarits de chiffres
 - Résumé GB : -wqIHv7OzyE · Willian · Results lu (527-616 s) · 221 RC à vérifier · dark · rage_count relu par gabarits de chiffres
 
-- Quota : 1767 unités
-- Ce passage : 7 vidéo(s) nouvelle(s), 0 rejetée(s), 5 score(s) provisoire(s)
 - Semaine : 26 en cours (dont 23 pour le PC), 13 terminée(s), 35 rejetée(s)
 - Classements : bot 5, gb 12, poc 1
 
