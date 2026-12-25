@@ -199,7 +199,7 @@ def test_v41_coupure_nette_par_defaut():
     """v41 : `pc.semaine_ecoulee` false -> aucune semaine écoulée traitée par les daily (même ouverte avec des vidéos en_cours)."""
     cfg = json.loads(json.dumps(CONFIG))
     cfg["pc"]["semaine_ecoulee"] = False
-    assert json.loads((RACINE / "pipeline/config/etape1.json").read_text(encoding="utf-8"))["pc"]["semaine_ecoulee"] is True      # 24/12 : ouverte le temps de clôturer le 17/12
+    assert json.loads((RACINE / "pipeline/config/etape1.json").read_text(encoding="utf-8"))["pc"]["semaine_ecoulee"] is False
     class D:
         def meta(self, w): return {"frozen": False}
         def processed(self): return {"x": {"week": pc.semaine_precedente("2026-11-26"), "status": "en_cours"}}

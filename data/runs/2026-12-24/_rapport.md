@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-25 05:54 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-25 06:00 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -23,7 +23,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - gb · Willian · 222 · -wqIHv7OzyE · score provisoire (titre) : 222RC; autres candidats : RC 245, 204RC, RC 104; RC cohérent avec les dégâts (attendu ≈ 222); une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (chapitres : Ténèbres / Eau ; titre : Ténèbres / Eau)
 - gb · Yuta · 203 · IxSH6hHvgnM · publiée juste après le reset : semaine précédente ?; format non standard; écart OCR zone/image : final_score; final_score relu par gabarits de chiffres; lecture fusionnée (2 images); contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 2 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); RC cohérent avec les dégâts (attendu ≈ 203); une seule run trouvée
 - gb · SNG · 192 · IL-Dh1MINpw · score provisoire (titre) : RC: 192; une seule run trouvée
-- gb · Zefir  · 172 · NegKacCDl98 · final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 17504986484720 (1 combinaison exacte); lecture fusionnée (7 images); boss non contrôlé; RC cohérent avec les dégâts (attendu ≈ 172); une seule run; à vérifier : élément de la run non identifié
+- gb · Zefir  · 172 · NegKacCDl98 · score provisoire (titre) : 172 rc; une seule run trouvée
 - bot · 리히온 · 33.0 · vr_GWhoQ3NU · score provisoire (titre) : 33초; chrono incomplet : rang prudent; boss non contrôlé
 
 ## Alertes boss
