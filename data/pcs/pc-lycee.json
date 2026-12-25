@@ -1,23 +1,22 @@
 {
   "pc": "pc-lycee",
   "role": "renfort",
-  "passage": "2026-12-25T18:29:24Z",
+  "passage": "2026-12-25T20:00:27Z",
   "semaine": "2026-12-24",
-  "traitees": 2,
-  "ecartees_sans_mode": 3,
-  "uptime_h": 289.4,
-  "fin": "2026-12-25T18:46:16Z",
-  "passage_paris": "25/12 19:29",
+  "traitees": 0,
+  "ecartees_sans_mode": 0,
+  "uptime_h": 290.8,
+  "fin": "2026-12-25T20:08:45Z",
+  "passage_paris": "25/12 21:00",
   "alertes": [
-    "disque : 6.6 Go libres (alerte sous 15 Go) ; purge auto : logs/ocr : 1240 élément(s), 0.84 Go ; cache vidéos (urgence) : 3 élément(s), 0.85 Go ; hors dépôt : mises à jour Windows 14.3 Go, fichier d'échange 9.0 Go, Firefox 0.2 Go",
-    "16 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
-    "OwTyivjqUZ4 : 429 / anti-bot YouTube (téléchargement : vérification « not a bot » (cookies refusés ou expirés ?)), reportée au prochain passage",
-    "429 / anti-bot YouTube : images arrêtées pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h)"
+    "disque : 6.5 Go libres (alerte sous 15 Go) ; purge auto : temp de plus de 7 jours : 1 élément(s), 0.00 Go ; hors dépôt : mises à jour Windows 14.3 Go, fichier d'échange 9.0 Go, Firefox 0.2 Go",
+    "régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s",
+    "INCOHÉRENT : file vue 0 mais 21 vidéo(s) en attente sur le disque du PC (dépôt pas à jour, passage arrêté tôt ou règle de file ?)"
   ],
-  "file_vue": 13,
-  "verrouillees": 1,
+  "file_vue": 0,
+  "verrouillees": 0,
   "laissees": 0,
-  "raison_zero": null,
-  "en_attente_disque": 22,
-  "head": "08fbf162"
+  "raison_zero": "INCOHÉRENT : file vue 0 mais 21 vidéo(s) en attente sur le disque du PC (dépôt pas à jour, passage arrêté tôt ou règle de file ?)",
+  "en_attente_disque": 21,
+  "head": "044fb8d7"
 }
