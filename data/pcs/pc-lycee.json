@@ -1,23 +1,22 @@
 {
   "pc": "pc-lycee",
   "role": "renfort",
-  "passage": "2026-12-25T16:08:46Z",
+  "passage": "2026-12-25T18:00:43Z",
   "semaine": "2026-12-24",
-  "traitees": 0,
-  "ecartees_sans_mode": 1,
-  "uptime_h": 286.9,
-  "fin": "2026-12-25T16:16:07Z",
-  "passage_paris": "25/12 17:08",
+  "traitees": 1,
+  "ecartees_sans_mode": 0,
+  "uptime_h": 289.1,
+  "fin": "2026-12-25T18:29:12Z",
+  "passage_paris": "25/12 19:00",
   "alertes": [
-    "disque : 5.1 Go libres (alerte sous 15 Go) ; hors dépôt : mises à jour Windows 14.3 Go, fichier d'échange 9.0 Go, Firefox 0.2 Go",
-    "12 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
-    "régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s",
-    "7 vidéo(s) reportée(s) pour les images (limite 25)"
+    "disque : 5.1 Go libres (alerte sous 15 Go) ; purge auto : temp de plus de 7 jours : 1 élément(s), 0.00 Go ; hors dépôt : mises à jour Windows 14.3 Go, fichier d'échange 9.0 Go, Firefox 0.2 Go",
+    "langues OCR installées automatiquement : chi_tra",
+    "régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s"
   ],
-  "file_vue": 9,
-  "verrouillees": 1,
+  "file_vue": 1,
+  "verrouillees": 0,
   "laissees": 0,
   "raison_zero": null,
-  "en_attente_disque": 18,
-  "head": "763526c9"
+  "en_attente_disque": 27,
+  "head": "7826ab5f"
 }
