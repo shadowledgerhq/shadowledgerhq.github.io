@@ -1,43 +1,13 @@
 {
  "semaine": "2026-12-24",
  "alertes": [
-  "langues OCR installées automatiquement : rus",
-  "régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s",
-  "1 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
+  "15 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
   "régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s",
   "9 vidéo(s) reportée(s) pour les images (limite 25)",
-  "NegKacCDl98 : libellés ru inconnus ou écran Results absent (langue ru gérée) (aucun écran GB reconnu)",
-  "régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s",
-  "régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s",
-  "semaine 2026-12-17 : 38 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])",
-  "10 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])"
+  "filtre avant téléchargement : 1 vidéo(s) sans mode ni score rejetée(s) sans téléchargement (_hw_RuSxvwU)",
+  "24 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])"
  ],
  "lectures": [
-  {
-   "video_id": "NegKacCDl98",
-   "channel_id": "UCpO5zo-sI9gOFRN-kva5NmQ",
-   "channel_title": "Zefir ",
-   "published_at": "2026-12-24T15:32:18Z",
-   "lang": "ru",
-   "mode": "gb",
-   "regles": 22,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": null,
-   "gate": null,
-   "hunter_mode": null,
-   "t": null,
-   "stage": null,
-   "team": null,
-   "score": 172,
-   "score_source": "titre",
-   "exact": false,
-   "confidence": "a_verifier",
-   "detail": {},
-   "notes": [
-    "score provisoire (titre) : 172 rc"
-   ]
-  },
   {
    "video_id": "IxSH6hHvgnM",
    "channel_id": "UCRyghiMbSKcN8axMkaIBSjg",
@@ -154,31 +124,55 @@
    "team": null,
    "score": 203,
    "score_source": "debut-fin",
-   "exact": false,
-   "confidence": "a_verifier",
+   "exact": true,
+   "confidence": "sur",
    "detail": {
     "damage_exact": true,
     "play_time": "03:00",
     "new_record": false,
     "player_score": 76981969609698,
     "hunter_ranks": [
-     null,
-     null,
-     null,
-     null,
+     18072065844550,
+     1335420556819,
+     777463939038,
+     534153454086,
      31089525555,
      7393375048
     ],
-    "hunter_ranks_lus": 2,
-    "n_images": 2,
+    "hunter_ranks_lus": 6,
+    "n_images": 4,
     "successor_score": null,
     "successeur_present": false,
     "gabarits": {
      "player_score": [
+      9698,
+      6981969609698,
       76981969609698
      ],
-     "hunter_rank_1": [
-      51445
+     "hunter_rank_2": [
+      420556819,
+      1335420551,
+      1335420556819
+     ],
+     "hunter_rank_3": [
+      1311,
+      11111,
+      11311,
+      77463,
+      931038,
+      777463930,
+      777463931038,
+      777463939038,
+      1777463939038
+     ],
+     "hunter_rank_4": [
+      454186,
+      153454081,
+      153454086,
+      534153454081,
+      534153454086,
+      534153454186,
+      7534153454081
      ],
      "hunter_rank_5": [
       31089525555
@@ -188,60 +182,91 @@
       7393375048
      ],
      "final_score": [
+      6304794,
       97739556304794
+     ],
+     "hunter_rank_1": [
+      51445,
+      65844550,
+      8072065844550,
+      18072065844550
      ]
     },
     "rc_titre": 203,
-    "rc_texte": [
-     203
-    ],
-    "duree_video_s": 251,
     "votes": {
      "stage": [
       [
        "Queen Ant",
-       1
+       3
       ]
      ],
      "player_score": [
       [
        76981969609698,
+       2
+      ],
+      [
+       78381969608698,
        1
       ]
      ],
      "final_score": [
       [
        97739556304794,
-       1
+       3
       ]
      ],
      "rage_count": [
       [
        203,
-       1
+       3
       ]
      ],
      "play_time": [
       [
        "03:00",
-       1
+       3
       ]
      ],
      "hunter_rank_5": [
       [
        31089525555,
-       1
+       2
       ]
      ],
      "hunter_rank_6": [
       [
        7393375048,
+       2
+      ]
+     ],
+     "hunter_rank_1": [
+      [
+       18072065844550,
+       1
+      ]
+     ],
+     "hunter_rank_2": [
+      [
+       1335420556819,
+       1
+      ]
+     ],
+     "hunter_rank_3": [
+      [
+       777463939038,
+       1
+      ]
+     ],
+     "hunter_rank_4": [
+      [
+       534153454086,
        1
       ]
      ]
     },
-    "rc_images": 1,
-    "final_images": 1,
+    "rc_images": 3,
+    "final_images": 3,
     "rc_t": {
      "203": 219
     },
@@ -250,11 +275,27 @@
       [
        219,
        203
+      ],
+      [
+       220,
+       203
+      ],
+      [
+       221,
+       203
       ]
      ],
      "final_score": [
       [
        219,
+       97739556304794
+      ],
+      [
+       220,
+       97739556304794
+      ],
+      [
+       221,
        97739556304794
       ]
      ]
@@ -275,10 +316,36 @@
        "hunter_rank_5": 31089525555,
        "hunter_rank_6": 7393375048
       }
+     ],
+     [
+      220,
+      {
+       "stage": "Queen Ant",
+       "player_score": 76981969609698,
+       "final_score": 97739556304794,
+       "rage_count": 203,
+       "play_time": "03:00",
+       "hunter_rank_1": 18072065844550,
+       "hunter_rank_2": 1335420556819,
+       "hunter_rank_3": 777463939038,
+       "hunter_rank_4": 534153454086,
+       "hunter_rank_5": 31089525555,
+       "hunter_rank_6": 7393375048
+      }
+     ],
+     [
+      221,
+      {
+       "stage": "Queen Ant",
+       "player_score": 78381969608698,
+       "final_score": 97739556304794,
+       "rage_count": 203,
+       "play_time": "03:00"
+      }
      ]
     ],
     "t_debut": 218,
-    "t_fin": 219,
+    "t_fin": 221,
     "elements_hud_images": [
      [
       null,
@@ -312,79 +379,20 @@
      ]
     ],
     "elements_hud": [],
-    "hud_rage_count": 149
+    "hud_rage_count": 149,
+    "duree_video_s": 251
    },
    "notes": [
     "publiée juste après le reset : semaine précédente ?",
     "format non standard",
     "écart OCR zone/image : final_score",
     "final_score relu par gabarits de chiffres",
-    "lecture fusionnée (2 images)",
-    "contrôle sans Hunter Rank : Rage Count lu sur une seule image",
-    "contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run",
-    "contrôle sans Hunter Rank : 2 Hunter Rank lu(s) (3 au moins sans HUD de fin de run)"
+    "écart OCR zone/image : player_score",
+    "lecture fusionnée (4 images)"
    ]
   }
  ],
  "processed": {
-  "DgJ9oZz6L_Y": {
-   "week": "2026-12-17",
-   "channel_id": "UCkLBHBaIjBkSPu2M45s0LsA",
-   "published_at": "2026-12-23T20:08:49Z",
-   "first_seen": "2026-12-24",
-   "updated_at": "2026-12-25",
-   "last_tri": 4,
-   "status": "termine",
-   "modes": [
-    "gb",
-    "poc"
-   ],
-   "pc_needed": false,
-   "regles": 22,
-   "pc": {
-    "tri2": "fait",
-    "hauteurs": [
-     144,
-     180,
-     240,
-     360,
-     480,
-     720,
-     1080,
-     1440,
-     2160
-    ],
-    "image_taille": [
-     1920,
-     1080
-    ],
-    "ecran_jeu": true,
-    "hud_suite": [],
-    "bot_suite": [],
-    "palier_suite": [
-     159,
-     384
-    ],
-    "results_lus": [],
-    "results_vides": [
-     [
-      987,
-      1017
-     ]
-    ],
-    "fin_dense": true,
-    "balayage": true,
-    "hud_amont": [
-     1025
-    ],
-    "tri3": "fait",
-    "date": "2026-12-25",
-    "essais": 1,
-    "tri4": "fait",
-    "rotation": "fait",
-    "rotation_version": 11
-   }
-  },
   "IxSH6hHvgnM": {
    "week": "2026-12-24",
    "channel_id": "UCRyghiMbSKcN8axMkaIBSjg",
@@ -398,8 +406,13 @@
    ],
    "pc_needed": false,
    "regles": 22,
+   "relecture": "2026-12-25",
+   "relecture_manuelle": 25,
    "pc": {
-    "sous_titres": "inutile",
+    "results_lus": [],
+    "palier_suite": [],
+    "tri3": "fait",
+    "tri4": "fait",
     "tri2": "fait",
     "image_taille": [
      1920,
@@ -407,94 +420,17 @@
     ],
     "ecran_jeu": true,
     "hud_suite": [],
-    "palier_suite": [],
-    "results_lus": [
-     [
-      189,
-      250
-     ]
-    ],
+    "bot_suite": [],
+    "fin_dense": true,
     "hud_amont": [
      219
     ],
-    "tri3": "fait",
-    "date": "2026-12-25",
-    "tri4": "fait",
-    "rotation": "absent",
-    "rotation_version": 11,
-    "bot_suite": [],
-    "fin_dense": true
-   },
-   "relecture": "2026-12-24",
-   "relecture_manuelle": 24
-  },
-  "NegKacCDl98": {
-   "week": "2026-12-24",
-   "channel_id": "UCpO5zo-sI9gOFRN-kva5NmQ",
-   "published_at": "2026-12-24T15:32:18Z",
-   "first_seen": "2026-12-24",
-   "updated_at": "2026-12-25",
-   "last_tri": 4,
-   "status": "en_cours",
-   "modes": [
-    "gb"
-   ],
-   "pc_needed": false,
-   "regles": 22,
-   "pc": {
-    "tri2": "fait",
-    "sous_titres": "inutile",
-    "image_taille": [
-     1080,
-     1920
-    ],
-    "ecran_jeu": true,
-    "hud_suite": [],
-    "bot_suite": [],
-    "palier_suite": [],
-    "results_lus": [
-     [
-      6,
-      36
-     ]
-    ],
-    "fin_dense": true,
-    "balayage": true,
-    "hud_amont": [],
-    "tri3": "fait",
-    "date": "2026-12-25",
-    "tri4": "fait",
-    "libelles_inconnus": "ru"
+    "date": "2026-12-25"
    }
   }
  },
  "fichiers_logs_ocr": [
-  "DgJ9oZz6L_Y_hud_amont_1001_gb_combat_incertain.txt",
-  "DgJ9oZz6L_Y_hud_amont_1002_gb_combat_incertain.txt",
-  "DgJ9oZz6L_Y_hud_amont_1003_gb_combat_incertain.txt",
-  "DgJ9oZz6L_Y_hud_amont_1004_gb_combat_incertain.txt",
-  "DgJ9oZz6L_Y_hud_amont_1005_gb_combat_incertain.txt",
-  "DgJ9oZz6L_Y_hud_amont_1007_gb_combat_incertain.txt",
-  "DgJ9oZz6L_Y_hud_amont_1010_gb_combat_incertain.txt",
-  "DgJ9oZz6L_Y_hud_amont_1014_gb_combat_incertain.txt",
-  "DgJ9oZz6L_Y_hud_amont_1020_gb_results_partiel.txt",
-  "DgJ9oZz6L_Y_hud_amont_1021_gb_results_partiel.txt",
-  "DgJ9oZz6L_Y_hud_amont_1022_gb_results_partiel.txt",
-  "DgJ9oZz6L_Y_hud_amont_1023_gb_record.txt",
-  "DgJ9oZz6L_Y_hud_amont_1024_gb_record.txt",
-  "DgJ9oZz6L_Y_palier_158_poc_palier.txt",
-  "DgJ9oZz6L_Y_palier_160_poc_palier.txt",
-  "DgJ9oZz6L_Y_palier_161_poc_palier.txt",
-  "DgJ9oZz6L_Y_palier_162_poc_palier.txt",
-  "DgJ9oZz6L_Y_palier_383_poc_palier.txt",
-  "DgJ9oZz6L_Y_palier_385_poc_palier.txt",
-  "DgJ9oZz6L_Y_palier_386_poc_palier.txt",
-  "DgJ9oZz6L_Y_palier_387_poc_palier.txt",
-  "DgJ9oZz6L_Y_tri4_1000_gb_combat_incertain.txt",
-  "DgJ9oZz6L_Y_tri4_160_poc_palier.txt",
-  "DgJ9oZz6L_Y_tri4_380_poc_palier.txt",
-  "DgJ9oZz6L_Y_tri4_950_gb_combat_incertain.txt",
-  "IxSH6hHvgnM_balayage_195_gb_combat_incertain.txt",
+  "IxSH6hHvgnM_balayage_217_gb_results_partiel.txt",
   "IxSH6hHvgnM_hud_amont_189_gb_combat_incertain.txt",
   "IxSH6hHvgnM_hud_amont_191_gb_combat_incertain.txt",
   "IxSH6hHvgnM_hud_amont_192_gb_combat_incertain.txt",
@@ -503,45 +439,19 @@
   "IxSH6hHvgnM_hud_amont_200_gb_combat_incertain.txt",
   "IxSH6hHvgnM_hud_amont_213_gb_combat_incertain.txt",
   "IxSH6hHvgnM_hud_amont_218_gb_results_partiel.txt",
-  "IxSH6hHvgnM_recherche_189_gb_combat_incertain.txt",
-  "IxSH6hHvgnM_recherche_191_gb_combat_incertain.txt",
-  "IxSH6hHvgnM_recherche_192_gb_combat_incertain.txt",
-  "IxSH6hHvgnM_recherche_196_gb_combat_incertain.txt",
-  "IxSH6hHvgnM_recherche_198_gb_combat_incertain.txt",
-  "IxSH6hHvgnM_recherche_200_gb_combat_incertain.txt",
-  "IxSH6hHvgnM_recherche_213_gb_combat_incertain.txt",
   "IxSH6hHvgnM_recherche_218_gb_results_partiel.txt",
   "IxSH6hHvgnM_recherche_219_gb_results_partiel.txt",
+  "IxSH6hHvgnM_recherche_220_gb_results_partiel.txt",
+  "IxSH6hHvgnM_recherche_221_gb_results_partiel.txt",
   "IxSH6hHvgnM_tri3_8_gb_combat_incertain.txt",
   "IxSH6hHvgnM_tri4_140_gb_combat_incertain.txt",
   "IxSH6hHvgnM_tri4_170_gb_combat_incertain.txt",
-  "IxSH6hHvgnM_tri4_70_gb_combat_incertain.txt",
-  "NegKacCDl98_balayage_6_gb_results_partiel.txt",
-  "NegKacCDl98_recherche_10_gb_results_partiel.txt",
-  "NegKacCDl98_recherche_11_gb_results_partiel.txt",
-  "NegKacCDl98_recherche_12_gb_results_partiel.txt",
-  "NegKacCDl98_recherche_7_gb_results_partiel.txt",
-  "NegKacCDl98_recherche_8_gb_results_partiel.txt",
-  "NegKacCDl98_recherche_9_gb_results_partiel.txt",
-  "NegKacCDl98_tri3_10_gb_results_partiel.txt",
-  "NegKacCDl98_tri3_6_gb_results_partiel.txt",
-  "NegKacCDl98_tri3_8_gb_results_partiel.txt"
+  "IxSH6hHvgnM_tri4_70_gb_combat_incertain.txt"
  ],
  "textes_recherche": {
-  "IxSH6hHvgnM_recherche_189_gb_combat_incertain.txt": "MANUAL @§ MANUAL a - oe Ord ; Ns ; 2. on FO, iH\n] Points sesazaca 228 x 3 “ihe a |: Wael * (eu * a ‘rs hs \" — \\ if i\n», Boss Rage Count x72 ON 7 OEY C) iS ES as td A { by \" \\ ys ode ; 4\n| <7 1 ey A\\ The boss monster refuses to die and ef y Ss ae yh ey \\\ns 7 - —a . i coe dee 7)\nDO ay a\n140 urs : WF TV)\nsen \\ Y¥' NG\n; Rie. 1 ae, aE, om | tm, ~ i i\nbm . r = Fa 2 >\nQO = whee NED) Te te) &\n, Poy haere ty — ty)\nRORAMA AST\nWv.170 496) 06258\n",
-  "IxSH6hHvgnM_recherche_191_gb_combat_incertain.txt": "ox. UAL = . id LV Be An s a j : ' oO. 7 § a 1\n| Points 82628,087,0401 . & = 4p Dy oy KTS a. aI ' a >> > |\n___ Boss Rage Count xl Qe apric K , - , ‘ ' ff i emus §\n“150 / WN . | . &\n« i = —_—\". _ | ~ ¥ Ak )\nLg . a os => as mee tT rad Zonas > “eo ' e\nLA = NE A SB =)\nOA 7 Sw G2\n# *eDUOPS2Ro 8 5) a) ay\ny DEAT ASAD Ye \\\n",
-  "IxSH6hHvgnM_recherche_192_gb_combat_incertain.txt": "= gil Points onisaaniaiss Bee PBA E, «BY ga } ~ \\. © ha a\n_ Boss Rage Count x72, {3 8 Py 72 4A, ‘e@layt ES \\ , , oy goons s\nBe. hoy: tEGN YY Da ae kn = f \\ Tnioing tena ptnis: 2:9\nLZ eS —=7 X\\.* A im s “~™M\\ \\ m\\ /, —s\n‘ a en = SNK & We y 5 i ’ 4 ss : ZN\n156 niTs ——- -—— Bei A 4 en 4. - Br\nCE CEDURE OO OF\n~ ae Se\n' = /, , 2 Y =~) g\nWO [ceases fig ro) (ie Py)\nae sags ew\n",
-  "IxSH6hHvgnM_recherche_196_gb_combat_incertain.txt": "» . Sie An is, tk =\n> MANUAL $Y MANUAL \\ | by ae eG ate it J (y) ll\nx Points 08 598998951420 .Y ck Pye: o) Baga ODD, ra - - 4 ;\nBoss Rage Count x73 Y #1 iw gir +e iy iB * ; a i\nss _____ The boss monster refuses to die and becomes enraged! 1 ey\n~10urs | _ e Ws 1) = = © GF\n— VEBREAT Sos =\nae Teva tiy* Zyy 6 i\n> > = ~ A\n: ¢ Tersireirise f Ks ty ng & 9.\no. S _ , q- ‘Biase or 2B <) oy a) 48 w=\nwhe a no Ww . <\n(24 } My Cm > 2 ey\np* Yi, ros | 485782/506258\n- yA ae ae ‘ /\n",
-  "IxSH6hHvgnM_recherche_198_gb_combat_incertain.txt": "| Points (08,746,535,969,142 a ae =] & : ong P fF WCET i, i? | 4 a -\n\na ease > . Va = carol _ TeamA _\n\n| Boss Rage Count x173 Sisk ~—— 4 ae YS ~ Hey &. e\nThe boss monster refuses,to\\die‘and becomes enraged! rie «“\\_@ f\n\n: yr von C 1\nJ) \\ 5, ‘> OD\n\n_ 18 7urrs apn, (S Va —\ni Loy SB eo 4/]\n\n~ ite e\n\n~s - 1 \\ me\n> A*kHSHONES® iB) :\n> SVOREAATLS Y \\\nA W.70 ee\n",
-  "IxSH6hHvgnM_recherche_200_gb_combat_incertain.txt": "- is |\nMANUAL @§ MANUAL y aa =a : cs00422 © . oll\n| Points 89.428.225 477,608 gee? egg e Gj Fad S| + () fc B a8 , Z\nBoss Rage Count x173 = 9, & Ga ES 4 » wes f a\naoweaeee 7 (x eX TH\no => VO 4 if ww NX ; < KE\n> = tage ir, \"ae. \\ \\ \\ | n/ =? =\nDt\nCMRP OS\ngy {4 i - \\ < 4 3\nDeas Gr N04) a \\\nVP Lf 9 AN FC >\n",
-  "IxSH6hHvgnM_recherche_213_gb_combat_incertain.txt": "| \\ LVJISBIOHeen Ani a |\nPoints SAB ' BERETS St GPF *Ole | bl\nBoss Rage County) x17 5) BREW & ve a\n; 25),\n7 a Hl ft be\n: » , rT rl\n} L =\ng a . i\nTen, ® @ oa M)\n| a\nt ; a\n05S B ewNers Sf\nj avd > oa A % j _\n45 x 5208/6502 } i)\n— |\n",
   "IxSH6hHvgnM_recherche_218_gb_results_partiel.txt": "Your points have been registered.\n/ = . ee X io}\ntas Pa ee\n| geen a ys |\n",
   "IxSH6hHvgnM_recherche_219_gb_results_partiel.txt": "\" R as jlts © Play Time 03:00\nn<> 7\nPlayer's Score (we)\np\na Rage Rewards y >\n=\nv N .\n> oo <p «.\n10,\n5 HP) 31099525555\nA 6 7399,375,048 Tap the screen to continue.\nFinal Score Rage Count\n97,739,556,304794 203\n",
-  "NegKacCDl98_recherche_10_gb_results_partiel.txt": "\\\nда oa\nСчетигрока | 2 Е | \\ Ly «|\na ы Ч Py Ve —— =\n> 05012 7 >, ~ < | \\\n© Фив 6 oy A an \\ aaah\nИто вый счет 2 ‘Счетчик состояний ярости (2) >\n4 172 $\nПовторить — Выход\n",
-  "NegKacCDl98_recherche_11_gb_results_partiel.txt": "Cuer urpoxa Е | р р a Vid <|\n\nр\n\nранг охотника a $ бы am\n\nв < я \\\\ ви В ) \\\n\n> sr301236720 2. С зы J \\\\\n\nв) боем a” о Фи fromm Г у\nИурговыйкует \"Счетчик состояний ярости @ Е\n'17/504.386.484720 172 $ №,\n\nПовторить — Выход\n",
-  "NegKacCDl98_recherche_12_gb_results_partiel.txt": "Счетигрока . р ' 7: ”\nранг охотника а 2. МЕ —\n& ©. 825127583] , ON bs ~ eatin =\n> 2301236720 2. С ай | \\\n© боем о — 7, п ] КА ‘\nи. эй счет \"Счетчик состояний ярости @\n447 172 $ &\nПовторить — Выход\nг *\n",
-  "NegKacCDl98_recherche_7_gb_results_partiel.txt": "ae т время прогресса 03:00\n- з\ncaer wrpoxa Е\nРанг оотиика : —=\nae =\n© листа { р ——\nВ sx2290.050 ae хх ae\n© BPP srsnscnzg 5 Коте ЛЕЖАТЬ ЧТОБЫ продолжить. у :\nоговыйснет ^^ Счетчик состояний ярости (7\nс 172\n",
-  "NegKacCDl98_recherche_8_gb_results_partiel.txt": "Счет игрока Е i\nРанг охотника и\nae AS я и х = Е\nDAB) coms B @. 5\n— а\n© М ями у ‘ =“\nв див — races ts подол ,\n‘ ee , Ее Por а\n17,504,986,484720 172 Я №\nПовторить — Выход\n",
-  "NegKacCDl98_recherche_9_gb_results_partiel.txt": "Счет игрока 1\nу\nРанг охотника =\n—— = : 4 ~ — =\nФ 82517758363 „ к @ le) aN\n$ 412581236212 - И J\nRY имет SS р _ м —_——\nге иль ОИ В РА | ъ\n| ` exo ХР,\nИтоговый счет Счетчик состояний ярости (7 =\n7504986484720 172 g\nПовторить Выход\n"
+  "IxSH6hHvgnM_recherche_220_gb_results_partiel.txt": "‘ 4 ' © Play Time 03:00\nPlayer's Score ‘ ~* a \\ \" _—\n\nx 78,981,969,609,698 : _ >\nHunter Rank F y 4 a Va a = : a >\nCK A, yy ae\nr a < | a \\ A ; .\n> Ena Ee\n\n> Ae s346053456008 “ . Vie e 4 Ae etl\n8 7393375008 a if. mm ll\n| ‘ )e- ved! Y y 5 7\nsfifial Score YS va Ragé Count @ 6\n“UR 9556304794 203\nm Retry Exit\n",
+  "IxSH6hHvgnM_recherche_221_gb_results_partiel.txt": "a — ' yh 4 @ Play Time 03:00\nPlayer's Score i \\ ’ ect\nHunter Rank y b Vag a <i SS\nunter Rank oe\np Pf V Nei > 5 (* a s -\n: Bae a: =, rr 4 Layla mY. =, L\nae a \\/ |\n= a = Rage Count @\n“3773 9556304794 203 oS\n> Retry Exit\n"
  }
 }
