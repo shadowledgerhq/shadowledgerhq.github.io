@@ -18,7 +18,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : NegKacCDl98 · Zefir  · Results lu (6-36 s) · 172 RC à vérifier · final_score relu par gabarits de chiffres
 - Résumé GB : -wqIHv7OzyE · Willian · Results lu (527-616 s) · 425 RC à vérifier · dark · rage_count relu par gabarits de chiffres
 
-- Semaine : 26 en cours (dont 22 pour le PC), 18 terminée(s), 40 rejetée(s)
+- Semaine : 25 en cours (dont 21 pour le PC), 18 terminée(s), 41 rejetée(s)
 - Classements : bot 5, gb 12, poc 3
 
 ## À vérifier (8)
