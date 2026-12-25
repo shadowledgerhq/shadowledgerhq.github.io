@@ -1,5 +1,64 @@
 [
   {
+    "run_id": "gb-2026-12-24-qKZfD0KWuQY",
+    "week": "2026-12-24",
+    "mode": "gb",
+    "channel_id": "UCpumN785NVCPhvCN-l_3FiA",
+    "player": "𐐂露依Rui ルイ 𐐚",
+    "channel": "𐐂露依Rui ルイ 𐐚",
+    "video_id": "qKZfD0KWuQY",
+    "video_ids": [
+      "qKZfD0KWuQY"
+    ],
+    "published_at": "2026-12-25T13:10:43+01:00",
+    "lang": "zh",
+    "score": {
+      "total": 416,
+      "runs": [
+        216,
+        200
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 1,
+    "notes": "somme exacte par gabarits de chiffres : Final Score 190298166732401 (1 combinaison exacte); lecture fusionnée (4 images); boss non contrôlé; RC cohérent avec les dégâts (attendu ≈ 216); final_score relu par gabarits de chiffres; RC lu par gabarits de chiffres (tesseract vide); RC rejeté du vote (inférieur au RC du HUD 7) : 0; écart titre/écran : titre 216; somme exacte par gabarits de chiffres : Final Score 84339254117624 (1 combinaison exacte); lecture fusionnée (6 images); RC cohérent avec les dégâts (attendu ≈ 200); groupes distingués par le titre (Dark / Water)",
+    "runs_detail": [
+      {
+        "video_id": "qKZfD0KWuQY",
+        "published_at": "2026-12-25T13:10:43+01:00",
+        "t": 501,
+        "stage": null,
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 190298166732401,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 4,
+        "element": "dark",
+        "element_source": "titre"
+      },
+      {
+        "video_id": "qKZfD0KWuQY",
+        "published_at": "2026-12-25T13:10:43+01:00",
+        "t": 213,
+        "stage": null,
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 84339254117624,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 5,
+        "element": "water",
+        "element_source": "titre"
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-24-c9cCVw5wUK0",
     "week": "2026-12-24",
     "mode": "gb",
@@ -24,7 +83,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 1,
+    "rank": 2,
     "notes": "RC lu par gabarits de chiffres (tesseract vide); final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 23569751735622 (1 combinaison exacte); lecture fusionnée (5 images); RC cohérent avec les dégâts (attendu ≈ 177); groupe 1 : Personal Record 2 défis, Total Score 42784036575231 = somme exacte des 2 runs; rage_count relu par gabarits de chiffres; écart OCR zone/image : rage_count; lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 174); groupe 2 : Personal Record 2 défis, Total Score 42784036575231 = somme exacte des 2 runs",
     "runs_detail": [
       {
@@ -86,7 +145,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 2,
+    "rank": 3,
     "notes": "publiée juste après le reset : semaine précédente ?; rage_count relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 21344819827945 (1 combinaison exacte); lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 176); écart OCR zone/image : stage; somme exacte par gabarits de chiffres : Final Score 10803279145793 (1 combinaison exacte); RC cohérent avec les dégâts (attendu ≈ 163); élément associé titre + chasseurs",
     "runs_detail": [
       {
@@ -145,7 +204,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 3,
+    "rank": 4,
     "notes": "final_score relu par gabarits de chiffres; écart OCR zone/image : rage_count; rage_count relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 249337739563799 (1 combinaison exacte); lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 222); une seule run",
     "runs_detail": [
       {
@@ -189,7 +248,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 4,
+    "rank": 5,
     "notes": "écart OCR zone/image : player_score; final_score relu par gabarits de chiffres; écart OCR zone/image : final_score; écart OCR zone/image : rage_count; Final Score implausible écarté : 100989051; somme exacte par gabarits de chiffres : Final Score 100909051887716 (2 combinaisons exactes); lecture fusionnée (16 images); RC cohérent avec les dégâts (attendu ≈ 203); une seule run",
     "runs_detail": [
       {
@@ -233,7 +292,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 5,
+    "rank": 6,
     "notes": "publiée juste après le reset : semaine précédente ?; format non standard; écart OCR zone/image : final_score; final_score relu par gabarits de chiffres; écart OCR zone/image : player_score; somme exacte par gabarits de chiffres : Final Score 97739556304794 (1 combinaison exacte); lecture fusionnée (5 images); RC cohérent avec les dégâts (attendu ≈ 203); une seule run",
     "runs_detail": [
       {
@@ -277,7 +336,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 6,
+    "rank": 7,
     "notes": "final_score relu par gabarits de chiffres; écart OCR zone/image : stage; écart OCR zone/image : final_score; écart OCR zone/image : player_score; lecture fusionnée (15 images); RC cohérent avec les dégâts (attendu ≈ 192); une seule run",
     "runs_detail": [
       {
@@ -321,7 +380,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 7,
+    "rank": 8,
     "notes": "final_score relu par gabarits de chiffres; format non standard; RC rejeté du vote (inférieur au RC du HUD 145) : 13; RC rejeté du vote (inférieur au RC du HUD 145) : 6; RC rejeté du vote (inférieur au RC du HUD 145) : 2; Final Score implausible écarté : 1; écart OCR zone/image : player_score; rage_count relu par gabarits de chiffres; Final Score implausible écarté : 1, 13703930; somme exacte par gabarits de chiffres : Final Score 13703930342275 (1 combinaison exacte); lecture fusionnée (15 images); RC discordant écarté : 161 (t=387); RC cohérent avec les dégâts (attendu ≈ 168); une seule run",
     "runs_detail": [
       {
@@ -367,7 +426,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 240297862988786 (1 combinaison exacte); lecture fusionnée (5 images); RC cohérent avec les dégâts (attendu ≈ 221); contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 1 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); contrôle sans Hunter Rank : Player's Score illisible; RC cohérent avec les dégâts (attendu ≈ 204); run 2/2 (RC 204) : promu sûr (preuves convergentes v54) : RC 204 = titre/description + RC lu à l'écran (1 image(s)) + courbe RC/dégâts (attendu ≈ 204) ; ligne à vérifier car l'autre run n'est pas confirmée; élément associé titre + chasseurs; à vérifier : élément de la run non identifié",
+    "notes": "rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 240297862988786 (1 combinaison exacte); lecture fusionnée (5 images); RC cohérent avec les dégâts (attendu ≈ 221); contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 1 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); contrôle sans Hunter Rank : Player's Score illisible; RC cohérent avec les dégâts (attendu ≈ 204); run 2/2 (RC 204) : promu sûr (preuves convergentes v54) : RC 204 = titre/description + RC lu à l'écran (1 image(s)) + courbe RC/dégâts (attendu ≈ 204) ; ligne à vérifier car l'autre run n'est pas confirmée; groupes distingués par le titre (Dark / Water); à vérifier : dégâts exacts manquants run 2/2 (RC 204) : Final Score lu (1 image) sans somme de contrôle (Player's Score illisible)",
     "runs_detail": [
       {
         "video_id": "-wqIHv7OzyE",
@@ -382,7 +441,7 @@
         "damage_lu": true,
         "damage_images": 5,
         "element": "dark",
-        "element_source": "chapitre",
+        "element_source": "titre",
         "hud_rage_count": 170
       },
       {
@@ -398,50 +457,7 @@
         "damage_lu": true,
         "damage_images": 1,
         "element": "water",
-        "element_source": "chapitre"
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-24-qKZfD0KWuQY",
-    "week": "2026-12-24",
-    "mode": "gb",
-    "channel_id": "UCpumN785NVCPhvCN-l_3FiA",
-    "player": "𐐂露依Rui ルイ 𐐚",
-    "channel": "𐐂露依Rui ルイ 𐐚",
-    "video_id": "qKZfD0KWuQY",
-    "video_ids": [
-      "qKZfD0KWuQY"
-    ],
-    "published_at": "2026-12-25T13:10:43+01:00",
-    "lang": "zh",
-    "score": {
-      "total": 216,
-      "runs": [
-        216
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "debut-fin",
-    "exact": true,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "somme exacte par gabarits de chiffres : Final Score 190298166732401 (1 combinaison exacte); lecture fusionnée (4 images); boss non contrôlé; RC cohérent avec les dégâts (attendu ≈ 216); groupes inconnus : 2e run non additionnée (200, qKZfD0KWuQY); une seule run; à vérifier : élément de la run non identifié; à vérifier : 2 runs annoncées, 1 seule lue (RC 200 à 213 s + RC 216 à 501 s ; titre : Eau / Ténèbres)",
-    "runs_detail": [
-      {
-        "video_id": "qKZfD0KWuQY",
-        "published_at": "2026-12-25T13:10:43+01:00",
-        "t": 501,
-        "stage": null,
-        "team": null,
-        "score_source": "debut-fin",
-        "exact": true,
-        "damage": 190298166732401,
-        "damage_exact": true,
-        "damage_lu": true,
-        "damage_images": 4,
-        "element": null,
-        "element_source": null
+        "element_source": "titre"
       }
     ]
   },
