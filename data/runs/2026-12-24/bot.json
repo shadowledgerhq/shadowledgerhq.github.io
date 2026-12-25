@@ -1,5 +1,44 @@
 [
   {
+    "run_id": "bot-2026-12-24-8bRTAhlTpHA",
+    "week": "2026-12-24",
+    "mode": "bot",
+    "channel_id": "UCWOEmw563xHM0ZUlzZlG30A",
+    "player": "LIT",
+    "channel": "LIT",
+    "video_id": "8bRTAhlTpHA",
+    "video_ids": [
+      "8bRTAhlTpHA"
+    ],
+    "published_at": "2026-12-25T16:32:13+01:00",
+    "lang": "en-US",
+    "score": {
+      "total": 21.966,
+      "runs": [
+        21.966
+      ],
+      "unit": "seconds"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 1,
+    "notes": "boss non contrôlé",
+    "bot_season_week": null,
+    "player_ingame": null,
+    "runs_detail": [
+      {
+        "video_id": "8bRTAhlTpHA",
+        "published_at": "2026-12-25T16:32:13+01:00",
+        "t": 39,
+        "stage": null,
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true
+      }
+    ]
+  },
+  {
     "run_id": "bot-2026-12-24-B0iE1lO8uB4",
     "week": "2026-12-24",
     "mode": "bot",
@@ -22,7 +61,7 @@
     "score_source": "video-complete",
     "exact": true,
     "confidence": "sur",
-    "rank": 1,
+    "rank": 2,
     "notes": "boss non contrôlé",
     "bot_season_week": null,
     "player_ingame": null,
@@ -61,7 +100,7 @@
     "score_source": "video-complete",
     "exact": true,
     "confidence": "sur",
-    "rank": 2,
+    "rank": 3,
     "notes": "boss non contrôlé; semaine confirmée (titre)",
     "bot_season_week": "S21-2",
     "player_ingame": null,
@@ -100,7 +139,7 @@
     "score_source": "video-complete",
     "exact": true,
     "confidence": "sur",
-    "rank": 3,
+    "rank": 4,
     "notes": "boss non contrôlé; semaine confirmée (titre)",
     "bot_season_week": "S21-2",
     "player_ingame": null,
@@ -112,45 +151,6 @@
         "stage": null,
         "team": null,
         "score_source": "video-complete",
-        "exact": true
-      }
-    ]
-  },
-  {
-    "run_id": "bot-2026-12-24-64FnN1OZYRk",
-    "week": "2026-12-24",
-    "mode": "bot",
-    "channel_id": "UCWOEmw563xHM0ZUlzZlG30A",
-    "player": "LIT",
-    "channel": "LIT",
-    "video_id": "64FnN1OZYRk",
-    "video_ids": [
-      "64FnN1OZYRk"
-    ],
-    "published_at": "2026-12-25T07:04:13+01:00",
-    "lang": "en-US",
-    "score": {
-      "total": 24.904,
-      "runs": [
-        24.904
-      ],
-      "unit": "seconds"
-    },
-    "score_source": "debut-fin",
-    "exact": true,
-    "confidence": "sur",
-    "rank": 4,
-    "notes": "boss non contrôlé",
-    "bot_season_week": null,
-    "player_ingame": null,
-    "runs_detail": [
-      {
-        "video_id": "64FnN1OZYRk",
-        "published_at": "2026-12-25T07:04:13+01:00",
-        "t": 56,
-        "stage": null,
-        "team": null,
-        "score_source": "debut-fin",
         "exact": true
       }
     ]
