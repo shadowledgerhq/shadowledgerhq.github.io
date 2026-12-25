@@ -6084,6 +6084,39 @@
     "regles": 22,
     "bot_season_week": null,
     "player_ingame": null,
+    "damage": 80130000000000,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 220,
+    "stage": null,
+    "team": 1,
+    "score": 199,
+    "score_source": "record",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": false,
+      "damage_step": 10000000000.0,
+      "total_score": null,
+      "total_score_affiche": 80194385953423,
+      "total_rage_count": 199,
+      "challenge_count": 1,
+      "time_left": "6d 6h"
+    },
+    "notes": [
+      "contrôle Personal Record : Total Score 80194385953423 incohérent avec les dégâts des groupes"
+    ]
+  },
+  {
+    "video_id": "gddIP437qdg",
+    "channel_id": "UC_8QmRbvacNZzfcba8wzfJA",
+    "channel_title": "Arise Nexus",
+    "published_at": "2026-12-25T10:50:49Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
     "damage": 80134385953423,
     "gate": null,
     "hunter_mode": null,
@@ -6108,7 +6141,7 @@
         32985634702
       ],
       "hunter_ranks_lus": 6,
-      "n_images": 6,
+      "n_images": 7,
       "successor_score": null,
       "successeur_present": false,
       "gabarits": {
@@ -6122,10 +6155,13 @@
           80134385953423
         ],
         "hunter_rank_1": [
-          21507417923565
+          21507417923565,
+          121507417923565
         ],
         "hunter_rank_2": [
-          1462832685063
+          85063,
+          1462832685063,
+          71462832685063
         ],
         "hunter_rank_3": [
           9620,
@@ -6140,6 +6176,7 @@
           135912241976
         ],
         "hunter_rank_6": [
+          5634702,
           32985634702
         ]
       },
@@ -6149,71 +6186,69 @@
         "stage": [
           [
             "Queen Ant",
-            6
+            7
           ]
         ],
         "player_score": [
           [
-            55642278274196,
-            1
+            99642278274196,
+            6
           ],
           [
-            99642278274196,
-            5
+            59642278274196,
+            1
           ]
         ],
         "rage_count": [
           [
             199,
-            6
+            7
           ]
         ],
         "play_time": [
           [
             "03:00",
-            6
+            7
           ]
         ],
         "hunter_rank_1": [
           [
-            21907417929565,
+            21907417923565,
+            2
+          ],
+          [
+            21507417923565,
             1
           ],
           [
-            21907417923565,
-            3
+            21907417929565,
+            1
           ]
         ],
         "hunter_rank_2": [
           [
-            1462832689064,
-            1
-          ],
-          [
             1462832685063,
             3
-          ]
-        ],
-        "hunter_rank_3": [
+          ],
           [
-            907545108620,
+            1462892685064,
             1
           ]
         ],
         "hunter_rank_4": [
           [
             445414084301,
-            4
+            3
           ]
         ],
         "hunter_rank_5": [
           [
-            195912241976,
-            1
-          ],
-          [
             135912241976,
             3
+          ],
+          [
+            195912241976,
+            1
           ]
         ],
         "hunter_rank_6": [
@@ -6221,9 +6256,15 @@
             32985634702,
             4
           ]
+        ],
+        "hunter_rank_3": [
+          [
+            907545109620,
+            1
+          ]
         ]
       },
-      "rc_images": 6,
+      "rc_images": 7,
       "final_images": 0,
       "rc_t": {
         "199": 210
@@ -6232,6 +6273,10 @@
         "rage_count": [
           [
             210,
+            199
+          ],
+          [
+            213,
             199
           ],
           [
@@ -6258,6 +6303,10 @@
         "final_score": [
           [
             210,
+            80134385953423
+          ],
+          [
+            213,
             80134385953423
           ],
           [
@@ -6287,7 +6336,17 @@
           210,
           {
             "stage": "Queen Ant",
-            "player_score": 55642278274196,
+            "player_score": 59642278274196,
+            "final_score": 80134385953423,
+            "rage_count": 199,
+            "play_time": "03:00"
+          }
+        ],
+        [
+          213,
+          {
+            "stage": "Queen Ant",
+            "player_score": 99642278274196,
             "final_score": 80134385953423,
             "rage_count": 199,
             "play_time": "03:00"
@@ -6311,10 +6370,9 @@
             "final_score": 80134385953423,
             "rage_count": 199,
             "play_time": "03:00",
-            "hunter_rank_1": 21907417929565,
-            "hunter_rank_2": 1462832689064,
-            "hunter_rank_3": 907545108620,
-            "hunter_rank_4": 445414084301,
+            "hunter_rank_1": 21507417923565,
+            "hunter_rank_2": 1462892685064,
+            "hunter_rank_3": 907545109620,
             "hunter_rank_5": 195912241976,
             "hunter_rank_6": 32985634702
           }
@@ -6327,7 +6385,7 @@
             "final_score": 80134385953423,
             "rage_count": 199,
             "play_time": "03:00",
-            "hunter_rank_1": 21907417923565,
+            "hunter_rank_1": 21907417929565,
             "hunter_rank_2": 1462832685063,
             "hunter_rank_4": 445414084301,
             "hunter_rank_5": 135912241976,
@@ -6419,22 +6477,7 @@
         [
           "fire",
           null,
-          "dark"
-        ],
-        [
-          "fire",
-          null,
           null
-        ],
-        [
-          "fire",
-          null,
-          "dark"
-        ],
-        [
-          "fire",
-          null,
-          "dark"
         ],
         [
           "fire",
@@ -6487,12 +6530,6 @@
         "fire",
         "dark",
         "fire",
-        "dark",
-        "fire",
-        "fire",
-        "dark",
-        "fire",
-        "dark",
         "fire",
         "dark",
         "fire",
@@ -6515,41 +6552,8 @@
       "écart OCR zone/image : rage_count",
       "Final Score implausible écarté : 80134385953423",
       "somme exacte par gabarits de chiffres : Final Score 80134385953423 (1 combinaison exacte)",
-      "lecture fusionnée (6 images)",
+      "lecture fusionnée (7 images)",
       "Final Score implausible écarté : 80134385953423"
-    ]
-  },
-  {
-    "video_id": "gddIP437qdg",
-    "channel_id": "UC_8QmRbvacNZzfcba8wzfJA",
-    "channel_title": "Arise Nexus",
-    "published_at": "2026-12-25T10:50:49Z",
-    "lang": "en",
-    "mode": "gb",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": 80130000000000,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 220,
-    "stage": null,
-    "team": 1,
-    "score": 199,
-    "score_source": "record",
-    "exact": true,
-    "confidence": "sur",
-    "detail": {
-      "damage_exact": false,
-      "damage_step": 10000000000.0,
-      "total_score": null,
-      "total_score_affiche": 80194385953423,
-      "total_rage_count": 199,
-      "challenge_count": 1,
-      "time_left": "6d 6h"
-    },
-    "notes": [
-      "contrôle Personal Record : Total Score 80194385953423 incohérent avec les dégâts des groupes"
     ]
   },
   {
