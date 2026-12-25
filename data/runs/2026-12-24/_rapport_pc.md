@@ -120,3 +120,20 @@ Un bloc par passage PC, le plus récent en bas, jamais effacé. Le passage GitHu
 - Résumé GB : IxSH6hHvgnM · Yuta · aucun Results lu · 203 RC sûr · water
 - Résumé GB : NegKacCDl98 · Zefir  · Results lu (6-36 s) · 172 RC à vérifier · final_score relu par gabarits de chiffres
 - Résumé GB : -wqIHv7OzyE · Willian · Results lu (527-616 s) · 221 RC à vérifier · dark · rage_count relu par gabarits de chiffres
+
+<!-- passage-pc pc-daily 2026-12-25T15:00:23.193611+00:00 -->
+## Passage pc-daily — 2026-12-25 16:00 (Paris)
+
+- Top 10 couvert : non (17 vidéos candidates au top 10 restantes)
+- **Passage complet : non** (vidéos restantes à traiter)
+- Vidéos traitées ce passage : 1 · en_cours restantes : 24 (dont 22 à traiter par le PC)
+- Erreurs bloquantes : aucune
+- Lancement : manuel
+- Durée du passage : 4 min
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
+- Sous-titres en attente : 3 avant la règle → 2 après (1 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Résumé GB : IxSH6hHvgnM · Yuta · aucun Results lu · 203 RC sûr · water
+- Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
+- Résumé GB : NegKacCDl98 · Zefir  · Results lu (6-36 s) · 172 RC à vérifier · final_score relu par gabarits de chiffres
+- Résumé GB : -wqIHv7OzyE · Willian · Results lu (527-616 s) · 425 RC à vérifier · dark · rage_count relu par gabarits de chiffres
