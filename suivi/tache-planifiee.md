@@ -1,12 +1,14 @@
-# SUIVI — Tâche planifiée — 2026-12-24
+# SUIVI — Tâche planifiée — 2026-12-25
 ## Fait
 - Contrôle quotidien actif, rapports dans docs/controle/ (grille : README.md)
 - 24/12 : audit du jeudi (docs/controle/2026-12-24.md)
+- 25/12 : semaine 17/12 gelée
 ## En cours
-- Semaine 17/12 ouverte : remettre pc.geler=true à la clôture
+- Semaine 24/12
 ## À faire
 - Surveiller le retard du weekly GitHub jeudi prochain
+- Vérifier le disque du pc lycée
 ## Besoin d'Alexis
-- Rien
+- pc lycée : « SLA - reparer et lancer » puis « Oui »
 ## Demandes de modif du skill
 - rien
