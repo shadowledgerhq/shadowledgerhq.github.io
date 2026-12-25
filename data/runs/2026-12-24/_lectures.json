@@ -1449,38 +1449,34 @@
     "team": 2,
     "score": 16665386,
     "score_source": "video-complete",
-    "exact": false,
-    "confidence": "a_verifier",
+    "exact": true,
+    "confidence": "sur",
     "detail": {
       "ecran": "poc_palier",
       "tier": 17,
       "total_contribution": 10514753388249,
-      "goal_progress": 66.03,
+      "goal_progress": 66.53,
       "team_pct": [
-        39.04,
+        35.04,
         31.49
       ],
       "play_time": "02:00",
-      "player": 7806657899,
+      "player": 8547806657899,
       "successor": 0,
       "hunters": [
         1204646442478,
-        69279087,
+        535369279087,
         226931008785
       ],
       "v40": true,
-      "v40_sur": false,
+      "v40_sur": true,
       "par_t": [
         177,
-        178
-      ],
-      "sans_score": true
+        178,
+        179
+      ]
     },
-    "notes": [
-      "contrôle POC palier : a : Rank Score 16665386 ≠ 16660300 (palier 17, 66.03 %)",
-      "contrôle POC palier : b : Goal Progress 66.03 % ≠ Team 1 39.04 % + Team 2 31.49 %",
-      "contrôle POC palier : c : somme 1439453388249 ≠ Total Contribution 10514753388249"
-    ]
+    "notes": []
   },
   {
     "video_id": "9WnsCk8d0JI",

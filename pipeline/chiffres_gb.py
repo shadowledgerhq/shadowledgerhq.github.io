@@ -278,6 +278,28 @@ def lire_compteur(crop_bgr, tpl=None):
         return []
 
 
+def lire_pourcentage(crop_bgr, tpl=None):
+    """25/12 (POC Arise Nexus, Team 2) : `35.04%` petit, tesseract confond 5 / 9 / 3 (lu 39.04). Les gabarits lisent les chiffres (point et
+    % ignorés) : 3 à 5 chiffres = pourcentage à 2 décimales. Les deux vues (canal max / min) doivent donner la même valeur, sinon []."""
+    cv2, _ = _cv()
+    tpl = gabarits() if tpl is None else tpl
+    if cv2 is None or not tpl or crop_bgr is None or getattr(crop_bgr, "size", 0) == 0 or crop_bgr.ndim != 3:
+        return []
+    try:
+        trouves = set()
+        for v in (crop_bgr.max(axis=2), crop_bgr.min(axis=2)):
+            for h in _hauteurs(v):
+                big = cv2.resize(v, None, fx=HN / h, fy=HN / h, interpolation=cv2.INTER_CUBIC)
+                chaine, _, _ = _chaine(big, tpl)
+                if 3 <= len(chaine) <= 5:
+                    valeur = int("".join(a[2] for a in chaine)) / 100
+                    if valeur <= 100:
+                        trouves.add(valeur)
+        return sorted(trouves) if len(trouves) == 1 else []
+    except Exception:
+        return []
+
+
 def candidat_rage_count(png, config, cadre=None, mode="bords", tpl=None, zones=None):
     """Image Results GB -> valeur unique du Rage Count lue par gabarits, ou None."""
     cv2, _ = _cv()

@@ -111,6 +111,15 @@ def _nettoyer(png):
     cv2.imwrite(str(png), cv2.copyMakeBorder(255 - garde, 10, 10, 10, 10, cv2.BORDER_CONSTANT, value=255))
 
 
+POURCENTS = ("goal", "t1", "t2", "t1b", "t2b", "reste")
+
+
+def _gabarits_devant(valeurs_gabarits, valeurs_lues, maximum):
+    """Candidats : d'abord ce que les gabarits ont lu (25/12 : jamais coupé par la limite des plus votés de tesseract), puis le vote."""
+    g = [v for v in dict.fromkeys(valeurs_gabarits) if v is not None]
+    return g + [v for v in _candidats(valeurs_lues, maximum) if v not in g]
+
+
 def _lectures_gabarits(png, zones):
     """22/12 (semaine 17/12 : 3 POC non sûres sur 3 alors que l'écran se lit à l'œil, tesseract confondait des chiffres) : les nombres à virgules
     des zones (contributions, total, Rank Score) sont AUSSI lus par les gabarits de chiffres du jeu (`chiffres_gb`), police identique à celle du
@@ -128,10 +137,13 @@ def _lectures_gabarits(png, zones):
         h_img, l_img = img.shape[:2]
         sortie = {}
         for nom, (x, y, w, h, _extra) in zones.items():
-            if nom not in ("player", "successor", "hunter_1", "hunter_2", "hunter_3", "total", "rank_score"):
+            if nom not in ("player", "successor", "hunter_1", "hunter_2", "hunter_3", "total", "rank_score") + POURCENTS:
                 continue
             x0, y0, x1, y1 = max(0, int(x)), max(0, int(y)), min(l_img, int(x + w)), min(h_img, int(y + h))
             if x1 - x0 < 10 or y1 - y0 < 10:
+                continue
+            if nom in POURCENTS:
+                sortie[nom] = [f"{v:.2f}%" for v in chiffres_gb.lire_pourcentage(img[y0:y1, x0:x1], tpl)]
                 continue
             sortie[nom] = [f"{v:,}" for v in chiffres_gb.lire_nombre(img[y0:y1, x0:x1], tpl)]
         return sortie
@@ -363,7 +375,7 @@ def _lire(outils, png, texte=None):
             # 22/12 (IgudiMPVIKc) : les gabarits lisent les contributions en entier là où tesseract perd des chiffres de tête (5380 pour
             # 544,005,380) et la somme (c) passe quand même avec les valeurs tronquées : les valeurs des gabarits passent devant ; (c) décide toujours.
             g = [int(re.sub(r"\D", "", t)) for t in gab.get(n, []) if re.sub(r"\D", "", t)]
-            cand[n] = [v for v in cand[n] if v in g] + [v for v in cand[n] if v not in g]
+            cand[n] = _gabarits_devant(g, _un_nombre(brut[n], elargi=elargi), 8)
         if "rank_score" in zones:
             cand["rank_score"] = _candidats(_un_nombre(brut["rank_score"]), 8)
             # 22/12 : un Rank Score que les gabarits lisent aussi passe devant (tesseract lisait 17 261 076 pour 17 261 078, contrôle (a) à ±100 aveugle)
@@ -371,7 +383,8 @@ def _lire(outils, png, texte=None):
             for k in ("goal", "t1", "t2", "reste"):
                 if k in brut:
                     autres = brut.get(k + "b", []) if k in ("t1", "t2") else []
-                    cand[k] = _candidats([pourcentage(t) for t in brut[k] + autres], 4)
+                    g = [pourcentage(t) for n in ((k, k + "b") if k in ("t1", "t2") else (k,)) for t in gab.get(n, [])]
+                    cand[k] = _gabarits_devant(g, [pourcentage(t) for t in brut[k] + autres], 4)
         horloges = []
         for t in brut.get("play_time", []):
             m = re.search(r"(\d{1,2}):(\d{2})(?!\d)", t)
