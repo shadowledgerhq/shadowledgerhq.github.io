@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-25 23:12 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-25 23:16 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -18,7 +18,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : NegKacCDl98 · Zefir  · Results lu (6-36 s) · 172 RC à vérifier · final_score relu par gabarits de chiffres
 - Résumé GB : -wqIHv7OzyE · Willian · Results lu (527-616 s) · 425 RC à vérifier · dark · rage_count relu par gabarits de chiffres
 
-- Semaine : 24 en cours (dont 20 pour le PC), 19 terminée(s), 41 rejetée(s)
+- Semaine : 23 en cours (dont 19 pour le PC), 19 terminée(s), 42 rejetée(s)
 - Classements : bot 5, gb 13, poc 3
 
 ## À vérifier (7)
