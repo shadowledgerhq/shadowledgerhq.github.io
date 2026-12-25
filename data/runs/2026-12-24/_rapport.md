@@ -1,28 +1,23 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-25 16:09 (Paris)
+# Rapport — semaine 2026-12-24 — passage pc-daily — 2026-12-25 16:04 (Paris)
 
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
-
-## Passage pc-daily — 2026-12-25 16:00 (Paris)
-
-- Top 10 couvert : non (17 vidéos candidates au top 10 restantes)
+- Top 10 couvert : non (16 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
-- Vidéos traitées ce passage : 1 · en_cours restantes : 24 (dont 22 à traiter par le PC)
+- Vidéos traitées ce passage : 1 · en_cours restantes : 23 (dont 21 à traiter par le PC)
 - Erreurs bloquantes : aucune
-- Lancement : manuel
-- Durée du passage : 4 min
+- Lancement : planificateur
+- Durée du passage : 14 min
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
-- Sous-titres en attente : 3 avant la règle → 2 après (1 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Sous-titres en attente : 14 avant la règle → 7 après (15 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : IxSH6hHvgnM · Yuta · aucun Results lu · 203 RC sûr · water
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 - Résumé GB : NegKacCDl98 · Zefir  · Results lu (6-36 s) · 172 RC à vérifier · final_score relu par gabarits de chiffres
 - Résumé GB : -wqIHv7OzyE · Willian · Results lu (527-616 s) · 425 RC à vérifier · dark · rage_count relu par gabarits de chiffres
 
-- Semaine : 24 en cours (dont 20 pour le PC), 14 terminée(s), 36 rejetée(s)
+- Semaine : 23 en cours (dont 21 pour le PC), 15 terminée(s), 36 rejetée(s)
 - Classements : bot 5, gb 12, poc 1
 
-## À vérifier (8)
-- bot · aaaaaaaaaaaa · 22.029 · vcY4EsrspDI · score provisoire (titre) : 22.029; semaine confirmée (titre); boss non contrôlé
+## À vérifier (7)
 - bot · 𐐂露依Rui ルイ 𐐚 · 22.032 · IbBF4KlPteg · score provisoire (titre) : 22.032秒; semaine confirmée (titre); boss non contrôlé
 - bot · 리히온 · 33.0 · vr_GWhoQ3NU · score provisoire (titre) : 33초; chrono incomplet : rang prudent; boss non contrôlé
 - gb · Willian · 425 · -wqIHv7OzyE · rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 240297862988786 (1 combinaison exacte); lecture fusionnée (5 images); RC cohérent avec les dégâts (attendu ≈ 221); contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 1 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); contrôle sans Hunter Rank : Player's Score illisible; RC cohérent avec les dégâts (attendu ≈ 204); run 2/2 (RC 204) : promu sûr (preuves convergentes v54) : RC 204 = titre/description + RC lu à l'écran (1 image(s)) + courbe RC/dégâts (attendu ≈ 204) ; ligne à vérifier car l'autre run n'est pas confirmée; élément associé titre + chasseurs; à vérifier : élément de la run non identifié
@@ -42,4 +37,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- 14 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
+- régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
+- 8 vidéo(s) reportée(s) pour les images (limite 25)
+- 23 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
