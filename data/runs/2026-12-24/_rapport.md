@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-25 00:39 (Paris)
+# Rapport — semaine 2026-12-24 — passage daily — 2026-12-25 03:43 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -16,7 +16,9 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : IxSH6hHvgnM · Yuta · Results lu (189-250 s) · 203 RC à vérifier · water · publiée juste après le reset : semaine précédente ?
 - Résumé GB : NegKacCDl98 · Zefir  · Results lu (6-36 s) · 172 RC à vérifier · score provisoire (titre) : 172 rc
 
-- Semaine : 17 en cours (dont 16 pour le PC), 10 terminée(s), 25 rejetée(s)
+- Quota : 1767 unités
+- Ce passage : 4 vidéo(s) nouvelle(s), 0 rejetée(s), 0 score(s) provisoire(s)
+- Semaine : 21 en cours (dont 20 pour le PC), 10 terminée(s), 25 rejetée(s)
 - Classements : bot 2, gb 9, poc 1
 
 ## À vérifier (6)
@@ -38,4 +40,4 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- semaine 2026-12-17 en attente de gel (passage PC hebdomadaire)
