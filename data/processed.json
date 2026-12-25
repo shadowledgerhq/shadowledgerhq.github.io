@@ -31535,15 +31535,43 @@
     "channel_id": "UCpO5zo-sI9gOFRN-kva5NmQ",
     "published_at": "2026-12-24T15:03:21Z",
     "first_seen": "2026-12-24",
-    "updated_at": "2026-12-25",
+    "updated_at": "2026-12-26",
     "last_tri": 4,
-    "status": "en_cours",
+    "status": "termine",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 22,
-    "relecture": "2026-12-24"
+    "relecture": "2026-12-24",
+    "pc": {
+      "tri2": "fait",
+      "hauteurs": [
+        144,
+        180,
+        240,
+        360,
+        480,
+        720,
+        1080
+      ],
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "hud_suite": [],
+      "bot_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "fin_dense": true,
+      "balayage": true,
+      "hud_amont": [
+        224
+      ],
+      "tri3": "fait",
+      "date": "2026-12-26",
+      "tri4": "fait"
+    }
   },
   "7LUSv-mzmQc": {
     "week": "2026-12-24",
