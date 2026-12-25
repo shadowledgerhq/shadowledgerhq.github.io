@@ -322,9 +322,9 @@
     "pause_s": 20, "pause_antibot_h": [0, 2, 6, 12], "_pause_antibot_h": "v50 (03/12) : heures de pause yt-dlp après le 1er, 2e, 3e… échec anti-bot consécutif (plafond 12 h) ; 0 = relance habituelle. Pendant la pause, chaque passage daily sonde l'adresse (1 requête -F) et, si elle est refusée, travaille en mode dégradé (miniatures, titres, classement). Voir pc_pause.py.",
     "yt_dlp_options": [], "_jeton_youtube": "05/12 (anti-bot) : avec plusieurs PC (pc_nom), un seul appelle yt-dlp à la fois (branche verrou/youtube, pc_reseau.jeton_youtube) puis 45 s de pause pour tous (pc_local.json : espacement_youtube_s) ; attente au plus attente_youtube_min (10) sinon vidéos reportées ; un anti-bot coupe YouTube à tout le réseau antibot_reseau_min (90) minutes. Options polies de chaque appel : ytdlp_politesse (défaut pc.POLITESSE_DEFAUT : --sleep-requests 1, 3 nouvelles tentatives espacées au lieu de 10).",
     "_yt_dlp_options": "Options ajoutées à chaque appel de yt-dlp, ex. [\"--impersonate\", \"chrome\"] (nécessite yt-dlp[default,curl-cffi]) si YouTube répond 429.",
-    "geler": false,
-    "semaine_ecoulee": true,
-    "_semaine_ecoulee": "24/12 (Alexis : « ne clôture pas tant que tout n'est pas fini ») : true et geler=false tant que la semaine du 17/12 n'est pas close, puis revenir à false / true. v41 : false = coupure nette au reset, les passages daily ne traitent plus la semaine passée (le classement sert de tuto : pas de modification après coup). true = v39 (semaine écoulée non gelée traitée avec la courante).",
+    "geler": true,
+    "semaine_ecoulee": false,
+    "_semaine_ecoulee": "25/12 : semaine du 17/12 close à la demande d'Alexis. v41 : false = coupure nette au reset, les passages daily ne traitent plus la semaine passée (le classement sert de tuto : pas de modification après coup). true = v39 (semaine écoulée non gelée traitée avec la courante).",
     "images": {
       "_doc": "Tris 3-4 (SPEC §3). OCR sur l'image ENTIÈRE : les recadrages par zone sont [EN ATTENTE] des images de référence. Langues tesseract à installer : eng, kor, jpn.",
       "actif": true,
