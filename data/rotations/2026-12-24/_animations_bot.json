@@ -14,5 +14,46 @@
     "runs": {
       "1": []
     }
+  },
+  "64FnN1OZYRk": {
+    "version": 1,
+    "confidence": "a_verifier",
+    "methode": "baisse des autres boutons",
+    "runs": {
+      "1": [
+        {
+          "t": 20.0,
+          "hunter": "inconnu",
+          "slot": "ultimate",
+          "t_appui": 19.5,
+          "anim_fin": 22.1,
+          "anim_s": 2.6
+        },
+        {
+          "t": 21.5,
+          "hunter": "sjw",
+          "slot": "sjw_skill_1",
+          "t_appui": 20.6,
+          "anim_fin": null,
+          "anim_s": null
+        },
+        {
+          "t": 27.0,
+          "hunter": "inconnu",
+          "slot": "ultimate",
+          "t_appui": 26.1,
+          "anim_fin": null,
+          "anim_s": null
+        },
+        {
+          "t": 43.0,
+          "hunter": "inconnu",
+          "slot": "skill_1",
+          "t_appui": 42.7,
+          "anim_fin": null,
+          "anim_s": null
+        }
+      ]
+    }
   }
 }

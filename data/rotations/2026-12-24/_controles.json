@@ -62,5 +62,37 @@
       null,
       "chrono du HUD non lu"
     ]
+  ],
+  "64FnN1OZYRk": [
+    [
+      "durée ≥ chrono − 0,5 s",
+      true,
+      "durée 37.0 s, chrono 24.904 s (×1.5)"
+    ],
+    [
+      "fin avant la composition",
+      false,
+      "fin 52.5 s, composition 6 s"
+    ],
+    [
+      "≥ 1 événement SJW",
+      true,
+      "5 événement(s)"
+    ],
+    [
+      "≥ 1 événement par chasseur actif identifié",
+      null,
+      "actifs identifiés [], avec événement []"
+    ],
+    [
+      "aucune recharge relancée trop tôt",
+      true,
+      "ok"
+    ],
+    [
+      "t_game croissant, ≤ chrono, phases dans la fenêtre",
+      true,
+      "13 lecture(s) 1.631→23.501 s ; croissant True ; dernier ≤ chrono True ; phases [] (non évaluable)"
+    ]
   ]
 }
