@@ -16,7 +16,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 - Résumé GB : NM4usogdiw4 · aucun Results lu · pas classée
 
-- Semaine : 42 en cours (dont 39 pour le PC), 23 terminée(s), 48 rejetée(s)
+- Semaine : 41 en cours (dont 38 pour le PC), 23 terminée(s), 49 rejetée(s)
 - Classements : bot 8, gb 14, poc 3
 
 ## À vérifier (9)
