@@ -1,208 +1,144 @@
 {
  "semaine": "2026-12-24",
  "alertes": [
+  "14 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
   "régime prudent (anti-bot récent sur le réseau) : 3 vidéo(s) par passage, appels YouTube espacés de 420 s",
-  "32 vidéo(s) reportée(s) pour les images (limite 3)",
-  "_NMC0YfOYKg : libellés es inconnus ou écran Results absent (langue es gérée) (aucun écran GB reconnu)"
+  "19 vidéo(s) reportée(s) pour les images (limite 3)",
+  "oImAtbbu9f0 : actualités : aucun écran de jeu, vidéo rejetée"
  ],
  "lectures": [
   {
-   "video_id": "_NMC0YfOYKg",
-   "channel_id": "UCj2aj6EQ7-iBzfM3UFSjXRg",
-   "channel_title": "AWE",
-   "published_at": "2026-12-26T03:52:44Z",
-   "lang": "es-419",
-   "mode": "gb",
+   "video_id": "c6DKmn9HJM0",
+   "channel_id": "UCpZghIB4XlahSHHidbFN0tA",
+   "channel_title": "PADWAE",
+   "published_at": "2026-12-26T06:59:17Z",
+   "lang": "ko",
+   "mode": "bot",
    "regles": 22,
    "bot_season_week": null,
    "player_ingame": null,
    "damage": null,
    "gate": null,
    "hunter_mode": null,
-   "t": null,
+   "t": 40,
    "stage": null,
    "team": null,
-   "score": 191,
-   "score_source": "titre",
-   "exact": false,
-   "confidence": "a_verifier",
-   "detail": {},
-   "notes": [
-    "score provisoire (titre) : 191 iras",
-    "description : 385 iras"
-   ]
-  },
-  {
-   "video_id": "J69VqzGA8GQ",
-   "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
-   "channel_title": "HS Retro Gaming",
-   "published_at": "2026-12-25T20:00:19Z",
-   "lang": "en-US",
-   "mode": "gb",
-   "regles": 22,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": null,
-   "gate": null,
-   "hunter_mode": null,
-   "t": 90,
-   "stage": "Queen Ant",
-   "team": null,
-   "score": null,
-   "score_source": null,
+   "score": 23.93,
+   "score_source": "video-complete",
    "exact": false,
    "confidence": "a_verifier",
    "detail": {
-    "ecran": "combat_sans_chrono",
-    "hud_points": 1584999284,
-    "hud_rage_count": 14,
-    "separateur_perdu": false,
-    "elements_hud": [
-     null,
-     null,
-     null
+    "phases": [
+     9.104,
+     17.258,
+     23.93
+    ],
+    "play_time": null,
+    "v27": true,
+    "v27_sur": false,
+    "par_t": [
+     40,
+     43,
+     44,
+     45,
+     46,
+     47
     ]
    },
-   "notes": []
-  },
-  {
-   "video_id": "J69VqzGA8GQ",
-   "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
-   "channel_title": "HS Retro Gaming",
-   "published_at": "2026-12-25T20:00:19Z",
-   "lang": "en-US",
-   "mode": "gb",
-   "regles": 22,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": 3896194393,
-   "gate": null,
-   "hunter_mode": null,
-   "t": 226,
-   "stage": null,
-   "team": null,
-   "score": null,
-   "score_source": null,
-   "exact": false,
-   "confidence": "a_verifier",
-   "detail": {
-    "ecran": "combat",
-    "hud_points": 3896194393,
-    "chrono_hud": 0.21,
-    "separateur_perdu": false,
-    "hud_rage_count": 19,
-    "elements_hud": [
-     null,
-     "wind",
-     "light"
-    ],
-    "t_debut": 80,
-    "t_fin": 226,
-    "elements_hud_par_t": {
-     "80": [
-      null,
-      "wind",
-      "light"
-     ],
-     "110": [
-      null,
-      "wind",
-      "light"
-     ],
-     "140": [
-      null,
-      "wind",
-      "light"
-     ],
-     "170": [
-      null,
-      "wind",
-      "light"
-     ],
-     "180": [
-      null,
-      "wind",
-      "light"
-     ],
-     "190": [
-      null,
-      "wind",
-      "light"
-     ],
-     "200": [
-      null,
-      "wind",
-      "light"
-     ],
-     "210": [
-      null,
-      "wind",
-      "light"
-     ],
-     "214": [
-      null,
-      "wind",
-      "light"
-     ],
-     "218": [
-      null,
-      "wind",
-      "light"
-     ],
-     "226": [
-      null,
-      "wind",
-      "light"
-     ]
-    },
-    "damage_exact": false,
-    "damage_source": "hud"
-   },
    "notes": [
-    "HUD : Boss Rage Count x19, chrono 0.21"
+    "boss non contrôlé",
+    "BOT ja : temps de jeu non lu"
    ]
   },
   {
-   "video_id": "_NMC0YfOYKg",
-   "channel_id": "UCj2aj6EQ7-iBzfM3UFSjXRg",
-   "channel_title": "AWE",
-   "published_at": "2026-12-26T03:52:44Z",
-   "lang": "es-419",
-   "mode": "gb",
+   "video_id": "5qE-4n51Gf0",
+   "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
+   "channel_title": "HS Retro Gaming",
+   "published_at": "2026-12-25T05:00:11Z",
+   "lang": "en-US",
+   "mode": "bot",
    "regles": 22,
    "bot_season_week": null,
    "player_ingame": null,
    "damage": null,
    "gate": null,
    "hunter_mode": null,
-   "t": null,
+   "t": 202,
    "stage": null,
    "team": null,
-   "score": 385,
-   "score_source": "miniature",
-   "exact": false,
-   "confidence": "a_verifier",
+   "score": 158.068,
+   "score_source": "debut-fin",
+   "exact": true,
+   "confidence": "sur",
    "detail": {
-    "texte_miniature": true,
-    "votes_miniature": 4,
-    "brut_miniature": "385 IRAS"
+    "phases": [
+     82.119,
+     127.251,
+     158.068
+    ],
+    "play_time": 158,
+    "armes_sjw_vides": false,
+    "v27": true,
+    "v27_sur": true,
+    "par_t": [
+     202,
+     204
+    ]
    },
    "notes": [
-    "score provisoire (miniature) : 385 IRAS"
+    "boss non contrôlé"
+   ]
+  },
+  {
+   "video_id": "EgyZeRlxobA",
+   "channel_id": "UCZdD_hZZGOctL2QuGrL0RPg",
+   "channel_title": "Black Thunder X",
+   "published_at": "2026-12-25T07:53:24Z",
+   "lang": "en",
+   "mode": "bot",
+   "regles": 22,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": null,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 241,
+   "stage": null,
+   "team": null,
+   "score": 27.981,
+   "score_source": "debut-fin",
+   "exact": true,
+   "confidence": "sur",
+   "detail": {
+    "phases": [
+     11.037,
+     19.916,
+     27.981
+    ],
+    "play_time": 27,
+    "v27": true,
+    "v27_sur": true,
+    "par_t": [
+     241,
+     243
+    ]
+   },
+   "notes": [
+    "boss non contrôlé"
    ]
   }
  ],
  "processed": {
-  "J69VqzGA8GQ": {
+  "5qE-4n51Gf0": {
    "week": "2026-12-24",
    "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
-   "published_at": "2026-12-25T20:00:19Z",
-   "first_seen": "2026-12-26",
+   "published_at": "2026-12-25T05:00:11Z",
+   "first_seen": "2026-12-25",
    "updated_at": "2026-12-26",
-   "last_tri": 4,
-   "status": "en_cours",
+   "last_tri": 3,
+   "status": "termine",
    "modes": [
-    "gb"
+    "bot"
    ],
    "pc_needed": false,
    "regles": 22,
@@ -213,38 +149,56 @@
      1080
     ],
     "ecran_jeu": true,
-    "hud_suite": [
-     226
-    ],
+    "hud_suite": [],
     "bot_suite": [],
     "palier_suite": [],
-    "results_lus": [
-     [
-      238,
-      238
-     ],
-     [
-      226,
-      238
-     ]
-    ],
-    "fin_dense": true,
+    "results_lus": [],
     "hud_amont": [],
     "tri3": "fait",
     "date": "2026-12-26",
-    "tri4": "fait"
+    "tri4": "inutile"
    }
   },
-  "_NMC0YfOYKg": {
+  "EgyZeRlxobA": {
    "week": "2026-12-24",
-   "channel_id": "UCj2aj6EQ7-iBzfM3UFSjXRg",
-   "published_at": "2026-12-26T03:52:44Z",
+   "channel_id": "UCZdD_hZZGOctL2QuGrL0RPg",
+   "published_at": "2026-12-25T07:53:24Z",
+   "first_seen": "2026-12-25",
+   "updated_at": "2026-12-26",
+   "last_tri": 3,
+   "status": "termine",
+   "modes": [
+    "bot"
+   ],
+   "pc_needed": false,
+   "regles": 22,
+   "pc": {
+    "tri2": "fait",
+    "image_taille": [
+     1920,
+     858
+    ],
+    "ecran_jeu": true,
+    "hud_suite": [],
+    "bot_suite": [],
+    "palier_suite": [],
+    "results_lus": [],
+    "hud_amont": [],
+    "tri3": "fait",
+    "date": "2026-12-26",
+    "tri4": "inutile"
+   }
+  },
+  "c6DKmn9HJM0": {
+   "week": "2026-12-24",
+   "channel_id": "UCpZghIB4XlahSHHidbFN0tA",
+   "published_at": "2026-12-26T06:59:17Z",
    "first_seen": "2026-12-26",
    "updated_at": "2026-12-26",
    "last_tri": 4,
-   "status": "en_cours",
+   "status": "termine",
    "modes": [
-    "gb"
+    "bot"
    ],
    "pc_needed": false,
    "regles": 22,
@@ -252,51 +206,42 @@
     "sous_titres": "inutile",
     "tri2": "fait",
     "image_taille": [
-     1080,
-     1920
+     1920,
+     888
     ],
     "ecran_jeu": true,
     "hud_suite": [],
-    "bot_suite": [],
+    "bot_suite": [
+     43
+    ],
     "palier_suite": [],
     "results_lus": [],
-    "fin_dense": true,
-    "balayage": true,
     "hud_amont": [],
     "tri3": "fait",
     "date": "2026-12-26",
-    "tri4": "fait",
-    "libelles_inconnus": "es"
+    "balayage_bot": true,
+    "tri4": "fait"
    }
   }
  },
  "fichiers_logs_ocr": [
-  "J69VqzGA8GQ_recherche_226_gb_combat_incertain.txt",
-  "J69VqzGA8GQ_recherche_237.txt",
-  "J69VqzGA8GQ_recherche_237_gb_results_partiel.txt",
-  "J69VqzGA8GQ_recherche_238.txt",
-  "J69VqzGA8GQ_recherche_238_gb_results_partiel.txt",
-  "J69VqzGA8GQ_recherche_239_gb_results_partiel.txt",
-  "J69VqzGA8GQ_tri3_212_gb_combat_incertain.txt",
-  "J69VqzGA8GQ_tri3_214_gb_combat_incertain.txt",
-  "J69VqzGA8GQ_tri3_218_gb_combat_incertain.txt",
-  "J69VqzGA8GQ_tri3_222_gb_combat_incertain.txt",
-  "J69VqzGA8GQ_tri3_224_gb_combat_incertain.txt",
-  "J69VqzGA8GQ_tri3_226_gb_combat_incertain.txt",
-  "J69VqzGA8GQ_tri3_238_gb_results_partiel.txt",
-  "J69VqzGA8GQ_tri4_110_gb_combat_incertain.txt",
-  "J69VqzGA8GQ_tri4_140_gb_combat_incertain.txt",
-  "J69VqzGA8GQ_tri4_210_gb_combat_incertain.txt",
-  "J69VqzGA8GQ_tri4_50_gb_combat_incertain.txt",
-  "J69VqzGA8GQ_tri4_90_gb_combat_incertain.txt",
-  "_NMC0YfOYKg_tri3_47_gb_combat_incertain.txt"
+  "5qE-4n51Gf0_tri3_202_bot.txt",
+  "5qE-4n51Gf0_tri3_204_bot.txt",
+  "EgyZeRlxobA_tri3_241_bot.txt",
+  "EgyZeRlxobA_tri3_243_bot.txt",
+  "c6DKmn9HJM0_recherche_44_bot.txt",
+  "c6DKmn9HJM0_recherche_45_bot.txt",
+  "c6DKmn9HJM0_recherche_46_bot.txt",
+  "c6DKmn9HJM0_recherche_47_bot.txt",
+  "c6DKmn9HJM0_tri3_43_bot.txt",
+  "c6DKmn9HJM0_tri3_45_bot.txt",
+  "c6DKmn9HJM0_tri3_47_bot.txt",
+  "c6DKmn9HJM0_tri4_40_bot.txt"
  ],
  "textes_recherche": {
-  "J69VqzGA8GQ_recherche_226_gb_combat_incertain.txt": "pam smart NM sem A Bro \\ ieee La Il\nk a = =| we orate ani ole. _ faa ie a\nPoints 3.878,033522 Qe) SONI O AACN ASST Oy\nBoss Rage Count x19 — ES Koel ( ki ~~\n4 Tn \" 9 ) “Team A “Team B_\n7 4 9 \\ se\n910 xiTs TE is 0 ( Fs 7\n| wf 4 NS ae KX —\n| G A - i Ny} >. Béy | (2) \"iy\nes OVE A\n— - y -* Pe a) 3}\na by vA ie ui  ———— TAB\ns i bee? _ a View\nBo ad a x ¥ Formation Info\nise ’So tS eS | “Ww oe, Za\nFg AGN, (e) Rw SO) an) Ro) - re) R| | LEFT SHIFT G Cc B\nae os eS CA 110624 /11D624 ‘2 a 9 a K\nL____S—_ SSE , le >\n— . ee ——_—“0TB/4285 . Q DB 6 SERGE\n3 - ‘\n",
-  "J69VqzGA8GQ_recherche_237.txt": "3 4 / - ; | cd,\nYour points have been registered.\na ad y meal A;\n=— , h\n",
-  "J69VqzGA8GQ_recherche_237_gb_results_partiel.txt": "- = 4\n' y Vv | Zw oa\nYour points have been registered.\n- 7/4 % ~ eee mm % a a\\ ) a P a\nVn : am A L esa Ye a\n",
-  "J69VqzGA8GQ_recherche_238.txt": "wi\n4 684,659, 1: Rage Rewards\n‘ yal 102, 5g\nCy Vi ot | val Ve\nWis . 4 a\n3 295,109,219\n~ 34 Tap the screen to continue.\n",
-  "J69VqzGA8GQ_recherche_238_gb_results_partiel.txt": "wi\n4 684,659, 1: Rage Rewards\n‘ yal 102, 5g\nCy Vi ot | val Ve\nWis . 4 a\n3 295,109,219\n~ 34 Tap the screen to continue.\n",
-  "J69VqzGA8GQ_recherche_239_gb_results_partiel.txt": "Queen Ant\nG\n4 584,659, 1: Rage Rewards\nVoll 396\n5 295,109,219\n~ 34 Tap the screen to continue.\n"
+  "c6DKmn9HJM0_recherche_44_bot.txt": ": | * Ｌ 페 » Sf 시간 00:23\n트윈 헤드 오우거 >= *\nPhase 1 00:09.104 ’ =\nPhase 2 … 놀 대 : A\nPhase 3 00:23:90\n») =>\nB% 전 투 옵션\n» 0 ~ “ad | 다 시 하기 나가기\n",
+  "c6DKmn9HJM0_recherche_45_bot.txt": "CL a a nial! 00:23\n트윈 헤드 오우거 b J ,\nf a ㆍ\nPhase 1 0:09.10. ~ \"\n일 ㄴ 22\nPhase 2 00172! ‘ q X y A\nme 2 00:23.9 wl x w ‘. 한 「\n\\ / ‘ > 4 | '\n0 SE ABA 2s | “%\n： 그 = 다 시 하 기 나가기\n",
+  "c6DKmn9HJM0_recherche_46_bot.txt": ">. 1 “ a ;\n\\\\ we <\n트윈 헤드 오우거 、 a. E\n* “^ 때\nPhase 1 oe L\nPhase 2 :17.258 j 를 sd ® ~ VA\nPhase 3 02890 | ~ \\ \\ ~\n(% seen)\n00:23.930 ' 다 시 하기 나가기\n",
+  "c6DKmn9HJM0_recherche_47_bot.txt": "\\ 진행 시간 00:23\n, a\n\n트윈 헤드 오우거 ‘ PS\nPhase 1 00:09.104 5 +: |\nPhase 2 x ' is _ . pA\n\n88 0028.88 0 0 때 ~. ~ * .\nPhase 3 “Hie = 주\n\n/ {\n, ~ >\n\nOia SSAC oe\n: ? 6 0023990 오고 9 다 시 하기 나가기\n"
  }
 }
