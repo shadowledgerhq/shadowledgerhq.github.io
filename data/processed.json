@@ -31180,7 +31180,7 @@
     "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
     "published_at": "2026-12-24T10:14:25Z",
     "first_seen": "2026-12-24",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-27",
     "last_tri": 4,
     "status": "en_cours",
     "modes": [
@@ -31211,7 +31211,7 @@
       "balayage": true,
       "hud_amont": [],
       "tri3": "fait",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "tri4": "fait",
       "libelles_inconnus": "ko"
     }
@@ -32781,45 +32781,8 @@
     "modes": [
       "gb"
     ],
-    "pc_needed": false,
-    "regles": 22,
-    "pc": {
-      "tri2": "fait",
-      "hauteurs": [
-        144,
-        180,
-        240,
-        360,
-        480,
-        720,
-        1080
-      ],
-      "image_taille": [
-        1920,
-        1080
-      ],
-      "ecran_jeu": true,
-      "hud_suite": [
-        226
-      ],
-      "bot_suite": [],
-      "palier_suite": [],
-      "results_lus": [
-        [
-          238,
-          238
-        ],
-        [
-          226,
-          238
-        ]
-      ],
-      "fin_dense": true,
-      "hud_amont": [],
-      "tri3": "fait",
-      "date": "2026-12-26",
-      "tri4": "fait"
-    }
+    "pc_needed": true,
+    "regles": 22
   },
   "uNod9wWK3mw": {
     "week": "2026-12-24",
