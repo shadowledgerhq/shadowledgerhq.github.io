@@ -32844,13 +32844,30 @@
     "published_at": "2026-12-25T21:00:36Z",
     "first_seen": "2026-12-26",
     "updated_at": "2026-12-26",
-    "last_tri": 1,
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "poc"
     ],
-    "pc_needed": true,
-    "regles": 22
+    "pc_needed": false,
+    "regles": 22,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "ecran_jeu": true,
+      "hud_suite": [],
+      "bot_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-26",
+      "balayage_poc": true,
+      "tri4": "fait"
+    }
   },
   "sMNyOTuotbE": {
     "week": "2026-12-24",
