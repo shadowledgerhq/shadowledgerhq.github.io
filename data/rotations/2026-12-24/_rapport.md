@@ -49,5 +49,6 @@
 - gb · IxSH6hHvgnM · run 1 : 0 événement(s), 0 à vérifier, durée None s, limites : format
 - gb · nP3zgzBMcCE · run 2 : 58 événement(s), 58 à vérifier, durée 214.0 s, limites : chasseurs-inconnus, recharges-entamees : 111
 - gb · sz8tSseG0Jw · run 1 : 50 événement(s), 50 à vérifier, durée 221.0 s, limites : bornes-incertaines, chasseurs-inconnus, recharges-entamees : 44
+- poc · -30o59czVGs · run 1 : 43 événement(s), 42 à vérifier, durée 128.0 s, limites : bornes-incertaines, chasseurs-inconnus, recharges-entamees : 44
 - poc · 9WnsCk8d0JI · run 1 : 34 événement(s), 34 à vérifier, durée 126.5 s, limites : bornes-incertaines, essais-precedents, chasseurs-inconnus, recharges-entamees : 53
 - poc · TwHqVTcZKCk · run 1 : 56 événement(s), 56 à vérifier, durée 133.0 s, limites : bornes-incertaines, essais-precedents, chasseurs-inconnus, recharges-entamees : 76
