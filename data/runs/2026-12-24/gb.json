@@ -146,7 +146,7 @@
     "exact": true,
     "confidence": "sur",
     "rank": 3,
-    "notes": "publiée juste après le reset : semaine précédente ?; rage_count relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 21344819827945 (1 combinaison exacte); lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 176); écart OCR zone/image : stage; somme exacte par gabarits de chiffres : Final Score 10803279145793 (1 combinaison exacte); RC cohérent avec les dégâts (attendu ≈ 163); élément associé titre + chasseurs",
+    "notes": "publiée juste après le reset : semaine précédente ?; rage_count relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 21344819827945 (1 combinaison exacte); lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 175); écart OCR zone/image : stage; somme exacte par gabarits de chiffres : Final Score 10803279145793 (1 combinaison exacte); RC cohérent avec les dégâts (attendu ≈ 163); élément associé titre + chasseurs",
     "runs_detail": [
       {
         "video_id": "2UUKUVWqgDo",
@@ -402,6 +402,49 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-24-WZO9bMXbLTQ",
+    "week": "2026-12-24",
+    "mode": "gb",
+    "channel_id": "UCere_szLL4h7dYCdJwnb1sQ",
+    "player": "AriseOnHunt",
+    "channel": "AriseOnHunt",
+    "video_id": "WZO9bMXbLTQ",
+    "video_ids": [
+      "WZO9bMXbLTQ"
+    ],
+    "published_at": "2026-12-25T11:30:15+01:00",
+    "lang": "en",
+    "score": {
+      "total": 184,
+      "runs": [
+        184
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "video-complete",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 9,
+    "notes": "bandes noires : zones recalées; écart OCR zone/image : final_score; final_score relu par gabarits de chiffres; écart OCR zone/image : player_score; écart OCR zone/image : rage_count; somme exacte par gabarits de chiffres : Final Score 35742287888578 (2 combinaisons exactes); lecture fusionnée (15 images); RC cohérent avec les dégâts (attendu ≈ 185); une seule run",
+    "runs_detail": [
+      {
+        "video_id": "WZO9bMXbLTQ",
+        "published_at": "2026-12-25T11:30:15+01:00",
+        "t": 376,
+        "stage": "Queen Ant",
+        "team": null,
+        "score_source": "video-complete",
+        "exact": true,
+        "damage": 35742287888578,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 13,
+        "element": "dark",
+        "element_source": "titre+ecran"
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-24-mTG81dHwgjM",
     "week": "2026-12-24",
     "mode": "gb",
@@ -424,7 +467,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 9,
+    "rank": 10,
     "notes": "final_score relu par gabarits de chiffres; format non standard; RC rejeté du vote (inférieur au RC du HUD 145) : 13; RC rejeté du vote (inférieur au RC du HUD 145) : 6; RC rejeté du vote (inférieur au RC du HUD 145) : 2; Final Score implausible écarté : 1; écart OCR zone/image : player_score; rage_count relu par gabarits de chiffres; Final Score implausible écarté : 1, 13703930; somme exacte par gabarits de chiffres : Final Score 13703930342275 (1 combinaison exacte); lecture fusionnée (15 images); RC discordant écarté : 161 (t=387); RC cohérent avec les dégâts (attendu ≈ 168); une seule run",
     "runs_detail": [
       {
@@ -588,48 +631,6 @@
         "element": "dark",
         "element_source": "titre+ecran",
         "hud_rage_count": 168
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-24-WZO9bMXbLTQ",
-    "week": "2026-12-24",
-    "mode": "gb",
-    "channel_id": "UCere_szLL4h7dYCdJwnb1sQ",
-    "player": "AriseOnHunt",
-    "channel": "AriseOnHunt",
-    "video_id": "WZO9bMXbLTQ",
-    "video_ids": [
-      "WZO9bMXbLTQ"
-    ],
-    "published_at": "2026-12-25T11:30:15+01:00",
-    "lang": "en",
-    "score": {
-      "total": 184,
-      "runs": [
-        184
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "score provisoire (titre) : RC 184; une seule run trouvée",
-    "runs_detail": [
-      {
-        "video_id": "WZO9bMXbLTQ",
-        "published_at": "2026-12-25T11:30:15+01:00",
-        "t": null,
-        "stage": null,
-        "team": null,
-        "score_source": "titre",
-        "exact": false,
-        "damage": null,
-        "damage_exact": null,
-        "damage_lu": false,
-        "element": null,
-        "element_source": null
       }
     ]
   },
