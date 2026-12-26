@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-26 18:04 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-26 18:16 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -21,8 +21,8 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : Yg9O2OWEMeA · AWE · Results lu (423-437 s) · 194 RC à vérifier · dark · final_score relu par gabarits de chiffres
 - Résumé GB : … et 2 autre(s) vidéo(s)
 
-- Semaine : 31 en cours (dont 25 pour le PC), 26 terminée(s), 86 rejetée(s)
-- Classements : bot 9, gb 15, poc 3
+- Semaine : 30 en cours (dont 24 pour le PC), 27 terminée(s), 86 rejetée(s)
+- Classements : bot 9, gb 16, poc 3
 
 ## À vérifier (8)
 - bot · PADWAE · 23.93 · c6DKmn9HJM0 · boss non contrôlé; BOT ja : temps de jeu non lu
