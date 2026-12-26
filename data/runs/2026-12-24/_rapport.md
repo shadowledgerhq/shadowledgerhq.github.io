@@ -1,4 +1,8 @@
-# Rapport — semaine 2026-12-24 — passage pc-daily — 2026-12-26 08:05 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-26 08:51 (Paris)
+
+Dernier passage du PC (`_rapport_pc.md`, recopié) :
+
+## Passage pc-daily — 2026-12-26 08:05 (Paris)
 
 - Top 10 couvert : non (33 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
@@ -15,7 +19,7 @@
 - Semaine : 44 en cours (dont 41 pour le PC), 22 terminée(s), 47 rejetée(s)
 - Classements : bot 8, gb 14, poc 3
 
-## À vérifier (10)
+## À vérifier (9)
 - bot · PADWAE · 23.9 · c6DKmn9HJM0 · score provisoire (titre) : 23.9s; chrono incomplet : rang prudent; boss non contrôlé
 - bot · Keos · 26.0 · Rq2FuYFvhEo · score provisoire (titre) : 26 Seconds; chrono incomplet : rang prudent; boss non contrôlé
 - bot · 리히온 · 33.0 · vr_GWhoQ3NU · score provisoire (titre) : 33초; chrono incomplet : rang prudent; boss non contrôlé
@@ -24,7 +28,6 @@
 - gb · AWE · 191 · Yg9O2OWEMeA · score provisoire (titre) : 191 iras; description : 385 iras; une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (chapitres : Ténèbres / Eau ; titre : Eau / Ténèbres)
 - gb · AriseOnHunt · 184 · WZO9bMXbLTQ · score provisoire (titre) : RC 184; une seule run trouvée
 - gb · Zefir  · 172 · NegKacCDl98 · final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 17504986484720 (1 combinaison exacte); lecture fusionnée (7 images); boss non contrôlé; RC cohérent avec les dégâts (attendu ≈ 172); groupes inconnus : 2e run non additionnée (172, NM4usogdiw4); une seule run; à vérifier : élément de la run non identifié
-- poc · SNG · 17520000 · TwHqVTcZKCk · palier et % du titre
 - poc · HS Retro Gaming · 4600000 · -30o59czVGs · palier et % du titre
 
 ## Alertes boss
@@ -38,7 +41,4 @@
 - rien
 
 ## Erreurs et alertes
-- 28 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
-- régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
-- 15 vidéo(s) reportée(s) pour les images (limite 25)
-- 44 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- rien
