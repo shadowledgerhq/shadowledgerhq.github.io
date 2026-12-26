@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-26 08:18 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-26 08:19 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -17,8 +17,8 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 - Résumé GB : NM4usogdiw4 · aucun Results lu · pas classée
 
-- Semaine : 45 en cours (dont 42 pour le PC), 21 terminée(s), 47 rejetée(s)
-- Classements : bot 7, gb 14, poc 3
+- Semaine : 44 en cours (dont 41 pour le PC), 22 terminée(s), 47 rejetée(s)
+- Classements : bot 8, gb 14, poc 3
 
 ## À vérifier (10)
 - bot · PADWAE · 23.9 · c6DKmn9HJM0 · score provisoire (titre) : 23.9s; chrono incomplet : rang prudent; boss non contrôlé
