@@ -216,3 +216,22 @@ Un bloc par passage PC, le plus récent en bas, jamais effacé. Le passage GitHu
 - Sous-titres en attente : 29 avant la règle → 6 après (36 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 - Résumé GB : NM4usogdiw4 · aucun Results lu · pas classée
+
+<!-- passage-pc pc-daily 2026-12-26T15:00:46.519958+00:00 -->
+## Passage pc-daily — 2026-12-26 16:00 (Paris)
+
+- Top 10 couvert : non (17 vidéos candidates au top 10 restantes)
+- **Passage complet : non** (vidéos restantes à traiter)
+- Vidéos traitées ce passage : 1 · en_cours restantes : 41 (dont 36 à traiter par le PC)
+- Erreurs bloquantes : aucune
+- Lancement : manuel
+- Durée du passage : 3 min
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : TfVSFfvPidE 1.4 min → 38 s
+- Sous-titres en attente : 2 avant la règle → 2 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
+- Résumé GB : NM4usogdiw4 · aucun Results lu · pas classée
+- Résumé GB : qKZfD0KWuQY · 𐐂露依Rui ルイ 𐐚 · Results lu (188-273 s) · 416 RC sûr · dark
+- Résumé GB : Yg9O2OWEMeA · AWE · Results lu (423-437 s) · 194 RC à vérifier · dark · final_score relu par gabarits de chiffres
+- Résumé GB : _NMC0YfOYKg · aucun Results lu · pas classée
+- Résumé GB : … et 1 autre(s) vidéo(s)
