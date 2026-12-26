@@ -2,7 +2,7 @@
 
 **À corriger :** pc perso : YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 3 v ; pc lycée : YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 3 v ; pc boulot : YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 3 v
 
-_Mis à jour le 26/12 20:01 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 26/12 20:02 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
 - Dernière activité : 26/12 16:04 (il y a 3 h)
@@ -21,10 +21,10 @@ _Mis à jour le 26/12 20:01 (Paris). Page automatique : ne pas modifier. Guide :
   - YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 3 vidéo(s) par passage, appels YouTube espacés de 420 s
 
 ## pc boulot (renfort)
-- Dernière activité : 26/12 20:00 (il y a 0 min)
+- Dernière activité : 26/12 20:00 (il y a 1 min)
 - Prochain passage attendu : 26/12 22:00 (Paris)
 - Dernier passage : début 26/12 20:00, fin 26/12 20:00 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 1 ; lues 0 ; prises par un autre PC 1 — rien lu : 1 vidéo(s) déjà prises par un autre PC
+- Vidéos : file vue au départ 20 ; lues 0 ; prises par un autre PC 20 — rien lu : 20 vidéo(s) déjà prises par un autre PC
 - Erreurs du dernier passage :
   - YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 3 vidéo(s) par passage, appels YouTube espacés de 420 s
 
