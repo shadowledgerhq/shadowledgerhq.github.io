@@ -1,25 +1,22 @@
 {
   "pc": "pc-lycee",
   "role": "renfort",
-  "passage": "2026-12-26T08:29:51Z",
+  "passage": "2026-12-26T10:00:20Z",
   "semaine": "2026-12-24",
-  "traitees": 2,
-  "ecartees_sans_mode": 9,
-  "uptime_h": 303.9,
-  "fin": "2026-12-26T09:14:24Z",
-  "passage_paris": "26/12 09:29",
+  "traitees": 0,
+  "ecartees_sans_mode": 0,
+  "uptime_h": 304.7,
+  "fin": "2026-12-26T10:07:50Z",
+  "passage_paris": "26/12 11:00",
   "alertes": [
-    "disque : 9.1 Go libres (alerte sous 15 Go) ; hors dépôt : mises à jour Windows 14.3 Go, fichier d'échange 9.0 Go, Firefox 0.2 Go",
-    "24 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
+    "disque : 8.8 Go libres (alerte sous 15 Go) ; hors dépôt : mises à jour Windows 14.3 Go, fichier d'échange 9.0 Go, Firefox 0.2 Go",
     "régime prudent (anti-bot récent sur le réseau) : 3 vidéo(s) par passage, appels YouTube espacés de 420 s",
-    "15 vidéo(s) reportée(s) pour les images (limite 3)",
-    "OwTyivjqUZ4 : 429 / anti-bot YouTube (téléchargement : vérification « not a bot » (cookies refusés ou expirés ?)), reportée au prochain passage",
-    "429 / anti-bot YouTube : images arrêtées pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h)"
+    "INCOHÉRENT : file vue 0 mais 30 vidéo(s) en attente sur le disque du PC (dépôt pas à jour, passage arrêté tôt ou règle de file ?)"
   ],
-  "file_vue": 18,
+  "file_vue": 0,
   "verrouillees": 0,
   "laissees": 0,
-  "raison_zero": null,
-  "en_attente_disque": 29,
-  "head": "3876c1d6"
+  "raison_zero": "INCOHÉRENT : file vue 0 mais 30 vidéo(s) en attente sur le disque du PC (dépôt pas à jour, passage arrêté tôt ou règle de file ?)",
+  "en_attente_disque": 30,
+  "head": "4d0ce0f9"
 }
