@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-26 14:27 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-26 14:30 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -16,10 +16,10 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 - Résumé GB : NM4usogdiw4 · aucun Results lu · pas classée
 
-- Semaine : 27 en cours (dont 21 pour le PC), 24 terminée(s), 69 rejetée(s)
-- Classements : bot 9, gb 14, poc 3
+- Semaine : 42 en cours (dont 36 pour le PC), 24 terminée(s), 69 rejetée(s)
+- Classements : bot 9, gb 15, poc 3
 
-## À vérifier (9)
+## À vérifier (10)
 - bot · PADWAE · 23.93 · c6DKmn9HJM0 · boss non contrôlé; BOT ja : temps de jeu non lu
 - bot · Keos · 26.0 · Rq2FuYFvhEo · score provisoire (titre) : 26 Seconds; chrono incomplet : rang prudent; boss non contrôlé
 - bot · 리히온 · 33.0 · vr_GWhoQ3NU · score provisoire (titre) : 33초; chrono incomplet : rang prudent; boss non contrôlé
@@ -28,6 +28,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - gb · AWE · 194 · Yg9O2OWEMeA · final_score relu par gabarits de chiffres; écart OCR zone/image : rage_count; Final Score implausible écarté : 61503186351031; écart titre/écran : titre 191; somme exacte par gabarits de chiffres : Final Score 61503186351031 (1 combinaison exacte); lecture fusionnée (5 images); RC cohérent avec les dégâts (attendu ≈ 194); une seule run; à vérifier : 2 runs annoncées, 1 seule lue (chapitres : Ténèbres / Eau ; titre : Eau / Ténèbres)
 - gb · AriseOnHunt · 184 · WZO9bMXbLTQ · score provisoire (titre) : RC 184; une seule run trouvée
 - gb · Zefir  · 172 · NegKacCDl98 · final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 17504986484720 (1 combinaison exacte); lecture fusionnée (7 images); boss non contrôlé; RC cohérent avec les dégâts (attendu ≈ 172); groupes inconnus : 2e run non additionnée (172, NM4usogdiw4); une seule run; à vérifier : élément de la run non identifié
+- gb · HS Retro Gaming · 7 · J69VqzGA8GQ · final_score relu par gabarits de chiffres; lecture fusionnée (3 images); contrôle sans Hunter Rank : Hunter Rank lus non décroissants; une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (titre : Vent / Ténèbres); écart improbable : à confirmer par l'écran
 - poc · HS Retro Gaming · 4600000 · -30o59czVGs · palier et % du titre
 
 ## Alertes boss
