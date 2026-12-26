@@ -24,7 +24,7 @@
     "exact": true,
     "confidence": "sur",
     "rank": 1,
-    "notes": "somme exacte par gabarits de chiffres : Final Score 190298166732401 (1 combinaison exacte); lecture fusionnée (4 images); boss non contrôlé; RC cohérent avec les dégâts (attendu ≈ 216); final_score relu par gabarits de chiffres; RC lu par gabarits de chiffres (tesseract vide); RC rejeté du vote (inférieur au RC du HUD 7) : 0; écart titre/écran : titre 216; somme exacte par gabarits de chiffres : Final Score 84339254117624 (1 combinaison exacte); lecture fusionnée (6 images); RC cohérent avec les dégâts (attendu ≈ 200); groupes distingués par le titre (Dark / Water)",
+    "notes": "rage_count relu par gabarits de chiffres; RC rejeté du vote (inférieur au RC du HUD 7) : 0; somme exacte par gabarits de chiffres : Final Score 190298166732401 (1 combinaison exacte); lecture fusionnée (5 images); boss non contrôlé; RC cohérent avec les dégâts (attendu ≈ 216); final_score relu par gabarits de chiffres; RC lu par gabarits de chiffres (tesseract vide); écart titre/écran : titre 216; somme exacte par gabarits de chiffres : Final Score 84339254117624 (1 combinaison exacte); lecture fusionnée (7 images); RC cohérent avec les dégâts (attendu ≈ 200); groupes distingués par le titre (Dark / Water)",
     "runs_detail": [
       {
         "video_id": "qKZfD0KWuQY",
@@ -44,15 +44,15 @@
       {
         "video_id": "qKZfD0KWuQY",
         "published_at": "2026-12-25T13:10:43+01:00",
-        "t": 213,
+        "t": 210,
         "stage": null,
         "team": null,
-        "score_source": "debut-fin",
+        "score_source": "video-complete",
         "exact": true,
         "damage": 84339254117624,
         "damage_exact": true,
         "damage_lu": true,
-        "damage_images": 5,
+        "damage_images": 6,
         "element": "water",
         "element_source": "titre"
       }
