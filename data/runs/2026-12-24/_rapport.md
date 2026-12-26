@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-26 10:04 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-26 10:05 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -16,11 +16,11 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 - Résumé GB : NM4usogdiw4 · aucun Results lu · pas classée
 
-- Semaine : 37 en cours (dont 34 pour le PC), 24 terminée(s), 52 rejetée(s)
+- Semaine : 36 en cours (dont 33 pour le PC), 25 terminée(s), 52 rejetée(s)
 - Classements : bot 8, gb 14, poc 3
 
 ## À vérifier (9)
-- bot · PADWAE · 23.9 · c6DKmn9HJM0 · score provisoire (titre) : 23.9s; chrono incomplet : rang prudent; boss non contrôlé
+- bot · PADWAE · 23.93 · c6DKmn9HJM0 · boss non contrôlé; BOT ja : temps de jeu non lu
 - bot · Keos · 26.0 · Rq2FuYFvhEo · score provisoire (titre) : 26 Seconds; chrono incomplet : rang prudent; boss non contrôlé
 - bot · 리히온 · 33.0 · vr_GWhoQ3NU · score provisoire (titre) : 33초; chrono incomplet : rang prudent; boss non contrôlé
 - gb · Willian · 425 · -wqIHv7OzyE · rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 240297862988786 (1 combinaison exacte); lecture fusionnée (5 images); RC cohérent avec les dégâts (attendu ≈ 221); contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : 1 Hunter Rank lu(s) (3 au moins sans HUD de fin de run); contrôle sans Hunter Rank : Player's Score illisible; RC cohérent avec les dégâts (attendu ≈ 204); run 2/2 (RC 204) : promu sûr (preuves convergentes v54) : RC 204 = titre/description + RC lu à l'écran (1 image(s)) + courbe RC/dégâts (attendu ≈ 204) ; ligne à vérifier car l'autre run n'est pas confirmée; élément associé titre + chasseurs; à vérifier : dégâts exacts manquants run 2/2 (RC 204) : Final Score lu (1 image) sans somme de contrôle (Player's Score illisible)
