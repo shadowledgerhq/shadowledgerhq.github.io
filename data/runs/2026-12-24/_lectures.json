@@ -12,6 +12,57 @@
     "damage": null,
     "gate": null,
     "hunter_mode": null,
+    "t": 330,
+    "stage": null,
+    "team": null,
+    "score": 27.403,
+    "score_source": "video-complete",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "phases": [
+        10.033,
+        18.954,
+        27.403
+      ],
+      "play_time": 36,
+      "armes_sjw_vides": false,
+      "v27": true,
+      "v27_sur": false,
+      "par_t": [
+        330,
+        331,
+        384,
+        525,
+        579,
+        580,
+        581,
+        582,
+        583,
+        584,
+        585,
+        586,
+        587
+      ]
+    },
+    "notes": [
+      "boss non contrôlé",
+      "contrôle BOT : temps de jeu 36 ≠ dernière phase tronquée 27"
+    ]
+  },
+  {
+    "video_id": "vr_GWhoQ3NU",
+    "channel_id": "UCXTmMgefIJnkOksH7acBrXQ",
+    "channel_title": "리히온",
+    "published_at": "2026-12-24T23:15:26Z",
+    "lang": "ko",
+    "mode": "bot",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
     "t": null,
     "stage": null,
     "team": null,
@@ -50,113 +101,6 @@
     },
     "notes": [
       "palier et % du titre"
-    ]
-  },
-  {
-    "video_id": "_NMC0YfOYKg",
-    "channel_id": "UCj2aj6EQ7-iBzfM3UFSjXRg",
-    "channel_title": "AWE",
-    "published_at": "2026-12-26T03:52:44Z",
-    "lang": "es-419",
-    "mode": "gb",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 191,
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {},
-    "notes": [
-      "score provisoire (titre) : 191 iras",
-      "description : 385 iras"
-    ]
-  },
-  {
-    "video_id": "_NMC0YfOYKg",
-    "channel_id": "UCj2aj6EQ7-iBzfM3UFSjXRg",
-    "channel_title": "AWE",
-    "published_at": "2026-12-26T03:52:44Z",
-    "lang": "es-419",
-    "mode": "gb",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 385,
-    "score_source": "miniature",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "texte_miniature": true,
-      "votes_miniature": 4,
-      "brut_miniature": "385 IRAS"
-    },
-    "notes": [
-      "score provisoire (miniature) : 385 IRAS"
-    ]
-  },
-  {
-    "video_id": "vr_GWhoQ3NU",
-    "channel_id": "UCXTmMgefIJnkOksH7acBrXQ",
-    "channel_title": "리히온",
-    "published_at": "2026-12-24T23:15:26Z",
-    "lang": "ko",
-    "mode": "bot",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 330,
-    "stage": null,
-    "team": null,
-    "score": 27.403,
-    "score_source": "video-complete",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "phases": [
-        10.033,
-        18.954,
-        27.403
-      ],
-      "play_time": 36,
-      "armes_sjw_vides": false,
-      "v27": true,
-      "v27_sur": false,
-      "par_t": [
-        330,
-        331,
-        384,
-        525,
-        579,
-        580,
-        581,
-        582,
-        583,
-        584,
-        585,
-        586,
-        587
-      ],
-      "sans_score": true
-    },
-    "notes": [
-      "boss non contrôlé",
-      "contrôle BOT : temps de jeu 36 ≠ dernière phase tronquée 27"
     ]
   },
   {
@@ -257,6 +201,34 @@
       ]
     },
     "notes": []
+  },
+  {
+    "video_id": "TwHqVTcZKCk",
+    "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
+    "channel_title": "SNG",
+    "published_at": "2026-12-25T17:00:11Z",
+    "lang": "en",
+    "mode": "poc",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": null,
+    "stage": null,
+    "team": null,
+    "score": 17520000,
+    "score_source": "titre",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "poc_texte": "palier",
+      "palier": 18
+    },
+    "notes": [
+      "palier et % du titre"
+    ]
   },
   {
     "video_id": "NegKacCDl98",
@@ -3878,6 +3850,68 @@
     "regles": 22,
     "bot_season_week": null,
     "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 237,
+    "stage": null,
+    "team": 1,
+    "score": 177,
+    "score_source": "record",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": false,
+      "damage_step": null,
+      "total_score": 42784036575231,
+      "total_score_affiche": 42784036575231,
+      "total_rage_count": 351,
+      "challenge_count": 2,
+      "time_left": "6d"
+    },
+    "notes": []
+  },
+  {
+    "video_id": "nP3zgzBMcCE",
+    "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
+    "channel_title": "Eden(이든)",
+    "published_at": "2026-12-24T10:34:10Z",
+    "lang": "ko",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 19210000000000,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 237,
+    "stage": null,
+    "team": 2,
+    "score": 174,
+    "score_source": "record",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": false,
+      "damage_step": 10000000000.0,
+      "total_score": 42784036575231,
+      "total_score_affiche": 42784036575231,
+      "total_rage_count": 351,
+      "challenge_count": 2,
+      "time_left": "6d"
+    },
+    "notes": []
+  },
+  {
+    "video_id": "nP3zgzBMcCE",
+    "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
+    "channel_title": "Eden(이든)",
+    "published_at": "2026-12-24T10:34:10Z",
+    "lang": "ko",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
     "damage": 19214284839609,
     "gate": null,
     "hunter_mode": null,
@@ -4172,68 +4206,6 @@
       "écart OCR zone/image : rage_count",
       "lecture fusionnée (4 images)"
     ]
-  },
-  {
-    "video_id": "nP3zgzBMcCE",
-    "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
-    "channel_title": "Eden(이든)",
-    "published_at": "2026-12-24T10:34:10Z",
-    "lang": "ko",
-    "mode": "gb",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 237,
-    "stage": null,
-    "team": 1,
-    "score": 177,
-    "score_source": "record",
-    "exact": true,
-    "confidence": "sur",
-    "detail": {
-      "damage_exact": false,
-      "damage_step": null,
-      "total_score": 42784036575231,
-      "total_score_affiche": 42784036575231,
-      "total_rage_count": 351,
-      "challenge_count": 2,
-      "time_left": "6d"
-    },
-    "notes": []
-  },
-  {
-    "video_id": "nP3zgzBMcCE",
-    "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
-    "channel_title": "Eden(이든)",
-    "published_at": "2026-12-24T10:34:10Z",
-    "lang": "ko",
-    "mode": "gb",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": 19210000000000,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 237,
-    "stage": null,
-    "team": 2,
-    "score": 174,
-    "score_source": "record",
-    "exact": true,
-    "confidence": "sur",
-    "detail": {
-      "damage_exact": false,
-      "damage_step": 10000000000.0,
-      "total_score": 42784036575231,
-      "total_score_affiche": 42784036575231,
-      "total_rage_count": 351,
-      "challenge_count": 2,
-      "time_left": "6d"
-    },
-    "notes": []
   },
   {
     "video_id": "IxSH6hHvgnM",
@@ -6117,6 +6089,39 @@
     "regles": 22,
     "bot_season_week": null,
     "player_ingame": null,
+    "damage": 80130000000000,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 220,
+    "stage": null,
+    "team": 1,
+    "score": 199,
+    "score_source": "record",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": false,
+      "damage_step": 10000000000.0,
+      "total_score": null,
+      "total_score_affiche": 80194385953423,
+      "total_rage_count": 199,
+      "challenge_count": 1,
+      "time_left": "6d 6h"
+    },
+    "notes": [
+      "contrôle Personal Record : Total Score 80194385953423 incohérent avec les dégâts des groupes"
+    ]
+  },
+  {
+    "video_id": "gddIP437qdg",
+    "channel_id": "UC_8QmRbvacNZzfcba8wzfJA",
+    "channel_title": "Arise Nexus",
+    "published_at": "2026-12-25T10:50:49Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
     "damage": 80134385953423,
     "gate": null,
     "hunter_mode": null,
@@ -6191,12 +6196,12 @@
         ],
         "player_score": [
           [
-            59642278274196,
-            1
-          ],
-          [
             99642278274196,
             6
+          ],
+          [
+            59642278274196,
+            1
           ]
         ],
         "rage_count": [
@@ -6213,42 +6218,42 @@
         ],
         "hunter_rank_1": [
           [
+            21907417923565,
+            2
+          ],
+          [
             21507417923565,
             1
           ],
           [
             21907417929565,
             1
-          ],
-          [
-            21907417923565,
-            2
           ]
         ],
         "hunter_rank_2": [
           [
-            1462892685064,
-            1
-          ],
-          [
             1462832685063,
             3
+          ],
+          [
+            1462892685064,
+            1
           ]
         ],
-        "hunter_rank_3": [
+        "hunter_rank_4": [
           [
-            907545109620,
-            1
+            445414084301,
+            3
           ]
         ],
         "hunter_rank_5": [
           [
-            195912241976,
-            1
-          ],
-          [
             135912241976,
             3
+          ],
+          [
+            195912241976,
+            1
           ]
         ],
         "hunter_rank_6": [
@@ -6257,10 +6262,10 @@
             4
           ]
         ],
-        "hunter_rank_4": [
+        "hunter_rank_3": [
           [
-            445414084301,
-            3
+            907545109620,
+            1
           ]
         ]
       },
@@ -6554,39 +6559,6 @@
       "somme exacte par gabarits de chiffres : Final Score 80134385953423 (1 combinaison exacte)",
       "lecture fusionnée (7 images)",
       "Final Score implausible écarté : 80134385953423"
-    ]
-  },
-  {
-    "video_id": "gddIP437qdg",
-    "channel_id": "UC_8QmRbvacNZzfcba8wzfJA",
-    "channel_title": "Arise Nexus",
-    "published_at": "2026-12-25T10:50:49Z",
-    "lang": "en",
-    "mode": "gb",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": 80130000000000,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 220,
-    "stage": null,
-    "team": 1,
-    "score": 199,
-    "score_source": "record",
-    "exact": true,
-    "confidence": "sur",
-    "detail": {
-      "damage_exact": false,
-      "damage_step": 10000000000.0,
-      "total_score": null,
-      "total_score_affiche": 80194385953423,
-      "total_rage_count": 199,
-      "challenge_count": 1,
-      "time_left": "6d 6h"
-    },
-    "notes": [
-      "contrôle Personal Record : Total Score 80194385953423 incohérent avec les dégâts des groupes"
     ]
   },
   {
@@ -7375,6 +7347,32 @@
     },
     "notes": [
       "boss non contrôlé"
+    ]
+  },
+  {
+    "video_id": "_NMC0YfOYKg",
+    "channel_id": "UCj2aj6EQ7-iBzfM3UFSjXRg",
+    "channel_title": "AWE",
+    "published_at": "2026-12-26T03:52:44Z",
+    "lang": "es-419",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": null,
+    "stage": null,
+    "team": null,
+    "score": 191,
+    "score_source": "titre",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {},
+    "notes": [
+      "score provisoire (titre) : 191 iras",
+      "description : 385 iras"
     ]
   },
   {
@@ -8801,6 +8799,35 @@
     ]
   },
   {
+    "video_id": "_NMC0YfOYKg",
+    "channel_id": "UCj2aj6EQ7-iBzfM3UFSjXRg",
+    "channel_title": "AWE",
+    "published_at": "2026-12-26T03:52:44Z",
+    "lang": "es-419",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": null,
+    "stage": null,
+    "team": null,
+    "score": 385,
+    "score_source": "miniature",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "texte_miniature": true,
+      "votes_miniature": 4,
+      "brut_miniature": "385 IRAS"
+    },
+    "notes": [
+      "score provisoire (miniature) : 385 IRAS"
+    ]
+  },
+  {
     "video_id": "J69VqzGA8GQ",
     "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
     "channel_title": "HS Retro Gaming",
@@ -9200,7 +9227,6 @@
     },
     "notes": [
       "final_score relu par gabarits de chiffres",
-      "RC rejeté du vote (inférieur au RC du HUD 19) : 7",
       "lecture fusionnée (3 images)",
       "contrôle sans Hunter Rank : Hunter Rank lus non décroissants"
     ]
@@ -9240,8 +9266,7 @@
       ]
     },
     "notes": [
-      "boss non contrôlé",
-      "écart titre/écran : titre 26.0"
+      "boss non contrôlé"
     ]
   },
   {
@@ -9977,9 +10002,33 @@
           "dark",
           "dark",
           "dark"
+        ],
+        [
+          "dark",
+          "dark",
+          "dark"
+        ],
+        [
+          "dark",
+          "dark",
+          "dark"
+        ],
+        [
+          "dark",
+          "dark",
+          "dark"
         ]
       ],
       "elements_hud": [
+        "dark",
+        "dark",
+        "dark",
+        "dark",
+        "dark",
+        "dark",
+        "dark",
+        "dark",
+        "dark",
         "dark",
         "dark",
         "dark",
