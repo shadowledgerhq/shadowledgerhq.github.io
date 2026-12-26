@@ -69,12 +69,12 @@
   "mode": "bot",
   "video_id": "c6DKmn9HJM0",
   "joueur": "PADWAE",
-  "cause": "chrono_incomplet",
-  "libelle": "BOT : chrono incomplet (phases manquantes)",
-  "statut": "images_absentes",
-  "images": 0,
-  "score_source": "titre",
-  "recherche": "pas fait, pas de planche de fin"
+  "cause": "temps_jeu_non_lu",
+  "libelle": "BOT : temps de jeu (haut droite) non lu",
+  "statut": "rejouable",
+  "images": 8,
+  "score_source": "video-complete",
+  "recherche": "pas fait, planche de fin à regarder"
  },
  {
   "mode": "bot",
