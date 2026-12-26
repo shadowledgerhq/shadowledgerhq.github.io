@@ -6,13 +6,13 @@
   "mode": "bot",
   "gate": null,
   "hunter_mode": null,
-  "rank": null,
-  "line_provisional": true,
-  "provisional_rank": 6,
+  "rank": 5,
+  "line_provisional": false,
+  "provisional_rank": null,
   "player": "Keos",
   "channel_id": "UCjHQXaVhgDfEYtZ_FgMhmUw",
   "video_id": "Rq2FuYFvhEo",
-  "t_result": null,
+  "t_result": 116,
   "t_composition": null,
   "team": null,
   "element": null,
@@ -25,7 +25,7 @@
     "successor": null
   },
   "status": "pas_de_build",
-  "confidence": "a_verifier",
+  "confidence": "sur",
   "sjw": null,
   "hunters": [
     {
@@ -313,7 +313,7 @@
     "analyse en cours"
   ],
   "erreurs": [],
-  "notes": "ligne non classée (score provisoire); images bot/personnages absentes; images bot/artefacts absentes; images bot/competences absentes; images bot/benedictions absentes; images bot/noyaux absentes; composition non filmée; images de composition non disponibles",
+  "notes": "images bot/personnages absentes; images bot/artefacts absentes; images bot/competences absentes; images bot/benedictions absentes; images bot/noyaux absentes; composition non filmée; images de composition non disponibles",
   "sources": [
     {
       "type": "video",
