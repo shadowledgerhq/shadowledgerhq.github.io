@@ -1,19 +1,14 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-26 08:23 (Paris)
+# Rapport — semaine 2026-12-24 — passage pc-daily — 2026-12-26 08:05 (Paris)
 
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
-
-## Passage pc-daily — 2026-12-26 08:00 (Paris)
-
-- Top 10 couvert : non (28 vidéos candidates au top 10 restantes)
+- Top 10 couvert : non (33 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
-- Vidéos traitées ce passage : 1 · en_cours restantes : 38 (dont 35 à traiter par le PC)
+- Vidéos traitées ce passage : 2 · en_cours restantes : 44 (dont 41 à traiter par le PC)
 - Erreurs bloquantes : aucune
-- Lancement : manuel
-- Durée du passage : 4 min
+- Lancement : planificateur
+- Durée du passage : 24 min
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
-- Sous-titres en attente : 1 avant la règle → 1 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
-- Conflit git résolu automatiquement
+- Sous-titres en attente : 29 avant la règle → 6 après (36 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 - Résumé GB : NM4usogdiw4 · aucun Results lu · pas classée
 
@@ -43,4 +38,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- 28 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
+- régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s
+- 15 vidéo(s) reportée(s) pour les images (limite 25)
+- 44 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
