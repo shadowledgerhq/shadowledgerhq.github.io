@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-26 02:11 (Paris)
+# Rapport — semaine 2026-12-24 — passage daily — 2026-12-26 03:32 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -17,7 +17,9 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 - Résumé GB : NM4usogdiw4 · aucun Results lu · pas classée
 
-- Semaine : 36 en cours (dont 33 pour le PC), 21 terminée(s), 44 rejetée(s)
+- Quota : 1769 unités
+- Ce passage : 2 vidéo(s) nouvelle(s), 2 rejetée(s), 0 score(s) provisoire(s)
+- Semaine : 38 en cours (dont 35 pour le PC), 21 terminée(s), 46 rejetée(s)
 - Classements : bot 6, gb 13, poc 3
 
 ## À vérifier (8)
@@ -41,4 +43,11 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- requête « solo leveling drago gb run » : API search HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
+- requête « chefe de guilda solo leveling arise » : API search HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
