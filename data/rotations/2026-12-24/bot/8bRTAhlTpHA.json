@@ -1,0 +1,167 @@
+{
+  "spec": 1,
+  "video_id": "8bRTAhlTpHA",
+  "week": "2026-12-24",
+  "mode": "bot",
+  "gate": null,
+  "run_id": "bot-2026-12-24-8bRTAhlTpHA",
+  "runs": [
+    {
+      "run_index": 1,
+      "run_start_t": 0.5,
+      "run_end_t": 31.2,
+      "duration_s": 30.7,
+      "events": [
+        {
+          "t": 0.9,
+          "t_run": 0.4,
+          "hunter": "inconnu",
+          "slot": "tag",
+          "skill_id": null,
+          "trigger": "inconnu",
+          "cooldown_read": null,
+          "t_game": 1.252,
+          "source": "portrait",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 2.0,
+          "t_run": 1.5,
+          "hunter": "inconnu",
+          "slot": "skill_1",
+          "skill_id": null,
+          "trigger": null,
+          "cooldown_read": 14.0,
+          "t_game": 2.251,
+          "source": "hud-recharge",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 3.5,
+          "t_run": 3.0,
+          "hunter": "inconnu",
+          "slot": "ultimate",
+          "skill_id": null,
+          "trigger": null,
+          "cooldown_read": 18.0,
+          "t_game": 3.753,
+          "source": "hud-recharge",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 5.0,
+          "t_run": 4.5,
+          "hunter": "inconnu",
+          "slot": "tag",
+          "skill_id": null,
+          "trigger": "inconnu",
+          "cooldown_read": null,
+          "t_game": 5.244,
+          "source": "portrait",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 5.5,
+          "t_run": 5.0,
+          "hunter": "sjw",
+          "slot": "sjw_skill_1",
+          "skill_id": null,
+          "trigger": null,
+          "cooldown_read": 43.0,
+          "t_game": 5.746,
+          "source": "hud-recharge",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 9.7,
+          "t_run": 9.2,
+          "hunter": "inconnu",
+          "slot": "tag",
+          "skill_id": null,
+          "trigger": "inconnu",
+          "cooldown_read": null,
+          "t_game": 9.759,
+          "source": "portrait",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 11.0,
+          "t_run": 10.5,
+          "hunter": "inconnu",
+          "slot": "ultimate",
+          "skill_id": null,
+          "trigger": null,
+          "cooldown_read": 16.0,
+          "t_game": 11.258,
+          "source": "hud-recharge",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 13.5,
+          "t_run": 13.0,
+          "hunter": "sjw",
+          "slot": "sjw_skill_2",
+          "skill_id": null,
+          "trigger": null,
+          "cooldown_read": 14.0,
+          "t_game": 13.745,
+          "source": "hud-recharge",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 13.8,
+          "t_run": 13.3,
+          "hunter": "inconnu",
+          "slot": "tag",
+          "skill_id": null,
+          "trigger": "inconnu",
+          "cooldown_read": null,
+          "t_game": 14.244,
+          "source": "portrait",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 24.6,
+          "t_run": 24.1,
+          "hunter": "inconnu",
+          "slot": "tag",
+          "skill_id": null,
+          "trigger": "inconnu",
+          "cooldown_read": null,
+          "t_game": 15.57,
+          "source": "portrait",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 29.1,
+          "t_run": 28.6,
+          "hunter": "inconnu",
+          "slot": "tag",
+          "skill_id": null,
+          "trigger": "inconnu",
+          "cooldown_read": null,
+          "t_game": 20.063,
+          "source": "portrait",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 29.5,
+          "t_run": 29.0,
+          "hunter": "inconnu",
+          "slot": "skill_2",
+          "skill_id": null,
+          "trigger": null,
+          "cooldown_read": 14.0,
+          "t_game": 20.568,
+          "source": "hud-recharge",
+          "confidence": "a_verifier"
+        }
+      ],
+      "limites": [
+        "chasseurs-inconnus"
+      ],
+      "sans_hud_s": 8.0,
+      "recharges_entamees": 11
+    }
+  ]
+}
