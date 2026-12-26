@@ -21,7 +21,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : Yg9O2OWEMeA · AWE · Results lu (423-437 s) · 194 RC à vérifier · dark · final_score relu par gabarits de chiffres
 - Résumé GB : … et 2 autre(s) vidéo(s)
 
-- Semaine : 30 en cours (dont 24 pour le PC), 27 terminée(s), 86 rejetée(s)
+- Semaine : 27 en cours (dont 21 pour le PC), 27 terminée(s), 89 rejetée(s)
 - Classements : bot 9, gb 16, poc 3
 
 ## À vérifier (8)
