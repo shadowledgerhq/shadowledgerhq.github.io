@@ -33454,13 +33454,13 @@
     "published_at": "2026-12-26T12:02:42Z",
     "first_seen": "2026-12-26",
     "updated_at": "2026-12-26",
-    "last_tri": 3,
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "gb",
       "poc"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 22,
     "pc": {
       "tri2": "fait",
@@ -33468,7 +33468,6 @@
         1920,
         1080
       ],
-      "libelles_inconnus_t": [],
       "ecran_jeu": true,
       "hud_suite": [],
       "bot_suite": [],
@@ -33494,7 +33493,9 @@
       "tri3": "fait",
       "date": "2026-12-26",
       "essais": 1,
-      "tri4": "partiel"
+      "tri4": "fait",
+      "balayage_poc": true,
+      "libelles_inconnus": "en"
     }
   },
   "0W_xABnRuU4": {
