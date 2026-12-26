@@ -11,6 +11,7 @@ PC éteint : rien n'est perdu, le passage suivant reprend ce qui est `en_cours`.
 Outils externes : git, yt-dlp (obligatoires), ffmpeg + tesseract (tris 3-4), whisper (facultatif). Python >= 3.9, `pip install tzdata` sous Windows.
 """
 import argparse
+import copy
 import contextlib
 import hashlib
 import html
@@ -149,10 +150,15 @@ class GitErreur(Exception):
 
 
 
+REFUS_MAX = 3          # refus YouTube d'une même vidéo avant de ne plus la télécharger
+
+
 def est_429(e):
     """YouTube limite ou bloque cette adresse : HTTP 429, ou anti-bot (« Sign in to confirm you're not a bot »,
     `-do-i-pass-cookies-to-yt-dlp`). Le lot s'arrête et les vidéos restantes sont reportées (rien n'est marqué)."""
     t = str(e).lower()
+    if "confirm your age" in t:          # vidéo à limite d'âge : propre à la vidéo, pas un anti-bot
+        return False
     return "429" in t or "too many requests" in t or "not a bot" in t or "pass-cookies" in t or "sign in to confirm" in t
 
 
@@ -1423,7 +1429,8 @@ def traiter_images(vid, meta, outils, config, lectures, pc, jour, journal=lambda
             return lectures, f"{vid} : {e} ; reportée au prochain passage", "occupe"
         except Exception as e:
             if est_429(e):
-                return lectures, f"{vid} : 429 / anti-bot YouTube (téléchargement : {nature_blocage(e)}), reportée au prochain passage", True
+                return lectures, (f"{vid} : 429 / anti-bot YouTube (téléchargement : {nature_blocage(e)}), reportée au prochain passage"
+                                  f" ; {message_erreur(str(e), 160)}"), True
             return lectures, f"{vid} : images : {e}", False
     # v15 : GB sans aucun écran reconnu après le tri 4 : libellés de la langue inconnus, la vidéo reste `en_cours`
     if "gb" in meta.get("mode_guess", []) and pc.get("tri4") in ("fait", "inutile") and not any(
@@ -1856,16 +1863,19 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
             return
         processed, videos, lectures = d.processed(), d.videos(w), d.lectures(w)
         depart = {fusion_pc.cle_lecture(l) for l in d.lectures(w)}       # 25/12 : repère les lectures arrivées pendant le passage
+        base = copy.deepcopy(processed)                                  # 26/12 : repère ce que ce passage a changé lui-même
         lectures = [l for l in lectures if l not in a_remplacer[w]]
         etiquette = f" [{w}]" if len(semaines) > 1 else ""
 
         def sauver():
-            if fusion_pc.reprendre_disque(processed, d.processed()):       # 06/12 : ajouts/relectures arrivés par git pendant le passage
+            if fusion_pc.reprendre_disque(processed, d.processed(), base):       # 06/12 et 26/12 : ajouts, relectures et lectures des autres PC
                 journal("  processed.json : entrées ajoutées ou relues pendant le passage reprises du disque")
             if fusion_pc.reprendre_lectures_disque(lectures, d.lectures(w), videos, depart):       # 21/12 et 25/12 : lectures arrivées pendant le passage
                 journal("  _lectures.json : lectures arrivées pendant le passage reprises du disque")
             d.ecrire(f"runs/{w}/_lectures.json", fusion_pc.garder_anciennes(lectures, a_remplacer[w]))
             d.ecrire("processed.json", processed)
+            base.clear()
+            base.update(copy.deepcopy(processed))
 
         def titre(vid):
             return (videos.get(vid, {}).get("title") or "")[:50]
@@ -2058,6 +2068,14 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
                 sauver()
                 if reporte:
                     suivi_file["anti_bot"] += 1
+                if reporte is True:                 # 26/12 (OwTyivjqUZ4, 2 blocages sur la même vidéo) : elle ne passe plus devant les autres
+                    etat["refus_youtube"] = etat.get("refus_youtube", 0) + 1
+                    processed[vid]["pc"] = etat
+                    processed[vid]["relecture_dernier"] = True
+                    if etat["refus_youtube"] >= REFUS_MAX:
+                        processed[vid]["pc_needed"] = False
+                        alertes.append(f"{vid} : refusée {etat['refus_youtube']} fois par YouTube, plus téléchargée")
+                    sauver()
                 if reporte == "occupe":         # 05/12 : un autre PC télécharge depuis trop longtemps ou anti-bot signalé : on rend la main
                     break
                 if reporte:

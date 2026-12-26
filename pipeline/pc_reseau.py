@@ -258,7 +258,7 @@ class Reseau:
             yield
         except Exception as e:
             t = str(e).lower()
-            antibot = any(m in t for m in ("429", "too many requests", "not a bot", "pass-cookies", "sign in to confirm"))
+            antibot = "confirm your age" not in t and any(m in t for m in ("429", "too many requests", "not a bot", "pass-cookies", "sign in to confirm"))
             raise
         finally:
             self.jeton_tenu = 0

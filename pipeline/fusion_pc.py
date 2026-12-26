@@ -4,6 +4,7 @@ Règle : version DISTANTE pour les fichiers du passage GitHub (classements, `_vi
 sous-titres…), version du PC pour les fichiers des tris 3-4 (`PROPRES_PC`). Deux fichiers sont écrits par les deux côtés ;
 ils sont fusionnés vidéo par vidéo : `processed.json` (distant + champs `pc` et statut final du PC) et `runs/<semaine>/_lectures.json`
 (lectures distantes + lectures d'écran du PC, via `pc.fusionner_ecrans`). `rejected/<semaine>.json` : union des deux listes."""
+import copy
 import re
 
 PROPRES_PC = (
@@ -50,12 +51,19 @@ def fusionner_processed(distant, local):
     return res
 
 
-def reprendre_disque(processed, disque):
+_ABSENT = object()
+
+
+def reprendre_disque(processed, disque, base=None):
     """06/12 (ZORO perdues par pc-boulot) : un passage garde `processed` en mémoire pendant des heures, et le `git pull --rebase` de
     ses poussées intermédiaires met à jour le fichier sur disque. Réécrire la copie en mémoire effaçait alors les ajouts faits
     entre-temps (vidéos ajoutées à la main, relectures demandées). Avant chaque écriture : on reprend du disque (1) toute vidéo
     absente de la mémoire, (2) toute entrée dont `relecture_manuelle` ou le jeton `relecture` est plus récent (relecture demandée pendant le passage :
-    l'état distant l'emporte en entier, comme `fusionner_processed`). Modifie `processed` en place ; retourne le nombre d'entrées reprises."""
+    l'état distant l'emporte en entier, comme `fusionner_processed`). Modifie `processed` en place ; retourne le nombre d'entrées reprises.
+
+    26/12 (5qE-4n51Gf0 et ~15 vidéos lues par pc-boulot remises `en_cours` par pc-perso) : deux PC tournent en même temps et chacun
+    réécrivait tout le fichier avec sa copie. `base` = copie de `processed` au dernier échange avec le disque : champ par champ, ce que ce
+    passage n'a pas changé depuis `base` prend la valeur du disque (lecture d'un autre PC). `base` est mis à jour."""
     n = 0
     for vid, e in (disque or {}).items():
         if not isinstance(e, dict):
@@ -66,6 +74,16 @@ def reprendre_disque(processed, disque):
                                                   or str(e.get("relecture") or "") > str(m.get("relecture") or ""))):
             processed[vid] = e
             n += 1
+        elif base is not None and isinstance(m, dict) and isinstance(base.get(vid), dict):
+            b, repris = base[vid], False
+            for k in {*m, *e, *b}:
+                if m.get(k, _ABSENT) == b.get(k, _ABSENT) and e.get(k, _ABSENT) != b.get(k, _ABSENT):
+                    if k in e:
+                        m[k] = copy.deepcopy(e[k])
+                    else:
+                        m.pop(k, None)
+                    repris = True
+            n += repris
     return n
 
 
