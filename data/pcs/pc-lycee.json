@@ -1,24 +1,22 @@
 {
   "pc": "pc-lycee",
   "role": "renfort",
-  "passage": "2026-12-26T10:07:57Z",
+  "passage": "2026-12-26T12:00:23Z",
   "semaine": "2026-12-24",
   "traitees": 0,
-  "ecartees_sans_mode": 1,
-  "uptime_h": 304.9,
-  "fin": "2026-12-26T10:17:22Z",
-  "passage_paris": "26/12 11:07",
+  "ecartees_sans_mode": 0,
+  "uptime_h": 306.7,
+  "fin": "2026-12-26T12:07:41Z",
+  "passage_paris": "26/12 13:00",
   "alertes": [
     "disque : 8.8 Go libres (alerte sous 15 Go) ; hors dépôt : mises à jour Windows 14.3 Go, fichier d'échange 9.0 Go, Firefox 0.2 Go",
-    "28 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
     "régime prudent (anti-bot récent sur le réseau) : 3 vidéo(s) par passage, appels YouTube espacés de 420 s",
-    "8 vidéo(s) reportée(s) pour les images (limite 3)",
-    "TfVSFfvPidE : YouTube en pause sur le réseau (anti-bot signalé par pc-lycee, encore 118 min) ; reportée au prochain passage"
+    "INCOHÉRENT : file vue 0 mais 36 vidéo(s) en attente sur le disque du PC (dépôt pas à jour, passage arrêté tôt ou règle de file ?)"
   ],
-  "file_vue": 11,
+  "file_vue": 0,
   "verrouillees": 0,
   "laissees": 0,
-  "raison_zero": null,
+  "raison_zero": "INCOHÉRENT : file vue 0 mais 36 vidéo(s) en attente sur le disque du PC (dépôt pas à jour, passage arrêté tôt ou règle de file ?)",
   "en_attente_disque": 36,
-  "head": "dfb8c56b"
+  "head": "93097106"
 }
