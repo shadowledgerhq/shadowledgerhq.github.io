@@ -1,27 +1,17 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-26 23:29 (Paris)
+# Rapport — semaine 2026-12-24 — passage pc-daily — 2026-12-27 00:00 (Paris)
 
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
-
-## Passage pc-daily — 2026-12-26 16:04 (Paris)
-
-- Top 10 couvert : non (11 vidéos candidates au top 10 restantes)
+- Top 10 couvert : non (1 vidéo candidate au top 10 restante)
 - **Passage complet : non** (vidéos restantes à traiter)
-- Vidéos traitées ce passage : 3 · en_cours restantes : 30 (dont 24 à traiter par le PC)
+- Vidéos traitées ce passage : 1 · en_cours restantes : 9 (dont 1 à traiter par le PC)
 - Erreurs bloquantes : aucune
-- Lancement : planificateur
-- Durée du passage : 34 min
+- Lancement : manuel
+- Durée du passage : 3 min
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
-- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : TfVSFfvPidE 1.4 min → 38 s
-- Sous-titres en attente : 23 avant la règle → 7 après (23 inutiles : hors sujet ou score déjà lu ; 6 rejetée(s) sur le titre)
-- Conflit git résolu automatiquement
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
+- Sous-titres en attente : 2 avant la règle → 2 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
-- Résumé GB : NM4usogdiw4 · aucun Results lu · pas classée
-- Résumé GB : qKZfD0KWuQY · 𐐂露依Rui ルイ 𐐚 · Results lu (188-273 s) · 416 RC sûr · dark
-- Résumé GB : WZO9bMXbLTQ · AriseOnHunt · Results lu (379-385 s) · 184 RC sûr · dark
-- Résumé GB : Yg9O2OWEMeA · AWE · Results lu (423-437 s) · 194 RC à vérifier · dark · final_score relu par gabarits de chiffres
-- Résumé GB : … et 2 autre(s) vidéo(s)
 
-- Semaine : 9 en cours (dont 0 pour le PC), 30 terminée(s), 104 rejetée(s)
+- Semaine : 9 en cours (dont 1 pour le PC), 30 terminée(s), 104 rejetée(s)
 - Classements : bot 9, gb 16, poc 3
 
 ## À vérifier (8)
@@ -45,4 +35,6 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- régime prudent (anti-bot récent sur le réseau) : 3 vidéo(s) par passage, appels YouTube espacés de 420 s
+- TAoss9Y0V4o : libellés ko inconnus ou écran Results absent (langue ko gérée) (aucun écran GB reconnu)
+- 9 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])

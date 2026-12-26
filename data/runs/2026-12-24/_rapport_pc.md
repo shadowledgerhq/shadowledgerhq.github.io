@@ -255,3 +255,17 @@ Un bloc par passage PC, le plus récent en bas, jamais effacé. Le passage GitHu
 - Résumé GB : WZO9bMXbLTQ · AriseOnHunt · Results lu (379-385 s) · 184 RC sûr · dark
 - Résumé GB : Yg9O2OWEMeA · AWE · Results lu (423-437 s) · 194 RC à vérifier · dark · final_score relu par gabarits de chiffres
 - Résumé GB : … et 2 autre(s) vidéo(s)
+
+<!-- passage-pc pc-daily 2026-12-26T23:00:24.269232+00:00 -->
+## Passage pc-daily — 2026-12-27 00:00 (Paris)
+
+- Top 10 couvert : non (1 vidéo candidate au top 10 restante)
+- **Passage complet : non** (vidéos restantes à traiter)
+- Vidéos traitées ce passage : 1 · en_cours restantes : 9 (dont 1 à traiter par le PC)
+- Erreurs bloquantes : aucune
+- Lancement : manuel
+- Durée du passage : 3 min
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
+- Sous-titres en attente : 2 avant la règle → 2 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
