@@ -1,90 +1,142 @@
 {
  "semaine": "2026-12-24",
  "alertes": [
-  "28 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
-  "régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s",
-  "15 vidéo(s) reportée(s) pour les images (limite 25)",
-  "44 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])"
+  "régime prudent (anti-bot récent sur le réseau) : 3 vidéo(s) par passage, appels YouTube espacés de 420 s",
+  "33 vidéo(s) reportée(s) pour les images (limite 3)",
+  "J0KLlfUzMIw : YouTube en pause sur le réseau (anti-bot signalé par pc-lycee, encore 181 min) ; reportée au prochain passage"
  ],
  "lectures": [
   {
-   "video_id": "TwHqVTcZKCk",
-   "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
-   "channel_title": "SNG",
-   "published_at": "2026-12-25T17:00:11Z",
-   "lang": "en",
-   "mode": "poc",
+   "video_id": "c6DKmn9HJM0",
+   "channel_id": "UCpZghIB4XlahSHHidbFN0tA",
+   "channel_title": "PADWAE",
+   "published_at": "2026-12-26T06:59:17Z",
+   "lang": "ko",
+   "mode": "bot",
    "regles": 22,
    "bot_season_week": null,
    "player_ingame": null,
    "damage": null,
    "gate": null,
    "hunter_mode": null,
-   "t": null,
+   "t": 40,
    "stage": null,
    "team": null,
-   "score": 17520000,
-   "score_source": "titre",
+   "score": 23.93,
+   "score_source": "video-complete",
    "exact": false,
    "confidence": "a_verifier",
    "detail": {
-    "poc_texte": "palier",
-    "palier": 18
+    "phases": [
+     9.104,
+     17.258,
+     23.93
+    ],
+    "play_time": null,
+    "v27": true,
+    "v27_sur": false,
+    "par_t": [
+     40,
+     43,
+     44,
+     45,
+     46,
+     47
+    ]
    },
    "notes": [
-    "palier et % du titre"
+    "boss non contrôlé",
+    "BOT ja : temps de jeu non lu"
+   ]
+  },
+  {
+   "video_id": "EgyZeRlxobA",
+   "channel_id": "UCZdD_hZZGOctL2QuGrL0RPg",
+   "channel_title": "Black Thunder X",
+   "published_at": "2026-12-25T07:53:24Z",
+   "lang": "en",
+   "mode": "bot",
+   "regles": 22,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": null,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 241,
+   "stage": null,
+   "team": null,
+   "score": 27.981,
+   "score_source": "debut-fin",
+   "exact": true,
+   "confidence": "sur",
+   "detail": {
+    "phases": [
+     11.037,
+     19.916,
+     27.981
+    ],
+    "play_time": 27,
+    "v27": true,
+    "v27_sur": true,
+    "par_t": [
+     241,
+     243
+    ]
+   },
+   "notes": [
+    "boss non contrôlé"
    ]
   }
  ],
  "processed": {
-  "TwHqVTcZKCk": {
+  "EgyZeRlxobA": {
    "week": "2026-12-24",
-   "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
-   "published_at": "2026-12-25T17:00:11Z",
+   "channel_id": "UCZdD_hZZGOctL2QuGrL0RPg",
+   "published_at": "2026-12-25T07:53:24Z",
    "first_seen": "2026-12-25",
-   "updated_at": "2026-12-26",
-   "last_tri": 4,
-   "status": "termine",
+   "updated_at": "2026-12-25",
+   "last_tri": 1,
+   "status": "en_cours",
    "modes": [
-    "poc"
+    "bot"
    ],
-   "pc_needed": false,
+   "pc_needed": true,
+   "regles": 22
+  },
+  "c6DKmn9HJM0": {
+   "week": "2026-12-24",
+   "channel_id": "UCpZghIB4XlahSHHidbFN0tA",
+   "published_at": "2026-12-26T06:59:17Z",
+   "first_seen": "2026-12-26",
+   "updated_at": "2026-12-26",
+   "last_tri": 1,
+   "status": "en_cours",
+   "modes": [
+    "bot"
+   ],
+   "pc_needed": true,
    "regles": 22,
    "pc": {
-    "sous_titres": "inutile",
-    "tri2": "fait",
-    "image_taille": [
-     1920,
-     1080
-    ],
-    "ecran_jeu": true,
-    "hud_suite": [],
-    "bot_suite": [],
-    "palier_suite": [],
-    "results_lus": [],
-    "hud_amont": [],
-    "tri3": "fait",
-    "date": "2026-12-26",
-    "balayage_poc": true,
-    "tri4": "fait",
-    "rotation": "fait",
-    "rotation_version": 11
+    "sous_titres": "inutile"
    }
   }
  },
  "fichiers_logs_ocr": [
-  "TwHqVTcZKCk_balayage_156_poc_palier.txt",
-  "TwHqVTcZKCk_balayage_339_poc_palier.txt",
-  "TwHqVTcZKCk_palier_155_poc_palier.txt",
-  "TwHqVTcZKCk_palier_157_poc_palier.txt",
-  "TwHqVTcZKCk_palier_158_poc_palier.txt",
-  "TwHqVTcZKCk_palier_159_poc_palier.txt",
-  "TwHqVTcZKCk_palier_340_poc_palier.txt",
-  "TwHqVTcZKCk_palier_341_poc_palier.txt",
-  "TwHqVTcZKCk_palier_342_poc_palier.txt",
-  "TwHqVTcZKCk_palier_343_poc_palier.txt",
-  "TwHqVTcZKCk_tri4_160_poc_palier.txt",
-  "TwHqVTcZKCk_tri4_340_poc_palier.txt"
+  "EgyZeRlxobA_tri3_241_bot.txt",
+  "EgyZeRlxobA_tri3_243_bot.txt",
+  "c6DKmn9HJM0_recherche_44_bot.txt",
+  "c6DKmn9HJM0_recherche_45_bot.txt",
+  "c6DKmn9HJM0_recherche_46_bot.txt",
+  "c6DKmn9HJM0_recherche_47_bot.txt",
+  "c6DKmn9HJM0_tri3_43_bot.txt",
+  "c6DKmn9HJM0_tri3_45_bot.txt",
+  "c6DKmn9HJM0_tri3_47_bot.txt",
+  "c6DKmn9HJM0_tri4_40_bot.txt"
  ],
- "textes_recherche": {}
+ "textes_recherche": {
+  "c6DKmn9HJM0_recherche_44_bot.txt": ": | * Ｌ 페 » Sf 시간 00:23\n트윈 헤드 오우거 >= *\nPhase 1 00:09.104 ’ =\nPhase 2 … 놀 대 : A\nPhase 3 00:23:90\n») =>\nB% 전 투 옵션\n» 0 ~ “ad | 다 시 하기 나가기\n",
+  "c6DKmn9HJM0_recherche_45_bot.txt": "CL a a nial! 00:23\n트윈 헤드 오우거 b J ,\nf a ㆍ\nPhase 1 0:09.10. ~ \"\n일 ㄴ 22\nPhase 2 00172! ‘ q X y A\nme 2 00:23.9 wl x w ‘. 한 「\n\\ / ‘ > 4 | '\n0 SE ABA 2s | “%\n： 그 = 다 시 하 기 나가기\n",
+  "c6DKmn9HJM0_recherche_46_bot.txt": ">. 1 “ a ;\n\\\\ we <\n트윈 헤드 오우거 、 a. E\n* “^ 때\nPhase 1 oe L\nPhase 2 :17.258 j 를 sd ® ~ VA\nPhase 3 02890 | ~ \\ \\ ~\n(% seen)\n00:23.930 ' 다 시 하기 나가기\n",
+  "c6DKmn9HJM0_recherche_47_bot.txt": "\\ 진행 시간 00:23\n, a\n\n트윈 헤드 오우거 ‘ PS\nPhase 1 00:09.104 5 +: |\nPhase 2 x ' is _ . pA\n\n88 0028.88 0 0 때 ~. ~ * .\nPhase 3 “Hie = 주\n\n/ {\n, ~ >\n\nOia SSAC oe\n: ? 6 0023990 오고 9 다 시 하기 나가기\n"
+ }
 }
