@@ -32981,15 +32981,59 @@
     "published_at": "2026-12-26T03:52:51Z",
     "first_seen": "2026-12-26",
     "updated_at": "2026-12-26",
-    "last_tri": 1,
-    "status": "en_cours",
+    "last_tri": 4,
+    "status": "termine",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 22,
     "pc": {
-      "sous_titres": "inutile"
+      "sous_titres": "inutile",
+      "tri2": "fait",
+      "hauteurs": [
+        144,
+        180,
+        240,
+        360,
+        480,
+        720,
+        1080,
+        1440
+      ],
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "ecran_jeu": true,
+      "hud_suite": [
+        418
+      ],
+      "bot_suite": [],
+      "palier_suite": [],
+      "results_lus": [
+        [
+          423,
+          437
+        ],
+        [
+          420,
+          437
+        ]
+      ],
+      "results_vides": [
+        [
+          179,
+          209
+        ]
+      ],
+      "fin_dense": true,
+      "hud_amont": [
+        423
+      ],
+      "tri3": "fait",
+      "date": "2026-12-26",
+      "tri4": "fait"
     }
   },
   "_NMC0YfOYKg": {
