@@ -31315,14 +31315,15 @@
     "channel_id": "UCv1bY_IKpNu6WSvA64Z9blA",
     "published_at": "2026-12-24T13:25:19Z",
     "first_seen": "2026-12-24",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-26",
     "last_tri": 1,
-    "status": "en_cours",
+    "status": "rejete",
     "modes": [],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 22,
     "pc": {
-      "sous_titres": "inutile"
+      "sous_titres": "inutile",
+      "tri2": "fait"
     }
   },
   "MrGtDHAsHiM": {
@@ -32649,16 +32650,16 @@
     "first_seen": "2026-12-26",
     "updated_at": "2026-12-26",
     "last_tri": 1,
-    "status": "rejete",
+    "status": "en_cours",
     "modes": [],
-    "pc_needed": false,
+    "pc_needed": true,
     "regles": 22,
+    "hors_sujet_probable": true,
     "notes": [
       "actualités probables (titre)"
     ],
     "pc": {
-      "sous_titres": "inutile",
-      "tri2": "fait"
+      "sous_titres": "inutile"
     }
   },
   "L4C8Bh2TxAs": {
