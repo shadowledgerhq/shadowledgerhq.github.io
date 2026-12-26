@@ -1,18 +1,20 @@
 {
  "semaine": "2026-12-24",
  "alertes": [
-  "28 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
-  "régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s",
-  "15 vidéo(s) reportée(s) pour les images (limite 25)",
-  "44 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])"
+  "disque : 9.1 Go libres (alerte sous 15 Go) ; hors dépôt : mises à jour Windows 14.3 Go, fichier d'échange 9.0 Go, Firefox 0.2 Go",
+  "24 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
+  "régime prudent (anti-bot récent sur le réseau) : 3 vidéo(s) par passage, appels YouTube espacés de 420 s",
+  "15 vidéo(s) reportée(s) pour les images (limite 3)",
+  "OwTyivjqUZ4 : 429 / anti-bot YouTube (téléchargement : vérification « not a bot » (cookies refusés ou expirés ?)), reportée au prochain passage",
+  "429 / anti-bot YouTube : images arrêtées pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h)"
  ],
  "lectures": [
   {
-   "video_id": "TwHqVTcZKCk",
-   "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
-   "channel_title": "SNG",
-   "published_at": "2026-12-25T17:00:11Z",
-   "lang": "en",
+   "video_id": "-30o59czVGs",
+   "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
+   "channel_title": "HS Retro Gaming",
+   "published_at": "2026-12-25T14:00:25Z",
+   "lang": "en-US",
    "mode": "poc",
    "regles": 22,
    "bot_season_week": null,
@@ -23,13 +25,13 @@
    "t": null,
    "stage": null,
    "team": null,
-   "score": 17520000,
+   "score": 4600000,
    "score_source": "titre",
    "exact": false,
    "confidence": "a_verifier",
    "detail": {
     "poc_texte": "palier",
-    "palier": 18
+    "palier": 5
    },
    "notes": [
     "palier et % du titre"
@@ -37,10 +39,10 @@
   }
  ],
  "processed": {
-  "TwHqVTcZKCk": {
+  "-30o59czVGs": {
    "week": "2026-12-24",
-   "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
-   "published_at": "2026-12-25T17:00:11Z",
+   "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
+   "published_at": "2026-12-25T14:00:25Z",
    "first_seen": "2026-12-25",
    "updated_at": "2026-12-26",
    "last_tri": 4,
@@ -73,18 +75,7 @@
   }
  },
  "fichiers_logs_ocr": [
-  "TwHqVTcZKCk_balayage_156_poc_palier.txt",
-  "TwHqVTcZKCk_balayage_339_poc_palier.txt",
-  "TwHqVTcZKCk_palier_155_poc_palier.txt",
-  "TwHqVTcZKCk_palier_157_poc_palier.txt",
-  "TwHqVTcZKCk_palier_158_poc_palier.txt",
-  "TwHqVTcZKCk_palier_159_poc_palier.txt",
-  "TwHqVTcZKCk_palier_340_poc_palier.txt",
-  "TwHqVTcZKCk_palier_341_poc_palier.txt",
-  "TwHqVTcZKCk_palier_342_poc_palier.txt",
-  "TwHqVTcZKCk_palier_343_poc_palier.txt",
-  "TwHqVTcZKCk_tri4_160_poc_palier.txt",
-  "TwHqVTcZKCk_tri4_340_poc_palier.txt"
+  "-30o59czVGs_tri3_176_poc_palier.txt"
  ],
  "textes_recherche": {}
 }
