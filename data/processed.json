@@ -32299,7 +32299,7 @@
     "channel_id": "UCpumN785NVCPhvCN-l_3FiA",
     "published_at": "2026-12-25T12:10:43Z",
     "first_seen": "2026-12-25",
-    "updated_at": "2026-12-25",
+    "updated_at": "2026-12-26",
     "last_tri": 4,
     "status": "termine",
     "modes": [
@@ -32337,12 +32337,17 @@
           556
         ]
       ],
-      "hud_amont": [],
+      "hud_amont": [
+        210,
+        501
+      ],
       "tri3": "fait",
-      "date": "2026-12-25",
-      "tri4": "inutile",
+      "date": "2026-12-26",
+      "tri4": "fait",
       "bot_suite": [],
-      "fin_dense": true
+      "fin_dense": true,
+      "rotation": "fait",
+      "rotation_version": 11
     },
     "relecture": "2026-12-25",
     "relecture_manuelle": 26
