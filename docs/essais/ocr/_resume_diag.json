@@ -1,66 +1,57 @@
 {
  "semaine": "2026-12-24",
  "alertes": [
-  "17 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
+  "28 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
   "régime prudent (anti-bot récent sur le réseau) : 2 vidéo(s) par passage, appels YouTube espacés de 240 s",
-  "19 vidéo(s) reportée(s) pour les images (limite 25)"
+  "15 vidéo(s) reportée(s) pour les images (limite 25)",
+  "44 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])"
  ],
  "lectures": [
   {
-   "video_id": "5qE-4n51Gf0",
-   "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
-   "channel_title": "HS Retro Gaming",
-   "published_at": "2026-12-25T05:00:11Z",
-   "lang": "en-US",
-   "mode": "bot",
+   "video_id": "TwHqVTcZKCk",
+   "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
+   "channel_title": "SNG",
+   "published_at": "2026-12-25T17:00:11Z",
+   "lang": "en",
+   "mode": "poc",
    "regles": 22,
    "bot_season_week": null,
    "player_ingame": null,
    "damage": null,
    "gate": null,
    "hunter_mode": null,
-   "t": 202,
+   "t": null,
    "stage": null,
    "team": null,
-   "score": 158.068,
-   "score_source": "debut-fin",
-   "exact": true,
-   "confidence": "sur",
+   "score": 17520000,
+   "score_source": "titre",
+   "exact": false,
+   "confidence": "a_verifier",
    "detail": {
-    "phases": [
-     82.119,
-     127.251,
-     158.068
-    ],
-    "play_time": 158,
-    "armes_sjw_vides": false,
-    "v27": true,
-    "v27_sur": true,
-    "par_t": [
-     202,
-     204
-    ]
+    "poc_texte": "palier",
+    "palier": 18
    },
    "notes": [
-    "boss non contrôlé"
+    "palier et % du titre"
    ]
   }
  ],
  "processed": {
-  "5qE-4n51Gf0": {
+  "TwHqVTcZKCk": {
    "week": "2026-12-24",
-   "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
-   "published_at": "2026-12-25T05:00:11Z",
+   "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
+   "published_at": "2026-12-25T17:00:11Z",
    "first_seen": "2026-12-25",
    "updated_at": "2026-12-26",
-   "last_tri": 3,
+   "last_tri": 4,
    "status": "termine",
    "modes": [
-    "bot"
+    "poc"
    ],
    "pc_needed": false,
    "regles": 22,
    "pc": {
+    "sous_titres": "inutile",
     "tri2": "fait",
     "image_taille": [
      1920,
@@ -74,13 +65,26 @@
     "hud_amont": [],
     "tri3": "fait",
     "date": "2026-12-26",
-    "tri4": "inutile"
+    "balayage_poc": true,
+    "tri4": "fait",
+    "rotation": "fait",
+    "rotation_version": 11
    }
   }
  },
  "fichiers_logs_ocr": [
-  "5qE-4n51Gf0_tri3_202_bot.txt",
-  "5qE-4n51Gf0_tri3_204_bot.txt"
+  "TwHqVTcZKCk_balayage_156_poc_palier.txt",
+  "TwHqVTcZKCk_balayage_339_poc_palier.txt",
+  "TwHqVTcZKCk_palier_155_poc_palier.txt",
+  "TwHqVTcZKCk_palier_157_poc_palier.txt",
+  "TwHqVTcZKCk_palier_158_poc_palier.txt",
+  "TwHqVTcZKCk_palier_159_poc_palier.txt",
+  "TwHqVTcZKCk_palier_340_poc_palier.txt",
+  "TwHqVTcZKCk_palier_341_poc_palier.txt",
+  "TwHqVTcZKCk_palier_342_poc_palier.txt",
+  "TwHqVTcZKCk_palier_343_poc_palier.txt",
+  "TwHqVTcZKCk_tri4_160_poc_palier.txt",
+  "TwHqVTcZKCk_tri4_340_poc_palier.txt"
  ],
  "textes_recherche": {}
 }
