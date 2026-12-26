@@ -156,6 +156,45 @@
     ]
   },
   {
+    "run_id": "bot-2026-12-24-Rq2FuYFvhEo",
+    "week": "2026-12-24",
+    "mode": "bot",
+    "channel_id": "UCjHQXaVhgDfEYtZ_FgMhmUw",
+    "player": "Keos",
+    "channel": "Keos",
+    "video_id": "Rq2FuYFvhEo",
+    "video_ids": [
+      "Rq2FuYFvhEo"
+    ],
+    "published_at": "2026-12-25T18:20:41+01:00",
+    "lang": "en",
+    "score": {
+      "total": 26.971,
+      "runs": [
+        26.971
+      ],
+      "unit": "seconds"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 5,
+    "notes": "boss non contrôlé",
+    "bot_season_week": null,
+    "player_ingame": null,
+    "runs_detail": [
+      {
+        "video_id": "Rq2FuYFvhEo",
+        "published_at": "2026-12-25T18:20:41+01:00",
+        "t": 116,
+        "stage": null,
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true
+      }
+    ]
+  },
+  {
     "run_id": "bot-2026-12-24-EgyZeRlxobA",
     "week": "2026-12-24",
     "mode": "bot",
@@ -178,7 +217,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 5,
+    "rank": 6,
     "notes": "boss non contrôlé",
     "bot_season_week": null,
     "player_ingame": null,
@@ -217,7 +256,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 6,
+    "rank": 7,
     "notes": "boss non contrôlé",
     "bot_season_week": null,
     "player_ingame": null,
@@ -268,45 +307,6 @@
         "stage": null,
         "team": null,
         "score_source": "video-complete",
-        "exact": false
-      }
-    ]
-  },
-  {
-    "run_id": "bot-2026-12-24-Rq2FuYFvhEo",
-    "week": "2026-12-24",
-    "mode": "bot",
-    "channel_id": "UCjHQXaVhgDfEYtZ_FgMhmUw",
-    "player": "Keos",
-    "channel": "Keos",
-    "video_id": "Rq2FuYFvhEo",
-    "video_ids": [
-      "Rq2FuYFvhEo"
-    ],
-    "published_at": "2026-12-25T18:20:41+01:00",
-    "lang": "en",
-    "score": {
-      "total": 26.0,
-      "runs": [
-        26.0
-      ],
-      "unit": "seconds"
-    },
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "score provisoire (titre) : 26 Seconds; chrono incomplet : rang prudent; boss non contrôlé",
-    "bot_season_week": null,
-    "player_ingame": null,
-    "runs_detail": [
-      {
-        "video_id": "Rq2FuYFvhEo",
-        "published_at": "2026-12-25T18:20:41+01:00",
-        "t": null,
-        "stage": null,
-        "team": null,
-        "score_source": "titre",
         "exact": false
       }
     ]
