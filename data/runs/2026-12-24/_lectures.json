@@ -8027,31 +8027,6 @@
     ]
   },
   {
-    "video_id": "c6DKmn9HJM0",
-    "channel_id": "UCpZghIB4XlahSHHidbFN0tA",
-    "channel_title": "PADWAE",
-    "published_at": "2026-12-26T06:59:17Z",
-    "lang": "ko",
-    "mode": "bot",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 23.9,
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {},
-    "notes": [
-      "score provisoire (titre) : 23.9s"
-    ]
-  },
-  {
     "video_id": "_NMC0YfOYKg",
     "channel_id": "UCj2aj6EQ7-iBzfM3UFSjXRg",
     "channel_title": "AWE",
@@ -8743,6 +8718,49 @@
       "somme exacte par gabarits de chiffres : Final Score 61503186351031 (1 combinaison exacte)",
       "lecture fusionnée (5 images)",
       "Final Score implausible écarté : 61503186351031"
+    ]
+  },
+  {
+    "video_id": "c6DKmn9HJM0",
+    "channel_id": "UCpZghIB4XlahSHHidbFN0tA",
+    "channel_title": "PADWAE",
+    "published_at": "2026-12-26T06:59:17Z",
+    "lang": "ko",
+    "mode": "bot",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 40,
+    "stage": null,
+    "team": null,
+    "score": 23.93,
+    "score_source": "video-complete",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "phases": [
+        9.104,
+        17.258,
+        23.93
+      ],
+      "play_time": null,
+      "v27": true,
+      "v27_sur": false,
+      "par_t": [
+        40,
+        43,
+        44,
+        45,
+        46,
+        47
+      ]
+    },
+    "notes": [
+      "boss non contrôlé",
+      "BOT ja : temps de jeu non lu"
     ]
   }
 ]
