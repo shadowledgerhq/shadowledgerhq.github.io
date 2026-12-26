@@ -20,18 +20,31 @@ def avancer(h):
 def test_jeton_serialise_et_espace():
     perso, lycee, h = monde()
     lycee.dormir = perso.dormir = avancer(h)
-    lycee.attente_s = 300
+    lycee.attente_s = 200
     with perso.jeton_youtube():
         assert perso.etat_youtube()[:2] == ("en_cours", "pc-perso")
         with pytest.raises(pc_reseau.YoutubeOccupe, match="occupé par pc-perso"):
             with lycee.jeton_youtube():
                 pass
     etat = lycee.etat_youtube()
-    assert etat[:2] == ("pause", "pc-perso") and 0 < etat[2] <= 45
+    assert etat[:2] == ("pause", "pc-perso") and 0 < etat[2] <= 240
+    lycee.attente_s = 900
     t0 = h.t
     with lycee.jeton_youtube():                  # attend la fin de l'espacement, puis prend le jeton
         assert lycee.etat_youtube()[:2] == ("en_cours", "pc-lycee")
-    assert 0 < h.t - t0 <= 47
+    assert 0 < h.t - t0 <= 242
+
+
+def test_la_pause_vaut_aussi_pour_le_pc_qui_vient_d_appeler():
+    """26/12 : le lycée enchaînait 5 téléchargements en 17 min (sa propre pause était ignorée), puis anti-bot."""
+    perso, _, h = monde()
+    perso.dormir = avancer(h)
+    with perso.jeton_youtube():
+        pass
+    t0 = h.t
+    with perso.jeton_youtube():
+        pass
+    assert 239 <= h.t - t0 <= 242
 
 
 def test_antibot_signale_au_reseau():

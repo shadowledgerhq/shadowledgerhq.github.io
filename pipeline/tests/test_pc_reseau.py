@@ -282,7 +282,7 @@ def test_antibot_regime_prudent_et_pause_doublee():
     assert perso.prendre_youtube() is True
     perso.signaler_antibot()
     assert lycee.lire()
-    assert lycee.regime_prudent() == {"max": 2, "espacement_s": 240}
+    assert lycee.regime_prudent() == {"max": 3, "espacement_s": 420}
     assert lycee.verrous["youtube"]["ab_n"] == 1 and lycee.etat_youtube()[0] == "antibot"
     h.t += 91 * 60                                    # pause de 90 min finie, régime prudent toujours actif
     assert lycee.lire() and lycee.etat_youtube() is None and lycee.regime_prudent()

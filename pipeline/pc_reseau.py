@@ -14,9 +14,10 @@ Réglages (pipeline/config/pc_local.json, propre à chaque PC) : {"pc_nom": "pc-
 
 Jeton YouTube (05/12, anti-bot) : les 3 PC utilisent le même compte YouTube (cookies Firefox d'Alexis), souvent la même adresse. La branche
 `verrou/youtube` est un jeton unique : un seul PC à la fois appelle yt-dlp (téléchargement, -F, sous-titres), puis le jeton reste en « pause »
-`espacement_youtube_s` secondes (défaut 45) pour tous. Après un anti-bot, le PC bloqué pose `etat: antibot` pour `antibot_reseau_min` minutes
+`espacement_youtube_s` secondes (défaut 240) pour tous, y compris le PC qui vient
+d'appeler (26/12 : sans cela il enchaînait 5-6 téléchargements en 15 min et se faisait bloquer). Après un anti-bot, le PC bloqué pose `etat: antibot` pour `antibot_reseau_min` minutes
 (défaut 90) : les autres PC n'appellent plus YouTube d'ici là (sans attendre que data/pc_pause_antibot.json arrive sur main). Un PC qui attend
-le jeton plus de `attente_youtube_min` minutes (défaut 10) laisse ses vidéos restantes au passage suivant (rien n'est marqué)."""
+le jeton plus de `attente_youtube_min` minutes (défaut 15) laisse ses vidéos restantes au passage suivant (rien n'est marqué)."""
 import hashlib
 import sous_processus  # noqa: F401  (décodage sûr des sorties d'outils, cf. sous_processus.py)
 import json
@@ -50,10 +51,10 @@ def depuis_config(pc_cfg, racine, **kw):
     return Reseau(racine, str(nom).strip().lower().replace(" ", "-"), role,
                   verrou_min=pc_cfg.get("verrou_min", 90), fait_h=pc_cfg.get("verrou_fait_h", 6),
                   silence_h=pc_cfg.get("silence_principal_h", 3), lecture=pc_cfg.get("pc_lecture", "toujours"),
-                  espacement_s=pc_cfg.get("espacement_youtube_s", 45), attente_s=pc_cfg.get("attente_youtube_min", 10) * 60,
+                  espacement_s=pc_cfg.get("espacement_youtube_s", 240), attente_s=pc_cfg.get("attente_youtube_min", 15) * 60,
                   antibot_s=pc_cfg.get("antibot_reseau_min", 90) * 60, repartition=charger_repartition(),
-                  prudent_s=pc_cfg.get("prudent_h", 24) * 3600, prudent_max=pc_cfg.get("prudent_max_videos", 2),
-                  prudent_espacement_s=pc_cfg.get("prudent_espacement_s", 240), antibot_max_s=pc_cfg.get("antibot_reseau_max_min", 720) * 60, **kw)
+                  prudent_s=pc_cfg.get("prudent_h", 24) * 3600, prudent_max=pc_cfg.get("prudent_max_videos", 3),
+                  prudent_espacement_s=pc_cfg.get("prudent_espacement_s", 420), antibot_max_s=pc_cfg.get("antibot_reseau_max_min", 720) * 60, **kw)
 
 
 def charger_repartition():
@@ -75,8 +76,8 @@ def _cle_pc(nom):
 
 class Reseau:
     def __init__(self, racine, nom, role="principal", verrou_min=90, fait_h=6, silence_h=3, horloge=time.time, delai_s=60, lecture="toujours",
-                 espacement_s=45, attente_s=600, antibot_s=5400, dormir=time.sleep, repartition=None,
-                 prudent_s=86400, prudent_max=2, prudent_espacement_s=240, antibot_max_s=43200):
+                 espacement_s=240, attente_s=900, antibot_s=5400, dormir=time.sleep, repartition=None,
+                 prudent_s=86400, prudent_max=3, prudent_espacement_s=420, antibot_max_s=43200):
         self.racine, self.nom, self.role = racine, nom, role
         self.espacement_s, self.attente_s, self.antibot_s, self.dormir = espacement_s, attente_s, antibot_s, dormir
         # 16/12 (TVCe9v_Goko) : après un anti-bot, régime prudent (peu de vidéos par passage, appels espacés) et pause réseau qui double
@@ -208,7 +209,7 @@ class Reseau:
             if not self.lire():
                 return False
             v = self.verrous.get(JETON)
-            libre = not v or self._expire(v) or (v["pc"] == self.nom and v["etat"] != "antibot")
+            libre = not v or self._expire(v) or (v["pc"] == self.nom and v["etat"] == "en_cours")       # 26/12 : la pause vaut aussi pour ce PC
             if libre:
                 if self._poser_jeton("en_cours", 2400, ("force" if v and v["pc"] == self.nom else v["sha"]) if v else None):
                     return True

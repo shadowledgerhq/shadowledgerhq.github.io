@@ -1175,6 +1175,7 @@ def traiter_images(vid, meta, outils, config, lectures, pc, jour, journal=lambda
                 pc.pop("image_taille", None)
             try:
                 chemin = outils.telecharger(vid, tmp)
+                fin = horloge() + cfg.get("budget_video_min", 15) * 60      # 26/12 : l'attente du jeton YouTube ne mange pas le budget OCR
             finally:
                 outils.duree_min, outils.short_basse_def = None, False
             if decision:                              # v37.1 : durée réelle du téléchargement d'une vidéo décidée au tri 3 (bloc du rapport)
@@ -1959,10 +1960,14 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
             if prudent and lim_img > prudent["max"]:
                 alertes.append(f"régime prudent (anti-bot récent sur le réseau) : {prudent['max']} vidéo(s) par passage, appels YouTube espacés de {prudent['espacement_s']} s")
                 lim_img = prudent["max"]
+        # 26/12 : plafond de téléchargements par passage et par PC (anti-bot après des rafales de 5-6, surtout sur le lycée)
+        plafond = (cfg_img.get("max_par_pc") or {}).get(getattr(reseau, "nom", None))
+        if plafond and not maximum and not getattr(reseau, "toute_la_file", False):
+            lim_img = min(lim_img, plafond)
         if len(a_images) > lim_img:
-            alertes.append(f"{len(a_images) - lim_img} vidéo(s) reportée(s) pour les images (limite {min(maximum, cfg_img['max_videos']) if maximum else cfg_img['max_videos']})")
-        lot = a_images[:max(lim_img, 0)]
-        journal(f"Images (tris 3-4){etiquette} : {len(lot)} vidéo(s)")
+            alertes.append(f"{len(a_images) - lim_img} vidéo(s) reportée(s) pour les images (limite {max(lim_img, 0)})")
+        lot, restant = a_images, max(lim_img, 0)      # 26/12 : le plafond compte les téléchargements, pas les vidéos sautées
+        journal(f"Images (tris 3-4){etiquette} : {min(len(lot), restant)} vidéo(s)")
         echecs = set()
 
         def clore():
@@ -1984,17 +1989,18 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
         try:
             for n, vid in enumerate(lot, 1):
                 clore()
+                if restant <= 0:
+                    break
                 if horloge() > fin_passage:
                     if not ctx["budget"]:
                         alertes.append(f"budget de temps du passage atteint ({pc_cfg.get('budget_minutes', 180)} min) : "
-                                       f"{len(lot) - n + 1} vidéo(s) d'images reportée(s)")
+                                       f"{min(len(lot) - n + 1, restant)} vidéo(s) d'images reportée(s)")
                     ctx["budget"] = True
                     break
                 if reseau and not reseau.prendre(vid):       # prise par un autre PC (ou GitHub injoignable) : on passe à la suivante
                     journal(f"[{n}/{len(lot)}] {vid} : verrouillée par un autre PC, ignorée")
                     suivi_file["verrouillees"] += 1
                     continue
-                ctx["img"] -= 1
                 journal(f"[{n}/{len(lot)}] {vid} « {titre(vid)} » : images ({', '.join(videos[vid].get('mode_guess', []))})")
                 etat = dict(processed[vid].get("pc") or {})
                 t0 = horloge()
@@ -2016,8 +2022,12 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
                     alertes_sans_mode.append(vid)
                     sauver()
                     continue
+                reprises = cache.stats["videos_reprises"] if (cache := getattr(outils, "cache", None)) else 0
                 lectures, avert, reporte = traiter_images(vid, videos[vid], outils, config, lectures, etat, jour,
                                                           journal, ocr_debug, horloge, apres)
+                if not (cache and cache.stats["videos_reprises"] > reprises):     # vidéo du cache : aucune requête à YouTube
+                    restant -= 1
+                    ctx["img"] -= 1
                 if reporte:
                     echecs.add(vid)
                 journal(f"  → {int(horloge() - t0)} s" + (f" — {avert}" if avert else ""))

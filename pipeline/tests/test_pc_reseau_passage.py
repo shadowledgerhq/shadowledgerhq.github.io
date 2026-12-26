@@ -112,6 +112,21 @@ def test_pc_faible_ne_lit_pas_quand_un_renfort_vit():
     assert lues == [] and any("laissée(s) aux PC de renfort" in a for a in res["alertes"])
 
 
+def test_plafond_par_pc_compte_les_lectures_pas_les_videos_sautees():
+    """26/12 : au plus `max_par_pc` téléchargements par passage ; une vidéo verrouillée ailleurs ne consomme pas de place."""
+    sauve = (pc.traiter_miniature, pc.traiter_images)
+    try:
+        lues, r = [], FauxReseau("principal", autres={"a"})
+        pc.traiter_miniature, pc.traiter_images = faux_images(lues)
+        config = avec_images()
+        config["pc"]["images"]["max_par_pc"] = {"pc-test": 1}
+        with tempfile.TemporaryDirectory() as tmp:
+            pc.lancer("daily", INSTANT, monde(tmp), config, FauxOutils({}), journal=lambda m: None, reseau=r)
+    finally:
+        pc.traiter_miniature, pc.traiter_images = sauve
+    assert len(lues) == 1 and "a" not in lues
+
+
 if __name__ == "__main__":
     test_principal_saute_les_videos_verrouillees_et_marque_les_faites()
     test_renfort_ne_fait_ni_rapport_commun_ni_sous_titres()
