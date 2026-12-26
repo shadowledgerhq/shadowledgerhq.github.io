@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-26 16:13 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-26 16:14 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -20,7 +20,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : _NMC0YfOYKg · aucun Results lu · pas classée
 - Résumé GB : … et 1 autre(s) vidéo(s)
 
-- Semaine : 36 en cours (dont 30 pour le PC), 25 terminée(s), 74 rejetée(s)
+- Semaine : 35 en cours (dont 29 pour le PC), 26 terminée(s), 74 rejetée(s)
 - Classements : bot 9, gb 15, poc 3
 
 ## À vérifier (9)
