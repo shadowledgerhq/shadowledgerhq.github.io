@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage daily — 2026-12-26 08:01 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-26 08:04 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -17,8 +17,6 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 - Résumé GB : NM4usogdiw4 · aucun Results lu · pas classée
 
-- Quota : 1769 unités
-- Ce passage : 7 vidéo(s) nouvelle(s), 1 rejetée(s), 3 score(s) provisoire(s)
 - Semaine : 45 en cours (dont 42 pour le PC), 21 terminée(s), 47 rejetée(s)
 - Classements : bot 7, gb 14, poc 3
 
@@ -45,55 +43,4 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- requête « 나 혼자만 레벨업 재앙의 권좌 » : API search HTTP 429: {
-  "error": {
-    "code": 429,
-    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
-- requête « 재왕의 권좌 » : API search HTTP 429: {
-  "error": {
-    "code": 429,
-    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
-- requête « 俺アラ 災厄 » : API search HTTP 429: {
-  "error": {
-    "code": 429,
-    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
-- requête « solo leveling arise battlefield of time » : API search HTTP 429: {
-  "error": {
-    "code": 429,
-    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
-- requête « solo leveling arise BOT » : API search HTTP 429: {
-  "error": {
-    "code": 429,
-    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
-- requête « 나혼렙 시간의 전장 » : API search HTTP 429: {
-  "error": {
-    "code": 429,
-    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
-- requête « 俺アラ 時の戦場 » : API search HTTP 429: {
-  "error": {
-    "code": 429,
-    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
-- requête « 나혼렙 길드 보스 » : API search HTTP 429: {
-  "error": {
-    "code": 429,
-    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
-- requête « 俺アラ ギルドボス » : API search HTTP 429: {
-  "error": {
-    "code": 429,
-    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
-- requête « sololeveling dargo » : API search HTTP 429: {
-  "error": {
-    "code": 429,
-    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
-- requête « solo leveling drago gb run » : API search HTTP 429: {
-  "error": {
-    "code": 429,
-    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
-- requête « jefe de gremio solo leveling arise » : API search HTTP 429: {
-  "error": {
-    "code": 429,
-    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
-- requête « chefe de guilda solo leveling arise » : API search HTTP 429: {
-  "error": {
-    "code": 429,
-    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
+- rien
