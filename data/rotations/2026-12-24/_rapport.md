@@ -42,6 +42,8 @@
   - NON ÉVALUABLE : ≥ 1 événement par chasseur actif identifié (actifs identifiés [], avec événement [])
   - OK : aucune recharge relancée trop tôt (ok)
   - NON ÉVALUABLE : t_game croissant, ≤ chrono, phases dans la fenêtre (chrono du HUD non lu)
+- gb · -wqIHv7OzyE · run 2 : 66 événement(s), 66 à vérifier, durée 245.0 s, limites : chasseurs-inconnus, recharges-entamees : 39
+- gb · -wqIHv7OzyE · run 1 : 37 événement(s), 37 à vérifier, durée 214.0 s, limites : essais-precedents, chasseurs-inconnus, recharges-entamees : 35
 - gb · 2UUKUVWqgDo · run 1 : 40 événement(s), 39 à vérifier, durée 121.0 s, limites : bornes-incertaines, essais-precedents, chasseurs-inconnus, recharges-entamees : 44
 - gb · E_rYv05YXUU · run 1 : 5 événement(s), 5 à vérifier, durée 16.5 s, limites : bornes-incertaines, essais-precedents, chasseurs-inconnus, recharges-entamees : 1
 - gb · IxSH6hHvgnM · run 1 : 0 événement(s), 0 à vérifier, durée None s, limites : format
