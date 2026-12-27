@@ -1,23 +1,19 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-27 08:23 (Paris)
+# Rapport — semaine 2026-12-24 — passage pc-daily — 2026-12-27 08:11 (Paris)
 
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
-
-## Passage pc-daily — 2026-12-27 08:00 (Paris)
-
-- Top 10 couvert : non (19 vidéos candidates au top 10 restantes)
+- Top 10 couvert : non (15 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
-- Vidéos traitées ce passage : 1 · en_cours restantes : 37 (dont 28 à traiter par le PC)
+- Vidéos traitées ce passage : 2 · en_cours restantes : 30 (dont 20 à traiter par le PC)
 - Erreurs bloquantes : aucune
-- Lancement : manuel
-- Durée du passage : 10 min
+- Lancement : planificateur
+- Durée du passage : 12 min
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
-- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
-- Sous-titres en attente : 2 avant la règle → 2 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
-- Conflit git résolu automatiquement
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : jvuL_u9pBXs 0.3 min → 92 s
+- Sous-titres en attente : 28 avant la règle → 1 après (27 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 - Résumé GB : J69VqzGA8GQ · HS Retro Gaming · Results lu (238-238 s) · 7 RC à vérifier · final_score relu par gabarits de chiffres
+- Résumé GB : 5CfW_NqB8VA · SlayOnLow · Results lu (337-354 s) · 183 RC sûr · water
 
-- Semaine : 31 en cours (dont 22 pour le PC), 31 terminée(s), 111 rejetée(s)
+- Semaine : 30 en cours (dont 20 pour le PC), 31 terminée(s), 112 rejetée(s)
 - Classements : bot 10, gb 17, poc 3
 
 ## À vérifier (9)
@@ -42,4 +38,8 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- 20 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
+- régime prudent (anti-bot récent sur le réseau) : 3 vidéo(s) par passage, appels YouTube espacés de 420 s
+- 5 vidéo(s) reportée(s) pour les images (limite 3)
+- filtre avant téléchargement : 6 vidéo(s) sans mode ni score rejetée(s) sans téléchargement (yzNDbxGnGJE, CJfHwPETRas, WC0ynj69ALM, RFZizA1dtM4, Bog5YctzpYE, a3ZINiHB1GI)
+- 30 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
