@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-27 19:12 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-27 19:23 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -20,7 +20,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : 5CfW_NqB8VA · SlayOnLow · Results lu (337-354 s) · 183 RC sûr · water
 - Résumé GB : … et 2 autre(s) vidéo(s)
 
-- Semaine : 16 en cours (dont 5 pour le PC), 36 terminée(s), 143 rejetée(s)
+- Semaine : 15 en cours (dont 4 pour le PC), 37 terminée(s), 143 rejetée(s)
 - Classements : bot 11, gb 18, poc 3
 
 ## À vérifier (7)
@@ -29,7 +29,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - gb · Zefir  · 172 · NegKacCDl98 · final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 17504986484720 (1 combinaison exacte); lecture fusionnée (7 images); boss non contrôlé; RC cohérent avec les dégâts (attendu ≈ 172); groupes inconnus : 2e run non additionnée (172, NM4usogdiw4); une seule run; à vérifier : élément de la run non identifié
 - gb · HS Retro Gaming · 7 · J69VqzGA8GQ · final_score relu par gabarits de chiffres; lecture fusionnée (3 images); contrôle sans Hunter Rank : Hunter Rank lus non décroissants; une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (titre : Vent / Ténèbres)
 - bot · PADWAE · 23.93 · c6DKmn9HJM0 · boss non contrôlé; BOT ja : temps de jeu non lu
-- bot · MOBgame · 32.308 · 9DAtNY4QVw0 · score provisoire (description) : 00:32.308; titre arrondi : 32秒; boss non contrôlé
+- bot · MOBgame · 32.308 · 9DAtNY4QVw0 · boss non contrôlé; temps instable (animation ?)
 - bot · T · 48.583 · -gfBYccCV88 · boss non contrôlé; BOT ja : temps de jeu non lu
 
 ## Alertes boss
