@@ -1,526 +1,143 @@
 {
  "semaine": "2026-12-24",
  "alertes": [
-  "4 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)"
+  "disque : 7.3 Go libres (alerte sous 15 Go) ; purge auto : temp de plus de 7 jours : 1 élément(s), 0.00 Go ; hors dépôt : mises à jour Windows 14.3 Go, fichier d'échange 11.2 Go, Firefox 0.2 Go",
+  "2 vidéo(s) reportée(s) pour les images (limite 4)",
+  "i6EhMYUi6Lg : 429 / anti-bot YouTube (téléchargement : vérification « not a bot » (cookies refusés ou expirés ?)), reportée au prochain passage ; w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies",
+  "429 / anti-bot YouTube : images arrêtées pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h)"
  ],
  "lectures": [
   {
-   "video_id": "_FsGJbarzCM",
-   "channel_id": "UCbcA8bndQM_Z7B5Tg5PorCQ",
-   "channel_title": "ZORO",
-   "published_at": "2026-12-27T10:44:55Z",
-   "lang": "en",
-   "mode": "gb",
+   "video_id": "9DAtNY4QVw0",
+   "channel_id": "UCxh6JiQJrR7B7vCWZETe08A",
+   "channel_title": "MOBgame",
+   "published_at": "2026-12-27T15:00:28Z",
+   "lang": "ja",
+   "mode": "bot",
    "regles": 22,
    "bot_season_week": null,
    "player_ingame": null,
    "damage": null,
    "gate": null,
    "hunter_mode": null,
-   "t": 130,
+   "t": 77,
    "stage": null,
    "team": null,
-   "score": null,
-   "score_source": null,
+   "score": 22.382,
+   "score_source": "debut-fin",
    "exact": false,
    "confidence": "a_verifier",
    "detail": {
-    "ecran": "combat",
-    "hud_points": null,
-    "chrono_hud": 6.82,
-    "separateur_perdu": false,
-    "hud_rage_count": 158,
-    "elements_hud": [
-     null,
-     null,
-     null
+    "phases": [
+     9.699,
+     22.382
     ],
-    "t_debut": 10,
-    "t_fin": 130,
-    "elements_hud_par_t": {
-     "10": [
-      null,
-      null,
-      null
-     ],
-     "40": [
-      null,
-      null,
-      null
-     ],
-     "110": [
-      null,
-      null,
-      null
-     ],
-     "130": [
-      null,
-      null,
-      null
-     ]
-    }
+    "play_time": 32,
+    "armes_sjw_vides": false,
+    "v27": true,
+    "v27_sur": false,
+    "par_t": [
+     77,
+     78,
+     79,
+     80,
+     81
+    ],
+    "sans_score": true
    },
    "notes": [
-    "HUD : Boss Rage Count x158, chrono 6.82"
+    "boss non contrôlé",
+    "contrôle BOT : temps de jeu 32 ≠ dernière phase tronquée 22"
    ]
   },
   {
-   "video_id": "_FsGJbarzCM",
-   "channel_id": "UCbcA8bndQM_Z7B5Tg5PorCQ",
-   "channel_title": "ZORO",
-   "published_at": "2026-12-27T10:44:55Z",
-   "lang": "en",
-   "mode": "gb",
+   "video_id": "9DAtNY4QVw0",
+   "channel_id": "UCxh6JiQJrR7B7vCWZETe08A",
+   "channel_title": "MOBgame",
+   "published_at": "2026-12-27T15:00:28Z",
+   "lang": "ja",
+   "mode": "bot",
    "regles": 22,
    "bot_season_week": null,
    "player_ingame": null,
    "damage": null,
    "gate": null,
    "hunter_mode": null,
-   "t": 150,
+   "t": 77,
    "stage": null,
    "team": null,
-   "score": null,
-   "score_source": null,
+   "score": 32.308,
+   "score_source": "debut-fin",
    "exact": false,
    "confidence": "a_verifier",
    "detail": {
-    "ecran": "combat",
-    "hud_points": null,
-    "chrono_hud": 53,
-    "separateur_perdu": false,
-    "hud_rage_count": 163,
-    "elements_hud": [
-     null,
-     null,
-     null
+    "phases": [
+     22.382,
+     32.308
     ],
-    "t_debut": 150,
-    "t_fin": 150,
-    "elements_hud_par_t": {
-     "150": [
-      null,
-      null,
-      null
-     ]
-    }
-   },
-   "notes": [
-    "HUD : Boss Rage Count x163, chrono 53"
-   ]
-  },
-  {
-   "video_id": "_FsGJbarzCM",
-   "channel_id": "UCbcA8bndQM_Z7B5Tg5PorCQ",
-   "channel_title": "ZORO",
-   "published_at": "2026-12-27T10:44:55Z",
-   "lang": "en",
-   "mode": "gb",
-   "regles": 22,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": null,
-   "gate": null,
-   "hunter_mode": null,
-   "t": 180,
-   "stage": null,
-   "team": null,
-   "score": null,
-   "score_source": null,
-   "exact": false,
-   "confidence": "a_verifier",
-   "detail": {
-    "ecran": "combat_sans_chrono",
-    "hud_points": 58208895856883,
-    "hud_rage_count": null,
-    "separateur_perdu": false,
-    "elements_hud": [
-     null,
-     null,
-     null
+    "play_time": 32,
+    "armes_sjw_vides": true,
+    "v27": true,
+    "v27_sur": true,
+    "par_t": [
+     77
     ]
    },
-   "notes": []
-  },
-  {
-   "video_id": "_FsGJbarzCM",
-   "channel_id": "UCbcA8bndQM_Z7B5Tg5PorCQ",
-   "channel_title": "ZORO",
-   "published_at": "2026-12-27T10:44:55Z",
-   "lang": "en",
-   "mode": "gb",
-   "regles": 22,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": 70423506463867,
-   "gate": null,
-   "hunter_mode": null,
-   "t": 216,
-   "stage": "Queen Ant",
-   "team": null,
-   "score": 196,
-   "score_source": "video-complete",
-   "exact": true,
-   "confidence": "sur",
-   "detail": {
-    "damage_exact": true,
-    "play_time": "03:00",
-    "new_record": false,
-    "player_score": 63522847750183,
-    "hunter_ranks": [
-     5555592284349,
-     637153276162,
-     411123628721,
-     249270849567,
-     41757281961,
-     5761392924
-    ],
-    "hunter_ranks_lus": 6,
-    "n_images": 2,
-    "successor_score": null,
-    "successeur_present": false,
-    "gabarits": {
-     "player_score": [
-      750183,
-      63522847750183,
-      163522847750183
-     ],
-     "hunter_rank_1": [
-      84349,
-      5555592284349
-     ],
-     "hunter_rank_3": [
-      8721,
-      3628721,
-      23628721,
-      411123628721,
-      1411123628721
-     ],
-     "hunter_rank_4": [
-      249270849567
-     ],
-     "hunter_rank_5": [
-      41757281961
-     ],
-     "hunter_rank_6": [
-      5761392924
-     ],
-     "final_score": [
-      6463867,
-      70423506463867
-     ],
-     "hunter_rank_2": [
-      637153276162
-     ]
-    },
-    "rc_titre": 196,
-    "rc_texte": [
-     196
-    ],
-    "duree_video_s": 265,
-    "votes": {
-     "stage": [
-      [
-       "Queen Ant",
-       2
-      ]
-     ],
-     "player_score": [
-      [
-       63522847750183,
-       2
-      ]
-     ],
-     "final_score": [
-      [
-       70423506463867,
-       2
-      ]
-     ],
-     "rage_count": [
-      [
-       196,
-       2
-      ]
-     ],
-     "play_time": [
-      [
-       "03:00",
-       2
-      ]
-     ],
-     "hunter_rank_1": [
-      [
-       5999992284349,
-       1
-      ],
-      [
-       5999092284349,
-       1
-      ]
-     ],
-     "hunter_rank_2": [
-      [
-       697153276162,
-       1
-      ],
-      [
-       637153276162,
-       1
-      ]
-     ],
-     "hunter_rank_3": [
-      [
-       411123628721,
-       2
-      ]
-     ],
-     "hunter_rank_4": [
-      [
-       249270849567,
-       2
-      ]
-     ],
-     "hunter_rank_5": [
-      [
-       41757281961,
-       1
-      ],
-      [
-       4757281961,
-       1
-      ]
-     ],
-     "hunter_rank_6": [
-      [
-       5761392924,
-       1
-      ],
-      [
-       5761992924,
-       1
-      ]
-     ]
-    },
-    "rc_images": 2,
-    "final_images": 2,
-    "rc_t": {
-     "196": 216
-    },
-    "sequence": {
-     "rage_count": [
-      [
-       216,
-       196
-      ],
-      [
-       218,
-       196
-      ]
-     ],
-     "final_score": [
-      [
-       216,
-       70423506463867
-      ],
-      [
-       218,
-       70423506463867
-      ]
-     ]
-    },
-    "par_t": [
-     [
-      216,
-      {
-       "stage": "Queen Ant",
-       "player_score": 63522847750183,
-       "final_score": 70423506463867,
-       "rage_count": 196,
-       "play_time": "03:00",
-       "hunter_rank_1": 5999992284349,
-       "hunter_rank_2": 697153276162,
-       "hunter_rank_3": 411123628721,
-       "hunter_rank_4": 249270849567,
-       "hunter_rank_5": 41757281961,
-       "hunter_rank_6": 5761392924
-      }
-     ],
-     [
-      218,
-      {
-       "stage": "Queen Ant",
-       "player_score": 63522847750183,
-       "final_score": 70423506463867,
-       "rage_count": 196,
-       "play_time": "03:00",
-       "hunter_rank_1": 5999092284349,
-       "hunter_rank_2": 637153276162,
-       "hunter_rank_3": 411123628721,
-       "hunter_rank_4": 249270849567,
-       "hunter_rank_5": 4757281961,
-       "hunter_rank_6": 5761992924
-      }
-     ]
-    ],
-    "t_debut": 216,
-    "t_fin": 218,
-    "elements_hud_images": [
-     [
-      null,
-      null,
-      null
-     ],
-     [
-      null,
-      null,
-      null
-     ],
-     [
-      null,
-      null,
-      null
-     ],
-     [
-      null,
-      null,
-      null
-     ],
-     [
-      null,
-      null,
-      null
-     ],
-     [
-      null,
-      null,
-      null
-     ],
-     [
-      null,
-      null,
-      null
-     ]
-    ],
-    "elements_hud": []
-   },
    "notes": [
-    "écart OCR zone/image : final_score",
-    "rage_count relu par gabarits de chiffres",
-    "final_score relu par gabarits de chiffres",
-    "somme exacte par gabarits de chiffres : Final Score 70423506463867 (1 combinaison exacte)",
-    "lecture fusionnée (2 images)"
+    "boss non contrôlé",
+    "temps instable (animation ?)"
    ]
   }
  ],
  "processed": {
-  "_FsGJbarzCM": {
+  "9DAtNY4QVw0": {
    "week": "2026-12-24",
-   "channel_id": "UCbcA8bndQM_Z7B5Tg5PorCQ",
-   "published_at": "2026-12-27T10:44:55Z",
+   "channel_id": "UCxh6JiQJrR7B7vCWZETe08A",
+   "published_at": "2026-12-27T15:00:28Z",
    "first_seen": "2026-12-27",
    "updated_at": "2026-12-27",
-   "last_tri": 1,
+   "last_tri": 4,
    "status": "termine",
    "modes": [
-    "gb"
+    "bot"
    ],
-   "pc_needed": true,
+   "pc_needed": false,
    "regles": 22,
    "pc": {
     "tri2": "fait",
     "image_taille": [
-     1280,
-     654
+     1920,
+     1080
     ],
     "ecran_jeu": true,
     "hud_suite": [],
-    "bot_suite": [],
+    "bot_suite": [
+     77
+    ],
     "palier_suite": [],
-    "results_lus": [
-     [
-      200,
-      264
-     ]
-    ],
-    "fin_dense": true,
-    "balayage": true,
-    "hud_amont": [
-     216
-    ],
+    "results_lus": [],
+    "hud_amont": [],
     "tri3": "fait",
     "date": "2026-12-27",
-    "results_vides": [
-     [
-      130,
-      160
-     ]
-    ],
+    "balayage_bot": true,
     "tri4": "fait"
    }
   }
  },
  "fichiers_logs_ocr": [
-  "_FsGJbarzCM_balayage_102_gb_combat_incertain.txt",
-  "_FsGJbarzCM_balayage_108_gb_combat_incertain.txt",
-  "_FsGJbarzCM_balayage_111_gb_combat_incertain.txt",
-  "_FsGJbarzCM_balayage_117_gb_combat_incertain.txt",
-  "_FsGJbarzCM_balayage_120_gb_combat_incertain.txt",
-  "_FsGJbarzCM_balayage_123_gb_combat_incertain.txt",
-  "_FsGJbarzCM_balayage_132_gb_combat_incertain.txt",
-  "_FsGJbarzCM_balayage_159_gb_combat_incertain.txt",
-  "_FsGJbarzCM_balayage_168_gb_combat_incertain.txt",
-  "_FsGJbarzCM_balayage_186_gb_combat_incertain.txt",
-  "_FsGJbarzCM_balayage_18_gb_combat_incertain.txt",
-  "_FsGJbarzCM_balayage_30_gb_combat_incertain.txt",
-  "_FsGJbarzCM_balayage_33_gb_combat_incertain.txt",
-  "_FsGJbarzCM_balayage_36_gb_combat_incertain.txt",
-  "_FsGJbarzCM_balayage_39_gb_combat_incertain.txt",
-  "_FsGJbarzCM_balayage_45_gb_combat_incertain.txt",
-  "_FsGJbarzCM_balayage_54_gb_combat_incertain.txt",
-  "_FsGJbarzCM_balayage_57_gb_combat_incertain.txt",
-  "_FsGJbarzCM_balayage_75_gb_combat_incertain.txt",
-  "_FsGJbarzCM_balayage_81_gb_combat_incertain.txt",
-  "_FsGJbarzCM_balayage_84_gb_combat_incertain.txt",
-  "_FsGJbarzCM_balayage_99_gb_combat_incertain.txt",
-  "_FsGJbarzCM_hud_amont_187_gb_combat_incertain.txt",
-  "_FsGJbarzCM_hud_amont_189_gb_combat_incertain.txt",
-  "_FsGJbarzCM_hud_amont_192_gb_combat_incertain.txt",
-  "_FsGJbarzCM_hud_amont_203_gb_combat_incertain.txt",
-  "_FsGJbarzCM_hud_amont_204_gb_combat_incertain.txt",
-  "_FsGJbarzCM_hud_amont_210_gb_combat_incertain.txt",
-  "_FsGJbarzCM_hud_amont_212_gb_combat_incertain.txt",
-  "_FsGJbarzCM_recherche_132_gb_combat_incertain.txt",
-  "_FsGJbarzCM_recherche_133_gb_combat_incertain.txt",
-  "_FsGJbarzCM_recherche_160_gb_combat_incertain.txt",
-  "_FsGJbarzCM_recherche_203_gb_combat_incertain.txt",
-  "_FsGJbarzCM_recherche_204_gb_combat_incertain.txt",
-  "_FsGJbarzCM_recherche_210_gb_combat_incertain.txt",
-  "_FsGJbarzCM_recherche_212_gb_combat_incertain.txt",
-  "_FsGJbarzCM_recherche_216_gb_results.txt",
-  "_FsGJbarzCM_recherche_218_gb_results_partiel.txt",
-  "_FsGJbarzCM_recherche_262.txt",
-  "_FsGJbarzCM_recherche_263.txt",
-  "_FsGJbarzCM_recherche_263_gb_record.txt",
-  "_FsGJbarzCM_tri3_263_gb_record.txt",
-  "_FsGJbarzCM_tri4_120_gb_combat_incertain.txt",
-  "_FsGJbarzCM_tri4_160_gb_combat_incertain.txt",
-  "_FsGJbarzCM_tri4_170_gb_combat_incertain.txt",
-  "_FsGJbarzCM_tri4_180_gb_combat_incertain.txt",
-  "_FsGJbarzCM_tri4_80_gb_combat_incertain.txt"
+  "9DAtNY4QVw0_recherche_77_bot.txt",
+  "9DAtNY4QVw0_recherche_78_bot.txt",
+  "9DAtNY4QVw0_recherche_79_bot.txt",
+  "9DAtNY4QVw0_recherche_80_bot.txt",
+  "9DAtNY4QVw0_recherche_81_bot.txt",
+  "9DAtNY4QVw0_tri3_77_bot.txt",
+  "9DAtNY4QVw0_tri3_79_bot.txt"
  ],
  "textes_recherche": {
-  "_FsGJbarzCM_recherche_132_gb_combat_incertain.txt": "oun Mone Ce 4 ¢ eee —— >a ©0107\nPoints ssrenesscs 4 * P37 Fe arc ne\nBoss Rage Count xg ees ey 821 zope\n, eg X -_ o Tadd Vy\n512ns w 5 ae ws ea vt\n= a ee f > Ew.\n— = 3c a\n—_ — ee\n> fa - 2 _ = oye\nfle Gs 6 & OBe's\nvivo 08839/40883: hie 4 3\n",
-  "_FsGJbarzCM_recherche_133_gb_combat_incertain.txt": "* points semen 4) Sete teacwag oh ™\n__ Boss Rage Count x58 wr f Tie ” err M is wo 4\n© Baars ¢. he | ah afar V ww\n- —_ A b pe UP)! Y : My 8.\n. ® Wes = Ea ga) \\ Sa Es . i.) » “= 2,\n~ & au i Pay) 5 i:\nSAVY — . * pee\n' ae, ow ~ . “x\nmK 6 A { eT] cl . oa i F ¢\n170 = 408839/41 A\n—— a a @ E [ay ‘SPACE\n",
-  "_FsGJbarzCM_recherche_160_gb_combat_incertain.txt": "pen mwa van eh we nN 1 a ee = = © 00: 46 Il\n| points owas \\ Bion ee WEFe onler =\nBossRagecount | XIE VINE © eS Vp FS ==\nLig , . TART Raha Pita tcom “Team”\nat ue “ ai en mee.\nBde Nes en, WBS &\nEXSAGTLIET vis ave Nai\nLv.170 397123/408839 Me\n",
-  "_FsGJbarzCM_recherche_203_gb_combat_incertain.txt": "—__—__ Vat SD QUCCI ADE ee la tin —\nDe wanua, YQ” manual Lo a : Se ee Fc © 56 ll\nz= wf ooo Be ee. © Pray ‘ kp Wa\nPoints 187696007490 4 : og De, Bae ap eye. J) Oa ZL ‘ .\n_ Boss Rage Count xm yY 2a Vis “WA 4\n“s | The boss monster refuses to die and becomes enraged! 1 eo\nZ es Si, rg Sa , Ae x “Teama “Team B_\nESOt AA! y | ‘ om, os\n42 HITS , F a a’ Y) 7 wk) * ie\n~« ‘ oy eA t 5 s m\ni A (. LAGS ata SREB.\n, & Rie = i \\ eS we) wei,\n== a ) ———— = 3S yey\nFa s ~ 3 = oe\nBoegecets UO\nPy Eich: AEE e R LerTsHIFT) a\n\\v.170 Se ees - — i Fa 4 ~ lice\n",
-  "_FsGJbarzCM_recherche_204_gb_combat_incertain.txt": "1QudenjAnt / -\na ee ae eee © 8 57 Il\n| 4 ae Ne eae a | .\nPoints ssmcaanssa7e9 coro)” Fee xf Sete) c AS\nBoss Rage Count x70 eS LG ons : \\2 ik\n= the boss monster Fetes to die and becomes enraged! 4 ‘\nh = ae vz > ‘ [Team A_ “Team B_\n3] urs f / qs e \\ Nwas y\nam © (3 hh: ue ys pe 2 oF,\na _—- — —_ . formation Inf\n4 - h —— > — x ~\nRASSxG- ‘eo a) e oy tsi»\nBVSGSLLAWEK Ro LEFTSHIFT. F id\nWw.170 387862/408839 ww) Siz) ) lox)\n",
-  "_FsGJbarzCM_recherche_210_gb_combat_incertain.txt": "— ~ LV.150 Queemant =,\nDeD wana, YG manus ae = SES (2731581 (8) 2 56 ll\nio = ——. A z “\nPoints mocearai \\ SQN ate we <1 9\nBoss Rage CountasstilllA7T -_ aety ~ i povveinn\n| on _ SI “et : ‘\nihe boss monster refuses to die and becomes enraged (4 .. Sa: P>\n—* Bi zz = LSS fe 7) Pieama. “Teamo_\na | a j r Br\n= Ne | ae\n/ fi ~~ 7: FP Se hl Ai = A\nan Ma Mi Pg DT: (\n, V | al eT W \"OK A LGR 9, fn & =!\nna De et a Mae\n/ = H 7 —af iy,\nee See . == i Tid\na = a iy =. = — ' i ¥\nSS es = | y\n= — } . . ’ ~ a\n= mae OF NS\nBhi A tx itEA SR. LerrsuT <\nors! % =. oe\ntut curios n) 2) i) (=\nFS E 5094/8284 ee E © space\n",
-  "_FsGJbarzCM_recherche_212_gb_combat_incertain.txt": "em aa Pear gyuo = iv sg Ques : ™ at = z= ail a Lie Wr\n\n| Points 70,410.374,281.181 i Pye ree re Re = —\n\n— xi 4 ac nN 7 =) eo aa\n=./7 aes)\n . I Sz,\n\nf : ° € 2 on ae,\nSe eae (Nee iw) ew ted -\n",
-  "_FsGJbarzCM_recherche_216_gb_results.txt": "reli ’ ‘ 4 4 © Play Time 03:00\nPlayer's Score ‘ | | —\nHunter Rank ZT % wN 45 : 7\nl aA, : v . he (Mle @) 5 oe ns <=\njf  637,153276,162 4 Cs ve \\ ' SS —\n> SF 41757261961 =H § ee T Vem PY yp:\n& (Ss 761392,92 5 a v a\nFinal Score £ Rage count J Ro ‘ ,\n70,423/506463867 196\n",
-  "_FsGJbarzCM_recherche_218_gb_results_partiel.txt": "Player's Score j | —_\n\nf 63,522,847,750,183 ; VA 4\n\n-_ ; 7 >\n\nHunter Rank _ ~~ > fa a =\n\n|e ASM 611123.628.721 M I a er \\ 7\n\nARP psz0scase7 Oy x e 4 . a J\n\nSSA Azsz201361 Ms = “Vw *'  Consgny 4\n\n& BY s7eas292 _ ~S Qo, 3 Vs\nRigaigscoretchieved: y. é\nFinaljscore. Rage Count ® y\n70,423506463867 196 ge\n\nRetry Exit\n",
-  "_FsGJbarzCM_recherche_262.txt": "5 } an\n< Guild Boss 2 a fi ” aD\n@ time tertinseason 3d 13h hf [., Personal Record a ®\n; ; 4 Ry |p fot Score Challenge count]\now Boss Info fi P (\" a Ne 70,423,506,463,867 | Totatragecount 195\nP| } 4 YV\\ g) . Tm: =~\n° ale Aue \\ Je oe, tA er’ yr =/ “| Group1 198 70.421 @\n\"4 ge 4 6 a Z \\ =e. > —\n‘ 4 4 \\ s\na ~ & ¥ cn } | : fcr 2 No history\n7 — Guild Bos: o\n() Guild Memnerene &, My \"queen Ant M , ial z\n(ff) rage Rewards «100.000 soo aa\n‘ = i = a —\n",
-  "_FsGJbarzCM_recherche_263.txt": "< Guild Boss 2 “BD J | . Lg\n4 hal ’\nhe . ) 7 pe =\n@ time tettinseason 3d 13h ‘ + fi. \\ Personal Record (>)\nas | amy 4 a wa . P* Total Score Challenge Count 1\n5 LJ BossiInfo 4 oi... mG: A p a / Al 70,423,506,463,867 | Totatragecount 196\n* J 7 re ae / \\j }* 4 FI\na ER ; Nes i * a 7.421\nme / anew 6 NY A Ey Sh Ow\n/ J ai \\\\ Sa ae y\nCe oy ©\n7 = \\ iN yw ~ ==2\n\" y A y \\ ; | Group 2 No history\n~ i : Guild Bos: ‘dl , 4\n(BD) una ie “& ae queen Ant be . . a ay bs\n(BB) rage newards >100,000 eo ee we\n= a SS er ;\n",
-  "_FsGJbarzCM_recherche_263_gb_record.txt": "< Guild Boss 2 BD j . a\nf\\ hb\n@ rmeistinseoon 3413h at £7 \"Personal Record ym ©\nP ; ‘ah Z a x A Beare Challenge Count 1\n4 1s Boss Info 4 Vn ff Y “ay A\" p = ‘A 70/423,506,483,867 | Totairagecount 196\n. a ¥ ah - p po [ea ‘ 4 croup 196 70.421 ®\nNip \\ Pi Te \\) Vig i =\n\\ fe WO A 7 © oe\n: y \\ ( xy ‘ —\ni a Sy v aS ! q y P \\ fore 2 No history\n* aa Guild Bos: ‘a\n(BD) una Membertent %K es ~ Queen Ant — ome, , a =\n(BF) rage newras x00 oo ed —_ .\n' ——__—<—— a’ ———\n"
+  "9DAtNY4QVw0_recherche_77_bot.txt": "RES U LT | © 進行 時 間 00:32\nツイ ン ペ ッ ド オー ガ\nツイ ン ヘ ッ ド オー ガ\nPhase1 00:09.699\ne)\nPhase2 00:22.382 ‘pr\nPhase3\n",
+  "9DAtNY4QVw0_recherche_78_bot.txt": "RESULT . | © wte59988 ng\nツイ ン ペ ッ ド オー ガ\nツイ ン ヘ ッ ド オー ガ\nPhase1 00:09.699\nbg\nPhase2 00:22.382 に i ん\nPhase3\n4 Se wmszyay\nる ド ©)\nる Raffina bs i Ne\n2 See] o's\nat Hs\n",
+  "9DAtNY4QVw0_recherche_79_bot.txt": "RESULT | 。@ 進 行 時 間 00:32\nツイ ン ペ ツ ド オー ガ\nツイ ン ヘ ッ ド オー ガ\nPhase1 00:09.699\nVy\nPhase2 00:22.382 ‘ De\nPhase3 P\n* -\nSs La.\n, to\n4 Se wmszyay\nる ド EX\nる Raffina bs Ai\nOn BASRA o's\nSt Hs\n",
+  "9DAtNY4QVw0_recherche_80_bot.txt": "RESULT. © tem 32\nツイ ン ペ ッ ド オー ガ\nツイ ン ヘ ッ ド オー ガ\nPhase1 00:09.699\nPhase2 0:22.82 ヽ Dr\nPhase3 P\n~ アー う\n\n4 © ©) Se wmszzyay\nる Raffina be as ‘\norn SSSRL\n",
+  "9DAtNY4QVw0_recherche_81_bot.txt": "RESU LT © 進行 時 間 00:32\nツイ ン ヘ ッ ド オー ガ\nツイ ン ヘ ッ ド オー ガ\nPhase1 00:09.699\ni\nPhase2 00:22.382 \\ Li ん\nPhase3 F\nる Raffina be Ae Me Sh オフ ショ ン\nee ee ow\nae HS\n"
  }
 }
