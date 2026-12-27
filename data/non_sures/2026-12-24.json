@@ -12,17 +12,6 @@
  },
  {
   "mode": "gb",
-  "video_id": "Yg9O2OWEMeA",
-  "joueur": "AWE",
-  "cause": "final_illisible",
-  "libelle": "GB : Final Score illisible ou tronqué",
-  "statut": "images_absentes",
-  "images": 0,
-  "score_source": "video-complete",
-  "recherche": "pas fait, pas de planche de fin"
- },
- {
-  "mode": "gb",
   "video_id": "NegKacCDl98",
   "joueur": "Zefir ",
   "cause": "element",
@@ -82,8 +71,8 @@
   "joueur": "T",
   "cause": "temps_jeu_non_lu",
   "libelle": "BOT : temps de jeu (haut droite) non lu",
-  "statut": "images_absentes",
-  "images": 0,
+  "statut": "rejouable",
+  "images": 9,
   "score_source": "video-complete",
   "recherche": "complet, planche de fin à regarder"
  }
