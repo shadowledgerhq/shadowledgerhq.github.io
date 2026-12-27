@@ -7,6 +7,7 @@ from pathlib import Path
 
 import bandes_noires
 import chrono_gabarits
+import hud_bot
 import format_large
 import elements
 import elements_hud
@@ -603,6 +604,29 @@ def balayer_bot(vid, meta, outils, config, chemin, tmp, duree_s, langs, journal,
         Path(png).unlink(missing_ok=True)
     journal(f"  balayage BOT (1 image / {pas} s) : {n} image(s), écran(s) trouvé(s) : {', '.join(f'{t} s' for t in trouves) or 'aucun'}")
     return lectures, n, trouves
+
+
+def lire_hud_bot(vid, outils, chemin, tmp, lectures, ocr_debug, avant=30):
+    """27/12 (vr_GWhoQ3NU) : le RESULT affiche le record et non la run filmée (temps de jeu > Phase 3) : HUD de fin lu à 1 image/s, 1080p,
+    dans les `avant` s qui précèdent chaque écran RESULT (`hud_bot`). Retourne (lectures de la meilleure run prouvée, nombre d'images)."""
+    cv2, _ = hud_bot.chiffres_gb._cv()
+    n, preuves = 0, []
+    for l in [x for x in lectures if x["video_id"] == vid and hud_bot.record_affiche(x) is not None]:
+        for t0 in hud_bot.instants(l):
+            lus, debut = [], max(0, t0 - avant)
+            for t, png in outils.images(chemin, [(debut, t0 - debut, 1)], tmp, prefixe=f"hb{t0}_", hauteur=1080):
+                n += 1
+                img = cv2.imread(str(png))
+                h = hud_bot.lire(img) if img is not None else None
+                if h:
+                    lus.append((t, h))
+                    if h["chronos"] & h["phases"]:
+                        _garder(ocr_debug, vid, "hudfin", t, " ", png, "hud_bot")
+                Path(png).unlink(missing_ok=True)
+            temps, ts = hud_bot.temps_de_la_run(lus, hud_bot.record_affiche(l))
+            if temps is not None:
+                preuves.append(hud_bot.lecture_de_la_run(l, temps, ts))
+    return ([min(preuves, key=lambda x: x["score"])] if preuves else []), n
 
 
 def balayer_palier(vid, meta, outils, config, chemin, tmp, duree_s, langs, journal, ocr_debug, source, fin=None, horloge=time.monotonic):

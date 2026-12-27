@@ -66,10 +66,11 @@ import rapport_pc
 import relectures
 import tri1
 from tri1 import lectures_texte
+import hud_bot
 from pc_planif import (FICHIER_RELANCE, FICHIER_REPORT, NOM_TACHE_RELANCE, empecher_veille, planifier_windows,  # noqa: F401  (ré-exports)
                        programmer_relance, programmer_report, relance_manquee, reporter_relance_verrou)
 from pc_rejets import (annoter_non_verifies, regle_sous_titres, rejeter_actualites, rejeter_sans_score, rejeter_titre)  # noqa: F401  (ré-exports)
-from pc_lecture import (ARCHIVE_RESULTATS, OcrTropLent, langue_video, SOURCES_RESULTATS, MARQUEURS_ECRAN, ZONES_TEXTE, RESULTATS_TYPES, ZONES_TYPES, _elements_hud, _chasseurs_results, _est_results_gb, langues_ocr, ressemble_ecran, _ocr_image, lire_zones_results, zone_armes_bot, _bot_texte_complet, recadrer_bot, lire_zones_bot, _garder, palier_confirme, lire_palier, lire_palier_suite, lire_results_gb, lire_bot_suite, balayer_bot, balayer_palier, departs_guides, departs_chapitres, balayer_fenetres, balayer_results, GARDER_VIDE)  # noqa: F401  (ré-exports)
+from pc_lecture import (ARCHIVE_RESULTATS, OcrTropLent, langue_video, SOURCES_RESULTATS, MARQUEURS_ECRAN, ZONES_TEXTE, RESULTATS_TYPES, ZONES_TYPES, _elements_hud, _chasseurs_results, _est_results_gb, langues_ocr, ressemble_ecran, _ocr_image, lire_zones_results, zone_armes_bot, _bot_texte_complet, recadrer_bot, lire_zones_bot, _garder, palier_confirme, lire_palier, lire_palier_suite, lire_results_gb, lire_bot_suite, balayer_bot, balayer_palier, departs_guides, departs_chapitres, balayer_fenetres, balayer_results, GARDER_VIDE, lire_hud_bot)  # noqa: F401  (ré-exports)
 from pc_rapport import (raison_zero, bloquante, entete_etat, lignes_exports_deplaces, resume_gb, semaine_du_passage, signaler_crash, signaler_echec)  # noqa: F401  (ré-exports)
 
 
@@ -1313,6 +1314,15 @@ def traiter_images(vid, meta, outils, config, lectures, pc, jour, journal=lambda
                                                      deja=suivis_b, fin=fin, horloge=horloge)
                     complet = pc_preuve_fin.balayage_fini(pc, "balayage_bot", horloge() <= fin) and complet
                     st["images"] += n_img
+                    lectures = fusionner_ecrans(lectures, vid, trouvees, config, duree_s=minutes * 60)
+                    nouvelles += trouvees
+                # 27/12 : RESULT qui montre le record et non la run filmée : temps de la run lu sur le HUD de fin, une fois
+                if tri == 4 and minutes and "bot" in meta.get("mode_guess", []) and not pc.get("hud_bot") and horloge() <= fin \
+                        and any(hud_bot.record_affiche(l) is not None for l in lectures if l["video_id"] == vid):
+                    pc["hud_bot"] = True
+                    trouvees, n_img = lire_hud_bot(vid, outils, chemin, tmp, lectures, ocr_debug)
+                    st["images"] += n_img
+                    journal(f"  HUD de fin BOT : {n_img} image(s), run prouvée : {', '.join(str(l['score']) for l in trouvees) or 'aucune'}")
                     lectures = fusionner_ecrans(lectures, vid, trouvees, config, duree_s=minutes * 60)
                     nouvelles += trouvees
                 if tri == 4 and minutes and "poc" in meta.get("mode_guess", []) and not pc.get("balayage_poc") and horloge() <= fin \

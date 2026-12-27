@@ -91,7 +91,7 @@ def poser_manuelles(d, week, config, processed, jour):
         p.update(status="en_cours", pc_needed=True, relecture=jour, relecture_manuelle=version, updated_at=jour)
         pc = p.setdefault("pc", {})
         pc.pop("rejet", None)
-        for cle in ("fin_dense", "balayage", "results_vides", "bot_suite", "balayage_bot", "balayage_poc"):      # 06/12 (dBlrS78-zmA) : fin dense et balayage refaits avec les règles actuelles
+        for cle in ("fin_dense", "balayage", "results_vides", "bot_suite", "balayage_bot", "balayage_poc", "hud_bot"):      # 06/12 (dBlrS78-zmA) : fin dense et balayage refaits avec les règles actuelles
             pc.pop(cle, None)
         pc.update(results_lus=[], palier_suite=[])
         tris = v.get("tris", [3, 4])
