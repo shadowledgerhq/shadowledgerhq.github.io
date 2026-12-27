@@ -1,26 +1,18 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-28 00:05 (Paris)
+# Rapport — semaine 2026-12-24 — passage pc-daily — 2026-12-28 00:00 (Paris)
 
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
-
-## Passage pc-daily — 2026-12-27 16:15 (Paris)
-
-- Top 10 couvert : non (1 vidéo candidate au top 10 restante)
-- **Passage complet : non** (vidéos restantes à traiter)
-- Vidéos traitées ce passage : 0 · en_cours restantes : 13 (dont 2 à traiter par le PC)
+- Top 10 couvert : oui (0 vidéo candidate au top 10 restante)
+- **Passage complet : oui**
+- Vidéos traitées ce passage : 2 · en_cours restantes : 11 (dont 0 à traiter par le PC)
 - Erreurs bloquantes : aucune
-- Lancement : planificateur
-- Durée du passage : 1 min
+- Lancement : manuel
+- Durée du passage : 11 min
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
-- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : szmV1Vk43Q0 28.8 min → 82 s ; jvuL_u9pBXs 0.3 min → 92 s ; a_vJr1FjtbQ 17.4 min → 193 s
-- Sous-titres en attente : 6 avant la règle → 0 après (5 inutiles : hors sujet ou score déjà lu ; 1 rejetée(s) sur le titre)
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
+- Sous-titres en attente : 2 avant la règle → 2 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
-- Résumé GB : -wqIHv7OzyE · Willian · Results lu (260-319 s) · 425 RC sûr · dark
 - Résumé GB : J69VqzGA8GQ · HS Retro Gaming · Results lu (238-238 s) · 7 RC à vérifier · final_score relu par gabarits de chiffres
-- Résumé GB : 99PfgEH8lx0 · aucun Results lu · pas classée
-- Résumé GB : 5CfW_NqB8VA · SlayOnLow · Results lu (337-354 s) · 183 RC sûr · water
-- Résumé GB : … et 2 autre(s) vidéo(s)
 
-- Semaine : 11 en cours (dont 1 pour le PC), 37 terminée(s), 147 rejetée(s)
+- Semaine : 11 en cours (dont 0 pour le PC), 37 terminée(s), 147 rejetée(s)
 - Classements : bot 11, gb 18, poc 3
 
 ## À vérifier (7)
@@ -43,4 +35,6 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- régime prudent (anti-bot récent sur le réseau) : 3 vidéo(s) par passage, appels YouTube espacés de 420 s
+- TAoss9Y0V4o : libellés ko inconnus ou écran Results absent (langue ko gérée) (aucun écran GB reconnu)
+- 11 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
