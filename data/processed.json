@@ -31787,11 +31787,11 @@
     "first_seen": "2026-12-25",
     "updated_at": "2026-12-27",
     "last_tri": 4,
-    "status": "en_cours",
+    "status": "termine",
     "modes": [
       "bot"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 22,
     "pc": {
       "sous_titres": "inutile",
@@ -31800,21 +31800,25 @@
         1920,
         1080
       ],
-      "libelles_inconnus_t": [
-        6,
-        563,
-        567
-      ],
       "ecran_jeu": true,
       "hud_suite": [],
       "palier_suite": [],
-      "results_lus": [],
+      "results_lus": [
+        [
+          587,
+          588
+        ]
+      ],
       "hud_amont": [],
-      "tri3": "a_faire",
-      "date": "2026-12-25",
-      "balayage_bot_incomplet": 1,
+      "tri3": "fait",
+      "date": "2026-12-27",
       "essais": 1,
-      "tri4": "a_faire"
+      "tri4": "fait",
+      "bot_suite": [
+        579
+      ],
+      "balayage_bot": true,
+      "hud_bot": true
     },
     "relecture": "2026-12-27",
     "relecture_manuelle": 27
