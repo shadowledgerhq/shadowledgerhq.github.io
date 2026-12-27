@@ -2,7 +2,7 @@
 
 **À corriger :** pc lycée : yt-dlp : i6EhMYUi6Lg : 429 / anti-bot YouTube (téléchargement : vérification « n ; pc boulot : YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 3 v
 
-_Mis à jour le 27/12 20:01 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 27/12 20:02 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
 - Dernière activité : 27/12 16:15 (il y a 3 h)
@@ -12,7 +12,7 @@ _Mis à jour le 27/12 20:01 (Paris). Page automatique : ne pas modifier. Guide :
 - Erreurs du dernier passage : aucune
 
 ## pc lycée (renfort)
-- Dernière activité : 27/12 19:13 (il y a 47 min)
+- Dernière activité : 27/12 19:13 (il y a 48 min)
 - Prochain passage attendu : 27/12 21:00 (Paris)
 - Dernier passage : début 27/12 19:08, fin 27/12 19:22 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 6 ; lues 1 ; écartées sans téléchargement 3
@@ -21,14 +21,14 @@ _Mis à jour le 27/12 20:01 (Paris). Page automatique : ne pas modifier. Guide :
   - YouTube bloque (anti-bot) : 429 / anti-bot YouTube : images arrêtées pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h)
 
 ## pc boulot (renfort)
-- Dernière activité : 27/12 20:00 (il y a 0 min)
+- Dernière activité : 27/12 20:00 (il y a 2 min)
 - Prochain passage attendu : 27/12 22:00 (Paris)
-- Dernier passage : début 27/12 20:00, fin 27/12 20:00 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 0 ; lues 0 — rien lu : INCOHÉRENT : file vue 0 mais 1 vidéo(s) en attente sur le disque du PC (dépôt pas à jour, passage arrêté tôt ou règle de file ?)
+- Dernier passage : début 27/12 20:00, fin 27/12 20:01 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 2 ; lues 1 ; écartées sans téléchargement 1
 - Erreurs du dernier passage :
   - YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 3 vidéo(s) par passage, appels YouTube espacés de 420 s
 
 ## Verrous
-- Vidéos en cours de lecture maintenant : 1
+- Vidéos en cours de lecture maintenant : 0
 - Verrous bloqués (PC éteint en route) : 0
 - Jeton YouTube : anti-bot signalé par pc-lycee, aucun PC n'appelle YouTube avant 27/12 20:51
