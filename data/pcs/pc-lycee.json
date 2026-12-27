@@ -1,21 +1,23 @@
 {
   "pc": "pc-lycee",
   "role": "renfort",
-  "passage": "2026-12-27T18:00:34Z",
+  "passage": "2026-12-27T18:08:03Z",
   "semaine": "2026-12-24",
-  "traitees": 0,
-  "ecartees_sans_mode": 0,
-  "uptime_h": 336.7,
-  "fin": "2026-12-27T18:07:55Z",
-  "passage_paris": "27/12 19:00",
+  "traitees": 1,
+  "ecartees_sans_mode": 3,
+  "uptime_h": 337.0,
+  "fin": "2026-12-27T18:22:01Z",
+  "passage_paris": "27/12 19:08",
   "alertes": [
-    "disque : 7.3 Go libres (alerte sous 15 Go) ; hors dépôt : mises à jour Windows 14.3 Go, fichier d'échange 11.2 Go, Firefox 0.2 Go",
-    "INCOHÉRENT : file vue 0 mais 4 vidéo(s) en attente sur le disque du PC (dépôt pas à jour, passage arrêté tôt ou règle de file ?)"
+    "disque : 7.3 Go libres (alerte sous 15 Go) ; purge auto : temp de plus de 7 jours : 1 élément(s), 0.00 Go ; hors dépôt : mises à jour Windows 14.3 Go, fichier d'échange 11.2 Go, Firefox 0.2 Go",
+    "2 vidéo(s) reportée(s) pour les images (limite 4)",
+    "i6EhMYUi6Lg : 429 / anti-bot YouTube (téléchargement : vérification « not a bot » (cookies refusés ou expirés ?)), reportée au prochain passage ; w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies",
+    "429 / anti-bot YouTube : images arrêtées pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h)"
   ],
-  "file_vue": 0,
+  "file_vue": 6,
   "verrouillees": 0,
   "laissees": 0,
-  "raison_zero": "INCOHÉRENT : file vue 0 mais 4 vidéo(s) en attente sur le disque du PC (dépôt pas à jour, passage arrêté tôt ou règle de file ?)",
-  "en_attente_disque": 4,
-  "head": "41bac9c4"
+  "raison_zero": null,
+  "en_attente_disque": 1,
+  "head": "6825fe4d"
 }
