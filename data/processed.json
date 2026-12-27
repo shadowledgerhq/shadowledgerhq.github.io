@@ -34558,14 +34558,10 @@
     "first_seen": "2026-12-27",
     "updated_at": "2026-12-27",
     "last_tri": 1,
-    "status": "en_cours",
+    "status": "rejete",
     "modes": [],
-    "pc_needed": true,
-    "regles": 22,
-    "hors_sujet_probable": true,
-    "notes": [
-      "actualités probables (titre)"
-    ]
+    "pc_needed": false,
+    "regles": 22
   },
   "_FsGJbarzCM": {
     "week": "2026-12-24",
@@ -34578,38 +34574,10 @@
     "modes": [
       "gb"
     ],
-    "pc_needed": false,
+    "pc_needed": true,
     "regles": 22,
     "pc": {
-      "tri2": "fait",
-      "image_taille": [
-        1280,
-        654
-      ],
-      "ecran_jeu": true,
-      "hud_suite": [],
-      "bot_suite": [],
-      "palier_suite": [],
-      "results_lus": [
-        [
-          200,
-          264
-        ]
-      ],
-      "fin_dense": true,
-      "balayage": true,
-      "hud_amont": [
-        216
-      ],
-      "tri3": "fait",
-      "date": "2026-12-27",
-      "results_vides": [
-        [
-          130,
-          160
-        ]
-      ],
-      "tri4": "fait"
+      "sous_titres": "inutile"
     }
   },
   "NWx4dc2kpVE": {
@@ -34619,14 +34587,18 @@
     "first_seen": "2026-12-27",
     "updated_at": "2026-12-27",
     "last_tri": 1,
-    "status": "en_cours",
+    "status": "rejete",
     "modes": [],
     "pc_needed": true,
     "regles": 22,
     "hors_sujet_probable": true,
     "notes": [
       "actualités probables (titre)"
-    ]
+    ],
+    "pc": {
+      "sous_titres": "inutile",
+      "tri2": "fait"
+    }
   },
   "-zhE2E-sAxk": {
     "week": "2026-12-24",
@@ -34650,10 +34622,14 @@
     "first_seen": "2026-12-27",
     "updated_at": "2026-12-27",
     "last_tri": 1,
-    "status": "en_cours",
+    "status": "rejete",
     "modes": [],
-    "pc_needed": true,
-    "regles": 22
+    "pc_needed": false,
+    "regles": 22,
+    "pc": {
+      "sous_titres": "inutile",
+      "tri2": "fait"
+    }
   },
   "_AeJShNC5HQ": {
     "week": "2026-12-24",
@@ -34669,7 +34645,10 @@
     "hors_sujet_probable": true,
     "notes": [
       "actualités probables (titre)"
-    ]
+    ],
+    "pc": {
+      "sous_titres": "inutile"
+    }
   },
   "sJcoHTftwpc": {
     "week": "2026-12-24",
@@ -34678,9 +34657,13 @@
     "first_seen": "2026-12-27",
     "updated_at": "2026-12-27",
     "last_tri": 1,
-    "status": "en_cours",
+    "status": "rejete",
     "modes": [],
-    "pc_needed": true,
-    "regles": 22
+    "pc_needed": false,
+    "regles": 22,
+    "pc": {
+      "sous_titres": "inutile",
+      "tri2": "fait"
+    }
   }
 }
