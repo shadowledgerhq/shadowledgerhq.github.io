@@ -1,18 +1,14 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-27 16:15 (Paris)
+# Rapport — semaine 2026-12-24 — passage pc-daily — 2026-12-27 16:15 (Paris)
 
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
-
-## Passage pc-daily — 2026-12-27 16:00 (Paris)
-
-- Top 10 couvert : non (3 vidéos candidates au top 10 restantes)
+- Top 10 couvert : non (1 vidéo candidate au top 10 restante)
 - **Passage complet : non** (vidéos restantes à traiter)
-- Vidéos traitées ce passage : 2 · en_cours restantes : 17 (dont 6 à traiter par le PC)
+- Vidéos traitées ce passage : 0 · en_cours restantes : 13 (dont 2 à traiter par le PC)
 - Erreurs bloquantes : aucune
-- Lancement : manuel
-- Durée du passage : 14 min
+- Lancement : planificateur
+- Durée du passage : 1 min
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : szmV1Vk43Q0 28.8 min → 82 s ; jvuL_u9pBXs 0.3 min → 92 s ; a_vJr1FjtbQ 17.4 min → 193 s
-- Sous-titres en attente : 2 avant la règle → 2 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Sous-titres en attente : 6 avant la règle → 0 après (5 inutiles : hors sujet ou score déjà lu ; 1 rejetée(s) sur le titre)
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 - Résumé GB : -wqIHv7OzyE · Willian · Results lu (260-319 s) · 425 RC sûr · dark
 - Résumé GB : J69VqzGA8GQ · HS Retro Gaming · Results lu (238-238 s) · 7 RC à vérifier · final_score relu par gabarits de chiffres
@@ -20,7 +16,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : 5CfW_NqB8VA · SlayOnLow · Results lu (337-354 s) · 183 RC sûr · water
 - Résumé GB : … et 2 autre(s) vidéo(s)
 
-- Semaine : 17 en cours (dont 6 pour le PC), 35 terminée(s), 137 rejetée(s)
+- Semaine : 13 en cours (dont 2 pour le PC), 35 terminée(s), 141 rejetée(s)
 - Classements : bot 10, gb 18, poc 3
 
 ## À vérifier (7)
@@ -43,4 +39,6 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- 3 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
+- filtre avant téléchargement : 3 vidéo(s) sans mode ni score rejetée(s) sans téléchargement (aCCukA92rR0, sJcoHTftwpc, NWx4dc2kpVE)
+- 13 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
