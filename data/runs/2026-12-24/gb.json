@@ -381,7 +381,7 @@
     "exact": true,
     "confidence": "sur",
     "rank": 8,
-    "notes": "écart OCR zone/image : rage_count; Final Score implausible écarté : 62499588721307; somme exacte par gabarits de chiffres : Final Score 62499588721307 (1 combinaison exacte); lecture fusionnée (16 images); RC cohérent avec les dégâts (attendu ≈ 195); une seule run",
+    "notes": "écart OCR zone/image : rage_count; Final Score implausible écarté : 62499588721307; somme exacte par gabarits de chiffres : Final Score 62499588721307 (1 combinaison exacte); lecture fusionnée (16 images); RC cohérent avec les dégâts (attendu ≈ 194); une seule run",
     "runs_detail": [
       {
         "video_id": "ZlAXDvYPFzM",
@@ -488,6 +488,50 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-24-5CfW_NqB8VA",
+    "week": "2026-12-24",
+    "mode": "gb",
+    "channel_id": "UCNe8_0XrSUudDCXWSxJk2VQ",
+    "player": "SlayOnLow",
+    "channel": "SlayOnLow",
+    "video_id": "5CfW_NqB8VA",
+    "video_ids": [
+      "5CfW_NqB8VA"
+    ],
+    "published_at": "2026-12-27T07:03:07+01:00",
+    "lang": "en",
+    "score": {
+      "total": 183,
+      "runs": [
+        183
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 11,
+    "notes": "écart OCR zone/image : player_score; écart OCR zone/image : rage_count; final_score relu par gabarits de chiffres; écart OCR zone/image : final_score; lecture fusionnée (9 images); RC cohérent avec les dégâts (attendu ≈ 184); une seule run",
+    "runs_detail": [
+      {
+        "video_id": "5CfW_NqB8VA",
+        "published_at": "2026-12-27T07:03:07+01:00",
+        "t": 338,
+        "stage": "Queen Ant",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 34120233409942,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 8,
+        "element": "water",
+        "element_source": "titre",
+        "hud_rage_count": 160
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-24-mTG81dHwgjM",
     "week": "2026-12-24",
     "mode": "gb",
@@ -510,7 +554,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 11,
+    "rank": 12,
     "notes": "final_score relu par gabarits de chiffres; format non standard; RC rejeté du vote (inférieur au RC du HUD 145) : 13; RC rejeté du vote (inférieur au RC du HUD 145) : 6; RC rejeté du vote (inférieur au RC du HUD 145) : 2; Final Score implausible écarté : 1; écart OCR zone/image : player_score; rage_count relu par gabarits de chiffres; Final Score implausible écarté : 1, 13703930; somme exacte par gabarits de chiffres : Final Score 13703930342275 (1 combinaison exacte); lecture fusionnée (15 images); RC discordant écarté : 161 (t=387); RC cohérent avec les dégâts (attendu ≈ 168); une seule run",
     "runs_detail": [
       {
@@ -674,48 +718,6 @@
         "element": "dark",
         "element_source": "titre+ecran",
         "hud_rage_count": 168
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-24-5CfW_NqB8VA",
-    "week": "2026-12-24",
-    "mode": "gb",
-    "channel_id": "UCNe8_0XrSUudDCXWSxJk2VQ",
-    "player": "SlayOnLow",
-    "channel": "SlayOnLow",
-    "video_id": "5CfW_NqB8VA",
-    "video_ids": [
-      "5CfW_NqB8VA"
-    ],
-    "published_at": "2026-12-27T07:03:07+01:00",
-    "lang": "en",
-    "score": {
-      "total": 183,
-      "runs": [
-        183
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "score provisoire (titre) : 183RC; une seule run trouvée",
-    "runs_detail": [
-      {
-        "video_id": "5CfW_NqB8VA",
-        "published_at": "2026-12-27T07:03:07+01:00",
-        "t": null,
-        "stage": null,
-        "team": null,
-        "score_source": "titre",
-        "exact": false,
-        "damage": null,
-        "damage_exact": null,
-        "damage_lu": false,
-        "element": null,
-        "element_source": null
       }
     ]
   },
