@@ -12,7 +12,7 @@
   "player": "T",
   "channel_id": "UCzNMf1d2UPomOCzckYG_hfA",
   "video_id": "-gfBYccCV88",
-  "t_result": null,
+  "t_result": 70,
   "t_composition": [
     92,
     108
@@ -742,86 +742,6 @@
       "best_id": "penalty-quest-survival",
       "score": 0.409,
       "crop": "data/builds/2026-12-24/bot/_crops/bot-2026-12-24--gfBYccCV88-1_blessings_sjw_7.jpg"
-    },
-    {
-      "element": "stats",
-      "owner": null,
-      "slot": null,
-      "best_id": null,
-      "score": 0.0,
-      "crop": null,
-      "text_read": "能力値情報                     XK",
-      "stats": {
-        "hp": 159737,
-        "mana": 7953,
-        "defense": {
-          "percent": 73.97,
-          "rating": 71041
-        },
-        "crit-rate": {
-          "percent": 50.0,
-          "rating": 20604
-        },
-        "crit-damage": {
-          "percent": 229.9,
-          "rating": 44752
-        },
-        "cooldown-reduction": {
-          "percent": 48.0,
-          "rating": 2182
-        },
-        "attack": 149155,
-        "accuracy": {
-          "percent": 99.0,
-          "rating": 49875
-        },
-        "defense-penetration": {
-          "percent": 8.0,
-          "rating": 40391
-        }
-      }
-    },
-    {
-      "element": "stats",
-      "owner": null,
-      "slot": null,
-      "best_id": null,
-      "score": 0.0,
-      "crop": null,
-      "text_read": "We)                             能力値情報                     x",
-      "stats": {
-        "hp": 159737,
-        "accuracy": {
-          "percent": 99.0,
-          "rating": 43875
-        },
-        "crit-damage": {
-          "percent": 229.9,
-          "rating": 44752
-        },
-        "cooldown-reduction": {
-          "percent": 498.0,
-          "rating": 2182
-        },
-        "damage-increase": {
-          "percent": 49.57,
-          "rating": 49155
-        },
-        "mana": 7958,
-        "attack": 148155,
-        "defense": {
-          "percent": 73.97,
-          "rating": null
-        },
-        "crit-rate": {
-          "percent": 50.0,
-          "rating": 20804
-        },
-        "defense-penetration": {
-          "percent": 44.68,
-          "rating": 40391
-        }
-      }
     }
   ],
   "attendus": {
@@ -840,11 +760,9 @@
     "shadows": true,
     "successor": "fac"
   },
-  "plafonds": [
-    "analyse en cours"
-  ],
+  "plafonds": [],
   "erreurs": [],
-  "notes": "ligne non classée (score provisoire); images bot/competences absentes; images bot/noyaux absentes; set complété par la colonne : chestplate (hunter_1); hunter_1 reconnu par sa carte, icône lue : aucune (57 correspondances); hunter_2 reconnu par sa carte, icône lue : aucune (63 correspondances); arme de hunter_1 déduite de l'arme exclusive du chasseur : strategy-for-victory (icône non lue); shadow_1 reconnu par sa carte, icône lue : tank (202 correspondances); shadow_2 reconnu par sa carte, icône lue : kaisel (41 correspondances); shadow_3 reconnu par sa carte, icône lue : aucune (55 correspondances); pièce isolée : chestplate (sjw); pièce isolée : gloves (sjw); pièce isolée : ring (sjw); pièce isolée : earrings (sjw); pièce isolée : helmet (hunter_1); pièce isolée : necklace (hunter_1); pièce isolée : chestplate (hunter_1); pièce isolée : ring (hunter_1); pièce isolée : earrings (hunter_1); pièce isolée : necklace (hunter_3); pièce isolée : chestplate (hunter_3); pièce isolée : ring (hunter_3); pièce isolée : earrings (hunter_3); stats lues par position : attack, accuracy, defense-penetration; stats lues par position : mana, attack, defense, crit-rate, defense-penetration; compétences de SJW non lues (méthode en cours); analyse en cours; reconnaissance faible : sjw_weapons; reconnaissance faible : weapons; reconnaissance faible : shadows; reconnaissance faible : sjw_artifacts; reconnaissance faible : artifacts",
+  "notes": "ligne non classée (score provisoire); images bot/competences absentes; images bot/noyaux absentes; set complété par la colonne : chestplate (hunter_1); hunter_1 reconnu par sa carte, icône lue : aucune (57 correspondances); hunter_2 reconnu par sa carte, icône lue : aucune (63 correspondances); arme de hunter_1 déduite de l'arme exclusive du chasseur : strategy-for-victory (icône non lue); shadow_1 reconnu par sa carte, icône lue : tank (202 correspondances); shadow_2 reconnu par sa carte, icône lue : kaisel (41 correspondances); shadow_3 reconnu par sa carte, icône lue : aucune (55 correspondances); pièce isolée : chestplate (sjw); pièce isolée : gloves (sjw); pièce isolée : ring (sjw); pièce isolée : earrings (sjw); pièce isolée : helmet (hunter_1); pièce isolée : necklace (hunter_1); pièce isolée : chestplate (hunter_1); pièce isolée : ring (hunter_1); pièce isolée : earrings (hunter_1); pièce isolée : necklace (hunter_3); pièce isolée : chestplate (hunter_3); pièce isolée : ring (hunter_3); pièce isolée : earrings (hunter_3); composition filmée après le résultat; compétences de SJW non lues (méthode en cours); reconnaissance faible : sjw_weapons; reconnaissance faible : weapons; reconnaissance faible : shadows; reconnaissance faible : sjw_artifacts; reconnaissance faible : artifacts",
   "sources": [
     {
       "type": "video",
