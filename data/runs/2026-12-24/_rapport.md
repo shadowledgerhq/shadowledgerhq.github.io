@@ -17,7 +17,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : J69VqzGA8GQ · HS Retro Gaming · Results lu (238-238 s) · 7 RC à vérifier · final_score relu par gabarits de chiffres
 - Résumé GB : 5CfW_NqB8VA · SlayOnLow · Results lu (337-354 s) · 183 RC sûr · water
 
-- Semaine : 28 en cours (dont 18 pour le PC), 32 terminée(s), 113 rejetée(s)
+- Semaine : 27 en cours (dont 17 pour le PC), 32 terminée(s), 114 rejetée(s)
 - Classements : bot 10, gb 17, poc 3
 
 ## À vérifier (9)
