@@ -34412,14 +34412,16 @@
     "first_seen": "2026-12-27",
     "updated_at": "2026-12-27",
     "last_tri": 1,
-    "status": "en_cours",
+    "status": "rejete",
     "modes": [],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 22,
-    "hors_sujet_probable": true,
     "notes": [
       "actualités probables (titre)"
-    ]
+    ],
+    "pc": {
+      "tri2": "fait"
+    }
   },
   "-PP7VqoFdko": {
     "week": "2026-12-24",
