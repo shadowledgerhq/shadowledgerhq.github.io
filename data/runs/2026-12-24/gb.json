@@ -479,6 +479,49 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-24-_FsGJbarzCM",
+    "week": "2026-12-24",
+    "mode": "gb",
+    "channel_id": "UCbcA8bndQM_Z7B5Tg5PorCQ",
+    "player": "ZORO",
+    "channel": "ZORO",
+    "video_id": "_FsGJbarzCM",
+    "video_ids": [
+      "_FsGJbarzCM"
+    ],
+    "published_at": "2026-12-27T11:44:55+01:00",
+    "lang": "en",
+    "score": {
+      "total": 196,
+      "runs": [
+        196
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "video-complete",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 10,
+    "notes": "écart OCR zone/image : final_score; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 70423506463867 (1 combinaison exacte); lecture fusionnée (2 images); RC cohérent avec les dégâts (attendu ≈ 197); une seule run",
+    "runs_detail": [
+      {
+        "video_id": "_FsGJbarzCM",
+        "published_at": "2026-12-27T11:44:55+01:00",
+        "t": 216,
+        "stage": "Queen Ant",
+        "team": null,
+        "score_source": "video-complete",
+        "exact": true,
+        "damage": 70423506463867,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 2,
+        "element": "water",
+        "element_source": "titre"
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-24-ZlAXDvYPFzM",
     "week": "2026-12-24",
     "mode": "gb",
@@ -501,8 +544,8 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 10,
-    "notes": "écart OCR zone/image : rage_count; Final Score implausible écarté : 62499588721307; somme exacte par gabarits de chiffres : Final Score 62499588721307 (1 combinaison exacte); lecture fusionnée (16 images); RC cohérent avec les dégâts (attendu ≈ 195); une seule run",
+    "rank": 11,
+    "notes": "écart OCR zone/image : rage_count; Final Score implausible écarté : 62499588721307; somme exacte par gabarits de chiffres : Final Score 62499588721307 (1 combinaison exacte); lecture fusionnée (16 images); RC cohérent avec les dégâts (attendu ≈ 194); une seule run",
     "runs_detail": [
       {
         "video_id": "ZlAXDvYPFzM",
@@ -544,7 +587,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 11,
+    "rank": 12,
     "notes": "final_score relu par gabarits de chiffres; écart OCR zone/image : stage; écart OCR zone/image : final_score; écart OCR zone/image : player_score; lecture fusionnée (15 images); RC cohérent avec les dégâts (attendu ≈ 192); une seule run",
     "runs_detail": [
       {
@@ -588,7 +631,7 @@
     "score_source": "video-complete",
     "exact": true,
     "confidence": "sur",
-    "rank": 12,
+    "rank": 13,
     "notes": "bandes noires : zones recalées; écart OCR zone/image : final_score; final_score relu par gabarits de chiffres; écart OCR zone/image : player_score; écart OCR zone/image : rage_count; somme exacte par gabarits de chiffres : Final Score 35742287888578 (2 combinaisons exactes); lecture fusionnée (15 images); RC cohérent avec les dégâts (attendu ≈ 185); une seule run",
     "runs_detail": [
       {
@@ -631,7 +674,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 13,
+    "rank": 14,
     "notes": "écart OCR zone/image : player_score; écart OCR zone/image : rage_count; final_score relu par gabarits de chiffres; écart OCR zone/image : final_score; lecture fusionnée (9 images); RC cohérent avec les dégâts (attendu ≈ 184); une seule run",
     "runs_detail": [
       {
@@ -675,7 +718,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 14,
+    "rank": 15,
     "notes": "final_score relu par gabarits de chiffres; format non standard; RC rejeté du vote (inférieur au RC du HUD 145) : 13; RC rejeté du vote (inférieur au RC du HUD 145) : 6; RC rejeté du vote (inférieur au RC du HUD 145) : 2; Final Score implausible écarté : 1; écart OCR zone/image : player_score; rage_count relu par gabarits de chiffres; Final Score implausible écarté : 1, 13703930; somme exacte par gabarits de chiffres : Final Score 13703930342275 (1 combinaison exacte); lecture fusionnée (15 images); RC discordant écarté : 161 (t=387); RC cohérent avec les dégâts (attendu ≈ 168); une seule run",
     "runs_detail": [
       {
@@ -736,48 +779,6 @@
         "element": "fire",
         "element_source": "ecran",
         "hud_rage_count": 169
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-24-_FsGJbarzCM",
-    "week": "2026-12-24",
-    "mode": "gb",
-    "channel_id": "UCbcA8bndQM_Z7B5Tg5PorCQ",
-    "player": "ZORO",
-    "channel": "ZORO",
-    "video_id": "_FsGJbarzCM",
-    "video_ids": [
-      "_FsGJbarzCM"
-    ],
-    "published_at": "2026-12-27T11:44:55+01:00",
-    "lang": "en",
-    "score": {
-      "total": 196,
-      "runs": [
-        196
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "score provisoire (titre) : 196 RAGE; une seule run trouvée",
-    "runs_detail": [
-      {
-        "video_id": "_FsGJbarzCM",
-        "published_at": "2026-12-27T11:44:55+01:00",
-        "t": null,
-        "stage": null,
-        "team": null,
-        "score_source": "titre",
-        "exact": false,
-        "damage": null,
-        "damage_exact": null,
-        "damage_lu": false,
-        "element": null,
-        "element_source": null
       }
     ]
   },
@@ -848,7 +849,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "final_score relu par gabarits de chiffres; lecture fusionnée (3 images); contrôle sans Hunter Rank : Hunter Rank lus non décroissants; une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (titre : Vent / Ténèbres)",
+    "notes": "final_score relu par gabarits de chiffres; RC rejeté du vote (inférieur au RC du HUD 19) : 7; lecture fusionnée (3 images); contrôle sans Hunter Rank : Hunter Rank lus non décroissants; une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (titre : Vent / Ténèbres)",
     "runs_detail": [
       {
         "video_id": "J69VqzGA8GQ",
