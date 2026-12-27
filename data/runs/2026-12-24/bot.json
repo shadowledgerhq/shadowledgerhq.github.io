@@ -364,27 +364,27 @@
     "published_at": "2026-12-26T23:10:30+01:00",
     "lang": "ja",
     "score": {
-      "total": 48.0,
+      "total": 48.583,
       "runs": [
-        48.0
+        48.583
       ],
       "unit": "seconds"
     },
-    "score_source": "titre",
+    "score_source": "video-complete",
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "score provisoire (titre) : 48秒; chrono incomplet : rang prudent; boss non contrôlé",
+    "notes": "boss non contrôlé; BOT ja : temps de jeu non lu",
     "bot_season_week": null,
     "player_ingame": null,
     "runs_detail": [
       {
         "video_id": "-gfBYccCV88",
         "published_at": "2026-12-26T23:10:30+01:00",
-        "t": null,
+        "t": 75,
         "stage": null,
         "team": null,
-        "score_source": "titre",
+        "score_source": "video-complete",
         "exact": false
       }
     ]
