@@ -391,7 +391,7 @@ GARDER_VIDE = set()      # v54 : vidéos de `pc.diagnostic_auto` : les images do
 ARCHIVE_RESULTATS = set()   # 10/12 : vidéos dont SEULS les écrans Results/record GB sont archivés (pc.archive_results), pour relire hors ligne
 
 
-TYPES_ARCHIVES = ZONES_TYPES + ("bot", "poc_palier")      # 21/12 : BOT et POC archivés aussi (aucune image : 0 correction possible hors ligne)
+TYPES_ARCHIVES = ZONES_TYPES + ("bot", "poc_palier", "hud_bot")      # 21/12 : BOT et POC archivés aussi (aucune image : 0 correction possible hors ligne)
 
 
 def _garder(ocr_debug, vid, etiquette, t, texte, png, type_lu=None):
