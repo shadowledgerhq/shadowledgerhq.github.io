@@ -2,7 +2,7 @@
 
 **À corriger :** pc perso : YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 3 v
 
-_Mis à jour le 27/12 12:22 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 27/12 13:08 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
 - Dernière activité : 27/12 08:11 (il y a 4 h)
@@ -13,14 +13,14 @@ _Mis à jour le 27/12 12:22 (Paris). Page automatique : ne pas modifier. Guide :
   - YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 3 vidéo(s) par passage, appels YouTube espacés de 420 s
 
 ## pc lycée (renfort)
-- Dernière activité : 27/12 11:14 (il y a 67 min)
-- Prochain passage attendu : 27/12 13:00 (Paris)
-- Dernier passage : début 27/12 11:07, fin 27/12 11:29 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 7 ; lues 1 ; écartées sans téléchargement 6
+- Dernière activité : 27/12 13:07 (il y a 0 min)
+- Prochain passage attendu : 27/12 15:00 (Paris)
+- Dernier passage : début 27/12 13:00, fin 27/12 13:07 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 0 ; lues 0 — rien lu : file vide (aucune vidéo à lire)
 - Erreurs du dernier passage : aucune
 
 ## pc boulot (renfort)
-- Dernière activité : 27/12 12:00 (il y a 22 min)
+- Dernière activité : 27/12 12:00 (il y a 67 min)
 - Prochain passage attendu : 27/12 14:00 (Paris)
 - Dernier passage : début 27/12 12:00, fin 27/12 12:21 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 9 ; lues 2 ; écartées sans téléchargement 6 ; prises par un autre PC 1
@@ -29,4 +29,4 @@ _Mis à jour le 27/12 12:22 (Paris). Page automatique : ne pas modifier. Guide :
 ## Verrous
 - Vidéos en cours de lecture maintenant : 0
 - Verrous bloqués (PC éteint en route) : 0
-- Jeton YouTube : pc-boulot (pause)
+- Jeton YouTube : libre
