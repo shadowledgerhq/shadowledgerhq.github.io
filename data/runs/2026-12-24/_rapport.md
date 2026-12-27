@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage midi — 2026-12-27 18:10 (Paris)
+# Rapport — semaine 2026-12-24 — passage daily — 2026-12-27 19:08 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -21,8 +21,8 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : … et 2 autre(s) vidéo(s)
 
 - Quota : 1770 unités
-- Ce passage : 4 vidéo(s) nouvelle(s), 1 rejetée(s), 1 score(s) provisoire(s)
-- Semaine : 15 en cours (dont 4 pour le PC), 36 terminée(s), 143 rejetée(s)
+- Ce passage : 1 vidéo(s) nouvelle(s), 0 rejetée(s), 0 score(s) provisoire(s)
+- Semaine : 16 en cours (dont 5 pour le PC), 36 terminée(s), 143 rejetée(s)
 - Classements : bot 11, gb 18, poc 3
 
 ## À vérifier (7)
