@@ -299,3 +299,19 @@ Un bloc par passage PC, le plus récent en bas, jamais effacé. Le passage GitHu
 - Conflit git résolu automatiquement
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 - Résumé GB : J69VqzGA8GQ · HS Retro Gaming · Results lu (238-238 s) · 7 RC à vérifier · final_score relu par gabarits de chiffres
+
+<!-- passage-pc pc-daily 2026-12-27T07:11:50.143139+00:00 -->
+## Passage pc-daily — 2026-12-27 08:11 (Paris)
+
+- Top 10 couvert : non (15 vidéos candidates au top 10 restantes)
+- **Passage complet : non** (vidéos restantes à traiter)
+- Vidéos traitées ce passage : 2 · en_cours restantes : 30 (dont 20 à traiter par le PC)
+- Erreurs bloquantes : aucune
+- Lancement : planificateur
+- Durée du passage : 12 min
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : jvuL_u9pBXs 0.3 min → 92 s
+- Sous-titres en attente : 28 avant la règle → 1 après (27 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
+- Résumé GB : J69VqzGA8GQ · HS Retro Gaming · Results lu (238-238 s) · 7 RC à vérifier · final_score relu par gabarits de chiffres
+- Résumé GB : 5CfW_NqB8VA · SlayOnLow · Results lu (337-354 s) · 183 RC sûr · water
