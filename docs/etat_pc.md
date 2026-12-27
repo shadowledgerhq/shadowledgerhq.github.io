@@ -2,10 +2,10 @@
 
 **À corriger :** pc perso : YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 3 v
 
-_Mis à jour le 27/12 15:08 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 27/12 15:15 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
-- Dernière activité : 27/12 08:11 (il y a 6 h)
+- Dernière activité : 27/12 08:11 (il y a 7 h)
 - Prochain passage attendu : 27/12 16:00 (Paris)
 - Dernier passage : début 27/12 08:11, fin 27/12 08:24 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 8 ; lues 2 ; écartées sans téléchargement 6
@@ -13,14 +13,14 @@ _Mis à jour le 27/12 15:08 (Paris). Page automatique : ne pas modifier. Guide :
   - YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 3 vidéo(s) par passage, appels YouTube espacés de 420 s
 
 ## pc lycée (renfort)
-- Dernière activité : 27/12 15:07 (il y a 0 min)
+- Dernière activité : 27/12 15:14 (il y a 1 min)
 - Prochain passage attendu : 27/12 17:00 (Paris)
-- Dernier passage : début 27/12 15:00, fin 27/12 15:07 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 0 ; lues 0 — rien lu : file vide (aucune vidéo à lire)
+- Dernier passage : début 27/12 15:07, fin 27/12 15:14 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 1 ; lues 0 ; écartées sans téléchargement 1
 - Erreurs du dernier passage : aucune
 
 ## pc boulot (renfort)
-- Dernière activité : 27/12 14:00 (il y a 67 min)
+- Dernière activité : 27/12 14:00 (il y a 74 min)
 - Prochain passage attendu : 27/12 16:00 (Paris)
 - Dernier passage : début 27/12 14:00, fin 27/12 14:00 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 1 ; lues 0 ; prises par un autre PC 1 — rien lu : 1 vidéo(s) déjà prises par un autre PC
