@@ -1,8 +1,8 @@
-# Rapport — semaine 2026-12-24 — passage daily — 2026-12-28 00:12 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-28 00:16 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
-## Passage pc-daily — 2026-12-28 00:00 (Paris)
+## Passage pc-daily — 2026-12-28 00:11 (Paris)
 
 - Top 10 couvert : oui (0 vidéo candidate au top 10 restante)
 - **Passage complet : oui**
@@ -16,8 +16,6 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 - Résumé GB : J69VqzGA8GQ · HS Retro Gaming · Results lu (238-238 s) · 7 RC à vérifier · final_score relu par gabarits de chiffres
 
-- Quota : 1770 unités
-- Ce passage : 5 vidéo(s) nouvelle(s), 2 rejetée(s), 0 score(s) provisoire(s)
 - Semaine : 16 en cours (dont 5 pour le PC), 37 terminée(s), 149 rejetée(s)
 - Classements : bot 11, gb 18, poc 3
 
