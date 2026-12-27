@@ -1,17 +1,6 @@
 [
  {
   "mode": "gb",
-  "video_id": "-wqIHv7OzyE",
-  "joueur": "Willian",
-  "cause": "instable",
-  "libelle": "même temps lu sur une seule image / lectures différentes",
-  "statut": "images_absentes",
-  "images": 0,
-  "score_source": "debut-fin",
-  "recherche": "pas fait, planche de fin à regarder"
- },
- {
-  "mode": "gb",
   "video_id": "gddIP437qdg",
   "joueur": "Arise Nexus",
   "cause": "final_illisible",
@@ -47,8 +36,8 @@
   "mode": "gb",
   "video_id": "J69VqzGA8GQ",
   "joueur": "HS Retro Gaming",
-  "cause": "rc_degats",
-  "libelle": "GB : courbe RC/dégâts",
+  "cause": "inconnue",
+  "libelle": "final_score relu par gabarits de chiffres ; lecture fusionnée (3 images) ; contrôle sans Hunter Rank : Hunter Rank lus non décroissants ; une seule run trouvée ; à vérifier : 2 runs annoncées, 1 seule lue (titre : Vent / Ténèbres)",
   "statut": "rejouable",
   "images": 12,
   "score_source": "video-complete",
@@ -91,11 +80,11 @@
   "mode": "bot",
   "video_id": "-gfBYccCV88",
   "joueur": "T",
-  "cause": "chrono_incomplet",
-  "libelle": "BOT : chrono incomplet (phases manquantes)",
+  "cause": "temps_jeu_non_lu",
+  "libelle": "BOT : temps de jeu (haut droite) non lu",
   "statut": "images_absentes",
   "images": 0,
-  "score_source": "titre",
-  "recherche": "pas fait, pas de planche de fin"
+  "score_source": "video-complete",
+  "recherche": "complet, planche de fin à regarder"
  }
 ]
