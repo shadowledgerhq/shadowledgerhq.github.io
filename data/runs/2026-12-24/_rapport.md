@@ -1,14 +1,14 @@
-# Rapport — semaine 2026-12-24 — passage pc-daily — 2026-12-28 00:00 (Paris)
+# Rapport — semaine 2026-12-24 — passage pc-daily — 2026-12-28 00:11 (Paris)
 
 - Top 10 couvert : oui (0 vidéo candidate au top 10 restante)
 - **Passage complet : oui**
-- Vidéos traitées ce passage : 2 · en_cours restantes : 11 (dont 0 à traiter par le PC)
+- Vidéos traitées ce passage : 0 · en_cours restantes : 11 (dont 0 à traiter par le PC)
 - Erreurs bloquantes : aucune
-- Lancement : manuel
-- Durée du passage : 11 min
-- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Lancement : planificateur
+- Durée du passage : 0 min
+- Critère de gel n° 3 : 1/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
-- Sous-titres en attente : 2 avant la règle → 2 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Sous-titres en attente : 0 avant la règle → 0 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 - Résumé GB : J69VqzGA8GQ · HS Retro Gaming · Results lu (238-238 s) · 7 RC à vérifier · final_score relu par gabarits de chiffres
 
@@ -36,5 +36,4 @@
 
 ## Erreurs et alertes
 - régime prudent (anti-bot récent sur le réseau) : 3 vidéo(s) par passage, appels YouTube espacés de 420 s
-- TAoss9Y0V4o : libellés ko inconnus ou écran Results absent (langue ko gérée) (aucun écran GB reconnu)
 - 11 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
