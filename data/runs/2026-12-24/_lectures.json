@@ -12059,6 +12059,86 @@
     ]
   },
   {
+    "video_id": "9DAtNY4QVw0",
+    "channel_id": "UCxh6JiQJrR7B7vCWZETe08A",
+    "channel_title": "MOBgame",
+    "published_at": "2026-12-27T15:00:28Z",
+    "lang": "ja",
+    "mode": "bot",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 77,
+    "stage": null,
+    "team": null,
+    "score": 32.308,
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "phases": [
+        22.382,
+        32.308
+      ],
+      "play_time": 32,
+      "armes_sjw_vides": true,
+      "v27": true,
+      "v27_sur": true,
+      "par_t": [
+        77
+      ]
+    },
+    "notes": [
+      "boss non contrôlé",
+      "temps instable (animation ?)"
+    ]
+  },
+  {
+    "video_id": "9DAtNY4QVw0",
+    "channel_id": "UCxh6JiQJrR7B7vCWZETe08A",
+    "channel_title": "MOBgame",
+    "published_at": "2026-12-27T15:00:28Z",
+    "lang": "ja",
+    "mode": "bot",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 77,
+    "stage": null,
+    "team": null,
+    "score": 22.382,
+    "score_source": "video-complete",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "phases": [
+        9.699,
+        22.382
+      ],
+      "play_time": 32,
+      "armes_sjw_vides": false,
+      "v27": true,
+      "v27_sur": false,
+      "par_t": [
+        77,
+        78,
+        79,
+        80,
+        81
+      ]
+    },
+    "notes": [
+      "boss non contrôlé",
+      "contrôle BOT : temps de jeu 32 ≠ dernière phase tronquée 22"
+    ]
+  },
+  {
     "video_id": "J69VqzGA8GQ",
     "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
     "channel_title": "HS Retro Gaming",
@@ -12460,86 +12540,6 @@
       "final_score relu par gabarits de chiffres",
       "lecture fusionnée (3 images)",
       "contrôle sans Hunter Rank : Hunter Rank lus non décroissants"
-    ]
-  },
-  {
-    "video_id": "9DAtNY4QVw0",
-    "channel_id": "UCxh6JiQJrR7B7vCWZETe08A",
-    "channel_title": "MOBgame",
-    "published_at": "2026-12-27T15:00:28Z",
-    "lang": "ja",
-    "mode": "bot",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 77,
-    "stage": null,
-    "team": null,
-    "score": 32.308,
-    "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "phases": [
-        22.382,
-        32.308
-      ],
-      "play_time": 32,
-      "armes_sjw_vides": true,
-      "v27": true,
-      "v27_sur": true,
-      "par_t": [
-        77
-      ]
-    },
-    "notes": [
-      "boss non contrôlé",
-      "temps instable (animation ?)"
-    ]
-  },
-  {
-    "video_id": "9DAtNY4QVw0",
-    "channel_id": "UCxh6JiQJrR7B7vCWZETe08A",
-    "channel_title": "MOBgame",
-    "published_at": "2026-12-27T15:00:28Z",
-    "lang": "ja",
-    "mode": "bot",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 77,
-    "stage": null,
-    "team": null,
-    "score": 22.382,
-    "score_source": "video-complete",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "phases": [
-        9.699,
-        22.382
-      ],
-      "play_time": 32,
-      "armes_sjw_vides": false,
-      "v27": true,
-      "v27_sur": false,
-      "par_t": [
-        77,
-        78,
-        79,
-        80,
-        81
-      ]
-    },
-    "notes": [
-      "boss non contrôlé",
-      "contrôle BOT : temps de jeu 32 ≠ dernière phase tronquée 22"
     ]
   }
 ]
