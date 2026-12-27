@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage daily — 2026-12-27 15:08 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-27 15:12 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -17,8 +17,6 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : J69VqzGA8GQ · HS Retro Gaming · Results lu (238-238 s) · 7 RC à vérifier · final_score relu par gabarits de chiffres
 - Résumé GB : 5CfW_NqB8VA · SlayOnLow · Results lu (337-354 s) · 183 RC sûr · water
 
-- Quota : 1770 unités
-- Ce passage : 7 vidéo(s) nouvelle(s), 0 rejetée(s), 1 score(s) provisoire(s)
 - Semaine : 18 en cours (dont 7 pour le PC), 35 terminée(s), 136 rejetée(s)
 - Classements : bot 10, gb 18, poc 3
 
