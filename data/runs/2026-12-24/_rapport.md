@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-27 08:12 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-27 08:13 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -17,7 +17,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 - Résumé GB : J69VqzGA8GQ · HS Retro Gaming · Results lu (238-238 s) · 7 RC à vérifier · final_score relu par gabarits de chiffres
 
-- Semaine : 36 en cours (dont 27 pour le PC), 30 terminée(s), 107 rejetée(s)
+- Semaine : 35 en cours (dont 26 pour le PC), 30 terminée(s), 108 rejetée(s)
 - Classements : bot 10, gb 17, poc 3
 
 ## À vérifier (10)
