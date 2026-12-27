@@ -31711,7 +31711,7 @@
     "channel_id": "UCkLBHBaIjBkSPu2M45s0LsA",
     "published_at": "2026-12-24T22:19:29Z",
     "first_seen": "2026-12-25",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-27",
     "last_tri": 4,
     "status": "termine",
     "modes": [
@@ -31739,36 +31739,29 @@
       ],
       "ecran_jeu": true,
       "hud_suite": [],
-      "bot_suite": [],
       "palier_suite": [],
       "results_lus": [
         [
-          527,
-          616
+          260,
+          319
         ]
       ],
-      "results_vides": [
-        [
-          227,
-          257
-        ],
-        [
-          301,
-          331
-        ]
-      ],
-      "fin_dense": true,
       "hud_amont": [
-        557
+        557,
+        259
       ],
       "tri3": "fait",
-      "date": "2026-12-25",
+      "date": "2026-12-27",
       "essais": 2,
       "tri4": "fait",
-      "balayage_poc_incomplet": 1,
       "rotation": "erreur",
-      "rotation_version": 11
-    }
+      "rotation_version": 11,
+      "bot_suite": [],
+      "fin_dense": true,
+      "balayage_poc": true
+    },
+    "relecture": "2026-12-27",
+    "relecture_manuelle": 27
   },
   "IL-Dh1MINpw": {
     "week": "2026-12-24",
@@ -31792,13 +31785,13 @@
     "channel_id": "UCXTmMgefIJnkOksH7acBrXQ",
     "published_at": "2026-12-24T23:15:26Z",
     "first_seen": "2026-12-25",
-    "updated_at": "2026-12-25",
+    "updated_at": "2026-12-27",
     "last_tri": 4,
-    "status": "termine",
+    "status": "en_cours",
     "modes": [
       "bot"
     ],
-    "pc_needed": false,
+    "pc_needed": true,
     "regles": 22,
     "pc": {
       "sous_titres": "inutile",
@@ -31814,23 +31807,17 @@
       ],
       "ecran_jeu": true,
       "hud_suite": [],
-      "bot_suite": [
-        579
-      ],
       "palier_suite": [],
-      "results_lus": [
-        [
-          587,
-          588
-        ]
-      ],
+      "results_lus": [],
       "hud_amont": [],
-      "tri3": "fait",
+      "tri3": "a_faire",
       "date": "2026-12-25",
       "balayage_bot_incomplet": 1,
       "essais": 1,
-      "tri4": "partiel"
-    }
+      "tri4": "a_faire"
+    },
+    "relecture": "2026-12-27",
+    "relecture_manuelle": 27
   },
   "MP0SlhxH59A": {
     "week": "2026-12-24",
