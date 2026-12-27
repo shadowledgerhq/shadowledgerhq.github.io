@@ -315,3 +315,22 @@ Un bloc par passage PC, le plus récent en bas, jamais effacé. Le passage GitHu
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 - Résumé GB : J69VqzGA8GQ · HS Retro Gaming · Results lu (238-238 s) · 7 RC à vérifier · final_score relu par gabarits de chiffres
 - Résumé GB : 5CfW_NqB8VA · SlayOnLow · Results lu (337-354 s) · 183 RC sûr · water
+
+<!-- passage-pc pc-daily 2026-12-27T15:00:23.231798+00:00 -->
+## Passage pc-daily — 2026-12-27 16:00 (Paris)
+
+- Top 10 couvert : non (3 vidéos candidates au top 10 restantes)
+- **Passage complet : non** (vidéos restantes à traiter)
+- Vidéos traitées ce passage : 2 · en_cours restantes : 17 (dont 6 à traiter par le PC)
+- Erreurs bloquantes : aucune
+- Lancement : manuel
+- Durée du passage : 14 min
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : szmV1Vk43Q0 28.8 min → 82 s ; jvuL_u9pBXs 0.3 min → 92 s ; a_vJr1FjtbQ 17.4 min → 193 s
+- Sous-titres en attente : 2 avant la règle → 2 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
+- Résumé GB : -wqIHv7OzyE · Willian · Results lu (260-319 s) · 425 RC sûr · dark
+- Résumé GB : J69VqzGA8GQ · HS Retro Gaming · Results lu (238-238 s) · 7 RC à vérifier · final_score relu par gabarits de chiffres
+- Résumé GB : 99PfgEH8lx0 · aucun Results lu · pas classée
+- Résumé GB : 5CfW_NqB8VA · SlayOnLow · Results lu (337-354 s) · 183 RC sûr · water
+- Résumé GB : … et 2 autre(s) vidéo(s)
