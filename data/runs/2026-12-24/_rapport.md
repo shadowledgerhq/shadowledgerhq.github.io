@@ -1,4 +1,8 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-27 16:18 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-27 16:21 (Paris)
+
+Dernier passage du PC (`_rapport_pc.md`, recopié) :
+
+## Passage pc-daily — 2026-12-27 16:15 (Paris)
 
 - Top 10 couvert : non (1 vidéo candidate au top 10 restante)
 - **Passage complet : non** (vidéos restantes à traiter)
@@ -16,7 +20,7 @@
 - Résumé GB : 5CfW_NqB8VA · SlayOnLow · Results lu (337-354 s) · 183 RC sûr · water
 - Résumé GB : … et 2 autre(s) vidéo(s)
 
-- Semaine : 14 en cours (dont 3 pour le PC), 35 terminée(s), 140 rejetée(s)
+- Semaine : 13 en cours (dont 2 pour le PC), 35 terminée(s), 141 rejetée(s)
 - Classements : bot 10, gb 18, poc 3
 
 ## À vérifier (7)
@@ -39,6 +43,4 @@
 - rien
 
 ## Erreurs et alertes
-- 3 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
-- filtre avant téléchargement : 3 vidéo(s) sans mode ni score rejetée(s) sans téléchargement (aCCukA92rR0, sJcoHTftwpc, NWx4dc2kpVE)
-- 13 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- rien
