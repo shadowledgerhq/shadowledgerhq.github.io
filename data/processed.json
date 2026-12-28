@@ -32512,13 +32512,13 @@
     "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
     "published_at": "2026-12-25T14:00:25Z",
     "first_seen": "2026-12-25",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-28",
     "last_tri": 4,
-    "status": "termine",
+    "status": "en_cours",
     "modes": [
       "poc"
     ],
-    "pc_needed": false,
+    "pc_needed": true,
     "regles": 22,
     "pc": {
       "sous_titres": "inutile",
@@ -32529,17 +32529,17 @@
       ],
       "ecran_jeu": true,
       "hud_suite": [],
-      "bot_suite": [],
       "palier_suite": [],
       "results_lus": [],
       "hud_amont": [],
-      "tri3": "fait",
+      "tri3": "a_faire",
       "date": "2026-12-26",
-      "balayage_poc": true,
-      "tri4": "fait",
+      "tri4": "a_faire",
       "rotation": "fait",
       "rotation_version": 11
-    }
+    },
+    "relecture": "2026-12-28",
+    "relecture_manuelle": 28
   },
   "NM_E8hIJgGI": {
     "week": "2026-12-24",
@@ -34986,12 +34986,13 @@
     "first_seen": "2026-12-28",
     "updated_at": "2026-12-28",
     "last_tri": 1,
-    "status": "en_cours",
+    "status": "rejete",
     "modes": [],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 22,
     "pc": {
-      "sous_titres": "inutile"
+      "sous_titres": "inutile",
+      "tri2": "fait"
     }
   },
   "AAfB2mTlilQ": {
