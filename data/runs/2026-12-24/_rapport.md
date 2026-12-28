@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-28 23:12 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-28 23:26 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -18,10 +18,11 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : YFAQDYEVyd8 · LATOYA Gaming · Results lu (533-603 s) · 387 RC sûr · groupe 1 · dark
 - Résumé GB : 2r9BCGC29lU · aucun Results lu · pas classée
 
-- Semaine : 24 en cours (dont 8 pour le PC), 41 terminée(s), 186 rejetée(s)
-- Classements : bot 13, gb 20, poc 3
+- Semaine : 23 en cours (dont 7 pour le PC), 42 terminée(s), 186 rejetée(s)
+- Classements : bot 13, gb 21, poc 3
 
-## À vérifier (5)
+## À vérifier (6)
+- gb · Son Titan · 194 · rKUNMtBr1i0 · écart OCR zone/image : rage_count; rage_count relu par gabarits de chiffres; lecture fusionnée (20 images); contrôle sans Hunter Rank : Hunter Rank lus non décroissants; RC cohérent avec les dégâts (attendu ≈ 194); une seule run trouvée
 - gb · Zefir  · 172 · NegKacCDl98 · final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 17504986484720 (1 combinaison exacte); lecture fusionnée (7 images); boss non contrôlé; RC cohérent avec les dégâts (attendu ≈ 172); groupes inconnus : 2e run non additionnée (172, NM4usogdiw4); une seule run; à vérifier : élément de la run non identifié
 - gb · HS Retro Gaming · 27 · J69VqzGA8GQ · rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; lecture fusionnée (4 images); conflit de lecture : hunter_rank_1; une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (titre : Vent / Ténèbres)
 - poc · HS Retro Gaming · 4596449 · -30o59czVGs · palier : lu sur une seule image ou lectures différentes (animation ?)

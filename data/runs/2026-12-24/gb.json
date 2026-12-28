@@ -887,6 +887,49 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-24-rKUNMtBr1i0",
+    "week": "2026-12-24",
+    "mode": "gb",
+    "channel_id": "UCQddimMporJcQnifNpSJIgg",
+    "player": "Son Titan",
+    "channel": "Son Titan",
+    "video_id": "rKUNMtBr1i0",
+    "video_ids": [
+      "rKUNMtBr1i0"
+    ],
+    "published_at": "2026-12-28T20:53:33+01:00",
+    "lang": "es",
+    "score": {
+      "total": 194,
+      "runs": [
+        194
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "écart OCR zone/image : rage_count; rage_count relu par gabarits de chiffres; lecture fusionnée (20 images); contrôle sans Hunter Rank : Hunter Rank lus non décroissants; RC cohérent avec les dégâts (attendu ≈ 194); une seule run trouvée",
+    "runs_detail": [
+      {
+        "video_id": "rKUNMtBr1i0",
+        "published_at": "2026-12-28T20:53:33+01:00",
+        "t": 528.5,
+        "stage": "Hormiga reina",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": false,
+        "damage": 61881451969883,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 20,
+        "element": "water",
+        "element_source": "titre"
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-24-NegKacCDl98",
     "week": "2026-12-24",
     "mode": "gb",
