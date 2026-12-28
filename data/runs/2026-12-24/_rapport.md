@@ -1,21 +1,17 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-29 00:06 (Paris)
+# Rapport — semaine 2026-12-24 — passage pc-daily — 2026-12-29 00:04 (Paris)
 
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
-
-## Passage pc-daily — 2026-12-29 00:00 (Paris)
-
-- Top 10 couvert : non (3 vidéos candidates au top 10 restantes)
-- **Passage complet : non** (vidéos restantes à traiter)
-- Vidéos traitées ce passage : 1 · en_cours restantes : 20 (dont 4 à traiter par le PC)
+- Top 10 couvert : oui (0 vidéo candidate au top 10 restante)
+- **Passage complet : oui**
+- Vidéos traitées ce passage : 0 · en_cours restantes : 16 (dont 0 à traiter par le PC)
 - Erreurs bloquantes : aucune
-- Lancement : manuel
-- Durée du passage : 3 min
-- Critère de gel n° 3 : 1/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Lancement : planificateur
+- Durée du passage : 1 min
+- Critère de gel n° 3 : 2/2 passage(s) planifié(s) de suite avec top 10 couvert — atteint (reste à décider `pc.geler`)
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
-- Sous-titres en attente : 1 avant la règle → 1 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Sous-titres en attente : 4 avant la règle → 0 après (4 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 
-- Semaine : 19 en cours (dont 3 pour le PC), 43 terminée(s), 189 rejetée(s)
+- Semaine : 16 en cours (dont 0 pour le PC), 43 terminée(s), 192 rejetée(s)
 - Classements : bot 13, gb 21, poc 3
 
 ## À vérifier (6)
@@ -37,4 +33,5 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- filtre avant téléchargement : 4 vidéo(s) sans mode ni score rejetée(s) sans téléchargement (PDxeVx6iJLI, tgcYPSDZ45M, vpopKqA9DQI, tAL5EKDFoiA)
+- 16 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
