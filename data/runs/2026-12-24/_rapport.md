@@ -16,7 +16,9 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 - Résumé GB : J69VqzGA8GQ · HS Retro Gaming · Results lu (238-238 s) · 7 RC à vérifier · final_score relu par gabarits de chiffres
 
-- Semaine : 14 en cours (dont 0 pour le PC), 38 terminée(s), 166 rejetée(s)
+- Quota : 1770 unités
+- Ce passage : 9 vidéo(s) nouvelle(s), 0 rejetée(s), 0 score(s) provisoire(s)
+- Semaine : 23 en cours (dont 9 pour le PC), 38 terminée(s), 166 rejetée(s)
 - Classements : bot 11, gb 19, poc 3
 
 ## À vérifier (4)

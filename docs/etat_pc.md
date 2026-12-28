@@ -21,7 +21,7 @@ _Mis à jour le 28/12 14:01 (Paris). Page automatique : ne pas modifier. Guide :
   - YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 3 vidéo(s) par passage, appels YouTube espacés de 420 s
 
 ## pc boulot (renfort)
-- Dernière activité : 28/12 14:00 (il y a 0 min)
+- Dernière activité : 28/12 14:00 (il y a 1 min)
 - Prochain passage attendu : 28/12 16:00 (Paris)
 - Dernier passage : début 28/12 14:00, fin 28/12 14:00 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 0 ; lues 0 — rien lu : file vide (aucune vidéo à lire)
