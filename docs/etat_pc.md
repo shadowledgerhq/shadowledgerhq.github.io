@@ -2,7 +2,7 @@
 
 **À corriger :** pc perso : YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 3 v ; pc lycée : YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 3 v ; pc boulot : YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 3 v
 
-_Mis à jour le 28/12 18:41 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 28/12 19:02 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
 - Dernière activité : 28/12 16:10 (il y a 2 h)
@@ -13,15 +13,15 @@ _Mis à jour le 28/12 18:41 (Paris). Page automatique : ne pas modifier. Guide :
   - YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 3 vidéo(s) par passage, appels YouTube espacés de 420 s
 
 ## pc lycée (renfort)
-- Dernière activité : 28/12 17:00 (il y a 100 min)
-- Prochain passage attendu : 28/12 19:00 (Paris)
-- Dernier passage : début 28/12 17:00, fin 28/12 17:00 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 0 ; lues 0 — rien lu : file vide (aucune vidéo à lire)
+- Dernière activité : 28/12 19:02 (il y a 0 min)
+- Prochain passage attendu : 28/12 21:00 (Paris)
+- Dernier passage : début 28/12 19:01, fin 28/12 19:01 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 0 ; lues 0 — rien lu : INCOHÉRENT : file vue 0 mais 6 vidéo(s) en attente sur le disque du PC (dépôt pas à jour, passage arrêté tôt ou règle de file ?)
 - Erreurs du dernier passage :
   - YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 3 vidéo(s) par passage, appels YouTube espacés de 420 s
 
 ## pc boulot (renfort)
-- Dernière activité : 28/12 18:01 (il y a 39 min)
+- Dernière activité : 28/12 18:01 (il y a 61 min)
 - Prochain passage attendu : 28/12 20:00 (Paris)
 - Dernier passage : début 28/12 18:01, fin 28/12 18:40 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 11 ; lues 3 ; écartées sans téléchargement 4
