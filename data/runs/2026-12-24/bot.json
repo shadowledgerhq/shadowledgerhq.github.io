@@ -156,6 +156,45 @@
     ]
   },
   {
+    "run_id": "bot-2026-12-24-z9j7E0hmiWc",
+    "week": "2026-12-24",
+    "mode": "bot",
+    "channel_id": "UCAso4mN7aT8e4-ppLuFA_0A",
+    "player": "Adam_777",
+    "channel": "Adam_777",
+    "video_id": "z9j7E0hmiWc",
+    "video_ids": [
+      "z9j7E0hmiWc"
+    ],
+    "published_at": "2026-12-28T17:36:10+01:00",
+    "lang": "en",
+    "score": {
+      "total": 23.63,
+      "runs": [
+        23.63
+      ],
+      "unit": "seconds"
+    },
+    "score_source": "video-complete",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 5,
+    "notes": "boss non contrôlé",
+    "bot_season_week": null,
+    "player_ingame": null,
+    "runs_detail": [
+      {
+        "video_id": "z9j7E0hmiWc",
+        "published_at": "2026-12-28T17:36:10+01:00",
+        "t": 49,
+        "stage": null,
+        "team": null,
+        "score_source": "video-complete",
+        "exact": true
+      }
+    ]
+  },
+  {
     "run_id": "bot-2026-12-24-c6DKmn9HJM0",
     "week": "2026-12-24",
     "mode": "bot",
@@ -178,7 +217,7 @@
     "score_source": "video-complete",
     "exact": true,
     "confidence": "sur",
-    "rank": 5,
+    "rank": 6,
     "notes": "boss non contrôlé",
     "bot_season_week": null,
     "player_ingame": null,
@@ -217,7 +256,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 6,
+    "rank": 7,
     "notes": "boss non contrôlé",
     "bot_season_week": null,
     "player_ingame": null,
@@ -256,7 +295,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 7,
+    "rank": 8,
     "notes": "boss non contrôlé",
     "bot_season_week": null,
     "player_ingame": null,
@@ -295,7 +334,7 @@
     "score_source": "video-complete",
     "exact": true,
     "confidence": "sur",
-    "rank": 8,
+    "rank": 9,
     "notes": "boss non contrôlé; run lue sur le HUD de fin (3 images) = record affiché 27.403 + écart; écart titre/écran : titre 33.0",
     "bot_season_week": null,
     "player_ingame": null,
@@ -334,7 +373,7 @@
     "score_source": "video-complete",
     "exact": true,
     "confidence": "sur",
-    "rank": 9,
+    "rank": 10,
     "notes": "boss non contrôlé; lectures instables du même run écartées",
     "bot_season_week": null,
     "player_ingame": null,
@@ -373,7 +412,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 10,
+    "rank": 11,
     "notes": "boss non contrôlé",
     "bot_season_week": null,
     "player_ingame": null,
@@ -386,45 +425,6 @@
         "team": null,
         "score_source": "debut-fin",
         "exact": true
-      }
-    ]
-  },
-  {
-    "run_id": "bot-2026-12-24-z9j7E0hmiWc",
-    "week": "2026-12-24",
-    "mode": "bot",
-    "channel_id": "UCAso4mN7aT8e4-ppLuFA_0A",
-    "player": "Adam_777",
-    "channel": "Adam_777",
-    "video_id": "z9j7E0hmiWc",
-    "video_ids": [
-      "z9j7E0hmiWc"
-    ],
-    "published_at": "2026-12-28T17:36:10+01:00",
-    "lang": "en",
-    "score": {
-      "total": 23.0,
-      "runs": [
-        23.0
-      ],
-      "unit": "seconds"
-    },
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "score provisoire (titre) : 23s; chrono incomplet : rang prudent; boss non contrôlé",
-    "bot_season_week": null,
-    "player_ingame": null,
-    "runs_detail": [
-      {
-        "video_id": "z9j7E0hmiWc",
-        "published_at": "2026-12-28T17:36:10+01:00",
-        "t": null,
-        "stage": null,
-        "team": null,
-        "score_source": "titre",
-        "exact": false
       }
     ]
   },
