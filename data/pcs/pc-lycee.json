@@ -1,23 +1,21 @@
 {
   "pc": "pc-lycee",
   "role": "renfort",
-  "passage": "2026-12-28T18:02:16Z",
+  "passage": "2026-12-28T20:00:31Z",
   "semaine": "2026-12-24",
-  "traitees": 3,
-  "ecartees_sans_mode": 2,
-  "uptime_h": 361.3,
-  "fin": "2026-12-28T18:43:03Z",
-  "passage_paris": "28/12 19:02",
+  "traitees": 0,
+  "ecartees_sans_mode": 0,
+  "uptime_h": 362.7,
+  "fin": "2026-12-28T20:05:19Z",
+  "passage_paris": "28/12 21:00",
   "alertes": [
-    "disque : 14.8 Go libres (alerte sous 15 Go) ; hors dépôt : fichier d'échange 11.2 Go, mises à jour Windows 8.2 Go, Firefox 0.2 Go",
-    "1 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
-    "régime prudent (anti-bot récent sur le réseau) : 3 vidéo(s) par passage, appels YouTube espacés de 420 s",
-    "2 vidéo(s) reportée(s) pour les images (limite 3)"
+    "disque : 13.0 Go libres (alerte sous 15 Go) ; purge auto : caches pip / yt-dlp : 1 élément(s), 0.00 Go ; hors dépôt : fichier d'échange 11.2 Go, mises à jour Windows 8.1 Go, Firefox 0.2 Go",
+    "INCOHÉRENT : file vue 0 mais 1 vidéo(s) en attente sur le disque du PC (dépôt pas à jour, passage arrêté tôt ou règle de file ?)"
   ],
-  "file_vue": 5,
+  "file_vue": 0,
   "verrouillees": 0,
   "laissees": 0,
-  "raison_zero": null,
+  "raison_zero": "INCOHÉRENT : file vue 0 mais 1 vidéo(s) en attente sur le disque du PC (dépôt pas à jour, passage arrêté tôt ou règle de file ?)",
   "en_attente_disque": 1,
-  "head": "c0674fb1"
+  "head": "11f42a76"
 }
