@@ -648,7 +648,7 @@
     "exact": true,
     "confidence": "sur",
     "rank": 13,
-    "notes": "écart OCR zone/image : rage_count; Final Score implausible écarté : 62499588721307; somme exacte par gabarits de chiffres : Final Score 62499588721307 (1 combinaison exacte); lecture fusionnée (16 images); RC cohérent avec les dégâts (attendu ≈ 195); une seule run",
+    "notes": "écart OCR zone/image : rage_count; Final Score implausible écarté : 62499588721307; somme exacte par gabarits de chiffres : Final Score 62499588721307 (1 combinaison exacte); lecture fusionnée (16 images); RC cohérent avec les dégâts (attendu ≈ 194); une seule run",
     "runs_detail": [
       {
         "video_id": "ZlAXDvYPFzM",
@@ -862,25 +862,27 @@
       ],
       "unit": "rage_count"
     },
-    "score_source": "titre",
+    "score_source": "debut-fin",
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "score provisoire (titre) : 196RC; une seule run trouvée",
+    "notes": "écart OCR zone/image : final_score; somme exacte par gabarits de chiffres : Final Score 69872857423653 (1 combinaison exacte); somme corrigée : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; RC cohérent avec les dégâts (attendu ≈ 196); une seule run trouvée",
     "runs_detail": [
       {
         "video_id": "P3_7P1i-JhY",
         "published_at": "2026-12-28T16:08:56+01:00",
-        "t": null,
-        "stage": null,
+        "t": 220,
+        "stage": "Queen Ant",
         "team": null,
-        "score_source": "titre",
+        "score_source": "debut-fin",
         "exact": false,
-        "damage": null,
-        "damage_exact": null,
-        "damage_lu": false,
-        "element": null,
-        "element_source": null
+        "damage": 69872857423653,
+        "damage_exact": false,
+        "damage_lu": true,
+        "damage_images": 1,
+        "element": "water",
+        "element_source": "titre",
+        "hud_rage_count": 70
       }
     ]
   },
