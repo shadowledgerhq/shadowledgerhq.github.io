@@ -35310,10 +35310,13 @@
     "first_seen": "2026-12-28",
     "updated_at": "2026-12-28",
     "last_tri": 1,
-    "status": "en_cours",
+    "status": "rejete",
     "modes": [],
-    "pc_needed": true,
-    "regles": 22
+    "pc_needed": false,
+    "regles": 22,
+    "pc": {
+      "tri2": "fait"
+    }
   },
   "0LQTaE7lQGQ": {
     "week": "2026-12-24",
