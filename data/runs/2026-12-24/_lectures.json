@@ -13357,16 +13357,246 @@
     "damage": null,
     "gate": null,
     "hunter_mode": null,
-    "t": null,
+    "t": 204,
     "stage": null,
     "team": null,
-    "score": 196,
-    "score_source": "titre",
+    "score": null,
+    "score_source": null,
     "exact": false,
     "confidence": "a_verifier",
-    "detail": {},
+    "detail": {
+      "ecran": "combat",
+      "hud_points": null,
+      "chrono_hud": 4.12,
+      "separateur_perdu": false,
+      "hud_rage_count": 70,
+      "elements_hud": [
+        null,
+        null,
+        null
+      ],
+      "t_debut": 190,
+      "t_fin": 204,
+      "elements_hud_par_t": {
+        "190": [
+          null,
+          null,
+          null
+        ],
+        "204": [
+          null,
+          null,
+          null
+        ]
+      }
+    },
     "notes": [
-      "score provisoire (titre) : 196RC"
+      "HUD : Boss Rage Count x70, chrono 4.12"
+    ]
+  },
+  {
+    "video_id": "P3_7P1i-JhY",
+    "channel_id": "UCjHQXaVhgDfEYtZ_FgMhmUw",
+    "channel_title": "Keos",
+    "published_at": "2026-12-28T15:08:56Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 69872857423653,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 220,
+    "stage": "Queen Ant",
+    "team": null,
+    "score": 196,
+    "score_source": "debut-fin",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "damage_exact": true,
+      "play_time": "03:00",
+      "new_record": true,
+      "player_score": 63208621440199,
+      "hunter_ranks": [
+        5274201045118,
+        648269024299,
+        373058720073,
+        332010728927,
+        29815079091,
+        6881385946
+      ],
+      "hunter_ranks_lus": 6,
+      "n_images": 1,
+      "successor_score": null,
+      "successeur_present": false,
+      "gabarits": {
+        "player_score": [
+          8621440199,
+          3208621440199,
+          63208621440199
+        ],
+        "hunter_rank_1": [
+          201045118,
+          27201045118,
+          5274201045118
+        ],
+        "hunter_rank_2": [
+          24299,
+          648269024299,
+          1648269024299
+        ],
+        "hunter_rank_3": [
+          73,
+          1117,
+          8720073,
+          373058720073
+        ],
+        "hunter_rank_4": [
+          728927,
+          332010728927
+        ],
+        "hunter_rank_5": [
+          9815079091,
+          29815079091
+        ],
+        "hunter_rank_6": [
+          881385946,
+          6881385946
+        ],
+        "final_score": [
+          423653,
+          69872857423653
+        ]
+      },
+      "rc_titre": 196,
+      "rc_texte": [
+        196
+      ],
+      "duree_video_s": 307,
+      "votes": {
+        "stage": [
+          [
+            "Queen Ant",
+            1
+          ]
+        ],
+        "final_score": [
+          [
+            69872857423653,
+            1
+          ]
+        ],
+        "rage_count": [
+          [
+            196,
+            1
+          ]
+        ],
+        "play_time": [
+          [
+            "03:00",
+            1
+          ]
+        ],
+        "hunter_rank_1": [
+          [
+            5274201045118,
+            1
+          ]
+        ],
+        "hunter_rank_2": [
+          [
+            848269024299,
+            1
+          ]
+        ],
+        "hunter_rank_3": [
+          [
+            373058720073,
+            1
+          ]
+        ],
+        "hunter_rank_4": [
+          [
+            332010728927,
+            1
+          ]
+        ],
+        "hunter_rank_5": [
+          [
+            9815079091,
+            1
+          ]
+        ],
+        "hunter_rank_6": [
+          [
+            881385946,
+            1
+          ]
+        ]
+      },
+      "rc_images": 1,
+      "final_images": 1,
+      "rc_t": {
+        "196": 220
+      },
+      "sequence": {
+        "rage_count": [
+          [
+            220,
+            196
+          ]
+        ],
+        "final_score": [
+          [
+            220,
+            69872857423653
+          ]
+        ]
+      },
+      "par_t": [
+        [
+          220,
+          {
+            "stage": "Queen Ant",
+            "final_score": 69872857423653,
+            "rage_count": 196,
+            "play_time": "03:00",
+            "hunter_rank_1": 5274201045118,
+            "hunter_rank_2": 848269024299,
+            "hunter_rank_3": 373058720073,
+            "hunter_rank_4": 332010728927,
+            "hunter_rank_5": 9815079091,
+            "hunter_rank_6": 881385946
+          }
+        ]
+      ],
+      "t_debut": 220,
+      "t_fin": 220,
+      "elements_hud_images": [
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ]
+      ],
+      "elements_hud": [],
+      "hud_rage_count": 70
+    },
+    "notes": [
+      "écart OCR zone/image : final_score",
+      "somme exacte par gabarits de chiffres : Final Score 69872857423653 (1 combinaison exacte)",
+      "somme corrigée : Rage Count lu sur une seule image",
+      "contrôle sans Hunter Rank : Rage Count lu sur une seule image",
+      "contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run",
+      "contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score"
     ]
   },
   {
