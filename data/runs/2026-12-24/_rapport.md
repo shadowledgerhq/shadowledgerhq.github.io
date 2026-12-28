@@ -1,18 +1,18 @@
-# Rapport — semaine 2026-12-24 — passage pc-daily — 2026-12-28 08:00 (Paris)
+# Rapport — semaine 2026-12-24 — passage pc-daily — 2026-12-28 08:12 (Paris)
 
 - Top 10 couvert : non (3 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
-- Vidéos traitées ce passage : 2 · en_cours restantes : 20 (dont 9 à traiter par le PC)
+- Vidéos traitées ce passage : 0 · en_cours restantes : 17 (dont 6 à traiter par le PC)
 - Erreurs bloquantes : aucune
-- Lancement : manuel
-- Durée du passage : 11 min
-- Critère de gel n° 3 : 1/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Lancement : planificateur
+- Durée du passage : 0 min
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
-- Sous-titres en attente : 2 avant la règle → 2 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Sous-titres en attente : 9 avant la règle → 3 après (3 inutiles : hors sujet ou score déjà lu ; 3 rejetée(s) sur le titre)
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 - Résumé GB : J69VqzGA8GQ · HS Retro Gaming · Results lu (238-238 s) · 7 RC à vérifier · final_score relu par gabarits de chiffres
 
-- Semaine : 20 en cours (dont 9 pour le PC), 37 terminée(s), 154 rejetée(s)
+- Semaine : 17 en cours (dont 6 pour le PC), 37 terminée(s), 157 rejetée(s)
 - Classements : bot 11, gb 18, poc 3
 
 ## À vérifier (7)
@@ -35,6 +35,6 @@
 - rien
 
 ## Erreurs et alertes
+- 6 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
 - régime prudent (anti-bot récent sur le réseau) : 3 vidéo(s) par passage, appels YouTube espacés de 420 s
-- TAoss9Y0V4o : libellés ko inconnus ou écran Results absent (langue ko gérée) (aucun écran GB reconnu)
-- 20 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- 17 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
