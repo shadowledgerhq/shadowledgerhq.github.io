@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-28 00:20 (Paris)
+# Rapport — semaine 2026-12-24 — passage daily — 2026-12-28 03:18 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -16,7 +16,9 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 - Résumé GB : J69VqzGA8GQ · HS Retro Gaming · Results lu (238-238 s) · 7 RC à vérifier · final_score relu par gabarits de chiffres
 
-- Semaine : 16 en cours (dont 5 pour le PC), 37 terminée(s), 149 rejetée(s)
+- Quota : 1770 unités
+- Ce passage : 2 vidéo(s) nouvelle(s), 0 rejetée(s), 0 score(s) provisoire(s)
+- Semaine : 18 en cours (dont 7 pour le PC), 37 terminée(s), 149 rejetée(s)
 - Classements : bot 11, gb 18, poc 3
 
 ## À vérifier (7)
@@ -39,4 +41,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- requête « 俺アラ ギルドボス » : API search HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
