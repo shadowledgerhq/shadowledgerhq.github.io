@@ -648,6 +648,21 @@ def balayer_palier(vid, meta, outils, config, chemin, tmp, duree_s, langs, journ
                 n += n2
                 lectures += ls + suite
         Path(png).unlink(missing_ok=True)
+    # 28/12 (-30o59czVGs) : écran Results affiché dans la dernière seconde seulement, passé entre deux images du pas de 3 s : fin relue à 1 image/s
+    if not trouves and (fin is None or horloge() <= fin):
+        debut = max(0, int(duree_s) - 12)
+        for t, png in outils.images(chemin, [(debut, int(duree_s) - debut + 2, 1)], tmp, prefixe="bpf_"):
+            if not any(0 <= t - x <= 10 for x in trouves):
+                n += 1
+                texte = _ocr_image(outils, png, langs, cfg, st)
+                if ocr_ecrans.detecter(texte) == "poc_palier":
+                    trouves.append(t)
+                    _garder(ocr_debug, vid, "balayage", t, texte, png)
+                    ls = ocr_ecrans.lectures_depuis_texte(texte, meta, config, source, t, lire_palier(outils, png, config, texte, st, journal))
+                    suite, n2 = lire_palier_suite(vid, meta, outils, config, chemin, tmp, t, duree_s, langs, journal, ocr_debug, source, deja=ls)
+                    n += n2
+                    lectures += ls + suite
+            Path(png).unlink(missing_ok=True)
     journal(f"  balayage POC (1 image / {pas} s) : {n} image(s), écran(s) de palier : {', '.join(f'{t} s' for t in trouves) or 'aucun'}")
     return lectures, n, trouves
 

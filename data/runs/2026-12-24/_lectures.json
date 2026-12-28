@@ -7408,17 +7408,17 @@
     "team": null,
     "score": 23.93,
     "score_source": "video-complete",
-    "exact": false,
-    "confidence": "a_verifier",
+    "exact": true,
+    "confidence": "sur",
     "detail": {
       "phases": [
         9.104,
         17.258,
         23.93
       ],
-      "play_time": null,
+      "play_time": 23,
       "v27": true,
-      "v27_sur": false,
+      "v27_sur": true,
       "par_t": [
         40,
         43,
@@ -7429,8 +7429,7 @@
       ]
     },
     "notes": [
-      "boss non contrôlé",
-      "BOT ja : temps de jeu non lu"
+      "boss non contrôlé"
     ]
   },
   {
@@ -11096,17 +11095,17 @@
     "team": null,
     "score": 48.583,
     "score_source": "video-complete",
-    "exact": false,
-    "confidence": "a_verifier",
+    "exact": true,
+    "confidence": "sur",
     "detail": {
       "phases": [
         14.659,
         36.481,
         48.583
       ],
-      "play_time": null,
+      "play_time": 48,
       "v27": true,
-      "v27_sur": false,
+      "v27_sur": true,
       "par_t": [
         70,
         75
@@ -11114,53 +11113,7 @@
     },
     "notes": [
       "boss non contrôlé",
-      "BOT ja : temps de jeu non lu"
-    ]
-  },
-  {
-    "video_id": "-gfBYccCV88",
-    "channel_id": "UCzNMf1d2UPomOCzckYG_hfA",
-    "channel_title": "T",
-    "published_at": "2026-12-26T22:10:30Z",
-    "lang": "ja",
-    "mode": "bot",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 76,
-    "stage": null,
-    "team": null,
-    "score": 36.481,
-    "score_source": "video-complete",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "phases": [
-        14.659,
-        36.481
-      ],
-      "play_time": null,
-      "v27": true,
-      "v27_sur": false,
-      "par_t": [
-        76,
-        77,
-        78,
-        79,
-        80,
-        81,
-        82
-      ],
-      "borne_basse": 36.481,
-      "sans_score": true
-    },
-    "notes": [
-      "boss non contrôlé",
-      "BOT ja : temps de jeu non lu",
-      "phases incomplètes (2/3) : borne basse 36.481"
+      "lectures instables du même run écartées"
     ]
   },
   {
@@ -12274,7 +12227,7 @@
     "t": 238,
     "stage": "Queen Ant",
     "team": null,
-    "score": 7,
+    "score": 27,
     "score_source": "video-complete",
     "exact": false,
     "confidence": "a_verifier",
@@ -12323,7 +12276,7 @@
         "stage": [
           [
             "Queen Ant",
-            2
+            3
           ]
         ],
         "player_score": [
@@ -12340,7 +12293,7 @@
         ],
         "rage_count": [
           [
-            7,
+            27,
             2
           ]
         ],
@@ -12378,17 +12331,17 @@
       "rc_images": 2,
       "final_images": 2,
       "rc_t": {
-        "7": 238
+        "27": 238
       },
       "sequence": {
         "rage_count": [
           [
             238,
-            7
+            27
           ],
           [
             239,
-            7
+            27
           ]
         ],
         "final_score": [
@@ -12412,9 +12365,10 @@
         [
           238,
           {
+            "stage": "Queen Ant",
             "player_score": 684659131,
             "final_score": 3899023682,
-            "rage_count": 7,
+            "rage_count": 27,
             "play_time": "03:00",
             "hunter_rank_1": 2840556,
             "hunter_rank_4": 440006074,
@@ -12428,7 +12382,7 @@
             "stage": "Queen Ant",
             "player_score": 684659131,
             "final_score": 3899023682,
-            "rage_count": 7,
+            "rage_count": 27,
             "play_time": "03:00",
             "hunter_rank_4": 440006074,
             "hunter_rank_5": 295109219,
@@ -12515,6 +12469,7 @@
     },
     "notes": [
       "final_score relu par gabarits de chiffres",
+      "rage_count relu par gabarits de chiffres",
       "lecture fusionnée (3 images)",
       "contrôle sans Hunter Rank : Hunter Rank lus non décroissants"
     ]

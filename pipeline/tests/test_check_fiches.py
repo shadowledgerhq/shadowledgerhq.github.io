@@ -38,10 +38,10 @@ def test_violet_tenebres_n_est_plus_lu_eau():
 
 
 def test_element_non_calibre_jamais_rendu():
-    assert "water" in CFG["non_calibres"]
     from PIL import Image
-    bleu = Image.new("RGB", (1280, 720), (40, 110, 230))          # teinte ≈ 217° : plage water théorique
-    assert elements_hud.lire_losanges(bleu, CFG) == [None] * 3
+    bleu = Image.new("RGB", (1280, 720), (40, 110, 230))          # teinte ≈ 218°
+    assert elements_hud.lire_losanges(bleu, {**CFG, "non_calibres": ["water"]}) == [None] * 3
+    assert elements_hud.lire_losanges(bleu, CFG) == ["water"] * 3      # 28/12 : Eau calibrée sur image réelle (gddIP437qdg)
 
 
 def test_fiches_du_depot_propres():

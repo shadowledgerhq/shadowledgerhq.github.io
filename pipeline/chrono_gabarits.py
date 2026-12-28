@@ -263,6 +263,26 @@ def _ligne_surlignee(img, bandeau):
     return -PAS_LIGNES if haut >= 30 and bas == 0 else 0
 
 
+def _temps_rentre(img, zones):
+    """28/12 (c6DKmn9HJM0, téléphone 1920x888) : sur un écran large à encoche, le bord DROIT est rentré lui aussi (≈ 0,18 hauteur), le temps de jeu n'est
+    pas collé au bord. Zone glissée vers la gauche ; la valeur n'est retenue que si toutes les positions lisibles disent la même chose (le contrôle
+    « temps de jeu = dernière phase » s'applique ensuite, inchangé)."""
+    H, W = img.shape[:2]
+    if W / H <= RATIO + 0.02:
+        return []
+    x, y, l, h = zones["temps_jeu"]
+    lus = []
+    for k in range(1, 25):
+        z = [x - k * 0.01 * H / W, y, l, h]
+        lu = lire_zone(img, z, (2, 2))
+        if lu:
+            lus.append((lu, z))
+    if not lus or len({v[0] for v, _ in lus}) != 1:
+        return []
+    zones["temps_jeu"] = lus[len(lus) // 2][1]
+    return lus[len(lus) // 2][0]
+
+
 def lire_image(png, config):
     """{"zones": …, "phases": [[lectures par vue] × 3], "temps_jeu": [...], "bandeau": [...]} ou None."""
     cv2, _ = chiffres_gb._cv()
@@ -276,8 +296,11 @@ def lire_image(png, config):
         dy = _ligne_surlignee(img, zones["bandeau"])
         if dy:
             zones["bandeau"] = [zones["bandeau"][0], round(zones["bandeau"][1] + dy, 4), *zones["bandeau"][2:]]
+        temps = lire_zone(img, zones["temps_jeu"], (2, 2))
+        if not temps:
+            temps = _temps_rentre(img, zones)
         return {"zones": zones, "phases": [lire_zone(img, z) for z in zones["phases"]],
-                "temps_jeu": lire_zone(img, zones["temps_jeu"], (2, 2)), "bandeau": lire_zone(img, zones["bandeau"])}
+                "temps_jeu": temps, "bandeau": lire_zone(img, zones["bandeau"])}
     except Exception:
         return None
 

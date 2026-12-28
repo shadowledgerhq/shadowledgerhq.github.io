@@ -156,6 +156,45 @@
     ]
   },
   {
+    "run_id": "bot-2026-12-24-c6DKmn9HJM0",
+    "week": "2026-12-24",
+    "mode": "bot",
+    "channel_id": "UCpZghIB4XlahSHHidbFN0tA",
+    "player": "PADWAE",
+    "channel": "PADWAE",
+    "video_id": "c6DKmn9HJM0",
+    "video_ids": [
+      "c6DKmn9HJM0"
+    ],
+    "published_at": "2026-12-26T07:59:17+01:00",
+    "lang": "ko",
+    "score": {
+      "total": 23.93,
+      "runs": [
+        23.93
+      ],
+      "unit": "seconds"
+    },
+    "score_source": "video-complete",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 5,
+    "notes": "boss non contrôlé",
+    "bot_season_week": null,
+    "player_ingame": null,
+    "runs_detail": [
+      {
+        "video_id": "c6DKmn9HJM0",
+        "published_at": "2026-12-26T07:59:17+01:00",
+        "t": 40,
+        "stage": null,
+        "team": null,
+        "score_source": "video-complete",
+        "exact": true
+      }
+    ]
+  },
+  {
     "run_id": "bot-2026-12-24-Rq2FuYFvhEo",
     "week": "2026-12-24",
     "mode": "bot",
@@ -178,7 +217,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 5,
+    "rank": 6,
     "notes": "boss non contrôlé",
     "bot_season_week": null,
     "player_ingame": null,
@@ -217,7 +256,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 6,
+    "rank": 7,
     "notes": "boss non contrôlé",
     "bot_season_week": null,
     "player_ingame": null,
@@ -256,7 +295,7 @@
     "score_source": "video-complete",
     "exact": true,
     "confidence": "sur",
-    "rank": 7,
+    "rank": 8,
     "notes": "boss non contrôlé; run lue sur le HUD de fin (3 images) = record affiché 27.403 + écart; écart titre/écran : titre 33.0",
     "bot_season_week": null,
     "player_ingame": null,
@@ -265,6 +304,45 @@
         "video_id": "vr_GWhoQ3NU",
         "published_at": "2026-12-25T00:15:26+01:00",
         "t": 376,
+        "stage": null,
+        "team": null,
+        "score_source": "video-complete",
+        "exact": true
+      }
+    ]
+  },
+  {
+    "run_id": "bot-2026-12-24--gfBYccCV88",
+    "week": "2026-12-24",
+    "mode": "bot",
+    "channel_id": "UCzNMf1d2UPomOCzckYG_hfA",
+    "player": "T",
+    "channel": "T",
+    "video_id": "-gfBYccCV88",
+    "video_ids": [
+      "-gfBYccCV88"
+    ],
+    "published_at": "2026-12-26T23:10:30+01:00",
+    "lang": "ja",
+    "score": {
+      "total": 48.583,
+      "runs": [
+        48.583
+      ],
+      "unit": "seconds"
+    },
+    "score_source": "video-complete",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 9,
+    "notes": "boss non contrôlé; lectures instables du même run écartées",
+    "bot_season_week": null,
+    "player_ingame": null,
+    "runs_detail": [
+      {
+        "video_id": "-gfBYccCV88",
+        "published_at": "2026-12-26T23:10:30+01:00",
+        "t": 70,
         "stage": null,
         "team": null,
         "score_source": "video-complete",
@@ -295,7 +373,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 8,
+    "rank": 10,
     "notes": "boss non contrôlé",
     "bot_season_week": null,
     "player_ingame": null,
@@ -308,45 +386,6 @@
         "team": null,
         "score_source": "debut-fin",
         "exact": true
-      }
-    ]
-  },
-  {
-    "run_id": "bot-2026-12-24-c6DKmn9HJM0",
-    "week": "2026-12-24",
-    "mode": "bot",
-    "channel_id": "UCpZghIB4XlahSHHidbFN0tA",
-    "player": "PADWAE",
-    "channel": "PADWAE",
-    "video_id": "c6DKmn9HJM0",
-    "video_ids": [
-      "c6DKmn9HJM0"
-    ],
-    "published_at": "2026-12-26T07:59:17+01:00",
-    "lang": "ko",
-    "score": {
-      "total": 23.93,
-      "runs": [
-        23.93
-      ],
-      "unit": "seconds"
-    },
-    "score_source": "video-complete",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "boss non contrôlé; BOT ja : temps de jeu non lu",
-    "bot_season_week": null,
-    "player_ingame": null,
-    "runs_detail": [
-      {
-        "video_id": "c6DKmn9HJM0",
-        "published_at": "2026-12-26T07:59:17+01:00",
-        "t": 40,
-        "stage": null,
-        "team": null,
-        "score_source": "video-complete",
-        "exact": false
       }
     ]
   },
@@ -385,45 +424,6 @@
         "stage": null,
         "team": null,
         "score_source": "debut-fin",
-        "exact": false
-      }
-    ]
-  },
-  {
-    "run_id": "bot-2026-12-24--gfBYccCV88",
-    "week": "2026-12-24",
-    "mode": "bot",
-    "channel_id": "UCzNMf1d2UPomOCzckYG_hfA",
-    "player": "T",
-    "channel": "T",
-    "video_id": "-gfBYccCV88",
-    "video_ids": [
-      "-gfBYccCV88"
-    ],
-    "published_at": "2026-12-26T23:10:30+01:00",
-    "lang": "ja",
-    "score": {
-      "total": 48.583,
-      "runs": [
-        48.583
-      ],
-      "unit": "seconds"
-    },
-    "score_source": "video-complete",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "boss non contrôlé; BOT ja : temps de jeu non lu",
-    "bot_season_week": null,
-    "player_ingame": null,
-    "runs_detail": [
-      {
-        "video_id": "-gfBYccCV88",
-        "published_at": "2026-12-26T23:10:30+01:00",
-        "t": 70,
-        "stage": null,
-        "team": null,
-        "score_source": "video-complete",
         "exact": false
       }
     ]

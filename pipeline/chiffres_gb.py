@@ -273,6 +273,15 @@ def lire_compteur(crop_bgr, tpl=None):
                 if any(b[1] - (a[1] + a[3]) > 0.35 * HN for a, b in zip(chaine, chaine[1:])):
                     continue                                   # chiffres éloignés : pas un même nombre
                 trouves.add(int("".join(a[2] for a in chaine)))
+        if len(trouves) != 1:
+            # 28/12 (J69VqzGA8GQ) : écran assombri par le pop-up « Rage Rewards » : « 27 » net à l'œil mais illisible (le fond brun gêne le
+            # seuillage). Dernier recours seulement : on ne garde que les pixels turquoise puis on rétablit le contraste (lecture stricte).
+            teinte = np.minimum(c16[:, :, 0], c16[:, :, 1]) - c16[:, :, 2]
+            v = np.where(teinte > 12, crop_bgr.max(axis=2), 0).astype(np.uint8)
+            if v.max():
+                lu = _compteur_vue(cv2.normalize(v, None, 0, 255, cv2.NORM_MINMAX), tpl)
+                if lu is not None and (not trouves or lu in trouves):      # jamais contre les deux autres vues
+                    return [lu]
         return sorted(trouves) if len(trouves) == 1 else []
     except Exception:
         return []

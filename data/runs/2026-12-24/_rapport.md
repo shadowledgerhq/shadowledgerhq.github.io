@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-28 08:31 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-28 08:47 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -19,14 +19,11 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Semaine : 17 en cours (dont 5 pour le PC), 37 terminée(s), 157 rejetée(s)
 - Classements : bot 11, gb 18, poc 3
 
-## À vérifier (7)
+## À vérifier (4)
 - poc · HS Retro Gaming · 4600000 · -30o59czVGs · palier et % du titre
-- gb · Arise Nexus · 199 · gddIP437qdg · écart OCR zone/image : player_score; final_score relu par gabarits de chiffres; rage_count relu par gabarits de chiffres; écart OCR zone/image : rage_count; Final Score implausible écarté : 80134385953423; somme exacte par gabarits de chiffres : Final Score 80134385953423 (1 combinaison exacte); lecture fusionnée (7 images); RC cohérent avec les dégâts (attendu ≈ 199); groupe 1 d'après le Personal Record (RC égal); élément du titre contredit par l'écran; autre semaine probable : élément fire hors des faiblesses du boss (dark / water); une seule run
 - gb · Zefir  · 172 · NegKacCDl98 · final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 17504986484720 (1 combinaison exacte); lecture fusionnée (7 images); boss non contrôlé; RC cohérent avec les dégâts (attendu ≈ 172); groupes inconnus : 2e run non additionnée (172, NM4usogdiw4); une seule run; à vérifier : élément de la run non identifié
-- gb · HS Retro Gaming · 7 · J69VqzGA8GQ · final_score relu par gabarits de chiffres; lecture fusionnée (3 images); contrôle sans Hunter Rank : Hunter Rank lus non décroissants; une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (titre : Vent / Ténèbres)
-- bot · PADWAE · 23.93 · c6DKmn9HJM0 · boss non contrôlé; BOT ja : temps de jeu non lu
+- gb · HS Retro Gaming · 27 · J69VqzGA8GQ · final_score relu par gabarits de chiffres; rage_count relu par gabarits de chiffres; lecture fusionnée (3 images); contrôle sans Hunter Rank : Hunter Rank lus non décroissants; une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (titre : Vent / Ténèbres)
 - bot · MOBgame · 32.308 · 9DAtNY4QVw0 · boss non contrôlé; temps instable (animation ?)
-- bot · T · 48.583 · -gfBYccCV88 · boss non contrôlé; BOT ja : temps de jeu non lu
 
 ## Alertes boss
 - bot : boss non contrôlé (< 3 vidéos)

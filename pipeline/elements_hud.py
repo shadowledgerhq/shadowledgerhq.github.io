@@ -69,6 +69,8 @@ def element_de_la_run(images, mini_losanges=2, mini_images=2):
     if not c:
         return None
     (el, n), *reste = c.most_common()
-    if reste and reste[0][1] >= n:
+    # 28/12 (gddIP437qdg, équipe mixte Feu + Eau + Ténèbres) : « Feu » gagnait à une image près (16 contre 15). Une vraie majorité d'équipe
+    # (2 losanges sur 3) donne 2 fois plus de voix : en dessous de 1,5 fois le second, aucun élément majoritaire.
+    if reste and n < 1.5 * reste[0][1]:
         return None
     return el if n >= mini_losanges and sum(1 for im in images if el in (im or [])) >= mini_images else None

@@ -123,3 +123,54 @@ def test_bot_ecran_ipad_4_3_japonais_lu():
             lu = chrono_gabarits.lire_image(f, CONFIG)
             assert lu and [v[0] for v in lu["phases"]] == ["00:03.732", "00:07.390", "00:13.786"]
             assert lu["bandeau"][0] == "00:13.786" and lu["temps_jeu"][0] == "00:13"
+
+
+def test_hud_equipe_mixte_feu_eau_tenebres():
+    """28/12 (gddIP437qdg) : la goutte « Eau » n'était pas reconnue et « Feu » gagnait à une image près sur une équipe mixte."""
+    import elements_hud
+    lu = elements_hud.lire_losanges(OCR / "gddIP437qdg_tri4_120_gb_combat_incertain.jpg", CONFIG["elements_hud"])
+    assert lu == ["fire", "water", "dark"]
+    assert elements_hud.element_de_la_run([["fire", None, "dark"]] * 15 + [["fire", None, None]]) is None
+    assert elements_hud.element_de_la_run([["dark", "dark", "fire"]] * 4) == "dark"
+
+
+def test_rage_count_assombri_par_le_popup_rage_rewards():
+    """28/12 (J69VqzGA8GQ) : « 27 » net à l'œil sous le pop-up, lu « 7 »."""
+    import chiffres_gb
+    for t in (238, 239):
+        f = OCR / f"J69VqzGA8GQ_recherche_{t}_gb_results_partiel.jpg"
+        assert chiffres_gb.candidat_rage_count(f, CONFIG) is None or chiffres_gb.candidat_rage_count(f, CONFIG) == 27
+        x, y, l, h = CONFIG["gb"]["zones"]["rage"]
+        im = cv2.imread(str(f))
+        assert chiffres_gb.lire_compteur(im[int(y * im.shape[0]):int((y + h) * im.shape[0]), int(x * im.shape[1]):int((x + l) * im.shape[1])]) == [27]
+
+
+@pytest.mark.parametrize("image,temps", [("c6DKmn9HJM0_recherche_45_bot.jpg", "00:23"), ("-gfBYccCV88_tri4_70_bot.jpg", "00:48")])
+def test_temps_de_jeu_sur_telephone_a_bord_droit_rentre(image, temps):
+    """28/12 : téléphone à encoche, le temps de jeu n'est pas collé au bord droit : zone vide, donc jamais « sûr »."""
+    import chrono_gabarits
+    lu = chrono_gabarits.lire_image(OCR / image, CONFIG)
+    assert lu["temps_jeu"][0] == temps
+
+
+def test_balayage_poc_relit_la_fin_a_une_image_par_seconde(tmp_path, monkeypatch):
+    """28/12 (-30o59czVGs) : Results affiché dans la dernière seconde, passé entre deux images du pas de 3 s."""
+    import ocr_ecrans, pc_lecture
+    demandes = []
+
+    class Outils:
+        def images(self, chemin, plages, tmp, prefixe=""):
+            debut, longueur, pas = plages[0]
+            demandes.append((debut, longueur, pas))
+            for t in range(debut, debut + longueur, pas):
+                f = tmp_path / f"{prefixe}{t}.png"
+                f.write_text(str(t))
+                yield t, str(f)
+
+    monkeypatch.setattr(pc_lecture, "_ocr_image", lambda o, png, *a, **k: Path(png).read_text() if Path(png).exists() else "")
+    monkeypatch.setattr(ocr_ecrans, "detecter", lambda texte: "poc_palier" if texte == "178" else None)
+    monkeypatch.setattr(ocr_ecrans, "lectures_depuis_texte", lambda *a, **k: ["lu"])
+    monkeypatch.setattr(pc_lecture, "lire_palier", lambda *a, **k: None)
+    monkeypatch.setattr(pc_lecture, "lire_palier_suite", lambda *a, **k: ([], 0))
+    lectures, _, trouves = pc_lecture.balayer_palier("v", {}, Outils(), CONFIG, "v.mp4", tmp_path, 178.9, "eng", lambda m: None, False, "video-complete")
+    assert trouves == [178] and lectures == ["lu"] and demandes[-1] == (166, 14, 1)
