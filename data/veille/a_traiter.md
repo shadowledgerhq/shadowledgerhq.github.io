@@ -1,6 +1,7 @@
 # Veille Netmarble : notes à traiter
 Ligne supprimée une fois la note intégrée à `patches.json`.
 
+- 2026-12-28 · **slagate.com** · [GUILD BOSS TEAM WATER | RC 200 + Updated 3 seconds ago View guide →](https://www.slagate.com/bdg/66) — à vérifier (source : slagate.com)
 - 2026-12-25 · **Notices** · date non lue (à vérifier), vue le 2026-12-25 · [Notice Regarding an Issue with Weekly Settlement Rewards for Certain Content](https://forum.netmarble.com/slv_en/view/32/111998) — à traiter (discussion 9)
 - 2026-12-24 · **Notices** · date non lue (à vérifier), vue le 2026-12-24 · [12/24 (Thu) data Patch Notice (Completed)](https://forum.netmarble.com/slv_en/view/32/111971) — à traiter (discussion 9)
 - 2026-12-23 · **Developer Notes** · date non lue (à vérifier), vue le 2026-12-23 · [Developer Note: Follow-Up on the December Update](https://forum.netmarble.com/slv_en/view/13/111927) — à traiter (discussion 9)
