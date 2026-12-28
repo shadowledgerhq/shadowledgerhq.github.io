@@ -21,11 +21,12 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Semaine : 23 en cours (dont 10 pour le PC), 39 terminée(s), 176 rejetée(s)
 - Classements : bot 11, gb 20, poc 3
 
-## À vérifier (5)
+## À vérifier (6)
 - gb · Keos · 196 · P3_7P1i-JhY · score provisoire (titre) : 196RC; une seule run trouvée
 - gb · Zefir  · 172 · NegKacCDl98 · final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 17504986484720 (1 combinaison exacte); lecture fusionnée (7 images); boss non contrôlé; RC cohérent avec les dégâts (attendu ≈ 172); groupes inconnus : 2e run non additionnée (172, NM4usogdiw4); une seule run; à vérifier : élément de la run non identifié
 - gb · HS Retro Gaming · 27 · J69VqzGA8GQ · rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; lecture fusionnée (4 images); conflit de lecture : hunter_rank_1; une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (titre : Vent / Ténèbres)
 - poc · HS Retro Gaming · 4596449 · -30o59czVGs · palier : lu sur une seule image ou lectures différentes (animation ?)
+- bot · Adam_777 · 23.0 · z9j7E0hmiWc · score provisoire (titre) : 23s; chrono incomplet : rang prudent; boss non contrôlé
 - bot · MOBgame · 32.308 · 9DAtNY4QVw0 · boss non contrôlé; temps instable (animation ?)
 
 ## Alertes boss
