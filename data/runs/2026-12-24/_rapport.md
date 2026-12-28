@@ -18,7 +18,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : YFAQDYEVyd8 · LATOYA Gaming · Results lu (533-603 s) · 387 RC sûr · groupe 1 · dark
 - Résumé GB : 2r9BCGC29lU · aucun Results lu · pas classée
 
-- Semaine : 17 en cours (dont 1 pour le PC), 41 terminée(s), 182 rejetée(s)
+- Semaine : 16 en cours (dont 0 pour le PC), 41 terminée(s), 183 rejetée(s)
 - Classements : bot 12, gb 20, poc 3
 
 ## À vérifier (4)
