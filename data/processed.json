@@ -35133,14 +35133,44 @@
     "published_at": "2026-12-28T06:42:49Z",
     "first_seen": "2026-12-28",
     "updated_at": "2026-12-28",
-    "last_tri": 1,
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "gb",
       "poc"
     ],
-    "pc_needed": true,
-    "regles": 22
+    "pc_needed": false,
+    "regles": 22,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "ecran_jeu": true,
+      "hud_suite": [],
+      "bot_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "results_vides": [
+        [
+          128,
+          158
+        ],
+        [
+          399,
+          429
+        ]
+      ],
+      "fin_dense": true,
+      "balayage": true,
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-28",
+      "balayage_poc": true,
+      "tri4": "fait",
+      "libelles_inconnus": "en"
+    }
   },
   "NaQUVaHAHUc": {
     "week": "2026-12-24",
