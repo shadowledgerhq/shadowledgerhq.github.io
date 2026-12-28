@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-28 17:08 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-28 18:03 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -18,7 +18,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : YFAQDYEVyd8 · LATOYA Gaming · Results lu (533-603 s) · 387 RC sûr · groupe 1 · dark
 - Résumé GB : 2r9BCGC29lU · aucun Results lu · pas classée
 
-- Semaine : 24 en cours (dont 11 pour le PC), 39 terminée(s), 175 rejetée(s)
+- Semaine : 23 en cours (dont 10 pour le PC), 39 terminée(s), 176 rejetée(s)
 - Classements : bot 11, gb 20, poc 3
 
 ## À vérifier (5)
