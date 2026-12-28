@@ -1,4 +1,8 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-28 16:14 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-28 16:17 (Paris)
+
+Dernier passage du PC (`_rapport_pc.md`, recopié) :
+
+## Passage pc-daily — 2026-12-28 16:10 (Paris)
 
 - Top 10 couvert : oui (0 vidéo candidate au top 10 restante)
 - **Passage complet : oui**
@@ -14,7 +18,7 @@
 - Résumé GB : YFAQDYEVyd8 · LATOYA Gaming · Results lu (533-603 s) · 387 RC sûr · groupe 1 · dark
 - Résumé GB : 2r9BCGC29lU · aucun Results lu · pas classée
 
-- Semaine : 15 en cours (dont 2 pour le PC), 39 terminée(s), 173 rejetée(s)
+- Semaine : 13 en cours (dont 0 pour le PC), 39 terminée(s), 175 rejetée(s)
 - Classements : bot 11, gb 19, poc 3
 
 ## À vérifier (4)
@@ -34,6 +38,4 @@
 - rien
 
 ## Erreurs et alertes
-- régime prudent (anti-bot récent sur le réseau) : 3 vidéo(s) par passage, appels YouTube espacés de 420 s
-- filtre avant téléchargement : 3 vidéo(s) sans mode ni score rejetée(s) sans téléchargement (opfrZe7KoyQ, PM8ai7GKrmc, 0LQTaE7lQGQ)
-- 13 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- rien
