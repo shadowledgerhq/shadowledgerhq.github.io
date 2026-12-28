@@ -909,7 +909,7 @@
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; lecture fusionnée (3 images); contrôle sans Hunter Rank : Hunter Rank lus non décroissants; une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (titre : Vent / Ténèbres)",
+    "notes": "rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; lecture fusionnée (4 images); conflit de lecture : hunter_rank_1; une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (titre : Vent / Ténèbres)",
     "runs_detail": [
       {
         "video_id": "J69VqzGA8GQ",
@@ -922,7 +922,7 @@
         "damage": 3899023682,
         "damage_exact": true,
         "damage_lu": true,
-        "damage_images": 2,
+        "damage_images": 3,
         "element": null,
         "element_source": null,
         "hud_rage_count": 19
