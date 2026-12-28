@@ -1,18 +1,14 @@
 # Rapport — semaine 2026-12-24 — passage classement — 2026-12-28 16:14 (Paris)
 
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
-
-## Passage pc-daily — 2026-12-28 16:00 (Paris)
-
-- Top 10 couvert : non (1 vidéo candidate au top 10 restante)
-- **Passage complet : non** (vidéos restantes à traiter)
-- Vidéos traitées ce passage : 2 · en_cours restantes : 16 (dont 3 à traiter par le PC)
+- Top 10 couvert : oui (0 vidéo candidate au top 10 restante)
+- **Passage complet : oui**
+- Vidéos traitées ce passage : 0 · en_cours restantes : 13 (dont 0 à traiter par le PC)
 - Erreurs bloquantes : aucune
-- Lancement : manuel
-- Durée du passage : 9 min
-- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Lancement : planificateur
+- Durée du passage : 1 min
+- Critère de gel n° 3 : 1/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : 4O-ugDVfWgE 0.9 min → 18 s
-- Sous-titres en attente : 2 avant la règle → 2 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Sous-titres en attente : 3 avant la règle → 0 après (3 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 - Résumé GB : J69VqzGA8GQ · HS Retro Gaming · Results lu (238-238 s) · 27 RC à vérifier · rage_count relu par gabarits de chiffres
 - Résumé GB : YFAQDYEVyd8 · LATOYA Gaming · Results lu (533-603 s) · 387 RC sûr · groupe 1 · dark
@@ -38,4 +34,6 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- régime prudent (anti-bot récent sur le réseau) : 3 vidéo(s) par passage, appels YouTube espacés de 420 s
+- filtre avant téléchargement : 3 vidéo(s) sans mode ni score rejetée(s) sans téléchargement (opfrZe7KoyQ, PM8ai7GKrmc, 0LQTaE7lQGQ)
+- 13 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])

@@ -430,3 +430,20 @@ Un bloc par passage PC, le plus récent en bas, jamais effacé. Le passage GitHu
 - Résumé GB : J69VqzGA8GQ · HS Retro Gaming · Results lu (238-238 s) · 27 RC à vérifier · rage_count relu par gabarits de chiffres
 - Résumé GB : YFAQDYEVyd8 · LATOYA Gaming · Results lu (533-603 s) · 387 RC sûr · groupe 1 · dark
 - Résumé GB : 2r9BCGC29lU · aucun Results lu · pas classée
+
+<!-- passage-pc pc-daily 2026-12-28T15:10:31.727137+00:00 -->
+## Passage pc-daily — 2026-12-28 16:10 (Paris)
+
+- Top 10 couvert : oui (0 vidéo candidate au top 10 restante)
+- **Passage complet : oui**
+- Vidéos traitées ce passage : 0 · en_cours restantes : 13 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : aucune
+- Lancement : planificateur
+- Durée du passage : 1 min
+- Critère de gel n° 3 : 1/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : 4O-ugDVfWgE 0.9 min → 18 s
+- Sous-titres en attente : 3 avant la règle → 0 après (3 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
+- Résumé GB : J69VqzGA8GQ · HS Retro Gaming · Results lu (238-238 s) · 27 RC à vérifier · rage_count relu par gabarits de chiffres
+- Résumé GB : YFAQDYEVyd8 · LATOYA Gaming · Results lu (533-603 s) · 387 RC sûr · groupe 1 · dark
+- Résumé GB : 2r9BCGC29lU · aucun Results lu · pas classée
