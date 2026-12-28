@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-28 08:54 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-28 08:58 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -22,7 +22,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 ## À vérifier (4)
 - poc · HS Retro Gaming · 4600000 · -30o59czVGs · palier et % du titre
 - gb · Zefir  · 172 · NegKacCDl98 · final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 17504986484720 (1 combinaison exacte); lecture fusionnée (7 images); boss non contrôlé; RC cohérent avec les dégâts (attendu ≈ 172); groupes inconnus : 2e run non additionnée (172, NM4usogdiw4); une seule run; à vérifier : élément de la run non identifié
-- gb · HS Retro Gaming · 27 · J69VqzGA8GQ · final_score relu par gabarits de chiffres; rage_count relu par gabarits de chiffres; lecture fusionnée (3 images); contrôle sans Hunter Rank : Hunter Rank lus non décroissants; une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (titre : Vent / Ténèbres)
+- gb · HS Retro Gaming · 27 · J69VqzGA8GQ · rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; lecture fusionnée (3 images); contrôle sans Hunter Rank : Hunter Rank lus non décroissants; une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (titre : Vent / Ténèbres)
 - bot · MOBgame · 32.308 · 9DAtNY4QVw0 · boss non contrôlé; temps instable (animation ?)
 
 ## Alertes boss
