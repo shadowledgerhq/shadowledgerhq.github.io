@@ -13065,7 +13065,7 @@
       "separateur_perdu": false,
       "hud_rage_count": 19,
       "elements_hud": [
-        null,
+        "water",
         "wind",
         "light"
       ],
@@ -13073,27 +13073,27 @@
       "t_fin": 226,
       "elements_hud_par_t": {
         "80": [
-          null,
+          "water",
           "wind",
           "light"
         ],
         "110": [
-          null,
+          "water",
           "wind",
           "light"
         ],
         "120": [
-          null,
+          "water",
           "wind",
           "light"
         ],
         "200": [
-          null,
+          "water",
           "wind",
           "light"
         ],
         "210": [
-          null,
+          "water",
           "wind",
           "light"
         ],
@@ -13103,17 +13103,17 @@
           "dark"
         ],
         "218": [
-          null,
+          "water",
           "wind",
           "light"
         ],
         "222": [
-          null,
+          "water",
           "wind",
           "light"
         ],
         "226": [
-          null,
+          "water",
           "wind",
           "light"
         ]
@@ -13142,21 +13142,21 @@
     "stage": "Queen Ant",
     "team": null,
     "score": 27,
-    "score_source": "video-complete",
+    "score_source": "debut-fin",
     "exact": false,
     "confidence": "a_verifier",
     "detail": {
       "damage_exact": true,
       "play_time": "03:00",
-      "new_record": false,
+      "new_record": true,
       "player_score": 684659131,
       "hunter_ranks": [
-        2840556,
+        202840556,
         null,
         null,
         440006074,
         295109219,
-        192549664
+        192543664
       ],
       "hunter_ranks_lus": 4,
       "n_images": 3,
@@ -13173,19 +13173,23 @@
         ],
         "hunter_rank_4": [
           6074,
-          440006074
+          440006074,
+          440006117
         ],
         "hunter_rank_5": [
           9219,
+          109219,
           295109219
         ],
         "hunter_rank_6": [
+          3664,
           192543664
         ],
         "final_score": [
           3899023682
         ]
       },
+      "duree_video_s": 240,
       "votes": {
         "stage": [
           [
@@ -13219,33 +13223,33 @@
         ],
         "hunter_rank_1": [
           [
-            2840556,
+            202840556,
             1
           ]
         ],
         "hunter_rank_4": [
           [
             440006074,
-            2
+            1
           ]
         ],
         "hunter_rank_5": [
           [
             295109219,
-            2
+            1
           ]
         ],
         "hunter_rank_6": [
           [
-            192549664,
-            2
+            192543664,
+            1
           ]
         ]
       },
       "rc_images": 2,
       "final_images": 2,
       "rc_t": {
-        "27": 238
+        "27": 238.0
       },
       "sequence": {
         "rage_count": [
@@ -13254,7 +13258,7 @@
             27
           ],
           [
-            239,
+            238.5,
             27
           ]
         ],
@@ -13264,50 +13268,46 @@
             3899023682
           ],
           [
-            239,
+            238.5,
             3899023682
           ]
         ]
       },
       "par_t": [
         [
-          237,
-          {
-            "stage": "Queen Ant"
-          }
+          237.0,
+          {}
         ],
         [
           238,
           {
+            "stage": "Queen Ant",
             "player_score": 684659131,
             "final_score": 3899023682,
             "rage_count": 27,
-            "play_time": "03:00",
-            "hunter_rank_1": 2840556,
-            "hunter_rank_4": 440006074,
-            "hunter_rank_5": 295109219,
-            "hunter_rank_6": 192549664
+            "play_time": "03:00"
           }
         ],
         [
-          239,
+          238.5,
           {
             "stage": "Queen Ant",
             "player_score": 684659131,
             "final_score": 3899023682,
             "rage_count": 27,
             "play_time": "03:00",
+            "hunter_rank_1": 202840556,
             "hunter_rank_4": 440006074,
             "hunter_rank_5": 295109219,
-            "hunter_rank_6": 192549664
+            "hunter_rank_6": 192543664
           }
         ]
       ],
-      "t_debut": 237,
-      "t_fin": 239,
+      "t_debut": 237.0,
+      "t_fin": 238.5,
       "elements_hud_images": [
         [
-          null,
+          "water",
           "wind",
           "light"
         ],
@@ -13317,27 +13317,42 @@
           null
         ],
         [
-          null,
+          "water",
           "wind",
           "light"
         ],
         [
-          null,
+          "water",
           "wind",
           "light"
         ],
         [
-          null,
+          "water",
           "wind",
           "light"
         ],
         [
-          null,
+          "water",
           "wind",
           "light"
         ],
         [
-          null,
+          "water",
+          "wind",
+          "light"
+        ],
+        [
+          "water",
+          "wind",
+          "light"
+        ],
+        [
+          "water",
+          "wind",
+          "light"
+        ],
+        [
+          "water",
           "wind",
           "light"
         ],
@@ -13347,34 +13362,51 @@
           "dark"
         ],
         [
-          null,
+          "water",
           "wind",
           "light"
         ],
         [
-          null,
+          "water",
           "wind",
           "light"
         ]
       ],
       "elements_hud": [
+        "water",
         "wind",
         "light",
+        "water",
         "wind",
         "light",
+        "water",
         "wind",
         "light",
+        "water",
         "wind",
         "light",
+        "water",
         "wind",
         "light",
+        "water",
+        "wind",
+        "light",
+        "water",
+        "wind",
+        "light",
+        "water",
+        "wind",
+        "light",
+        "water",
         "wind",
         "light",
         "dark",
         "dark",
         "dark",
+        "water",
         "wind",
         "light",
+        "water",
         "wind",
         "light"
       ],
