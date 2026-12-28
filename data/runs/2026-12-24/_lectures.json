@@ -13623,5 +13623,194 @@
     "notes": [
       "score provisoire (titre) : 23s"
     ]
+  },
+  {
+    "video_id": "DXQoyQsoY7s",
+    "channel_id": "UCsQGWKIzJfROX0bI2rMHmog",
+    "channel_title": "Kage Monarch",
+    "published_at": "2026-12-28T16:00:33Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 20,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat_sans_chrono",
+      "hud_points": 2049503236,
+      "hud_rage_count": 35,
+      "separateur_perdu": false,
+      "elements_hud": [
+        "wind",
+        "wind",
+        "wind"
+      ]
+    },
+    "notes": []
+  },
+  {
+    "video_id": "DXQoyQsoY7s",
+    "channel_id": "UCsQGWKIzJfROX0bI2rMHmog",
+    "channel_title": "Kage Monarch",
+    "published_at": "2026-12-28T16:00:33Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 190,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat",
+      "hud_points": 105618819669,
+      "chrono_hud": 15.61,
+      "separateur_perdu": false,
+      "hud_rage_count": 108,
+      "elements_hud": [
+        "wind",
+        "wind",
+        "wind"
+      ],
+      "t_debut": 60,
+      "t_fin": 420,
+      "elements_hud_par_t": {
+        "60": [
+          "wind",
+          "wind",
+          "wind"
+        ],
+        "90": [
+          "wind",
+          "wind",
+          "wind"
+        ],
+        "150": [
+          "wind",
+          "wind",
+          "wind"
+        ],
+        "180": [
+          "wind",
+          "wind",
+          "wind"
+        ],
+        "190": [
+          "wind",
+          "wind",
+          "wind"
+        ],
+        "270": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "290": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "310": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "360": [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        "420": [
+          "fire",
+          "fire",
+          "fire"
+        ]
+      }
+    },
+    "notes": [
+      "HUD : Boss Rage Count x108, chrono 15.61"
+    ]
+  },
+  {
+    "video_id": "DXQoyQsoY7s",
+    "channel_id": "UCsQGWKIzJfROX0bI2rMHmog",
+    "channel_title": "Kage Monarch",
+    "published_at": "2026-12-28T16:00:33Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 125760000000,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 459,
+    "stage": null,
+    "team": 1,
+    "score": 104,
+    "score_source": "record",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": false,
+      "damage_step": 10000000.0,
+      "total_score": 337702722,
+      "total_score_affiche": 337702722,
+      "total_rage_count": 226,
+      "challenge_count": 2,
+      "time_left": "10h 27m"
+    },
+    "notes": [
+      "écart OCR zone/image : total_rage_count"
+    ]
+  },
+  {
+    "video_id": "DXQoyQsoY7s",
+    "channel_id": "UCsQGWKIzJfROX0bI2rMHmog",
+    "channel_title": "Kage Monarch",
+    "published_at": "2026-12-28T16:00:33Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 459,
+    "stage": null,
+    "team": 2,
+    "score": 122,
+    "score_source": "record",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": false,
+      "damage_step": null,
+      "total_score": 337702722,
+      "total_score_affiche": 337702722,
+      "total_rage_count": 226,
+      "challenge_count": 2,
+      "time_left": "10h 27m"
+    },
+    "notes": [
+      "écart OCR zone/image : total_rage_count"
+    ]
   }
 ]
