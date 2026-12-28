@@ -1,21 +1,20 @@
 {
   "pc": "pc-lycee",
   "role": "renfort",
-  "passage": "2026-12-28T20:00:31Z",
+  "passage": "2026-12-28T20:05:28Z",
   "semaine": "2026-12-24",
   "traitees": 0,
-  "ecartees_sans_mode": 0,
-  "uptime_h": 362.7,
-  "fin": "2026-12-28T20:05:19Z",
-  "passage_paris": "28/12 21:00",
+  "ecartees_sans_mode": 1,
+  "uptime_h": 362.8,
+  "fin": "2026-12-28T20:09:34Z",
+  "passage_paris": "28/12 21:05",
   "alertes": [
-    "disque : 13.0 Go libres (alerte sous 15 Go) ; purge auto : caches pip / yt-dlp : 1 élément(s), 0.00 Go ; hors dépôt : fichier d'échange 11.2 Go, mises à jour Windows 8.1 Go, Firefox 0.2 Go",
-    "INCOHÉRENT : file vue 0 mais 1 vidéo(s) en attente sur le disque du PC (dépôt pas à jour, passage arrêté tôt ou règle de file ?)"
+    "disque : 13.0 Go libres (alerte sous 15 Go) ; hors dépôt : fichier d'échange 11.2 Go, mises à jour Windows 8.1 Go, Firefox 0.2 Go"
   ],
-  "file_vue": 0,
+  "file_vue": 1,
   "verrouillees": 0,
   "laissees": 0,
-  "raison_zero": "INCOHÉRENT : file vue 0 mais 1 vidéo(s) en attente sur le disque du PC (dépôt pas à jour, passage arrêté tôt ou règle de file ?)",
-  "en_attente_disque": 1,
-  "head": "11f42a76"
+  "raison_zero": null,
+  "en_attente_disque": 0,
+  "head": "af87c5c4"
 }
