@@ -13648,31 +13648,6 @@
     ]
   },
   {
-    "video_id": "z9j7E0hmiWc",
-    "channel_id": "UCAso4mN7aT8e4-ppLuFA_0A",
-    "channel_title": "Adam_777",
-    "published_at": "2026-12-28T16:36:10Z",
-    "lang": "en",
-    "mode": "bot",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 23.0,
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {},
-    "notes": [
-      "score provisoire (titre) : 23s"
-    ]
-  },
-  {
     "video_id": "DXQoyQsoY7s",
     "channel_id": "UCsQGWKIzJfROX0bI2rMHmog",
     "channel_title": "Kage Monarch",
@@ -14476,6 +14451,47 @@
       "écart OCR zone/image : rage_count",
       "somme exacte par gabarits de chiffres : Final Score 211939657855 (1 combinaison exacte)",
       "lecture fusionnée (5 images)"
+    ]
+  },
+  {
+    "video_id": "z9j7E0hmiWc",
+    "channel_id": "UCAso4mN7aT8e4-ppLuFA_0A",
+    "channel_title": "Adam_777",
+    "published_at": "2026-12-28T16:36:10Z",
+    "lang": "en",
+    "mode": "bot",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 49,
+    "stage": null,
+    "team": null,
+    "score": 23.63,
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "phases": [
+        8.272,
+        15.857,
+        23.63
+      ],
+      "play_time": 23,
+      "armes_sjw_vides": false,
+      "v27": true,
+      "v27_sur": true,
+      "par_t": [
+        49,
+        51,
+        53
+      ]
+    },
+    "notes": [
+      "boss non contrôlé",
+      "écart titre/écran : titre 23.0"
     ]
   }
 ]
