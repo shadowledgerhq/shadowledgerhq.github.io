@@ -13407,13 +13407,13 @@
     "damage": 69872857423653,
     "gate": null,
     "hunter_mode": null,
-    "t": 220,
+    "t": 219,
     "stage": "Queen Ant",
     "team": null,
     "score": 196,
     "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
+    "exact": true,
+    "confidence": "sur",
     "detail": {
       "damage_exact": true,
       "play_time": "03:00",
@@ -13428,18 +13428,19 @@
         6881385946
       ],
       "hunter_ranks_lus": 6,
-      "n_images": 1,
+      "n_images": 2,
       "successor_score": null,
       "successeur_present": false,
       "gabarits": {
         "player_score": [
           8621440199,
           3208621440199,
-          63208621440199
+          63208621440199,
+          163208621440199
         ],
         "hunter_rank_1": [
+          11045118,
           201045118,
-          27201045118,
           5274201045118
         ],
         "hunter_rank_2": [
@@ -13451,6 +13452,7 @@
           73,
           1117,
           8720073,
+          373051720117,
           373058720073
         ],
         "hunter_rank_4": [
@@ -13458,6 +13460,8 @@
           332010728927
         ],
         "hunter_rank_5": [
+          79091,
+          5079091,
           9815079091,
           29815079091
         ],
@@ -13471,36 +13475,36 @@
         ]
       },
       "rc_titre": 196,
-      "rc_texte": [
-        196
-      ],
-      "duree_video_s": 307,
       "votes": {
         "stage": [
           [
             "Queen Ant",
-            1
+            2
           ]
         ],
         "final_score": [
           [
             69872857423653,
-            1
+            2
           ]
         ],
         "rage_count": [
           [
             196,
-            1
+            2
           ]
         ],
         "play_time": [
           [
             "03:00",
-            1
+            2
           ]
         ],
         "hunter_rank_1": [
+          [
+            5276201045118,
+            1
+          ],
           [
             5274201045118,
             1
@@ -13510,9 +13514,17 @@
           [
             848269024299,
             1
+          ],
+          [
+            648269024299,
+            1
           ]
         ],
         "hunter_rank_3": [
+          [
+            373058720078,
+            1
+          ],
           [
             373058720073,
             1
@@ -13521,35 +13533,57 @@
         "hunter_rank_4": [
           [
             332010728927,
-            1
+            2
           ]
         ],
         "hunter_rank_5": [
           [
             9815079091,
             1
+          ],
+          [
+            29815079091,
+            1
           ]
         ],
         "hunter_rank_6": [
           [
-            881385946,
+            881985946,
+            1
+          ],
+          [
+            6881385946,
+            1
+          ]
+        ],
+        "player_score": [
+          [
+            63208621440199,
             1
           ]
         ]
       },
-      "rc_images": 1,
-      "final_images": 1,
+      "rc_images": 2,
+      "final_images": 2,
       "rc_t": {
-        "196": 220
+        "196": 219
       },
       "sequence": {
         "rage_count": [
+          [
+            219,
+            196
+          ],
           [
             220,
             196
           ]
         ],
         "final_score": [
+          [
+            219,
+            69872857423653
+          ],
           [
             220,
             69872857423653
@@ -13558,22 +13592,38 @@
       },
       "par_t": [
         [
-          220,
+          219,
           {
             "stage": "Queen Ant",
             "final_score": 69872857423653,
             "rage_count": 196,
             "play_time": "03:00",
-            "hunter_rank_1": 5274201045118,
+            "hunter_rank_1": 5276201045118,
             "hunter_rank_2": 848269024299,
-            "hunter_rank_3": 373058720073,
+            "hunter_rank_3": 373058720078,
             "hunter_rank_4": 332010728927,
             "hunter_rank_5": 9815079091,
-            "hunter_rank_6": 881385946
+            "hunter_rank_6": 881985946
+          }
+        ],
+        [
+          220,
+          {
+            "stage": "Queen Ant",
+            "player_score": 63208621440199,
+            "final_score": 69872857423653,
+            "rage_count": 196,
+            "play_time": "03:00",
+            "hunter_rank_1": 5274201045118,
+            "hunter_rank_2": 648269024299,
+            "hunter_rank_3": 373058720073,
+            "hunter_rank_4": 332010728927,
+            "hunter_rank_5": 29815079091,
+            "hunter_rank_6": 6881385946
           }
         ]
       ],
-      "t_debut": 220,
+      "t_debut": 219,
       "t_fin": 220,
       "elements_hud_images": [
         [
@@ -13592,11 +13642,9 @@
     },
     "notes": [
       "écart OCR zone/image : final_score",
+      "final_score relu par gabarits de chiffres",
       "somme exacte par gabarits de chiffres : Final Score 69872857423653 (1 combinaison exacte)",
-      "somme corrigée : Rage Count lu sur une seule image",
-      "contrôle sans Hunter Rank : Rage Count lu sur une seule image",
-      "contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run",
-      "contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score"
+      "lecture fusionnée (2 images)"
     ]
   },
   {
@@ -13770,8 +13818,8 @@
     "detail": {
       "damage_exact": false,
       "damage_step": 10000000.0,
-      "total_score": 337702722,
-      "total_score_affiche": 337702722,
+      "total_score": 337702722111,
+      "total_score_affiche": 337702722111,
       "total_rage_count": 226,
       "challenge_count": 2,
       "time_left": "10h 27m"
@@ -13803,14 +13851,631 @@
     "detail": {
       "damage_exact": false,
       "damage_step": null,
-      "total_score": 337702722,
-      "total_score_affiche": 337702722,
+      "total_score": 337702722111,
+      "total_score_affiche": 337702722111,
       "total_rage_count": 226,
       "challenge_count": 2,
       "time_left": "10h 27m"
     },
     "notes": [
       "écart OCR zone/image : total_rage_count"
+    ]
+  },
+  {
+    "video_id": "DXQoyQsoY7s",
+    "channel_id": "UCsQGWKIzJfROX0bI2rMHmog",
+    "channel_title": "Kage Monarch",
+    "published_at": "2026-12-28T16:00:33Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 125763064256,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 220,
+    "stage": "Giant Statue",
+    "team": null,
+    "score": 104,
+    "score_source": "video-complete",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": true,
+      "play_time": "03:00",
+      "new_record": true,
+      "player_score": 49674097594,
+      "hunter_ranks": [
+        54012869879,
+        936910348,
+        16027105519,
+        3990043428,
+        827777944,
+        294259544
+      ],
+      "hunter_ranks_lus": 6,
+      "n_images": 3,
+      "successor_score": null,
+      "successeur_present": false,
+      "gabarits": {
+        "player_score": [
+          49674097594
+        ],
+        "hunter_rank_1": [
+          69879,
+          54012869879,
+          154012869879
+        ],
+        "hunter_rank_2": [
+          348,
+          936910348,
+          10936910348,
+          110936910348
+        ],
+        "hunter_rank_3": [
+          5519,
+          6027105519,
+          16027105519
+        ],
+        "hunter_rank_4": [
+          43428,
+          3990043428
+        ],
+        "hunter_rank_5": [
+          777944,
+          827777944
+        ],
+        "hunter_rank_6": [
+          259544,
+          294259544
+        ],
+        "final_score": [
+          125763064256
+        ]
+      },
+      "votes": {
+        "stage": [
+          [
+            "Giant Statue",
+            3
+          ]
+        ],
+        "player_score": [
+          [
+            49674097594,
+            3
+          ]
+        ],
+        "final_score": [
+          [
+            125763064256,
+            3
+          ]
+        ],
+        "rage_count": [
+          [
+            104,
+            3
+          ]
+        ],
+        "play_time": [
+          [
+            "03:00",
+            3
+          ]
+        ],
+        "hunter_rank_1": [
+          [
+            54012869879,
+            3
+          ]
+        ],
+        "hunter_rank_2": [
+          [
+            10936910348,
+            3
+          ]
+        ],
+        "hunter_rank_3": [
+          [
+            6027105519,
+            3
+          ]
+        ],
+        "hunter_rank_4": [
+          [
+            990043428,
+            2
+          ],
+          [
+            3990043428,
+            1
+          ]
+        ],
+        "hunter_rank_5": [
+          [
+            827777944,
+            3
+          ]
+        ],
+        "hunter_rank_6": [
+          [
+            294259544,
+            3
+          ]
+        ]
+      },
+      "rc_images": 3,
+      "final_images": 3,
+      "rc_t": {
+        "104": 220
+      },
+      "sequence": {
+        "rage_count": [
+          [
+            220,
+            104
+          ],
+          [
+            224,
+            104
+          ],
+          [
+            230,
+            104
+          ]
+        ],
+        "final_score": [
+          [
+            220,
+            125763064256
+          ],
+          [
+            224,
+            125763064256
+          ],
+          [
+            230,
+            125763064256
+          ]
+        ]
+      },
+      "par_t": [
+        [
+          220,
+          {
+            "stage": "Giant Statue",
+            "player_score": 49674097594,
+            "final_score": 125763064256,
+            "rage_count": 104,
+            "play_time": "03:00",
+            "hunter_rank_1": 54012869879,
+            "hunter_rank_2": 10936910348,
+            "hunter_rank_3": 6027105519,
+            "hunter_rank_4": 990043428,
+            "hunter_rank_5": 827777944,
+            "hunter_rank_6": 294259544
+          }
+        ],
+        [
+          224,
+          {
+            "stage": "Giant Statue",
+            "player_score": 49674097594,
+            "final_score": 125763064256,
+            "rage_count": 104,
+            "play_time": "03:00",
+            "hunter_rank_1": 54012869879,
+            "hunter_rank_2": 10936910348,
+            "hunter_rank_3": 6027105519,
+            "hunter_rank_4": 990043428,
+            "hunter_rank_5": 827777944,
+            "hunter_rank_6": 294259544
+          }
+        ],
+        [
+          230,
+          {
+            "stage": "Giant Statue",
+            "player_score": 49674097594,
+            "final_score": 125763064256,
+            "rage_count": 104,
+            "play_time": "03:00",
+            "hunter_rank_1": 54012869879,
+            "hunter_rank_2": 10936910348,
+            "hunter_rank_3": 6027105519,
+            "hunter_rank_4": 3990043428,
+            "hunter_rank_5": 827777944,
+            "hunter_rank_6": 294259544
+          }
+        ]
+      ],
+      "t_debut": 220,
+      "t_fin": 230,
+      "elements_hud_images": [
+        [
+          "wind",
+          "wind",
+          "wind"
+        ],
+        [
+          "wind",
+          "wind",
+          "wind"
+        ],
+        [
+          "wind",
+          "wind",
+          "wind"
+        ],
+        [
+          "wind",
+          "wind",
+          "wind"
+        ],
+        [
+          "wind",
+          "wind",
+          "wind"
+        ],
+        [
+          "wind",
+          "wind",
+          "wind"
+        ]
+      ],
+      "elements_hud": [
+        "wind",
+        "wind",
+        "wind",
+        "wind",
+        "wind",
+        "wind",
+        "wind",
+        "wind",
+        "wind",
+        "wind",
+        "wind",
+        "wind",
+        "wind",
+        "wind",
+        "wind",
+        "wind",
+        "wind",
+        "wind"
+      ],
+      "hud_rage_count": 108
+    },
+    "notes": [
+      "écart OCR zone/image : final_score",
+      "écart OCR zone/image : player_score",
+      "somme exacte par gabarits de chiffres : Final Score 125763064256 (2 combinaisons exactes)",
+      "lecture fusionnée (3 images)"
+    ]
+  },
+  {
+    "video_id": "DXQoyQsoY7s",
+    "channel_id": "UCsQGWKIzJfROX0bI2rMHmog",
+    "channel_title": "Kage Monarch",
+    "published_at": "2026-12-28T16:00:33Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 211939657855,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 449,
+    "stage": "Giant Statue",
+    "team": null,
+    "score": 122,
+    "score_source": "video-complete",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": true,
+      "play_time": "03:00",
+      "new_record": true,
+      "player_score": 125221631270,
+      "hunter_ranks": [
+        38067085534,
+        26599250728,
+        10602584134,
+        9588359717,
+        1145887966,
+        714858506
+      ],
+      "hunter_ranks_lus": 6,
+      "n_images": 5,
+      "successor_score": null,
+      "successeur_present": false,
+      "gabarits": {
+        "player_score": [
+          125221631270
+        ],
+        "hunter_rank_1": [
+          5534,
+          8067085534,
+          38067085534,
+          38067185534
+        ],
+        "hunter_rank_2": [
+          26599250728
+        ],
+        "hunter_rank_3": [
+          602584134,
+          10602584134
+        ],
+        "hunter_rank_4": [
+          59717,
+          9588359717
+        ],
+        "hunter_rank_5": [
+          1145887966
+        ],
+        "hunter_rank_6": [
+          858506,
+          714858506,
+          1714858506
+        ],
+        "final_score": [
+          211939657855
+        ]
+      },
+      "votes": {
+        "stage": [
+          [
+            "Giant Statue",
+            5
+          ]
+        ],
+        "player_score": [
+          [
+            125221631270,
+            5
+          ]
+        ],
+        "final_score": [
+          [
+            211939657855,
+            5
+          ]
+        ],
+        "rage_count": [
+          [
+            122,
+            4
+          ]
+        ],
+        "play_time": [
+          [
+            "03:00",
+            5
+          ]
+        ],
+        "hunter_rank_1": [
+          [
+            38067085594,
+            3
+          ],
+          [
+            38067085534,
+            2
+          ]
+        ],
+        "hunter_rank_2": [
+          [
+            26599250728,
+            5
+          ]
+        ],
+        "hunter_rank_3": [
+          [
+            10602584134,
+            4
+          ],
+          [
+            10602584194,
+            1
+          ]
+        ],
+        "hunter_rank_4": [
+          [
+            9588959717,
+            3
+          ],
+          [
+            988359717,
+            2
+          ]
+        ],
+        "hunter_rank_6": [
+          [
+            714858506,
+            5
+          ]
+        ]
+      },
+      "rc_images": 4,
+      "final_images": 5,
+      "rc_t": {
+        "122": 449,
+        "2": 452
+      },
+      "sequence": {
+        "rage_count": [
+          [
+            449,
+            122
+          ],
+          [
+            451,
+            122
+          ],
+          [
+            453,
+            122
+          ],
+          [
+            455,
+            122
+          ]
+        ],
+        "final_score": [
+          [
+            449,
+            211939657855
+          ],
+          [
+            451,
+            211939657855
+          ],
+          [
+            452,
+            211939657855
+          ],
+          [
+            453,
+            211939657855
+          ],
+          [
+            455,
+            211939657855
+          ]
+        ]
+      },
+      "par_t": [
+        [
+          449,
+          {
+            "stage": "Giant Statue",
+            "player_score": 125221631270,
+            "final_score": 211939657855,
+            "rage_count": 122,
+            "play_time": "03:00",
+            "hunter_rank_1": 38067085594,
+            "hunter_rank_2": 26599250728,
+            "hunter_rank_3": 10602584134,
+            "hunter_rank_4": 9588959717,
+            "hunter_rank_6": 714858506
+          }
+        ],
+        [
+          451,
+          {
+            "stage": "Giant Statue",
+            "player_score": 125221631270,
+            "final_score": 211939657855,
+            "rage_count": 122,
+            "play_time": "03:00",
+            "hunter_rank_1": 38067085594,
+            "hunter_rank_2": 26599250728,
+            "hunter_rank_3": 10602584134,
+            "hunter_rank_4": 9588959717,
+            "hunter_rank_6": 714858506
+          }
+        ],
+        [
+          452,
+          {
+            "stage": "Giant Statue",
+            "player_score": 125221631270,
+            "final_score": 211939657855,
+            "play_time": "03:00",
+            "hunter_rank_1": 38067085594,
+            "hunter_rank_2": 26599250728,
+            "hunter_rank_3": 10602584194,
+            "hunter_rank_4": 9588959717,
+            "hunter_rank_6": 714858506
+          }
+        ],
+        [
+          453,
+          {
+            "stage": "Giant Statue",
+            "player_score": 125221631270,
+            "final_score": 211939657855,
+            "rage_count": 122,
+            "play_time": "03:00",
+            "hunter_rank_1": 38067085534,
+            "hunter_rank_2": 26599250728,
+            "hunter_rank_3": 10602584134,
+            "hunter_rank_4": 988359717,
+            "hunter_rank_6": 714858506
+          }
+        ],
+        [
+          455,
+          {
+            "stage": "Giant Statue",
+            "player_score": 125221631270,
+            "final_score": 211939657855,
+            "rage_count": 122,
+            "play_time": "03:00",
+            "hunter_rank_1": 38067085534,
+            "hunter_rank_2": 26599250728,
+            "hunter_rank_3": 10602584134,
+            "hunter_rank_4": 988359717,
+            "hunter_rank_6": 714858506
+          }
+        ]
+      ],
+      "t_debut": 449,
+      "t_fin": 455,
+      "elements_hud_images": [
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ],
+        [
+          "fire",
+          "fire",
+          "fire"
+        ]
+      ],
+      "elements_hud": [
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire",
+        "fire"
+      ]
+    },
+    "notes": [
+      "final_score relu par gabarits de chiffres",
+      "écart OCR zone/image : player_score",
+      "RC lu par gabarits de chiffres (tesseract vide)",
+      "écart OCR zone/image : rage_count",
+      "somme exacte par gabarits de chiffres : Final Score 211939657855 (1 combinaison exacte)",
+      "lecture fusionnée (5 images)"
     ]
   }
 ]

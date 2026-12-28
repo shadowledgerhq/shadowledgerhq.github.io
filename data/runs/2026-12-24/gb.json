@@ -625,6 +625,50 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-24-P3_7P1i-JhY",
+    "week": "2026-12-24",
+    "mode": "gb",
+    "channel_id": "UCjHQXaVhgDfEYtZ_FgMhmUw",
+    "player": "Keos",
+    "channel": "Keos",
+    "video_id": "P3_7P1i-JhY",
+    "video_ids": [
+      "P3_7P1i-JhY"
+    ],
+    "published_at": "2026-12-28T16:08:56+01:00",
+    "lang": "en",
+    "score": {
+      "total": 196,
+      "runs": [
+        196
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 13,
+    "notes": "écart OCR zone/image : final_score; final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 69872857423653 (1 combinaison exacte); lecture fusionnée (2 images); RC cohérent avec les dégâts (attendu ≈ 196); une seule run",
+    "runs_detail": [
+      {
+        "video_id": "P3_7P1i-JhY",
+        "published_at": "2026-12-28T16:08:56+01:00",
+        "t": 219,
+        "stage": "Queen Ant",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 69872857423653,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 2,
+        "element": "water",
+        "element_source": "titre",
+        "hud_rage_count": 70
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-24-ZlAXDvYPFzM",
     "week": "2026-12-24",
     "mode": "gb",
@@ -647,7 +691,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 13,
+    "rank": 14,
     "notes": "écart OCR zone/image : rage_count; Final Score implausible écarté : 62499588721307; somme exacte par gabarits de chiffres : Final Score 62499588721307 (1 combinaison exacte); lecture fusionnée (16 images); RC cohérent avec les dégâts (attendu ≈ 194); une seule run",
     "runs_detail": [
       {
@@ -690,7 +734,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 14,
+    "rank": 15,
     "notes": "final_score relu par gabarits de chiffres; écart OCR zone/image : stage; écart OCR zone/image : final_score; écart OCR zone/image : player_score; lecture fusionnée (15 images); RC cohérent avec les dégâts (attendu ≈ 192); une seule run",
     "runs_detail": [
       {
@@ -734,7 +778,7 @@
     "score_source": "video-complete",
     "exact": true,
     "confidence": "sur",
-    "rank": 15,
+    "rank": 16,
     "notes": "bandes noires : zones recalées; écart OCR zone/image : final_score; final_score relu par gabarits de chiffres; écart OCR zone/image : player_score; écart OCR zone/image : rage_count; somme exacte par gabarits de chiffres : Final Score 35742287888578 (2 combinaisons exactes); lecture fusionnée (15 images); RC cohérent avec les dégâts (attendu ≈ 185); une seule run",
     "runs_detail": [
       {
@@ -777,7 +821,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 16,
+    "rank": 17,
     "notes": "écart OCR zone/image : player_score; écart OCR zone/image : rage_count; final_score relu par gabarits de chiffres; écart OCR zone/image : final_score; lecture fusionnée (9 images); RC cohérent avec les dégâts (attendu ≈ 184); une seule run",
     "runs_detail": [
       {
@@ -821,7 +865,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 17,
+    "rank": 18,
     "notes": "final_score relu par gabarits de chiffres; format non standard; RC rejeté du vote (inférieur au RC du HUD 145) : 13; RC rejeté du vote (inférieur au RC du HUD 145) : 6; RC rejeté du vote (inférieur au RC du HUD 145) : 2; Final Score implausible écarté : 1; écart OCR zone/image : player_score; rage_count relu par gabarits de chiffres; Final Score implausible écarté : 1, 13703930; somme exacte par gabarits de chiffres : Final Score 13703930342275 (1 combinaison exacte); lecture fusionnée (15 images); RC discordant écarté : 161 (t=387); RC cohérent avec les dégâts (attendu ≈ 168); une seule run",
     "runs_detail": [
       {
@@ -839,50 +883,6 @@
         "element": "dark",
         "element_source": "titre",
         "hud_rage_count": 145
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-24-P3_7P1i-JhY",
-    "week": "2026-12-24",
-    "mode": "gb",
-    "channel_id": "UCjHQXaVhgDfEYtZ_FgMhmUw",
-    "player": "Keos",
-    "channel": "Keos",
-    "video_id": "P3_7P1i-JhY",
-    "video_ids": [
-      "P3_7P1i-JhY"
-    ],
-    "published_at": "2026-12-28T16:08:56+01:00",
-    "lang": "en",
-    "score": {
-      "total": 196,
-      "runs": [
-        196
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "écart OCR zone/image : final_score; somme exacte par gabarits de chiffres : Final Score 69872857423653 (1 combinaison exacte); somme corrigée : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Rage Count lu sur une seule image; contrôle sans Hunter Rank : Final Score lu sur une seule image, sans HUD de fin de run; contrôle sans Hunter Rank : Player's Score + Hunter Rank lus ≥ Final Score; RC cohérent avec les dégâts (attendu ≈ 196); une seule run trouvée",
-    "runs_detail": [
-      {
-        "video_id": "P3_7P1i-JhY",
-        "published_at": "2026-12-28T16:08:56+01:00",
-        "t": 220,
-        "stage": "Queen Ant",
-        "team": null,
-        "score_source": "debut-fin",
-        "exact": false,
-        "damage": 69872857423653,
-        "damage_exact": false,
-        "damage_lu": true,
-        "damage_images": 1,
-        "element": "water",
-        "element_source": "titre",
-        "hud_rage_count": 70
       }
     ]
   },
