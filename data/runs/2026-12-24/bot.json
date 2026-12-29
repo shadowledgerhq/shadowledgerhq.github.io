@@ -312,6 +312,45 @@
     ]
   },
   {
+    "run_id": "bot-2026-12-24-9DAtNY4QVw0",
+    "week": "2026-12-24",
+    "mode": "bot",
+    "channel_id": "UCxh6JiQJrR7B7vCWZETe08A",
+    "player": "MOBgame",
+    "channel": "MOBgame",
+    "video_id": "9DAtNY4QVw0",
+    "video_ids": [
+      "9DAtNY4QVw0"
+    ],
+    "published_at": "2026-12-27T16:00:28+01:00",
+    "lang": "ja",
+    "score": {
+      "total": 32.308,
+      "runs": [
+        32.308
+      ],
+      "unit": "seconds"
+    },
+    "score_source": "video-complete",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 9,
+    "notes": "boss non contrôlé",
+    "bot_season_week": null,
+    "player_ingame": null,
+    "runs_detail": [
+      {
+        "video_id": "9DAtNY4QVw0",
+        "published_at": "2026-12-27T16:00:28+01:00",
+        "t": 77,
+        "stage": null,
+        "team": null,
+        "score_source": "video-complete",
+        "exact": true
+      }
+    ]
+  },
+  {
     "run_id": "bot-2026-12-24-vr_GWhoQ3NU",
     "week": "2026-12-24",
     "mode": "bot",
@@ -334,7 +373,7 @@
     "score_source": "video-complete",
     "exact": true,
     "confidence": "sur",
-    "rank": 9,
+    "rank": 10,
     "notes": "boss non contrôlé; run lue sur le HUD de fin (3 images) = record affiché 27.403 + écart; écart titre/écran : titre 33.0",
     "bot_season_week": null,
     "player_ingame": null,
@@ -373,7 +412,7 @@
     "score_source": "video-complete",
     "exact": true,
     "confidence": "sur",
-    "rank": 10,
+    "rank": 11,
     "notes": "boss non contrôlé; lectures instables du même run écartées",
     "bot_season_week": null,
     "player_ingame": null,
@@ -412,7 +451,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 11,
+    "rank": 12,
     "notes": "boss non contrôlé; lectures instables du même run écartées",
     "bot_season_week": null,
     "player_ingame": null,
@@ -451,7 +490,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 12,
+    "rank": 13,
     "notes": "boss non contrôlé",
     "bot_season_week": null,
     "player_ingame": null,
@@ -502,45 +541,6 @@
         "stage": null,
         "team": null,
         "score_source": "titre",
-        "exact": false
-      }
-    ]
-  },
-  {
-    "run_id": "bot-2026-12-24-9DAtNY4QVw0",
-    "week": "2026-12-24",
-    "mode": "bot",
-    "channel_id": "UCxh6JiQJrR7B7vCWZETe08A",
-    "player": "MOBgame",
-    "channel": "MOBgame",
-    "video_id": "9DAtNY4QVw0",
-    "video_ids": [
-      "9DAtNY4QVw0"
-    ],
-    "published_at": "2026-12-27T16:00:28+01:00",
-    "lang": "ja",
-    "score": {
-      "total": 32.308,
-      "runs": [
-        32.308
-      ],
-      "unit": "seconds"
-    },
-    "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "boss non contrôlé; temps instable (animation ?)",
-    "bot_season_week": null,
-    "player_ingame": null,
-    "runs_detail": [
-      {
-        "video_id": "9DAtNY4QVw0",
-        "published_at": "2026-12-27T16:00:28+01:00",
-        "t": 77,
-        "stage": null,
-        "team": null,
-        "score_source": "debut-fin",
         "exact": false
       }
     ]

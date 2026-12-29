@@ -748,6 +748,23 @@ def _somme_juste(retenu, final, detail):
     return sum(vals) + (detail.get("successor_score") or 0) == final
 
 
+def remettre_en_ordre(rangs, gabarits):
+    """29/12 (rKUNMtBr1i0 : rang 4 lu 958… pour 358… à l'écran) : le jeu classe les Hunter Rank par ordre décroissant. Une valeur qui dépasse celle
+    du rang lu au-dessus est donc fausse : elle est remplacée par la valeur des gabarits de même longueur si UNE SEULE rétablit l'ordre. Sinon rien
+    ne change (le contrôle reste en échec). Retourne (rangs, numéros des rangs relus)."""
+    rangs, relus = list(rangs), []
+    for k in range(1, len(rangs)):
+        haut = next((r for r in reversed(rangs[:k]) if r is not None), None)
+        if rangs[k] is None or haut is None or rangs[k] <= haut:
+            continue
+        bas = next((r for r in rangs[k + 1:] if r is not None), 0)
+        bons = {v for v in (gabarits or {}).get(f"hunter_rank_{k + 1}", []) if len(str(v)) == len(str(rangs[k])) and bas <= v <= haut}
+        if len(bons) == 1:
+            rangs[k] = bons.pop()
+            relus.append(k + 1)
+    return rangs, relus
+
+
 def resoudre_par_gabarits(votes, gabarits, detail):
     """06/12 : candidats = valeurs lues par tesseract (`votes`) ET par les gabarits (`gabarits`), Successor compris (ligne vue par la
     mise en page, lue par tesseract ou par les gabarits). Retourne (choix avec `successor_score`, note) si toutes les combinaisons exactes
@@ -1091,6 +1108,7 @@ def fusionner_results(lectures, config=None):
                 conflits = [c for c in conflits if c not in ecrans.CHAMPS_SOMME
                             and not (c == "successor_score" and succ_gab is not None)]      # 24/12 (Kalem) : prouvé par la somme exacte
                 egalite_final = None
+        rangs, rang_relu = remettre_en_ordre(rangs, gabarits)
         d = {**base["detail"], "player_score": retenu.get("player_score"), "hunter_ranks": rangs,
              "hunter_ranks_lus": sum(r is not None for r in rangs), "play_time": retenu.get("play_time"),
              "new_record": any((l.get("detail") or {}).get("new_record") for l in groupe),
@@ -1142,6 +1160,7 @@ def fusionner_results(lectures, config=None):
                     notes.append(n)
         if note_somme:
             notes.append(note_somme)
+        notes += [f"Hunter Rank {k} relu par gabarits de chiffres (ordre)" for k in rang_relu]
         if n_images >= 2:
             notes.append(f"lecture fusionnée ({n_images} images)")
         if animes:

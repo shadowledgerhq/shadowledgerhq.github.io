@@ -11990,56 +11990,19 @@
     "stage": null,
     "team": null,
     "score": 32.308,
-    "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
+    "score_source": "video-complete",
+    "exact": true,
+    "confidence": "sur",
     "detail": {
       "phases": [
+        9.699,
         22.382,
         32.308
       ],
       "play_time": 32,
-      "armes_sjw_vides": true,
-      "v27": true,
-      "v27_sur": true,
-      "par_t": [
-        77
-      ]
-    },
-    "notes": [
-      "boss non contrôlé",
-      "temps instable (animation ?)"
-    ]
-  },
-  {
-    "video_id": "9DAtNY4QVw0",
-    "channel_id": "UCxh6JiQJrR7B7vCWZETe08A",
-    "channel_title": "MOBgame",
-    "published_at": "2026-12-27T15:00:28Z",
-    "lang": "ja",
-    "mode": "bot",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 77,
-    "stage": null,
-    "team": null,
-    "score": 22.382,
-    "score_source": "video-complete",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {
-      "phases": [
-        9.699,
-        22.382
-      ],
-      "play_time": 32,
       "armes_sjw_vides": false,
       "v27": true,
-      "v27_sur": false,
+      "v27_sur": true,
       "par_t": [
         77,
         78,
@@ -12049,8 +12012,7 @@
       ]
     },
     "notes": [
-      "boss non contrôlé",
-      "contrôle BOT : temps de jeu 32 ≠ dernière phase tronquée 22"
+      "boss non contrôlé"
     ]
   },
   {
@@ -14614,8 +14576,8 @@
     "team": null,
     "score": 194,
     "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
+    "exact": true,
+    "confidence": "sur",
     "detail": {
       "damage_exact": true,
       "play_time": "03:00",
@@ -14625,7 +14587,7 @@
         6492866792857,
         856822360601,
         480924588957,
-        958625457082,
+        358625457082,
         null,
         null
       ],
@@ -14676,18 +14638,14 @@
           ],
           [
             33621539493804,
-            13
+            14
           ],
           [
-            39621939433804,
+            33621939433804,
             2
           ],
           [
-            33621999433804,
-            1
-          ],
-          [
-            33621999493804,
+            33621933433804,
             1
           ]
         ],
@@ -14734,11 +14692,11 @@
         "hunter_rank_4": [
           [
             958625457082,
-            19
+            18
           ],
           [
             58625457082,
-            1
+            2
           ]
         ]
       },
@@ -14932,7 +14890,7 @@
           529,
           {
             "stage": "Hormiga reina",
-            "player_score": 33621539433804,
+            "player_score": 33621939433804,
             "final_score": 61881451969883,
             "rage_count": 194,
             "play_time": "03:00",
@@ -14960,14 +14918,14 @@
           530,
           {
             "stage": "Hormiga reina",
-            "player_score": 39621939433804,
+            "player_score": 33621539433804,
             "final_score": 61881451969883,
             "rage_count": 194,
             "play_time": "03:00",
             "hunter_rank_1": 6492866792857,
             "hunter_rank_2": 856822360601,
             "hunter_rank_3": 480924588957,
-            "hunter_rank_4": 958625457082
+            "hunter_rank_4": 58625457082
           }
         ],
         [
@@ -14988,7 +14946,7 @@
           531,
           {
             "stage": "Hormiga reina",
-            "player_score": 39621939433804,
+            "player_score": 33621539433804,
             "final_score": 61881451969883,
             "rage_count": 194,
             "play_time": "03:00",
@@ -15044,7 +15002,7 @@
           533,
           {
             "stage": "Hormiga reina",
-            "player_score": 33621539433804,
+            "player_score": 33621539493804,
             "final_score": 61881451969883,
             "rage_count": 194,
             "play_time": "03:00",
@@ -15100,7 +15058,7 @@
           535,
           {
             "stage": "Hormiga reina",
-            "player_score": 33621999433804,
+            "player_score": 33621939433804,
             "final_score": 61881451969883,
             "rage_count": 194,
             "play_time": "03:00",
@@ -15156,7 +15114,7 @@
           537,
           {
             "stage": "Hormiga reina",
-            "player_score": 33621999493804,
+            "player_score": 33621933433804,
             "final_score": 61881451969883,
             "rage_count": 194,
             "play_time": "03:00",
@@ -15201,8 +15159,10 @@
     "notes": [
       "écart OCR zone/image : rage_count",
       "rage_count relu par gabarits de chiffres",
+      "Hunter Rank 4 relu par gabarits de chiffres (ordre)",
+      "Hunter Rank 4 relu par gabarits de chiffres (ordre)",
       "lecture fusionnée (20 images)",
-      "contrôle sans Hunter Rank : Hunter Rank lus non décroissants"
+      "contrôle sans Hunter Rank"
     ]
   },
   {
@@ -15243,31 +15203,6 @@
     "notes": [
       "boss non contrôlé",
       "lectures instables du même run écartées"
-    ]
-  },
-  {
-    "video_id": "2yVZP41zfg0",
-    "channel_id": "UCWOEmw563xHM0ZUlzZlG30A",
-    "channel_title": "LIT",
-    "published_at": "2026-12-29T05:56:18Z",
-    "lang": "en-US",
-    "mode": "bot",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 22.764,
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {},
-    "notes": [
-      "score provisoire (titre) : 22.764s"
     ]
   },
   {
@@ -16263,6 +16198,45 @@
       "somme exacte par gabarits de chiffres : Final Score 58297971985317 (1 combinaison exacte)",
       "lecture fusionnée (21 images)",
       "Final Score implausible écarté : 58297971"
+    ]
+  },
+  {
+    "video_id": "2yVZP41zfg0",
+    "channel_id": "UCWOEmw563xHM0ZUlzZlG30A",
+    "channel_title": "LIT",
+    "published_at": "2026-12-29T05:56:18Z",
+    "lang": "en-US",
+    "mode": "bot",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 53,
+    "stage": null,
+    "team": null,
+    "score": 22.764,
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "phases": [
+        7.7,
+        14.596,
+        22.764
+      ],
+      "play_time": 22,
+      "armes_sjw_vides": false,
+      "v27": true,
+      "v27_sur": true,
+      "par_t": [
+        53,
+        55
+      ]
+    },
+    "notes": [
+      "boss non contrôlé"
     ]
   }
 ]
