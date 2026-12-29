@@ -1,22 +1,16 @@
-# Rapport — semaine 2026-12-24 — passage daily — 2026-12-29 01:22 (Paris)
+# Rapport — semaine 2026-12-24 — passage pc-daily — 2026-12-29 08:00 (Paris)
 
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
-
-## Passage pc-daily — 2026-12-29 00:04 (Paris)
-
-- Top 10 couvert : oui (0 vidéo candidate au top 10 restante)
-- **Passage complet : oui**
-- Vidéos traitées ce passage : 0 · en_cours restantes : 16 (dont 0 à traiter par le PC)
+- Top 10 couvert : non (7 vidéos candidates au top 10 restantes)
+- **Passage complet : non** (vidéos restantes à traiter)
+- Vidéos traitées ce passage : 1 · en_cours restantes : 24 (dont 8 à traiter par le PC)
 - Erreurs bloquantes : aucune
-- Lancement : planificateur
-- Durée du passage : 1 min
+- Lancement : manuel
+- Durée du passage : 4 min
 - Critère de gel n° 3 : 2/2 passage(s) planifié(s) de suite avec top 10 couvert — atteint (reste à décider `pc.geler`)
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
-- Sous-titres en attente : 4 avant la règle → 0 après (4 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Sous-titres en attente : 1 avant la règle → 1 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 
-- Quota : 1770 unités
-- Ce passage : 8 vidéo(s) nouvelle(s), 0 rejetée(s), 0 score(s) provisoire(s)
 - Semaine : 24 en cours (dont 8 pour le PC), 43 terminée(s), 192 rejetée(s)
 - Classements : bot 13, gb 21, poc 3
 
@@ -39,7 +33,5 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- requête « jefe de gremio solo leveling arise » : API search HTTP 429: {
-  "error": {
-    "code": 429,
-    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
+- TAoss9Y0V4o : libellés ko inconnus ou écran Results absent (langue ko gérée) (aucun écran GB reconnu)
+- 24 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
