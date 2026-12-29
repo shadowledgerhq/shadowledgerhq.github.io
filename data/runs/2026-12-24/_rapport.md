@@ -1,22 +1,18 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-29 16:08 (Paris)
+# Rapport — semaine 2026-12-24 — passage pc-daily — 2026-12-29 16:05 (Paris)
 
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
-
-## Passage pc-daily — 2026-12-29 16:00 (Paris)
-
-- Top 10 couvert : non (8 vidéos candidates au top 10 restantes)
+- Top 10 couvert : oui (0 vidéo candidate au top 10 restante)
 - **Passage complet : non** (vidéos restantes à traiter)
-- Vidéos traitées ce passage : 1 · en_cours restantes : 27 (dont 10 à traiter par le PC)
+- Vidéos traitées ce passage : 0 · en_cours restantes : 18 (dont 1 à traiter par le PC)
 - Erreurs bloquantes : aucune
-- Lancement : manuel
-- Durée du passage : 4 min
-- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Lancement : planificateur
+- Durée du passage : 3 min
+- Critère de gel n° 3 : 1/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
-- Sous-titres en attente : 2 avant la règle → 2 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Sous-titres en attente : 10 avant la règle → 1 après (9 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 - Résumé GB : Lv-euFZgAR8 · DEFQI GAMES · Results lu (699-728 s) · 193 RC à vérifier · water · final_score relu par gabarits de chiffres
 
-- Semaine : 20 en cours (dont 3 pour le PC), 46 terminée(s), 234 rejetée(s)
+- Semaine : 18 en cours (dont 1 pour le PC), 46 terminée(s), 236 rejetée(s)
 - Classements : bot 14, gb 23, poc 3
 
 ## À vérifier (5)
@@ -37,4 +33,6 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- 2 vidéo(s) reportée(s) pour les images (limite 8)
+- filtre avant téléchargement : 9 vidéo(s) sans mode ni score rejetée(s) sans téléchargement (NzP3offO96M, O4NXbCMf1lQ, eT8e1Cblt5k, uE1000bQvYg, 1szvgJQ85oA, DZc_OZrlEZ0, DqEZQSX6X5s, _XrWLTKCTfI, yaUmroM0aDA)
+- 18 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
