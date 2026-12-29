@@ -1,22 +1,21 @@
 {
   "pc": "pc-lycee",
   "role": "renfort",
-  "passage": "2026-12-28T22:06:37Z",
+  "passage": "2026-12-29T08:00:41Z",
   "semaine": "2026-12-24",
-  "traitees": 2,
-  "ecartees_sans_mode": 3,
-  "uptime_h": 365.3,
-  "fin": "2026-12-28T22:38:23Z",
-  "passage_paris": "28/12 23:06",
+  "traitees": 0,
+  "ecartees_sans_mode": 0,
+  "uptime_h": 374.7,
+  "fin": "2026-12-29T08:04:50Z",
+  "passage_paris": "29/12 09:00",
   "alertes": [
-    "disque : 13.0 Go libres (alerte sous 15 Go) ; hors dépôt : fichier d'échange 11.2 Go, mises à jour Windows 8.1 Go, Firefox 0.2 Go",
-    "4 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
-    "1 vidéo(s) reportée(s) pour les images (limite 4)"
+    "disque : 12.7 Go libres (alerte sous 15 Go) ; purge auto : temp de plus de 7 jours : 1 élément(s), 0.00 Go ; hors dépôt : fichier d'échange 11.2 Go, mises à jour Windows 8.1 Go, Firefox 0.2 Go",
+    "INCOHÉRENT : file vue 0 mais 15 vidéo(s) en attente sur le disque du PC (dépôt pas à jour, passage arrêté tôt ou règle de file ?)"
   ],
-  "file_vue": 5,
+  "file_vue": 0,
   "verrouillees": 0,
   "laissees": 0,
-  "raison_zero": null,
-  "en_attente_disque": 4,
-  "head": "00857c53"
+  "raison_zero": "INCOHÉRENT : file vue 0 mais 15 vidéo(s) en attente sur le disque du PC (dépôt pas à jour, passage arrêté tôt ou règle de file ?)",
+  "en_attente_disque": 15,
+  "head": "dc90c5aa"
 }
