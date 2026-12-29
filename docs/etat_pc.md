@@ -19,9 +19,9 @@ _Mis à jour le 29/12 22:42 (Paris). Page automatique : ne pas modifier. Guide :
 - Erreurs du dernier passage : aucune
 
 ## pc boulot (renfort)
-- Dernière activité : 29/12 22:41 (il y a 0 min)
+- Dernière activité : 29/12 22:41 (il y a 1 min)
 - Prochain passage attendu : 30/12 08:00 (Paris)
-- Dernier passage : début 29/12 22:40, fin 29/12 22:41 (Paris) ; poussé sur GitHub : oui
+- Dernier passage : début 29/12 22:41, fin 29/12 22:41 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 1 ; lues 0 ; prises par un autre PC 1 — rien lu : 1 vidéo(s) déjà prises par un autre PC
 - Erreurs du dernier passage : aucune
 
