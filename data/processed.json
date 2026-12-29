@@ -36752,10 +36752,13 @@
     "first_seen": "2026-12-29",
     "updated_at": "2026-12-29",
     "last_tri": 1,
-    "status": "en_cours",
+    "status": "rejete",
     "modes": [],
-    "pc_needed": true,
-    "regles": 22
+    "pc_needed": false,
+    "regles": 22,
+    "pc": {
+      "tri2": "fait"
+    }
   },
   "m2wzsG9i69g": {
     "week": "2026-12-24",
@@ -36852,9 +36855,6 @@
     "modes": [],
     "pc_needed": false,
     "regles": 22,
-    "notes": [
-      "actualités probables (titre)"
-    ],
     "pc": {
       "tri2": "fait"
     }
