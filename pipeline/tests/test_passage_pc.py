@@ -92,7 +92,7 @@ def test_redemarrage_et_reparation_automatiques():
     pc_dir = Path(__file__).resolve().parents[1] / "pc"
     lanceur = (pc_dir / "lancer_pc.bat").read_text(encoding="utf-8")
     assert lanceur.index("reparer_depot.bat") < lanceur.index("mettre_a_jour_code.bat")
-    assert "diagnostic-%COMPUTERNAME%" in lanceur
+    assert "diagnostic_arret.ps1\" -Auto" in lanceur
     rep = (pc_dir / "reparer_depot.bat").read_text(encoding="utf-8")
     for m in ("index.lock", "merge --abort", "rebase --abort", "sauvegarde/avant-reparation"):
         assert m in rep, m
@@ -255,3 +255,14 @@ def test_v51_tester_ytdlp_garde_les_formats_si_tous_les_sous_titres_font_429():
     etat = {}
     opts = pc.tester_ytdlp({"yt_dlp": "yt-dlp"}, "abc", executer=executer, journal=lambda m: None, etat=etat)
     assert opts[-2:] == ["--cookies-from-browser", "firefox"] and etat["sous_titres"] is False
+
+
+def test_ps1_lisibles_par_powershell_5():
+    """29/12 : sans BOM, PowerShell 5.1 lit un .ps1 en ANSI ; hors commentaires, tout caractère non ASCII (tiret long = guillemet) casse le script."""
+    racine = Path(__file__).resolve().parents[2]
+    for f in [*(racine / "pipeline").rglob("*.ps1"), *(racine / "outils-pc").rglob("*.ps1")]:
+        brut = f.read_bytes()
+        if brut.startswith(b"\xef\xbb\xbf"):
+            continue
+        for n, ligne in enumerate(brut.decode("utf-8").splitlines(), 1):
+            assert ligne.lstrip().startswith("#") or ligne.isascii(), f"{f.name} ligne {n}"
