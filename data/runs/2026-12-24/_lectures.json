@@ -16467,24 +16467,26 @@
         ]
       },
       "votes": {
+        "stage": [
+          [
+            "Hormiga reina",
+            21
+          ]
+        ],
         "player_score": [
+          [
+            12718003331337,
+            21
+          ],
           [
             12718009931937,
             1
-          ],
-          [
-            12718003931937,
-            1
-          ],
-          [
-            12718003331337,
-            20
           ]
         ],
         "final_score": [
           [
             25809624288680,
-            21
+            22
           ]
         ],
         "rage_count": [
@@ -16496,24 +16498,24 @@
         "play_time": [
           [
             "03:00",
-            20
+            21
           ]
         ],
         "hunter_rank_3": [
           [
-            707657409546,
-            1
+            402691409646,
+            17
           ],
           [
             902691409646,
             2
           ],
           [
-            402691409646,
-            17
+            407691409646,
+            1
           ],
           [
-            407691409646,
+            707657409546,
             1
           ]
         ],
@@ -16525,16 +16527,12 @@
         ],
         "hunter_rank_5": [
           [
+            254872523157,
+            21
+          ],
+          [
             954872523157,
             1
-          ],
-          [
-            954872529157,
-            1
-          ],
-          [
-            254872523157,
-            20
           ]
         ],
         "hunter_rank_6": [
@@ -16543,16 +16541,10 @@
             22
           ]
         ],
-        "stage": [
-          [
-            "Hormiga reina",
-            21
-          ]
-        ],
         "hunter_rank_2": [
           [
             3296216977943,
-            11
+            9
           ],
           [
             3296216977343,
@@ -16561,7 +16553,7 @@
         ]
       },
       "rc_images": 22,
-      "final_images": 21,
+      "final_images": 22,
       "rc_t": {
         "179": 803
       },
@@ -16663,7 +16655,7 @@
           ],
           [
             804,
-            8680
+            25809624288680
           ],
           [
             805,
@@ -16765,15 +16757,14 @@
           804,
           {
             "stage": "Hormiga reina",
-            "player_score": 12718003931937,
-            "final_score": 8680,
+            "player_score": 12718003331337,
+            "final_score": 25809624288680,
             "rage_count": 179,
-            "play_time": "13:00",
+            "play_time": "03:00",
             "hunter_rank_3": 902691409646,
             "hunter_rank_4": 315887203124,
-            "hunter_rank_5": 954872529157,
-            "hunter_rank_6": 61847571852,
-            "hunter_rank_2": 3296216977943
+            "hunter_rank_5": 254872523157,
+            "hunter_rank_6": 61847571852
           }
         ],
         [
@@ -16787,8 +16778,7 @@
             "hunter_rank_3": 402691409646,
             "hunter_rank_4": 315887203124,
             "hunter_rank_5": 254872523157,
-            "hunter_rank_6": 61847571852,
-            "hunter_rank_2": 3296216977343
+            "hunter_rank_6": 61847571852
           }
         ],
         [
@@ -16973,7 +16963,7 @@
             "final_score": 25809624288680,
             "rage_count": 179,
             "play_time": "03:00",
-            "hunter_rank_2": 3296216977943,
+            "hunter_rank_2": 3296216977343,
             "hunter_rank_3": 402691409646,
             "hunter_rank_4": 315887203124,
             "hunter_rank_5": 254872523157,
@@ -17085,9 +17075,9 @@
       "rage_count relu par gabarits de chiffres",
       "final_score relu par gabarits de chiffres",
       "RC lu par gabarits de chiffres (tesseract vide)",
+      "Final Score implausible écarté : 8680",
       "somme exacte par gabarits de chiffres : Final Score 25809624288680 (1 combinaison exacte)",
-      "lecture fusionnée (22 images)",
-      "Final Score implausible écarté : 8680"
+      "lecture fusionnée (22 images)"
     ]
   }
 ]
