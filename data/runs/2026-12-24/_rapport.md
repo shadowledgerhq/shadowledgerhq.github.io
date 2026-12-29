@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-29 16:07 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-29 16:08 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -16,7 +16,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 - Résumé GB : Lv-euFZgAR8 · DEFQI GAMES · Results lu (699-728 s) · 193 RC à vérifier · water · final_score relu par gabarits de chiffres
 
-- Semaine : 22 en cours (dont 5 pour le PC), 46 terminée(s), 232 rejetée(s)
+- Semaine : 20 en cours (dont 3 pour le PC), 46 terminée(s), 234 rejetée(s)
 - Classements : bot 14, gb 23, poc 3
 
 ## À vérifier (5)
