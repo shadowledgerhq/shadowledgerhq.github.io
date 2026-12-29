@@ -32512,7 +32512,7 @@
     "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
     "published_at": "2026-12-25T14:00:25Z",
     "first_seen": "2026-12-25",
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-29",
     "last_tri": 4,
     "status": "termine",
     "modes": [
@@ -32529,11 +32529,13 @@
       ],
       "ecran_jeu": true,
       "hud_suite": [],
-      "palier_suite": [],
+      "palier_suite": [
+        176
+      ],
       "results_lus": [],
       "hud_amont": [],
       "tri3": "fait",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "tri4": "fait",
       "rotation": "fait",
       "rotation_version": 11,
@@ -32546,11 +32548,10 @@
         720,
         1080
       ],
-      "bot_suite": [],
-      "balayage_poc": true
+      "bot_suite": []
     },
-    "relecture": "2026-12-28",
-    "relecture_manuelle": 28
+    "relecture": "2026-12-29",
+    "relecture_manuelle": 29
   },
   "NM_E8hIJgGI": {
     "week": "2026-12-24",
