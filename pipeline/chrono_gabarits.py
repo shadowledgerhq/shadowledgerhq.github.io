@@ -283,6 +283,23 @@ def _temps_rentre(img, zones):
     return lus[len(lus) // 2][0]
 
 
+def _bandeau_du_joueur(img, zones, phases):
+    """29/12 (9DAtNY4QVw0, écran à bandes) : deux lignes de classement en bas, le cadre du joueur pas toujours repéré à la couleur. Si la ligne lue ne
+    donne pas la dernière phase et que l'AUTRE ligne la donne au millième près, c'est celle du joueur. Sinon rien ne change (le désaccord reste)."""
+    lu = lire_zone(img, zones["bandeau"])
+    derniere = phases[-1][0] if phases and phases[-1] else None
+    if derniere is None or not lu or lu[0] == derniere:
+        return lu
+    x, y, l, h = zones["bandeau"]
+    for dy in (ETROIT_LIGNE2, -ETROIT_LIGNE2, PAS_LIGNES, -PAS_LIGNES):
+        if 0 <= y + dy <= 1 - h:
+            autre = lire_zone(img, [x, y + dy, l, h])
+            if autre and autre[0] == derniere:
+                zones["bandeau"] = [x, round(y + dy, 4), l, h]
+                return autre
+    return lu
+
+
 def lire_image(png, config):
     """{"zones": …, "phases": [[lectures par vue] × 3], "temps_jeu": [...], "bandeau": [...]} ou None."""
     cv2, _ = chiffres_gb._cv()
@@ -299,8 +316,8 @@ def lire_image(png, config):
         temps = lire_zone(img, zones["temps_jeu"], (2, 2))
         if not temps:
             temps = _temps_rentre(img, zones)
-        return {"zones": zones, "phases": [lire_zone(img, z) for z in zones["phases"]],
-                "temps_jeu": temps, "bandeau": lire_zone(img, zones["bandeau"])}
+        phases = [lire_zone(img, z) for z in zones["phases"]]
+        return {"zones": zones, "phases": phases, "temps_jeu": temps, "bandeau": _bandeau_du_joueur(img, zones, phases)}
     except Exception:
         return None
 

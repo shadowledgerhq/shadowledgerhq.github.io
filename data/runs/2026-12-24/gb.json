@@ -712,6 +712,49 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-24-rKUNMtBr1i0",
+    "week": "2026-12-24",
+    "mode": "gb",
+    "channel_id": "UCQddimMporJcQnifNpSJIgg",
+    "player": "Son Titan",
+    "channel": "Son Titan",
+    "video_id": "rKUNMtBr1i0",
+    "video_ids": [
+      "rKUNMtBr1i0"
+    ],
+    "published_at": "2026-12-28T20:53:33+01:00",
+    "lang": "es",
+    "score": {
+      "total": 194,
+      "runs": [
+        194
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 15,
+    "notes": "écart OCR zone/image : rage_count; rage_count relu par gabarits de chiffres; Hunter Rank 4 relu par gabarits de chiffres (ordre); lecture fusionnée (20 images); contrôle sans Hunter Rank; RC cohérent avec les dégâts (attendu ≈ 194); une seule run",
+    "runs_detail": [
+      {
+        "video_id": "rKUNMtBr1i0",
+        "published_at": "2026-12-28T20:53:33+01:00",
+        "t": 528.5,
+        "stage": "Hormiga reina",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 61881451969883,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 20,
+        "element": "water",
+        "element_source": "titre"
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-24-IL-Dh1MINpw",
     "week": "2026-12-24",
     "mode": "gb",
@@ -734,7 +777,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 15,
+    "rank": 16,
     "notes": "final_score relu par gabarits de chiffres; écart OCR zone/image : stage; écart OCR zone/image : final_score; écart OCR zone/image : player_score; lecture fusionnée (15 images); RC cohérent avec les dégâts (attendu ≈ 192); une seule run",
     "runs_detail": [
       {
@@ -778,7 +821,7 @@
     "score_source": "video-complete",
     "exact": true,
     "confidence": "sur",
-    "rank": 16,
+    "rank": 17,
     "notes": "bandes noires : zones recalées; écart OCR zone/image : final_score; final_score relu par gabarits de chiffres; écart OCR zone/image : player_score; écart OCR zone/image : rage_count; somme exacte par gabarits de chiffres : Final Score 35742287888578 (2 combinaisons exactes); lecture fusionnée (15 images); RC cohérent avec les dégâts (attendu ≈ 185); une seule run",
     "runs_detail": [
       {
@@ -821,7 +864,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 17,
+    "rank": 18,
     "notes": "écart OCR zone/image : player_score; écart OCR zone/image : rage_count; final_score relu par gabarits de chiffres; écart OCR zone/image : final_score; lecture fusionnée (9 images); RC cohérent avec les dégâts (attendu ≈ 184); une seule run",
     "runs_detail": [
       {
@@ -865,7 +908,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 18,
+    "rank": 19,
     "notes": "final_score relu par gabarits de chiffres; format non standard; RC rejeté du vote (inférieur au RC du HUD 145) : 13; RC rejeté du vote (inférieur au RC du HUD 145) : 6; RC rejeté du vote (inférieur au RC du HUD 145) : 2; Final Score implausible écarté : 1; écart OCR zone/image : player_score; rage_count relu par gabarits de chiffres; Final Score implausible écarté : 1, 13703930; somme exacte par gabarits de chiffres : Final Score 13703930342275 (1 combinaison exacte); lecture fusionnée (15 images); RC discordant écarté : 161 (t=387); RC cohérent avec les dégâts (attendu ≈ 168); une seule run",
     "runs_detail": [
       {
@@ -883,49 +926,6 @@
         "element": "dark",
         "element_source": "titre",
         "hud_rage_count": 145
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-24-rKUNMtBr1i0",
-    "week": "2026-12-24",
-    "mode": "gb",
-    "channel_id": "UCQddimMporJcQnifNpSJIgg",
-    "player": "Son Titan",
-    "channel": "Son Titan",
-    "video_id": "rKUNMtBr1i0",
-    "video_ids": [
-      "rKUNMtBr1i0"
-    ],
-    "published_at": "2026-12-28T20:53:33+01:00",
-    "lang": "es",
-    "score": {
-      "total": 194,
-      "runs": [
-        194
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "debut-fin",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "écart OCR zone/image : rage_count; rage_count relu par gabarits de chiffres; lecture fusionnée (20 images); contrôle sans Hunter Rank : Hunter Rank lus non décroissants; RC cohérent avec les dégâts (attendu ≈ 194); une seule run trouvée",
-    "runs_detail": [
-      {
-        "video_id": "rKUNMtBr1i0",
-        "published_at": "2026-12-28T20:53:33+01:00",
-        "t": 528.5,
-        "stage": "Hormiga reina",
-        "team": null,
-        "score_source": "debut-fin",
-        "exact": false,
-        "damage": 61881451969883,
-        "damage_exact": true,
-        "damage_lu": true,
-        "damage_images": 20,
-        "element": "water",
-        "element_source": "titre"
       }
     ]
   },
