@@ -930,6 +930,49 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-24-Lv-euFZgAR8",
+    "week": "2026-12-24",
+    "mode": "gb",
+    "channel_id": "UCEnZSic9jYjDfGLyfRy7UgA",
+    "player": "DEFQI GAMES",
+    "channel": "DEFQI GAMES",
+    "video_id": "Lv-euFZgAR8",
+    "video_ids": [
+      "Lv-euFZgAR8"
+    ],
+    "published_at": "2026-12-29T04:30:13+01:00",
+    "lang": "en",
+    "score": {
+      "total": 193,
+      "runs": [
+        193
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "video-complete",
+    "exact": true,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "final_score relu par gabarits de chiffres; écart OCR zone/image : final_score; écart OCR zone/image : player_score; somme exacte par gabarits de chiffres : Final Score 58297971985317 (1 combinaison exacte); lecture fusionnée (21 images); Final Score implausible écarté : 58297971; RC cohérent avec les dégâts (attendu ≈ 193); groupes inconnus : 2e run non additionnée (191, Lv-euFZgAR8); une seule run; à vérifier : élément de la run non identifié; à vérifier : 2 runs annoncées, 1 seule lue (RC 191 à 660 s + RC 193 à 715 s)",
+    "runs_detail": [
+      {
+        "video_id": "Lv-euFZgAR8",
+        "published_at": "2026-12-29T04:30:13+01:00",
+        "t": 715,
+        "stage": "Queen Ant",
+        "team": null,
+        "score_source": "video-complete",
+        "exact": true,
+        "damage": 58297971985317,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 19,
+        "element": null,
+        "element_source": null
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-24-NegKacCDl98",
     "week": "2026-12-24",
     "mode": "gb",
