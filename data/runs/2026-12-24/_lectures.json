@@ -55,6 +55,31 @@
     ]
   },
   {
+    "video_id": "LCYvPdzFoe4",
+    "channel_id": "UCT4oJLgv1SAqGbrkfU00ptA",
+    "channel_title": "LichStream",
+    "published_at": "2026-12-28T19:27:44Z",
+    "lang": "en",
+    "mode": "bot",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": null,
+    "stage": null,
+    "team": null,
+    "score": 22.0,
+    "score_source": "titre",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {},
+    "notes": [
+      "score provisoire (titre) : 22s"
+    ]
+  },
+  {
     "video_id": "-30o59czVGs",
     "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
     "channel_title": "HS Retro Gaming",
@@ -3820,68 +3845,6 @@
     "regles": 22,
     "bot_season_week": null,
     "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 237,
-    "stage": null,
-    "team": 1,
-    "score": 177,
-    "score_source": "record",
-    "exact": true,
-    "confidence": "sur",
-    "detail": {
-      "damage_exact": false,
-      "damage_step": null,
-      "total_score": 42784036575231,
-      "total_score_affiche": 42784036575231,
-      "total_rage_count": 351,
-      "challenge_count": 2,
-      "time_left": "6d"
-    },
-    "notes": []
-  },
-  {
-    "video_id": "nP3zgzBMcCE",
-    "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
-    "channel_title": "Eden(이든)",
-    "published_at": "2026-12-24T10:34:10Z",
-    "lang": "ko",
-    "mode": "gb",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": 19210000000000,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 237,
-    "stage": null,
-    "team": 2,
-    "score": 174,
-    "score_source": "record",
-    "exact": true,
-    "confidence": "sur",
-    "detail": {
-      "damage_exact": false,
-      "damage_step": 10000000000.0,
-      "total_score": 42784036575231,
-      "total_score_affiche": 42784036575231,
-      "total_rage_count": 351,
-      "challenge_count": 2,
-      "time_left": "6d"
-    },
-    "notes": []
-  },
-  {
-    "video_id": "nP3zgzBMcCE",
-    "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
-    "channel_title": "Eden(이든)",
-    "published_at": "2026-12-24T10:34:10Z",
-    "lang": "ko",
-    "mode": "gb",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
     "damage": 19214284839609,
     "gate": null,
     "hunter_mode": null,
@@ -4176,6 +4139,68 @@
       "écart OCR zone/image : rage_count",
       "lecture fusionnée (4 images)"
     ]
+  },
+  {
+    "video_id": "nP3zgzBMcCE",
+    "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
+    "channel_title": "Eden(이든)",
+    "published_at": "2026-12-24T10:34:10Z",
+    "lang": "ko",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 237,
+    "stage": null,
+    "team": 1,
+    "score": 177,
+    "score_source": "record",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": false,
+      "damage_step": null,
+      "total_score": 42784036575231,
+      "total_score_affiche": 42784036575231,
+      "total_rage_count": 351,
+      "challenge_count": 2,
+      "time_left": "6d"
+    },
+    "notes": []
+  },
+  {
+    "video_id": "nP3zgzBMcCE",
+    "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
+    "channel_title": "Eden(이든)",
+    "published_at": "2026-12-24T10:34:10Z",
+    "lang": "ko",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 19210000000000,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 237,
+    "stage": null,
+    "team": 2,
+    "score": 174,
+    "score_source": "record",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": false,
+      "damage_step": 10000000000.0,
+      "total_score": 42784036575231,
+      "total_score_affiche": 42784036575231,
+      "total_rage_count": 351,
+      "challenge_count": 2,
+      "time_left": "6d"
+    },
+    "notes": []
   },
   {
     "video_id": "IxSH6hHvgnM",
@@ -11158,7 +11183,8 @@
         88,
         89,
         90
-      ]
+      ],
+      "sans_score": true
     },
     "notes": [
       "boss non contrôlé",
@@ -11990,17 +12016,16 @@
     "stage": null,
     "team": null,
     "score": 32.308,
-    "score_source": "video-complete",
+    "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
     "detail": {
       "phases": [
-        9.699,
         22.382,
         32.308
       ],
       "play_time": 32,
-      "armes_sjw_vides": false,
+      "armes_sjw_vides": true,
       "v27": true,
       "v27_sur": true,
       "par_t": [
@@ -13028,7 +13053,7 @@
       "new_record": true,
       "player_score": 684659131,
       "hunter_ranks": [
-        202840556,
+        2840556,
         null,
         null,
         440006074,
@@ -13100,11 +13125,11 @@
         ],
         "hunter_rank_1": [
           [
-            202840556,
+            2840556,
             1
           ],
           [
-            2840556,
+            202840556,
             1
           ]
         ],
@@ -13122,12 +13147,12 @@
         ],
         "hunter_rank_6": [
           [
-            192543664,
-            1
-          ],
-          [
             192549664,
             2
+          ],
+          [
+            192543664,
+            1
           ]
         ]
       },
@@ -13742,72 +13767,6 @@
     "regles": 22,
     "bot_season_week": null,
     "player_ingame": null,
-    "damage": 125760000000,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 459,
-    "stage": null,
-    "team": 1,
-    "score": 104,
-    "score_source": "record",
-    "exact": true,
-    "confidence": "sur",
-    "detail": {
-      "damage_exact": false,
-      "damage_step": 10000000.0,
-      "total_score": 337702722111,
-      "total_score_affiche": 337702722111,
-      "total_rage_count": 226,
-      "challenge_count": 2,
-      "time_left": "10h 27m"
-    },
-    "notes": [
-      "écart OCR zone/image : total_rage_count"
-    ]
-  },
-  {
-    "video_id": "DXQoyQsoY7s",
-    "channel_id": "UCsQGWKIzJfROX0bI2rMHmog",
-    "channel_title": "Kage Monarch",
-    "published_at": "2026-12-28T16:00:33Z",
-    "lang": "en",
-    "mode": "gb",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 459,
-    "stage": null,
-    "team": 2,
-    "score": 122,
-    "score_source": "record",
-    "exact": true,
-    "confidence": "sur",
-    "detail": {
-      "damage_exact": false,
-      "damage_step": null,
-      "total_score": 337702722111,
-      "total_score_affiche": 337702722111,
-      "total_rage_count": 226,
-      "challenge_count": 2,
-      "time_left": "10h 27m"
-    },
-    "notes": [
-      "écart OCR zone/image : total_rage_count"
-    ]
-  },
-  {
-    "video_id": "DXQoyQsoY7s",
-    "channel_id": "UCsQGWKIzJfROX0bI2rMHmog",
-    "channel_title": "Kage Monarch",
-    "published_at": "2026-12-28T16:00:33Z",
-    "lang": "en",
-    "mode": "gb",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
     "damage": 125763064256,
     "gate": null,
     "hunter_mode": null,
@@ -14087,6 +14046,7 @@
     "notes": [
       "écart OCR zone/image : final_score",
       "écart OCR zone/image : player_score",
+      "RC rejeté du vote (inférieur au RC du HUD 108) : 104",
       "somme exacte par gabarits de chiffres : Final Score 125763064256 (2 combinaisons exactes)",
       "lecture fusionnée (3 images)"
     ]
@@ -14411,8 +14371,75 @@
       "écart OCR zone/image : player_score",
       "RC lu par gabarits de chiffres (tesseract vide)",
       "écart OCR zone/image : rage_count",
+      "RC rejeté du vote (hors courbe dégâts, attendu ≈ 94) : 122",
       "somme exacte par gabarits de chiffres : Final Score 211939657855 (1 combinaison exacte)",
       "lecture fusionnée (5 images)"
+    ]
+  },
+  {
+    "video_id": "DXQoyQsoY7s",
+    "channel_id": "UCsQGWKIzJfROX0bI2rMHmog",
+    "channel_title": "Kage Monarch",
+    "published_at": "2026-12-28T16:00:33Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 125760000000,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 459,
+    "stage": null,
+    "team": 1,
+    "score": 104,
+    "score_source": "record",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": false,
+      "damage_step": 10000000.0,
+      "total_score": 337702722111,
+      "total_score_affiche": 337702722111,
+      "total_rage_count": 226,
+      "challenge_count": 2,
+      "time_left": "10h 27m"
+    },
+    "notes": [
+      "écart OCR zone/image : total_rage_count"
+    ]
+  },
+  {
+    "video_id": "DXQoyQsoY7s",
+    "channel_id": "UCsQGWKIzJfROX0bI2rMHmog",
+    "channel_title": "Kage Monarch",
+    "published_at": "2026-12-28T16:00:33Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 459,
+    "stage": null,
+    "team": 2,
+    "score": 122,
+    "score_source": "record",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": false,
+      "damage_step": null,
+      "total_score": 337702722111,
+      "total_score_affiche": 337702722111,
+      "total_rage_count": 226,
+      "challenge_count": 2,
+      "time_left": "10h 27m"
+    },
+    "notes": [
+      "écart OCR zone/image : total_rage_count"
     ]
   },
   {
@@ -14453,31 +14480,6 @@
     },
     "notes": [
       "boss non contrôlé"
-    ]
-  },
-  {
-    "video_id": "LCYvPdzFoe4",
-    "channel_id": "UCT4oJLgv1SAqGbrkfU00ptA",
-    "channel_title": "LichStream",
-    "published_at": "2026-12-28T19:27:44Z",
-    "lang": "en",
-    "mode": "bot",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 22.0,
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {},
-    "notes": [
-      "score provisoire (titre) : 22s"
     ]
   },
   {
@@ -14637,12 +14639,12 @@
             3
           ],
           [
-            33621539493804,
-            14
-          ],
-          [
             33621939433804,
             2
+          ],
+          [
+            33621539493804,
+            14
           ],
           [
             33621933433804,
@@ -15154,7 +15156,27 @@
         ]
       ],
       "t_debut": 528.5,
-      "t_fin": 538.0
+      "t_fin": 538.0,
+      "elements_hud_images": [
+        [
+          "water",
+          "water",
+          "water"
+        ],
+        [
+          "water",
+          "water",
+          "water"
+        ]
+      ],
+      "elements_hud": [
+        "water",
+        "water",
+        "water",
+        "water",
+        "water",
+        "water"
+      ]
     },
     "notes": [
       "écart OCR zone/image : rage_count",
@@ -16195,6 +16217,7 @@
       "final_score relu par gabarits de chiffres",
       "écart OCR zone/image : final_score",
       "écart OCR zone/image : player_score",
+      "Final Score implausible écarté : 58297971",
       "somme exacte par gabarits de chiffres : Final Score 58297971985317 (1 combinaison exacte)",
       "lecture fusionnée (21 images)",
       "Final Score implausible écarté : 58297971"
