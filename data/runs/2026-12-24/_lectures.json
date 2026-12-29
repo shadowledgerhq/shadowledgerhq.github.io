@@ -4132,6 +4132,11 @@
       ],
       "t_debut": 219,
       "t_fin": 222,
+      "hunter_ids": [
+        "cha-hae-in-the-pure-sword-princess",
+        "elena-renault",
+        "meri-laine"
+      ],
       "elements_hud_images": [
         [
           null,
@@ -4200,6 +4205,7 @@
     "notes": [
       "rage_count relu par gabarits de chiffres",
       "final_score relu par gabarits de chiffres",
+      "chasseurs reconnus : 2/6",
       "écart OCR zone/image : rage_count",
       "lecture fusionnée (4 images)"
     ]
@@ -11152,8 +11158,7 @@
       ]
     },
     "notes": [
-      "boss non contrôlé",
-      "lectures instables du même run écartées"
+      "boss non contrôlé"
     ]
   },
   {
@@ -14151,6 +14156,11 @@
           211939657855
         ]
       },
+      "hunter_ids": [
+        "emma-laurent",
+        "gina",
+        "tawata-kanae"
+      ],
       "votes": {
         "stage": [
           [
@@ -14398,6 +14408,7 @@
     },
     "notes": [
       "final_score relu par gabarits de chiffres",
+      "chasseurs reconnus : 3/6",
       "écart OCR zone/image : player_score",
       "RC lu par gabarits de chiffres (tesseract vide)",
       "écart OCR zone/image : rage_count",
