@@ -1,0 +1,714 @@
+{
+  "spec": 20,
+  "run_id": "bot-2026-12-24-LCYvPdzFoe4",
+  "run_index": 1,
+  "week": "2026-12-24",
+  "mode": "bot",
+  "gate": null,
+  "hunter_mode": null,
+  "rank": null,
+  "line_provisional": true,
+  "provisional_rank": 3,
+  "player": "LichStream",
+  "channel_id": "UCT4oJLgv1SAqGbrkfU00ptA",
+  "video_id": "LCYvPdzFoe4",
+  "t_result": null,
+  "t_composition": [
+    8,
+    34
+  ],
+  "team": null,
+  "element": null,
+  "rules": {
+    "week": "2026-12-24",
+    "sjw": true,
+    "sjw_skills": null,
+    "blessings": null,
+    "shadows": true,
+    "successor": null
+  },
+  "status": "build_partiel",
+  "confidence": "a_verifier",
+  "sjw": {
+    "weapons": [
+      {
+        "id": "barukas-dagger",
+        "level": null
+      },
+      {
+        "id": null,
+        "level": null
+      }
+    ],
+    "artifacts": [
+      {
+        "slot": "helmet",
+        "set_id": "set-of-the-architects-blue-poison",
+        "level": null
+      },
+      {
+        "slot": "chestplate",
+        "set_id": "set-of-the-architects-blue-poison",
+        "level": null
+      },
+      {
+        "slot": "gloves",
+        "set_id": "set-of-the-architects-blue-poison",
+        "level": null
+      },
+      {
+        "slot": "boots",
+        "set_id": "set-of-the-architects-blue-poison",
+        "level": null
+      },
+      {
+        "slot": "necklace",
+        "set_id": "set-of-the-architects-blue-poison",
+        "level": null
+      },
+      {
+        "slot": "bracelet",
+        "set_id": "set-of-the-architects-blue-poison",
+        "level": null
+      },
+      {
+        "slot": "ring",
+        "set_id": "set-of-the-architects-blue-poison",
+        "level": null
+      },
+      {
+        "slot": "earrings",
+        "set_id": "set-of-the-architects-blue-poison",
+        "level": null
+      }
+    ],
+    "cores": [
+      {
+        "slot": "mind",
+        "id": "ancient-wraiths-obession",
+        "level": null
+      },
+      {
+        "slot": "body",
+        "id": "ferocious-protectors-armor",
+        "level": null
+      },
+      {
+        "slot": "spirit",
+        "id": "ferocious-protectors-claw",
+        "level": null
+      }
+    ],
+    "stats": {},
+    "skills": [
+      {
+        "slot": "skill_1",
+        "id": null,
+        "level": null
+      },
+      {
+        "slot": "skill_2",
+        "id": null,
+        "level": null
+      },
+      {
+        "slot": "ultimate",
+        "id": "rune--heaven-annihilation",
+        "level": null
+      },
+      {
+        "slot": "qte_1",
+        "id": "qte--foulee-de-lombre",
+        "level": null
+      },
+      {
+        "slot": "qte_2",
+        "id": null,
+        "level": null
+      },
+      {
+        "slot": "qte_3",
+        "id": "qte--frappe-de-glace",
+        "level": null
+      }
+    ],
+    "blessings": [
+      {
+        "id": null,
+        "level": null
+      },
+      {
+        "id": null,
+        "level": null
+      },
+      {
+        "id": null,
+        "level": null
+      },
+      {
+        "id": null,
+        "level": null
+      },
+      {
+        "id": null,
+        "level": null
+      },
+      {
+        "id": null,
+        "level": null
+      },
+      {
+        "id": null,
+        "level": null
+      },
+      {
+        "id": null,
+        "level": null
+      }
+    ]
+  },
+  "hunters": [
+    {
+      "position": 1,
+      "team_slot": null,
+      "id": null,
+      "weapon": {
+        "id": null,
+        "level": null
+      },
+      "artifacts": [
+        {
+          "slot": "helmet",
+          "set_id": "set-of-glorious-arrogance",
+          "level": null
+        },
+        {
+          "slot": "chestplate",
+          "set_id": "set-of-glorious-arrogance",
+          "level": null
+        },
+        {
+          "slot": "gloves",
+          "set_id": "set-of-glorious-arrogance",
+          "level": null
+        },
+        {
+          "slot": "boots",
+          "set_id": "set-of-glorious-arrogance",
+          "level": null
+        },
+        {
+          "slot": "necklace",
+          "set_id": "set-of-glorious-arrogance",
+          "level": null
+        },
+        {
+          "slot": "bracelet",
+          "set_id": "set-of-glorious-arrogance",
+          "level": null
+        },
+        {
+          "slot": "ring",
+          "set_id": "set-of-glorious-arrogance",
+          "level": null
+        },
+        {
+          "slot": "earrings",
+          "set_id": "set-of-glorious-arrogance",
+          "level": null
+        }
+      ],
+      "cores": [
+        {
+          "slot": "mind",
+          "id": "ferocious-protectors-desire",
+          "level": null
+        },
+        {
+          "slot": "body",
+          "id": "ferocious-protectors-armor",
+          "level": null
+        },
+        {
+          "slot": "spirit",
+          "id": null,
+          "level": null
+        }
+      ],
+      "stats": {}
+    },
+    {
+      "position": 2,
+      "team_slot": null,
+      "id": "jung-yerim",
+      "weapon": {
+        "id": null,
+        "level": null
+      },
+      "artifacts": [
+        {
+          "slot": "helmet",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "chestplate",
+          "set_id": "set-of-noble-flesh",
+          "level": null
+        },
+        {
+          "slot": "gloves",
+          "set_id": "set-of-noble-flesh",
+          "level": null
+        },
+        {
+          "slot": "boots",
+          "set_id": "set-of-noble-flesh",
+          "level": null
+        },
+        {
+          "slot": "necklace",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "bracelet",
+          "set_id": "set-of-noble-flesh",
+          "level": null
+        },
+        {
+          "slot": "ring",
+          "set_id": "set-of-noble-flesh",
+          "level": null
+        },
+        {
+          "slot": "earrings",
+          "set_id": "set-of-noble-flesh",
+          "level": null
+        }
+      ],
+      "cores": [
+        {
+          "slot": "mind",
+          "id": null,
+          "level": null
+        },
+        {
+          "slot": "body",
+          "id": "ferocious-protectors-armor",
+          "level": null
+        },
+        {
+          "slot": "spirit",
+          "id": null,
+          "level": null
+        }
+      ],
+      "stats": {}
+    },
+    {
+      "position": 3,
+      "team_slot": null,
+      "id": null,
+      "weapon": {
+        "id": "strategy-for-victory",
+        "level": null
+      },
+      "artifacts": [
+        {
+          "slot": "helmet",
+          "set_id": "set-of-chaotic-infamy",
+          "level": null
+        },
+        {
+          "slot": "chestplate",
+          "set_id": "set-of-kamishs-obession",
+          "level": null
+        },
+        {
+          "slot": "gloves",
+          "set_id": "set-of-kamishs-obession",
+          "level": null
+        },
+        {
+          "slot": "boots",
+          "set_id": "set-of-kamishs-obession",
+          "level": null
+        },
+        {
+          "slot": "necklace",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "bracelet",
+          "set_id": "set-of-kamishs-obession",
+          "level": null
+        },
+        {
+          "slot": "ring",
+          "set_id": "set-of-kamishs-obession",
+          "level": null
+        },
+        {
+          "slot": "earrings",
+          "set_id": "set-of-kamishs-obession",
+          "level": null
+        }
+      ],
+      "cores": [
+        {
+          "slot": "mind",
+          "id": null,
+          "level": null
+        },
+        {
+          "slot": "body",
+          "id": null,
+          "level": null
+        },
+        {
+          "slot": "spirit",
+          "id": null,
+          "level": null
+        }
+      ],
+      "stats": {}
+    }
+  ],
+  "set_bonuses": {
+    "sjw": [
+      {
+        "set_id": "set-of-the-architects-blue-poison",
+        "pieces": 8,
+        "tiers": [
+          4,
+          8
+        ]
+      }
+    ],
+    "hunter_1": [
+      {
+        "set_id": "set-of-glorious-arrogance",
+        "pieces": 8,
+        "tiers": [
+          4,
+          8
+        ]
+      }
+    ],
+    "hunter_2": [
+      {
+        "set_id": "set-of-noble-flesh",
+        "pieces": 6,
+        "tiers": [
+          4
+        ]
+      }
+    ],
+    "hunter_3": [
+      {
+        "set_id": "set-of-chaotic-infamy",
+        "pieces": 1,
+        "tiers": []
+      },
+      {
+        "set_id": "set-of-kamishs-obession",
+        "pieces": 6,
+        "tiers": [
+          4
+        ]
+      }
+    ]
+  },
+  "shadows": [
+    {
+      "position": 1,
+      "id": "bigrock"
+    },
+    {
+      "position": 2,
+      "id": "brute"
+    },
+    {
+      "position": 3,
+      "id": "beste"
+    }
+  ],
+  "successor": {
+    "id": "rockpasa",
+    "level": null,
+    "stats": {},
+    "category": "remnant_powers"
+  },
+  "subjugation_support": null,
+  "statues": null,
+  "gems": null,
+  "found": {
+    "sjw": true,
+    "sjw_weapons": false,
+    "sjw_artifacts": true,
+    "sjw_cores": true,
+    "sjw_stats": null,
+    "sjw_skills": null,
+    "blessings": null,
+    "hunters": false,
+    "weapons": false,
+    "artifacts": false,
+    "cores": false,
+    "stats": null,
+    "shadows": true,
+    "successor": true,
+    "subjugation_support": null,
+    "successor_stats": null,
+    "statues": null,
+    "gems": null
+  },
+  "counts": {
+    "sjw_weapons": "1/2",
+    "sjw_artifacts": "8/8",
+    "sjw_cores": "3/3",
+    "sjw_stats": "0/15",
+    "sjw_skills": "3/6",
+    "blessings": "0/8",
+    "hunters": "1/3",
+    "weapons": "1/3",
+    "artifacts": "21/24",
+    "cores": "3/9",
+    "stats": "0/45",
+    "shadows": "3/3"
+  },
+  "found_at": {},
+  "unmatched": [
+    {
+      "element": "sjw_weapons",
+      "owner": "sjw",
+      "slot": 1,
+      "best_id": "lustrous-dragon-sword",
+      "score": 0.707,
+      "crop": "data/builds/2026-12-24/bot/_crops/bot-2026-12-24-LCYvPdzFoe4-1_sjw_weapons_sjw_1.jpg"
+    },
+    {
+      "element": "hunters",
+      "owner": "hunter_1",
+      "slot": null,
+      "best_id": "han-song-yi",
+      "score": 0.678,
+      "crop": "data/builds/2026-12-24/bot/_crops/bot-2026-12-24-LCYvPdzFoe4-1_hunters_hunter_1.jpg"
+    },
+    {
+      "element": "weapons",
+      "owner": "hunter_1",
+      "slot": null,
+      "best_id": "overdrive",
+      "score": 0.608,
+      "crop": "data/builds/2026-12-24/bot/_crops/bot-2026-12-24-LCYvPdzFoe4-1_weapons_hunter_1.jpg"
+    },
+    {
+      "element": "weapons",
+      "owner": "hunter_2",
+      "slot": null,
+      "best_id": "prankster",
+      "score": 0.541,
+      "crop": "data/builds/2026-12-24/bot/_crops/bot-2026-12-24-LCYvPdzFoe4-1_weapons_hunter_2.jpg"
+    },
+    {
+      "element": "hunters",
+      "owner": "hunter_3",
+      "slot": null,
+      "best_id": "cha-hae-in",
+      "score": 0.653,
+      "crop": "data/builds/2026-12-24/bot/_crops/bot-2026-12-24-LCYvPdzFoe4-1_hunters_hunter_3.jpg"
+    },
+    {
+      "element": "artifacts",
+      "owner": "hunter_2",
+      "slot": "helmet",
+      "best_id": "clerics-set--helmet",
+      "score": 0.46,
+      "crop": "data/builds/2026-12-24/bot/_crops/bot-2026-12-24-LCYvPdzFoe4-1_artifacts_hunter_2_helmet.jpg"
+    },
+    {
+      "element": "artifacts",
+      "owner": "hunter_2",
+      "slot": "necklace",
+      "best_id": "set-of-burning-greed--necklace",
+      "score": 0.515,
+      "crop": "data/builds/2026-12-24/bot/_crops/bot-2026-12-24-LCYvPdzFoe4-1_artifacts_hunter_2_necklace.jpg"
+    },
+    {
+      "element": "artifacts",
+      "owner": "hunter_3",
+      "slot": "necklace",
+      "best_id": "behemoth-set--necklace",
+      "score": 0.553,
+      "crop": "data/builds/2026-12-24/bot/_crops/bot-2026-12-24-LCYvPdzFoe4-1_artifacts_hunter_3_necklace.jpg"
+    },
+    {
+      "element": "sjw_skills",
+      "owner": "sjw",
+      "slot": "skill_2",
+      "best_id": "sonic-stream--sonic-explosion",
+      "score": 4.041,
+      "crop": "data/builds/2026-12-24/bot/_crops/bot-2026-12-24-LCYvPdzFoe4-1_sjw_skills_sjw_skill_2.jpg"
+    },
+    {
+      "element": "sjw_skills",
+      "owner": "sjw",
+      "slot": "skill_1",
+      "best_id": "rune--darkness-obliteration-kick",
+      "score": 2.717,
+      "crop": "data/builds/2026-12-24/bot/_crops/bot-2026-12-24-LCYvPdzFoe4-1_sjw_skills_sjw_skill_1.jpg"
+    },
+    {
+      "element": "sjw_skills",
+      "owner": "sjw",
+      "slot": "qte_2",
+      "best_id": "qte--attaque-surprise",
+      "score": 0.113,
+      "crop": "data/builds/2026-12-24/bot/_crops/bot-2026-12-24-LCYvPdzFoe4-1_sjw_skills_sjw_qte_2.jpg"
+    },
+    {
+      "element": "blessings",
+      "owner": "sjw",
+      "slot": 0,
+      "best_id": "monarchs-domain",
+      "score": 0.44,
+      "crop": "data/builds/2026-12-24/bot/_crops/bot-2026-12-24-LCYvPdzFoe4-1_blessings_sjw_0.jpg"
+    },
+    {
+      "element": "blessings",
+      "owner": "sjw",
+      "slot": 1,
+      "best_id": "finisher-touch",
+      "score": 0.463,
+      "crop": "data/builds/2026-12-24/bot/_crops/bot-2026-12-24-LCYvPdzFoe4-1_blessings_sjw_1.jpg"
+    },
+    {
+      "element": "blessings",
+      "owner": "sjw",
+      "slot": 2,
+      "best_id": "first-strike-barrage",
+      "score": 0.305,
+      "crop": "data/builds/2026-12-24/bot/_crops/bot-2026-12-24-LCYvPdzFoe4-1_blessings_sjw_2.jpg"
+    },
+    {
+      "element": "blessings",
+      "owner": "sjw",
+      "slot": 3,
+      "best_id": "first-strike-barrage",
+      "score": 0.333,
+      "crop": "data/builds/2026-12-24/bot/_crops/bot-2026-12-24-LCYvPdzFoe4-1_blessings_sjw_3.jpg"
+    },
+    {
+      "element": "blessings",
+      "owner": "sjw",
+      "slot": 4,
+      "best_id": "soutien-mutuel",
+      "score": 0.306,
+      "crop": "data/builds/2026-12-24/bot/_crops/bot-2026-12-24-LCYvPdzFoe4-1_blessings_sjw_4.jpg"
+    },
+    {
+      "element": "blessings",
+      "owner": "sjw",
+      "slot": 5,
+      "best_id": "finisher-touch",
+      "score": 0.411,
+      "crop": "data/builds/2026-12-24/bot/_crops/bot-2026-12-24-LCYvPdzFoe4-1_blessings_sjw_5.jpg"
+    },
+    {
+      "element": "blessings",
+      "owner": "sjw",
+      "slot": 6,
+      "best_id": "irresistible-force",
+      "score": 0.347,
+      "crop": "data/builds/2026-12-24/bot/_crops/bot-2026-12-24-LCYvPdzFoe4-1_blessings_sjw_6.jpg"
+    },
+    {
+      "element": "blessings",
+      "owner": "sjw",
+      "slot": 7,
+      "best_id": "first-strike-barrage",
+      "score": 0.412,
+      "crop": "data/builds/2026-12-24/bot/_crops/bot-2026-12-24-LCYvPdzFoe4-1_blessings_sjw_7.jpg"
+    },
+    {
+      "element": "cores",
+      "owner": "hunter_1",
+      "slot": "spirit",
+      "best_id": "ferocious-protectors-claw",
+      "score": 0.63,
+      "crop": "data/builds/2026-12-24/bot/_crops/bot-2026-12-24-LCYvPdzFoe4-1_cores_hunter_1_spirit.jpg"
+    },
+    {
+      "element": "cores",
+      "owner": "hunter_2",
+      "slot": "mind",
+      "best_id": "ferocious-protectors-desire",
+      "score": 0.616,
+      "crop": "data/builds/2026-12-24/bot/_crops/bot-2026-12-24-LCYvPdzFoe4-1_cores_hunter_2_mind.jpg"
+    },
+    {
+      "element": "cores",
+      "owner": "hunter_2",
+      "slot": "spirit",
+      "best_id": "ancient-wraiths-mana-power",
+      "score": 0.561,
+      "crop": "data/builds/2026-12-24/bot/_crops/bot-2026-12-24-LCYvPdzFoe4-1_cores_hunter_2_spirit.jpg"
+    },
+    {
+      "element": "cores",
+      "owner": "hunter_3",
+      "slot": "mind",
+      "best_id": "hunger-of-the-crimson-apex",
+      "score": 0.549,
+      "crop": "data/builds/2026-12-24/bot/_crops/bot-2026-12-24-LCYvPdzFoe4-1_cores_hunter_3_mind.jpg"
+    },
+    {
+      "element": "cores",
+      "owner": "hunter_3",
+      "slot": "body",
+      "best_id": "ancient-wraiths-right-hand",
+      "score": 0.582,
+      "crop": "data/builds/2026-12-24/bot/_crops/bot-2026-12-24-LCYvPdzFoe4-1_cores_hunter_3_body.jpg"
+    },
+    {
+      "element": "cores",
+      "owner": "hunter_3",
+      "slot": "spirit",
+      "best_id": "ancient-wraiths-mana-power",
+      "score": 0.568,
+      "crop": "data/builds/2026-12-24/bot/_crops/bot-2026-12-24-LCYvPdzFoe4-1_cores_hunter_3_spirit.jpg"
+    }
+  ],
+  "attendus": {
+    "sjw": true,
+    "sjw_weapons": true,
+    "sjw_artifacts": true,
+    "sjw_cores": true,
+    "sjw_stats": "fac",
+    "sjw_skills": "fac",
+    "blessings": "fac",
+    "hunters": true,
+    "weapons": true,
+    "artifacts": true,
+    "cores": true,
+    "stats": "fac",
+    "shadows": true,
+    "successor": "fac"
+  },
+  "plafonds": [],
+  "erreurs": [],
+  "notes": "ligne non classée (score provisoire); set complété par la colonne : necklace (hunter_1); set complété par la colonne : necklace (sjw); set complété par la colonne : boots (hunter_2); hunter_2 reconnu par sa carte, icône lue : aucune (142 correspondances); shadow_2 reconnu par sa carte, icône lue : aucune (70 correspondances); shadow_3 reconnu par sa carte, icône lue : tank (85 correspondances); successor reconnu par sa carte, icône lue : aucune (12 correspondances); pièce isolée : helmet (hunter_3); compétences de SJW non lues (méthode en cours); reconnaissance faible : weapons; reconnaissance faible : sjw_artifacts; reconnaissance faible : artifacts; reconnaissance faible : sjw_skills; reconnaissance faible : sjw_cores; reconnaissance faible : cores",
+  "sources": [
+    {
+      "type": "video",
+      "video_id": "LCYvPdzFoe4",
+      "t": [
+        8,
+        34
+      ]
+    }
+  ],
+  "dossier": "bot"
+}
