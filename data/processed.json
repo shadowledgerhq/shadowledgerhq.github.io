@@ -36349,13 +36349,39 @@
     "published_at": "2026-12-29T09:48:43Z",
     "first_seen": "2026-12-29",
     "updated_at": "2026-12-29",
-    "last_tri": 1,
+    "last_tri": 3,
     "status": "en_cours",
     "modes": [
       "gb"
     ],
     "pc_needed": true,
-    "regles": 22
+    "regles": 22,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "libelles_inconnus_t": [],
+      "ecran_jeu": true,
+      "hud_suite": [],
+      "bot_suite": [],
+      "palier_suite": [],
+      "results_lus": [
+        [
+          804,
+          816
+        ]
+      ],
+      "fin_dense": true,
+      "hud_amont": [
+        804
+      ],
+      "tri3": "fait",
+      "date": "2026-12-29",
+      "essais": 1,
+      "tri4": "partiel"
+    }
   },
   "y01UdIsL8Go": {
     "week": "2026-12-24",
