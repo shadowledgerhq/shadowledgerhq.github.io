@@ -2,13 +2,13 @@
 
 **À corriger :** pc boulot muet : passage de 22:00 manqué (dernier signe 28/12 18:01 (Paris)) ; sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat ; pc boulot : YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 3 v
 
-_Mis à jour le 29/12 08:05 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 29/12 08:10 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
-- Dernière activité : 29/12 08:04 (il y a 0 min)
+- Dernière activité : 29/12 08:04 (il y a 5 min)
 - Prochain passage attendu : 29/12 16:00 (Paris)
-- Dernier passage : début 29/12 08:00, fin 29/12 08:04 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 1 ; lues 1
+- Dernier passage : début 29/12 08:04, fin 29/12 08:09 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 6 ; lues 1 ; écartées sans téléchargement 5
 - Erreurs du dernier passage : aucune
 
 ## pc lycée (renfort)
@@ -31,4 +31,4 @@ _Mis à jour le 29/12 08:05 (Paris). Page automatique : ne pas modifier. Guide :
 ## Verrous
 - Vidéos en cours de lecture maintenant : 0
 - Verrous bloqués (PC éteint en route) : 1 (NLKDQL67FKM) : ils se libèrent seuls.
-- Jeton YouTube : libre
+- Jeton YouTube : pc-perso (pause)
