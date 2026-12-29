@@ -463,10 +463,11 @@ def lire_palier_suite(vid, meta, outils, config, chemin, tmp, t0, duree_s, langs
     for l in deja:
         if cle(l):
             stables.setdefault(cle(l), set()).add(l.get("t"))
-    images = sorted(outils.images(chemin, [(debut, fenetre, 1)], tmp, prefixe=f"p{int(t0)}_"), key=lambda x: (abs(x[0] - t0), x[0]))
+    # 29/12 (-30o59czVGs) : écran Results affiché moins de 2 s en fin de vidéo, une seule image à 1 image/s : voisines prises toutes les 0,5 s
+    images = sorted(outils.images(chemin, [(debut, fenetre, 0.5)], tmp, prefixe=f"p{int(t0)}_"), key=lambda x: (abs(x[0] - t0), x[0]))
     lues, lues_max = 0, rc.get("suite_max_lectures", 4)
     for k, (t, png) in enumerate(images):
-        if t == int(t0) or lues >= lues_max or any(len(v) >= images_min for v in stables.values()):
+        if t == t0 or lues >= lues_max or any(len(v) >= images_min for v in stables.values()):
             Path(png).unlink(missing_ok=True)
             continue
         n += 1

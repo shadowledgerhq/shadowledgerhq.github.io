@@ -174,3 +174,20 @@ def test_balayage_poc_relit_la_fin_a_une_image_par_seconde(tmp_path, monkeypatch
     monkeypatch.setattr(pc_lecture, "lire_palier_suite", lambda *a, **k: ([], 0))
     lectures, _, trouves = pc_lecture.balayer_palier("v", {}, Outils(), CONFIG, "v.mp4", tmp_path, 178.9, "eng", lambda m: None, False, "video-complete")
     assert trouves == [178] and lectures == ["lu"] and demandes[-1] == (166, 14, 1)
+
+
+def test_hunter_rank_hors_ordre_relu_par_les_gabarits():
+    """29/12 (rKUNMtBr1i0) : rang 4 lu 958 625 457 082, à l'écran 358 625 457 082 ; les gabarits avaient la bonne valeur."""
+    rangs = [6492866792857, 856822360601, 480924588957, 958625457082, None, None]
+    gab = {"hunter_rank_4": [457082, 58625457082, 358625457082, 1358625457082]}
+    assert ocr_ecrans.remettre_en_ordre(rangs, gab) == ([6492866792857, 856822360601, 480924588957, 358625457082, None, None], [4])
+    assert ocr_ecrans.remettre_en_ordre(rangs, {}) == (rangs, [])                                    # pas de candidat : rien ne change
+    assert ocr_ecrans.remettre_en_ordre(rangs, {"hunter_rank_4": [358625457082, 158625457082]})[1] == []      # deux candidats : on ne tranche pas
+
+
+@pytest.mark.parametrize("image", ["9DAtNY4QVw0_recherche_78_bot.jpg", "9DAtNY4QVw0_tri3_79_bot.jpg"])
+def test_bandeau_lu_sur_la_ligne_du_joueur(image):
+    """29/12 (9DAtNY4QVw0) : la ligne de l'autre joueur (31.450) était prise pour le bandeau et faisait écarter la phase 3 (32.308)."""
+    import chrono_gabarits
+    lu = chrono_gabarits.lire_image(OCR / image, CONFIG)
+    assert lu["bandeau"][0] == lu["phases"][2][0] == "00:32.308"

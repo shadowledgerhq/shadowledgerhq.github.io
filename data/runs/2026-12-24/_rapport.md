@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-29 09:20 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-29 09:29 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -18,13 +18,11 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Semaine : 18 en cours (dont 2 pour le PC), 44 terminée(s), 210 rejetée(s)
 - Classements : bot 14, gb 21, poc 3
 
-## À vérifier (6)
-- gb · Son Titan · 194 · rKUNMtBr1i0 · écart OCR zone/image : rage_count; rage_count relu par gabarits de chiffres; lecture fusionnée (20 images); contrôle sans Hunter Rank : Hunter Rank lus non décroissants; RC cohérent avec les dégâts (attendu ≈ 194); une seule run trouvée
+## À vérifier (4)
 - gb · Zefir  · 172 · NegKacCDl98 · final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 17504986484720 (1 combinaison exacte); lecture fusionnée (7 images); boss non contrôlé; RC cohérent avec les dégâts (attendu ≈ 172); groupes inconnus : 2e run non additionnée (172, NM4usogdiw4); une seule run; à vérifier : élément de la run non identifié
 - gb · HS Retro Gaming · 27 · J69VqzGA8GQ · rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; lecture fusionnée (4 images); conflit de lecture : hunter_rank_1; une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (titre : Vent / Ténèbres)
 - poc · HS Retro Gaming · 4596449 · -30o59czVGs · palier : lu sur une seule image ou lectures différentes (animation ?)
 - bot · LichStream · 22.0 · LCYvPdzFoe4 · score provisoire (titre) : 22s; chrono incomplet : rang prudent; boss non contrôlé
-- bot · MOBgame · 32.308 · 9DAtNY4QVw0 · boss non contrôlé; temps instable (animation ?)
 
 ## Alertes boss
 - bot : boss non contrôlé (< 3 vidéos)
