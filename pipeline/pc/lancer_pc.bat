@@ -10,8 +10,8 @@ rem 02/12 : pull AVANT de lancer Python (le code chargé en mémoire était celu
 rem 10/12 : auto-reparation du depot (verrou, fusion/rebase a moitie faits) avant la mise a jour : plus de double-clic « reparer et lancer » a faire a la main
 call "%~dp0reparer_depot.bat" >> logs\pc.log 2>&1
 call "%~dp0mettre_a_jour_code.bat" >> logs\pc.log 2>&1
-rem 10/12 : premier passage apres un demarrage de Windows (< 2 h) : releve des arrets/demarrages/mises a jour dans data\pcs\diagnostic-<PC>.txt (pousse avec les donnees)
-powershell -NoProfile -ExecutionPolicy Bypass -Command "if ((Get-Date) - (Get-CimInstance Win32_OperatingSystem).LastBootUpTime -lt (New-TimeSpan -Hours 2)) { & '%~dp0diagnostic_arret.ps1' -Sortie 'data\pcs\diagnostic-%COMPUTERNAME%.txt' }" >> logs\pc.log 2>&1
+rem 29/12 : apres un demarrage de Windows (< 2 h) ou un silence (> 3 h) : releve des arrets/veilles/mises a jour dans data\pcs\diagnostic-<pc_nom>.txt (pousse avec les donnees)
+powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0diagnostic_arret.ps1" -Auto >> logs\pc.log 2>&1
 rem 05/12 : nouveaux horaires des taches appliques tout seuls (une fois, quand taches_version change ; aucune question posee)
 powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0installer_reseau.ps1" -Auto >> logs\pc.log 2>&1
 rem 25/12 : rien sur le Bureau : anciens raccourcis du projet retires tout seuls
