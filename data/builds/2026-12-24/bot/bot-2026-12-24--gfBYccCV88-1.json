@@ -6,9 +6,9 @@
   "mode": "bot",
   "gate": null,
   "hunter_mode": null,
-  "rank": null,
-  "line_provisional": true,
-  "provisional_rank": 10,
+  "rank": 9,
+  "line_provisional": false,
+  "provisional_rank": null,
   "player": "T",
   "channel_id": "UCzNMf1d2UPomOCzckYG_hfA",
   "video_id": "-gfBYccCV88",
@@ -762,7 +762,7 @@
   },
   "plafonds": [],
   "erreurs": [],
-  "notes": "ligne non classée (score provisoire); images bot/competences absentes; images bot/noyaux absentes; set complété par la colonne : chestplate (hunter_1); hunter_1 reconnu par sa carte, icône lue : aucune (57 correspondances); hunter_2 reconnu par sa carte, icône lue : aucune (63 correspondances); arme de hunter_1 déduite de l'arme exclusive du chasseur : strategy-for-victory (icône non lue); shadow_1 reconnu par sa carte, icône lue : tank (202 correspondances); shadow_2 reconnu par sa carte, icône lue : kaisel (41 correspondances); shadow_3 reconnu par sa carte, icône lue : aucune (55 correspondances); pièce isolée : chestplate (sjw); pièce isolée : gloves (sjw); pièce isolée : ring (sjw); pièce isolée : earrings (sjw); pièce isolée : helmet (hunter_1); pièce isolée : necklace (hunter_1); pièce isolée : chestplate (hunter_1); pièce isolée : ring (hunter_1); pièce isolée : earrings (hunter_1); pièce isolée : necklace (hunter_3); pièce isolée : chestplate (hunter_3); pièce isolée : ring (hunter_3); pièce isolée : earrings (hunter_3); composition filmée après le résultat; compétences de SJW non lues (méthode en cours); reconnaissance faible : sjw_weapons; reconnaissance faible : weapons; reconnaissance faible : shadows; reconnaissance faible : sjw_artifacts; reconnaissance faible : artifacts",
+  "notes": "images bot/competences absentes; images bot/noyaux absentes; set complété par la colonne : chestplate (hunter_1); hunter_1 reconnu par sa carte, icône lue : aucune (57 correspondances); hunter_2 reconnu par sa carte, icône lue : aucune (63 correspondances); arme de hunter_1 déduite de l'arme exclusive du chasseur : strategy-for-victory (icône non lue); shadow_1 reconnu par sa carte, icône lue : tank (202 correspondances); shadow_2 reconnu par sa carte, icône lue : kaisel (41 correspondances); shadow_3 reconnu par sa carte, icône lue : aucune (55 correspondances); pièce isolée : chestplate (sjw); pièce isolée : gloves (sjw); pièce isolée : ring (sjw); pièce isolée : earrings (sjw); pièce isolée : helmet (hunter_1); pièce isolée : necklace (hunter_1); pièce isolée : chestplate (hunter_1); pièce isolée : ring (hunter_1); pièce isolée : earrings (hunter_1); pièce isolée : necklace (hunter_3); pièce isolée : chestplate (hunter_3); pièce isolée : ring (hunter_3); pièce isolée : earrings (hunter_3); composition filmée après le résultat; compétences de SJW non lues (méthode en cours); reconnaissance faible : sjw_weapons; reconnaissance faible : weapons; reconnaissance faible : shadows; reconnaissance faible : sjw_artifacts; reconnaissance faible : artifacts",
   "sources": [
     {
       "type": "video",
