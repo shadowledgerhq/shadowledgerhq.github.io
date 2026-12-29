@@ -16,7 +16,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 - Résumé GB : Lv-euFZgAR8 · DEFQI GAMES · Results lu (699-728 s) · 193 RC à vérifier · water · final_score relu par gabarits de chiffres
 
-- Semaine : 23 en cours (dont 6 pour le PC), 46 terminée(s), 231 rejetée(s)
+- Semaine : 22 en cours (dont 5 pour le PC), 46 terminée(s), 232 rejetée(s)
 - Classements : bot 14, gb 23, poc 3
 
 ## À vérifier (5)
