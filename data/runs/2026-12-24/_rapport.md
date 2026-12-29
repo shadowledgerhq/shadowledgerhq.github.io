@@ -1,4 +1,8 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-29 08:09 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-29 08:10 (Paris)
+
+Dernier passage du PC (`_rapport_pc.md`, recopié) :
+
+## Passage pc-daily — 2026-12-29 08:04 (Paris)
 
 - Top 10 couvert : non (13 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
@@ -11,7 +15,7 @@
 - Sous-titres en attente : 8 avant la règle → 1 après (7 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 
-- Semaine : 32 en cours (dont 16 pour le PC), 44 terminée(s), 196 rejetée(s)
+- Semaine : 31 en cours (dont 15 pour le PC), 44 terminée(s), 197 rejetée(s)
 - Classements : bot 14, gb 21, poc 3
 
 ## À vérifier (6)
@@ -33,6 +37,4 @@
 - rien
 
 ## Erreurs et alertes
-- 2 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
-- filtre avant téléchargement : 5 vidéo(s) sans mode ni score rejetée(s) sans téléchargement (yZxNpqm476Y, B1ojK2HwKNo, DxAo1RveaAo, AobrwcGh6FQ, 9r6Up5VgoEM)
-- 31 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- rien
