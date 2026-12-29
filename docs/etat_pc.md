@@ -2,24 +2,24 @@
 
 **Tout va bien.**
 
-_Mis à jour le 29/12 23:05 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 29/12 23:09 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
-- Dernière activité : 29/12 16:05 (il y a 6 h)
+- Dernière activité : 29/12 16:05 (il y a 7 h)
 - Prochain passage attendu : 30/12 00:00 (Paris)
 - Dernier passage : début 29/12 16:05, fin 29/12 16:08 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 10 ; lues 0 ; écartées sans téléchargement 9 ; prises par un autre PC 1
 - Erreurs du dernier passage : aucune
 
 ## pc lycée (renfort)
-- Dernière activité : 29/12 23:04 (il y a 1 min)
+- Dernière activité : 29/12 23:07 (il y a 1 min)
 - Prochain passage attendu : 30/12 09:00 (Paris)
-- Dernier passage : début 29/12 23:00, fin 29/12 23:04 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 1 ; lues 0 ; prises par un autre PC 1 — rien lu : 1 vidéo(s) déjà prises par un autre PC
+- Dernier passage : début 29/12 23:04, fin 29/12 23:07 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 0 ; lues 0 — rien lu : file vide (aucune vidéo à lire)
 - Erreurs du dernier passage : aucune
 
 ## pc boulot (renfort)
-- Dernière activité : 29/12 22:41 (il y a 23 min)
+- Dernière activité : 29/12 22:41 (il y a 27 min)
 - Prochain passage attendu : 30/12 08:00 (Paris)
 - Dernier passage : début 29/12 22:41, fin 29/12 22:41 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 1 ; lues 0 ; prises par un autre PC 1 — rien lu : 1 vidéo(s) déjà prises par un autre PC
