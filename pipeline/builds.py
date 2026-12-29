@@ -10,6 +10,7 @@ et `construire_build` (observations + règles -> JSON, statut, confiance ; pur, 
 import json
 import sous_processus  # noqa: F401  (décodage sûr des sorties d'outils, cf. sous_processus.py)
 import sys
+import time
 from collections import Counter
 from datetime import date
 from pathlib import Path
@@ -867,10 +868,11 @@ def analyse_terminee(processed, vid):
     return (p.get("pc") or {}).get("tri4") == "fait" or (bool(p) and p.get("status") != "en_cours")
 
 
-def calculer(week, racine=RACINE, cfg=None, banque=None, fournisseur=None, force=False):
+def calculer(week, racine=RACINE, cfg=None, banque=None, fournisseur=None, force=False, limite_s=None, horloge=time.time):
     """Recalcule les builds du top 10 de `week`. `fournisseur(ctx)` -> {onglet: [images PIL]} (tris 3-4 du PC) ;
     sans lui, aucune image : `pas_de_build`. Un build `build_complet` existant n'est pas retraité (sauf `force`).
-    Retourne la liste des builds (dicts) écrits ou conservés."""
+    `limite_s` (builds automatiques) : au-delà, plus aucun téléchargement ; les vidéos sans build passent en premier, le reste attend le
+    passage suivant. Retourne la liste des builds (dicts) écrits ou conservés."""
     racine = Path(racine)
     cfg = cfg or charger_config()
     db = charger_db(racine)
@@ -883,46 +885,54 @@ def calculer(week, racine=RACINE, cfg=None, banque=None, fournisseur=None, force
     selection = modes_du_top(week, racine, cfg)
     supprimer_provisoires(week, {(racine / "data" / "builds" / week / n / f"{c['run_id']}-{c['run_index']}.json").resolve()
                                  for n, l in selection if l.get("line_provisional") for c in contextes(n, l, week)}, racine)
-    for nom_mode, ligne in selection:
-        for ctx in contextes(nom_mode, ligne, week):
-            chemin = racine / "data" / "builds" / week / nom_mode / f"{ctx['run_id']}-{ctx['run_index']}.json"
-            ancien = _json(chemin, None)
-            if ancien and ancien.get("status") == "build_complet" and not force:
+    taches = [(nom_mode, ctx) for nom_mode, ligne in selection for ctx in contextes(nom_mode, ligne, week)]
+    fin = None
+    if limite_s:
+        fin = horloge() + limite_s
+        taches.sort(key=lambda t: (racine / "data" / "builds" / week / t[0] / f"{t[1]['run_id']}-{t[1]['run_index']}.json").exists())
+    for nom_mode, ctx in taches:
+        chemin = racine / "data" / "builds" / week / nom_mode / f"{ctx['run_id']}-{ctx['run_index']}.json"
+        ancien = _json(chemin, None)
+        if ancien and ancien.get("status") == "build_complet" and not force:
+            builds.append(ancien)
+            continue
+        if fin is not None and horloge() >= fin:          # 29/12 : des builds de 3 h ont fait sauter les créneaux du pc boulot
+            if ancien:
                 builds.append(ancien)
-                continue
-            images, extra = {}, {}
-            cle_cfg = ctx["mode"]
-            if fournisseur and ((cfg.get("zones") or {}).get(cle_cfg) or cle_cfg == "gb"):       # sans zones : pas de téléchargement, sauf GB (v12 : images de composition gardées)
-                res = fournisseur(ctx)
-                images, extra = res if isinstance(res, tuple) else (res, {})
-            if not images and not extra.get("ecrans") and ancien and ancien.get("status") in ("build_partiel", "build_complet"):
-                builds.append(ancien)          # v20 : images indisponibles (anti-bot, pas de fournisseur) : un build qui a du contenu n'est jamais remplacé par « pas_de_build »
-                continue
-            obs = observer(images, cle_cfg, cfg, banque, db)
-            if extra.get("ecrans"):
-                import ecrans_hors_compo
-                ecrans_hors_compo.integrer(obs, extra["ecrans"], db, cfg)
-                apprendre_cartes(obs, images, cfg, banque, cle_cfg)
-            if extra.get("t_composition"):
-                obs["t_composition"] = extra["t_composition"]
-            for n in extra.get("notes") or []:
-                if n not in obs["notes"]:
-                    obs["notes"].append(n)
-            if extra.get("erreur"):
-                obs["notes"].append(f"images de composition non disponibles : {extra['erreur']}")
-            elif not images:
-                obs["notes"].append("images de composition non disponibles")
-            obs["analyse_terminee"] = analyse_terminee(processed, ctx["video_id"])
-            b = construire_build(ctx, obs, regles_mode(rules, ctx["mode"]), cfg, db)
-            b["dossier"] = nom_mode
-            ecrire_crops(b, obs, racine, chemin, **(cfg.get("crops") or {}))
-            if b["status"] == "pas_de_build" and not b["notes"]:
-                b["notes"] = "aucun élément trouvé"
-            chemin.parent.mkdir(parents=True, exist_ok=True)
-            texte = json.dumps(b, ensure_ascii=False, indent=2) + "\n"
-            if not chemin.exists() or chemin.read_text(encoding="utf-8") != texte:
-                chemin.write_text(texte, encoding="utf-8")
-            builds.append(b)
+            continue
+        images, extra = {}, {}
+        cle_cfg = ctx["mode"]
+        if fournisseur and ((cfg.get("zones") or {}).get(cle_cfg) or cle_cfg == "gb"):       # sans zones : pas de téléchargement, sauf GB (v12 : images de composition gardées)
+            res = fournisseur(ctx)
+            images, extra = res if isinstance(res, tuple) else (res, {})
+        if not images and not extra.get("ecrans") and ancien and ancien.get("status") in ("build_partiel", "build_complet"):
+            builds.append(ancien)          # v20 : images indisponibles (anti-bot, pas de fournisseur) : un build qui a du contenu n'est jamais remplacé par « pas_de_build »
+            continue
+        obs = observer(images, cle_cfg, cfg, banque, db)
+        if extra.get("ecrans"):
+            import ecrans_hors_compo
+            ecrans_hors_compo.integrer(obs, extra["ecrans"], db, cfg)
+            apprendre_cartes(obs, images, cfg, banque, cle_cfg)
+        if extra.get("t_composition"):
+            obs["t_composition"] = extra["t_composition"]
+        for n in extra.get("notes") or []:
+            if n not in obs["notes"]:
+                obs["notes"].append(n)
+        if extra.get("erreur"):
+            obs["notes"].append(f"images de composition non disponibles : {extra['erreur']}")
+        elif not images:
+            obs["notes"].append("images de composition non disponibles")
+        obs["analyse_terminee"] = analyse_terminee(processed, ctx["video_id"])
+        b = construire_build(ctx, obs, regles_mode(rules, ctx["mode"]), cfg, db)
+        b["dossier"] = nom_mode
+        ecrire_crops(b, obs, racine, chemin, **(cfg.get("crops") or {}))
+        if b["status"] == "pas_de_build" and not b["notes"]:
+            b["notes"] = "aucun élément trouvé"
+        chemin.parent.mkdir(parents=True, exist_ok=True)
+        texte = json.dumps(b, ensure_ascii=False, indent=2) + "\n"
+        if not chemin.exists() or chemin.read_text(encoding="utf-8") != texte:
+            chemin.write_text(texte, encoding="utf-8")
+        builds.append(b)
     for nom_mode, ligne in selection:        # v33 : build d'une run qui n'existe plus dans la ligne (ex. nh2D : 2 runs du Personal Record -> 1 run filmée)
         n = len(ligne.get("runs_detail") or [{}])
         for f in (racine / "data" / "builds" / week / nom_mode).glob(f"{ligne['run_id']}-*.json"):

@@ -106,3 +106,13 @@ def test_scripts_bat_sans_perte_de_fichiers_locaux():
     d = (racine / "outils-pc/0_demarrer.bat").read_text(encoding="utf-8")
     assert "Dossier du depot utilise : %CD%" in d and 'cd /d "%~dp0.."' in d
     assert b"\r\n" in (racine / "outils-pc/0_demarrer.bat").read_bytes()
+
+
+def test_part_d_un_autre_pc_n_est_pas_une_incoherence():
+    import pc
+
+    class D:
+        def processed(self):
+            return {"v": {"week": "s", "status": "en_cours", "pc_needed": True}}
+    assert pc.diag_file(D(), "s", {"file": 0, "autre_pc": 1})[2] is None
+    assert pc.diag_file(D(), "s", {"file": 0})[2].startswith("INCOHÉRENT")

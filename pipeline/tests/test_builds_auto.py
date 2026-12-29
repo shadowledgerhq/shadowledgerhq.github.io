@@ -120,3 +120,28 @@ if __name__ == "__main__":
         if nom.startswith("test_"):
             f()
             print("ok", nom)
+
+
+def test_budget_des_builds_automatiques(tmp_path, monkeypatch):
+    """29/12 : passé le budget, plus de téléchargement ; l'ancien build est gardé, la vidéo sans build passe en premier."""
+    import json
+    dossier = tmp_path / "data" / "builds" / "s" / "gb"
+    dossier.mkdir(parents=True)
+    (dossier / "vieux-1.json").write_text(json.dumps({"status": "build_partiel", "run_id": "vieux", "run_index": 1, "mode": "gb", "hunters": []}))
+    monkeypatch.setattr(B, "modes_du_top", lambda *a: [("gb", {"run_id": "vieux"}), ("gb", {"run_id": "neuf"})])
+    monkeypatch.setattr(B, "contextes", lambda n, l, w: [{"run_id": l["run_id"], "run_index": 1, "mode": "gb", "video_id": l["run_id"]}])
+    monkeypatch.setattr(B, "charger_db", lambda r: {})
+    monkeypatch.setattr(B, "ecrire_rapport", lambda *a: None)
+    vus, temps = [], [0]
+
+    def fournisseur(ctx):
+        vus.append(ctx["run_id"])
+        temps[0] += 100
+        return {}
+    monkeypatch.setattr(B, "observer", lambda *a: {"notes": []})
+    monkeypatch.setattr(B, "analyse_terminee", lambda *a: True)
+    monkeypatch.setattr(B, "regles_mode", lambda *a: {})
+    monkeypatch.setattr(B, "construire_build", lambda ctx, *a: {**ctx, "status": "pas_de_build", "notes": ["x"], "hunters": []})
+    monkeypatch.setattr(B, "ecrire_crops", lambda *a, **k: None)
+    liste = B.calculer("s", tmp_path, {"zones": {}}, banque=object(), fournisseur=fournisseur, limite_s=60, horloge=lambda: temps[0])
+    assert vus == ["neuf"] and {b["run_id"] for b in liste} == {"neuf", "vieux"}

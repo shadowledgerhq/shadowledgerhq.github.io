@@ -15,6 +15,7 @@ import copy
 import contextlib
 import hashlib
 import html
+import functools
 import json
 import os
 import re
@@ -206,7 +207,7 @@ def diag_file(d, week, suivi_file, git=None):
     except Exception:
         tete = None
     raison = None
-    if n and not suivi_file.get("file") and not suivi_file.get("laissees"):
+    if n and not any(suivi_file.get(k) for k in ("file", "laissees", "autre_pc")):
         raison = f"INCOHÉRENT : file vue 0 mais {n} vidéo(s) en attente sur le disque du PC (dépôt pas à jour, passage arrêté tôt ou règle de file ?)"
     return n, tete, raison
 
@@ -1537,7 +1538,7 @@ def builds_db():
 
 # --- état du passage, relance anti-bot (discussion 1, critère de gel n° 3) ---------------------------------------------
 
-def passage_builds(semaine, outils, git=None, journal=None, force=False, pptx=True, reseau=None):
+def passage_builds(semaine, outils, git=None, journal=None, force=False, pptx=True, reseau=None, limite_s=None):
     """Étape 2 sur le PC : images de composition des vidéos du top 10 (`composition.fournisseur_pc`), calcul des builds,
     PowerPoint, puis commit/push de `data/builds`. Retourne la liste des builds. 06/12 : `reseau` -> yt-dlp sous le jeton YouTube."""
     journal = journal or (lambda m: None)
@@ -1560,7 +1561,7 @@ def passage_builds(semaine, outils, git=None, journal=None, force=False, pptx=Tr
     cfg2 = B.charger_config()
     fournisseur = composition.fournisseur_pc(outils, cfg2, journal)
     journal(f"Builds — semaine {semaine}")
-    liste = B.calculer(semaine, RACINE, cfg2, fournisseur=fournisseur, force=force)
+    liste = B.calculer(semaine, RACINE, cfg2, fournisseur=fournisseur, force=force, limite_s=limite_s)
     if pptx:
         try:
             import export_pptx
@@ -1586,8 +1587,9 @@ def builds_automatiques(reseau, config, semaine, instant=None, passage=None, pau
     if pause:
         print(f"Builds automatiques : pause anti-bot jusqu'au {pc_pause.texte(pause)}, reportés.", flush=True)
         return None
+    minutes = pc_builds_auto.config().get("max_min")
     try:
-        liste = (passage or passage_builds)(semaine, Outils(config["pc"]), Git(), journal=lambda m: print(m, flush=True), reseau=reseau)
+        liste = (passage or functools.partial(passage_builds, limite_s=minutes * 60 if minutes else None))(semaine, Outils(config["pc"]), Git(), journal=lambda m: print(m, flush=True), reseau=reseau)
         from collections import Counter
         resume = dict(Counter(b["status"] for b in liste))
         pc_builds_auto.noter(instant, {"semaine": semaine, **resume})
@@ -1806,7 +1808,7 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
     journal(f"Passage PC {passage} — semaine {week}")
 
     antibot, bloquantes = False, []
-    suivi_file = {"file": 0, "verrouillees": 0, "laissees": 0, "anti_bot": 0}     # 05/12 : pourquoi un passage lit 0 vidéo (note du PC)
+    suivi_file = {"file": 0, "verrouillees": 0, "laissees": 0, "autre_pc": 0, "anti_bot": 0}     # 05/12 : pourquoi un passage lit 0 vidéo (note du PC)
     alertes_sans_mode = []                  # v53 : vidéos rejetées par le filtre avant téléchargement
     alertes += alertes_sonde
     st_429 = img_429 = bool(pause_fin)      # v48 : weekly pendant la pause anti-bot = hors ligne (classement, gel, nouvelle semaine), aucun téléchargement
@@ -1965,6 +1967,7 @@ def lancer(passage, instant, d=None, config=None, outils=None, git=None, whisper
             a_images = reseau.ordonner(a_images)
             suivi_file["file"] += len(a_images)
             if len(a_images) < n_file:       # 06/12 : répartition par poids : part d'un PC présent (il la lit à son passage)
+                suivi_file["autre_pc"] += n_file - len(a_images)
                 alertes.append(f"{n_file - len(a_images)} vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)")
             if not reseau.peut_lire():       # pc_lecture = "secours" : un renfort est vivant, il lit ; ce PC garde les tâches légères (classement, git)
                 if a_images:
