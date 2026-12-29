@@ -1,4 +1,4 @@
-# Nouveautés à signaler (calculé le 2026-12-28, fenêtre 2 j)
+# Nouveautés à signaler (calculé le 2026-12-29, fenêtre 2 j)
 
 - [slagate.com] GUILD BOSS TEAM WATER | RC 200 + Updated 3 seconds ago View guide → (2026-12-28) https://www.slagate.com/bdg/66
   > texte non enregistré (lire la notice)
