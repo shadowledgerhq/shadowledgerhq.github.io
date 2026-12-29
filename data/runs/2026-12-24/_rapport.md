@@ -1,22 +1,18 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-29 08:07 (Paris)
+# Rapport — semaine 2026-12-24 — passage pc-daily — 2026-12-29 08:04 (Paris)
 
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
-
-## Passage pc-daily — 2026-12-29 08:00 (Paris)
-
-- Top 10 couvert : non (7 vidéos candidates au top 10 restantes)
+- Top 10 couvert : non (13 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
-- Vidéos traitées ce passage : 1 · en_cours restantes : 24 (dont 8 à traiter par le PC)
+- Vidéos traitées ce passage : 1 · en_cours restantes : 31 (dont 15 à traiter par le PC)
 - Erreurs bloquantes : aucune
-- Lancement : manuel
+- Lancement : planificateur
 - Durée du passage : 4 min
-- Critère de gel n° 3 : 2/2 passage(s) planifié(s) de suite avec top 10 couvert — atteint (reste à décider `pc.geler`)
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
-- Sous-titres en attente : 1 avant la règle → 1 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Sous-titres en attente : 8 avant la règle → 1 après (7 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 
-- Semaine : 34 en cours (dont 18 pour le PC), 43 terminée(s), 195 rejetée(s)
-- Classements : bot 13, gb 21, poc 3
+- Semaine : 31 en cours (dont 15 pour le PC), 44 terminée(s), 197 rejetée(s)
+- Classements : bot 14, gb 21, poc 3
 
 ## À vérifier (6)
 - gb · Son Titan · 194 · rKUNMtBr1i0 · écart OCR zone/image : rage_count; rage_count relu par gabarits de chiffres; lecture fusionnée (20 images); contrôle sans Hunter Rank : Hunter Rank lus non décroissants; RC cohérent avec les dégâts (attendu ≈ 194); une seule run trouvée
@@ -37,4 +33,6 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- 2 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
+- filtre avant téléchargement : 5 vidéo(s) sans mode ni score rejetée(s) sans téléchargement (yZxNpqm476Y, B1ojK2HwKNo, DxAo1RveaAo, AobrwcGh6FQ, 9r6Up5VgoEM)
+- 31 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
