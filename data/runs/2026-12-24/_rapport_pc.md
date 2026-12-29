@@ -533,3 +533,17 @@ Un bloc par passage PC, le plus récent en bas, jamais effacé. Le passage GitHu
 - Sous-titres en attente : 10 avant la règle → 1 après (9 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 - Résumé GB : Lv-euFZgAR8 · DEFQI GAMES · Results lu (699-728 s) · 193 RC à vérifier · water · final_score relu par gabarits de chiffres
+
+<!-- passage-pc pc-daily 2026-12-29T23:00:28.897706+00:00 -->
+## Passage pc-daily — 2026-12-30 00:00 (Paris)
+
+- Top 10 couvert : non (1 vidéo candidate au top 10 restante)
+- **Passage complet : non** (vidéos restantes à traiter)
+- Vidéos traitées ce passage : 1 · en_cours restantes : 19 (dont 2 à traiter par le PC)
+- Erreurs bloquantes : aucune
+- Lancement : manuel
+- Durée du passage : 4 min
+- Critère de gel n° 3 : 1/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
+- Sous-titres en attente : 2 avant la règle → 2 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
