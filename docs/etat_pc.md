@@ -12,17 +12,17 @@ _Mis à jour le 29/12 10:41 (Paris). Page automatique : ne pas modifier. Guide :
 - Erreurs du dernier passage : aucune
 
 ## pc lycée (renfort)
-- Dernière activité : 29/12 09:08 (il y a 92 min)
+- Dernière activité : 29/12 09:08 (il y a 93 min)
 - Prochain passage attendu : 29/12 11:00 (Paris)
 - Dernier passage : début 29/12 09:04, fin 29/12 09:37 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 15 ; lues 2 ; écartées sans téléchargement 13
 - Erreurs du dernier passage : aucune
 
 ## pc boulot (renfort)
-- Dernière activité : 29/12 10:40 (il y a 0 min)
+- Dernière activité : 29/12 10:40 (il y a 1 min)
 - Prochain passage attendu : 29/12 12:00 (Paris)
-- Dernier passage : début 29/12 10:40, fin 29/12 10:40 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 0 ; lues 0 — rien lu : file vide (aucune vidéo à lire)
+- Dernier passage : début 29/12 10:40, fin 29/12 10:41 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 1 ; lues 1
 - Erreurs du dernier passage : aucune
 
 ## Verrous
