@@ -1,4 +1,8 @@
-# Rapport — semaine 2026-12-24 — passage pc-daily — 2026-12-30 00:00 (Paris)
+# Rapport — semaine 2026-12-24 — passage daily — 2026-12-30 00:05 (Paris)
+
+Dernier passage du PC (`_rapport_pc.md`, recopié) :
+
+## Passage pc-daily — 2026-12-30 00:00 (Paris)
 
 - Top 10 couvert : non (1 vidéo candidate au top 10 restante)
 - **Passage complet : non** (vidéos restantes à traiter)
@@ -11,7 +15,9 @@
 - Sous-titres en attente : 2 avant la règle → 2 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 
-- Semaine : 19 en cours (dont 2 pour le PC), 47 terminée(s), 244 rejetée(s)
+- Quota : 1772 unités
+- Ce passage : 3 vidéo(s) nouvelle(s), 1 rejetée(s), 0 score(s) provisoire(s)
+- Semaine : 22 en cours (dont 5 pour le PC), 47 terminée(s), 245 rejetée(s)
 - Classements : bot 15, gb 23, poc 3
 
 ## À vérifier (6)
@@ -33,5 +39,4 @@
 - rien
 
 ## Erreurs et alertes
-- TAoss9Y0V4o : libellés ko inconnus ou écran Results absent (langue ko gérée) (aucun écran GB reconnu)
-- 19 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- rien
