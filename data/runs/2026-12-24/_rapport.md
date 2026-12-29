@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-29 08:07 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-29 08:09 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -15,8 +15,8 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Sous-titres en attente : 1 avant la règle → 1 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 
-- Semaine : 34 en cours (dont 18 pour le PC), 43 terminée(s), 195 rejetée(s)
-- Classements : bot 13, gb 21, poc 3
+- Semaine : 32 en cours (dont 16 pour le PC), 44 terminée(s), 196 rejetée(s)
+- Classements : bot 14, gb 21, poc 3
 
 ## À vérifier (6)
 - gb · Son Titan · 194 · rKUNMtBr1i0 · écart OCR zone/image : rage_count; rage_count relu par gabarits de chiffres; lecture fusionnée (20 images); contrôle sans Hunter Rank : Hunter Rank lus non décroissants; RC cohérent avec les dégâts (attendu ≈ 194); une seule run trouvée
