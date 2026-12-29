@@ -337,7 +337,11 @@
         "hunter_rank_4": [
           [
             287745720140,
-            3
+            2
+          ],
+          [
+            87745720140,
+            1
           ],
           [
             987745727140,
@@ -370,12 +374,6 @@
           [
             12286315583387,
             4
-          ]
-        ],
-        "hunter_rank_1": [
-          [
-            9063499513960,
-            1
           ]
         ]
       },
@@ -479,7 +477,7 @@
             "play_time": "03:00",
             "hunter_rank_2": 25177593183,
             "hunter_rank_3": 412581235212,
-            "hunter_rank_4": 287745720140,
+            "hunter_rank_4": 87745720140,
             "hunter_rank_5": 23532290050,
             "hunter_rank_6": 6190540208
           }
@@ -490,7 +488,6 @@
             "player_score": 12286315583387,
             "final_score": 17504986484720,
             "rage_count": 172,
-            "hunter_rank_1": 9063499513960,
             "hunter_rank_2": 625127593763,
             "hunter_rank_3": 412581236212,
             "hunter_rank_4": 987745727140,
@@ -542,9 +539,14 @@
         ]
       ],
       "t_debut": 6,
-      "t_fin": 12
+      "t_fin": 12,
+      "hunter_ids": [
+        "cha-hae-in-the-pure-sword-princess",
+        "meri-laine"
+      ]
     },
     "notes": [
+      "chasseurs reconnus : 2/6",
       "final_score relu par gabarits de chiffres",
       "somme exacte par gabarits de chiffres : Final Score 17504986484720 (1 combinaison exacte)",
       "lecture fusionnée (7 images)",
@@ -15597,7 +15599,7 @@
         6424820685
       ],
       "hunter_ranks_lus": 6,
-      "n_images": 21,
+      "n_images": 23,
       "successor_score": null,
       "successeur_present": false,
       "duree_video_s": 729,
@@ -15613,80 +15615,84 @@
           ],
           [
             49539037118777,
-            18
+            20
           ]
         ],
         "final_score": [
           [
             58297971985317,
-            19
+            21
           ]
         ],
         "rage_count": [
           [
             193,
-            21
+            23
           ]
         ],
         "play_time": [
           [
             "03:00",
-            19
+            21
           ]
         ],
         "stage": [
           [
             "Queen Ant",
-            18
+            20
           ]
         ],
         "hunter_rank_1": [
           [
             7065070666010,
-            18
+            15
+          ],
+          [
+            47065070666010,
+            5
           ]
         ],
         "hunter_rank_2": [
           [
             704550608892,
-            11
+            9
           ],
           [
             704550608822,
-            7
+            11
           ]
         ],
         "hunter_rank_3": [
           [
             504542014486,
-            18
+            20
           ]
         ],
         "hunter_rank_4": [
           [
             436807030484,
-            17
+            18
           ],
           [
             436807030464,
-            1
+            2
           ]
         ],
         "hunter_rank_5": [
           [
             41539726073,
-            18
+            20
           ]
         ],
         "hunter_rank_6": [
           [
             6424820685,
-            18
+            20
           ]
         ]
       },
-      "rc_images": 21,
-      "final_images": 19,
+      "rc_images": 23,
+      "final_images": 21,
       "rc_t": {
         "193": 715
       },
@@ -15698,6 +15704,10 @@
           ],
           [
             716,
+            193
+          ],
+          [
+            717,
             193
           ],
           [
@@ -15721,6 +15731,10 @@
             193
           ],
           [
+            721,
+            193
+          ],
+          [
             721.5,
             193
           ],
@@ -15733,7 +15747,7 @@
             193
           ],
           [
-            723.0,
+            723,
             193
           ],
           [
@@ -15745,7 +15759,7 @@
             193
           ],
           [
-            725.0,
+            725,
             193
           ],
           [
@@ -15769,7 +15783,7 @@
             193
           ],
           [
-            728.0,
+            728,
             193
           ],
           [
@@ -15787,6 +15801,10 @@
             58297971
           ],
           [
+            717,
+            58297971985317
+          ],
+          [
             717.5,
             58297971985317
           ],
@@ -15807,6 +15825,10 @@
             58297971985317
           ],
           [
+            721,
+            58297971985317
+          ],
+          [
             721.5,
             58297971985317
           ],
@@ -15819,7 +15841,7 @@
             58297971985317
           ],
           [
-            723.0,
+            723,
             58297971985317
           ],
           [
@@ -15831,7 +15853,7 @@
             58297971985317
           ],
           [
-            725.0,
+            725,
             58297971985317
           ],
           [
@@ -15855,7 +15877,7 @@
             58297971985317
           ],
           [
-            728.0,
+            728,
             58297971985317
           ],
           [
@@ -15880,6 +15902,22 @@
             "final_score": 58297971,
             "rage_count": 193,
             "play_time": "03:00"
+          }
+        ],
+        [
+          717,
+          {
+            "stage": "Queen Ant",
+            "player_score": 49539037118777,
+            "final_score": 58297971985317,
+            "rage_count": 193,
+            "play_time": "03:00",
+            "hunter_rank_1": 47065070666010,
+            "hunter_rank_2": 704550608822,
+            "hunter_rank_3": 504542014486,
+            "hunter_rank_4": 436807030484,
+            "hunter_rank_5": 41539726073,
+            "hunter_rank_6": 6424820685
           }
         ],
         [
@@ -15955,6 +15993,22 @@
           }
         ],
         [
+          721,
+          {
+            "stage": "Queen Ant",
+            "player_score": 49539037118777,
+            "final_score": 58297971985317,
+            "rage_count": 193,
+            "play_time": "03:00",
+            "hunter_rank_1": 47065070666010,
+            "hunter_rank_2": 704550608822,
+            "hunter_rank_3": 504542014486,
+            "hunter_rank_4": 436807030484,
+            "hunter_rank_5": 41539726073,
+            "hunter_rank_6": 6424820685
+          }
+        ],
+        [
           721.5,
           {
             "stage": "Queen Ant",
@@ -16003,14 +16057,14 @@
           }
         ],
         [
-          723.0,
+          723,
           {
             "stage": "Queen Ant",
             "player_score": 49539037118777,
             "final_score": 58297971985317,
             "rage_count": 193,
             "play_time": "03:00",
-            "hunter_rank_1": 7065070666010,
+            "hunter_rank_1": 47065070666010,
             "hunter_rank_2": 704550608822,
             "hunter_rank_3": 504542014486,
             "hunter_rank_4": 436807030484,
@@ -16051,15 +16105,15 @@
           }
         ],
         [
-          725.0,
+          725,
           {
             "stage": "Queen Ant",
             "player_score": 49539037118777,
             "final_score": 58297971985317,
             "rage_count": 193,
             "play_time": "03:00",
-            "hunter_rank_1": 7065070666010,
-            "hunter_rank_2": 704550608892,
+            "hunter_rank_1": 47065070666010,
+            "hunter_rank_2": 704550608822,
             "hunter_rank_3": 504542014486,
             "hunter_rank_4": 436807030484,
             "hunter_rank_5": 41539726073,
@@ -16147,17 +16201,17 @@
           }
         ],
         [
-          728.0,
+          728,
           {
             "stage": "Queen Ant",
             "player_score": 49539037118777,
             "final_score": 58297971985317,
             "rage_count": 193,
             "play_time": "03:00",
-            "hunter_rank_1": 7065070666010,
-            "hunter_rank_2": 704550608892,
+            "hunter_rank_1": 47065070666010,
+            "hunter_rank_2": 704550608822,
             "hunter_rank_3": 504542014486,
-            "hunter_rank_4": 436807030484,
+            "hunter_rank_4": 436807030464,
             "hunter_rank_5": 41539726073,
             "hunter_rank_6": 6424820685
           }
@@ -16200,6 +16254,7 @@
         ],
         "hunter_rank_4": [
           464,
+          6807030464,
           436807030464
         ],
         "hunter_rank_5": [
@@ -16211,15 +16266,21 @@
         "final_score": [
           58297971985317
         ]
-      }
+      },
+      "hunter_ids": [
+        "cha-hae-in-the-pure-sword-princess",
+        "han-se-mi",
+        "meri-laine"
+      ]
     },
     "notes": [
       "final_score relu par gabarits de chiffres",
       "écart OCR zone/image : final_score",
       "écart OCR zone/image : player_score",
       "Final Score implausible écarté : 58297971",
+      "chasseurs reconnus : 3/6",
       "somme exacte par gabarits de chiffres : Final Score 58297971985317 (1 combinaison exacte)",
-      "lecture fusionnée (21 images)",
+      "lecture fusionnée (23 images)",
       "Final Score implausible écarté : 58297971"
     ]
   },

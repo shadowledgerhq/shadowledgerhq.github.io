@@ -84,6 +84,41 @@ def apprendre(racine, ids_build, crops, cartes, cfg):
     return n_appris
 
 
+def amorcer(racine, crops, cartes, cfg):
+    """29/12 (NegKacCDl98) : la banque ne se remplissait jamais (aucun build GB n'identifie les chasseurs). Un portrait AGRANDI 4 fois se compare à
+    TOUTES les cartes : il est appris seulement si une carte atteint `min_corr_biblio` et `rapport` × la suivante. Retourne [(id, score)] appris."""
+    import portraits
+    c = (cfg or {}).get("portraits") or {}
+    mini, rapport = c.get("min_corr_biblio", 40), c.get("rapport", 2)
+    appris = []
+    for cr in crops:
+        grand = cr.resize((cr.width * 4, cr.height * 4), 1)      # 1 = LANCZOS
+        ligne = {k: max(portraits.correspondances(x, grand) for x in (v if isinstance(v, (list, tuple)) else [v])) for k, v in cartes.items()}
+        premier, second = (sorted(ligne.values(), reverse=True) + [0, 0])[:2]
+        if premier < mini or premier < rapport * max(second, 1):
+            continue
+        best = max(ligne, key=ligne.get)
+        d = dossier(racine)
+        d.mkdir(parents=True, exist_ok=True)
+        n = len(list(d.glob(f"{best}-*.png")))
+        if n < MAX_PAR_CHASSEUR:
+            cr.convert("RGB").save(d / f"{best}-{n + 1}.png")
+            appris.append((best, premier))
+    return appris
+
+
+def concordants(ids):
+    """29/12 : un élément tiré des portraits demande au moins 2 chasseurs reconnus du même élément (un seul reconnu ne décrit pas l'équipe).
+    Identifiants inconnus de la base : aucun élément en sort, rien à filtrer."""
+    import json
+    from donnees import RACINE
+    base = json.loads((RACINE / "data" / "db" / "hunters.json").read_text("utf-8"))
+    base = base.get("items", base.get("hunters", base)) if isinstance(base, dict) else base
+    els = {h["id"]: h.get("element") for h in (base.values() if isinstance(base, dict) else base)}
+    vus = [els.get(i) for i in ids if i and els.get(i)]
+    return not vus or any(vus.count(e) >= 2 for e in vus)
+
+
 def lire(img, config, racine, successeur=False):
     """([id | None] * 6 | None, nombre reconnu). None si la banque est vide ou l'image n'est pas 16:9."""
     w, h = img.size
@@ -93,4 +128,6 @@ def lire(img, config, racine, successeur=False):
     if not banque:
         return None, 0
     ids = reconnaitre(decouper(img, zones_portraits(config, successeur)), banque, config)
+    if not concordants(ids):
+        return None, 0
     return ids, sum(1 for i in ids if i)

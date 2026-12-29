@@ -750,7 +750,7 @@
         "damage_lu": true,
         "damage_images": 20,
         "element": "water",
-        "element_source": "titre"
+        "element_source": "titre+ecran"
       }
     ]
   },
@@ -886,6 +886,49 @@
     ]
   },
   {
+    "run_id": "gb-2026-12-24-NegKacCDl98",
+    "week": "2026-12-24",
+    "mode": "gb",
+    "channel_id": "UCpO5zo-sI9gOFRN-kva5NmQ",
+    "player": "Zefir ",
+    "channel": "Zefir ",
+    "video_id": "NegKacCDl98",
+    "video_ids": [
+      "NegKacCDl98"
+    ],
+    "published_at": "2026-12-24T16:32:18+01:00",
+    "lang": "ru",
+    "score": {
+      "total": 172,
+      "runs": [
+        172
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "video-complete",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 19,
+    "notes": "chasseurs reconnus : 2/6; final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 17504986484720 (1 combinaison exacte); lecture fusionnée (7 images); boss non contrôlé; RC cohérent avec les dégâts (attendu ≈ 172); groupes inconnus : 2e run non additionnée (172, NM4usogdiw4); une seule run",
+    "runs_detail": [
+      {
+        "video_id": "NegKacCDl98",
+        "published_at": "2026-12-24T16:32:18+01:00",
+        "t": 6,
+        "stage": null,
+        "team": null,
+        "score_source": "video-complete",
+        "exact": true,
+        "damage": 17504986484720,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 7,
+        "element": "water",
+        "element_source": "ecran"
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-24-mTG81dHwgjM",
     "week": "2026-12-24",
     "mode": "gb",
@@ -908,7 +951,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 19,
+    "rank": 20,
     "notes": "final_score relu par gabarits de chiffres; format non standard; RC rejeté du vote (inférieur au RC du HUD 145) : 13; RC rejeté du vote (inférieur au RC du HUD 145) : 6; RC rejeté du vote (inférieur au RC du HUD 145) : 2; Final Score implausible écarté : 1; écart OCR zone/image : player_score; rage_count relu par gabarits de chiffres; Final Score implausible écarté : 1, 13703930; somme exacte par gabarits de chiffres : Final Score 13703930342275 (1 combinaison exacte); lecture fusionnée (15 images); RC discordant écarté : 161 (t=387); RC cohérent avec les dégâts (attendu ≈ 168); une seule run",
     "runs_detail": [
       {
@@ -953,7 +996,7 @@
     "exact": true,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "final_score relu par gabarits de chiffres; écart OCR zone/image : final_score; écart OCR zone/image : player_score; somme exacte par gabarits de chiffres : Final Score 58297971985317 (1 combinaison exacte); lecture fusionnée (21 images); Final Score implausible écarté : 58297971; RC cohérent avec les dégâts (attendu ≈ 193); groupes inconnus : 2e run non additionnée (191, Lv-euFZgAR8); une seule run; à vérifier : élément de la run non identifié; à vérifier : 2 runs annoncées, 1 seule lue (RC 191 à 660 s + RC 193 à 715 s)",
+    "notes": "final_score relu par gabarits de chiffres; écart OCR zone/image : final_score; écart OCR zone/image : player_score; Final Score implausible écarté : 58297971; chasseurs reconnus : 3/6; somme exacte par gabarits de chiffres : Final Score 58297971985317 (1 combinaison exacte); lecture fusionnée (23 images); RC cohérent avec les dégâts (attendu ≈ 193); groupes inconnus : 2e run non additionnée (191, Lv-euFZgAR8); une seule run; à vérifier : 2 runs annoncées, 1 seule lue (RC 191 à 660 s + RC 193 à 715 s)",
     "runs_detail": [
       {
         "video_id": "Lv-euFZgAR8",
@@ -966,52 +1009,9 @@
         "damage": 58297971985317,
         "damage_exact": true,
         "damage_lu": true,
-        "damage_images": 19,
-        "element": null,
-        "element_source": null
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-24-NegKacCDl98",
-    "week": "2026-12-24",
-    "mode": "gb",
-    "channel_id": "UCpO5zo-sI9gOFRN-kva5NmQ",
-    "player": "Zefir ",
-    "channel": "Zefir ",
-    "video_id": "NegKacCDl98",
-    "video_ids": [
-      "NegKacCDl98"
-    ],
-    "published_at": "2026-12-24T16:32:18+01:00",
-    "lang": "ru",
-    "score": {
-      "total": 172,
-      "runs": [
-        172
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "video-complete",
-    "exact": true,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 17504986484720 (1 combinaison exacte); lecture fusionnée (7 images); boss non contrôlé; RC cohérent avec les dégâts (attendu ≈ 172); groupes inconnus : 2e run non additionnée (172, NM4usogdiw4); une seule run; à vérifier : élément de la run non identifié",
-    "runs_detail": [
-      {
-        "video_id": "NegKacCDl98",
-        "published_at": "2026-12-24T16:32:18+01:00",
-        "t": 6,
-        "stage": null,
-        "team": null,
-        "score_source": "video-complete",
-        "exact": true,
-        "damage": 17504986484720,
-        "damage_exact": true,
-        "damage_lu": true,
-        "damage_images": 7,
-        "element": null,
-        "element_source": null
+        "damage_images": 21,
+        "element": "water",
+        "element_source": "ecran"
       }
     ]
   },

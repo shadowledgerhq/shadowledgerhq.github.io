@@ -191,3 +191,21 @@ def test_bandeau_lu_sur_la_ligne_du_joueur(image):
     import chrono_gabarits
     lu = chrono_gabarits.lire_image(OCR / image, CONFIG)
     assert lu["bandeau"][0] == lu["phases"][2][0] == "00:32.308"
+
+
+def test_portraits_du_results_donnent_l_element_de_zefir():
+    """29/12 (NegKacCDl98) : vidéo sans combat ; la banque de portraits (apprise sur d'AUTRES vidéos) reconnaît 2 chasseurs Eau."""
+    from PIL import Image
+    import hunters_results
+    im = Image.open(OCR / "NegKacCDl98_recherche_11_gb_results_partiel.jpg").convert("RGB")
+    bande = round(im.width * 9 / 16)
+    haut = (im.height - bande) // 2
+    ids, n = hunters_results.lire(im.crop((0, haut, im.width, haut + bande)).resize((1920, 1080)), CONFIG, RACINE)
+    assert n == 2 and set(i for i in ids if i) == {"cha-hae-in-the-pure-sword-princess", "meri-laine"}
+
+
+def test_un_seul_chasseur_reconnu_ne_donne_pas_l_element():
+    import hunters_results
+    assert not hunters_results.concordants(["yuqi", None, None])
+    assert not hunters_results.concordants(["yuqi", "meri-laine"])
+    assert hunters_results.concordants(["meri-laine", None, "cha-hae-in-the-pure-sword-princess"])
