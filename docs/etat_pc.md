@@ -2,13 +2,13 @@
 
 **Tout va bien.**
 
-_Mis à jour le 30/12 08:15 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 30/12 08:29 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
-- Dernière activité : 30/12 08:00 (il y a 14 min)
+- Dernière activité : 30/12 08:29 (il y a 0 min)
 - Prochain passage attendu : 30/12 16:00 (Paris)
-- Dernier passage : début 30/12 00:05, fin 30/12 00:05 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 2 ; lues 0 ; prises par un autre PC 2 — rien lu : 2 vidéo(s) déjà prises par un autre PC
+- Dernier passage : début 30/12 08:00, fin 30/12 08:29 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 2 ; lues 2
 - Erreurs du dernier passage : aucune
 
 ## pc lycée (renfort)
@@ -19,7 +19,7 @@ _Mis à jour le 30/12 08:15 (Paris). Page automatique : ne pas modifier. Guide :
 - Erreurs du dernier passage : aucune
 
 ## pc boulot (renfort)
-- Dernière activité : 30/12 08:08 (il y a 7 min)
+- Dernière activité : 30/12 08:08 (il y a 21 min)
 - Prochain passage attendu : 30/12 10:00 (Paris)
 - Dernier passage : début 29/12 22:41, fin 29/12 22:41 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 1 ; lues 0 ; prises par un autre PC 1 — rien lu : 1 vidéo(s) déjà prises par un autre PC
@@ -28,4 +28,4 @@ _Mis à jour le 30/12 08:15 (Paris). Page automatique : ne pas modifier. Guide :
 ## Verrous
 - Vidéos en cours de lecture maintenant : 1
 - Verrous bloqués (PC éteint en route) : 1 (NLKDQL67FKM) : ils se libèrent seuls.
-- Jeton YouTube : libre
+- Jeton YouTube : pc-boulot (pause)
