@@ -80,6 +80,31 @@
     ]
   },
   {
+    "video_id": "m2wzsG9i69g",
+    "channel_id": "UCFcYmsvelaU0rxAXo_srFhg",
+    "channel_title": "OhchiGameS",
+    "published_at": "2026-12-29T14:23:05Z",
+    "lang": "ja",
+    "mode": "bot",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": null,
+    "stage": null,
+    "team": null,
+    "score": 44.0,
+    "score_source": "description",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {},
+    "notes": [
+      "score provisoire (description) : 44s"
+    ]
+  },
+  {
     "video_id": "TwHqVTcZKCk",
     "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
     "channel_title": "SNG",
@@ -3800,68 +3825,6 @@
     "regles": 22,
     "bot_season_week": null,
     "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 237,
-    "stage": null,
-    "team": 1,
-    "score": 177,
-    "score_source": "record",
-    "exact": true,
-    "confidence": "sur",
-    "detail": {
-      "damage_exact": false,
-      "damage_step": null,
-      "total_score": 42784036575231,
-      "total_score_affiche": 42784036575231,
-      "total_rage_count": 351,
-      "challenge_count": 2,
-      "time_left": "6d"
-    },
-    "notes": []
-  },
-  {
-    "video_id": "nP3zgzBMcCE",
-    "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
-    "channel_title": "Eden(이든)",
-    "published_at": "2026-12-24T10:34:10Z",
-    "lang": "ko",
-    "mode": "gb",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": 19210000000000,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 237,
-    "stage": null,
-    "team": 2,
-    "score": 174,
-    "score_source": "record",
-    "exact": true,
-    "confidence": "sur",
-    "detail": {
-      "damage_exact": false,
-      "damage_step": 10000000000.0,
-      "total_score": 42784036575231,
-      "total_score_affiche": 42784036575231,
-      "total_rage_count": 351,
-      "challenge_count": 2,
-      "time_left": "6d"
-    },
-    "notes": []
-  },
-  {
-    "video_id": "nP3zgzBMcCE",
-    "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
-    "channel_title": "Eden(이든)",
-    "published_at": "2026-12-24T10:34:10Z",
-    "lang": "ko",
-    "mode": "gb",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
     "damage": 19214284839609,
     "gate": null,
     "hunter_mode": null,
@@ -4162,6 +4125,68 @@
       "écart OCR zone/image : rage_count",
       "lecture fusionnée (4 images)"
     ]
+  },
+  {
+    "video_id": "nP3zgzBMcCE",
+    "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
+    "channel_title": "Eden(이든)",
+    "published_at": "2026-12-24T10:34:10Z",
+    "lang": "ko",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 237,
+    "stage": null,
+    "team": 1,
+    "score": 177,
+    "score_source": "record",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": false,
+      "damage_step": null,
+      "total_score": 42784036575231,
+      "total_score_affiche": 42784036575231,
+      "total_rage_count": 351,
+      "challenge_count": 2,
+      "time_left": "6d"
+    },
+    "notes": []
+  },
+  {
+    "video_id": "nP3zgzBMcCE",
+    "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
+    "channel_title": "Eden(이든)",
+    "published_at": "2026-12-24T10:34:10Z",
+    "lang": "ko",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 19210000000000,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 237,
+    "stage": null,
+    "team": 2,
+    "score": 174,
+    "score_source": "record",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": false,
+      "damage_step": 10000000000.0,
+      "total_score": 42784036575231,
+      "total_score_affiche": 42784036575231,
+      "total_rage_count": 351,
+      "challenge_count": 2,
+      "time_left": "6d"
+    },
+    "notes": []
   },
   {
     "video_id": "IxSH6hHvgnM",
@@ -12976,7 +13001,7 @@
       "new_record": true,
       "player_score": 684659131,
       "hunter_ranks": [
-        202840556,
+        2840556,
         null,
         null,
         440006074,
@@ -13048,11 +13073,11 @@
         ],
         "hunter_rank_1": [
           [
-            202840556,
+            2840556,
             1
           ],
           [
-            2840556,
+            202840556,
             1
           ]
         ],
@@ -13070,12 +13095,12 @@
         ],
         "hunter_rank_6": [
           [
-            192543664,
-            1
-          ],
-          [
             192549664,
             2
+          ],
+          [
+            192543664,
+            1
           ]
         ]
       },
@@ -13690,72 +13715,6 @@
     "regles": 22,
     "bot_season_week": null,
     "player_ingame": null,
-    "damage": 125760000000,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 459,
-    "stage": null,
-    "team": 1,
-    "score": 104,
-    "score_source": "record",
-    "exact": true,
-    "confidence": "sur",
-    "detail": {
-      "damage_exact": false,
-      "damage_step": 10000000.0,
-      "total_score": 337702722111,
-      "total_score_affiche": 337702722111,
-      "total_rage_count": 226,
-      "challenge_count": 2,
-      "time_left": "10h 27m"
-    },
-    "notes": [
-      "écart OCR zone/image : total_rage_count"
-    ]
-  },
-  {
-    "video_id": "DXQoyQsoY7s",
-    "channel_id": "UCsQGWKIzJfROX0bI2rMHmog",
-    "channel_title": "Kage Monarch",
-    "published_at": "2026-12-28T16:00:33Z",
-    "lang": "en",
-    "mode": "gb",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 459,
-    "stage": null,
-    "team": 2,
-    "score": 122,
-    "score_source": "record",
-    "exact": true,
-    "confidence": "sur",
-    "detail": {
-      "damage_exact": false,
-      "damage_step": null,
-      "total_score": 337702722111,
-      "total_score_affiche": 337702722111,
-      "total_rage_count": 226,
-      "challenge_count": 2,
-      "time_left": "10h 27m"
-    },
-    "notes": [
-      "écart OCR zone/image : total_rage_count"
-    ]
-  },
-  {
-    "video_id": "DXQoyQsoY7s",
-    "channel_id": "UCsQGWKIzJfROX0bI2rMHmog",
-    "channel_title": "Kage Monarch",
-    "published_at": "2026-12-28T16:00:33Z",
-    "lang": "en",
-    "mode": "gb",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
     "damage": 125763064256,
     "gate": null,
     "hunter_mode": null,
@@ -14035,6 +13994,7 @@
     "notes": [
       "écart OCR zone/image : final_score",
       "écart OCR zone/image : player_score",
+      "RC rejeté du vote (inférieur au RC du HUD 108) : 104",
       "somme exacte par gabarits de chiffres : Final Score 125763064256 (2 combinaisons exactes)",
       "lecture fusionnée (3 images)"
     ]
@@ -14365,8 +14325,75 @@
       "écart OCR zone/image : player_score",
       "RC lu par gabarits de chiffres (tesseract vide)",
       "écart OCR zone/image : rage_count",
+      "RC rejeté du vote (hors courbe dégâts, attendu ≈ 94) : 122",
       "somme exacte par gabarits de chiffres : Final Score 211939657855 (1 combinaison exacte)",
       "lecture fusionnée (5 images)"
+    ]
+  },
+  {
+    "video_id": "DXQoyQsoY7s",
+    "channel_id": "UCsQGWKIzJfROX0bI2rMHmog",
+    "channel_title": "Kage Monarch",
+    "published_at": "2026-12-28T16:00:33Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 125760000000,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 459,
+    "stage": null,
+    "team": 1,
+    "score": 104,
+    "score_source": "record",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": false,
+      "damage_step": 10000000.0,
+      "total_score": 337702722111,
+      "total_score_affiche": 337702722111,
+      "total_rage_count": 226,
+      "challenge_count": 2,
+      "time_left": "10h 27m"
+    },
+    "notes": [
+      "écart OCR zone/image : total_rage_count"
+    ]
+  },
+  {
+    "video_id": "DXQoyQsoY7s",
+    "channel_id": "UCsQGWKIzJfROX0bI2rMHmog",
+    "channel_title": "Kage Monarch",
+    "published_at": "2026-12-28T16:00:33Z",
+    "lang": "en",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 459,
+    "stage": null,
+    "team": 2,
+    "score": 122,
+    "score_source": "record",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": false,
+      "damage_step": null,
+      "total_score": 337702722111,
+      "total_score_affiche": 337702722111,
+      "total_rage_count": 226,
+      "challenge_count": 2,
+      "time_left": "10h 27m"
+    },
+    "notes": [
+      "écart OCR zone/image : total_rage_count"
     ]
   },
   {
@@ -15608,22 +15635,22 @@
         ],
         "hunter_rank_1": [
           [
-            7065070666010,
-            15
-          ],
-          [
             47065070666010,
             5
+          ],
+          [
+            7065070666010,
+            15
           ]
         ],
         "hunter_rank_2": [
           [
-            704550608892,
-            9
-          ],
-          [
             704550608822,
             11
+          ],
+          [
+            704550608892,
+            9
           ]
         ],
         "hunter_rank_3": [
@@ -16296,31 +16323,6 @@
     ]
   },
   {
-    "video_id": "m2wzsG9i69g",
-    "channel_id": "UCFcYmsvelaU0rxAXo_srFhg",
-    "channel_title": "OhchiGameS",
-    "published_at": "2026-12-29T14:23:05Z",
-    "lang": "ja",
-    "mode": "bot",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 44.0,
-    "score_source": "description",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {},
-    "notes": [
-      "score provisoire (description) : 44s"
-    ]
-  },
-  {
     "video_id": "PorrwaRXq58",
     "channel_id": "UC7_M4cwu-cBQWEvXPXTedMQ",
     "channel_title": "El Monarca F2P ",
@@ -16915,13 +16917,15 @@
         "player_score": [
           8003331337,
           718003331337,
-          12718003331337
+          12718003331337,
+          112718003331337
         ],
         "hunter_rank_1": [
           5272221,
           15272221,
           105272221,
           8460105272221,
+          11460105272221,
           18460105272221
         ],
         "hunter_rank_2": [
@@ -16952,9 +16956,11 @@
           7254872523157
         ],
         "hunter_rank_6": [
+          571152,
           571852,
           7571852,
           84571852,
+          147571152,
           61847571852
         ],
         "final_score": [
@@ -16967,7 +16973,7 @@
         "stage": [
           [
             "Hormiga reina",
-            21
+            22
           ]
         ],
         "player_score": [
@@ -16977,17 +16983,21 @@
           ],
           [
             12718009331337,
-            2
+            1
+          ],
+          [
+            12718009931937,
+            1
           ],
           [
             12718003331337,
-            20
+            21
           ]
         ],
         "final_score": [
           [
             25809624288680,
-            23
+            24
           ]
         ],
         "rage_count": [
@@ -17008,50 +17018,26 @@
             1
           ],
           [
-            2691405648,
+            707657409546,
             1
           ],
           [
             902691409646,
-            6
-          ],
-          [
-            2891409648,
-            1
-          ],
-          [
-            402691409646,
             3
           ],
           [
-            207691409646,
-            1
+            402691409646,
+            17
           ],
           [
-            202691409646,
-            1
-          ],
-          [
-            7891405646,
-            1
-          ],
-          [
-            802691409646,
-            1
-          ],
-          [
-            202891409646,
-            4
-          ],
-          [
-            907691409646,
+            407691409646,
             1
           ]
         ],
         "hunter_rank_4": [
           [
             315887203124,
-            22
+            23
           ],
           [
             315887203122,
@@ -17065,11 +17051,15 @@
           ],
           [
             954872529157,
-            3
+            1
+          ],
+          [
+            954872523157,
+            1
           ],
           [
             254872523157,
-            20
+            21
           ]
         ],
         "hunter_rank_6": [
@@ -17091,11 +17081,11 @@
           ],
           [
             3296216977943,
-            11
+            10
           ],
           [
             3296216977343,
-            1
+            3
           ],
           [
             23296216977348,
@@ -17104,7 +17094,7 @@
         ]
       },
       "rc_images": 24,
-      "final_images": 23,
+      "final_images": 24,
       "rc_t": {
         "179": 800
       },
@@ -17222,7 +17212,7 @@
           ],
           [
             804,
-            8680
+            25809624288680
           ],
           [
             805,
@@ -17337,25 +17327,30 @@
         [
           803,
           {
-            "player_score": 12718009331337,
+            "player_score": 12718009931937,
             "final_score": 25809624288680,
             "rage_count": 179,
             "play_time": "19:00",
             "hunter_rank_2": 3256216977349,
-            "hunter_rank_5": 954872529157,
-            "hunter_rank_6": 61847571852
+            "hunter_rank_5": 954872523157,
+            "hunter_rank_6": 61847571852,
+            "hunter_rank_3": 707657409546,
+            "hunter_rank_4": 315887203124
           }
         ],
         [
           804,
           {
-            "final_score": 8680,
+            "final_score": 25809624288680,
             "rage_count": 179,
             "play_time": "03:00",
             "hunter_rank_2": 3296216977943,
             "hunter_rank_4": 315887203124,
-            "hunter_rank_5": 954872529157,
-            "hunter_rank_6": 61847571852
+            "hunter_rank_5": 254872523157,
+            "hunter_rank_6": 61847571852,
+            "stage": "Hormiga reina",
+            "player_score": 12718003331337,
+            "hunter_rank_3": 902691409646
           }
         ],
         [
@@ -17367,7 +17362,7 @@
             "rage_count": 179,
             "play_time": "03:00",
             "hunter_rank_2": 3296216977343,
-            "hunter_rank_3": 2691405648,
+            "hunter_rank_3": 402691409646,
             "hunter_rank_4": 315887203124,
             "hunter_rank_5": 254872523157,
             "hunter_rank_6": 61847571852
@@ -17381,7 +17376,7 @@
             "final_score": 25809624288680,
             "rage_count": 179,
             "play_time": "03:00",
-            "hunter_rank_3": 902691409646,
+            "hunter_rank_3": 402691409646,
             "hunter_rank_4": 315887203124,
             "hunter_rank_5": 254872523157,
             "hunter_rank_6": 61847571852
@@ -17395,7 +17390,7 @@
             "final_score": 25809624288680,
             "rage_count": 179,
             "play_time": "03:00",
-            "hunter_rank_3": 2891409648,
+            "hunter_rank_3": 402691409646,
             "hunter_rank_4": 315887203124,
             "hunter_rank_5": 254872523157,
             "hunter_rank_6": 61847571852
@@ -17424,7 +17419,7 @@
             "final_score": 25809624288680,
             "rage_count": 179,
             "play_time": "03:00",
-            "hunter_rank_3": 207691409646,
+            "hunter_rank_3": 402691409646,
             "hunter_rank_4": 315887203124,
             "hunter_rank_5": 254872523157,
             "hunter_rank_6": 61847571852
@@ -17439,7 +17434,7 @@
             "rage_count": 179,
             "play_time": "03:00",
             "hunter_rank_2": 3296216977943,
-            "hunter_rank_3": 202691409646,
+            "hunter_rank_3": 402691409646,
             "hunter_rank_4": 315887203124,
             "hunter_rank_5": 254872523157,
             "hunter_rank_6": 61847571852
@@ -17469,7 +17464,7 @@
             "rage_count": 179,
             "play_time": "03:00",
             "hunter_rank_2": 3296216977943,
-            "hunter_rank_3": 7891405646,
+            "hunter_rank_3": 402691409646,
             "hunter_rank_4": 315887203124,
             "hunter_rank_5": 254872523157,
             "hunter_rank_6": 61847571852
@@ -17484,7 +17479,7 @@
             "rage_count": 179,
             "play_time": "03:00",
             "hunter_rank_2": 3296216977943,
-            "hunter_rank_3": 902691409646,
+            "hunter_rank_3": 402691409646,
             "hunter_rank_4": 315887203124,
             "hunter_rank_5": 254872523157,
             "hunter_rank_6": 61847571852
@@ -17499,7 +17494,7 @@
             "rage_count": 179,
             "play_time": "03:00",
             "hunter_rank_2": 3296216977943,
-            "hunter_rank_3": 802691409646,
+            "hunter_rank_3": 402691409646,
             "hunter_rank_4": 315887203124,
             "hunter_rank_5": 254872523157,
             "hunter_rank_6": 61847571852
@@ -17514,7 +17509,7 @@
             "rage_count": 179,
             "play_time": "03:00",
             "hunter_rank_2": 3296216977943,
-            "hunter_rank_3": 202891409646,
+            "hunter_rank_3": 402691409646,
             "hunter_rank_4": 315887203124,
             "hunter_rank_5": 254872523157,
             "hunter_rank_6": 61847571852
@@ -17529,7 +17524,7 @@
             "rage_count": 179,
             "play_time": "03:00",
             "hunter_rank_2": 3296216977943,
-            "hunter_rank_3": 202891409646,
+            "hunter_rank_3": 902691409646,
             "hunter_rank_4": 315887203124,
             "hunter_rank_5": 254872523157,
             "hunter_rank_6": 61847571852
@@ -17558,8 +17553,8 @@
             "final_score": 25809624288680,
             "rage_count": 179,
             "play_time": "03:00",
-            "hunter_rank_2": 3296216977943,
-            "hunter_rank_3": 202891409646,
+            "hunter_rank_2": 3296216977343,
+            "hunter_rank_3": 402691409646,
             "hunter_rank_4": 315887203124,
             "hunter_rank_5": 254872523157,
             "hunter_rank_6": 61847571852
@@ -17574,7 +17569,7 @@
             "rage_count": 179,
             "play_time": "03:00",
             "hunter_rank_2": 3296216977943,
-            "hunter_rank_3": 202891409646,
+            "hunter_rank_3": 402691409646,
             "hunter_rank_4": 315887203124,
             "hunter_rank_5": 254872523157,
             "hunter_rank_6": 61847571852
@@ -17588,7 +17583,7 @@
             "final_score": 25809624288680,
             "rage_count": 179,
             "play_time": "03:00",
-            "hunter_rank_3": 902691409646,
+            "hunter_rank_3": 407691409646,
             "hunter_rank_4": 315887203124,
             "hunter_rank_5": 254872523157,
             "hunter_rank_6": 61847571852
@@ -17602,7 +17597,7 @@
             "final_score": 25809624288680,
             "rage_count": 179,
             "play_time": "03:00",
-            "hunter_rank_3": 902691409646,
+            "hunter_rank_3": 402691409646,
             "hunter_rank_4": 315887203124,
             "hunter_rank_5": 254872523157,
             "hunter_rank_6": 61847571852
@@ -17616,7 +17611,7 @@
             "final_score": 25809624288680,
             "rage_count": 179,
             "play_time": "03:00",
-            "hunter_rank_3": 902691409646,
+            "hunter_rank_3": 402691409646,
             "hunter_rank_4": 315887203124,
             "hunter_rank_5": 254872523157,
             "hunter_rank_6": 61847571852
@@ -17630,7 +17625,7 @@
             "final_score": 25809624288680,
             "rage_count": 179,
             "play_time": "03:00",
-            "hunter_rank_3": 907691409646,
+            "hunter_rank_3": 402691409646,
             "hunter_rank_4": 315887203124,
             "hunter_rank_5": 254872523157,
             "hunter_rank_6": 61847571852
@@ -17647,7 +17642,8 @@
             "hunter_rank_3": 902691409646,
             "hunter_rank_4": 315887203124,
             "hunter_rank_5": 254872523157,
-            "hunter_rank_6": 61847571852
+            "hunter_rank_6": 61847571852,
+            "hunter_rank_2": 3296216977343
           }
         ]
       ],
@@ -17658,9 +17654,17 @@
           "water",
           "water",
           "water"
+        ],
+        [
+          "water",
+          "water",
+          "water"
         ]
       ],
       "elements_hud": [
+        "water",
+        "water",
+        "water",
         "water",
         "water",
         "water"
@@ -17672,9 +17676,9 @@
       "rage_count relu par gabarits de chiffres",
       "Final Score implausible écarté : 8680",
       "RC de la zone amputé du 1er chiffre : texte entier retenu",
+      "RC lu par gabarits de chiffres (tesseract vide)",
       "somme exacte par gabarits de chiffres : Final Score 25809624288680 (1 combinaison exacte)",
-      "lecture fusionnée (24 images)",
-      "Final Score implausible écarté : 8680"
+      "lecture fusionnée (24 images)"
     ]
   },
   {
