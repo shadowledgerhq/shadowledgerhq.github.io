@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-30 20:14 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-30 20:18 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -18,8 +18,8 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : PorrwaRXq58 · El Monarca F2P  · Results lu (802-816 s) · 182 RC à vérifier · bandes noires : zones recalées
 - Résumé GB : L91l77OckgE · aucun Results lu · pas classée
 
-- Semaine : 20 en cours (dont 2 pour le PC), 53 terminée(s), 274 rejetée(s)
-- Classements : bot 17, gb 23, poc 3
+- Semaine : 19 en cours (dont 1 pour le PC), 54 terminée(s), 274 rejetée(s)
+- Classements : bot 17, gb 24, poc 3
 
 ## À vérifier (6)
 - gb · DEFQI GAMES · 193 · Lv-euFZgAR8 · final_score relu par gabarits de chiffres; écart OCR zone/image : final_score; écart OCR zone/image : player_score; Final Score implausible écarté : 58297971; chasseurs reconnus : 3/6; somme exacte par gabarits de chiffres : Final Score 58297971985317 (1 combinaison exacte); lecture fusionnée (23 images); RC cohérent avec les dégâts (attendu ≈ 193); groupes inconnus : 2e run non additionnée (191, Lv-euFZgAR8); une seule run; à vérifier : 2 runs annoncées, 1 seule lue (RC 191 à 660 s + RC 193 à 715 s)

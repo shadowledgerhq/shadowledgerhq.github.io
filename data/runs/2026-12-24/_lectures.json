@@ -18271,15 +18271,6 @@
           9219476017246,
           39219476017246
         ],
-        "hunter_rank_1": [
-          9451,
-          89451,
-          119451,
-          92189451,
-          3506992189,
-          506992189451,
-          3506992189451
-        ],
         "hunter_rank_2": [
           91137,
           991137,
@@ -18288,23 +18279,35 @@
           53196991137,
           453196991137
         ],
-        "final_score": [
-          67044727,
-          43737567044727
-        ],
         "hunter_rank_3": [
           6028,
           320196028,
           290320196028
         ],
         "hunter_rank_4": [
+          36757817992,
           236757817992
         ],
         "hunter_rank_5": [
+          848578943,
           26848578943
         ],
         "hunter_rank_6": [
+          975253930,
           3975253930
+        ],
+        "final_score": [
+          67044727,
+          43737567044727
+        ],
+        "hunter_rank_1": [
+          9451,
+          89451,
+          119451,
+          92189451,
+          3506992189,
+          506992189451,
+          3506992189451
         ]
       },
       "duree_video_s": 258,
@@ -18317,14 +18320,24 @@
         ],
         "player_score": [
           [
+            9219476017246,
+            3
+          ],
+          [
             39219476017246,
-            12
+            9
           ]
         ],
         "final_score": [
           [
             43737567044727,
             12
+          ]
+        ],
+        "rage_count": [
+          [
+            188,
+            4
           ]
         ],
         "play_time": [
@@ -18335,34 +18348,32 @@
         ],
         "hunter_rank_1": [
           [
+            506992189451,
+            1
+          ],
+          [
             3508992189451,
-            6
+            4
           ],
           [
             3506992189451,
-            5
-          ]
-        ],
-        "hunter_rank_2": [
-          [
-            253196951137,
-            6
-          ],
-          [
-            253196991137,
             4
           ]
         ],
         "hunter_rank_3": [
           [
             290320196028,
-            6
+            7
           ]
         ],
         "hunter_rank_4": [
           [
+            136757817992,
+            3
+          ],
+          [
             736757817992,
-            6
+            3
           ],
           [
             936757817992,
@@ -18379,19 +18390,35 @@
         ],
         "hunter_rank_5": [
           [
+            848578943,
+            2
+          ],
+          [
+            1848578943,
+            1
+          ],
+          [
             26848578943,
-            11
+            8
           ]
         ],
         "hunter_rank_6": [
           [
+            975253930,
+            3
+          ],
+          [
             3975253930,
-            11
+            8
           ]
         ],
-        "rage_count": [
+        "hunter_rank_2": [
           [
-            188,
+            253196951137,
+            3
+          ],
+          [
+            253196991137,
             4
           ]
         ]
@@ -18399,10 +18426,23 @@
       "rc_images": 4,
       "final_images": 12,
       "rc_t": {
+        "181": 252,
         "188": 255.5
       },
       "sequence": {
         "rage_count": [
+          [
+            252,
+            181
+          ],
+          [
+            253,
+            181
+          ],
+          [
+            254,
+            181
+          ],
           [
             255.5,
             188
@@ -18434,7 +18474,7 @@
             43737567044727
           ],
           [
-            253.0,
+            253,
             43737567044727
           ],
           [
@@ -18442,7 +18482,7 @@
             43737567044727
           ],
           [
-            254.0,
+            254,
             43737567044727
           ],
           [
@@ -18489,15 +18529,15 @@
           252,
           {
             "stage": "Queen Ant",
-            "player_score": 39219476017246,
+            "player_score": 9219476017246,
             "final_score": 43737567044727,
+            "rage_count": 181,
             "play_time": "03:00",
-            "hunter_rank_1": 3508992189451,
-            "hunter_rank_2": 253196951137,
+            "hunter_rank_1": 506992189451,
             "hunter_rank_3": 290320196028,
-            "hunter_rank_4": 736757817992,
-            "hunter_rank_5": 26848578943,
-            "hunter_rank_6": 3975253930
+            "hunter_rank_4": 136757817992,
+            "hunter_rank_5": 848578943,
+            "hunter_rank_6": 975253930
           }
         ],
         [
@@ -18515,17 +18555,17 @@
           }
         ],
         [
-          253.0,
+          253,
           {
             "stage": "Queen Ant",
-            "player_score": 39219476017246,
+            "player_score": 9219476017246,
             "final_score": 43737567044727,
+            "rage_count": 181,
             "play_time": "03:00",
-            "hunter_rank_1": 3506992189451,
-            "hunter_rank_2": 253196951137,
-            "hunter_rank_4": 736757817992,
-            "hunter_rank_5": 26848578943,
-            "hunter_rank_6": 3975253930
+            "hunter_rank_3": 290320196028,
+            "hunter_rank_4": 136757817992,
+            "hunter_rank_5": 1848578943,
+            "hunter_rank_6": 975253930
           }
         ],
         [
@@ -18543,17 +18583,16 @@
           }
         ],
         [
-          254.0,
+          254,
           {
             "stage": "Queen Ant",
-            "player_score": 39219476017246,
+            "player_score": 9219476017246,
             "final_score": 43737567044727,
+            "rage_count": 181,
             "play_time": "03:00",
-            "hunter_rank_1": 3508992189451,
-            "hunter_rank_2": 253196951137,
-            "hunter_rank_4": 736757817992,
-            "hunter_rank_5": 26848578943,
-            "hunter_rank_6": 3975253930
+            "hunter_rank_4": 136757817992,
+            "hunter_rank_5": 848578943,
+            "hunter_rank_6": 975253930
           }
         ],
         [
@@ -18691,26 +18730,22 @@
           null,
           null,
           null
-        ],
-        [
-          null,
-          null,
-          null
         ]
       ],
       "elements_hud": [],
       "hud_rage_count": 163
     },
     "notes": [
+      "format non standard",
+      "écart OCR zone/image : player_score",
       "écart OCR zone/image : rage_count",
       "rage_count relu par gabarits de chiffres",
+      "écart OCR zone/image : final_score",
       "final_score relu par gabarits de chiffres",
       "RC rejeté du vote (hors courbe dégâts, attendu ≈ 188) : 181",
-      "écart OCR zone/image : player_score",
-      "écart OCR zone/image : final_score",
-      "format non standard",
       "somme exacte par gabarits de chiffres : Final Score 43737567044727 (1 combinaison exacte)",
-      "lecture fusionnée (13 images)"
+      "lecture fusionnée (13 images)",
+      "compteur animé"
     ]
   }
 ]
