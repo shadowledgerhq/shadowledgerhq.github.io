@@ -1,20 +1,23 @@
 {
   "pc": "pc-lycee",
   "role": "renfort",
-  "passage": "2026-12-30T10:00:23Z",
+  "passage": "2026-12-30T10:05:01Z",
   "semaine": "2026-12-24",
   "traitees": 0,
-  "ecartees_sans_mode": 0,
-  "uptime_h": 400.7,
-  "fin": "2026-12-30T10:04:53Z",
-  "passage_paris": "30/12 11:00",
+  "ecartees_sans_mode": 4,
+  "uptime_h": 400.8,
+  "fin": "2026-12-30T10:11:22Z",
+  "passage_paris": "30/12 11:05",
   "alertes": [
-    "disque : 11.9 Go libres (alerte sous 15 Go) ; hors dépôt : fichier d'échange 11.2 Go, mises à jour Windows 8.1 Go, Firefox 0.2 Go"
+    "disque : 11.9 Go libres (alerte sous 15 Go) ; hors dépôt : fichier d'échange 11.2 Go, mises à jour Windows 8.1 Go, Firefox 0.2 Go",
+    "3 vidéo(s) reportée(s) pour les images (limite 4)",
+    "H-deuTuAjGQ : 429 / anti-bot YouTube (téléchargement : vérification « not a bot » (cookies refusés ou expirés ?)), reportée au prochain passage ; w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies",
+    "429 / anti-bot YouTube : images arrêtées pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h)"
   ],
-  "file_vue": 1,
+  "file_vue": 7,
   "verrouillees": 1,
   "laissees": 0,
-  "raison_zero": "1 vidéo(s) déjà prises par un autre PC",
-  "en_attente_disque": 2,
-  "head": "6f2decaa"
+  "raison_zero": null,
+  "en_attente_disque": 3,
+  "head": "39c95a85"
 }
