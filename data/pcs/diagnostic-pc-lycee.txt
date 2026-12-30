@@ -1,9 +1,6 @@
-Diagnostic arret - pc-lycee - 2026-12-29 11:00 (heure locale)
+Diagnostic arret - pc-lycee - 2026-12-30 09:00 (heure locale)
 Dernier demarrage de Windows : 2026-12-13 18:23:10
 --- Journal Systeme (arrets 41/1074/6006/6008, demarrage 6005, veille 42/506, reveil 1/107/507, Windows Update 19/43) ---
-12-24 18:45:26 id=43 Installation démarrée : Windows a commencé l'installation de la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.467.152.0) – Canal actuel (large)
-12-24 18:46:00 id=19 Installation réussie : Windows a installé la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.467.152.0) – Canal actuel (large)
-12-24 19:00:03 id=19 Installation réussie : Windows a installé la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.467.152.0) – Canal actuel (large)
 12-25 18:45:39 id=43 Installation démarrée : Windows a commencé l'installation de la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.467.168.0) – Canal actuel (large)
 12-25 18:46:22 id=19 Installation réussie : Windows a installé la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.467.168.0) – Canal actuel (large)
 12-26 18:45:31 id=43 Installation démarrée : Windows a commencé l'installation de la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.467.186.0) – Canal actuel (large)
@@ -13,130 +10,133 @@ Dernier demarrage de Windows : 2026-12-13 18:23:10
 12-28 18:45:26 id=43 Installation démarrée : Windows a commencé l'installation de la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.469.10.0) – Canal actuel (large)
 12-28 18:46:34 id=19 Installation réussie : Windows a installé la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.469.10.0) – Canal actuel (large)
 12-28 19:00:09 id=43 Installation démarrée : Windows a commencé l'installation de la mise à jour suivante : Windows 11, version 25H2
+12-29 18:45:41 id=43 Installation démarrée : Windows a commencé l'installation de la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.469.20.0) – Canal actuel (large)
+12-29 18:46:06 id=19 Installation réussie : Windows a installé la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.469.20.0) – Canal actuel (large)
+12-29 19:00:11 id=43 Installation démarrée : Windows a commencé l'installation de la mise à jour suivante : Windows 11, version 25H2
 --- Sessions (4800 verrouillage, 4801 deverrouillage, 4634 fermeture) ---
 (journal Securite illisible sans droits administrateur)
 --- Taches planifiees ---
-ShadowLedger PC renfort : dernier=12/29/2026 11:00:00 resultat=267009 prochain=12/29/2026 13:00:00 manques=0
+ShadowLedger PC renfort : dernier=12/30/2026 09:00:00 resultat=267009 prochain=12/30/2026 11:00:00 manques=0
 --- logs\pc.lock ---
 (absent)
 --- logs\pc.log (120 dernieres lignes) ---
- docs/essais/ocr/2yVZP41zfg0_tri3_53_bot.jpg        | Bin 0 -> 155956 bytes
- docs/essais/ocr/2yVZP41zfg0_tri3_53_bot.txt        |  15 +
- docs/essais/ocr/2yVZP41zfg0_tri3_55_bot.jpg        | Bin 0 -> 161369 bytes
- docs/essais/ocr/2yVZP41zfg0_tri3_55_bot.txt        |  12 +
- ...v-euFZgAR8_hud_amont_705_gb_results_partiel.jpg | Bin 0 -> 217213 bytes
- ...v-euFZgAR8_hud_amont_705_gb_results_partiel.txt |   9 +
- .../ocr/Lv-euFZgAR8_recherche_682_gb_results.jpg   | Bin 0 -> 216764 bytes
- .../ocr/Lv-euFZgAR8_recherche_682_gb_results.txt   |  11 +
- ...v-euFZgAR8_recherche_694_gb_results_partiel.jpg | Bin 0 -> 218060 bytes
- ...v-euFZgAR8_recherche_694_gb_results_partiel.txt |   8 +
- ...v-euFZgAR8_recherche_713_gb_results_partiel.jpg | Bin 0 -> 218135 bytes
- ...v-euFZgAR8_recherche_713_gb_results_partiel.txt |  10 +
- ...v-euFZgAR8_recherche_728_gb_results_partiel.jpg | Bin 0 -> 216523 bytes
- ...v-euFZgAR8_recherche_728_gb_results_partiel.txt |  10 +
- .../essais/ocr/Lv-euFZgAR8_tri3_717_gb_results.jpg | Bin 0 -> 215869 bytes
- .../essais/ocr/Lv-euFZgAR8_tri3_717_gb_results.txt |   8 +
- .../essais/ocr/Lv-euFZgAR8_tri3_721_gb_results.jpg | Bin 0 -> 218997 bytes
- .../essais/ocr/Lv-euFZgAR8_tri3_721_gb_results.txt |  12 +
- .../essais/ocr/Lv-euFZgAR8_tri3_723_gb_results.jpg | Bin 0 -> 217986 bytes
- .../essais/ocr/Lv-euFZgAR8_tri3_723_gb_results.txt |   7 +
- .../Lv-euFZgAR8_tri3_725_gb_results_partiel.jpg    | Bin 0 -> 216543 bytes
- .../Lv-euFZgAR8_tri3_725_gb_results_partiel.txt    |   9 +
- .../Lv-euFZgAR8_tri4_470_gb_combat_incertain.jpg   | Bin 0 -> 189848 bytes
- .../Lv-euFZgAR8_tri4_470_gb_combat_incertain.txt   |  20 +
- .../Lv-euFZgAR8_tri4_630_gb_combat_incertain.jpg   | Bin 0 -> 155239 bytes
- .../Lv-euFZgAR8_tri4_630_gb_combat_incertain.txt   |  20 +
- .../Lv-euFZgAR8_tri4_660_gb_results_partiel.jpg    | Bin 0 -> 95236 bytes
- .../Lv-euFZgAR8_tri4_660_gb_results_partiel.txt    |  10 +
- docs/essais/ocr/_resume_diag.json                  | 137 ++++--
- docs/etat_pc.md                                    |  25 +-
- pipeline/chrono_gabarits.py                        |  21 +-
+From https://github.com/shadowledgerhq/shadowledgerhq.github.io
+ * branch              main       -> FETCH_HEAD
+Updating a89f1e66..e37a2eaa
+Fast-forward
+ data/pcs/diagnostic-pc-boulot.txt | 184 +++++++++++++++++++-------------------
+ data/pcs/pc-boulot.json           |  20 ++---
+ data/runs/2026-12-24/_rapport.md  |   2 +-
+ data/veille/etat.json             |   2 +-
+ docs/etat_pc.md                   |  18 ++--
+ 5 files changed, 113 insertions(+), 113 deletions(-)
+Ce PC s'appelle pc-lycee (renfort).
+Taches planifiees deja a jour (version 4) : rien a refaire.
+Vidéos prioritaires à lire d'abord : TAoss9Y0V4o, PorrwaRXq58
+Réseau de PC : ce PC = pc-lycee (renfort) ; PC vus : pc-boulot (renfort, vu il y a 22 min), pc-lycee (renfort, vu il y a 0 min), pc-perso (principal, vu il y a 419 min) ; 9 verrou(s) actif(s)
+Passage PC daily — semaine 2026-12-24
+Sous-titres : désactivés sur ce PC (test anti-bot)
+Images (tris 3-4) : 1 vidéo(s)
+[1/1] PorrwaRXq58 : verrouillée par un autre PC, ignorée
+cache : 0 vidéo(s) reprise(s) sans téléchargement, 0 lecture(s) OCR reprise(s), 0 nouvelle(s)
+Vidéos prioritaires pas finies (anti-bot, autre PC…) : TAoss9Y0V4o, PorrwaRXq58 : reprises au prochain passage.
+Réseau de PC : ce PC = pc-lycee (renfort) ; PC vus : pc-boulot (renfort, vu il y a 26 min), pc-lycee (renfort, vu il y a 0 min), pc-perso (principal, vu il y a 422 min) ; 9 verrou(s) actif(s)
+Passage PC daily — semaine 2026-12-24
+Sous-titres : désactivés sur ce PC (test anti-bot)
+Images (tris 3-4) : 0 vidéo(s)
+cache : 0 vidéo(s) reprise(s) sans téléchargement, 0 lecture(s) OCR reprise(s), 0 nouvelle(s)
+Semaine 2026-12-24 : 0 vidéo(s) traitée(s).
+- disque : 12.0 Go libres (alerte sous 15 Go) ; hors dépôt : fichier d'échange 11.2 Go, mises à jour Windows 8.1 Go, Firefox 0.2 Go
+- 2 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
+===== 30/12/2026  9:00:02,07 passage daily  
+From https://github.com/shadowledgerhq/shadowledgerhq.github.io
+ * branch              main       -> FETCH_HEAD
+Updating 1ca44148..ef26ea4e
+Fast-forward
+ data/db/_rapport.md                                |   6 +-
+ data/db/patches.json                               | 103 +++
+ data/non_sures/2026-12-24.json                     |  17 +-
+ data/non_sures/sures_acquises.json                 |   2 +
+ data/pcs/diagnostic-pc-boulot.txt                  | 116 +--
+ data/pcs/diagnostic-pc-perso.txt                   | 232 +++---
+ data/pcs/pc-boulot.json                            |  25 +-
+ data/pcs/pc-perso.json                             |  18 +-
+ data/priorite_auto.json                            |   2 +-
+ data/processed.json                                | 249 +++++-
+ data/rejected/2026-12-24.json                      |  88 ++
+ data/rules/2026-12-24.json                         |   4 +-
+ data/runs/2026-12-24/_lectures.json                | 743 ++++++++++++++++-
+ data/runs/2026-12-24/_meta.json                    |   2 +-
+ data/runs/2026-12-24/_rapport.md                   |  25 +-
+ data/runs/2026-12-24/_rapport_pc.md                |  58 ++
+ data/runs/2026-12-24/_videos.json                  | 130 +++
+ data/runs/2026-12-24/bot.json                      | 135 +--
+ data/runs/2026-12-24/gb.json                       |  30 +-
+ data/tableau_bord_historique.jsonl                 |   1 +
+ data/tableau_bord_passages.jsonl                   |  64 ++
+ data/veille/a_traiter.md                           |  25 -
+ data/veille/etat.json                              |   2 +-
+ data/veille/netmarble.json                         |   2 +-
+ data/veille/nouveautes.md                          |  45 +-
+ data/veille/slagate.json                           |  90 +-
+ docs/TABLEAU_DE_BORD.md                            |  26 +-
+ docs/controle/2026-12-29.md                        |  21 +
+ docs/controle/2026-12-30.md                        |  23 +
+ docs/controle/non-sures-2026-12-24.md              |   5 +-
+ docs/controle/tests-etat.md                        |   6 +-
+ docs/essais/ocr/3lQEWFqN6b8_tri4_1000_bot.jpg      | Bin 0 -> 103585 bytes
+ docs/essais/ocr/3lQEWFqN6b8_tri4_1000_bot.txt      |  25 +
+ docs/essais/ocr/3lQEWFqN6b8_tri4_1010_bot.jpg      | Bin 0 -> 103593 bytes
+ docs/essais/ocr/3lQEWFqN6b8_tri4_1010_bot.txt      |  16 +
+ docs/essais/ocr/3lQEWFqN6b8_tri4_1020_bot.jpg      | Bin 0 -> 103284 bytes
+ docs/essais/ocr/3lQEWFqN6b8_tri4_1020_bot.txt      |  14 +
+ docs/essais/ocr/_resume_diag.json                  | 910 +++------------------
+ docs/essais/ocr/fin/L91l77OckgE_entiere.jpg        | Bin 0 -> 700243 bytes
+ docs/essais/ocr/fin/L91l77OckgE_fin.jpg            | Bin 0 -> 904039 bytes
+ .../ocr/libelles_inconnus/L91l77OckgE_860.jpg      | Bin 0 -> 133619 bytes
+ .../ocr/libelles_inconnus/L91l77OckgE_860.txt      |  14 +
+ .../ocr/libelles_inconnus/L91l77OckgE_870.jpg      | Bin 0 -> 133585 bytes
+ .../ocr/libelles_inconnus/L91l77OckgE_870.txt      |  15 +
+ .../ocr/libelles_inconnus/pCWvjra86Mw_310.jpg      | Bin 0 -> 115931 bytes
+ .../ocr/libelles_inconnus/pCWvjra86Mw_310.txt      |  11 +
+ .../ocr/libelles_inconnus/pCWvjra86Mw_340.jpg      | Bin 0 -> 143291 bytes
+ .../ocr/libelles_inconnus/pCWvjra86Mw_340.txt      |  10 +
+ .../ocr/libelles_inconnus/pCWvjra86Mw_90.jpg       | Bin 0 -> 133990 bytes
+ .../ocr/libelles_inconnus/pCWvjra86Mw_90.txt       |  23 +
+ docs/essais/ocr/pCWvjra86Mw_recherche_517_bot.jpg  | Bin 0 -> 205386 bytes
+ docs/essais/ocr/pCWvjra86Mw_recherche_517_bot.txt  |  18 +
+ docs/essais/ocr/pCWvjra86Mw_recherche_518_bot.jpg  | Bin 0 -> 196155 bytes
+ docs/essais/ocr/pCWvjra86Mw_recherche_518_bot.txt  |  14 +
+ docs/essais/ocr/pCWvjra86Mw_recherche_519_bot.jpg  | Bin 0 -> 195453 bytes
+ docs/essais/ocr/pCWvjra86Mw_recherche_519_bot.txt  |  18 +
+ docs/etat_pc.md                                    |  24 +-
  pipeline/config/etape1.json                        |   2 +-
- pipeline/hunters_results.py                        |  37 ++
- pipeline/ocr_ecrans.py                             |  19 +
- pipeline/pc_lecture.py                             |   5 +-
- pipeline/tests/test_non_regression_lectures.py     |  35 ++
- 108 files changed, 983 insertions(+), 508 deletions(-)
- create mode 100644 data/icons/hunters_results/agnes-rivera-1.png
- create mode 100644 data/icons/hunters_results/agnes-rivera-2.png
- create mode 100644 data/icons/hunters_results/agnes-rivera-3.png
- create mode 100644 data/icons/hunters_results/agnes-rivera-4.png
- create mode 100644 data/icons/hunters_results/amamiya-mirei-1.png
- create mode 100644 data/icons/hunters_results/antoine-martinez-1.png
- create mode 100644 data/icons/hunters_results/antoine-martinez-2.png
- create mode 100644 data/icons/hunters_results/cha-hae-in-2.png
- create mode 100644 data/icons/hunters_results/cha-hae-in-the-pure-sword-princess-1.png
- create mode 100644 data/icons/hunters_results/diana-lopez-1.png
- create mode 100644 data/icons/hunters_results/elena-renault-1.png
- create mode 100644 data/icons/hunters_results/elena-renault-2.png
- create mode 100644 data/icons/hunters_results/emma-laurent-1.png
- create mode 100644 data/icons/hunters_results/gina-1.png
- create mode 100644 data/icons/hunters_results/go-gunhee-1.png
- create mode 100644 data/icons/hunters_results/go-gunhee-2.png
- create mode 100644 data/icons/hunters_results/go-gunhee-3.png
- create mode 100644 data/icons/hunters_results/go-gunhee-4.png
- create mode 100644 data/icons/hunters_results/goto-ryuji-1.png
- create mode 100644 data/icons/hunters_results/goto-ryuji-2.png
- create mode 100644 data/icons/hunters_results/han-se-mi-1.png
- create mode 100644 data/icons/hunters_results/harper-1.png
- create mode 100644 data/icons/hunters_results/holy-guardian-barrier-go-gunhee-1.png
- create mode 100644 data/icons/hunters_results/holy-guardian-barrier-go-gunhee-2.png
- create mode 100644 data/icons/hunters_results/isla-wright-1.png
- create mode 100644 data/icons/hunters_results/isla-wright-2.png
- create mode 100644 data/icons/hunters_results/jung-yerim-1.png
- create mode 100644 data/icons/hunters_results/jung-yerim-2.png
- create mode 100644 data/icons/hunters_results/jung-yerim-3.png
- create mode 100644 data/icons/hunters_results/jung-yerim-4.png
- create mode 100644 data/icons/hunters_results/kang-taeshik-1.png
- create mode 100644 data/icons/hunters_results/laura-walker-1.png
- create mode 100644 data/icons/hunters_results/lee-bora-1.png
- create mode 100644 data/icons/hunters_results/lee-joohee-pilgrim-of-the-labyrinth-1.png
- create mode 100644 data/icons/hunters_results/lennart-niermann-1.png
- create mode 100644 data/icons/hunters_results/lennart-niermann-2.png
- create mode 100644 data/icons/hunters_results/lennart-niermann-3.png
- create mode 100644 data/icons/hunters_results/lennart-niermann-4.png
- create mode 100644 data/icons/hunters_results/meri-laine-1.png
- create mode 100644 data/icons/hunters_results/meri-laine-2.png
- create mode 100644 data/icons/hunters_results/meri-laine-3.png
- create mode 100644 data/icons/hunters_results/meri-laine-4.png
- create mode 100644 data/icons/hunters_results/park-heejin-1.png
- create mode 100644 data/icons/hunters_results/seorin-1.png
- create mode 100644 data/icons/hunters_results/shimizu-akari-1.png
- create mode 100644 data/icons/hunters_results/sian-halat-1.png
- create mode 100644 data/icons/hunters_results/son-kihoon-1.png
- create mode 100644 data/icons/hunters_results/sung-il-hwan-1.png
- create mode 100644 data/icons/hunters_results/tawata-kanae-1.png
- create mode 100644 data/icons/hunters_results/tawata-kanae-2.png
- create mode 100644 data/icons/hunters_results/tawata-kanae-3.png
- create mode 100644 data/icons/hunters_results/yoo-soohyun-1.png
- create mode 100644 data/pcs/diagnostic-pc-boulot.txt
- create mode 100644 docs/essais/ocr/-30o59czVGs_tri3_154.jpg
- create mode 100644 docs/essais/ocr/-30o59czVGs_tri3_154.txt
- create mode 100644 docs/essais/ocr/2yVZP41zfg0_tri3_53_bot.jpg
- create mode 100644 docs/essais/ocr/2yVZP41zfg0_tri3_53_bot.txt
- create mode 100644 docs/essais/ocr/2yVZP41zfg0_tri3_55_bot.jpg
- create mode 100644 docs/essais/ocr/2yVZP41zfg0_tri3_55_bot.txt
- create mode 100644 docs/essais/ocr/Lv-euFZgAR8_hud_amont_705_gb_results_partiel.jpg
- create mode 100644 docs/essais/ocr/Lv-euFZgAR8_hud_amont_705_gb_results_partiel.txt
- create mode 100644 docs/essais/ocr/Lv-euFZgAR8_recherche_682_gb_results.jpg
- create mode 100644 docs/essais/ocr/Lv-euFZgAR8_recherche_682_gb_results.txt
- create mode 100644 docs/essais/ocr/Lv-euFZgAR8_recherche_694_gb_results_partiel.jpg
- create mode 100644 docs/essais/ocr/Lv-euFZgAR8_recherche_694_gb_results_partiel.txt
- create mode 100644 docs/essais/ocr/Lv-euFZgAR8_recherche_713_gb_results_partiel.jpg
- create mode 100644 docs/essais/ocr/Lv-euFZgAR8_recherche_713_gb_results_partiel.txt
- create mode 100644 docs/essais/ocr/Lv-euFZgAR8_recherche_728_gb_results_partiel.jpg
- create mode 100644 docs/essais/ocr/Lv-euFZgAR8_recherche_728_gb_results_partiel.txt
- create mode 100644 docs/essais/ocr/Lv-euFZgAR8_tri3_717_gb_results.jpg
- create mode 100644 docs/essais/ocr/Lv-euFZgAR8_tri3_717_gb_results.txt
- create mode 100644 docs/essais/ocr/Lv-euFZgAR8_tri3_721_gb_results.jpg
- create mode 100644 docs/essais/ocr/Lv-euFZgAR8_tri3_721_gb_results.txt
- create mode 100644 docs/essais/ocr/Lv-euFZgAR8_tri3_723_gb_results.jpg
- create mode 100644 docs/essais/ocr/Lv-euFZgAR8_tri3_723_gb_results.txt
- create mode 100644 docs/essais/ocr/Lv-euFZgAR8_tri3_725_gb_results_partiel.jpg
- create mode 100644 docs/essais/ocr/Lv-euFZgAR8_tri3_725_gb_results_partiel.txt
- create mode 100644 docs/essais/ocr/Lv-euFZgAR8_tri4_470_gb_combat_incertain.jpg
- create mode 100644 docs/essais/ocr/Lv-euFZgAR8_tri4_470_gb_combat_incertain.txt
- create mode 100644 docs/essais/ocr/Lv-euFZgAR8_tri4_630_gb_combat_incertain.jpg
- create mode 100644 docs/essais/ocr/Lv-euFZgAR8_tri4_630_gb_combat_incertain.txt
- create mode 100644 docs/essais/ocr/Lv-euFZgAR8_tri4_660_gb_results_partiel.jpg
- create mode 100644 docs/essais/ocr/Lv-euFZgAR8_tri4_660_gb_results_partiel.txt
+ suivi/tache-planifiee.md                           |   4 +-
+ tools/veille_slagate.py                            |   8 +-
+ 60 files changed, 2074 insertions(+), 1347 deletions(-)
+ create mode 100644 docs/controle/2026-12-29.md
+ create mode 100644 docs/controle/2026-12-30.md
+ create mode 100644 docs/essais/ocr/3lQEWFqN6b8_tri4_1000_bot.jpg
+ create mode 100644 docs/essais/ocr/3lQEWFqN6b8_tri4_1000_bot.txt
+ create mode 100644 docs/essais/ocr/3lQEWFqN6b8_tri4_1010_bot.jpg
+ create mode 100644 docs/essais/ocr/3lQEWFqN6b8_tri4_1010_bot.txt
+ create mode 100644 docs/essais/ocr/3lQEWFqN6b8_tri4_1020_bot.jpg
+ create mode 100644 docs/essais/ocr/3lQEWFqN6b8_tri4_1020_bot.txt
+ create mode 100644 docs/essais/ocr/fin/L91l77OckgE_entiere.jpg
+ create mode 100644 docs/essais/ocr/fin/L91l77OckgE_fin.jpg
+ create mode 100644 docs/essais/ocr/libelles_inconnus/L91l77OckgE_860.jpg
+ create mode 100644 docs/essais/ocr/libelles_inconnus/L91l77OckgE_860.txt
+ create mode 100644 docs/essais/ocr/libelles_inconnus/L91l77OckgE_870.jpg
+ create mode 100644 docs/essais/ocr/libelles_inconnus/L91l77OckgE_870.txt
+ create mode 100644 docs/essais/ocr/libelles_inconnus/pCWvjra86Mw_310.jpg
+ create mode 100644 docs/essais/ocr/libelles_inconnus/pCWvjra86Mw_310.txt
+ create mode 100644 docs/essais/ocr/libelles_inconnus/pCWvjra86Mw_340.jpg
+ create mode 100644 docs/essais/ocr/libelles_inconnus/pCWvjra86Mw_340.txt
+ create mode 100644 docs/essais/ocr/libelles_inconnus/pCWvjra86Mw_90.jpg
+ create mode 100644 docs/essais/ocr/libelles_inconnus/pCWvjra86Mw_90.txt
+ create mode 100644 docs/essais/ocr/pCWvjra86Mw_recherche_517_bot.jpg
+ create mode 100644 docs/essais/ocr/pCWvjra86Mw_recherche_517_bot.txt
+ create mode 100644 docs/essais/ocr/pCWvjra86Mw_recherche_518_bot.jpg
+ create mode 100644 docs/essais/ocr/pCWvjra86Mw_recherche_518_bot.txt
+ create mode 100644 docs/essais/ocr/pCWvjra86Mw_recherche_519_bot.jpg
+ create mode 100644 docs/essais/ocr/pCWvjra86Mw_recherche_519_bot.txt
