@@ -1,4 +1,4 @@
-# Nouveautés à signaler (calculé le 2026-12-29, fenêtre 2 j)
+# Nouveautés à signaler (calculé le 2026-12-30, fenêtre 2 j)
 
 - [slagate.com] Home (2026-12-29) https://www.slagate.com/en
   > texte non enregistré (lire la notice)
