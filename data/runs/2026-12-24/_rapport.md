@@ -1,24 +1,20 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-30 21:17 (Paris)
+# Rapport — semaine 2026-12-24 — passage pc-daily — 2026-12-30 22:00 (Paris)
 
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
-
-## Passage pc-daily — 2026-12-30 16:04 (Paris)
-
-- Top 10 couvert : oui (0 vidéo candidate au top 10 restante)
-- **Passage complet : oui**
-- Vidéos traitées ce passage : 0 · en_cours restantes : 18 (dont 0 à traiter par le PC)
+- Top 10 couvert : non (1 vidéo candidate au top 10 restante)
+- **Passage complet : non** (vidéos restantes à traiter)
+- Vidéos traitées ce passage : 0 · en_cours restantes : 19 (dont 1 à traiter par le PC)
 - Erreurs bloquantes : aucune
-- Lancement : planificateur
-- Durée du passage : 1 min
+- Lancement : manuel
+- Durée du passage : 0 min
 - Critère de gel n° 3 : 1/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
-- Sous-titres en attente : 4 avant la règle → 0 après (4 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
-- Conflit git résolu automatiquement
-- Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
+- Sous-titres en attente : 1 avant la règle → 1 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : PorrwaRXq58 · El Monarca F2P  · Results lu (802-816 s) · 182 RC à vérifier · bandes noires : zones recalées
 - Résumé GB : L91l77OckgE · aucun Results lu · pas classée
+- Résumé GB : udz01oLRrF0 · Results lu (214-233 s) · pas classée
+- Résumé GB : toKBZLboiSk · Monarch_gaming · Results lu (250-257 s) · 188 RC sûr · water
 
-- Semaine : 19 en cours (dont 1 pour le PC), 54 terminée(s), 274 rejetée(s)
+- Semaine : 19 en cours (dont 2 pour le PC), 54 terminée(s), 274 rejetée(s)
 - Classements : bot 17, gb 24, poc 3
 
 ## À vérifier (6)
@@ -40,4 +36,5 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- régime prudent (anti-bot récent sur le réseau) : 3 vidéo(s) par passage, appels YouTube espacés de 420 s
+- 19 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
