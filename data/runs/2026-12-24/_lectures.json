@@ -80,31 +80,6 @@
     ]
   },
   {
-    "video_id": "m2wzsG9i69g",
-    "channel_id": "UCFcYmsvelaU0rxAXo_srFhg",
-    "channel_title": "OhchiGameS",
-    "published_at": "2026-12-29T14:23:05Z",
-    "lang": "ja",
-    "mode": "bot",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 44.0,
-    "score_source": "description",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {},
-    "notes": [
-      "score provisoire (description) : 44s"
-    ]
-  },
-  {
     "video_id": "TwHqVTcZKCk",
     "channel_id": "UCW2lmUISysdDSCucfjG0E_A",
     "channel_title": "SNG",
@@ -16321,37 +16296,110 @@
     ]
   },
   {
-    "video_id": "PorrwaRXq58",
-    "channel_id": "UC7_M4cwu-cBQWEvXPXTedMQ",
-    "channel_title": "El Monarca F2P ",
-    "published_at": "2026-12-29T09:48:43Z",
-    "lang": "es",
-    "mode": "gb",
+    "video_id": "m2wzsG9i69g",
+    "channel_id": "UCFcYmsvelaU0rxAXo_srFhg",
+    "channel_title": "OhchiGameS",
+    "published_at": "2026-12-29T14:23:05Z",
+    "lang": "ja",
+    "mode": "bot",
     "regles": 22,
     "bot_season_week": null,
     "player_ingame": null,
     "damage": null,
     "gate": null,
     "hunter_mode": null,
-    "t": 779,
+    "t": null,
     "stage": null,
     "team": null,
-    "score": null,
-    "score_source": null,
+    "score": 44.0,
+    "score_source": "description",
     "exact": false,
     "confidence": "a_verifier",
+    "detail": {},
+    "notes": [
+      "score provisoire (description) : 44s"
+    ]
+  },
+  {
+    "video_id": "3lQEWFqN6b8",
+    "channel_id": "UCFcYmsvelaU0rxAXo_srFhg",
+    "channel_title": "OhchiGameS",
+    "published_at": "2026-12-29T13:51:09Z",
+    "lang": "ja",
+    "mode": "bot",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 1000,
+    "stage": null,
+    "team": null,
+    "score": 22.48,
+    "score_source": "video-complete",
+    "exact": true,
+    "confidence": "sur",
     "detail": {
-      "ecran": "combat_sans_chrono",
-      "hud_points": 78270492501584,
-      "hud_rage_count": 15,
-      "separateur_perdu": false,
-      "elements_hud": [
-        "water",
-        "water",
-        "water"
+      "phases": [
+        9.195,
+        15.927,
+        22.48
+      ],
+      "play_time": 22,
+      "armes_sjw_vides": false,
+      "v27": true,
+      "v27_sur": true,
+      "par_t": [
+        1000,
+        1010,
+        1020
       ]
     },
-    "notes": []
+    "notes": [
+      "boss non contrôlé",
+      "écart titre/écran : titre 44.0"
+    ]
+  },
+  {
+    "video_id": "pCWvjra86Mw",
+    "channel_id": "UCxWr6z4N0E0g6dNJ3gl4Anw",
+    "channel_title": "LATOYA Gaming",
+    "published_at": "2026-12-30T05:23:22Z",
+    "lang": "en",
+    "mode": "bot",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 517,
+    "stage": null,
+    "team": null,
+    "score": 23.437,
+    "score_source": "video-complete",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "phases": [
+        8.279,
+        15.435,
+        23.437
+      ],
+      "play_time": 23,
+      "armes_sjw_vides": false,
+      "v27": true,
+      "v27_sur": true,
+      "par_t": [
+        517,
+        518,
+        519
+      ]
+    },
+    "notes": [
+      "boss non contrôlé"
+    ]
   },
   {
     "video_id": "PorrwaRXq58",
@@ -16884,6 +16932,39 @@
     "regles": 22,
     "bot_season_week": null,
     "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 779,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat_sans_chrono",
+      "hud_points": 78270492501584,
+      "hud_rage_count": 15,
+      "separateur_perdu": false,
+      "elements_hud": [
+        "water",
+        "water",
+        "water"
+      ]
+    },
+    "notes": []
+  },
+  {
+    "video_id": "PorrwaRXq58",
+    "channel_id": "UC7_M4cwu-cBQWEvXPXTedMQ",
+    "channel_title": "El Monarca F2P ",
+    "published_at": "2026-12-29T09:48:43Z",
+    "lang": "es",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
     "damage": 25809624288680,
     "gate": null,
     "hunter_mode": null,
@@ -16984,12 +17065,12 @@
             1
           ],
           [
-            12718003331337,
-            21
-          ],
-          [
             12718009931937,
             1
+          ],
+          [
+            12718003331337,
+            21
           ]
         ],
         "final_score": [
@@ -17016,19 +17097,19 @@
             1
           ],
           [
-            402691409646,
-            17
+            707657409546,
+            1
           ],
           [
             902691409646,
             3
           ],
           [
-            407691409646,
-            1
+            402691409646,
+            17
           ],
           [
-            707657409546,
+            407691409646,
             1
           ]
         ],
@@ -17052,12 +17133,12 @@
             1
           ],
           [
-            254872523157,
-            21
-          ],
-          [
             954872523157,
             1
+          ],
+          [
+            254872523157,
+            21
           ]
         ],
         "hunter_rank_6": [
@@ -17645,9 +17726,17 @@
           "water",
           "water",
           "water"
+        ],
+        [
+          "water",
+          "water",
+          "water"
         ]
       ],
       "elements_hud": [
+        "water",
+        "water",
+        "water",
         "water",
         "water",
         "water"
@@ -17662,87 +17751,6 @@
       "RC lu par gabarits de chiffres (tesseract vide)",
       "somme exacte par gabarits de chiffres : Final Score 25809624288680 (1 combinaison exacte)",
       "lecture fusionnée (24 images)"
-    ]
-  },
-  {
-    "video_id": "3lQEWFqN6b8",
-    "channel_id": "UCFcYmsvelaU0rxAXo_srFhg",
-    "channel_title": "OhchiGameS",
-    "published_at": "2026-12-29T13:51:09Z",
-    "lang": "ja",
-    "mode": "bot",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 1000,
-    "stage": null,
-    "team": null,
-    "score": 22.48,
-    "score_source": "video-complete",
-    "exact": true,
-    "confidence": "sur",
-    "detail": {
-      "phases": [
-        9.195,
-        15.927,
-        22.48
-      ],
-      "play_time": 22,
-      "armes_sjw_vides": false,
-      "v27": true,
-      "v27_sur": true,
-      "par_t": [
-        1000,
-        1010,
-        1020
-      ]
-    },
-    "notes": [
-      "boss non contrôlé",
-      "écart titre/écran : titre 44.0"
-    ]
-  },
-  {
-    "video_id": "pCWvjra86Mw",
-    "channel_id": "UCxWr6z4N0E0g6dNJ3gl4Anw",
-    "channel_title": "LATOYA Gaming",
-    "published_at": "2026-12-30T05:23:22Z",
-    "lang": "en",
-    "mode": "bot",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": 517,
-    "stage": null,
-    "team": null,
-    "score": 23.437,
-    "score_source": "video-complete",
-    "exact": true,
-    "confidence": "sur",
-    "detail": {
-      "phases": [
-        8.279,
-        15.435,
-        23.437
-      ],
-      "play_time": 23,
-      "armes_sjw_vides": false,
-      "v27": true,
-      "v27_sur": true,
-      "par_t": [
-        517,
-        518,
-        519
-      ]
-    },
-    "notes": [
-      "boss non contrôlé"
     ]
   }
 ]
