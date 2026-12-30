@@ -1,8 +1,6 @@
-Diagnostic arret - pc-perso - 2026-12-30 16:00 (heure locale)
+Diagnostic arret - pc-perso - 2026-12-30 22:00 (heure locale)
 Dernier demarrage de Windows : 2026-12-23 17:56:50
 --- Journal Systeme (arrets 41/1074/6006/6008, demarrage 6005, veille 42/506, reveil 1/107/507, Windows Update 19/43) ---
-12-25 18:07:33 id=43 Installation démarrée : Windows a commencé l'installation de la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.467.168.0) – Canal actuel (large)
-12-25 18:07:43 id=19 Installation réussie : Windows a installé la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.467.168.0) – Canal actuel (large)
 12-26 07:24:18 id=43 Installation démarrée : Windows a commencé l'installation de la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.467.178.0) – Canal actuel (large)
 12-26 07:24:29 id=19 Installation réussie : Windows a installé la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.467.178.0) – Canal actuel (large)
 12-26 18:07:32 id=43 Installation démarrée : Windows a commencé l'installation de la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.467.184.0) – Canal actuel (large)
@@ -27,125 +25,127 @@ Dernier demarrage de Windows : 2026-12-23 17:56:50
 12-29 18:07:39 id=19 Installation réussie : Windows a installé la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.469.20.0) – Canal actuel (large)
 12-30 13:18:27 id=43 Installation démarrée : Windows a commencé l'installation de la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.469.39.0) – Canal actuel (large)
 12-30 13:18:38 id=19 Installation réussie : Windows a installé la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.469.39.0) – Canal actuel (large)
+12-30 18:10:51 id=43 Installation démarrée : Windows a commencé l'installation de la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.469.41.0) – Canal actuel (large)
+12-30 18:11:01 id=19 Installation réussie : Windows a installé la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.469.41.0) – Canal actuel (large)
 --- Sessions (4800 verrouillage, 4801 deverrouillage, 4634 fermeture) ---
 (journal Securite illisible sans droits administrateur)
 --- Taches planifiees ---
 ShadowLedger PC hebdomadaire : dernier=12/24/2026 01:00:00 resultat=0 prochain=12/31/2026 01:00:00 manques=0
 ShadowLedger PC relance : dernier=12/05/2026 02:31:01 resultat=3221225786 prochain= manques=0
-ShadowLedger PC quotidien : dernier=12/30/2026 16:00:01 resultat=267009 prochain=12/30/2026 22:00:00 manques=0
+ShadowLedger PC quotidien : dernier=12/30/2026 22:00:00 resultat=267009 prochain=12/31/2026 08:00:00 manques=0
 --- logs\pc.lock ---
 (absent)
 --- logs\pc.log (120 dernieres lignes) ---
- docs/controle/2026-12-30.md                        |   23 +
- docs/controle/non-sures-2026-12-24.md              |    7 +-
- docs/controle/tests-etat.md                        |    6 +-
- docs/essais/ocr/3lQEWFqN6b8_tri4_1000_bot.jpg      |  Bin 0 -> 103585 bytes
- docs/essais/ocr/3lQEWFqN6b8_tri4_1000_bot.txt      |   25 +
- docs/essais/ocr/3lQEWFqN6b8_tri4_1010_bot.jpg      |  Bin 0 -> 103593 bytes
- docs/essais/ocr/3lQEWFqN6b8_tri4_1010_bot.txt      |   16 +
- docs/essais/ocr/3lQEWFqN6b8_tri4_1020_bot.jpg      |  Bin 0 -> 103284 bytes
- docs/essais/ocr/3lQEWFqN6b8_tri4_1020_bot.txt      |   14 +
- docs/essais/ocr/H-deuTuAjGQ_recherche_52_bot.jpg   |  Bin 0 -> 64296 bytes
- docs/essais/ocr/H-deuTuAjGQ_recherche_52_bot.txt   |    2 +
- docs/essais/ocr/H-deuTuAjGQ_recherche_53_bot.jpg   |  Bin 0 -> 105742 bytes
- docs/essais/ocr/H-deuTuAjGQ_recherche_53_bot.txt   |    6 +
- docs/essais/ocr/H-deuTuAjGQ_recherche_54_bot.jpg   |  Bin 0 -> 106390 bytes
- docs/essais/ocr/H-deuTuAjGQ_recherche_54_bot.txt   |   10 +
- docs/essais/ocr/H-deuTuAjGQ_recherche_55_bot.jpg   |  Bin 0 -> 105820 bytes
- docs/essais/ocr/H-deuTuAjGQ_recherche_55_bot.txt   |   11 +
- docs/essais/ocr/_resume_diag.json                  |  876 +------------
- docs/essais/ocr/fin/L91l77OckgE_entiere.jpg        |  Bin 0 -> 700243 bytes
- docs/essais/ocr/fin/L91l77OckgE_fin.jpg            |  Bin 0 -> 904039 bytes
- docs/essais/ocr/fin/wrZtxaVXR6Q_fin.jpg            |  Bin 0 -> 423701 bytes
- .../ocr/libelles_inconnus/L91l77OckgE_860.jpg      |  Bin 0 -> 133619 bytes
- .../ocr/libelles_inconnus/L91l77OckgE_860.txt      |   14 +
- .../ocr/libelles_inconnus/L91l77OckgE_870.jpg      |  Bin 0 -> 133585 bytes
- .../ocr/libelles_inconnus/L91l77OckgE_870.txt      |   15 +
- .../essais/ocr/libelles_inconnus/wrZtxaVXR6Q_0.jpg |  Bin 0 -> 135345 bytes
- .../essais/ocr/libelles_inconnus/wrZtxaVXR6Q_0.txt |   12 +
- .../ocr/libelles_inconnus/wrZtxaVXR6Q_40.jpg       |  Bin 0 -> 124207 bytes
- .../ocr/libelles_inconnus/wrZtxaVXR6Q_40.txt       |   12 +
- docs/essais/ocr/pCWvjra86Mw_recherche_517_bot.jpg  |  Bin 0 -> 205386 bytes
- docs/essais/ocr/pCWvjra86Mw_recherche_517_bot.txt  |   18 +
- docs/essais/ocr/pCWvjra86Mw_recherche_518_bot.jpg  |  Bin 0 -> 196155 bytes
- docs/essais/ocr/pCWvjra86Mw_recherche_518_bot.txt  |   14 +
- docs/essais/ocr/pCWvjra86Mw_recherche_519_bot.jpg  |  Bin 0 -> 195453 bytes
- docs/essais/ocr/pCWvjra86Mw_recherche_519_bot.txt  |   18 +
- docs/essais/ocr/wrZtxaVXR6Q_recherche_54_bot.jpg   |  Bin 0 -> 126344 bytes
- docs/essais/ocr/wrZtxaVXR6Q_recherche_54_bot.txt   |    9 +
- docs/essais/ocr/wrZtxaVXR6Q_tri3_54_bot.jpg        |  Bin 0 -> 130230 bytes
- docs/essais/ocr/wrZtxaVXR6Q_tri3_54_bot.txt        |    8 +
- docs/etat_pc.md                                    |   38 +-
+ .../ocr/libelles_inconnus/udz01oLRrF0_220.jpg      |  Bin 0 -> 240519 bytes
+ .../ocr/libelles_inconnus/udz01oLRrF0_220.txt      |   22 +
+ .../ocr/libelles_inconnus/udz01oLRrF0_50.jpg       |  Bin 0 -> 167888 bytes
+ .../ocr/libelles_inconnus/udz01oLRrF0_50.txt       |   15 +
+ .../ocr/toKBZLboiSk_hud_amont_252_gb_results.jpg   |  Bin 0 -> 91964 bytes
+ .../ocr/toKBZLboiSk_hud_amont_252_gb_results.txt   |   17 +
+ .../ocr/toKBZLboiSk_recherche_253_gb_results.jpg   |  Bin 0 -> 91922 bytes
+ .../ocr/toKBZLboiSk_recherche_253_gb_results.txt   |   22 +
+ .../ocr/toKBZLboiSk_recherche_254_gb_results.jpg   |  Bin 0 -> 92002 bytes
+ .../ocr/toKBZLboiSk_recherche_254_gb_results.txt   |   24 +
+ docs/essais/ocr/toKBZLboiSk_recherche_255.jpg      |  Bin 0 -> 127512 bytes
+ docs/essais/ocr/toKBZLboiSk_recherche_255.txt      |   19 +
+ .../ocr/toKBZLboiSk_recherche_257_gb_results.jpg   |  Bin 0 -> 149518 bytes
+ .../ocr/toKBZLboiSk_recherche_257_gb_results.txt   |   14 +
+ .../toKBZLboiSk_tri3_232_gb_combat_incertain.jpg   |  Bin 0 -> 265019 bytes
+ .../toKBZLboiSk_tri3_232_gb_combat_incertain.txt   |   17 +
+ .../toKBZLboiSk_tri3_250_gb_results_partiel.jpg    |  Bin 0 -> 106173 bytes
+ .../toKBZLboiSk_tri3_250_gb_results_partiel.txt    |    4 +
+ .../essais/ocr/toKBZLboiSk_tri3_252_gb_results.jpg |  Bin 0 -> 92006 bytes
+ .../essais/ocr/toKBZLboiSk_tri3_252_gb_results.txt |   23 +
+ .../essais/ocr/toKBZLboiSk_tri3_254_gb_results.jpg |  Bin 0 -> 92122 bytes
+ .../essais/ocr/toKBZLboiSk_tri3_254_gb_results.txt |   24 +
+ .../essais/ocr/toKBZLboiSk_tri3_256_gb_results.jpg |  Bin 0 -> 149027 bytes
+ .../essais/ocr/toKBZLboiSk_tri3_256_gb_results.txt |   14 +
+ .../toKBZLboiSk_tri4_150_gb_combat_incertain.jpg   |  Bin 0 -> 179252 bytes
+ .../toKBZLboiSk_tri4_150_gb_combat_incertain.txt   |   12 +
+ .../toKBZLboiSk_tri4_230_gb_combat_incertain.jpg   |  Bin 0 -> 185146 bytes
+ .../toKBZLboiSk_tri4_230_gb_combat_incertain.txt   |    9 +
+ ...dz01oLRrF0_recherche_215_gb_results_partiel.jpg |  Bin 0 -> 120919 bytes
+ ...dz01oLRrF0_recherche_215_gb_results_partiel.txt |   16 +
+ ...dz01oLRrF0_recherche_217_gb_results_partiel.jpg |  Bin 0 -> 120969 bytes
+ ...dz01oLRrF0_recherche_217_gb_results_partiel.txt |   17 +
+ ...dz01oLRrF0_recherche_218_gb_results_partiel.jpg |  Bin 0 -> 117943 bytes
+ ...dz01oLRrF0_recherche_218_gb_results_partiel.txt |   18 +
+ ...dz01oLRrF0_recherche_220_gb_results_partiel.jpg |  Bin 0 -> 118207 bytes
+ ...dz01oLRrF0_recherche_220_gb_results_partiel.txt |   14 +
+ .../udz01oLRrF0_tri3_214_gb_results_partiel.jpg    |  Bin 0 -> 119630 bytes
+ .../udz01oLRrF0_tri3_214_gb_results_partiel.txt    |    9 +
+ .../udz01oLRrF0_tri3_216_gb_results_partiel.jpg    |  Bin 0 -> 121048 bytes
+ .../udz01oLRrF0_tri3_216_gb_results_partiel.txt    |   16 +
+ .../udz01oLRrF0_tri3_218_gb_results_partiel.jpg    |  Bin 0 -> 118126 bytes
+ .../udz01oLRrF0_tri3_218_gb_results_partiel.txt    |   17 +
+ .../ocr/udz01oLRrF0_tri3_4_gb_combat_incertain.jpg |  Bin 0 -> 251197 bytes
+ .../ocr/udz01oLRrF0_tri3_4_gb_combat_incertain.txt |   17 +
+ .../ocr/udz01oLRrF0_tri4_0_gb_combat_incertain.jpg |  Bin 0 -> 141907 bytes
+ .../ocr/udz01oLRrF0_tri4_0_gb_combat_incertain.txt |   15 +
+ .../udz01oLRrF0_tri4_100_gb_combat_incertain.jpg   |  Bin 0 -> 141843 bytes
+ .../udz01oLRrF0_tri4_100_gb_combat_incertain.txt   |   18 +
+ .../udz01oLRrF0_tri4_180_gb_combat_incertain.jpg   |  Bin 0 -> 169167 bytes
+ .../udz01oLRrF0_tri4_180_gb_combat_incertain.txt   |   12 +
+ .../udz01oLRrF0_tri4_210_gb_results_partiel.jpg    |  Bin 0 -> 67513 bytes
+ .../udz01oLRrF0_tri4_210_gb_results_partiel.txt    |    6 +
+ docs/etat_pc.md                                    |   26 +-
  pipeline/config/etape1.json                        |    2 +-
- suivi/tache-planifiee.md                           |    4 +-
- tools/veille_slagate.py                            |    8 +-
- 103 files changed, 3507 insertions(+), 2118 deletions(-)
- create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-3lQEWFqN6b8-1_artifacts_hunter_2_helmet.jpg
- create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-3lQEWFqN6b8-1_artifacts_hunter_3_helmet.jpg
- create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-3lQEWFqN6b8-1_artifacts_hunter_3_necklace.jpg
- create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-3lQEWFqN6b8-1_blessings_sjw_1.jpg
- create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-3lQEWFqN6b8-1_blessings_sjw_2.jpg
- create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-3lQEWFqN6b8-1_blessings_sjw_3.jpg
- create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-3lQEWFqN6b8-1_blessings_sjw_5.jpg
- create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-3lQEWFqN6b8-1_blessings_sjw_6.jpg
- create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-3lQEWFqN6b8-1_hunters_hunter_3.jpg
- create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-3lQEWFqN6b8-1_sjw_skills_sjw_qte_2.jpg
- create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-3lQEWFqN6b8-1_sjw_skills_sjw_skill_1.jpg
- create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-3lQEWFqN6b8-1_sjw_weapons_sjw_0.jpg
- create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-3lQEWFqN6b8-1_weapons_hunter_3.jpg
- create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-pCWvjra86Mw-1_artifacts_hunter_1_necklace.jpg
- create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-pCWvjra86Mw-1_artifacts_hunter_2_necklace.jpg
- create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-pCWvjra86Mw-1_blessings_sjw_2.jpg
- create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-pCWvjra86Mw-1_blessings_sjw_3.jpg
- create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-pCWvjra86Mw-1_blessings_sjw_6.jpg
- create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-pCWvjra86Mw-1_blessings_sjw_7.jpg
- create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-pCWvjra86Mw-1_hunters_hunter_2.jpg
- create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-pCWvjra86Mw-1_hunters_hunter_3.jpg
- create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-pCWvjra86Mw-1_sjw_skills_sjw_qte_2.jpg
- create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-pCWvjra86Mw-1_sjw_skills_sjw_skill_1.jpg
- create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-pCWvjra86Mw-1_sjw_skills_sjw_skill_2.jpg
- create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-pCWvjra86Mw-1_sjw_weapons_sjw_0.jpg
- create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-pCWvjra86Mw-1_weapons_hunter_2.jpg
- create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-pCWvjra86Mw-1_weapons_hunter_3.jpg
- create mode 100644 data/builds/2026-12-24/bot/bot-2026-12-24-3lQEWFqN6b8-1.json
- create mode 100644 data/builds/2026-12-24/bot/bot-2026-12-24-pCWvjra86Mw-1.json
- create mode 100644 docs/controle/2026-12-29.md
- create mode 100644 docs/controle/2026-12-30.md
- create mode 100644 docs/essais/ocr/3lQEWFqN6b8_tri4_1000_bot.jpg
- create mode 100644 docs/essais/ocr/3lQEWFqN6b8_tri4_1000_bot.txt
- create mode 100644 docs/essais/ocr/3lQEWFqN6b8_tri4_1010_bot.jpg
- create mode 100644 docs/essais/ocr/3lQEWFqN6b8_tri4_1010_bot.txt
- create mode 100644 docs/essais/ocr/3lQEWFqN6b8_tri4_1020_bot.jpg
- create mode 100644 docs/essais/ocr/3lQEWFqN6b8_tri4_1020_bot.txt
- create mode 100644 docs/essais/ocr/H-deuTuAjGQ_recherche_52_bot.jpg
- create mode 100644 docs/essais/ocr/H-deuTuAjGQ_recherche_52_bot.txt
- create mode 100644 docs/essais/ocr/H-deuTuAjGQ_recherche_53_bot.jpg
- create mode 100644 docs/essais/ocr/H-deuTuAjGQ_recherche_53_bot.txt
- create mode 100644 docs/essais/ocr/H-deuTuAjGQ_recherche_54_bot.jpg
- create mode 100644 docs/essais/ocr/H-deuTuAjGQ_recherche_54_bot.txt
- create mode 100644 docs/essais/ocr/H-deuTuAjGQ_recherche_55_bot.jpg
- create mode 100644 docs/essais/ocr/H-deuTuAjGQ_recherche_55_bot.txt
- create mode 100644 docs/essais/ocr/fin/L91l77OckgE_entiere.jpg
- create mode 100644 docs/essais/ocr/fin/L91l77OckgE_fin.jpg
- create mode 100644 docs/essais/ocr/fin/wrZtxaVXR6Q_fin.jpg
- create mode 100644 docs/essais/ocr/libelles_inconnus/L91l77OckgE_860.jpg
- create mode 100644 docs/essais/ocr/libelles_inconnus/L91l77OckgE_860.txt
- create mode 100644 docs/essais/ocr/libelles_inconnus/L91l77OckgE_870.jpg
- create mode 100644 docs/essais/ocr/libelles_inconnus/L91l77OckgE_870.txt
- create mode 100644 docs/essais/ocr/libelles_inconnus/wrZtxaVXR6Q_0.jpg
- create mode 100644 docs/essais/ocr/libelles_inconnus/wrZtxaVXR6Q_0.txt
- create mode 100644 docs/essais/ocr/libelles_inconnus/wrZtxaVXR6Q_40.jpg
- create mode 100644 docs/essais/ocr/libelles_inconnus/wrZtxaVXR6Q_40.txt
- create mode 100644 docs/essais/ocr/pCWvjra86Mw_recherche_517_bot.jpg
- create mode 100644 docs/essais/ocr/pCWvjra86Mw_recherche_517_bot.txt
- create mode 100644 docs/essais/ocr/pCWvjra86Mw_recherche_518_bot.jpg
- create mode 100644 docs/essais/ocr/pCWvjra86Mw_recherche_518_bot.txt
- create mode 100644 docs/essais/ocr/pCWvjra86Mw_recherche_519_bot.jpg
- create mode 100644 docs/essais/ocr/pCWvjra86Mw_recherche_519_bot.txt
- create mode 100644 docs/essais/ocr/wrZtxaVXR6Q_recherche_54_bot.jpg
- create mode 100644 docs/essais/ocr/wrZtxaVXR6Q_recherche_54_bot.txt
- create mode 100644 docs/essais/ocr/wrZtxaVXR6Q_tri3_54_bot.jpg
- create mode 100644 docs/essais/ocr/wrZtxaVXR6Q_tri3_54_bot.txt
+ pipeline/pc_disque.py                              |   31 +-
+ pipeline/tests/test_pc_disque.py                   |   11 +
+ 80 files changed, 2714 insertions(+), 124 deletions(-)
+ create mode 100644 docs/essais/ocr/fin/Qj9LwQEpAsg_fin.jpg
+ create mode 100644 docs/essais/ocr/libelles_inconnus/udz01oLRrF0_220.jpg
+ create mode 100644 docs/essais/ocr/libelles_inconnus/udz01oLRrF0_220.txt
+ create mode 100644 docs/essais/ocr/libelles_inconnus/udz01oLRrF0_50.jpg
+ create mode 100644 docs/essais/ocr/libelles_inconnus/udz01oLRrF0_50.txt
+ create mode 100644 docs/essais/ocr/toKBZLboiSk_hud_amont_252_gb_results.jpg
+ create mode 100644 docs/essais/ocr/toKBZLboiSk_hud_amont_252_gb_results.txt
+ create mode 100644 docs/essais/ocr/toKBZLboiSk_recherche_253_gb_results.jpg
+ create mode 100644 docs/essais/ocr/toKBZLboiSk_recherche_253_gb_results.txt
+ create mode 100644 docs/essais/ocr/toKBZLboiSk_recherche_254_gb_results.jpg
+ create mode 100644 docs/essais/ocr/toKBZLboiSk_recherche_254_gb_results.txt
+ create mode 100644 docs/essais/ocr/toKBZLboiSk_recherche_255.jpg
+ create mode 100644 docs/essais/ocr/toKBZLboiSk_recherche_255.txt
+ create mode 100644 docs/essais/ocr/toKBZLboiSk_recherche_257_gb_results.jpg
+ create mode 100644 docs/essais/ocr/toKBZLboiSk_recherche_257_gb_results.txt
+ create mode 100644 docs/essais/ocr/toKBZLboiSk_tri3_232_gb_combat_incertain.jpg
+ create mode 100644 docs/essais/ocr/toKBZLboiSk_tri3_232_gb_combat_incertain.txt
+ create mode 100644 docs/essais/ocr/toKBZLboiSk_tri3_250_gb_results_partiel.jpg
+ create mode 100644 docs/essais/ocr/toKBZLboiSk_tri3_250_gb_results_partiel.txt
+ create mode 100644 docs/essais/ocr/toKBZLboiSk_tri3_252_gb_results.jpg
+ create mode 100644 docs/essais/ocr/toKBZLboiSk_tri3_252_gb_results.txt
+ create mode 100644 docs/essais/ocr/toKBZLboiSk_tri3_254_gb_results.jpg
+ create mode 100644 docs/essais/ocr/toKBZLboiSk_tri3_254_gb_results.txt
+ create mode 100644 docs/essais/ocr/toKBZLboiSk_tri3_256_gb_results.jpg
+ create mode 100644 docs/essais/ocr/toKBZLboiSk_tri3_256_gb_results.txt
+ create mode 100644 docs/essais/ocr/toKBZLboiSk_tri4_150_gb_combat_incertain.jpg
+ create mode 100644 docs/essais/ocr/toKBZLboiSk_tri4_150_gb_combat_incertain.txt
+ create mode 100644 docs/essais/ocr/toKBZLboiSk_tri4_230_gb_combat_incertain.jpg
+ create mode 100644 docs/essais/ocr/toKBZLboiSk_tri4_230_gb_combat_incertain.txt
+ create mode 100644 docs/essais/ocr/udz01oLRrF0_recherche_215_gb_results_partiel.jpg
+ create mode 100644 docs/essais/ocr/udz01oLRrF0_recherche_215_gb_results_partiel.txt
+ create mode 100644 docs/essais/ocr/udz01oLRrF0_recherche_217_gb_results_partiel.jpg
+ create mode 100644 docs/essais/ocr/udz01oLRrF0_recherche_217_gb_results_partiel.txt
+ create mode 100644 docs/essais/ocr/udz01oLRrF0_recherche_218_gb_results_partiel.jpg
+ create mode 100644 docs/essais/ocr/udz01oLRrF0_recherche_218_gb_results_partiel.txt
+ create mode 100644 docs/essais/ocr/udz01oLRrF0_recherche_220_gb_results_partiel.jpg
+ create mode 100644 docs/essais/ocr/udz01oLRrF0_recherche_220_gb_results_partiel.txt
+ create mode 100644 docs/essais/ocr/udz01oLRrF0_tri3_214_gb_results_partiel.jpg
+ create mode 100644 docs/essais/ocr/udz01oLRrF0_tri3_214_gb_results_partiel.txt
+ create mode 100644 docs/essais/ocr/udz01oLRrF0_tri3_216_gb_results_partiel.jpg
+ create mode 100644 docs/essais/ocr/udz01oLRrF0_tri3_216_gb_results_partiel.txt
+ create mode 100644 docs/essais/ocr/udz01oLRrF0_tri3_218_gb_results_partiel.jpg
+ create mode 100644 docs/essais/ocr/udz01oLRrF0_tri3_218_gb_results_partiel.txt
+ create mode 100644 docs/essais/ocr/udz01oLRrF0_tri3_4_gb_combat_incertain.jpg
+ create mode 100644 docs/essais/ocr/udz01oLRrF0_tri3_4_gb_combat_incertain.txt
+ create mode 100644 docs/essais/ocr/udz01oLRrF0_tri4_0_gb_combat_incertain.jpg
+ create mode 100644 docs/essais/ocr/udz01oLRrF0_tri4_0_gb_combat_incertain.txt
+ create mode 100644 docs/essais/ocr/udz01oLRrF0_tri4_100_gb_combat_incertain.jpg
+ create mode 100644 docs/essais/ocr/udz01oLRrF0_tri4_100_gb_combat_incertain.txt
+ create mode 100644 docs/essais/ocr/udz01oLRrF0_tri4_180_gb_combat_incertain.jpg
+ create mode 100644 docs/essais/ocr/udz01oLRrF0_tri4_180_gb_combat_incertain.txt
+ create mode 100644 docs/essais/ocr/udz01oLRrF0_tri4_210_gb_results_partiel.jpg
+ create mode 100644 docs/essais/ocr/udz01oLRrF0_tri4_210_gb_results_partiel.txt
 Already up to date.
 On branch main
 Your branch is up to date with 'origin/main'.
@@ -155,4 +155,4 @@ Untracked files:
 	exports/2026-11-12/builds/
 
 nothing added to commit but untracked files present (use "git add" to track)
-Dropped refs/stash@{0} (a12f92b137e1f36c59e5f6789c1c5a5a58179dec)
+Dropped refs/stash@{0} (30b6b05594863cceab9ea494c4cc1a1f34f814a2)
