@@ -1,22 +1,19 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-30 16:01 (Paris)
-
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
-
-## Passage pc-daily — 2026-12-30 08:29 (Paris)
+# Rapport — semaine 2026-12-24 — passage pc-daily — 2026-12-30 16:00 (Paris)
 
 - Top 10 couvert : non (4 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
-- Vidéos traitées ce passage : 0 · en_cours restantes : 23 (dont 6 à traiter par le PC)
+- Vidéos traitées ce passage : 1 · en_cours restantes : 23 (dont 5 à traiter par le PC)
 - Erreurs bloquantes : aucune
-- Lancement : planificateur
-- Durée du passage : 0 min
+- Lancement : manuel
+- Durée du passage : 3 min
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
-- Sous-titres en attente : 7 avant la règle → 3 après (4 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Sous-titres en attente : 1 avant la règle → 1 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 - Résumé GB : PorrwaRXq58 · El Monarca F2P  · Results lu (802-816 s) · 182 RC à vérifier · bandes noires : zones recalées
+- Résumé GB : L91l77OckgE · aucun Results lu · pas classée
 
-- Semaine : 25 en cours (dont 8 pour le PC), 52 terminée(s), 264 rejetée(s)
+- Semaine : 23 en cours (dont 5 pour le PC), 52 terminée(s), 266 rejetée(s)
 - Classements : bot 17, gb 23, poc 3
 
 ## À vérifier (6)
@@ -38,4 +35,6 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- régime prudent (anti-bot récent sur le réseau) : 3 vidéo(s) par passage, appels YouTube espacés de 420 s
+- TAoss9Y0V4o : libellés ko inconnus ou écran Results absent (langue ko gérée) (aucun écran GB reconnu)
+- 23 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
