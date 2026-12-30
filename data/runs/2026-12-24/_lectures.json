@@ -17514,16 +17514,581 @@
     "damage": null,
     "gate": null,
     "hunter_mode": null,
-    "t": null,
+    "t": 0,
     "stage": null,
     "team": null,
-    "score": 197,
-    "score_source": "titre",
+    "score": null,
+    "score_source": null,
     "exact": false,
     "confidence": "a_verifier",
-    "detail": {},
+    "detail": {
+      "ecran": "combat_sans_chrono",
+      "hud_points": 2967284439,
+      "hud_rage_count": 15,
+      "separateur_perdu": false,
+      "elements_hud": [
+        "water",
+        "water",
+        "water"
+      ]
+    },
+    "notes": []
+  },
+  {
+    "video_id": "udz01oLRrF0",
+    "channel_id": "UCj2aj6EQ7-iBzfM3UFSjXRg",
+    "channel_title": "AWE",
+    "published_at": "2026-12-30T14:38:23Z",
+    "lang": "es-419",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 190,
+    "stage": null,
+    "team": null,
+    "score": null,
+    "score_source": null,
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "ecran": "combat",
+      "hud_points": 65178757536396,
+      "chrono_hud": 10.88,
+      "separateur_perdu": false,
+      "hud_rage_count": 169,
+      "elements_hud": [
+        "water",
+        "water",
+        "water"
+      ],
+      "t_debut": 0,
+      "t_fin": 190,
+      "elements_hud_par_t": {
+        "0": [
+          "water",
+          "water",
+          "water"
+        ],
+        "2": [
+          "water",
+          "water",
+          "water"
+        ],
+        "6": [
+          "water",
+          "water",
+          "water"
+        ],
+        "10": [
+          "water",
+          "water",
+          "water"
+        ],
+        "30": [
+          "water",
+          "water",
+          "water"
+        ],
+        "40": [
+          "water",
+          "water",
+          "water"
+        ],
+        "80": [
+          "water",
+          "water",
+          "water"
+        ],
+        "100": [
+          "water",
+          "water",
+          "water"
+        ],
+        "180": [
+          "water",
+          "water",
+          "water"
+        ],
+        "190": [
+          "water",
+          "water",
+          "water"
+        ]
+      }
+    },
     "notes": [
-      "score provisoire (titre) : 197 iras"
+      "HUD : Boss Rage Count x169, chrono 10.88"
+    ]
+  },
+  {
+    "video_id": "udz01oLRrF0",
+    "channel_id": "UCj2aj6EQ7-iBzfM3UFSjXRg",
+    "channel_title": "AWE",
+    "published_at": "2026-12-30T14:38:23Z",
+    "lang": "es-419",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 71766645662534,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 210,
+    "stage": "Hormiga reina",
+    "team": null,
+    "score": 197,
+    "score_source": "video-complete",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": true,
+      "play_time": "03:00",
+      "new_record": false,
+      "player_score": 62740713410090,
+      "hunter_ranks": [
+        7247251503781,
+        713162056914,
+        513317027434,
+        501362032931,
+        42521475629,
+        8318155755
+      ],
+      "hunter_ranks_lus": 6,
+      "n_images": 8,
+      "successor_score": null,
+      "successeur_present": false,
+      "gabarits": {
+        "player_score": [
+          62740713410090
+        ],
+        "hunter_rank_4": [
+          501362032931
+        ],
+        "hunter_rank_5": [
+          5629,
+          75629,
+          42521475629
+        ],
+        "hunter_rank_6": [
+          55755,
+          8155755,
+          318155755,
+          8318155755,
+          18318155755
+        ],
+        "final_score": [
+          71766645662534
+        ],
+        "hunter_rank_1": [
+          7251503781,
+          24251503781,
+          7247251503781
+        ],
+        "hunter_rank_2": [
+          6914,
+          56914,
+          162156914,
+          713162056914,
+          713162156914
+        ],
+        "hunter_rank_3": [
+          27434,
+          513317027434
+        ]
+      },
+      "rc_titre": 197,
+      "duree_video_s": 234,
+      "votes": {
+        "stage": [
+          [
+            "Hormiga reina",
+            8
+          ]
+        ],
+        "player_score": [
+          [
+            62740713410090,
+            8
+          ]
+        ],
+        "final_score": [
+          [
+            71766645662534,
+            8
+          ]
+        ],
+        "rage_count": [
+          [
+            197,
+            8
+          ]
+        ],
+        "play_time": [
+          [
+            "03:00",
+            8
+          ]
+        ],
+        "hunter_rank_5": [
+          [
+            42521475629,
+            8
+          ]
+        ],
+        "hunter_rank_6": [
+          [
+            318155755,
+            1
+          ],
+          [
+            918155755,
+            1
+          ],
+          [
+            8918155755,
+            6
+          ]
+        ],
+        "hunter_rank_1": [
+          [
+            7247255,
+            1
+          ],
+          [
+            7247251503781,
+            3
+          ]
+        ],
+        "hunter_rank_2": [
+          [
+            713162059,
+            1
+          ],
+          [
+            713162056914,
+            6
+          ]
+        ],
+        "hunter_rank_3": [
+          [
+            513317020,
+            1
+          ],
+          [
+            513317027434,
+            6
+          ]
+        ],
+        "hunter_rank_4": [
+          [
+            501362032931,
+            7
+          ]
+        ]
+      },
+      "rc_images": 8,
+      "final_images": 8,
+      "rc_t": {
+        "197": 210
+      },
+      "sequence": {
+        "rage_count": [
+          [
+            210,
+            197
+          ],
+          [
+            214,
+            197
+          ],
+          [
+            215,
+            197
+          ],
+          [
+            216,
+            197
+          ],
+          [
+            217,
+            197
+          ],
+          [
+            218,
+            197
+          ],
+          [
+            219,
+            197
+          ],
+          [
+            220,
+            197
+          ]
+        ],
+        "final_score": [
+          [
+            210,
+            71766645662534
+          ],
+          [
+            214,
+            71766645662534
+          ],
+          [
+            215,
+            71766645662534
+          ],
+          [
+            216,
+            71766645662534
+          ],
+          [
+            217,
+            71766645662534
+          ],
+          [
+            218,
+            71766645662534
+          ],
+          [
+            219,
+            71766645662534
+          ],
+          [
+            220,
+            71766645662534
+          ]
+        ]
+      },
+      "par_t": [
+        [
+          210,
+          {
+            "stage": "Hormiga reina",
+            "player_score": 62740713410090,
+            "final_score": 71766645662534,
+            "rage_count": 197,
+            "play_time": "03:00",
+            "hunter_rank_5": 42521475629,
+            "hunter_rank_6": 318155755
+          }
+        ],
+        [
+          214,
+          {
+            "stage": "Hormiga reina",
+            "player_score": 62740713410090,
+            "final_score": 71766645662534,
+            "rage_count": 197,
+            "play_time": "03:00",
+            "hunter_rank_1": 7247255,
+            "hunter_rank_2": 713162059,
+            "hunter_rank_3": 513317020,
+            "hunter_rank_4": 501362032931,
+            "hunter_rank_5": 42521475629,
+            "hunter_rank_6": 918155755
+          }
+        ],
+        [
+          215,
+          {
+            "stage": "Hormiga reina",
+            "player_score": 62740713410090,
+            "final_score": 71766645662534,
+            "rage_count": 197,
+            "play_time": "03:00",
+            "hunter_rank_1": 7247251503781,
+            "hunter_rank_2": 713162056914,
+            "hunter_rank_3": 513317027434,
+            "hunter_rank_4": 501362032931,
+            "hunter_rank_5": 42521475629,
+            "hunter_rank_6": 8918155755
+          }
+        ],
+        [
+          216,
+          {
+            "stage": "Hormiga reina",
+            "player_score": 62740713410090,
+            "final_score": 71766645662534,
+            "rage_count": 197,
+            "play_time": "03:00",
+            "hunter_rank_1": 7247251503781,
+            "hunter_rank_2": 713162056914,
+            "hunter_rank_3": 513317027434,
+            "hunter_rank_4": 501362032931,
+            "hunter_rank_5": 42521475629,
+            "hunter_rank_6": 8918155755
+          }
+        ],
+        [
+          217,
+          {
+            "stage": "Hormiga reina",
+            "player_score": 62740713410090,
+            "final_score": 71766645662534,
+            "rage_count": 197,
+            "play_time": "03:00",
+            "hunter_rank_1": 7247251503781,
+            "hunter_rank_2": 713162056914,
+            "hunter_rank_3": 513317027434,
+            "hunter_rank_4": 501362032931,
+            "hunter_rank_5": 42521475629,
+            "hunter_rank_6": 8918155755
+          }
+        ],
+        [
+          218,
+          {
+            "stage": "Hormiga reina",
+            "player_score": 62740713410090,
+            "final_score": 71766645662534,
+            "rage_count": 197,
+            "play_time": "03:00",
+            "hunter_rank_2": 713162056914,
+            "hunter_rank_3": 513317027434,
+            "hunter_rank_4": 501362032931,
+            "hunter_rank_5": 42521475629,
+            "hunter_rank_6": 8918155755
+          }
+        ],
+        [
+          219,
+          {
+            "stage": "Hormiga reina",
+            "player_score": 62740713410090,
+            "final_score": 71766645662534,
+            "rage_count": 197,
+            "play_time": "03:00",
+            "hunter_rank_2": 713162056914,
+            "hunter_rank_3": 513317027434,
+            "hunter_rank_4": 501362032931,
+            "hunter_rank_5": 42521475629,
+            "hunter_rank_6": 8918155755
+          }
+        ],
+        [
+          220,
+          {
+            "stage": "Hormiga reina",
+            "player_score": 62740713410090,
+            "final_score": 71766645662534,
+            "rage_count": 197,
+            "play_time": "03:00",
+            "hunter_rank_2": 713162056914,
+            "hunter_rank_3": 513317027434,
+            "hunter_rank_4": 501362032931,
+            "hunter_rank_5": 42521475629,
+            "hunter_rank_6": 8918155755
+          }
+        ]
+      ],
+      "t_debut": 210,
+      "t_fin": 220,
+      "hunter_ids": [
+        "cha-hae-in-the-pure-sword-princess",
+        "meri-laine"
+      ],
+      "rc_texte": [
+        197
+      ],
+      "elements_hud_images": [
+        [
+          "water",
+          "water",
+          "water"
+        ],
+        [
+          "water",
+          "water",
+          "water"
+        ],
+        [
+          "water",
+          "water",
+          "water"
+        ],
+        [
+          "water",
+          "water",
+          "water"
+        ],
+        [
+          "water",
+          "water",
+          "water"
+        ],
+        [
+          "water",
+          "water",
+          "water"
+        ],
+        [
+          "water",
+          "water",
+          "water"
+        ],
+        [
+          "water",
+          "water",
+          "water"
+        ],
+        [
+          "water",
+          "water",
+          "water"
+        ],
+        [
+          "water",
+          "water",
+          "water"
+        ]
+      ],
+      "elements_hud": [
+        "water",
+        "water",
+        "water",
+        "water",
+        "water",
+        "water",
+        "water",
+        "water",
+        "water",
+        "water",
+        "water",
+        "water",
+        "water",
+        "water",
+        "water",
+        "water",
+        "water",
+        "water",
+        "water",
+        "water",
+        "water",
+        "water",
+        "water",
+        "water",
+        "water",
+        "water",
+        "water",
+        "water",
+        "water",
+        "water"
+      ],
+      "hud_rage_count": 169
+    },
+    "notes": [
+      "écart OCR zone/image : rage_count",
+      "final_score relu par gabarits de chiffres",
+      "chasseurs reconnus : 2/6",
+      "somme exacte par gabarits de chiffres : Final Score 71766645662534 (1 combinaison exacte)",
+      "lecture fusionnée (8 images)"
     ]
   }
 ]
