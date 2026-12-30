@@ -607,3 +607,20 @@ Un bloc par passage PC, le plus récent en bas, jamais effacé. Le passage GitHu
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 - Résumé GB : PorrwaRXq58 · El Monarca F2P  · Results lu (802-816 s) · 182 RC à vérifier · bandes noires : zones recalées
 - Résumé GB : L91l77OckgE · aucun Results lu · pas classée
+
+<!-- passage-pc pc-daily 2026-12-30T15:04:51.923699+00:00 -->
+## Passage pc-daily — 2026-12-30 16:04 (Paris)
+
+- Top 10 couvert : oui (0 vidéo candidate au top 10 restante)
+- **Passage complet : oui**
+- Vidéos traitées ce passage : 0 · en_cours restantes : 18 (dont 0 à traiter par le PC)
+- Erreurs bloquantes : aucune
+- Lancement : planificateur
+- Durée du passage : 1 min
+- Critère de gel n° 3 : 1/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
+- Sous-titres en attente : 4 avant la règle → 0 après (4 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Conflit git résolu automatiquement
+- Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
+- Résumé GB : PorrwaRXq58 · El Monarca F2P  · Results lu (802-816 s) · 182 RC à vérifier · bandes noires : zones recalées
+- Résumé GB : L91l77OckgE · aucun Results lu · pas classée
