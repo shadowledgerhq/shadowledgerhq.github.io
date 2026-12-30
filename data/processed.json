@@ -37179,16 +37179,30 @@
     "published_at": "2026-12-30T10:00:35Z",
     "first_seen": "2026-12-30",
     "updated_at": "2026-12-30",
-    "last_tri": 1,
-    "status": "en_cours",
+    "last_tri": 4,
+    "status": "termine",
     "modes": [
       "bot"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 22,
     "pc": {
       "tri2": "fait",
-      "refus_youtube": 1
+      "refus_youtube": 1,
+      "image_taille": [
+        1080,
+        1920
+      ],
+      "ecran_jeu": true,
+      "hud_suite": [],
+      "bot_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2026-12-30",
+      "balayage_bot": true,
+      "tri4": "fait"
     },
     "relecture_dernier": true
   },
