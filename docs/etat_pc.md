@@ -2,7 +2,7 @@
 
 **Tout va bien.**
 
-_Mis à jour le 30/12 08:29 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 30/12 08:30 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
 - Dernière activité : 30/12 08:29 (il y a 0 min)
