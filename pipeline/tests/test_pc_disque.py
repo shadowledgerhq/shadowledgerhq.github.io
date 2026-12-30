@@ -85,3 +85,14 @@ def test_renfort_allege_images_puis_git_add_fonctionne(tmp_path):
     git("add", "--sparse", "docs/essais/ocr/fin"); git("commit", "-qm", "b")
     assert "docs/essais/ocr/fin/b.jpg" in git("ls-files") and "docs/essais/ocr/a.jpg" in git("ls-files")
     assert git("status", "--porcelain") == ""
+
+
+def test_place_juste_rogne_les_vieilles_videos_jusqu_au_seuil(tmp_path):
+    v = tmp_path / ".cache_pc" / "videos" / "ab"; v.mkdir(parents=True)
+    for nom, heures in (("a.mp4", 100), ("b.mp4", 60), ("c.mp4", 1)):
+        (v / nom).write_bytes(b"x"); _vieux(v / nom, heures)
+    libre = lambda p: 14 + (3 - len(list(v.iterdir())))             # chaque vidéo retirée rend 1 Go
+    a = pc_disque.controler(tmp_path, None, tmp=tmp_path / "vide", libre=libre)
+    assert sorted(f.name for f in v.iterdir()) == ["b.mp4", "c.mp4"] and "cache vidéos ancien : 1" in a[0] and "pipeline :" in a[0]
+    pc_disque.controler(tmp_path, None, tmp=tmp_path / "vide", libre=lambda p: 10)
+    assert [f.name for f in v.iterdir()] == ["c.mp4"]               # jamais les vidéos récentes

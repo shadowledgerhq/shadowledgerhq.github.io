@@ -20,7 +20,7 @@ import tempfile
 import time
 from pathlib import Path
 
-DEFAUT = {"actif": True, "mini_go": 2.0, "alerte_go": 15.0, "cache_mini_go": 5.0, "temp_vieux_jours": 7, "tmp_heures": 12, "logs_jours": 3, "pc_log_max_mo": 20, "patch_jours": 14}
+DEFAUT = {"actif": True, "mini_go": 2.0, "alerte_go": 15.0, "cache_mini_go": 5.0, "temp_vieux_jours": 7, "tmp_heures": 12, "logs_jours": 3, "pc_log_max_mo": 20, "patch_jours": 14, "cache_etroit_heures": 48}
 GO = 1e9
 MODELE_TMP = re.compile(r"^tmp[a-z0-9_]{6,10}$")
 
@@ -178,6 +178,31 @@ def nettoyer(racine, cfg=None, tmp=None, maintenant=None, urgence=False):
     return {"liberes_go": avant / GO, "details": details}
 
 
+def rogner_cache(racine, cfg, libre, maintenant=None):
+    """30/12 (pc lycée, 11,7 Go libres) : sous `alerte_go`, les vidéos du cache pas utilisées depuis `cache_etroit_heures` partent, les plus
+    anciennes d'abord, jusqu'à repasser le seuil (sinon elles restaient 10 jours, jusqu'à 15 Go). Elles se retéléchargent au besoin ; les
+    images Results (dépôt) et le texte OCR (`ocr.sqlite`) restent. Retourne la ligne de détail, ou None."""
+    maintenant = maintenant or time.time()
+    dossier = Path(racine) / ".cache_pc" / "videos"
+    if not dossier.is_dir():
+        return None
+    n, t = 0, 0
+    for f in sorted((f for f in dossier.rglob("*") if f.is_file()), key=_mtime):
+        if libre(racine) >= cfg["alerte_go"] or maintenant - _mtime(f) <= cfg["cache_etroit_heures"] * 3600:
+            break
+        s = taille(f)
+        if _supprimer(f):
+            n, t = n + 1, t + s
+    return f"cache vidéos ancien : {n} élément(s), {t / GO:.2f} Go" if n else None
+
+
+def part_pipeline(racine):
+    """Ce que le pipeline occupe lui-même (vidéos en cache, dépôt, journaux), pour le comparer au reste dans la note du passage."""
+    racine = Path(racine)
+    cache, journaux, total = (taille(racine / ".cache_pc"), taille(racine / "logs"), taille(racine))
+    return f"pipeline : {total / GO:.1f} Go (dont cache vidéos {cache / GO:.1f}, journaux {journaux / GO:.1f})"
+
+
 def controler(racine, cfg_pc=None, tmp=None, libre=None, renfort=False):
     """Début de passage. Retourne la liste d'alertes (vide si tout va bien) ; lève `DisquePlein` si c'est trop juste pour travailler.
     `libre` (fonction chemin -> Go libres) est injectable pour les tests."""
@@ -190,6 +215,9 @@ def controler(racine, cfg_pc=None, tmp=None, libre=None, renfort=False):
         return []
     allege = renfort and alleger(racine)
     r = nettoyer(racine, c, tmp=tmp)
+    ancien = rogner_cache(racine, c, libre)
+    if ancien:
+        r["details"].append(ancien)
     apres = libre(racine)
     if apres < c["cache_mini_go"]:
         r = nettoyer(racine, c, tmp=tmp, urgence=True)
@@ -204,6 +232,7 @@ def controler(racine, cfg_pc=None, tmp=None, libre=None, renfort=False):
         note += " ; images de preuve retirées de ce PC (elles restent sur GitHub)"
     if r["details"]:
         note += " ; purge auto : " + " ; ".join(r["details"])
+    note += " ; " + part_pipeline(racine)
     dehors = hors_depot(tmp)
     if dehors:
         note += " ; hors dépôt : " + ", ".join(f"{n} {g:.1f} Go" for n, g in dehors[:5])
