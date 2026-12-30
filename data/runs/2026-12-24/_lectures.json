@@ -16321,31 +16321,6 @@
     ]
   },
   {
-    "video_id": "3lQEWFqN6b8",
-    "channel_id": "UCFcYmsvelaU0rxAXo_srFhg",
-    "channel_title": "OhchiGameS",
-    "published_at": "2026-12-29T13:51:09Z",
-    "lang": "ja",
-    "mode": "bot",
-    "regles": 22,
-    "bot_season_week": null,
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 44.0,
-    "score_source": "description",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {},
-    "notes": [
-      "score provisoire (description) : 44s"
-    ]
-  },
-  {
     "video_id": "PorrwaRXq58",
     "channel_id": "UC7_M4cwu-cBQWEvXPXTedMQ",
     "channel_title": "El Monarca F2P ",
@@ -17078,6 +17053,47 @@
       "Final Score implausible écarté : 8680",
       "somme exacte par gabarits de chiffres : Final Score 25809624288680 (1 combinaison exacte)",
       "lecture fusionnée (22 images)"
+    ]
+  },
+  {
+    "video_id": "3lQEWFqN6b8",
+    "channel_id": "UCFcYmsvelaU0rxAXo_srFhg",
+    "channel_title": "OhchiGameS",
+    "published_at": "2026-12-29T13:51:09Z",
+    "lang": "ja",
+    "mode": "bot",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 1000,
+    "stage": null,
+    "team": null,
+    "score": 22.48,
+    "score_source": "video-complete",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "phases": [
+        9.195,
+        15.927,
+        22.48
+      ],
+      "play_time": 22,
+      "armes_sjw_vides": false,
+      "v27": true,
+      "v27_sur": true,
+      "par_t": [
+        1000,
+        1010,
+        1020
+      ]
+    },
+    "notes": [
+      "boss non contrôlé",
+      "écart titre/écran : titre 44.0"
     ]
   }
 ]
