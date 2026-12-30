@@ -1,4 +1,4 @@
-# SUIVI — Tâche planifiée — 2026-12-28
+# SUIVI — Tâche planifiée — 2026-12-30
 ## Fait
 - Contrôle quotidien actif, rapports dans docs/controle/ (grille : README.md)
 - 24/12 : audit du jeudi (docs/controle/2026-12-24.md)
@@ -7,7 +7,7 @@
 - Semaine 24/12
 ## À faire
 - Surveiller le retard du weekly GitHub jeudi prochain
-- File 58 → 45 le 28/12 ; vérifier la levée du régime prudent (429 lycée le 27/12 19h08)
+- Fusion auto du rapport : vérifier chaque matin celui de la veille sur main (29/12 annulée)
 ## Besoin d'Alexis
 - pc lycée : rien à faire (pas de raccourci sur le Bureau)
 ## Demandes de modif du skill
