@@ -1,8 +1,6 @@
-Diagnostic arret - pc-boulot - 2026-12-29 22:40 (heure locale)
+Diagnostic arret - pc-boulot - 2026-12-30 08:00 (heure locale)
 Dernier demarrage de Windows : 2026-12-25 12:54:50
 --- Journal Systeme (arrets 41/1074/6006/6008, demarrage 6005, veille 42/506, reveil 1/107/507, Windows Update 19/43) ---
-12-25 02:05:24 id=43 Installation démarrée : Windows a commencé l'installation de la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.467.158.0) – Canal actuel (large)
-12-25 02:05:35 id=19 Installation réussie : Windows a installé la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.467.158.0) – Canal actuel (large)
 12-25 12:54:53 id=41 Le système a redémarré sans s’arrêter correctement au préalable. Cette erreur peut survenir si le système ne répond plus, s’est bloqué ou n’est plus alimenté de façon inattendue.
 12-25 12:55:04 id=19 État de création du nouveau minuteur de sécurité basé sur la virtualisation
 12-25 12:55:05 id=6008 L’arrêt système précédant à 12:25:02 le ‎25/‎12/‎2026 n’était pas prévu.
@@ -20,67 +18,15 @@ Dernier demarrage de Windows : 2026-12-25 12:54:50
 12-29 08:33:33 id=506 Le système est en veille moderne 
 12-29 08:33:35 id=1 Le système est sorti d’un état de faible alimentation.
 12-29 08:33:35 id=507 Le système quitte le mode de veille moderne 
+12-30 00:00:47 id=43 Installation démarrée : Windows a commencé l'installation de la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.469.20.0) – Canal actuel (large)
+12-30 00:00:57 id=19 Installation réussie : Windows a installé la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.469.20.0) – Canal actuel (large)
 --- Sessions (4800 verrouillage, 4801 deverrouillage, 4634 fermeture) ---
 (journal Securite illisible sans droits administrateur)
 --- Taches planifiees ---
-ShadowLedger PC renfort : dernier=12/29/2026 22:39:34 resultat=267009 prochain=12/30/2026 08:00:00 manques=0
+ShadowLedger PC renfort : dernier=12/30/2026 08:00:01 resultat=267009 prochain=12/30/2026 10:00:00 manques=0
 --- logs\pc.lock ---
 (absent)
 --- logs\pc.log (120 dernieres lignes) ---
-  image lue : 1080x1920
-  écran de score sans libellé reconnu gardé à t=62 s (docs/essais/ocr/libelles_inconnus)
-  écran de score sans libellé reconnu gardé à t=66 s (docs/essais/ocr/libelles_inconnus)
-  écran de score sans libellé reconnu gardé à t=70 s (docs/essais/ocr/libelles_inconnus)
-  tri 3 : 20 image(s), 20 lue(s) à l'OCR complet, 0 écran(s) lu(s), 0 trop lente(s), 0 doublon(s), 228 s
-  balayage BOT (1 image / 2 s) : 46 image(s), écran(s) trouvé(s) : aucun
-  tri 4 : 55 image(s), 3 lue(s) à l'OCR complet, 0 écran(s) lu(s), 0 trop lente(s), 0 doublon(s), 338 s
-  → 615 s
-[6/8] agPKmOsyS9g « Things Get Personal | GTA VI #Shorts » : images ()
-  → sans mode ni score : non téléchargée (rejet sans_mode)
-  _lectures.json : lectures arrivées pendant le passage reprises du disque
-[7/8] wUVSyxdoMV0 « ABSOLUTE SMASH #manhwa #shortvideo #shorts #animal » : images ()
-  → sans mode ni score : non téléchargée (rejet sans_mode)
-[8/8] PorrwaRXq58 : verrouillée par un autre PC, ignorée
-cache : 0 vidéo(s) reprise(s) sans téléchargement, 575 lecture(s) OCR reprise(s), 1032 nouvelle(s)
-Semaine 2026-12-24 : 2 vidéo(s) traitée(s).
-- 3lQEWFqN6b8 : images tri 4 partielles (budget 15 min), reprises au prochain passage
-Builds — semaine 2026-12-24
-  composition 8bRTAhlTpHA : téléchargement…
-  hors composition : 20 images, 10 lues par l'OCR rapide (0 sans texte, 0 erreurs), écrans reconnus : aucun
-  composition 8bRTAhlTpHA : trouvée APRÈS le résultat (personnages, competences, benedictions)
-  composition : affinage à 0.5 s, 16 images, onglets : personnages ×3, artefacts ×3, competences ×3, benedictions ×3
-  composition 8bRTAhlTpHA : 20 images, écran vu sur 0, onglet douteux sur 0, onglets : personnages ×3, competences ×3, benedictions ×3, artefacts ×3
-  composition 8bRTAhlTpHA : trace {"video": {"fichier": "8bRTAhlTpHA.webm", "mo": 24.9, "taille": "1920x1080"}, "fenetre_s": [0, 39], "images": 20, "vues": {}, "retenues": {}, "blancs_max": {"personnages": 0.0, "artefacts": 0.0, "competences": 0.0, "benedictions": 0.0, "noyaux": 0.0}, "apres_resultat": {"personnages": 2, "competences": 1, "benedictions": 1}, "affinage": {"personnages": {"pas_0_5": [43.5], "pas_0_1": [43.0, 43.3, 43.6]}, "artefacts": {"pas_0_5": [45.0], "pas_0_1": [44.8, 45.0, 45.2]}, "competences": {"pas_0_5": [46.0, 46.5], "pas_0_1": [46.0, 46.2, 46.4]}, "benedictions": {"pas_0_5": [47.0], "pas_0_1": [47.3, 47.4, 47.5]}}}
-  composition B0iE1lO8uB4 : téléchargement…
-  hors composition : 19 images, 10 lues par l'OCR rapide (0 sans texte, 0 erreurs), écrans reconnus : aucun
-  composition B0iE1lO8uB4 : trouvée APRÈS le résultat (personnages, artefacts, competences, benedictions, noyaux)
-  composition : affinage à 0.5 s, 20 images, onglets : personnages ×3, artefacts ×3, competences ×3, benedictions ×3
-  composition B0iE1lO8uB4 : 19 images, écran vu sur 0, onglet douteux sur 0, onglets : personnages ×3, artefacts ×3, competences ×3, benedictions ×3, noyaux ×1
-  composition B0iE1lO8uB4 : trace {"video": {"fichier": "B0iE1lO8uB4.mp4", "mo": 27.7, "taille": "1920x1080"}, "fenetre_s": [0, 38], "images": 19, "vues": {}, "retenues": {}, "blancs_max": {"personnages": 0.0, "artefacts": 0.0, "competences": 0.0, "benedictions": 0.0, "noyaux": 0.0}, "apres_resultat": {"personnages": 1, "artefacts": 1, "competences": 1, "benedictions": 1, "noyaux": 1}, "affinage": {"personnages": {"pas_0_5": [41.5, 42.0], "pas_0_1": [41.0, 41.5, 42.0]}, "artefacts": {"pas_0_5": [43.5], "pas_0_1": [43.2, 43.5, 43.8]}, "competences": {"pas_0_5": [45.0, 45.5], "pas_0_1": [45.0, 45.3, 45.6]}, "benedictions": {"pas_0_5": [46.5, 47.0], "pas_0_1": [46.5, 46.7, 46.9]}}}
-  composition LCYvPdzFoe4 : téléchargement…
-  hors composition : 59 images, 33 lues par l'OCR rapide (1 sans texte, 0 erreurs), écrans reconnus : aucun
-  composition : affinage à 0.5 s, 57 images, onglets : personnages ×3, artefacts ×3, competences ×3, benedictions ×3
-  composition LCYvPdzFoe4 : 68 images, écran vu sur 11, onglet douteux sur 2, onglets : competences ×3, benedictions ×3, personnages ×3, noyaux ×1, artefacts ×3
-  composition LCYvPdzFoe4 : trace {"video": {"fichier": "LCYvPdzFoe4.mp4", "mo": 63.3, "taille": "1920x1080"}, "fenetre_s": [0, 600], "images": 68, "vues": {"competences": 2, "benedictions": 4, "personnages": 2, "noyaux": 1}, "retenues": {"competences": [8.0, 32.0], "benedictions": [10.0, 20.0, 22.0], "personnages": [30.0], "noyaux": [34.0]}, "blancs_max": {"personnages": 0.126, "artefacts": 0.051, "competences": 0.144, "benedictions": 0.148, "noyaux": 0.094}, "affinage": {"personnages": {"pas_0_5": [28.0, 28.5, 30.0], "pas_0_1": [27.5, 28.4, 29.3]}, "artefacts": {"pas_0_5": [8.5, 32.0, 32.5], "pas_0_1": [8.2, 8.5, 8.8]}, "competences": {"pas_0_5": [33.5], "pas_0_1": [33.4, 33.5, 33.6]}, "benedictions": {"pas_0_5": [20.5, 21.0], "pas_0_1": [20.0, 20.6, 21.0]}}}
-  composition vcY4EsrspDI : téléchargement…
-  hors composition : 21 images, 13 lues par l'OCR rapide (0 sans texte, 0 erreurs), écrans reconnus : aucun
-  composition : affinage à 0.5 s, 15 images, onglets : personnages ×3, artefacts ×3, competences ×3, benedictions ×3
-  composition vcY4EsrspDI : 25 images, écran vu sur 4, onglet douteux sur 0, onglets : personnages ×3, artefacts ×3, benedictions ×3, noyaux ×1, competences ×3
-  composition vcY4EsrspDI : trace {"video": {"fichier": "vcY4EsrspDI.mp4", "mo": 62.6, "taille": "1920x1080"}, "fenetre_s": [0, 50], "images": 25, "vues": {"personnages": 1, "artefacts": 1, "benedictions": 1, "noyaux": 1}, "retenues": {"personnages": [0.0], "artefacts": [2.0], "benedictions": [4.0], "noyaux": [6.0]}, "blancs_max": {"personnages": 0.125, "artefacts": 0.152, "competences": 0.0, "benedictions": 0.166, "noyaux": 0.087}, "affinage": {"personnages": {"pas_0_5": [0.5], "pas_0_1": [0.5, 0.7, 0.9]}, "artefacts": {"pas_0_5": [2.0], "pas_0_1": [1.8, 2.0, 2.2]}, "competences": {"pas_0_5": [3.5, 4.0], "pas_0_1": [3.5, 3.7, 3.9]}, "benedictions": {"pas_0_5": [4.5], "pas_0_1": [4.7, 4.8, 4.9]}}}
-  composition IbBF4KlPteg : téléchargement…
-  hors composition : 54 images, 28 lues par l'OCR rapide (2 sans texte, 0 erreurs), écrans reconnus : aucun
-  composition : affinage à 0.5 s, 11 images, onglets : personnages ×3, artefacts ×3, competences ×3, benedictions ×1
-  composition IbBF4KlPteg : 57 images, écran vu sur 4, onglet douteux sur 1, onglets : personnages ×3, artefacts ×3, competences ×3, benedictions ×1
-  composition IbBF4KlPteg : trace {"video": {"fichier": "IbBF4KlPteg.webm", "mo": 53.9, "taille": "1920x1080"}, "fenetre_s": [0, 114], "images": 57, "vues": {"personnages": 1, "artefacts": 1, "competences": 1}, "retenues": {"personnages": [0.0], "artefacts": [2.0], "competences": [4.0]}, "blancs_max": {"personnages": 0.106, "artefacts": 0.14, "competences": 0.125, "benedictions": 0.0, "noyaux": 0.056}, "affinage": {"personnages": {"pas_0_5": [0.0, 0.5], "pas_0_1": [0.3, 0.5, 0.7]}, "artefacts": {"pas_0_5": [2.5], "pas_0_1": [2.0, 2.3, 2.6]}, "competences": {"pas_0_5": [4.0], "pas_0_1": [3.7, 4.0, 4.3]}, "benedictions": {"pas_0_5": [5.0], "pas_0_1": [5.5]}}}
-  composition z9j7E0hmiWc : téléchargement…
-  hors composition : 21 images, 13 lues par l'OCR rapide (0 sans texte, 0 erreurs), écrans reconnus : aucun
-  composition : affinage à 0.5 s, 17 images, onglets : personnages ×3, artefacts ×3, competences ×3, benedictions ×2
-  composition z9j7E0hmiWc : 25 images, écran vu sur 5, onglet douteux sur 1, onglets : personnages ×3, competences ×3, benedictions ×2, noyaux ×1, artefacts ×3
-  composition z9j7E0hmiWc : trace {"video": {"fichier": "z9j7E0hmiWc.mp4", "mo": 26.7, "taille": "1920x1080"}, "fenetre_s": [0, 49], "images": 25, "vues": {"personnages": 1, "competences": 1, "benedictions": 1, "noyaux": 1}, "retenues": {"personnages": [2.0], "competences": [4.0], "benedictions": [6.0], "noyaux": [8.0]}, "blancs_max": {"personnages": 0.117, "artefacts": 0.004, "competences": 0.167, "benedictions": 0.185, "noyaux": 0.097}, "affinage": {"personnages": {"pas_0_5": [2.5, 3.0], "pas_0_1": [2.3, 2.7, 3.1]}, "artefacts": {"pas_0_5": [4.5], "pas_0_1": [4.3, 4.4, 4.5]}, "competences": {"pas_0_5": [5.5], "pas_0_1": [5.3, 5.5, 5.7]}, "benedictions": {"pas_0_5": [6.0], "pas_0_1": [6.4, 6.5]}}}
-  composition c6DKmn9HJM0 : téléchargement…
-  hors composition : 20 images, 10 lues par l'OCR rapide (0 sans texte, 0 erreurs), écrans reconnus : aucun
-  composition c6DKmn9HJM0 : 20 images, écran vu sur 0, onglet douteux sur 0, onglets : aucun
-  composition c6DKmn9HJM0 : trace {"video": {"fichier": "c6DKmn9HJM0.webm", "mo": 18.5, "taille": "1920x888"}, "fenetre_s": [0, 40], "images": 20, "vues": {}, "retenues": {}, "blancs_max": {"personnages": 0.0, "artefacts": 0.0, "competences": 0.0, "benedictions": 0.0, "noyaux": 0.0}}
   composition Rq2FuYFvhEo : téléchargement…
   hors composition : 58 images, 29 lues par l'OCR rapide (1 sans texte, 0 erreurs), écrans reconnus : aucun
   composition Rq2FuYFvhEo : 58 images, écran vu sur 3, onglet douteux sur 3, onglets : aucun
@@ -147,3 +93,57 @@ Untracked files:
 
 nothing added to commit but untracked files present (use "git add" to track)
 Dropped refs/stash@{0} (0902a84ec54da96854fd145fefe87ef5d0744f0e)
+Ecrit : C:\Users\<masque>\shadowledgerhq.github.io\data\pcs\diagnostic-pc-boulot.txt
+Ce PC s'appelle pc-boulot (renfort).
+Taches planifiees deja a jour (version 4) : rien a refaire.
+Vidéos prioritaires à lire d'abord : TAoss9Y0V4o, PorrwaRXq58
+Réseau de PC : ce PC = pc-boulot (renfort) ; PC vus : pc-boulot (renfort, vu il y a 0 min), pc-lycee (renfort, vu il y a 91 min), pc-perso (principal, vu il y a 395 min) ; 9 verrou(s) actif(s)
+Passage PC daily — semaine 2026-12-24
+Sous-titres : désactivés sur ce PC (test anti-bot)
+Images (tris 3-4) : 1 vidéo(s)
+[1/1] PorrwaRXq58 : verrouillée par un autre PC, ignorée
+cache : 0 vidéo(s) reprise(s) sans téléchargement, 0 lecture(s) OCR reprise(s), 0 nouvelle(s)
+Vidéos prioritaires pas finies (anti-bot, autre PC…) : TAoss9Y0V4o, PorrwaRXq58 : reprises au prochain passage.
+Réseau de PC : ce PC = pc-boulot (renfort) ; PC vus : pc-boulot (renfort, vu il y a 0 min), pc-lycee (renfort, vu il y a 92 min), pc-perso (principal, vu il y a 396 min) ; 9 verrou(s) actif(s)
+Passage PC daily — semaine 2026-12-24
+Sous-titres : désactivés sur ce PC (test anti-bot)
+Images (tris 3-4) : 1 vidéo(s)
+[1/1] 3lQEWFqN6b8 : verrouillée par un autre PC, ignorée
+cache : 0 vidéo(s) reprise(s) sans téléchargement, 0 lecture(s) OCR reprise(s), 0 nouvelle(s)
+Semaine 2026-12-24 : 0 vidéo(s) traitée(s).
+- 1 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
+Builds automatiques : builds déjà faits le 2026-12-29T18:48+00:00 (intervalle 8 h).
+===== 30/12/2026  8:00:02,96 passage daily  
+Saved working directory and index state On main: mise a jour auto 30/12/2026  8:00:06,80
+fatal: unable to access 'https://github.com/shadowledgerhq/shadowledgerhq.github.io/': Could not resolve host: github.com
+Already up to date.
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	exports/2026-12-03/builds/bot/
+	exports/2026-12-03/builds/gb/p02--DmHZ5WfZbs-en.pptx
+	exports/2026-12-03/builds/gb/p02--DmHZ5WfZbs-fr.pptx
+	exports/2026-12-03/builds/gb/p02-tpH_Im-EsZc-en.pptx
+	exports/2026-12-03/builds/gb/p02-tpH_Im-EsZc-fr.pptx
+	exports/2026-12-03/builds/gb/p03-rKg3N0mbB1s-en.pptx
+	exports/2026-12-03/builds/gb/p03-rKg3N0mbB1s-fr.pptx
+	exports/2026-12-03/builds/gb/p04-G800ZYLetno-en.pptx
+	exports/2026-12-03/builds/gb/p04-G800ZYLetno-fr.pptx
+	exports/2026-12-03/builds/gb/p04-UupIGpEoHG4-en.pptx
+	exports/2026-12-03/builds/gb/p04-UupIGpEoHG4-fr.pptx
+	exports/2026-12-03/builds/gb/p05-JFo8vlAR5ac-en.pptx
+	exports/2026-12-03/builds/gb/p05-JFo8vlAR5ac-fr.pptx
+	exports/2026-12-03/builds/gb/p05-qQnBHDN5Rts-en.pptx
+	exports/2026-12-03/builds/gb/p05-qQnBHDN5Rts-fr.pptx
+	exports/2026-12-03/builds/poc/p02-CBmiOAp2mo0-en.pptx
+	exports/2026-12-03/builds/poc/p02-CBmiOAp2mo0-fr.pptx
+	exports/2026-12-03/builds/poc/p03-DXwhRATQRrM-en.pptx
+	exports/2026-12-03/builds/poc/p03-DXwhRATQRrM-fr.pptx
+	exports/2026-12-10/
+	exports/2026-12-17/builds/
+	exports/2026-12-24/
+
+nothing added to commit but untracked files present (use "git add" to track)
+Dropped refs/stash@{0} (b78b3aa89a859afb552386e090b6b96da6d7214d)
