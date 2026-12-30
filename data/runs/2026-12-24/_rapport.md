@@ -1,4 +1,8 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-30 16:06 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-30 16:13 (Paris)
+
+Dernier passage du PC (`_rapport_pc.md`, recopié) :
+
+## Passage pc-daily — 2026-12-30 16:04 (Paris)
 
 - Top 10 couvert : oui (0 vidéo candidate au top 10 restante)
 - **Passage complet : oui**
@@ -14,7 +18,7 @@
 - Résumé GB : PorrwaRXq58 · El Monarca F2P  · Results lu (802-816 s) · 182 RC à vérifier · bandes noires : zones recalées
 - Résumé GB : L91l77OckgE · aucun Results lu · pas classée
 
-- Semaine : 18 en cours (dont 0 pour le PC), 52 terminée(s), 271 rejetée(s)
+- Semaine : 18 en cours (dont 1 pour le PC), 52 terminée(s), 271 rejetée(s)
 - Classements : bot 17, gb 23, poc 3
 
 ## À vérifier (6)
@@ -36,7 +40,4 @@
 - rien
 
 ## Erreurs et alertes
-- 2 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
-- régime prudent (anti-bot récent sur le réseau) : 3 vidéo(s) par passage, appels YouTube espacés de 420 s
-- filtre avant téléchargement : 2 vidéo(s) sans mode ni score rejetée(s) sans téléchargement (TjxX1E9QEc0, N7wiNmDcvw0)
-- 18 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- rien
