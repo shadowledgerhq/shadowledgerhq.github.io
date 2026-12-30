@@ -1,4 +1,4 @@
-Diagnostic arret - pc-perso - 2026-12-30 08:00 (heure locale)
+Diagnostic arret - pc-perso - 2026-12-30 16:00 (heure locale)
 Dernier demarrage de Windows : 2026-12-23 17:56:50
 --- Journal Systeme (arrets 41/1074/6006/6008, demarrage 6005, veille 42/506, reveil 1/107/507, Windows Update 19/43) ---
 12-25 18:07:33 id=43 Installation démarrée : Windows a commencé l'installation de la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.467.168.0) – Canal actuel (large)
@@ -25,64 +25,127 @@ Dernier demarrage de Windows : 2026-12-23 17:56:50
 12-29 11:18:39 id=19 Installation réussie : Windows a installé la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.469.17.0) – Canal actuel (large)
 12-29 18:07:29 id=43 Installation démarrée : Windows a commencé l'installation de la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.469.20.0) – Canal actuel (large)
 12-29 18:07:39 id=19 Installation réussie : Windows a installé la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.469.20.0) – Canal actuel (large)
+12-30 13:18:27 id=43 Installation démarrée : Windows a commencé l'installation de la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.469.39.0) – Canal actuel (large)
+12-30 13:18:38 id=19 Installation réussie : Windows a installé la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.469.39.0) – Canal actuel (large)
 --- Sessions (4800 verrouillage, 4801 deverrouillage, 4634 fermeture) ---
 (journal Securite illisible sans droits administrateur)
 --- Taches planifiees ---
-ShadowLedger PC relance : dernier=12/05/2026 02:31:01 resultat=3221225786 prochain= manques=0
 ShadowLedger PC hebdomadaire : dernier=12/24/2026 01:00:00 resultat=0 prochain=12/31/2026 01:00:00 manques=0
-ShadowLedger PC quotidien : dernier=12/30/2026 08:00:01 resultat=267009 prochain=12/30/2026 16:00:00 manques=0
+ShadowLedger PC relance : dernier=12/05/2026 02:31:01 resultat=3221225786 prochain= manques=0
+ShadowLedger PC quotidien : dernier=12/30/2026 16:00:01 resultat=267009 prochain=12/30/2026 22:00:00 manques=0
 --- logs\pc.lock ---
 (absent)
 --- logs\pc.log (120 dernieres lignes) ---
- data/builds/2026-12-24/_rapport.md                 |   2 +-
- .../bot/bot-2026-12-24-LCYvPdzFoe4-1.json          |   2 +-
- data/non_sures/2026-12-24.json                     |  15 +-
- data/pcs/diagnostic-pc-boulot.txt                  | 184 ++++++++---------
- data/pcs/pc-boulot.json                            |  21 +-
- data/pcs/pc-lycee.json                             |  20 +-
- data/processed.json                                | 218 ++++++++++++++++++++-
- data/rejected/2026-12-24.json                      |  88 +++++++++
- data/runs/2026-12-24/_lectures.json                |  85 ++++----
- data/runs/2026-12-24/_meta.json                    |   4 +-
- data/runs/2026-12-24/_rapport.md                   |  19 +-
- data/runs/2026-12-24/_videos.json                  | 152 ++++++++++++++
- data/runs/2026-12-24/bot.json                      |  39 ++++
- data/runs/2026-12-24/gb.json                       |   7 +-
- data/veille/a_traiter.md                           |  22 +++
- data/veille/etat.json                              |   2 +-
- data/veille/nouveautes.md                          |  45 +++++
- data/veille/slagate.json                           |  88 +++++++++
- docs/controle/non-sures-2026-12-24.md              |   7 +-
- docs/essais/ocr/fin/3lQEWFqN6b8_fin.jpg            | Bin 0 -> 895289 bytes
- docs/essais/ocr/fin/m2wzsG9i69g_fin.jpg            | Bin 0 -> 1969488 bytes
- .../ocr/libelles_inconnus/3lQEWFqN6b8_1123.jpg     | Bin 0 -> 247437 bytes
- .../ocr/libelles_inconnus/3lQEWFqN6b8_1123.txt     |  15 ++
- .../ocr/libelles_inconnus/3lQEWFqN6b8_1129.jpg     | Bin 0 -> 249087 bytes
- .../ocr/libelles_inconnus/3lQEWFqN6b8_1129.txt     |  14 ++
- .../ocr/libelles_inconnus/3lQEWFqN6b8_40.jpg       | Bin 0 -> 112907 bytes
- .../ocr/libelles_inconnus/3lQEWFqN6b8_40.txt       |  18 ++
- .../ocr/libelles_inconnus/m2wzsG9i69g_62.jpg       | Bin 0 -> 80842 bytes
- .../ocr/libelles_inconnus/m2wzsG9i69g_62.txt       |  23 +++
- .../ocr/libelles_inconnus/m2wzsG9i69g_66.jpg       | Bin 0 -> 81381 bytes
- .../ocr/libelles_inconnus/m2wzsG9i69g_66.txt       |  25 +++
- .../ocr/libelles_inconnus/m2wzsG9i69g_70.jpg       | Bin 0 -> 81281 bytes
- .../ocr/libelles_inconnus/m2wzsG9i69g_70.txt       |  25 +++
- docs/etat_pc.md                                    |  24 +--
- 34 files changed, 969 insertions(+), 195 deletions(-)
- create mode 100644 docs/essais/ocr/fin/3lQEWFqN6b8_fin.jpg
- create mode 100644 docs/essais/ocr/fin/m2wzsG9i69g_fin.jpg
- create mode 100644 docs/essais/ocr/libelles_inconnus/3lQEWFqN6b8_1123.jpg
- create mode 100644 docs/essais/ocr/libelles_inconnus/3lQEWFqN6b8_1123.txt
- create mode 100644 docs/essais/ocr/libelles_inconnus/3lQEWFqN6b8_1129.jpg
- create mode 100644 docs/essais/ocr/libelles_inconnus/3lQEWFqN6b8_1129.txt
- create mode 100644 docs/essais/ocr/libelles_inconnus/3lQEWFqN6b8_40.jpg
- create mode 100644 docs/essais/ocr/libelles_inconnus/3lQEWFqN6b8_40.txt
- create mode 100644 docs/essais/ocr/libelles_inconnus/m2wzsG9i69g_62.jpg
- create mode 100644 docs/essais/ocr/libelles_inconnus/m2wzsG9i69g_62.txt
- create mode 100644 docs/essais/ocr/libelles_inconnus/m2wzsG9i69g_66.jpg
- create mode 100644 docs/essais/ocr/libelles_inconnus/m2wzsG9i69g_66.txt
- create mode 100644 docs/essais/ocr/libelles_inconnus/m2wzsG9i69g_70.jpg
- create mode 100644 docs/essais/ocr/libelles_inconnus/m2wzsG9i69g_70.txt
+ docs/controle/2026-12-30.md                        |   23 +
+ docs/controle/non-sures-2026-12-24.md              |    7 +-
+ docs/controle/tests-etat.md                        |    6 +-
+ docs/essais/ocr/3lQEWFqN6b8_tri4_1000_bot.jpg      |  Bin 0 -> 103585 bytes
+ docs/essais/ocr/3lQEWFqN6b8_tri4_1000_bot.txt      |   25 +
+ docs/essais/ocr/3lQEWFqN6b8_tri4_1010_bot.jpg      |  Bin 0 -> 103593 bytes
+ docs/essais/ocr/3lQEWFqN6b8_tri4_1010_bot.txt      |   16 +
+ docs/essais/ocr/3lQEWFqN6b8_tri4_1020_bot.jpg      |  Bin 0 -> 103284 bytes
+ docs/essais/ocr/3lQEWFqN6b8_tri4_1020_bot.txt      |   14 +
+ docs/essais/ocr/H-deuTuAjGQ_recherche_52_bot.jpg   |  Bin 0 -> 64296 bytes
+ docs/essais/ocr/H-deuTuAjGQ_recherche_52_bot.txt   |    2 +
+ docs/essais/ocr/H-deuTuAjGQ_recherche_53_bot.jpg   |  Bin 0 -> 105742 bytes
+ docs/essais/ocr/H-deuTuAjGQ_recherche_53_bot.txt   |    6 +
+ docs/essais/ocr/H-deuTuAjGQ_recherche_54_bot.jpg   |  Bin 0 -> 106390 bytes
+ docs/essais/ocr/H-deuTuAjGQ_recherche_54_bot.txt   |   10 +
+ docs/essais/ocr/H-deuTuAjGQ_recherche_55_bot.jpg   |  Bin 0 -> 105820 bytes
+ docs/essais/ocr/H-deuTuAjGQ_recherche_55_bot.txt   |   11 +
+ docs/essais/ocr/_resume_diag.json                  |  876 +------------
+ docs/essais/ocr/fin/L91l77OckgE_entiere.jpg        |  Bin 0 -> 700243 bytes
+ docs/essais/ocr/fin/L91l77OckgE_fin.jpg            |  Bin 0 -> 904039 bytes
+ docs/essais/ocr/fin/wrZtxaVXR6Q_fin.jpg            |  Bin 0 -> 423701 bytes
+ .../ocr/libelles_inconnus/L91l77OckgE_860.jpg      |  Bin 0 -> 133619 bytes
+ .../ocr/libelles_inconnus/L91l77OckgE_860.txt      |   14 +
+ .../ocr/libelles_inconnus/L91l77OckgE_870.jpg      |  Bin 0 -> 133585 bytes
+ .../ocr/libelles_inconnus/L91l77OckgE_870.txt      |   15 +
+ .../essais/ocr/libelles_inconnus/wrZtxaVXR6Q_0.jpg |  Bin 0 -> 135345 bytes
+ .../essais/ocr/libelles_inconnus/wrZtxaVXR6Q_0.txt |   12 +
+ .../ocr/libelles_inconnus/wrZtxaVXR6Q_40.jpg       |  Bin 0 -> 124207 bytes
+ .../ocr/libelles_inconnus/wrZtxaVXR6Q_40.txt       |   12 +
+ docs/essais/ocr/pCWvjra86Mw_recherche_517_bot.jpg  |  Bin 0 -> 205386 bytes
+ docs/essais/ocr/pCWvjra86Mw_recherche_517_bot.txt  |   18 +
+ docs/essais/ocr/pCWvjra86Mw_recherche_518_bot.jpg  |  Bin 0 -> 196155 bytes
+ docs/essais/ocr/pCWvjra86Mw_recherche_518_bot.txt  |   14 +
+ docs/essais/ocr/pCWvjra86Mw_recherche_519_bot.jpg  |  Bin 0 -> 195453 bytes
+ docs/essais/ocr/pCWvjra86Mw_recherche_519_bot.txt  |   18 +
+ docs/essais/ocr/wrZtxaVXR6Q_recherche_54_bot.jpg   |  Bin 0 -> 126344 bytes
+ docs/essais/ocr/wrZtxaVXR6Q_recherche_54_bot.txt   |    9 +
+ docs/essais/ocr/wrZtxaVXR6Q_tri3_54_bot.jpg        |  Bin 0 -> 130230 bytes
+ docs/essais/ocr/wrZtxaVXR6Q_tri3_54_bot.txt        |    8 +
+ docs/etat_pc.md                                    |   38 +-
+ pipeline/config/etape1.json                        |    2 +-
+ suivi/tache-planifiee.md                           |    4 +-
+ tools/veille_slagate.py                            |    8 +-
+ 103 files changed, 3507 insertions(+), 2118 deletions(-)
+ create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-3lQEWFqN6b8-1_artifacts_hunter_2_helmet.jpg
+ create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-3lQEWFqN6b8-1_artifacts_hunter_3_helmet.jpg
+ create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-3lQEWFqN6b8-1_artifacts_hunter_3_necklace.jpg
+ create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-3lQEWFqN6b8-1_blessings_sjw_1.jpg
+ create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-3lQEWFqN6b8-1_blessings_sjw_2.jpg
+ create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-3lQEWFqN6b8-1_blessings_sjw_3.jpg
+ create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-3lQEWFqN6b8-1_blessings_sjw_5.jpg
+ create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-3lQEWFqN6b8-1_blessings_sjw_6.jpg
+ create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-3lQEWFqN6b8-1_hunters_hunter_3.jpg
+ create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-3lQEWFqN6b8-1_sjw_skills_sjw_qte_2.jpg
+ create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-3lQEWFqN6b8-1_sjw_skills_sjw_skill_1.jpg
+ create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-3lQEWFqN6b8-1_sjw_weapons_sjw_0.jpg
+ create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-3lQEWFqN6b8-1_weapons_hunter_3.jpg
+ create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-pCWvjra86Mw-1_artifacts_hunter_1_necklace.jpg
+ create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-pCWvjra86Mw-1_artifacts_hunter_2_necklace.jpg
+ create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-pCWvjra86Mw-1_blessings_sjw_2.jpg
+ create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-pCWvjra86Mw-1_blessings_sjw_3.jpg
+ create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-pCWvjra86Mw-1_blessings_sjw_6.jpg
+ create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-pCWvjra86Mw-1_blessings_sjw_7.jpg
+ create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-pCWvjra86Mw-1_hunters_hunter_2.jpg
+ create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-pCWvjra86Mw-1_hunters_hunter_3.jpg
+ create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-pCWvjra86Mw-1_sjw_skills_sjw_qte_2.jpg
+ create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-pCWvjra86Mw-1_sjw_skills_sjw_skill_1.jpg
+ create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-pCWvjra86Mw-1_sjw_skills_sjw_skill_2.jpg
+ create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-pCWvjra86Mw-1_sjw_weapons_sjw_0.jpg
+ create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-pCWvjra86Mw-1_weapons_hunter_2.jpg
+ create mode 100644 data/builds/2026-12-24/bot/_crops/bot-2026-12-24-pCWvjra86Mw-1_weapons_hunter_3.jpg
+ create mode 100644 data/builds/2026-12-24/bot/bot-2026-12-24-3lQEWFqN6b8-1.json
+ create mode 100644 data/builds/2026-12-24/bot/bot-2026-12-24-pCWvjra86Mw-1.json
+ create mode 100644 docs/controle/2026-12-29.md
+ create mode 100644 docs/controle/2026-12-30.md
+ create mode 100644 docs/essais/ocr/3lQEWFqN6b8_tri4_1000_bot.jpg
+ create mode 100644 docs/essais/ocr/3lQEWFqN6b8_tri4_1000_bot.txt
+ create mode 100644 docs/essais/ocr/3lQEWFqN6b8_tri4_1010_bot.jpg
+ create mode 100644 docs/essais/ocr/3lQEWFqN6b8_tri4_1010_bot.txt
+ create mode 100644 docs/essais/ocr/3lQEWFqN6b8_tri4_1020_bot.jpg
+ create mode 100644 docs/essais/ocr/3lQEWFqN6b8_tri4_1020_bot.txt
+ create mode 100644 docs/essais/ocr/H-deuTuAjGQ_recherche_52_bot.jpg
+ create mode 100644 docs/essais/ocr/H-deuTuAjGQ_recherche_52_bot.txt
+ create mode 100644 docs/essais/ocr/H-deuTuAjGQ_recherche_53_bot.jpg
+ create mode 100644 docs/essais/ocr/H-deuTuAjGQ_recherche_53_bot.txt
+ create mode 100644 docs/essais/ocr/H-deuTuAjGQ_recherche_54_bot.jpg
+ create mode 100644 docs/essais/ocr/H-deuTuAjGQ_recherche_54_bot.txt
+ create mode 100644 docs/essais/ocr/H-deuTuAjGQ_recherche_55_bot.jpg
+ create mode 100644 docs/essais/ocr/H-deuTuAjGQ_recherche_55_bot.txt
+ create mode 100644 docs/essais/ocr/fin/L91l77OckgE_entiere.jpg
+ create mode 100644 docs/essais/ocr/fin/L91l77OckgE_fin.jpg
+ create mode 100644 docs/essais/ocr/fin/wrZtxaVXR6Q_fin.jpg
+ create mode 100644 docs/essais/ocr/libelles_inconnus/L91l77OckgE_860.jpg
+ create mode 100644 docs/essais/ocr/libelles_inconnus/L91l77OckgE_860.txt
+ create mode 100644 docs/essais/ocr/libelles_inconnus/L91l77OckgE_870.jpg
+ create mode 100644 docs/essais/ocr/libelles_inconnus/L91l77OckgE_870.txt
+ create mode 100644 docs/essais/ocr/libelles_inconnus/wrZtxaVXR6Q_0.jpg
+ create mode 100644 docs/essais/ocr/libelles_inconnus/wrZtxaVXR6Q_0.txt
+ create mode 100644 docs/essais/ocr/libelles_inconnus/wrZtxaVXR6Q_40.jpg
+ create mode 100644 docs/essais/ocr/libelles_inconnus/wrZtxaVXR6Q_40.txt
+ create mode 100644 docs/essais/ocr/pCWvjra86Mw_recherche_517_bot.jpg
+ create mode 100644 docs/essais/ocr/pCWvjra86Mw_recherche_517_bot.txt
+ create mode 100644 docs/essais/ocr/pCWvjra86Mw_recherche_518_bot.jpg
+ create mode 100644 docs/essais/ocr/pCWvjra86Mw_recherche_518_bot.txt
+ create mode 100644 docs/essais/ocr/pCWvjra86Mw_recherche_519_bot.jpg
+ create mode 100644 docs/essais/ocr/pCWvjra86Mw_recherche_519_bot.txt
+ create mode 100644 docs/essais/ocr/wrZtxaVXR6Q_recherche_54_bot.jpg
+ create mode 100644 docs/essais/ocr/wrZtxaVXR6Q_recherche_54_bot.txt
+ create mode 100644 docs/essais/ocr/wrZtxaVXR6Q_tri3_54_bot.jpg
+ create mode 100644 docs/essais/ocr/wrZtxaVXR6Q_tri3_54_bot.txt
 Already up to date.
 On branch main
 Your branch is up to date with 'origin/main'.
@@ -92,65 +155,4 @@ Untracked files:
 	exports/2026-11-12/builds/
 
 nothing added to commit but untracked files present (use "git add" to track)
-Dropped refs/stash@{0} (17543b0a7212fd280c5fe80c4867601509cd0f96)
-Ecrit : C:\Users\<masque>\Documents\shadowledgerhq.github.io\data\pcs\diagnostic-pc-perso.txt
-Ce PC s'appelle pc-perso (principal).
-Taches planifiees deja a jour (version 4) : rien a refaire.
-Vidéos prioritaires à lire d'abord : TAoss9Y0V4o, PorrwaRXq58
-Réseau de PC : ce PC = pc-perso (principal) ; PC vus : pc-boulot (renfort, vu il y a 78 min), pc-lycee (renfort, vu il y a 52 min), pc-perso (principal, vu il y a 0 min) ; 9 verrou(s) actif(s)
-Passage PC daily — semaine 2026-12-24
-Sous-titres : désactivés sur ce PC (test anti-bot)
-Images (tris 3-4) : 2 vidéo(s)
-[1/2] TAoss9Y0V4o « 나혼자만 레벨업 어라이즈 미니게임 넘치는 선물 한판 초간단 고점 달성하는 방법 찾음 » : images (gb)
-  formats disponibles : 144p, 180p, 240p, 360p, 480p, 720p, 1080p
-  téléchargement…
-  image lue : 1920x1080
-  écran Results non trouvé entre 214 et 225.5 s
-  fin de vidéo lue de 214 s à 225.5 s (pas 0.5 s) : 24 image(s), 0 lecture(s)
-  … ffmpeg en cours depuis 1 min
-  balayage de toute la vidéo (1 image / 3 s) : 75 image(s), aucun écran Results
-  tri 3 : 119 image(s), 20 lue(s) à l'OCR complet, 0 écran(s) lu(s), 0 trop lente(s), 0 doublon(s), 119 s
-  … ffmpeg en cours depuis 1 min
-  tri 4 : 22 image(s), 0 lue(s) à l'OCR complet, 0 écran(s) lu(s), 0 trop lente(s), 0 doublon(s), 80 s
-  → 224 s — TAoss9Y0V4o : libellés ko inconnus ou écran Results absent (langue ko gérée) (aucun écran GB reconnu)
-[2/2] PorrwaRXq58 : verrouillée par un autre PC, ignorée
-cache : 1 vidéo(s) reprise(s) sans téléchargement, 203 lecture(s) OCR reprise(s), 0 nouvelle(s)
-Terminé en 4 min : 0 vidéo(s) de sous-titres, 19 en_cours
-Vidéos prioritaires pas finies (anti-bot, autre PC…) : TAoss9Y0V4o, PorrwaRXq58 : reprises au prochain passage.
-Réseau de PC : ce PC = pc-perso (principal) ; PC vus : pc-boulot (renfort, vu il y a 83 min), pc-lycee (renfort, vu il y a 57 min), pc-perso (principal, vu il y a 0 min) ; 10 verrou(s) actif(s)
-Passage PC daily — semaine 2026-12-24
-Sous-titres : désactivés sur ce PC (test anti-bot)
-Images (tris 3-4) : 2 vidéo(s)
-[1/2] PorrwaRXq58 : verrouillée par un autre PC, ignorée
-[2/2] 3lQEWFqN6b8 : verrouillée par un autre PC, ignorée
-cache : 0 vidéo(s) reprise(s) sans téléchargement, 0 lecture(s) OCR reprise(s), 0 nouvelle(s)
-Terminé en 0 min : 0 vidéo(s) de sous-titres, 19 en_cours
-Semaine 2026-12-24 : 0 vidéo(s) traitée(s).
-- 19 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
-===== 30/12/2026  8:00:02,02 passage daily  
-Saved working directory and index state On main: mise a jour auto 30/12/2026  8:00:07,58
-From https://github.com/shadowledgerhq/shadowledgerhq.github.io
- * branch              main       -> FETCH_HEAD
-Updating 8d8ffd50..efd167ff
-Fast-forward
- data/processed.json               | 154 ++++++++++++++++++++++++++++++++++++++
- data/rejected/2026-12-24.json     |  22 ++++++
- data/runs/2026-12-24/_meta.json   |   2 +-
- data/runs/2026-12-24/_rapport.md  |  19 ++++-
- data/runs/2026-12-24/_videos.json | 130 ++++++++++++++++++++++++++++++++
- data/veille/etat.json             |   2 +-
- data/veille/netmarble.json        |   2 +-
- data/veille/nouveautes.md         |   2 +-
- data/veille/slagate.json          |   2 +-
- docs/etat_pc.md                   |  14 ++--
- 10 files changed, 334 insertions(+), 15 deletions(-)
-Already up to date.
-On branch main
-Your branch is up to date with 'origin/main'.
-
-Untracked files:
-  (use "git add <file>..." to include in what will be committed)
-	exports/2026-11-12/builds/
-
-nothing added to commit but untracked files present (use "git add" to track)
-Dropped refs/stash@{0} (a5d0e6957c0e3c6ca83494b5ca8d14f290f86700)
+Dropped refs/stash@{0} (a12f92b137e1f36c59e5f6789c1c5a5a58179dec)
