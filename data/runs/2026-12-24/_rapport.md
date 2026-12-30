@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-30 08:22 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-30 08:25 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -15,8 +15,8 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Sous-titres en attente : 2 avant la règle → 1 après (1 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 
-- Semaine : 26 en cours (dont 9 pour le PC), 48 terminée(s), 248 rejetée(s)
-- Classements : bot 15, gb 23, poc 3
+- Semaine : 24 en cours (dont 7 pour le PC), 49 terminée(s), 249 rejetée(s)
+- Classements : bot 16, gb 23, poc 3
 
 ## À vérifier (5)
 - gb · DEFQI GAMES · 193 · Lv-euFZgAR8 · final_score relu par gabarits de chiffres; écart OCR zone/image : final_score; écart OCR zone/image : player_score; Final Score implausible écarté : 58297971; chasseurs reconnus : 3/6; somme exacte par gabarits de chiffres : Final Score 58297971985317 (1 combinaison exacte); lecture fusionnée (23 images); RC cohérent avec les dégâts (attendu ≈ 193); groupes inconnus : 2e run non additionnée (191, Lv-euFZgAR8); une seule run; à vérifier : 2 runs annoncées, 1 seule lue (RC 191 à 660 s + RC 193 à 715 s)
