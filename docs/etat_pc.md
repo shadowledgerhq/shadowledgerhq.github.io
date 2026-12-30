@@ -21,12 +21,13 @@ _Mis à jour le 30/12 12:01 (Paris). Page automatique : ne pas modifier. Guide :
   - YouTube bloque (anti-bot) : 429 / anti-bot YouTube : images arrêtées pour ce passage, les vidéos restantes sont reportées (réessayer dans 1 à 2 h)
 
 ## pc boulot (renfort)
-- Dernière activité : 30/12 12:00 (il y a 0 min)
+- Dernière activité : 30/12 12:00 (il y a 1 min)
 - Prochain passage attendu : 30/12 14:00 (Paris)
 - Dernier passage : début 30/12 12:00, fin 30/12 12:00 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 1 ; lues 0 ; prises par un autre PC 1 — rien lu : 1 vidéo(s) déjà prises par un autre PC
+- Vidéos : file vue au départ 3 ; lues 0 ; prises par un autre PC 1 — rien lu : YouTube en pause ou occupé (anti-bot / jeton)
 - Erreurs du dernier passage :
   - YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 3 vidéo(s) par passage, appels YouTube espacés de 420 s
+  - YouTube bloque (anti-bot) : H-deuTuAjGQ : YouTube en pause sur le réseau (anti-bot signalé par pc-lycee, encore 41 min) ; reportée au prochain passage
 
 ## Verrous
 - Vidéos en cours de lecture maintenant : 0
