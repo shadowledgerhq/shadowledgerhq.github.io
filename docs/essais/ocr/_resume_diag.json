@@ -1,15 +1,14 @@
 {
  "semaine": "2026-12-24",
  "alertes": [
-  "disque : 11.9 Go libres (alerte sous 15 Go) ; hors dépôt : fichier d'échange 11.2 Go, mises à jour Windows 8.1 Go, Firefox 0.2 Go",
-  "2 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)"
+  "régime prudent (anti-bot récent sur le réseau) : 3 vidéo(s) par passage, appels YouTube espacés de 420 s"
  ],
  "lectures": [
   {
-   "video_id": "wrZtxaVXR6Q",
-   "channel_id": "UCyTU8kbUMk8QjPdQjPhMD9w",
-   "channel_title": "not rimuru play",
-   "published_at": "2026-12-30T05:30:07Z",
+   "video_id": "H-deuTuAjGQ",
+   "channel_id": "UCxWr6z4N0E0g6dNJ3gl4Anw",
+   "channel_title": "LATOYA Gaming",
+   "published_at": "2026-12-30T10:00:35Z",
    "lang": "en",
    "mode": "bot",
    "regles": 22,
@@ -18,37 +17,39 @@
    "damage": null,
    "gate": null,
    "hunter_mode": null,
-   "t": 54,
+   "t": 53,
    "stage": null,
    "team": null,
-   "score": 35.934,
-   "score_source": "debut-fin",
-   "exact": false,
-   "confidence": "a_verifier",
+   "score": 23.437,
+   "score_source": "video-complete",
+   "exact": true,
+   "confidence": "sur",
    "detail": {
     "phases": [
-     10.565,
-     27.094,
-     35.934
+     8.279,
+     15.435,
+     23.437
     ],
-    "play_time": 35,
+    "play_time": 23,
     "v27": true,
     "v27_sur": true,
     "par_t": [
-     54
+     53,
+     54,
+     55
     ]
    },
    "notes": [
     "boss non contrôlé",
-    "temps instable (animation ?)"
+    "lectures instables du même run écartées"
    ]
   }
  ],
  "processed": {
-  "wrZtxaVXR6Q": {
+  "H-deuTuAjGQ": {
    "week": "2026-12-24",
-   "channel_id": "UCyTU8kbUMk8QjPdQjPhMD9w",
-   "published_at": "2026-12-30T05:30:07Z",
+   "channel_id": "UCxWr6z4N0E0g6dNJ3gl4Anw",
+   "published_at": "2026-12-30T10:00:35Z",
    "first_seen": "2026-12-30",
    "updated_at": "2026-12-30",
    "last_tri": 4,
@@ -60,15 +61,14 @@
    "regles": 22,
    "pc": {
     "tri2": "fait",
+    "refus_youtube": 1,
     "image_taille": [
-     1920,
-     876
+     1080,
+     1920
     ],
     "ecran_jeu": true,
     "hud_suite": [],
-    "bot_suite": [
-     54
-    ],
+    "bot_suite": [],
     "palier_suite": [],
     "results_lus": [],
     "hud_amont": [],
@@ -76,14 +76,20 @@
     "date": "2026-12-30",
     "balayage_bot": true,
     "tri4": "fait"
-   }
+   },
+   "relecture_dernier": true
   }
  },
  "fichiers_logs_ocr": [
-  "wrZtxaVXR6Q_recherche_54_bot.txt",
-  "wrZtxaVXR6Q_tri3_54_bot.txt"
+  "H-deuTuAjGQ_recherche_52_bot.txt",
+  "H-deuTuAjGQ_recherche_53_bot.txt",
+  "H-deuTuAjGQ_recherche_54_bot.txt",
+  "H-deuTuAjGQ_recherche_55_bot.txt"
  ],
  "textes_recherche": {
-  "wrZtxaVXR6Q_recherche_54_bot.txt": "Twin-headed Ogre\nPhase 1 r eS) ,\nPhase 2 00:27. A y. - 4 wil y¥\nPhase 3 comli5-86 of t, fe s\nij A Dry , J\nAA os.\ncA BA RAY —\n|* Som SSR EE\nRetry Exit\n"
+  "H-deuTuAjGQ_recherche_52_bot.txt": "’ a\na\n",
+  "H-deuTuAjGQ_recherche_53_bot.txt": ": — ea iy, /\n- ae . i vA\n\\ : | 7 +: ) |\n7 —~  Siev\n> 5 — a y\nRetry exit\n",
+  "H-deuTuAjGQ_recherche_54_bot.txt": "GP v 31+ 1924\" eB* 90.8 44s lesz\ni 2200 poo 5006\nAON?\n=~ - ag I \\\n| an.\n= Bae :\nae | 7\n7 g > Aa? ie ee . | —_ - 7\n23.252 I \\ iy =\"! 7 _\nRetry exit\n",
+  "H-deuTuAjGQ_recherche_55_bot.txt": "aero White.\num feat\n—— oa og ae Wi\nne jibe we pete a) \\\nhy fi A —— ea: pi\nar ot |e\n2 a.\nzerosoft zeal\nie - - -\n= ow\nRetry Exit\n"
  }
 }
