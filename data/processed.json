@@ -36354,14 +36354,53 @@
     "channel_id": "UC7_M4cwu-cBQWEvXPXTedMQ",
     "published_at": "2026-12-29T09:48:43Z",
     "first_seen": "2026-12-29",
-    "updated_at": "2026-12-29",
+    "updated_at": "2026-12-30",
     "last_tri": 3,
     "status": "en_cours",
     "modes": [
       "gb"
     ],
     "pc_needed": true,
-    "regles": 22
+    "regles": 22,
+    "pc": {
+      "tri2": "fait",
+      "hauteurs": [
+        144,
+        180,
+        240,
+        360,
+        480,
+        720,
+        1080
+      ],
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "libelles_inconnus_t": [],
+      "ecran_jeu": true,
+      "hud_suite": [],
+      "bot_suite": [],
+      "palier_suite": [],
+      "results_lus": [
+        [
+          802,
+          816
+        ],
+        [
+          160,
+          219
+        ]
+      ],
+      "fin_dense": true,
+      "hud_amont": [
+        802
+      ],
+      "tri3": "fait",
+      "date": "2026-12-30",
+      "essais": 1,
+      "tri4": "partiel"
+    }
   },
   "y01UdIsL8Go": {
     "week": "2026-12-24",
@@ -36919,7 +36958,10 @@
     "hors_sujet_probable": true,
     "notes": [
       "actualités probables (titre)"
-    ]
+    ],
+    "pc": {
+      "sous_titres": "inutile"
+    }
   },
   "h0mpcRHGNxI": {
     "week": "2026-12-24",
@@ -36986,10 +37028,14 @@
     "first_seen": "2026-12-30",
     "updated_at": "2026-12-30",
     "last_tri": 1,
-    "status": "en_cours",
+    "status": "rejete",
     "modes": [],
-    "pc_needed": true,
-    "regles": 22
+    "pc_needed": false,
+    "regles": 22,
+    "pc": {
+      "sous_titres": "inutile",
+      "tri2": "fait"
+    }
   },
   "wrZtxaVXR6Q": {
     "week": "2026-12-24",
@@ -37015,7 +37061,10 @@
     "status": "en_cours",
     "modes": [],
     "pc_needed": true,
-    "regles": 22
+    "regles": 22,
+    "pc": {
+      "sous_titres": "inutile"
+    }
   },
   "L91l77OckgE": {
     "week": "2026-12-24",
@@ -37041,6 +37090,9 @@
     "status": "en_cours",
     "modes": [],
     "pc_needed": true,
-    "regles": 22
+    "regles": 22,
+    "pc": {
+      "sous_titres": "inutile"
+    }
   }
 }
