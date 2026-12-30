@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-30 00:16 (Paris)
+# Rapport — semaine 2026-12-24 — passage daily — 2026-12-30 07:23 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -15,7 +15,9 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Sous-titres en attente : 2 avant la règle → 1 après (1 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 
-- Semaine : 22 en cours (dont 5 pour le PC), 47 terminée(s), 245 rejetée(s)
+- Quota : 1772 unités
+- Ce passage : 7 vidéo(s) nouvelle(s), 1 rejetée(s), 0 score(s) provisoire(s)
+- Semaine : 29 en cours (dont 12 pour le PC), 47 terminée(s), 246 rejetée(s)
 - Classements : bot 15, gb 23, poc 3
 
 ## À vérifier (6)
@@ -37,4 +39,11 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- requête « solo leveling arise guild boss » : API search HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
+- requête « jefe de gremio solo leveling arise » : API search HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:102
