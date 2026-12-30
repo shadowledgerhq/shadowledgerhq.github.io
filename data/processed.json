@@ -37097,22 +37097,18 @@
     "published_at": "2026-12-30T04:58:33Z",
     "first_seen": "2026-12-30",
     "updated_at": "2026-12-30",
-    "last_tri": 3,
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 22,
     "pc": {
       "tri2": "fait",
       "image_taille": [
         1920,
         1080
-      ],
-      "libelles_inconnus_t": [
-        860,
-        870
       ],
       "hud_suite": [],
       "bot_suite": [],
@@ -37124,7 +37120,8 @@
       "tri3": "fait",
       "date": "2026-12-30",
       "essais": 1,
-      "tri4": "partiel"
+      "tri4": "fait",
+      "libelles_inconnus": "en"
     }
   },
   "BsKv3omKEtk": {
