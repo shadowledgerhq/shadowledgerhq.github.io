@@ -156,6 +156,45 @@
     ]
   },
   {
+    "run_id": "bot-2026-12-24-3lQEWFqN6b8",
+    "week": "2026-12-24",
+    "mode": "bot",
+    "channel_id": "UCFcYmsvelaU0rxAXo_srFhg",
+    "player": "OhchiGameS",
+    "channel": "OhchiGameS",
+    "video_id": "3lQEWFqN6b8",
+    "video_ids": [
+      "3lQEWFqN6b8"
+    ],
+    "published_at": "2026-12-29T14:51:09+01:00",
+    "lang": "ja",
+    "score": {
+      "total": 22.48,
+      "runs": [
+        22.48
+      ],
+      "unit": "seconds"
+    },
+    "score_source": "video-complete",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 5,
+    "notes": "boss non contrôlé; écart titre/écran : titre 44.0",
+    "bot_season_week": null,
+    "player_ingame": null,
+    "runs_detail": [
+      {
+        "video_id": "3lQEWFqN6b8",
+        "published_at": "2026-12-29T14:51:09+01:00",
+        "t": 1000,
+        "stage": null,
+        "team": null,
+        "score_source": "video-complete",
+        "exact": true
+      }
+    ]
+  },
+  {
     "run_id": "bot-2026-12-24-z9j7E0hmiWc",
     "week": "2026-12-24",
     "mode": "bot",
@@ -178,7 +217,7 @@
     "score_source": "video-complete",
     "exact": true,
     "confidence": "sur",
-    "rank": 5,
+    "rank": 6,
     "notes": "boss non contrôlé",
     "bot_season_week": null,
     "player_ingame": null,
@@ -217,7 +256,7 @@
     "score_source": "video-complete",
     "exact": true,
     "confidence": "sur",
-    "rank": 6,
+    "rank": 7,
     "notes": "boss non contrôlé",
     "bot_season_week": null,
     "player_ingame": null,
@@ -256,7 +295,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 7,
+    "rank": 8,
     "notes": "boss non contrôlé",
     "bot_season_week": null,
     "player_ingame": null,
@@ -295,7 +334,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 8,
+    "rank": 9,
     "notes": "boss non contrôlé",
     "bot_season_week": null,
     "player_ingame": null,
@@ -334,7 +373,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 9,
+    "rank": 10,
     "notes": "boss non contrôlé",
     "bot_season_week": null,
     "player_ingame": null,
@@ -373,7 +412,7 @@
     "score_source": "video-complete",
     "exact": true,
     "confidence": "sur",
-    "rank": 10,
+    "rank": 11,
     "notes": "boss non contrôlé; run lue sur le HUD de fin (3 images) = record affiché 27.403 + écart; écart titre/écran : titre 33.0",
     "bot_season_week": null,
     "player_ingame": null,
@@ -412,7 +451,7 @@
     "score_source": "video-complete",
     "exact": true,
     "confidence": "sur",
-    "rank": 11,
+    "rank": 12,
     "notes": "boss non contrôlé; lectures instables du même run écartées",
     "bot_season_week": null,
     "player_ingame": null,
@@ -451,7 +490,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 12,
+    "rank": 13,
     "notes": "boss non contrôlé; lectures instables du même run écartées",
     "bot_season_week": null,
     "player_ingame": null,
@@ -490,7 +529,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 13,
+    "rank": 14,
     "notes": "boss non contrôlé",
     "bot_season_week": null,
     "player_ingame": null,
@@ -541,45 +580,6 @@
         "stage": null,
         "team": null,
         "score_source": "titre",
-        "exact": false
-      }
-    ]
-  },
-  {
-    "run_id": "bot-2026-12-24-m2wzsG9i69g",
-    "week": "2026-12-24",
-    "mode": "bot",
-    "channel_id": "UCFcYmsvelaU0rxAXo_srFhg",
-    "player": "OhchiGameS",
-    "channel": "OhchiGameS",
-    "video_id": "m2wzsG9i69g",
-    "video_ids": [
-      "m2wzsG9i69g"
-    ],
-    "published_at": "2026-12-29T15:23:05+01:00",
-    "lang": "ja",
-    "score": {
-      "total": 44.0,
-      "runs": [
-        44.0
-      ],
-      "unit": "seconds"
-    },
-    "score_source": "description",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "score provisoire (description) : 44s; chrono incomplet : rang prudent; boss non contrôlé",
-    "bot_season_week": null,
-    "player_ingame": null,
-    "runs_detail": [
-      {
-        "video_id": "m2wzsG9i69g",
-        "published_at": "2026-12-29T15:23:05+01:00",
-        "t": null,
-        "stage": null,
-        "team": null,
-        "score_source": "description",
         "exact": false
       }
     ]
