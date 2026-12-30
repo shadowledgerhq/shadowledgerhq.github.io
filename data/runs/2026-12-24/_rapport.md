@@ -1,18 +1,18 @@
-# Rapport — semaine 2026-12-24 — passage pc-daily — 2026-12-30 08:00 (Paris)
+# Rapport — semaine 2026-12-24 — passage pc-daily — 2026-12-30 08:29 (Paris)
 
-- Top 10 couvert : non (5 vidéos candidates au top 10 restantes)
+- Top 10 couvert : non (4 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
-- Vidéos traitées ce passage : 2 · en_cours restantes : 24 (dont 7 à traiter par le PC)
+- Vidéos traitées ce passage : 0 · en_cours restantes : 23 (dont 6 à traiter par le PC)
 - Erreurs bloquantes : aucune
-- Lancement : manuel
-- Durée du passage : 28 min
+- Lancement : planificateur
+- Durée du passage : 0 min
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
-- Sous-titres en attente : 2 avant la règle → 2 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Sous-titres en attente : 7 avant la règle → 3 après (4 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 - Résumé GB : PorrwaRXq58 · El Monarca F2P  · Results lu (802-816 s) · 182 RC à vérifier · bandes noires : zones recalées
 
-- Semaine : 24 en cours (dont 7 pour le PC), 49 terminée(s), 249 rejetée(s)
+- Semaine : 23 en cours (dont 6 pour le PC), 49 terminée(s), 250 rejetée(s)
 - Classements : bot 16, gb 23, poc 3
 
 ## À vérifier (5)
@@ -33,6 +33,6 @@
 - rien
 
 ## Erreurs et alertes
-- TAoss9Y0V4o : libellés ko inconnus ou écran Results absent (langue ko gérée) (aucun écran GB reconnu)
-- PorrwaRXq58 : images tri 4 partielles (budget 15 min), reprises au prochain passage
-- 24 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- 5 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
+- filtre avant téléchargement : 1 vidéo(s) sans mode ni score rejetée(s) sans téléchargement (Jq0vO2TGjz4)
+- 23 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
