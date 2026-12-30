@@ -1,8 +1,13 @@
 """Veille slagate.com : repère les nouveaux liens (patchs, news, bases) de la page d'accueil.
 État : data/veille/slagate.json ; nouveautés ajoutées à data/veille/a_traiter.md (« à vérifier »). Gratuit (Playwright)."""
-import json, os, sys, datetime
+import json, os, re, sys, datetime
 from playwright.sync_api import sync_playwright
 URL, HOTE, ETAT, RAPPORT = "https://www.slagate.com/", "https://www.slagate.com/", "data/veille/slagate.json", "data/veille/a_traiter.md"
+def canonique(h):
+    """29/12 : slagate a ajouté les pages localisées (/en, /ko, /ja ; le français reste sans préfixe). Même page = même adresse."""
+    return re.sub(r"^(https://www\.slagate\.com)/(?:en|fr|ko|ja)(?=[/#?]|$)", r"\1", h)
+
+
 def main():
     kw = {"executable_path": os.environ["CHROMIUM_PATH"]} if os.environ.get("CHROMIUM_PATH") else {}
     with sync_playwright() as p:
@@ -14,6 +19,7 @@ def main():
             im = a.query_selector("img[alt]")
             if not t and im: t = (im.get_attribute("alt") or "").strip()
             if not t: t = h.rsplit("/", 1)[-1]
+            h = canonique(h)
             if h.startswith(HOTE) and h.rstrip("/") != HOTE.rstrip("/"): liens[h] = t[:140]
         br.close()
     if not liens: print("ERREUR : aucun lien lu (site changé ?)"); sys.exit(1)

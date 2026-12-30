@@ -1,5 +1,5 @@
-# Rapport de contrôle de la base — 2026-12-29
-Total : 1340 entrées, **0 erreur(s)**, 2043 avertissement(s). Généré par `pipeline/check_db.py` (écrasé à chaque exécution).
+# Rapport de contrôle de la base — 2026-12-30
+Total : 1344 entrées, **0 erreur(s)**, 2050 avertissement(s). Généré par `pipeline/check_db.py` (écrasé à chaque exécution).
 
 | Fichier | Entrées | Erreurs | Avertissements |
 | --- | ---: | ---: | ---: |
@@ -11,7 +11,7 @@ Total : 1340 entrées, **0 erreur(s)**, 2043 avertissement(s). Généré par `pi
 | hunters | 67 | 0 | 0 |
 | mode_rewards | 15 | 0 | 30 |
 | netmarble_notes | 694 | 0 | 1388 |
-| patches | 39 | 0 | 92 |
+| patches | 43 | 0 | 99 |
 | proof_modifiers | 17 | 0 | 34 |
 | rates | 12 | 0 | 12 |
 | remnant_powers | 4 | 0 | 8 |

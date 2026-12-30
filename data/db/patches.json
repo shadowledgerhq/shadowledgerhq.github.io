@@ -2572,5 +2572,108 @@
         "change": "écran noir à l'entrée de certaines étapes de l'histoire ; compétence de Kamish's Wrath qui ne touche pas à « Sealed Primordial Lungs » (corrigés pour les ressources Standard)"
       }
     ]
+  },
+  {
+    "id": "2026-12-23-111915",
+    "version": null,
+    "date": "2026-12-23",
+    "name": {
+      "fr": "Boutique des fêtes du 24/12",
+      "en": "12/24 (Thu) Holiday Shop Update Notice"
+    },
+    "url": "https://forum.netmarble.com/slv_en/view/14/111915",
+    "extra_urls": [],
+    "source": "https://forum.netmarble.com/slv_en/view/14/111915",
+    "verified_at": "2026-12-30",
+    "game_version": null,
+    "notes": "Boutique seulement : aucune règle ni valeur de combat.",
+    "changes": [
+      {
+        "category": "general",
+        "id": "holiday-shop",
+        "change": "packs des fêtes du 24/12 au 14/01/2027 00:00 UTC (coffres, pierres de transcendance, figurines) ; aucun impact sur les classements"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-111927",
+    "version": null,
+    "date": "2026-12-23",
+    "name": {
+      "fr": "Note des développeurs : suivi de la mise à jour de décembre",
+      "en": "Developer Note: Follow-Up on the December Update"
+    },
+    "url": "https://forum.netmarble.com/slv_en/view/13/111927",
+    "extra_urls": [],
+    "source": "https://forum.netmarble.com/slv_en/view/13/111927",
+    "verified_at": "2026-12-30",
+    "game_version": null,
+    "notes": "Annonces d'intentions, aucune valeur chiffrée ni date ferme.",
+    "changes": [
+      {
+        "category": "general",
+        "id": "busters",
+        "change": "refonte annoncée : les Busters pourront monter leurs dégâts Burst sans Stacker, même hors surcharge élémentaire (date non donnée)"
+      },
+      {
+        "category": "general",
+        "id": "artifacts",
+        "change": "refonte des artefacts en préparation (système par classe, moins d'aléatoire sur les sous-stats), visée début 2027"
+      },
+      {
+        "category": "general",
+        "id": "elemental-accumulation",
+        "change": "l'empilement de résistance à l'accumulation élémentaire sur certains boss est signalé corrigé"
+      },
+      {
+        "category": "general",
+        "id": "simulation-gate",
+        "change": "mode SJW de la Porte de simulation : progression et récompenses restent partagées avec le mode Chasseur"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-24-111971",
+    "version": null,
+    "date": "2026-12-24",
+    "name": {
+      "fr": "Patch de données du 24/12",
+      "en": "12/24 (Thu) data Patch Notice (Completed)"
+    },
+    "url": "https://forum.netmarble.com/slv_en/view/32/111971",
+    "extra_urls": [],
+    "source": "https://forum.netmarble.com/slv_en/view/32/111971",
+    "verified_at": "2026-12-30",
+    "game_version": null,
+    "notes": "Patch de 07:55 UTC (terminé 08:20). Aucune règle de combat.",
+    "changes": [
+      {
+        "category": "general",
+        "id": "holiday-frame",
+        "change": "fenêtre du cadre de profil des fêtes non affichée pour certains comptes (corrigé) ; à réclamer avant le 13/01 23:59 UTC"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-25-111998",
+    "version": null,
+    "date": "2026-12-25",
+    "name": {
+      "fr": "Problème de récompenses de règlement hebdomadaire",
+      "en": "Notice Regarding an Issue with Weekly Settlement Rewards for Certain Content"
+    },
+    "url": "https://forum.netmarble.com/slv_en/view/32/111998",
+    "extra_urls": [],
+    "source": "https://forum.netmarble.com/slv_en/view/32/111998",
+    "verified_at": "2026-12-30",
+    "game_version": null,
+    "notes": "Netmarble annonce un complément à partir du 28/12 sur la même page : non relu (à vérifier).",
+    "changes": [
+      {
+        "category": "poc",
+        "id": "weekly-settlement",
+        "change": "récompenses hebdomadaires non traitées correctement, dont le POC (semaine du 17/12 au 23/12 23:59 UTC) ; enquête en cours"
+      }
+    ]
   }
 ]
