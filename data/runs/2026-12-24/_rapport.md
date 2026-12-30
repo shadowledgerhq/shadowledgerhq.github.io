@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-24 — passage classement — 2026-12-30 15:27 (Paris)
+# Rapport — semaine 2026-12-24 — passage classement — 2026-12-30 15:34 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -16,7 +16,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 - Résumé GB : PorrwaRXq58 · El Monarca F2P  · Results lu (802-816 s) · 182 RC à vérifier · bandes noires : zones recalées
 
-- Semaine : 29 en cours (dont 12 pour le PC), 52 terminée(s), 260 rejetée(s)
+- Semaine : 25 en cours (dont 8 pour le PC), 52 terminée(s), 264 rejetée(s)
 - Classements : bot 17, gb 23, poc 3
 
 ## À vérifier (6)
