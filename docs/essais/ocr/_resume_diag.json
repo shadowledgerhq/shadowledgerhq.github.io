@@ -1,95 +1,684 @@
 {
  "semaine": "2026-12-24",
  "alertes": [
+  "disque : 11.7 Go libres (alerte sous 15 Go) ; hors dépôt : fichier d'échange 11.2 Go, mises à jour Windows 8.1 Go, Firefox 0.2 Go",
+  "3 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
   "régime prudent (anti-bot récent sur le réseau) : 3 vidéo(s) par passage, appels YouTube espacés de 420 s"
  ],
  "lectures": [
   {
-   "video_id": "H-deuTuAjGQ",
-   "channel_id": "UCxWr6z4N0E0g6dNJ3gl4Anw",
-   "channel_title": "LATOYA Gaming",
-   "published_at": "2026-12-30T10:00:35Z",
-   "lang": "en",
-   "mode": "bot",
+   "video_id": "udz01oLRrF0",
+   "channel_id": "UCj2aj6EQ7-iBzfM3UFSjXRg",
+   "channel_title": "AWE",
+   "published_at": "2026-12-30T14:38:23Z",
+   "lang": "es-419",
+   "mode": "gb",
    "regles": 22,
    "bot_season_week": null,
    "player_ingame": null,
    "damage": null,
    "gate": null,
    "hunter_mode": null,
-   "t": 53,
+   "t": 0,
    "stage": null,
    "team": null,
-   "score": 23.437,
+   "score": null,
+   "score_source": null,
+   "exact": false,
+   "confidence": "a_verifier",
+   "detail": {
+    "ecran": "combat_sans_chrono",
+    "hud_points": 2967284439,
+    "hud_rage_count": 15,
+    "separateur_perdu": false,
+    "elements_hud": [
+     "water",
+     "water",
+     "water"
+    ]
+   },
+   "notes": []
+  },
+  {
+   "video_id": "udz01oLRrF0",
+   "channel_id": "UCj2aj6EQ7-iBzfM3UFSjXRg",
+   "channel_title": "AWE",
+   "published_at": "2026-12-30T14:38:23Z",
+   "lang": "es-419",
+   "mode": "gb",
+   "regles": 22,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": null,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 190,
+   "stage": null,
+   "team": null,
+   "score": null,
+   "score_source": null,
+   "exact": false,
+   "confidence": "a_verifier",
+   "detail": {
+    "ecran": "combat",
+    "hud_points": 65178757536396,
+    "chrono_hud": 10.88,
+    "separateur_perdu": false,
+    "hud_rage_count": 169,
+    "elements_hud": [
+     "water",
+     "water",
+     "water"
+    ],
+    "t_debut": 0,
+    "t_fin": 190,
+    "elements_hud_par_t": {
+     "0": [
+      "water",
+      "water",
+      "water"
+     ],
+     "2": [
+      "water",
+      "water",
+      "water"
+     ],
+     "6": [
+      "water",
+      "water",
+      "water"
+     ],
+     "10": [
+      "water",
+      "water",
+      "water"
+     ],
+     "30": [
+      "water",
+      "water",
+      "water"
+     ],
+     "40": [
+      "water",
+      "water",
+      "water"
+     ],
+     "80": [
+      "water",
+      "water",
+      "water"
+     ],
+     "100": [
+      "water",
+      "water",
+      "water"
+     ],
+     "180": [
+      "water",
+      "water",
+      "water"
+     ],
+     "190": [
+      "water",
+      "water",
+      "water"
+     ]
+    }
+   },
+   "notes": [
+    "HUD : Boss Rage Count x169, chrono 10.88"
+   ]
+  },
+  {
+   "video_id": "udz01oLRrF0",
+   "channel_id": "UCj2aj6EQ7-iBzfM3UFSjXRg",
+   "channel_title": "AWE",
+   "published_at": "2026-12-30T14:38:23Z",
+   "lang": "es-419",
+   "mode": "gb",
+   "regles": 22,
+   "bot_season_week": null,
+   "player_ingame": null,
+   "damage": 71766645662534,
+   "gate": null,
+   "hunter_mode": null,
+   "t": 210,
+   "stage": "Hormiga reina",
+   "team": null,
+   "score": 197,
    "score_source": "video-complete",
    "exact": true,
    "confidence": "sur",
    "detail": {
-    "phases": [
-     8.279,
-     15.435,
-     23.437
+    "damage_exact": true,
+    "play_time": "03:00",
+    "new_record": false,
+    "player_score": 62740713410090,
+    "hunter_ranks": [
+     7247251503781,
+     713162056914,
+     513317027434,
+     501362032931,
+     42521475629,
+     8318155755
     ],
-    "play_time": 23,
-    "v27": true,
-    "v27_sur": true,
+    "hunter_ranks_lus": 6,
+    "n_images": 8,
+    "successor_score": null,
+    "successeur_present": false,
+    "gabarits": {
+     "player_score": [
+      62740713410090
+     ],
+     "hunter_rank_4": [
+      501362032931
+     ],
+     "hunter_rank_5": [
+      5629,
+      75629,
+      42521475629
+     ],
+     "hunter_rank_6": [
+      55755,
+      8155755,
+      318155755,
+      8318155755,
+      18318155755
+     ],
+     "final_score": [
+      71766645662534
+     ],
+     "hunter_rank_1": [
+      7251503781,
+      24251503781,
+      7247251503781
+     ],
+     "hunter_rank_2": [
+      6914,
+      56914,
+      162156914,
+      713162056914,
+      713162156914
+     ],
+     "hunter_rank_3": [
+      27434,
+      513317027434
+     ]
+    },
+    "rc_titre": 197,
+    "duree_video_s": 234,
+    "votes": {
+     "stage": [
+      [
+       "Hormiga reina",
+       8
+      ]
+     ],
+     "player_score": [
+      [
+       62740713410090,
+       8
+      ]
+     ],
+     "final_score": [
+      [
+       71766645662534,
+       8
+      ]
+     ],
+     "rage_count": [
+      [
+       197,
+       8
+      ]
+     ],
+     "play_time": [
+      [
+       "03:00",
+       8
+      ]
+     ],
+     "hunter_rank_5": [
+      [
+       42521475629,
+       8
+      ]
+     ],
+     "hunter_rank_6": [
+      [
+       318155755,
+       1
+      ],
+      [
+       918155755,
+       1
+      ],
+      [
+       8918155755,
+       6
+      ]
+     ],
+     "hunter_rank_1": [
+      [
+       7247255,
+       1
+      ],
+      [
+       7247251503781,
+       3
+      ]
+     ],
+     "hunter_rank_2": [
+      [
+       713162059,
+       1
+      ],
+      [
+       713162056914,
+       6
+      ]
+     ],
+     "hunter_rank_3": [
+      [
+       513317020,
+       1
+      ],
+      [
+       513317027434,
+       6
+      ]
+     ],
+     "hunter_rank_4": [
+      [
+       501362032931,
+       7
+      ]
+     ]
+    },
+    "rc_images": 8,
+    "final_images": 8,
+    "rc_t": {
+     "197": 210
+    },
+    "sequence": {
+     "rage_count": [
+      [
+       210,
+       197
+      ],
+      [
+       214,
+       197
+      ],
+      [
+       215,
+       197
+      ],
+      [
+       216,
+       197
+      ],
+      [
+       217,
+       197
+      ],
+      [
+       218,
+       197
+      ],
+      [
+       219,
+       197
+      ],
+      [
+       220,
+       197
+      ]
+     ],
+     "final_score": [
+      [
+       210,
+       71766645662534
+      ],
+      [
+       214,
+       71766645662534
+      ],
+      [
+       215,
+       71766645662534
+      ],
+      [
+       216,
+       71766645662534
+      ],
+      [
+       217,
+       71766645662534
+      ],
+      [
+       218,
+       71766645662534
+      ],
+      [
+       219,
+       71766645662534
+      ],
+      [
+       220,
+       71766645662534
+      ]
+     ]
+    },
     "par_t": [
-     53,
-     54,
-     55
-    ]
+     [
+      210,
+      {
+       "stage": "Hormiga reina",
+       "player_score": 62740713410090,
+       "final_score": 71766645662534,
+       "rage_count": 197,
+       "play_time": "03:00",
+       "hunter_rank_5": 42521475629,
+       "hunter_rank_6": 318155755
+      }
+     ],
+     [
+      214,
+      {
+       "stage": "Hormiga reina",
+       "player_score": 62740713410090,
+       "final_score": 71766645662534,
+       "rage_count": 197,
+       "play_time": "03:00",
+       "hunter_rank_1": 7247255,
+       "hunter_rank_2": 713162059,
+       "hunter_rank_3": 513317020,
+       "hunter_rank_4": 501362032931,
+       "hunter_rank_5": 42521475629,
+       "hunter_rank_6": 918155755
+      }
+     ],
+     [
+      215,
+      {
+       "stage": "Hormiga reina",
+       "player_score": 62740713410090,
+       "final_score": 71766645662534,
+       "rage_count": 197,
+       "play_time": "03:00",
+       "hunter_rank_1": 7247251503781,
+       "hunter_rank_2": 713162056914,
+       "hunter_rank_3": 513317027434,
+       "hunter_rank_4": 501362032931,
+       "hunter_rank_5": 42521475629,
+       "hunter_rank_6": 8918155755
+      }
+     ],
+     [
+      216,
+      {
+       "stage": "Hormiga reina",
+       "player_score": 62740713410090,
+       "final_score": 71766645662534,
+       "rage_count": 197,
+       "play_time": "03:00",
+       "hunter_rank_1": 7247251503781,
+       "hunter_rank_2": 713162056914,
+       "hunter_rank_3": 513317027434,
+       "hunter_rank_4": 501362032931,
+       "hunter_rank_5": 42521475629,
+       "hunter_rank_6": 8918155755
+      }
+     ],
+     [
+      217,
+      {
+       "stage": "Hormiga reina",
+       "player_score": 62740713410090,
+       "final_score": 71766645662534,
+       "rage_count": 197,
+       "play_time": "03:00",
+       "hunter_rank_1": 7247251503781,
+       "hunter_rank_2": 713162056914,
+       "hunter_rank_3": 513317027434,
+       "hunter_rank_4": 501362032931,
+       "hunter_rank_5": 42521475629,
+       "hunter_rank_6": 8918155755
+      }
+     ],
+     [
+      218,
+      {
+       "stage": "Hormiga reina",
+       "player_score": 62740713410090,
+       "final_score": 71766645662534,
+       "rage_count": 197,
+       "play_time": "03:00",
+       "hunter_rank_2": 713162056914,
+       "hunter_rank_3": 513317027434,
+       "hunter_rank_4": 501362032931,
+       "hunter_rank_5": 42521475629,
+       "hunter_rank_6": 8918155755
+      }
+     ],
+     [
+      219,
+      {
+       "stage": "Hormiga reina",
+       "player_score": 62740713410090,
+       "final_score": 71766645662534,
+       "rage_count": 197,
+       "play_time": "03:00",
+       "hunter_rank_2": 713162056914,
+       "hunter_rank_3": 513317027434,
+       "hunter_rank_4": 501362032931,
+       "hunter_rank_5": 42521475629,
+       "hunter_rank_6": 8918155755
+      }
+     ],
+     [
+      220,
+      {
+       "stage": "Hormiga reina",
+       "player_score": 62740713410090,
+       "final_score": 71766645662534,
+       "rage_count": 197,
+       "play_time": "03:00",
+       "hunter_rank_2": 713162056914,
+       "hunter_rank_3": 513317027434,
+       "hunter_rank_4": 501362032931,
+       "hunter_rank_5": 42521475629,
+       "hunter_rank_6": 8918155755
+      }
+     ]
+    ],
+    "t_debut": 210,
+    "t_fin": 220,
+    "hunter_ids": [
+     "cha-hae-in-the-pure-sword-princess",
+     "meri-laine"
+    ],
+    "rc_texte": [
+     197
+    ],
+    "elements_hud_images": [
+     [
+      "water",
+      "water",
+      "water"
+     ],
+     [
+      "water",
+      "water",
+      "water"
+     ],
+     [
+      "water",
+      "water",
+      "water"
+     ],
+     [
+      "water",
+      "water",
+      "water"
+     ],
+     [
+      "water",
+      "water",
+      "water"
+     ],
+     [
+      "water",
+      "water",
+      "water"
+     ],
+     [
+      "water",
+      "water",
+      "water"
+     ],
+     [
+      "water",
+      "water",
+      "water"
+     ],
+     [
+      "water",
+      "water",
+      "water"
+     ],
+     [
+      "water",
+      "water",
+      "water"
+     ]
+    ],
+    "elements_hud": [
+     "water",
+     "water",
+     "water",
+     "water",
+     "water",
+     "water",
+     "water",
+     "water",
+     "water",
+     "water",
+     "water",
+     "water",
+     "water",
+     "water",
+     "water",
+     "water",
+     "water",
+     "water",
+     "water",
+     "water",
+     "water",
+     "water",
+     "water",
+     "water",
+     "water",
+     "water",
+     "water",
+     "water",
+     "water",
+     "water"
+    ],
+    "hud_rage_count": 169
    },
    "notes": [
-    "boss non contrôlé",
-    "lectures instables du même run écartées"
+    "écart OCR zone/image : rage_count",
+    "final_score relu par gabarits de chiffres",
+    "chasseurs reconnus : 2/6",
+    "somme exacte par gabarits de chiffres : Final Score 71766645662534 (1 combinaison exacte)",
+    "lecture fusionnée (8 images)"
    ]
   }
  ],
  "processed": {
-  "H-deuTuAjGQ": {
+  "udz01oLRrF0": {
    "week": "2026-12-24",
-   "channel_id": "UCxWr6z4N0E0g6dNJ3gl4Anw",
-   "published_at": "2026-12-30T10:00:35Z",
+   "channel_id": "UCj2aj6EQ7-iBzfM3UFSjXRg",
+   "published_at": "2026-12-30T14:38:23Z",
    "first_seen": "2026-12-30",
    "updated_at": "2026-12-30",
    "last_tri": 4,
    "status": "termine",
    "modes": [
-    "bot"
+    "gb"
    ],
    "pc_needed": false,
    "regles": 22,
    "pc": {
     "tri2": "fait",
-    "refus_youtube": 1,
     "image_taille": [
-     1080,
-     1920
+     1920,
+     1080
     ],
     "ecran_jeu": true,
     "hud_suite": [],
     "bot_suite": [],
     "palier_suite": [],
-    "results_lus": [],
-    "hud_amont": [],
+    "results_lus": [
+     [
+      214,
+      233
+     ],
+     [
+      210,
+      233
+     ]
+    ],
+    "fin_dense": true,
+    "hud_amont": [
+     214
+    ],
     "tri3": "fait",
     "date": "2026-12-30",
-    "balayage_bot": true,
     "tri4": "fait"
-   },
-   "relecture_dernier": true
+   }
   }
  },
  "fichiers_logs_ocr": [
-  "H-deuTuAjGQ_recherche_52_bot.txt",
-  "H-deuTuAjGQ_recherche_53_bot.txt",
-  "H-deuTuAjGQ_recherche_54_bot.txt",
-  "H-deuTuAjGQ_recherche_55_bot.txt"
+  "udz01oLRrF0_hud_amont_184_gb_combat_incertain.txt",
+  "udz01oLRrF0_hud_amont_185_gb_combat_incertain.txt",
+  "udz01oLRrF0_hud_amont_187_gb_combat_incertain.txt",
+  "udz01oLRrF0_hud_amont_188_gb_combat_incertain.txt",
+  "udz01oLRrF0_hud_amont_189_gb_combat_incertain.txt",
+  "udz01oLRrF0_hud_amont_191_gb_combat_incertain.txt",
+  "udz01oLRrF0_hud_amont_192_gb_combat_incertain.txt",
+  "udz01oLRrF0_hud_amont_193_gb_combat_incertain.txt",
+  "udz01oLRrF0_hud_amont_194_gb_combat_incertain.txt",
+  "udz01oLRrF0_hud_amont_195_gb_combat_incertain.txt",
+  "udz01oLRrF0_hud_amont_197_gb_combat_incertain.txt",
+  "udz01oLRrF0_hud_amont_198_gb_combat_incertain.txt",
+  "udz01oLRrF0_hud_amont_199_gb_combat_incertain.txt",
+  "udz01oLRrF0_hud_amont_200_gb_combat_incertain.txt",
+  "udz01oLRrF0_hud_amont_202_gb_combat_incertain.txt",
+  "udz01oLRrF0_recherche_215_gb_results_partiel.txt",
+  "udz01oLRrF0_recherche_216_gb_results_partiel.txt",
+  "udz01oLRrF0_recherche_217_gb_results_partiel.txt",
+  "udz01oLRrF0_recherche_218_gb_results_partiel.txt",
+  "udz01oLRrF0_recherche_219_gb_results_partiel.txt",
+  "udz01oLRrF0_recherche_220_gb_results_partiel.txt",
+  "udz01oLRrF0_tri3_214_gb_results_partiel.txt",
+  "udz01oLRrF0_tri3_216_gb_results_partiel.txt",
+  "udz01oLRrF0_tri3_218_gb_results_partiel.txt",
+  "udz01oLRrF0_tri3_4_gb_combat_incertain.txt",
+  "udz01oLRrF0_tri4_0_gb_combat_incertain.txt",
+  "udz01oLRrF0_tri4_100_gb_combat_incertain.txt",
+  "udz01oLRrF0_tri4_180_gb_combat_incertain.txt",
+  "udz01oLRrF0_tri4_210_gb_results_partiel.txt",
+  "udz01oLRrF0_tri4_60_gb_combat_incertain.txt"
  ],
  "textes_recherche": {
-  "H-deuTuAjGQ_recherche_52_bot.txt": "’ a\na\n",
-  "H-deuTuAjGQ_recherche_53_bot.txt": ": — ea iy, /\n- ae . i vA\n\\ : | 7 +: ) |\n7 —~  Siev\n> 5 — a y\nRetry exit\n",
-  "H-deuTuAjGQ_recherche_54_bot.txt": "GP v 31+ 1924\" eB* 90.8 44s lesz\ni 2200 poo 5006\nAON?\n=~ - ag I \\\n| an.\n= Bae :\nae | 7\n7 g > Aa? ie ee . | —_ - 7\n23.252 I \\ iy =\"! 7 _\nRetry exit\n",
-  "H-deuTuAjGQ_recherche_55_bot.txt": "aero White.\num feat\n—— oa og ae Wi\nne jibe we pete a) \\\nhy fi A —— ea: pi\nar ot |e\n2 a.\nzerosoft zeal\nie - - -\n= ow\nRetry Exit\n"
+  "udz01oLRrF0_recherche_215_gb_results_partiel.txt": "K 5 S| =e fe) © Tiempo de progreso 03:00\nZs\nPuntuacion del jugador wi)\n= we\ngis 62,740,713,410,090 Recompensa deira\nAS) 4 y SS .\nRango de cazador . a\nYY\nOE 720) Deion\na\n4\n5 a > f2.521,475,629 ;\n§ wy 8,918,155,755 Pulsa aqui para continuar.\njNuevo récord!\nPuntuacion final Conteo de ira 6S EB\n71,766,645,662,534 197\n",
+  "udz01oLRrF0_recherche_216_gb_results_partiel.txt": "B r esi me fefe) © Tiempo de progreso 03:00\nLh tc\nZs\nPuntuacion del jugador ws)\n= we\ngis 62,740,713,410,090 Recompensa deira\noA 4 y = .\nRango de cazador - —\np>\nOR 720) Deion\nA\n4\n> Sil 42.521,475.629\nA wy 8,918,155,755 Pulsa aqui para continuar.\njNuevo récord!\nPuntuaci6n final Conteo de ira Sef LJ\n71,766,645,662,534 197\nReintenta Salir\n",
+  "udz01oLRrF0_recherche_217_gb_results_partiel.txt": ". . ta d re) © Tiempo de progreso 03:00\nlorm reina.\nZs\nPuntuacion del jugador ws)\n= QF\nw 62740713.410080 Recompensa de ira —\nRango de cazador : a\nYY\nay F220) Re Sie00\nYY\n4\n8 Sly 42521475629\n8 ww 8,318,155,755 Pulsa aqui para continuar.\nijNuevo récord!\nPuntuaci6n final Conteo de ira\n3 g B\n71,766,645,662,534 197\n",
+  "udz01oLRrF0_recherche_218_gb_results_partiel.txt": ": ReSI J ta q oOo © Tiempo de progreso (}3:(10\nHormiga reina\nn<> 4\nPuntuaci6n del j d\nPuntuacién ‘ jugador wh)\n\nNes 62,740,713,410,090 Recompensa de ira 7\n| =A 4 y =\nRango de cazador ~ ——— -\n\nVy, ;\n4\n8 Syl 442.521,475,629\n8 wy 8,318,155,755 Pulsa aqui para continuar.\njNuevo récord!\nPuntuaci6n final Conteo de ira\n71,766,645,662,53 G 1\n766,645,662,534 197\n",
+  "udz01oLRrF0_recherche_219_gb_results_partiel.txt": "- Resi 1 ta d rey © Tiempo de progreso (}3:010\nHormiga reina\nn<> 4\nPuntuaci6n del j d\nPuntuacion jugador wh)\ngs? 62.740,713,410,090 Recompensa deira\n| AN i 7 —_— -\nRango de cazador - ee <\nVW\n4\n»> ro > A2,521,475,629 ,\n8 wy 8,318,155,755 Pulsa aqui para continuar.\njNuevo récord!\nPuntuaci6n final Conteo de ira\nS wp\n71,766,645,662,534 197\nReintentar Salir\n",
+  "udz01oLRrF0_recherche_220_gb_results_partiel.txt": "n< 4\nPuntuaci6n del j d\nPuntuacién = jugador ws)\nes 62,740,713,410,090 Recompensa de ira\n| =A 4 y =.\nRango de cazador ~ ——— -\nVW\n4\n5 Ny ro > A2,521,475,629 ,\n8 wy 8,318,155,755 Pulsa aqui para continuar.\njNuevo récord!\nPuntuaci6n final Conteo de ira\nSG @\n71,766,645,662,534 197\n"
  }
 }
