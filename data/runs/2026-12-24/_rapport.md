@@ -16,7 +16,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : TAoss9Y0V4o · aucun Results lu · pas classée
 - Résumé GB : PorrwaRXq58 · El Monarca F2P  · Results lu (802-816 s) · 182 RC à vérifier · bandes noires : zones recalées
 
-- Semaine : 24 en cours (dont 7 pour le PC), 50 terminée(s), 256 rejetée(s)
+- Semaine : 20 en cours (dont 3 pour le PC), 50 terminée(s), 260 rejetée(s)
 - Classements : bot 17, gb 23, poc 3
 
 ## À vérifier (6)
