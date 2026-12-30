@@ -36354,13 +36354,13 @@
     "channel_id": "UC7_M4cwu-cBQWEvXPXTedMQ",
     "published_at": "2026-12-29T09:48:43Z",
     "first_seen": "2026-12-29",
-    "updated_at": "2026-12-29",
-    "last_tri": 3,
-    "status": "en_cours",
+    "updated_at": "2026-12-30",
+    "last_tri": 4,
+    "status": "termine",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 22,
     "pc": {
       "tri2": "fait",
@@ -36390,6 +36390,14 @@
         [
           160,
           219
+        ],
+        [
+          470,
+          529
+        ],
+        [
+          550,
+          609
         ]
       ],
       "fin_dense": true,
@@ -36398,8 +36406,8 @@
       ],
       "tri3": "fait",
       "date": "2026-12-30",
-      "essais": 1,
-      "tri4": "partiel"
+      "essais": 2,
+      "tri4": "fait"
     }
   },
   "y01UdIsL8Go": {
