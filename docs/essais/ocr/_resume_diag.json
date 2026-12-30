@@ -1,56 +1,15 @@
 {
  "semaine": "2026-12-24",
  "alertes": [
-  "4 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
-  "L91l77OckgE : images tri 4 partielles (budget 15 min), reprises au prochain passage"
+  "disque : 11.9 Go libres (alerte sous 15 Go) ; hors dépôt : fichier d'échange 11.2 Go, mises à jour Windows 8.1 Go, Firefox 0.2 Go",
+  "2 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)"
  ],
  "lectures": [
   {
-   "video_id": "3lQEWFqN6b8",
-   "channel_id": "UCFcYmsvelaU0rxAXo_srFhg",
-   "channel_title": "OhchiGameS",
-   "published_at": "2026-12-29T13:51:09Z",
-   "lang": "ja",
-   "mode": "bot",
-   "regles": 22,
-   "bot_season_week": null,
-   "player_ingame": null,
-   "damage": null,
-   "gate": null,
-   "hunter_mode": null,
-   "t": 1000,
-   "stage": null,
-   "team": null,
-   "score": 22.48,
-   "score_source": "video-complete",
-   "exact": true,
-   "confidence": "sur",
-   "detail": {
-    "phases": [
-     9.195,
-     15.927,
-     22.48
-    ],
-    "play_time": 22,
-    "armes_sjw_vides": false,
-    "v27": true,
-    "v27_sur": true,
-    "par_t": [
-     1000,
-     1010,
-     1020
-    ]
-   },
-   "notes": [
-    "boss non contrôlé",
-    "écart titre/écran : titre 44.0"
-   ]
-  },
-  {
-   "video_id": "pCWvjra86Mw",
-   "channel_id": "UCxWr6z4N0E0g6dNJ3gl4Anw",
-   "channel_title": "LATOYA Gaming",
-   "published_at": "2026-12-30T05:23:22Z",
+   "video_id": "wrZtxaVXR6Q",
+   "channel_id": "UCyTU8kbUMk8QjPdQjPhMD9w",
+   "channel_title": "not rimuru play",
+   "published_at": "2026-12-30T05:30:07Z",
    "lang": "en",
    "mode": "bot",
    "regles": 22,
@@ -59,71 +18,37 @@
    "damage": null,
    "gate": null,
    "hunter_mode": null,
-   "t": 517,
+   "t": 54,
    "stage": null,
    "team": null,
-   "score": 23.437,
-   "score_source": "video-complete",
-   "exact": true,
-   "confidence": "sur",
+   "score": 35.934,
+   "score_source": "debut-fin",
+   "exact": false,
+   "confidence": "a_verifier",
    "detail": {
     "phases": [
-     8.279,
-     15.435,
-     23.437
+     10.565,
+     27.094,
+     35.934
     ],
-    "play_time": 23,
-    "armes_sjw_vides": false,
+    "play_time": 35,
     "v27": true,
     "v27_sur": true,
     "par_t": [
-     517,
-     518,
-     519
+     54
     ]
    },
    "notes": [
-    "boss non contrôlé"
+    "boss non contrôlé",
+    "temps instable (animation ?)"
    ]
   }
  ],
  "processed": {
-  "3lQEWFqN6b8": {
+  "wrZtxaVXR6Q": {
    "week": "2026-12-24",
-   "channel_id": "UCFcYmsvelaU0rxAXo_srFhg",
-   "published_at": "2026-12-29T13:51:09Z",
-   "first_seen": "2026-12-29",
-   "updated_at": "2026-12-30",
-   "last_tri": 4,
-   "status": "termine",
-   "modes": [
-    "bot"
-   ],
-   "pc_needed": false,
-   "regles": 22,
-   "pc": {
-    "tri2": "fait",
-    "image_taille": [
-     1920,
-     1080
-    ],
-    "hud_suite": [],
-    "bot_suite": [],
-    "palier_suite": [],
-    "results_lus": [],
-    "hud_amont": [],
-    "tri3": "fait",
-    "date": "2026-12-30",
-    "essais": 1,
-    "tri4": "fait",
-    "sous_titres": "inutile",
-    "ecran_jeu": true
-   }
-  },
-  "pCWvjra86Mw": {
-   "week": "2026-12-24",
-   "channel_id": "UCxWr6z4N0E0g6dNJ3gl4Anw",
-   "published_at": "2026-12-30T05:23:22Z",
+   "channel_id": "UCyTU8kbUMk8QjPdQjPhMD9w",
+   "published_at": "2026-12-30T05:30:07Z",
    "first_seen": "2026-12-30",
    "updated_at": "2026-12-30",
    "last_tri": 4,
@@ -137,10 +62,13 @@
     "tri2": "fait",
     "image_taille": [
      1920,
-     1080
+     876
     ],
+    "ecran_jeu": true,
     "hud_suite": [],
-    "bot_suite": [],
+    "bot_suite": [
+     54
+    ],
     "palier_suite": [],
     "results_lus": [],
     "hud_amont": [],
@@ -152,16 +80,10 @@
   }
  },
  "fichiers_logs_ocr": [
-  "3lQEWFqN6b8_tri4_1000_bot.txt",
-  "3lQEWFqN6b8_tri4_1010_bot.txt",
-  "3lQEWFqN6b8_tri4_1020_bot.txt",
-  "pCWvjra86Mw_recherche_517_bot.txt",
-  "pCWvjra86Mw_recherche_518_bot.txt",
-  "pCWvjra86Mw_recherche_519_bot.txt"
+  "wrZtxaVXR6Q_recherche_54_bot.txt",
+  "wrZtxaVXR6Q_tri3_54_bot.txt"
  ],
  "textes_recherche": {
-  "pCWvjra86Mw_recherche_517_bot.txt": "GPU Some Geo UT fe)O GRE SY 44* 1c56™\nWEM 2200\" 842\" 5006“\nCE en .\nmi sks 2 ~ | Tis . — © Play Time 00:23\nDap ee OA\nA\nTwin-headed Ogre ' ;\nPhase 1 00:08.273 io\nx Zag\nBese 2 i ports.4a5 i \\\nPi 00:23.497~ .\n5 We Sey ‘tafe |\nara. es has Pd\n; y y, ( ca ~ Battle\nma 2 2) y Options _\ni zerosoft oe pai . \\e\n© 00:23.292 Sey lai\ne+ cee ee Sl Retry Exit\n",
-  "pCWvjra86Mw_recherche_518_bot.txt": "GPL S55 31* 1924\" e8* (96°6\" 44* 1257\n. mA\nTwin-headed Ogre 1 ; =\nPhase 1 00:08.279 a\nPhase 2 00:15.435 / \\\n( \"\n00:23.437 :\nvies A :\nky « %\nBattle\nzerosoft OBR © Q: K OQ BEA options )\njose. Seana =\n@ wares RR ogg a chy SG\n00:23.437 OP acl ‘i | = =\n",
-  "pCWvjra86Mw_recherche_519_bot.txt": "GPL So8 3k* , 1924 8 30* 87.9\" 44* 1257\nMEN eede” 866\" 5006\"\nCPU 55\" 4000 = :\na ae) ¥ | t 5 : : © Play Time 00:23\npap) M ibor OA SD ¥\n_ al on {\nTwin-headed Ogre j =\nPhase 1 00:08.273 a\nPhase 2 00:15.435 / \\\n\"\n00:23.437 — :\ntithe A ‘\nis %\nBattle\nzerosoft ‘OR © Q: K OQ BEA options )\njor. SaSeieeOn =\nle NF-LatoyaG Se or ee Oh Cu |\n= ee 4 Retry Exit\n"
+  "wrZtxaVXR6Q_recherche_54_bot.txt": "Twin-headed Ogre\nPhase 1 r eS) ,\nPhase 2 00:27. A y. - 4 wil y¥\nPhase 3 comli5-86 of t, fe s\nij A Dry , J\nAA os.\ncA BA RAY —\n|* Som SSR EE\nRetry Exit\n"
  }
 }
