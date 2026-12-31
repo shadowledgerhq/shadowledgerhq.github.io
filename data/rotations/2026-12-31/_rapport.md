@@ -24,3 +24,4 @@
 - bot · ognQFh1sILg · run 1 : 0 événement(s), 0 à vérifier, durée None s, limites : format
 - gb · hbHafk_oVF8 · run 1 : 47 événement(s), 47 à vérifier, durée 218.0 s, limites : bornes-incertaines, chasseurs-inconnus, recharges-entamees : 39
 - gb · p6DeRnaT9u8 · run 1 : 33 événement(s), 33 à vérifier, durée 110.0 s, limites : bornes-incertaines, essais-precedents, chasseurs-inconnus, recharges-entamees : 41
+- poc · yN3JOdXMpFQ · run 1 : 46 événement(s), 46 à vérifier, durée 125.0 s, limites : bornes-incertaines, chasseurs-inconnus, recharges-entamees : 49
