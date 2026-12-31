@@ -14,3 +14,4 @@
   - NON ÉVALUABLE : ≥ 1 événement par chasseur actif identifié (actifs identifiés [], avec événement [])
   - OK : aucune recharge relancée trop tôt (ok)
   - ÉCHEC : t_game croissant, ≤ chrono, phases dans la fenêtre (7 lecture(s) 2.82→11.971 s ; croissant True ; dernier ≤ chrono False ; phases [] (non évaluable))
+- bot · ognQFh1sILg · run 1 : 0 événement(s), 0 à vérifier, durée None s, limites : format
