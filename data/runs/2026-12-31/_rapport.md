@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-31 — passage classement — 2026-12-31 19:51 (Paris)
+# Rapport — semaine 2026-12-31 — passage classement — 2026-12-31 19:53 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -22,7 +22,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 ## À vérifier (4)
 - bot · Raksefon · 19.0 · yb4PV2VuIMM · score provisoire (description) : 19 sec; chrono incomplet : rang prudent; boss non contrôlé
 - bot · Killerjaddo Gaming  · 167.795 · V5XCWCb-b2Y · score provisoire (description) : 02:47.795; titre arrondi : 02:47; boss non contrôlé
-- gb · HS Retro Gaming · 35 · vpbEzSgIZIE · écart OCR zone/image : player_score; final_score relu par gabarits de chiffres; rage_count relu par gabarits de chiffres; lecture fusionnée (5 images); contrôle sans Hunter Rank; une seule run; à vérifier : élément de la run non identifié; à vérifier : 2 runs annoncées, 1 seule lue (titre : Vent / Eau)
+- gb · HS Retro Gaming · 35 · vpbEzSgIZIE · écart OCR zone/image : player_score; final_score relu par gabarits de chiffres; rage_count relu par gabarits de chiffres; lecture fusionnée (6 images); contrôle sans Hunter Rank; une seule run; à vérifier : élément de la run non identifié; à vérifier : 2 runs annoncées, 1 seule lue (titre : Vent / Eau)
 - boi-sjw · 𐐂露依Rui ルイ 𐐚 · 33 · m-PY4B_i8Nw · score provisoire (titre) : round 33
 
 ## Alertes boss

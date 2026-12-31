@@ -25,7 +25,7 @@
     "exact": true,
     "confidence": "sur",
     "rank": 1,
-    "notes": "publiée juste après le reset : semaine précédente ?; écart OCR zone/image : rage_count; rage_count relu par gabarits de chiffres; chasseurs reconnus : 3/6; chasseurs reconnus : 4/6; somme exacte par gabarits de chiffres : Final Score 27411476960365 (1 combinaison exacte); lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 180); RC rejeté du vote (hors courbe dégâts, attendu ≈ 179) : 173; chasseurs reconnus : 2/6; somme exacte par gabarits de chiffres : Final Score 26096433460268 (1 combinaison exacte); lecture fusionnée (5 images); RC cohérent avec les dégâts (attendu ≈ 179); élément associé titre + chasseurs",
+    "notes": "publiée juste après le reset : semaine précédente ?; écart OCR zone/image : rage_count; rage_count relu par gabarits de chiffres; chasseurs reconnus : 3/6; chasseurs reconnus : 4/6; somme exacte par gabarits de chiffres : Final Score 27411476960365 (1 combinaison exacte); lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 180); final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 26096433460268 (4 combinaisons exactes); lecture fusionnée (5 images); RC cohérent avec les dégâts (attendu ≈ 179); élément associé titre + chasseurs",
     "runs_detail": [
       {
         "video_id": "p6DeRnaT9u8",
@@ -46,7 +46,7 @@
       {
         "video_id": "0MTz2WhMqyE",
         "published_at": "2026-12-31T15:09:27+01:00",
-        "t": 232,
+        "t": 231,
         "stage": "Hormiga reina",
         "team": null,
         "score_source": "debut-fin",
@@ -129,7 +129,7 @@
     "exact": true,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "écart OCR zone/image : player_score; final_score relu par gabarits de chiffres; rage_count relu par gabarits de chiffres; lecture fusionnée (5 images); contrôle sans Hunter Rank; une seule run; à vérifier : élément de la run non identifié; à vérifier : 2 runs annoncées, 1 seule lue (titre : Vent / Eau)",
+    "notes": "écart OCR zone/image : player_score; final_score relu par gabarits de chiffres; rage_count relu par gabarits de chiffres; lecture fusionnée (6 images); contrôle sans Hunter Rank; une seule run; à vérifier : élément de la run non identifié; à vérifier : 2 runs annoncées, 1 seule lue (titre : Vent / Eau)",
     "runs_detail": [
       {
         "video_id": "vpbEzSgIZIE",
@@ -142,7 +142,7 @@
         "damage": 9235261320,
         "damage_exact": true,
         "damage_lu": true,
-        "damage_images": 3,
+        "damage_images": 4,
         "element": null,
         "element_source": null,
         "hud_rage_count": 24
