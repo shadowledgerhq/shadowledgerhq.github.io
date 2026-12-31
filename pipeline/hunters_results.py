@@ -119,6 +119,19 @@ def concordants(ids):
     return not vus or any(vus.count(e) >= 2 for e in vus)
 
 
+def vues_recadrees(img):
+    """Jeu sans ses bandes noires, ramené en 1920x1080 : bande 16:9 de même hauteur collée à gauche, avec 3 décalages d'encoche."""
+    boite = img.convert("L").point(lambda v: 255 if v > 24 else 0).getbbox()
+    if not boite:
+        return []
+    jeu = img.crop(boite)
+    h = jeu.height
+    w = round(h * 16 / 9)
+    if jeu.width < w - 4:
+        return []
+    return [jeu.crop((int(d * h), 0, int(d * h) + w, h)).resize((1920, 1080)) for d in (0.0, 0.02, 0.04)]
+
+
 def lire(img, config, racine, successeur=False):
     """([id | None] * 6 | None, nombre reconnu). None si la banque est vide ou l'image n'est pas 16:9."""
     w, h = img.size

@@ -7,6 +7,9 @@ on:
   schedule:
     - cron: "0 23 * * 3"
     - cron: "0 0 * * 4"
+  push:                          # 31/12 : demandé par le PC à 01h (le cron GitHub part souvent 3 h trop tard)
+    branches: [main]
+    paths: [data/demandes/weekly.json]
   workflow_dispatch:
     inputs:
       force:

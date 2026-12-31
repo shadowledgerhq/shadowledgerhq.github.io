@@ -1713,6 +1713,14 @@ def attendre_weekly_github(d, instant, jour, git, dormir, journal, essais=12, pa
     planifié du PC attend que le passage GitHub hebdomadaire soit fait (`passages.weekly` = jour, semaine écoulée), en refaisant un pull toutes
     les 5 min, 60 min au plus ; sinon il continue et le signale. Sans cela, il gèlerait la semaine avant la dernière recherche YouTube."""
     week = semaine_precedente(id_semaine(instant))
+    if ((d.meta(week) or {}).get("passages") or {}).get("weekly") != jour and hasattr(git, "pousser"):
+        # 31/12 : le cron GitHub de 01h part 3 h trop tard (24/12 et 31/12) et la semaine était gelée sans sa dernière recherche : le PC DEMANDE le
+        # passage (le push de ce fichier déclenche `weekly.yml`), sans dépendre du cron.
+        try:
+            d.ecrire("demandes/weekly.json", {"jour": jour, "demande_a": iso_utc(instant)})
+            git.pousser(f"demande: passage hebdomadaire {jour}")
+        except (GitErreur, OSError) as e:
+            journal(f"demande du passage hebdomadaire impossible : {e}")
     for n in range(essais + 1):
         if ((d.meta(week) or {}).get("passages") or {}).get("weekly") == jour:
             return [f"passage GitHub hebdomadaire attendu {n * pas_s // 60} min"] if n else []

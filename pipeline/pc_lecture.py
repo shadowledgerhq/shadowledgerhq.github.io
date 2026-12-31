@@ -50,17 +50,23 @@ def _chasseurs_results(png, texte, config, meta, lectures):
             bande = round(img.width * 9 / 16)
             haut = (img.height - bande) // 2
             img = img.crop((0, haut, img.width, haut + bande)).resize((1920, 1080))
-        if bandes_noires.cadre_utile(img) or format_large.est_large(*img.size):
-            return                  # 06/12 : bandes noires, portraits hors de leurs zones : aucun chasseur reconnu (jamais deviné)
+        # 31/12 (PorrwaRXq58) : bandes noires ou écran large : portraits cherchés dans le jeu recadré (collé à gauche, décalage d'encoche essayé) ; mêmes
+        # seuils et 2 chasseurs concordants exigés, rien n'est deviné. Jamais d'apprentissage sur une image recadrée.
+        recadre = bool(bandes_noires.cadre_utile(img)) or format_large.est_large(*img.size)
+        vues = hunters_results.vues_recadrees(img) if recadre else [img]
         succ = ocr_ecrans.mise_en_page_results(texte, config) == "successeur"
         week = id_semaine(parse_iso(meta["published_at"]))
         builds = elements.charger_builds(RACINE / "data", week)
         ids_b = elements.ids_du_build(builds, {"mode": "gb", "video_id": meta["video_id"], "t": cibles[0].get("t")})
-        if ids_b:
+        if ids_b and not recadre:
             import portraits
             hunters_results.apprendre(RACINE, ids_b, hunters_results.decouper(img, hunters_results.zones_portraits(config, succ)),
                                       portraits.charger_cartes(RACINE / "data" / "icons"), config)
-        ids, n = hunters_results.lire(img, config, RACINE, succ)
+        ids, n = None, 0
+        for vue in vues:
+            ids, n = hunters_results.lire(vue, config, RACINE, succ)
+            if ids and n:
+                break
     except Exception:
         return
     if ids and n:

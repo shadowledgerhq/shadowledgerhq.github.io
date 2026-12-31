@@ -34,6 +34,7 @@ CAUSES = [      # (code, libellé, motif sur les notes ; `regle` = pas un défau
     ("conflit_lecture", "GB : conflit de lecture entre images (champ à relire)", r"conflit de lecture", False),
     ("rc_degats", "GB : courbe RC/dégâts", r"écart improbable", False),
     ("autre_run", "GB : l'autre run du joueur n'est pas confirmée", r"autre run|run provisoire", False),
+    ("deux_runs", "GB : 2 runs annoncées, 1 seule comptée (élément d'une run non lu)", r"2 runs annoncées", False),
     ("element", "règle d'élément de la semaine", r"élément", True),
     ("semaine", "semaine douteuse (écran ou titre d'une autre semaine)", r"semaine", True),
     ("boss", "boss différent / non contrôlé en conflit", r"boss différent", True),
@@ -48,6 +49,13 @@ def cause_de(notes):
         if re.search(motif, texte, re.IGNORECASE):
             return code, libelle, regle
     return "inconnue", texte or "aucune note", False
+
+
+def ecran_absent(vid):
+    """31/12 (LCYvPdzFoe4) : vidéo dont le balayage complet ET la planche de fin regardée montrent qu'aucun écran de résultat n'existe
+    (registre `data/non_sures/ecran_absent.json`, preuve et date obligatoires). Ce n'est pas un défaut de lecture."""
+    f = RACINE / "data" / "non_sures" / "ecran_absent.json"
+    return (json.loads(f.read_text("utf-8")) if f.exists() else {}).get(vid)
 
 
 def images_archivees(vid, mode):
@@ -115,6 +123,8 @@ def non_sures(semaine):
                 libelle = "écran archivé mais aucune lecture exploitable (score du titre seulement)"
             code = code if not (code == "titre_seul" and n) else "ecran_archive_non_lu"
             statut = "regle" if regle else ("rejouable" if n else "images_absentes")
+            if not n and ecran_absent(l["video_id"]):
+                code, libelle, statut = "ecran_absent", "aucun écran de résultat dans la vidéo (balayage complet et fin regardée)", "regle"
             sortie.append({"mode": mode, "video_id": l["video_id"], "joueur": l.get("player") or l.get("channel"), "cause": code,
                            "libelle": libelle, "statut": statut, "images": n, "score_source": l.get("score_source"),
                            "recherche": balayage(l["video_id"], mode)})

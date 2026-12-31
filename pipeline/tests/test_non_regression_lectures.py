@@ -209,3 +209,20 @@ def test_un_seul_chasseur_reconnu_ne_donne_pas_l_element():
     assert not hunters_results.concordants(["yuqi", None, None])
     assert not hunters_results.concordants(["yuqi", "meri-laine"])
     assert hunters_results.concordants(["meri-laine", None, "cha-hae-in-the-pure-sword-princess"])
+
+
+def test_portraits_dans_un_ecran_a_bandes_noires():
+    """31/12 (PorrwaRXq58) : bandes noires, aucun chasseur cherché ; l'équipe (Eau) se lit dans le jeu recadré, sur l'une des images de la run
+    (le pipeline réunit les images)."""
+    from PIL import Image
+    import hunters_results
+    trouves = set()
+    for f in sorted(OCR.glob("PorrwaRXq58_tri3_8*.jpg")):
+        for vue in hunters_results.vues_recadrees(Image.open(f).convert("RGB")):
+            ids, n = hunters_results.lire(vue, CONFIG, RACINE)
+            if n:
+                trouves |= {i for i in ids if i}
+                break
+        if trouves:
+            break
+    assert trouves >= {"meri-laine", "elena-renault"}
