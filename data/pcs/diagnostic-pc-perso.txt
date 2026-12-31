@@ -1,4 +1,4 @@
-Diagnostic arret - pc-perso - 2026-12-30 22:00 (heure locale)
+Diagnostic arret - pc-perso - 2026-12-31 01:00 (heure locale)
 Dernier demarrage de Windows : 2026-12-23 17:56:50
 --- Journal Systeme (arrets 41/1074/6006/6008, demarrage 6005, veille 42/506, reveil 1/107/507, Windows Update 19/43) ---
 12-26 07:24:18 id=43 Installation démarrée : Windows a commencé l'installation de la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.467.178.0) – Canal actuel (large)
@@ -30,58 +30,12 @@ Dernier demarrage de Windows : 2026-12-23 17:56:50
 --- Sessions (4800 verrouillage, 4801 deverrouillage, 4634 fermeture) ---
 (journal Securite illisible sans droits administrateur)
 --- Taches planifiees ---
-ShadowLedger PC hebdomadaire : dernier=12/24/2026 01:00:00 resultat=0 prochain=12/31/2026 01:00:00 manques=0
+ShadowLedger PC hebdomadaire : dernier=12/31/2026 01:00:00 resultat=267009 prochain=01/07/2027 01:00:00 manques=0
 ShadowLedger PC relance : dernier=12/05/2026 02:31:01 resultat=3221225786 prochain= manques=0
-ShadowLedger PC quotidien : dernier=12/30/2026 22:00:00 resultat=267009 prochain=12/31/2026 08:00:00 manques=0
+ShadowLedger PC quotidien : dernier=12/30/2026 22:00:00 resultat=0 prochain=12/31/2026 08:00:00 manques=0
 --- logs\pc.lock ---
 (absent)
 --- logs\pc.log (120 dernieres lignes) ---
- .../ocr/libelles_inconnus/udz01oLRrF0_220.jpg      |  Bin 0 -> 240519 bytes
- .../ocr/libelles_inconnus/udz01oLRrF0_220.txt      |   22 +
- .../ocr/libelles_inconnus/udz01oLRrF0_50.jpg       |  Bin 0 -> 167888 bytes
- .../ocr/libelles_inconnus/udz01oLRrF0_50.txt       |   15 +
- .../ocr/toKBZLboiSk_hud_amont_252_gb_results.jpg   |  Bin 0 -> 91964 bytes
- .../ocr/toKBZLboiSk_hud_amont_252_gb_results.txt   |   17 +
- .../ocr/toKBZLboiSk_recherche_253_gb_results.jpg   |  Bin 0 -> 91922 bytes
- .../ocr/toKBZLboiSk_recherche_253_gb_results.txt   |   22 +
- .../ocr/toKBZLboiSk_recherche_254_gb_results.jpg   |  Bin 0 -> 92002 bytes
- .../ocr/toKBZLboiSk_recherche_254_gb_results.txt   |   24 +
- docs/essais/ocr/toKBZLboiSk_recherche_255.jpg      |  Bin 0 -> 127512 bytes
- docs/essais/ocr/toKBZLboiSk_recherche_255.txt      |   19 +
- .../ocr/toKBZLboiSk_recherche_257_gb_results.jpg   |  Bin 0 -> 149518 bytes
- .../ocr/toKBZLboiSk_recherche_257_gb_results.txt   |   14 +
- .../toKBZLboiSk_tri3_232_gb_combat_incertain.jpg   |  Bin 0 -> 265019 bytes
- .../toKBZLboiSk_tri3_232_gb_combat_incertain.txt   |   17 +
- .../toKBZLboiSk_tri3_250_gb_results_partiel.jpg    |  Bin 0 -> 106173 bytes
- .../toKBZLboiSk_tri3_250_gb_results_partiel.txt    |    4 +
- .../essais/ocr/toKBZLboiSk_tri3_252_gb_results.jpg |  Bin 0 -> 92006 bytes
- .../essais/ocr/toKBZLboiSk_tri3_252_gb_results.txt |   23 +
- .../essais/ocr/toKBZLboiSk_tri3_254_gb_results.jpg |  Bin 0 -> 92122 bytes
- .../essais/ocr/toKBZLboiSk_tri3_254_gb_results.txt |   24 +
- .../essais/ocr/toKBZLboiSk_tri3_256_gb_results.jpg |  Bin 0 -> 149027 bytes
- .../essais/ocr/toKBZLboiSk_tri3_256_gb_results.txt |   14 +
- .../toKBZLboiSk_tri4_150_gb_combat_incertain.jpg   |  Bin 0 -> 179252 bytes
- .../toKBZLboiSk_tri4_150_gb_combat_incertain.txt   |   12 +
- .../toKBZLboiSk_tri4_230_gb_combat_incertain.jpg   |  Bin 0 -> 185146 bytes
- .../toKBZLboiSk_tri4_230_gb_combat_incertain.txt   |    9 +
- ...dz01oLRrF0_recherche_215_gb_results_partiel.jpg |  Bin 0 -> 120919 bytes
- ...dz01oLRrF0_recherche_215_gb_results_partiel.txt |   16 +
- ...dz01oLRrF0_recherche_217_gb_results_partiel.jpg |  Bin 0 -> 120969 bytes
- ...dz01oLRrF0_recherche_217_gb_results_partiel.txt |   17 +
- ...dz01oLRrF0_recherche_218_gb_results_partiel.jpg |  Bin 0 -> 117943 bytes
- ...dz01oLRrF0_recherche_218_gb_results_partiel.txt |   18 +
- ...dz01oLRrF0_recherche_220_gb_results_partiel.jpg |  Bin 0 -> 118207 bytes
- ...dz01oLRrF0_recherche_220_gb_results_partiel.txt |   14 +
- .../udz01oLRrF0_tri3_214_gb_results_partiel.jpg    |  Bin 0 -> 119630 bytes
- .../udz01oLRrF0_tri3_214_gb_results_partiel.txt    |    9 +
- .../udz01oLRrF0_tri3_216_gb_results_partiel.jpg    |  Bin 0 -> 121048 bytes
- .../udz01oLRrF0_tri3_216_gb_results_partiel.txt    |   16 +
- .../udz01oLRrF0_tri3_218_gb_results_partiel.jpg    |  Bin 0 -> 118126 bytes
- .../udz01oLRrF0_tri3_218_gb_results_partiel.txt    |   17 +
- .../ocr/udz01oLRrF0_tri3_4_gb_combat_incertain.jpg |  Bin 0 -> 251197 bytes
- .../ocr/udz01oLRrF0_tri3_4_gb_combat_incertain.txt |   17 +
- .../ocr/udz01oLRrF0_tri4_0_gb_combat_incertain.jpg |  Bin 0 -> 141907 bytes
- .../ocr/udz01oLRrF0_tri4_0_gb_combat_incertain.txt |   15 +
  .../udz01oLRrF0_tri4_100_gb_combat_incertain.jpg   |  Bin 0 -> 141843 bytes
  .../udz01oLRrF0_tri4_100_gb_combat_incertain.txt   |   18 +
  .../udz01oLRrF0_tri4_180_gb_combat_incertain.jpg   |  Bin 0 -> 169167 bytes
@@ -156,3 +110,49 @@ Untracked files:
 
 nothing added to commit but untracked files present (use "git add" to track)
 Dropped refs/stash@{0} (30b6b05594863cceab9ea494c4cc1a1f34f814a2)
+Ecrit : C:\Users\<masque>\Documents\shadowledgerhq.github.io\data\pcs\diagnostic-pc-perso.txt
+Ce PC s'appelle pc-perso (principal).
+Taches planifiees deja a jour (version 4) : rien a refaire.
+Vidéos prioritaires à lire d'abord : TAoss9Y0V4o
+Réseau de PC : ce PC = pc-perso (principal) ; PC vus : pc-boulot (renfort, vu il y a 0 min), pc-lycee (renfort, vu il y a 51 min), pc-perso (principal, vu il y a 0 min) ; 14 verrou(s) actif(s)
+Passage PC daily — semaine 2026-12-24
+Sous-titres : désactivés sur ce PC (test anti-bot)
+Images (tris 3-4) : 1 vidéo(s)
+[1/1] TAoss9Y0V4o : verrouillée par un autre PC, ignorée
+cache : 0 vidéo(s) reprise(s) sans téléchargement, 0 lecture(s) OCR reprise(s), 0 nouvelle(s)
+Terminé en 0 min : 0 vidéo(s) de sous-titres, 19 en_cours
+Vidéos prioritaires pas finies (anti-bot, autre PC…) : TAoss9Y0V4o : reprises au prochain passage.
+Réseau de PC : ce PC = pc-perso (principal) ; PC vus : pc-boulot (renfort, vu il y a 0 min), pc-lycee (renfort, vu il y a 52 min), pc-perso (principal, vu il y a 0 min) ; 14 verrou(s) actif(s)
+Passage PC daily — semaine 2026-12-24
+Sous-titres : désactivés sur ce PC (test anti-bot)
+Images (tris 3-4) : 1 vidéo(s)
+[1/1] TAoss9Y0V4o : verrouillée par un autre PC, ignorée
+cache : 0 vidéo(s) reprise(s) sans téléchargement, 0 lecture(s) OCR reprise(s), 0 nouvelle(s)
+Terminé en 0 min : 0 vidéo(s) de sous-titres, 19 en_cours
+Semaine 2026-12-24 : 0 vidéo(s) traitée(s).
+- régime prudent (anti-bot récent sur le réseau) : 3 vidéo(s) par passage, appels YouTube espacés de 420 s
+- 19 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+===== 31/12/2026  1:00:01,86 passage weekly  
+Saved working directory and index state On main: mise a jour auto 31/12/2026  1:00:08,93
+From https://github.com/shadowledgerhq/shadowledgerhq.github.io
+ * branch              main       -> FETCH_HEAD
+Updating c5ca548e..6fe65f61
+Fast-forward
+ data/pcs/pc-lycee.json                      |  12 +++++------
+ data/processed.json                         |  31 ++++++++++++++++++++++++++--
+ data/runs/2026-12-24/_rapport.md            |  11 ++++++----
+ data/veille/etat.json                       |   2 +-
+ docs/essais/ocr/fin/TAoss9Y0V4o_entiere.jpg | Bin 1127035 -> 1127036 bytes
+ docs/essais/ocr/fin/TAoss9Y0V4o_fin.jpg     | Bin 1062428 -> 1062429 bytes
+ docs/etat_pc.md                             |  24 ++++++++++-----------
+ 7 files changed, 55 insertions(+), 25 deletions(-)
+Already up to date.
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	exports/2026-11-12/builds/
+
+nothing added to commit but untracked files present (use "git add" to track)
+Dropped refs/stash@{0} (8b836ad3bbdf757de11a525a868f03f41ea7ef9d)
