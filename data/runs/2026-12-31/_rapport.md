@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-31 — passage classement — 2026-12-31 13:37 (Paris)
+# Rapport — semaine 2026-12-31 — passage classement — 2026-12-31 14:02 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
