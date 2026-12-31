@@ -19,25 +19,27 @@
       ],
       "unit": "rage_count"
     },
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "publiée juste après le reset : semaine précédente ?; score provisoire (titre) : Rage: 180; une seule run trouvée; boss non contrôlé",
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 1,
+    "notes": "publiée juste après le reset : semaine précédente ?; écart OCR zone/image : rage_count; rage_count relu par gabarits de chiffres; chasseurs reconnus : 3/6; chasseurs reconnus : 4/6; somme exacte par gabarits de chiffres : Final Score 27411476960365 (1 combinaison exacte); lecture fusionnée (4 images); une seule run; boss non contrôlé",
     "runs_detail": [
       {
         "video_id": "p6DeRnaT9u8",
         "published_at": "2026-12-31T02:35:54+01:00",
-        "t": null,
-        "stage": null,
+        "t": 228,
+        "stage": "Hormiga reina",
         "team": null,
-        "score_source": "titre",
-        "exact": false,
-        "damage": 27400000000000,
-        "damage_exact": false,
-        "damage_lu": false,
-        "element": null,
-        "element_source": null
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 27411476960365,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 4,
+        "element": "dark",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 157
       }
     ]
   }

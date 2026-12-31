@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-31 — passage classement — 2026-12-31 09:11 (Paris)
+# Rapport — semaine 2026-12-31 — passage classement — 2026-12-31 10:22 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -14,11 +14,10 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
 - Sous-titres en attente : 0 avant la règle → 0 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 
-- Semaine : 8 en cours (dont 8 pour le PC), 3 terminée(s), 7 rejetée(s)
+- Semaine : 7 en cours (dont 7 pour le PC), 4 terminée(s), 7 rejetée(s)
 - Classements : bot 4, gb 1
 
-## À vérifier (2)
-- gb · RaidenShadow · 180 · p6DeRnaT9u8 · publiée juste après le reset : semaine précédente ?; score provisoire (titre) : Rage: 180; une seule run trouvée; boss non contrôlé
+## À vérifier (1)
 - bot · AWE · 19.917 · i-PJ_jJxt2Y · score provisoire (titre) : 19.917; boss non contrôlé
 
 ## Alertes boss
