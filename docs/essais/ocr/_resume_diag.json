@@ -1,59 +1,60 @@
 {
  "semaine": "2026-12-31",
  "alertes": [
-  "disque : 12.2 Go libres (alerte sous 15 Go) ; pipeline : 2.3 Go (dont cache vidéos 0.5, journaux 0.5) ; hors dépôt : fichier d'échange 11.2 Go, mises à jour Windows 8.1 Go, Firefox 0.2 Go"
+  "2 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
+  "filtre avant téléchargement : 2 vidéo(s) sans mode ni score rejetée(s) sans téléchargement (9iKMfiYOc2k, zukM71TPqXs)",
+  "3 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])"
  ],
  "lectures": [
   {
-   "video_id": "c4ujVNipkLk",
-   "channel_id": "UCZdD_hZZGOctL2QuGrL0RPg",
-   "channel_title": "Black Thunder X",
-   "published_at": "2026-12-31T10:00:28Z",
-   "lang": "en",
-   "mode": "bot",
+   "video_id": "yN3JOdXMpFQ",
+   "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
+   "channel_title": "HS Retro Gaming",
+   "published_at": "2026-12-31T12:00:12Z",
+   "lang": "en-US",
+   "mode": "poc",
    "regles": 22,
    "bot_season_week": null,
    "player_ingame": null,
    "damage": null,
    "gate": null,
    "hunter_mode": null,
-   "t": 49,
+   "t": null,
    "stage": null,
    "team": null,
-   "score": 23.809,
-   "score_source": "debut-fin",
-   "exact": true,
-   "confidence": "sur",
+   "score": 4800000,
+   "score_source": "titre",
+   "exact": false,
+   "confidence": "a_verifier",
    "detail": {
-    "phases": [
-     7.491,
-     13.402,
-     23.809
-    ],
-    "play_time": 23
+    "poc_texte": "palier",
+    "palier": 5
    },
-   "notes": []
+   "notes": [
+    "palier et % du titre"
+   ]
   }
  ],
  "processed": {
-  "c4ujVNipkLk": {
+  "yN3JOdXMpFQ": {
    "week": "2026-12-31",
-   "channel_id": "UCZdD_hZZGOctL2QuGrL0RPg",
-   "published_at": "2026-12-31T10:00:28Z",
+   "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
+   "published_at": "2026-12-31T12:00:12Z",
    "first_seen": "2026-12-31",
    "updated_at": "2026-12-31",
-   "last_tri": 3,
+   "last_tri": 4,
    "status": "termine",
    "modes": [
-    "bot"
+    "poc"
    ],
    "pc_needed": false,
    "regles": 22,
    "pc": {
+    "sous_titres": "inutile",
     "tri2": "fait",
     "image_taille": [
      1920,
-     858
+     1080
     ],
     "ecran_jeu": true,
     "hud_suite": [],
@@ -63,13 +64,18 @@
     "hud_amont": [],
     "tri3": "fait",
     "date": "2026-12-31",
-    "tri4": "inutile"
+    "balayage_poc": true,
+    "tri4": "fait",
+    "rotation": "fait",
+    "rotation_version": 11
    }
   }
  },
  "fichiers_logs_ocr": [
-  "c4ujVNipkLk_tri3_47_bot.txt",
-  "c4ujVNipkLk_tri3_49_bot.txt"
+  "yN3JOdXMpFQ_balayage_180_poc_palier.txt",
+  "yN3JOdXMpFQ_palier_181.txt",
+  "yN3JOdXMpFQ_palier_182.txt",
+  "yN3JOdXMpFQ_tri3_181_poc_palier.txt"
  ],
  "textes_recherche": {}
 }
