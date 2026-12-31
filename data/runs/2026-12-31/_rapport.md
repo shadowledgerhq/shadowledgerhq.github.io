@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-31 — passage classement — 2026-12-31 16:31 (Paris)
+# Rapport — semaine 2026-12-31 — passage classement — 2026-12-31 16:34 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -19,11 +19,10 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Semaine : 3 en cours (dont 2 pour le PC), 15 terminée(s), 20 rejetée(s)
 - Classements : boi-sjw 1, bot 10, gb 2, poc 1
 
-## À vérifier (4)
+## À vérifier (3)
 - bot · Raksefon · 19.0 · yb4PV2VuIMM · score provisoire (description) : 19 sec; chrono incomplet : rang prudent; boss non contrôlé
 - bot · Killerjaddo Gaming  · 167.795 · V5XCWCb-b2Y · score provisoire (description) : 02:47.795; titre arrondi : 02:47; boss non contrôlé
 - boi-sjw · 𐐂露依Rui ルイ 𐐚 · 33 · m-PY4B_i8Nw · score provisoire (titre) : round 33
-- poc · HS Retro Gaming · 4800000 · yN3JOdXMpFQ · palier et % du titre
 
 ## Alertes boss
 - bot : boss non contrôlé (< 3 vidéos)

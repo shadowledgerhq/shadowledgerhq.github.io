@@ -13,28 +13,33 @@
     "published_at": "2026-12-31T13:00:12+01:00",
     "lang": "en-US",
     "score": {
-      "total": 4800000,
-      "runs": [],
+      "total": 4794892,
+      "runs": [
+        5140211948
+      ],
       "unit": "rank_score"
     },
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "palier et % du titre",
+    "score_source": "video-complete",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 1,
+    "notes": "",
     "runs_detail": [
       {
         "video_id": "yN3JOdXMpFQ",
         "published_at": "2026-12-31T13:00:12+01:00",
-        "t": null,
+        "t": 180,
         "stage": null,
-        "team": null,
-        "score_source": "titre",
-        "exact": false,
+        "team": 1,
+        "score_source": "video-complete",
+        "exact": true,
         "tier": 5,
-        "total_contribution": null,
-        "goal_progress": null,
-        "team_pct": null,
+        "total_contribution": 5140211948,
+        "goal_progress": 79.48,
+        "team_pct": [
+          79.48,
+          0.0
+        ],
         "play_time": null,
         "element": null,
         "element_source": null
