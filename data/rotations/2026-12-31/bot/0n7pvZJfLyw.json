@@ -1,0 +1,145 @@
+{
+  "spec": 1,
+  "video_id": "0n7pvZJfLyw",
+  "week": "2026-12-31",
+  "mode": "bot",
+  "gate": null,
+  "run_id": "bot-2026-12-31-0n7pvZJfLyw",
+  "runs": [
+    {
+      "run_index": 1,
+      "run_start_t": 49.5,
+      "run_end_t": 77.8,
+      "duration_s": 28.3,
+      "events": [
+        {
+          "t": 50.0,
+          "t_run": 0.5,
+          "hunter": "sjw",
+          "slot": "sjw_skill_2",
+          "skill_id": null,
+          "trigger": null,
+          "cooldown_read": 15.0,
+          "t_game": null,
+          "source": "hud-recharge",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 53.0,
+          "t_run": 3.5,
+          "hunter": "inconnu",
+          "slot": "tag",
+          "skill_id": null,
+          "trigger": "inconnu",
+          "cooldown_read": null,
+          "t_game": 2.347,
+          "source": "portrait",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 53.0,
+          "t_run": 3.5,
+          "hunter": "inconnu",
+          "slot": "ultimate",
+          "skill_id": null,
+          "trigger": null,
+          "cooldown_read": 9.0,
+          "t_game": 2.347,
+          "source": "hud-recharge",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 57.0,
+          "t_run": 7.5,
+          "hunter": "inconnu",
+          "slot": "skill_2",
+          "skill_id": null,
+          "trigger": null,
+          "cooldown_read": 20.0,
+          "t_game": 4.354,
+          "source": "hud-recharge",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 57.0,
+          "t_run": 7.5,
+          "hunter": "sjw",
+          "slot": "sjw_skill_1",
+          "skill_id": null,
+          "trigger": null,
+          "cooldown_read": 7.0,
+          "t_game": 4.354,
+          "source": "hud-recharge",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 58.2,
+          "t_run": 8.7,
+          "hunter": "inconnu",
+          "slot": "tag",
+          "skill_id": null,
+          "trigger": "inconnu",
+          "cooldown_read": null,
+          "t_game": 4.844,
+          "source": "portrait",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 65.1,
+          "t_run": 15.6,
+          "hunter": "inconnu",
+          "slot": "tag",
+          "skill_id": null,
+          "trigger": "inconnu",
+          "cooldown_read": null,
+          "t_game": null,
+          "source": "portrait",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 66.0,
+          "t_run": 16.5,
+          "hunter": "sjw",
+          "slot": "sjw_skill_1",
+          "skill_id": null,
+          "trigger": null,
+          "cooldown_read": 10.0,
+          "t_game": 7.875,
+          "source": "hud-recharge",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 69.4,
+          "t_run": 19.9,
+          "hunter": "inconnu",
+          "slot": "tag",
+          "skill_id": null,
+          "trigger": "inconnu",
+          "cooldown_read": null,
+          "t_game": 9.618,
+          "source": "portrait",
+          "confidence": "a_verifier"
+        },
+        {
+          "t": 77.8,
+          "t_run": 28.3,
+          "hunter": "inconnu",
+          "slot": "tag",
+          "skill_id": null,
+          "trigger": "inconnu",
+          "cooldown_read": null,
+          "t_game": 11.843,
+          "source": "portrait",
+          "confidence": "a_verifier"
+        }
+      ],
+      "limites": [
+        "bornes-incertaines",
+        "essais-precedents",
+        "chasseurs-inconnus"
+      ],
+      "sans_hud_s": 10.0,
+      "recharges_entamees": 4
+    }
+  ]
+}

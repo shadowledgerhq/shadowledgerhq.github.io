@@ -28,32 +28,6 @@
     ]
   },
   {
-    "video_id": "0n7pvZJfLyw",
-    "channel_id": "UCYNsWXOKkyjkkm-pFvt0vAQ",
-    "channel_title": "aaaaaaaaaaaa",
-    "published_at": "2026-12-31T01:27:23Z",
-    "lang": "ja",
-    "mode": "bot",
-    "regles": 22,
-    "bot_season_week": "S21-3",
-    "player_ingame": null,
-    "damage": null,
-    "gate": null,
-    "hunter_mode": null,
-    "t": null,
-    "stage": null,
-    "team": null,
-    "score": 11.843,
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "detail": {},
-    "notes": [
-      "publiée juste après le reset : semaine précédente ?",
-      "score provisoire (titre) : 11.843"
-    ]
-  },
-  {
     "video_id": "ognQFh1sILg",
     "channel_id": "UCjHQXaVhgDfEYtZ_FgMhmUw",
     "channel_title": "Keos",
@@ -134,6 +108,47 @@
     },
     "notes": [
       "publiée juste après le reset : semaine précédente ?"
+    ]
+  },
+  {
+    "video_id": "0n7pvZJfLyw",
+    "channel_id": "UCYNsWXOKkyjkkm-pFvt0vAQ",
+    "channel_title": "aaaaaaaaaaaa",
+    "published_at": "2026-12-31T01:27:23Z",
+    "lang": "ja",
+    "mode": "bot",
+    "regles": 22,
+    "bot_season_week": "S21-3",
+    "player_ingame": null,
+    "damage": null,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 40,
+    "stage": null,
+    "team": null,
+    "score": 11.843,
+    "score_source": "video-complete",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "phases": [
+        4.624,
+        7.203,
+        11.843
+      ],
+      "play_time": 11,
+      "armes_sjw_vides": true,
+      "v27": true,
+      "v27_sur": true,
+      "par_t": [
+        40,
+        41,
+        42
+      ]
+    },
+    "notes": [
+      "publiée juste après le reset : semaine précédente ?",
+      "boss non contrôlé"
     ]
   }
 ]
