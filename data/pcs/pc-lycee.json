@@ -1,21 +1,23 @@
 {
   "pc": "pc-lycee",
   "role": "renfort",
-  "passage": "2026-12-30T22:18:01Z",
-  "semaine": "2026-12-24",
+  "passage": "2026-12-31T08:00:45Z",
+  "semaine": "2026-12-31",
   "traitees": 0,
-  "ecartees_sans_mode": 0,
-  "uptime_h": 413.0,
-  "fin": "2026-12-30T22:21:48Z",
-  "passage_paris": "30/12 23:18",
+  "ecartees_sans_mode": 6,
+  "uptime_h": 422.8,
+  "fin": "2026-12-31T08:09:00Z",
+  "passage_paris": "31/12 09:00",
   "alertes": [
-    "disque : 12.0 Go libres (alerte sous 15 Go) ; purge auto : cache vidéos ancien : 1 élément(s), 0.22 Go ; pipeline : 2.6 Go (dont cache vidéos 0.8, journaux 0.5) ; hors dépôt : fichier d'échange 11.2 Go, mises à jour Windows 8.1 Go, Firefox 0.2 Go",
-    "régime prudent (anti-bot récent sur le réseau) : 3 vidéo(s) par passage, appels YouTube espacés de 420 s"
+    "disque : 12.0 Go libres (alerte sous 15 Go) ; purge auto : temp de plus de 7 jours : 1 élément(s), 0.00 Go ; cache vidéos ancien : 1 élément(s), 0.06 Go ; pipeline : 2.5 Go (dont cache vidéos 0.7, journaux 0.5) ; hors dépôt : fichier d'échange 11.2 Go, mises à jour Windows 8.1 Go, Firefox 0.2 Go",
+    "8 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
+    "régime prudent (anti-bot récent sur le réseau) : 3 vidéo(s) par passage, appels YouTube espacés de 420 s",
+    "3 vidéo(s) reportée(s) pour les images (limite 3)"
   ],
-  "file_vue": 0,
+  "file_vue": 6,
   "verrouillees": 0,
   "laissees": 0,
-  "raison_zero": "file vide (aucune vidéo à lire)",
-  "en_attente_disque": 0,
-  "head": "245c8d9e"
+  "raison_zero": null,
+  "en_attente_disque": 8,
+  "head": "1de9f253"
 }
