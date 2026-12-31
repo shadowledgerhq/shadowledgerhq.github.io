@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-31 — passage classement — 2026-12-31 17:56 (Paris)
+# Rapport — semaine 2026-12-31 — passage daily — 2026-12-31 18:01 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -16,12 +16,15 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : p6DeRnaT9u8 · RaidenShadow · Results lu (203-283 s) · 180 RC sûr · dark
 - Résumé GB : hbHafk_oVF8 · Ahmad1195 · Results lu (220-279 s) · 205 RC sûr · fire
 
-- Semaine : 1 en cours (dont 0 pour le PC), 16 terminée(s), 21 rejetée(s)
+- Quota : 2073 unités
+- Ce passage : 16 vidéo(s) nouvelle(s), 1 rejetée(s), 2 score(s) provisoire(s)
+- Semaine : 16 en cours (dont 15 pour le PC), 17 terminée(s), 22 rejetée(s)
 - Classements : boi-sjw 1, bot 10, gb 2, poc 1
 
-## À vérifier (3)
+## À vérifier (4)
 - bot · Raksefon · 19.0 · yb4PV2VuIMM · score provisoire (description) : 19 sec; chrono incomplet : rang prudent; boss non contrôlé
 - bot · Killerjaddo Gaming  · 167.795 · V5XCWCb-b2Y · score provisoire (description) : 02:47.795; titre arrondi : 02:47; boss non contrôlé
+- gb · Ahmad1195 · 205 · hbHafk_oVF8 · écart OCR zone/image : player_score; écart OCR zone/image : rage_count; final_score relu par gabarits de chiffres; écart OCR zone/image : final_score; somme exacte par gabarits de chiffres : Final Score 110280748018999 (2 combinaisons exactes); lecture fusionnée (11 images); RC cohérent avec les dégâts (attendu ≈ 205); une seule run; à vérifier : meilleure performance annoncée par une autre vidéo pas encore lue : 207 (IgTmX7I70Go); boss non contrôlé
 - boi-sjw · 𐐂露依Rui ルイ 𐐚 · 33 · m-PY4B_i8Nw · score provisoire (titre) : round 33
 
 ## Alertes boss
