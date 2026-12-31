@@ -6,20 +6,27 @@
   "mode": "gb",
   "gate": null,
   "hunter_mode": null,
-  "rank": null,
-  "line_provisional": true,
-  "provisional_rank": 1,
+  "rank": 2,
+  "line_provisional": false,
+  "provisional_rank": null,
   "player": "RaidenShadow",
   "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
   "video_id": "p6DeRnaT9u8",
-  "t_result": null,
+  "t_result": 228,
   "t_composition": [
     234,
     260
   ],
   "team": null,
-  "element": null,
-  "rules": null,
+  "element": "dark",
+  "rules": {
+    "week": "2026-12-31",
+    "sjw": true,
+    "sjw_skills": null,
+    "blessings": null,
+    "shadows": null,
+    "successor": true
+  },
   "status": "build_partiel",
   "confidence": "a_verifier",
   "sjw": {
@@ -622,9 +629,9 @@
   "gems": null,
   "found": {
     "sjw": true,
-    "sjw_weapons": null,
+    "sjw_weapons": false,
     "sjw_artifacts": true,
-    "sjw_cores": null,
+    "sjw_cores": false,
     "sjw_stats": null,
     "sjw_skills": true,
     "blessings": null,
@@ -634,7 +641,7 @@
     "cores": false,
     "stats": null,
     "shadows": null,
-    "successor": null,
+    "successor": false,
     "subjugation_support": null,
     "successor_stats": null,
     "statues": null,
@@ -730,10 +737,10 @@
     }
   ],
   "attendus": {
-    "sjw": "fac",
-    "sjw_weapons": "fac",
-    "sjw_artifacts": "fac",
-    "sjw_cores": "fac",
+    "sjw": true,
+    "sjw_weapons": true,
+    "sjw_artifacts": true,
+    "sjw_cores": true,
     "sjw_stats": "fac",
     "sjw_skills": "fac",
     "blessings": "fac",
@@ -743,14 +750,11 @@
     "cores": true,
     "stats": "fac",
     "shadows": "fac",
-    "successor": "fac"
+    "successor": true
   },
-  "plafonds": [
-    "règles gb inconnues",
-    "analyse en cours"
-  ],
+  "plafonds": [],
   "erreurs": [],
-  "notes": "ligne non classée (score provisoire); zones gb/noyaux non définies; compétence skill_2 : famille crushing-blow sans élément; hunter_1 reconnu par sa carte, icône lue : aucune (105 correspondances); hunter_3 reconnu par sa carte, icône lue : aucune (103 correspondances); hunter_4 reconnu par sa carte, icône lue : aucune (101 correspondances); hunter_5 reconnu par sa carte, icône lue : aucune (116 correspondances); arme de hunter_1 déduite de l'arme exclusive du chasseur : crimson-shadow (icône non lue); arme de hunter_3 déduite de l'arme exclusive du chasseur : la-famiglia (icône non lue); arme de hunter_4 déduite de l'arme exclusive du chasseur : iron-resolve (icône non lue); pièce isolée : necklace (sjw); compétences de SJW non lues (méthode en cours); règles gb inconnues; analyse en cours; reconnaissance faible : weapons; reconnaissance faible : sjw_artifacts; reconnaissance faible : sjw_skills; reconnaissance faible : blessings",
+  "notes": "zones gb/noyaux non définies; compétence skill_2 : famille crushing-blow sans élément; hunter_1 reconnu par sa carte, icône lue : aucune (105 correspondances); hunter_3 reconnu par sa carte, icône lue : aucune (103 correspondances); hunter_4 reconnu par sa carte, icône lue : aucune (101 correspondances); hunter_5 reconnu par sa carte, icône lue : aucune (116 correspondances); arme de hunter_1 déduite de l'arme exclusive du chasseur : crimson-shadow (icône non lue); arme de hunter_3 déduite de l'arme exclusive du chasseur : la-famiglia (icône non lue); arme de hunter_4 déduite de l'arme exclusive du chasseur : iron-resolve (icône non lue); pièce isolée : necklace (sjw); composition filmée après le résultat; compétences de SJW non lues (méthode en cours); reconnaissance faible : weapons; reconnaissance faible : sjw_artifacts; reconnaissance faible : sjw_skills; reconnaissance faible : blessings",
   "sources": [
     {
       "type": "video",
