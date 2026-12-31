@@ -22,4 +22,5 @@
   - OK : aucune recharge relancée trop tôt (ok)
   - ÉCHEC : t_game croissant, ≤ chrono, phases dans la fenêtre (7 lecture(s) 2.82→11.971 s ; croissant True ; dernier ≤ chrono False ; phases [] (non évaluable))
 - bot · ognQFh1sILg · run 1 : 0 événement(s), 0 à vérifier, durée None s, limites : format
+- gb · hbHafk_oVF8 · run 1 : 47 événement(s), 47 à vérifier, durée 218.0 s, limites : bornes-incertaines, chasseurs-inconnus, recharges-entamees : 39
 - gb · p6DeRnaT9u8 · run 1 : 33 événement(s), 33 à vérifier, durée 110.0 s, limites : bornes-incertaines, essais-precedents, chasseurs-inconnus, recharges-entamees : 41
