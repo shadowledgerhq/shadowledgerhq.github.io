@@ -1,29 +1,29 @@
-# Tableau de bord — mis à jour le 2026-12-30 (UTC)
+# Tableau de bord — mis à jour le 2026-12-31 (UTC)
 
-Colonne « Début » = base figée du 17/12 (référence : semaine 10/12 gelée). « Aujourd'hui » = semaine 2026-12-24 en cours. Aucun maquillage : « = aucun progrès » ou « ▼ pire » sont affichés tels quels ; la barre « sûr » n'est jamais assouplie.
+Colonne « Début » = base figée du 17/12 (référence : semaine 10/12 gelée). « Aujourd'hui » = semaine 2026-12-31 en cours. Aucun maquillage : « = aucun progrès » ou « ▼ pire » sont affichés tels quels ; la barre « sûr » n'est jamais assouplie.
 
 | Indicateur | Début (17/12) | Aujourd'hui | Tendance |
 |---|---|---|---|
-| Vidéos sûres GB (%) | 42.1 % (8/19) | 87.0 % (20/23) | ▲ mieux (+44.9) |
-| Vidéos sûres POC (%) | 0.0 % (0/4) | 66.7 % (2/3) | ▲ mieux (+66.7) |
-| Vidéos sûres BOT (%) | — (aucune ligne) | 93.8 % (15/16) | — pas de donnée comparable |
-| File en cours (« en_cours », semaines ≥ 10/12) | 24 | 51 | ▼ pire (+27) |
+| Vidéos sûres GB (%) | 42.1 % (8/19) | 0.0 % (0/1) | ▼ pire (-42.1) |
+| Vidéos sûres POC (%) | 0.0 % (0/4) | — (semaine 17/12 : aucune ligne classée) | — pas de donnée comparable |
+| Vidéos sûres BOT (%) | — (aucune ligne) | 75.0 % (3/4) | — pas de donnée comparable |
+| File en cours (« en_cours », semaines ≥ 10/12) | 24 | 44 | ▼ pire (+20) |
 | Délai médian publication → lecture (jours, vidéos terminées) | 1.0 | 1.0 | = aucun progrès |
-| Vidéos lues par jour (3 PC, dernier jour complet UTC) | 3 | 12 (2026-12-29) | ▲ mieux (+9) |
-| Passages avec blocage anti-bot (dernier jour complet UTC) | 6 | 0 (2026-12-29) | ▲ mieux (-6) |
-| Builds GB complets / lignes (sem. 10/12 vs sem. courante) | 0 / 20 | 0 / 21 | = aucun progrès |
+| Vidéos lues par jour (3 PC, dernier jour complet UTC) | 3 | 14 (2026-12-30) | ▲ mieux (+11) |
+| Passages avec blocage anti-bot (dernier jour complet UTC) | 6 | 2 (2026-12-30) | ▲ mieux (-4) |
+| Builds GB complets / lignes (sem. 10/12 vs sem. courante) | 0 / 20 | — (aucun build cette semaine) | — pas de donnée comparable |
 | Tests pytest (échecs) | 1 | 0 | ▲ mieux (-1) |
 
 ## Par PC (UTC)
 
 | PC | Passages | Vidéos lues | Passages anti-bot |
 |---|---|---|---|
-| pc-perso (2026-12-29) | 6 | 4 | 0 |
-| pc-lycee (2026-12-29) | 16 | 3 | 0 |
-| pc-boulot (2026-12-29) | 10 | 5 | 0 |
-| pc-perso (2026-12-30) | 2 | 2 | 0 |
-| pc-lycee (2026-12-30) | 0 | 0 | 0 |
-| pc-boulot (2026-12-30) | 0 | 0 | 0 |
+| pc-perso (2026-12-30) | 6 | 3 | 0 |
+| pc-lycee (2026-12-30) | 16 | 4 | 1 |
+| pc-boulot (2026-12-30) | 13 | 7 | 1 |
+| pc-perso (2026-12-31) | 3 | 0 | 0 |
+| pc-lycee (2026-12-31) | 0 | 0 | 0 |
+| pc-boulot (2026-12-31) | 1 | 3 | 0 |
 
 ## Historique des taux « sûr » (référence)
 
