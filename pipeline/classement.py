@@ -423,6 +423,8 @@ def construire_ligne(choix, sur, notes_ligne, cle, week):
         ligne["player_ingame"] = principale.get("player_ingame")  # v4 : information seulement
     if mode == "boi":
         ligne["score"]["points"] = principale["detail"].get("points")
+        if not principale["score"]:          # round non écrit dans le titre : jamais « round 0 »
+            ligne["score"].update(total=None, runs=[])
     if mode == "gb":
         ligne["_degats"] = gb.somme_degats(choix)  # départage (retiré avant l'écriture)
         ligne["_degats_exacts"] = all(degats_exacts_gb(r)[0] for r in choix)        # v33 / 06/12 : dégâts contrôlés (somme ou relevé d'Alexis) ?
@@ -554,7 +556,7 @@ def ordonner(lignes, mode):
 
     def cle(l):
         degats = -l.get("_degats", 0) if mode == "gb" else -(l["score"].get("points") or 0) if mode == "boi" else 0
-        return (signe * l.get("_tri", l["score"]["total"]), degats, l["_fin"], l["channel_id"])
+        return (signe * (l.get("_tri", l["score"]["total"]) or 0), degats, l["_fin"], l["channel_id"])
 
     if mode == "gb":        # v33 : un dégât non contrôlé ne départage jamais une égalité de RC (vote 5/3 du 17/11)
         egaux = {}

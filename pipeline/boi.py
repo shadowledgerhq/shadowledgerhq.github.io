@@ -2,7 +2,8 @@
 
 Règles (notice Netmarble 111729 « 12/17 Update Details ») : boss enchaînés contre la montre, récompenses au nombre de boss tués ;
 deux modes, Sung Jinwoo et Hunter, donc deux classements (`boi-sjw.json`, `boi-hunter.json`). Classement : round le plus haut, puis
-points. Pour l'instant seul le TITRE est lu (aucun écran BOI calibré) : toute ligne reste `a_verifier`.
+points. Pour l'instant seul le TITRE est lu (aucun écran BOI calibré) : toute ligne reste `a_verifier`. Une vidéo BOI sans round dans
+le titre est quand même listée (31/12, Alexis) : `score` 0 dans la lecture, total vide dans le classement, en bas de tableau.
 
 `python3 pipeline/boi.py --semaine 2026-12-24` : reprend les vidéos BOI déjà écartées (`sans_mode` / `pas_de_score`) puis reclasse.
 """
@@ -45,15 +46,16 @@ def texte_boi(titre):
 
 
 def lire_titre(titre):
-    """[{sous_mode, round, points}] lus dans le titre ; [] sans round. `sous_mode` null si le titre ne le dit pas."""
+    """[{sous_mode, round, points}] d'une vidéo BOI d'après le titre ; [] si le titre ne parle pas du BOI. `round` / `sous_mode` null
+    si le titre ne les dit pas."""
     t = texte_boi(titre)
     rounds = [int(n) for motif in _ROUNDS for bloc in motif.findall(t) for n in re.findall(r"\d+", bloc)]
     rounds = [n for n in rounds if 1 <= n <= 99]
-    if not rounds:
+    if not t:
         return []
     points = [round(float(x) * 1000) for x in _POINTS_K.findall(t)] + [int(x.replace(",", "")) for x in _POINTS.findall(t)]
     modes = [m for m, motif in zip(SOUS_MODES, (_SJW, _HUNTER)) if motif.search(t)] or [None]
-    return [{"sous_mode": m, "round": max(rounds), "points": max(points) if points else None} for m in modes]
+    return [{"sous_mode": m, "round": max(rounds, default=None), "points": max(points) if points else None} for m in modes]
 
 
 def lectures_titre(meta, lecture_vide):
@@ -61,9 +63,9 @@ def lectures_titre(meta, lecture_vide):
     sortie = []
     for x in lire_titre(meta.get("title")):
         lec = lecture_vide(meta, MODE)
-        lec.update(score=x["round"], score_source="titre", detail={"sous_mode": x["sous_mode"], "points": x["points"]},
-                   notes=["score provisoire (titre) : round " + str(x["round"])
-                          + (f", {x['points']} points" if x["points"] else "")])
+        note = f"score provisoire (titre) : round {x['round']}" if x["round"] else "round non écrit dans le titre"
+        lec.update(score=x["round"] or 0, score_source="titre", detail={"sous_mode": x["sous_mode"], "points": x["points"]},
+                   notes=[note + (f", {x['points']} points" if x["points"] else "")])
         sortie.append(lec)
     return sortie
 
@@ -78,19 +80,16 @@ def points(x):
 
 
 def rattraper(d, week, jour):
-    """Reprend les vidéos BOI de la semaine écartées avant l'ajout du mode. Retourne le nombre de vidéos reprises."""
+    """Reprend les vidéos BOI de la semaine sans lecture BOI (écartées, ou sans round dans le titre). Retourne le nombre repris."""
     from tri1 import lecture_vide, remplacer_lectures
     videos, lectures, rejected, processed = d.videos(week), d.lectures(week), d.rejected(week), d.processed()
+    motifs = {r["video_id"]: r.get("reason") for r in rejected}
+    deja = {x["video_id"] for x in lectures if x["mode"] == MODE}
     reprises = []
-    for r in rejected:
-        vid = r["video_id"]
-        meta = videos.get(vid)
-        if r.get("reason") not in ("sans_mode", "pas_de_score") or not meta or not seul(meta.get("title")):
+    for vid, meta in videos.items():
+        if vid in deja or motifs.get(vid) not in (None, "sans_mode", "pas_de_score") or not seul(meta.get("title")):
             continue
-        nouvelles = lectures_titre(meta, lecture_vide)
-        if not nouvelles:
-            continue
-        lectures = remplacer_lectures(lectures, vid, nouvelles, ("titre",))
+        lectures = remplacer_lectures(lectures, vid, lectures_titre(meta, lecture_vide), ("titre",))
         meta["mode_guess"] = [MODE]
         processed[vid].update(status="termine", pc_needed=False, modes=[MODE], updated_at=jour)
         reprises.append(vid)
