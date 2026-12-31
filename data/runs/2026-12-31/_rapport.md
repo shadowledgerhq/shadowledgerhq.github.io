@@ -1,4 +1,8 @@
-# Rapport — semaine 2026-12-31 — passage pc-daily — 2026-12-31 16:00 (Paris)
+# Rapport — semaine 2026-12-31 — passage classement — 2026-12-31 16:31 (Paris)
+
+Dernier passage du PC (`_rapport_pc.md`, recopié) :
+
+## Passage pc-daily — 2026-12-31 16:00 (Paris)
 
 - Top 10 couvert : non (2 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
@@ -33,6 +37,4 @@
 - rien
 
 ## Erreurs et alertes
-- 2 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
-- filtre avant téléchargement : 2 vidéo(s) sans mode ni score rejetée(s) sans téléchargement (9iKMfiYOc2k, zukM71TPqXs)
-- 3 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- rien
