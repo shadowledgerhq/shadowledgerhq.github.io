@@ -98,6 +98,8 @@ def passage_recherche(d, config, week, debut, fin, gelee, instant):
                               "updated_at": jour, "last_tri": 1, "status": "en_cours",
                               "modes": m["mode_guess"], "pc_needed": True,
                               "regles": config.get("tri1_version")}
+            if m["mode_guess"] == ["boi"]:      # 31/12 : aucun écran BOI calibré, rien à télécharger pour le PC
+                processed[vid].update(status="termine", pc_needed=False)
             marquer_hors_sujet(processed[vid], m, lectures, config)      # v37 §2.3 : marquage seulement, jamais un rejet
             resume["nouvelles"] += 1
     d.ecrire(f"runs/{week}/_videos.json", videos)

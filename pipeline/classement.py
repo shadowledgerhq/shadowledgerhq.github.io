@@ -23,17 +23,20 @@ import elements
 import gb
 import nb_runs
 import regles_deduites
+import boi
 from bot_saison import controler_semaine_bot
 from donnees import Donnees, ajouter_rejet, charger_config, mettre_a_jour_index
 from semaine import bornes, id_semaine, iso_paris, maintenant, parse_iso, semaine_precedente
 
-UNITES = {"poc": "damage", "bot": "seconds", "gb": "rage_count", "hotm": "points"}
+UNITES = {"poc": "damage", "bot": "seconds", "gb": "rage_count", "hotm": "points", "boi": "rounds"}
 CLES_DETAIL = {"poc": ("sjw", "successor", "hunters"), "hotm": ("clear", "proof_bonus", "proof_level"),
                "gb": ("total_score", "total_rage_count", "challenge_count", "time_left", "hud_rage_count", "damage_source")}
 
 
 def cle_classement(lec, config):
     mode = lec["mode"]
+    if mode == "boi":
+        return boi.cle(lec)     # 31/12 : un classement Sung Jinwoo, un classement Hunter
     if mode == "bot":
         return "bot"  # v10 : un seul classement BOT
     if mode == "hotm":
@@ -52,6 +55,8 @@ def _pub(r):
 
 def _cle_score(r, mode):
     """Clé de comparaison d'une run : score ; au GB (v5) RC puis dégâts ; au BOT (v34) borne haute d'un chrono incomplet (`_tri`)."""
+    if mode == "boi":
+        return (r["score"], boi.points(r))
     return gb.cle_run(r) if mode == "gb" else r.get("_tri", r["score"])
 
 
@@ -345,7 +350,7 @@ def ligne_joueur(runs_j, cle, config):
 # --- lignes JSON ---------------------------------------------------------------
 
 def _total(choix, mode):
-    if mode in ("bot", "hotm"):
+    if mode in ("bot", "hotm", "boi"):
         return choix[0]["score"]
     t = sum(r["score"] for r in choix)
     return round(t, 3) if isinstance(t, float) else t
@@ -390,6 +395,8 @@ def construire_ligne(choix, sur, notes_ligne, cle, week):
     if mode == "bot":
         ligne["bot_season_week"] = principale.get("bot_season_week")  # v9
         ligne["player_ingame"] = principale.get("player_ingame")  # v4 : information seulement
+    if mode == "boi":
+        ligne["score"]["points"] = principale["detail"].get("points")
     if mode == "gb":
         ligne["_degats"] = gb.somme_degats(choix)  # départage (retiré avant l'écriture)
         ligne["_degats_exacts"] = all(degats_exacts_gb(r)[0] for r in choix)        # v33 / 06/12 : dégâts contrôlés (somme ou relevé d'Alexis) ?
@@ -520,7 +527,7 @@ def ordonner(lignes, mode):
     signe = 1 if mode == "bot" else -1
 
     def cle(l):
-        degats = -l.get("_degats", 0) if mode == "gb" else 0
+        degats = -l.get("_degats", 0) if mode == "gb" else -(l["score"].get("points") or 0) if mode == "boi" else 0
         return (signe * l.get("_tri", l["score"]["total"]), degats, l["_fin"], l["channel_id"])
 
     if mode == "gb":        # v33 : un dégât non contrôlé ne départage jamais une égalité de RC (vote 5/3 du 17/11)
@@ -679,7 +686,7 @@ def calculer(week, d=None, config=None, horloge=None):
     runs, records_seuls = gb.attribuer_groupes(runs, {v: m.get('title', '') for v, m in d.videos(week).items()})      # v30 : le Personal Record ne classe plus aucune run
     runs, semaines_prec, alertes_semaine_bot = controler_semaine_bot(runs, week, config)
     runs, doublons = dedoublonner(runs, config)
-    cles = sorted({r["_cle"] for r in runs})
+    cles = sorted({r["_cle"] for r in runs if r["mode"] != "boi"})      # 31/12 : pas de boss de la semaine au BOI
     boss, non_controle, precedentes, runs = controler_boss(
         runs, cles, config, d.boss(semaine_precedente(week)))
     boss_prec = d.boss(semaine_precedente(week))

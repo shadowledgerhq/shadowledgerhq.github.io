@@ -29,6 +29,11 @@
   "rattrapage_heures": 3,
   "pages_max_par_requete": 2,
   "queries": {
+    "boi": [
+      "solo leveling arise battlefield of infinity",
+      "나혼렙 무한의 전장",
+      "俺アラ 無限の戦場"
+    ],
     "poc": [
       "solo leveling arise power of calamity",
       "solo leveling arise POC",
@@ -124,10 +129,11 @@
   ]
   },
   "poc": {"_doc": "Titre citant un autre mode (mode à 4 chasseurs contre Igris/Kargalgan, notes Netmarble db/netmarble_notes.json) : note + contradiction, jamais un rejet sur le titre seul.", "autres_modes_titre": ["deep containment zone"]},
-  "faux_bot": {"_doc": "SPEC v39 §3 : autres modes « Battlefield » (pXOr3p3RvDE, CPtx3xJaPZg) : jamais le BOT.", "mots": ["battlefield of infinity", "battlefield of chaos", "無限の戦場"]},
+  "faux_bot": {"_doc": "SPEC v39 §3 : autres modes « Battlefield » (pXOr3p3RvDE, CPtx3xJaPZg) : jamais le BOT.", "mots": ["battlefield of infinity", "battle of infinity", "battlefield of chaos", "無限の戦場"]},
   "mode_keywords": {
     "_sans_chiffre": ["gb"],
     "_doc": "Indices de mode (mode_guess) dans le titre/description des vidéos des chaînes suivies. Minuscules.",
+    "boi": ["battlefield of infinity", "battle of infinity", "boi", "무한의 전장", "無限の戦場", "無限戰場"],
     "poc": ["power of calamity", "poc", "재앙의 권좌", "재왕의 권좌", "災厄"],
     "bot": ["battlefield of time", "bot", "시간의 전장", "時の戦場"],
     "gb": ["guild boss", "길드 보스", "ギルドボス", "gb", "chefe da guilda", "chefe de guilda", "jefe de gremio", "jefe del gremio", "boss de guilde", "dargo", "drago"],
@@ -185,9 +191,9 @@
     "suite_max_lectures": 4,
     "balayage_pas_s": 3
   },
-  "modes_actifs": ["poc", "bot", "gb"],
+  "modes_actifs": ["poc", "bot", "gb", "boi"],
   "_modes_actifs": "28/11 (décision d'Alexis) : HOTM arrêté (aucune recherche, aucune lecture, aucun classement ni export). Pour le réactiver : ajouter \"hotm\" ici et dans modes_classement. Les données de 2026-11-12 restent archivées.",
-  "modes_classement": ["poc", "bot", "gb"],
+  "modes_classement": ["poc", "bot", "gb", "boi"],
   "rage_count_mots": ["rage", "irás", "iras"],
   "_rage_count_mots": "Libellés du Rage Count en plus de « RC » et « Rage Count » : « rage » (v22 : `Rage: 159`, `159 Rage`, jamais `Boss Rage`) ; coréen et japonais [À CONFIRMER] sur capture (SPEC §2.2).",
   "gb": {

@@ -10,7 +10,7 @@ CFG = charger_config()
 
 def test_config_sans_hotm():
     assert "hotm" not in CFG["modes_actifs"] and "hotm" not in CFG["modes_classement"]
-    assert youtube.modes_actifs(CFG) == {"poc", "bot", "gb"}
+    assert youtube.modes_actifs(CFG) == {"poc", "bot", "gb", "boi"}
 
 
 def test_filtrer_modes():

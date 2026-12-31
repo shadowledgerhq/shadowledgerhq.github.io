@@ -9,6 +9,7 @@ import urllib.parse
 import urllib.request
 
 from semaine import iso_utc, parse_iso
+import boi
 
 URL = "https://www.googleapis.com/youtube/v3/"
 COUTS = {"search": 100, "playlistItems": 1, "videos": 1, "channels": 1}
@@ -182,7 +183,10 @@ def recherche(api, debut, fin, config, channels, deja_vus):
             if sn.get("liveBroadcastContent", "none") != "none":
                 continue  # live en cours ou à venir : revu au prochain passage
             texte_v = sn.get("title", "") + "\n" + sn.get("description", "")
-            modes = retirer_faux_bot(trouves[vid] | deviner_modes(texte_v, config), texte_v, config)      # v39 §3
+            # 31/12 : la requête BOI seule ne suffit pas (le texte doit citer le BOI) ; titre 100 % BOI = aucun autre mode
+            modes = retirer_faux_bot((trouves[vid] - {boi.MODE}) | deviner_modes(texte_v, config), texte_v, config)      # v39 §3
+            if boi.seul(sn.get("title")):
+                modes = {boi.MODE}
             modes, mode_arrete = filtrer_modes_actifs(modes, config)
             meta = {
                 "video_id": vid,

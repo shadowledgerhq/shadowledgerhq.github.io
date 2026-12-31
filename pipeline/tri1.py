@@ -4,6 +4,7 @@ exact false, confidence a_verifier ; la vidéo continue aux tris suivants."""
 import re
 import unicodedata
 
+import boi
 import poc_palier
 from hotm_ecran import lire_porte
 from scores import NON_GERE, degats_gb, extraire
@@ -87,9 +88,13 @@ def lectures_texte(meta, textes, config):
     Retourne (lectures, modes_non_geres). Une lecture au plus par mode : la première
     source qui donne un score ; les autres valeurs vont dans `notes`."""
     lectures, non_geres = [], []
+    if "boi" in meta.get("mode_guess", []):     # 31/12 : BOI lu sur le titre d'origine (le texte des autres modes en est retiré)
+        lectures += boi.lectures_titre(meta, lecture_vide)
     textes = [(source, texte_des_modes_suivis(texte)) for source, texte in textes]
     meta = {**meta, "title": texte_des_modes_suivis(meta.get("title"))}
     for mode in meta.get("mode_guess", []):
+        if mode == "boi":
+            continue
         lec = None
         if mode == "poc" and poc_palier.semaine_refonte(meta, config):      # v40 : POC refonte, règles de texte propres
             lec = poc_palier.lecture_texte(meta, textes, config, lecture_vide, notes_alerte_reset(meta, config))

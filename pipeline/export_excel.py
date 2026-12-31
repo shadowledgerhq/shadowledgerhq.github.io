@@ -14,8 +14,10 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 RACINE = Path(__file__).resolve().parents[1]
-MODES = ("poc", "bot", "gb", "hotm")
-NOMS = {"poc": "POC · Power Of Calamity", "bot": "BOT · Battlefield Of Time", "gb": "GB · Guild Boss",
+MODES = ("poc", "bot", "gb", "boi-sjw", "boi-hunter", "boi-inconnu", "hotm")
+NOMS = {"boi-sjw": "BOI SJW · Battlefield Of Infinity", "boi-hunter": "BOI Hunter · Battlefield Of Infinity",
+        "boi-inconnu": "BOI ? · mode non dit dans le titre",
+        "poc": "POC · Power Of Calamity", "bot": "BOT · Battlefield Of Time", "gb": "GB · Guild Boss",
         "hotm": "HOTM · Hall Of The Monarchs"}
 EQUIPE = {"poc": "Équipe ", "gb": "Groupe "}
 ELEMENT_FR = {"light": "Lumière", "fire": "Feu", "water": "Eau", "wind": "Vent", "dark": "Ténèbres"}
@@ -74,6 +76,9 @@ def detail_runs(r):
     """POC et GB : toujours remplie, `Lumière : 167 · Feu (titre) : 165` ; sans élément `Groupe 1 : …` / `Équipe 1 : …` ; inconnu `? : …`.
     Vide ailleurs."""
     mode = r.get("mode")
+    if mode == "boi":
+        p = (r.get("score") or {}).get("points")
+        return f"{entier(p)} points" if p else ""
     if mode not in EQUIPE:
         return ""
     sc = r.get("score") or {}
@@ -283,6 +288,8 @@ def _valeur(r):
     """Clé de tri d'une ligne. BOT « rang prudent » (chrono incomplet : `19.5s`) : borne haute de l'intervalle (19.599), comme `classement.ordonner`."""
     sc = r.get("score") or {}
     total = sc.get("total")
+    if total is not None and sc.get("unit") == "rounds":
+        return -(total * 10_000_000 + (sc.get("points") or 0))
     if total is not None and sc.get("unit") == "seconds":
         notes = r.get("notes") or ""
         if "chrono incomplet : rang prudent" in notes:
@@ -356,7 +363,9 @@ def charger(semaine, racine=RACINE):
             if not portes and _hotm_actif():          # 28/11 : HOTM arrêté, pas d'onglet vide
                 out["hotm"] = []
         else:
-            out[mode] = _json(dossier / f"{mode}.json", [])
+            runs = _json(dossier / f"{mode}.json", [])
+            if runs or not mode.startswith("boi"):
+                out[mode] = runs
     return out
 
 
@@ -503,7 +512,7 @@ def exporter(semaine, sortie=None, racine=RACINE):
 
     # --- un onglet par mode (ou par porte HOTM) ---------------------------------------------------------------------
     for cle, runs in donnees.items():
-        mode = "hotm" if cle.startswith("hotm") else cle
+        mode = "hotm" if cle.startswith("hotm") else "boi" if cle.startswith("boi") else cle
         ws = wb.create_sheet(_titre_feuille(cle))
         ws.sheet_properties.tabColor = {"poc": "EF4444", "bot": BLEU, "gb": OR, "hotm": VIOLET}.get(mode, VIOLET)
         nb = max([len(r.get("video_ids") or [1]) for r in runs] + [1])
