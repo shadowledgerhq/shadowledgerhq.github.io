@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-31 — passage classement — 2026-12-31 12:23 (Paris)
+# Rapport — semaine 2026-12-31 — passage classement — 2026-12-31 12:24 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -14,11 +14,10 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
 - Sous-titres en attente : 0 avant la règle → 0 après (0 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 
-- Semaine : 6 en cours (dont 6 pour le PC), 8 terminée(s), 13 rejetée(s)
+- Semaine : 5 en cours (dont 5 pour le PC), 9 terminée(s), 13 rejetée(s)
 - Classements : boi-sjw 1, bot 6, gb 2
 
-## À vérifier (2)
-- bot · LIT · 19.452 · 5i9ABCmt5QY · score provisoire (titre) : 19.452s; boss non contrôlé
+## À vérifier (1)
 - boi-sjw · 𐐂露依Rui ルイ 𐐚 · 33 · m-PY4B_i8Nw · score provisoire (titre) : round 33
 
 ## Alertes boss

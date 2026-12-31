@@ -117,6 +117,45 @@
     ]
   },
   {
+    "run_id": "bot-2026-12-31-5i9ABCmt5QY",
+    "week": "2026-12-31",
+    "mode": "bot",
+    "channel_id": "UCWOEmw563xHM0ZUlzZlG30A",
+    "player": "LIT",
+    "channel": "LIT",
+    "video_id": "5i9ABCmt5QY",
+    "video_ids": [
+      "5i9ABCmt5QY"
+    ],
+    "published_at": "2026-12-31T09:58:25+01:00",
+    "lang": "en-US",
+    "score": {
+      "total": 12.412,
+      "runs": [
+        12.412
+      ],
+      "unit": "seconds"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 4,
+    "notes": "boss non contrôlé; écart titre/écran : titre 19.452",
+    "bot_season_week": null,
+    "player_ingame": null,
+    "runs_detail": [
+      {
+        "video_id": "5i9ABCmt5QY",
+        "published_at": "2026-12-31T09:58:25+01:00",
+        "t": 87,
+        "stage": null,
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true
+      }
+    ]
+  },
+  {
     "run_id": "bot-2026-12-31-ognQFh1sILg",
     "week": "2026-12-31",
     "mode": "bot",
@@ -139,7 +178,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 4,
+    "rank": 5,
     "notes": "boss non contrôlé; écart titre/écran : titre 15.0",
     "bot_season_week": null,
     "player_ingame": null,
@@ -178,7 +217,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 5,
+    "rank": 6,
     "notes": "boss non contrôlé; lectures instables du même run écartées",
     "bot_season_week": null,
     "player_ingame": null,
@@ -191,45 +230,6 @@
         "team": null,
         "score_source": "debut-fin",
         "exact": true
-      }
-    ]
-  },
-  {
-    "run_id": "bot-2026-12-31-5i9ABCmt5QY",
-    "week": "2026-12-31",
-    "mode": "bot",
-    "channel_id": "UCWOEmw563xHM0ZUlzZlG30A",
-    "player": "LIT",
-    "channel": "LIT",
-    "video_id": "5i9ABCmt5QY",
-    "video_ids": [
-      "5i9ABCmt5QY"
-    ],
-    "published_at": "2026-12-31T09:58:25+01:00",
-    "lang": "en-US",
-    "score": {
-      "total": 19.452,
-      "runs": [
-        19.452
-      ],
-      "unit": "seconds"
-    },
-    "score_source": "titre",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "score provisoire (titre) : 19.452s; boss non contrôlé",
-    "bot_season_week": null,
-    "player_ingame": null,
-    "runs_detail": [
-      {
-        "video_id": "5i9ABCmt5QY",
-        "published_at": "2026-12-31T09:58:25+01:00",
-        "t": null,
-        "stage": null,
-        "team": null,
-        "score_source": "titre",
-        "exact": false
       }
     ]
   }
