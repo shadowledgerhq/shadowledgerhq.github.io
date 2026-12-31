@@ -1,4 +1,4 @@
-# Rapport de contrôle de la base — 2026-12-30
+# Rapport de contrôle de la base — 2026-12-31
 Total : 1344 entrées, **0 erreur(s)**, 2050 avertissement(s). Généré par `pipeline/check_db.py` (écrasé à chaque exécution).
 
 | Fichier | Entrées | Erreurs | Avertissements |

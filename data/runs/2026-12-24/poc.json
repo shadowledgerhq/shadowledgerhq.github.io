@@ -134,10 +134,10 @@
       "unit": "rank_score"
     },
     "score_source": "video-complete",
-    "exact": false,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "palier : lu sur une seule image ou lectures différentes (animation ?); non vérifié",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 3,
+    "notes": "2 images distinctes de la même seconde, comptées pour cette ligne sur accord d'Alexis (31/12)",
     "runs_detail": [
       {
         "video_id": "-30o59czVGs",
@@ -146,7 +146,7 @@
         "stage": null,
         "team": 1,
         "score_source": "video-complete",
-        "exact": false,
+        "exact": true,
         "tier": 5,
         "total_contribution": 4089439389,
         "goal_progress": 59.64,
