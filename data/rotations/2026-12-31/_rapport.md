@@ -7,6 +7,13 @@
   - NON ÉVALUABLE : ≥ 1 événement par chasseur actif identifié (actifs identifiés [], avec événement [])
   - OK : aucune recharge relancée trop tôt (ok)
   - OK : t_game croissant, ≤ chrono, phases dans la fenêtre (8 lecture(s) 2.347→11.843 s ; croissant True ; dernier ≤ chrono True ; phases [] (non évaluable))
+- bot · eSJ6w40KEQQ · run 1 : 20 événement(s), 20 à vérifier, durée 64.0 s, limites : bornes-incertaines, chasseurs-inconnus, recharges-entamees : 5
+  - OK : durée ≥ chrono − 0,5 s (durée 64.0 s, chrono 11.96 s (×5.4))
+  - NON ÉVALUABLE : fin avant la composition (fin 69.5 s, composition None s)
+  - OK : ≥ 1 événement SJW (5 événement(s))
+  - NON ÉVALUABLE : ≥ 1 événement par chasseur actif identifié (actifs identifiés [], avec événement [])
+  - OK : aucune recharge relancée trop tôt (ok)
+  - ÉCHEC : t_game croissant, ≤ chrono, phases dans la fenêtre (15 lecture(s) 2.7→9.587 s ; croissant False ; dernier ≤ chrono True ; phases [] (non évaluable))
 - bot · jTTPR9mcSII · run 1 : 7 événement(s), 7 à vérifier, durée 23.0 s, limites : bornes-incertaines, chasseurs-inconnus, recharges-entamees : 2
   - OK : durée ≥ chrono − 0,5 s (durée 23.0 s, chrono 11.0 s (×2.1))
   - NON ÉVALUABLE : fin avant la composition (fin 23.0 s, composition None s)

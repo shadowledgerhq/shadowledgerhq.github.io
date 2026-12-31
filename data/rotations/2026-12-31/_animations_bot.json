@@ -40,5 +40,38 @@
         }
       ]
     }
+  },
+  "eSJ6w40KEQQ": {
+    "version": 1,
+    "confidence": "a_verifier",
+    "methode": "baisse des autres boutons",
+    "runs": {
+      "1": [
+        {
+          "t": 9.0,
+          "hunter": "inconnu",
+          "slot": "skill_2",
+          "t_appui": 8.3,
+          "anim_fin": 11.0,
+          "anim_s": 2.7
+        },
+        {
+          "t": 19.5,
+          "hunter": "sjw",
+          "slot": "sjw_skill_2",
+          "t_appui": 19.5,
+          "anim_fin": 22.5,
+          "anim_s": 3.0
+        },
+        {
+          "t": 57.0,
+          "hunter": "sjw",
+          "slot": "sjw_skill_2",
+          "t_appui": 57.1,
+          "anim_fin": null,
+          "anim_s": null
+        }
+      ]
+    }
   }
 }
