@@ -2,10 +2,10 @@
 
 **À corriger :** pc perso : YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 3 v ; pc lycée : YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 3 v ; pc boulot : YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 3 v
 
-_Mis à jour le 31/12 09:09 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 31/12 10:26 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
-- Dernière activité : 31/12 08:01 (il y a 68 min)
+- Dernière activité : 31/12 08:01 (il y a 2 h)
 - Prochain passage attendu : 31/12 16:00 (Paris)
 - Dernier passage : début 31/12 08:01, fin 31/12 08:01 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 0 ; lues 0 — rien lu : file vide (aucune vidéo à lire)
@@ -13,7 +13,7 @@ _Mis à jour le 31/12 09:09 (Paris). Page automatique : ne pas modifier. Guide :
   - YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 3 vidéo(s) par passage, appels YouTube espacés de 420 s
 
 ## pc lycée (renfort)
-- Dernière activité : 31/12 09:05 (il y a 4 min)
+- Dernière activité : 31/12 09:05 (il y a 80 min)
 - Prochain passage attendu : 31/12 11:00 (Paris)
 - Dernier passage : début 31/12 09:00, fin 31/12 09:09 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 6 ; lues 0 ; écartées sans téléchargement 6
@@ -21,10 +21,10 @@ _Mis à jour le 31/12 09:09 (Paris). Page automatique : ne pas modifier. Guide :
   - YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 3 vidéo(s) par passage, appels YouTube espacés de 420 s
 
 ## pc boulot (renfort)
-- Dernière activité : 31/12 08:08 (il y a 61 min)
-- Prochain passage attendu : 31/12 10:00 (Paris)
-- Dernier passage : début 31/12 08:06, fin 31/12 08:28 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 11 ; lues 3
+- Dernière activité : 31/12 10:00 (il y a 25 min)
+- Prochain passage attendu : 31/12 12:00 (Paris)
+- Dernier passage : début 31/12 10:00, fin 31/12 10:25 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 8 ; lues 2 ; écartées sans téléchargement 6
 - Erreurs du dernier passage :
   - YouTube bloque (anti-bot) : régime prudent (anti-bot récent sur le réseau) : 3 vidéo(s) par passage, appels YouTube espacés de 420 s
 
