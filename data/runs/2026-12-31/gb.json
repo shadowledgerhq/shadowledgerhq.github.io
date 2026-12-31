@@ -86,5 +86,49 @@
         "hud_rage_count": 157
       }
     ]
+  },
+  {
+    "run_id": "gb-2026-12-31-vpbEzSgIZIE",
+    "week": "2026-12-31",
+    "mode": "gb",
+    "channel_id": "UCGRy-kFkHOuk5nf5qsuFY5w",
+    "player": "HS Retro Gaming",
+    "channel": "HS Retro Gaming",
+    "video_id": "vpbEzSgIZIE",
+    "video_ids": [
+      "vpbEzSgIZIE"
+    ],
+    "published_at": "2026-12-31T18:00:05+01:00",
+    "lang": "en-US",
+    "score": {
+      "total": 35,
+      "runs": [
+        35
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "écart OCR zone/image : player_score; final_score relu par gabarits de chiffres; rage_count relu par gabarits de chiffres; lecture fusionnée (5 images); contrôle sans Hunter Rank; une seule run; à vérifier : élément de la run non identifié; à vérifier : 2 runs annoncées, 1 seule lue (titre : Vent / Eau)",
+    "runs_detail": [
+      {
+        "video_id": "vpbEzSgIZIE",
+        "published_at": "2026-12-31T18:00:05+01:00",
+        "t": 237.5,
+        "stage": "Queen Ant",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 9235261320,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 3,
+        "element": null,
+        "element_source": null,
+        "hud_rage_count": 24
+      }
+    ]
   }
 ]
