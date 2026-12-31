@@ -1,5 +1,67 @@
 [
   {
+    "run_id": "gb-2026-12-31-p6DeRnaT9u8",
+    "week": "2026-12-31",
+    "mode": "gb",
+    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
+    "player": "RaidenShadow",
+    "channel": "RaidenShadow",
+    "video_id": "p6DeRnaT9u8",
+    "video_ids": [
+      "p6DeRnaT9u8",
+      "0MTz2WhMqyE"
+    ],
+    "published_at": "2026-12-31T02:35:54+01:00",
+    "lang": "pt-BR",
+    "score": {
+      "total": 359,
+      "runs": [
+        180,
+        179
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 1,
+    "notes": "publiée juste après le reset : semaine précédente ?; écart OCR zone/image : rage_count; rage_count relu par gabarits de chiffres; chasseurs reconnus : 3/6; chasseurs reconnus : 4/6; somme exacte par gabarits de chiffres : Final Score 27411476960365 (1 combinaison exacte); lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 180); RC rejeté du vote (hors courbe dégâts, attendu ≈ 179) : 173; chasseurs reconnus : 2/6; somme exacte par gabarits de chiffres : Final Score 26096433460268 (1 combinaison exacte); lecture fusionnée (5 images); RC cohérent avec les dégâts (attendu ≈ 179); élément associé titre + chasseurs",
+    "runs_detail": [
+      {
+        "video_id": "p6DeRnaT9u8",
+        "published_at": "2026-12-31T02:35:54+01:00",
+        "t": 228,
+        "stage": "Hormiga reina",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 27411476960365,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 4,
+        "element": "dark",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 157
+      },
+      {
+        "video_id": "0MTz2WhMqyE",
+        "published_at": "2026-12-31T15:09:27+01:00",
+        "t": 232,
+        "stage": "Hormiga reina",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 26096433460268,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 5,
+        "element": "fire",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 156
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-31-IgTmX7I70Go",
     "week": "2026-12-31",
     "mode": "gb",
@@ -22,7 +84,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 1,
+    "rank": 2,
     "notes": "écart OCR zone/image : player_score; écart OCR zone/image : rage_count; final_score relu par gabarits de chiffres; écart OCR zone/image : final_score; RC rejeté du vote (inférieur au RC du HUD 182) : 5; Final Score implausible écarté : 5, 945060665881; somme exacte par gabarits de chiffres : Final Score 121113966279465 (1 combinaison exacte); lecture fusionnée (16 images); RC cohérent avec les dégâts (attendu ≈ 207); groupes inconnus : 2e run non additionnée (205, hbHafk_oVF8); une seule run",
     "runs_detail": [
       {
@@ -40,50 +102,6 @@
         "element": "fire",
         "element_source": "titre+ecran",
         "hud_rage_count": 183
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-31-p6DeRnaT9u8",
-    "week": "2026-12-31",
-    "mode": "gb",
-    "channel_id": "UCek52UDOpFxyg8a62k3sbHQ",
-    "player": "RaidenShadow",
-    "channel": "RaidenShadow",
-    "video_id": "p6DeRnaT9u8",
-    "video_ids": [
-      "p6DeRnaT9u8"
-    ],
-    "published_at": "2026-12-31T02:35:54+01:00",
-    "lang": "pt-BR",
-    "score": {
-      "total": 180,
-      "runs": [
-        180
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "debut-fin",
-    "exact": true,
-    "confidence": "sur",
-    "rank": 2,
-    "notes": "publiée juste après le reset : semaine précédente ?; écart OCR zone/image : rage_count; rage_count relu par gabarits de chiffres; chasseurs reconnus : 3/6; chasseurs reconnus : 4/6; somme exacte par gabarits de chiffres : Final Score 27411476960365 (1 combinaison exacte); lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 180); une seule run",
-    "runs_detail": [
-      {
-        "video_id": "p6DeRnaT9u8",
-        "published_at": "2026-12-31T02:35:54+01:00",
-        "t": 228,
-        "stage": "Hormiga reina",
-        "team": null,
-        "score_source": "debut-fin",
-        "exact": true,
-        "damage": 27411476960365,
-        "damage_exact": true,
-        "damage_lu": true,
-        "damage_images": 4,
-        "element": "dark",
-        "element_source": "titre+ecran",
-        "hud_rage_count": 157
       }
     ]
   },
