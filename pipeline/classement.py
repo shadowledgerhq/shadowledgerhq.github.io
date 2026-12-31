@@ -210,7 +210,7 @@ def _choisir_poc(runs, mode="poc"):
 
 
 def choisir_runs(runs, mode):
-    if mode in ("bot", "hotm"):
+    if mode in ("bot", "hotm", "boi"):      # une seule performance par joueur : la meilleure de la semaine
         return [_meilleur(runs, mode)], True
     return _choisir_poc(runs, mode)  # POC : une run par équipe ; GB (v5) : une run par groupe
 
@@ -274,6 +274,32 @@ def bot_meilleur_non_confirme(run, lectures):
                 and l["score"] < run["score"] and len(ph) == 3 and all(b > a for a, b in zip(ph, ph[1:])) and ph[-1] == l["score"]
                 and isinstance(pt, (int, float)) and 0 <= pt - int(ph[-1]) <= 1)
     return min((l for l in lectures if plausible(l)), key=lambda l: l["score"], default=None)
+
+
+NOTE_ANNONCE = "meilleure performance annoncée par une autre vidéo pas encore lue : "
+
+
+def meilleur_annonce_non_lu(runs_j, choix):
+    """31/12 (Alexis, LIT / Ahmad) : un joueur republie dans la semaine pour améliorer son score. Meilleure performance annoncée (titre,
+    description, miniature) par une AUTRE vidéo pas encore lue à l'écran (aucune run exacte) : la ligne ne peut pas être « sûre » sur
+    l'ancien score. Une vidéo déjà lue n'est pas concernée (l'écran prime sur le titre). GB : même élément que la run retenue (sinon la
+    meilleure), et moins de 1,5 fois son RC (au-delà : total de 2 runs). BOT : au moins 1 s de mieux (titres arrondis)."""
+    mode = choix[0]["mode"]
+    if mode not in ("gb", "bot"):
+        return None
+    lues = {r["video_id"] for r in runs_j if r["exact"]} | {r["video_id"] for r in choix}
+
+    def mieux(r):
+        if r["video_id"] in lues or r["exact"] or not isinstance(r.get("score"), (int, float)) or not r["score"]:
+            return False
+        if mode == "bot":
+            return r["score"] <= _meilleur(choix, mode)["score"] - 1
+        memes = [c for c in choix if r.get("element") and c.get("element") == r["element"]]
+        ref = max(c["score"] for c in (memes or choix))
+        return ref < r["score"] < 1.5 * ref
+
+    cand = [r for r in runs_j if mieux(r)]
+    return _meilleur(cand, mode) if cand else None
 
 
 def _autre_results(r, exactes):
@@ -754,6 +780,11 @@ def calculer(week, d=None, config=None, horloge=None):
                 if mieux:
                     sur = False
                     notes.append(f"meilleur temps vu à l'écran mais non confirmé : {mieux['score']} ({mieux['video_id']})")
+            annonce = meilleur_annonce_non_lu(runs_j, choix) if choix and not ligne_validee(choix) else None
+            if annonce:
+                sur = False
+                notes.append(f"à vérifier : {NOTE_ANNONCE}{annonce['score']} ({annonce['video_id']})")
+                a_relire[annonce["video_id"]] = f"{NOTE_ANNONCE}{annonce['score']}"
             if choix and choix[0]["mode"] == "gb" and not ligne_validee(choix):      # 23/12 : 1 ou 2 runs ? Toute contradiction est signalée, jamais tue
                 contradictions = nb_runs.controler(choix, videos_semaine, lectures_semaine, config)
                 if contradictions:
