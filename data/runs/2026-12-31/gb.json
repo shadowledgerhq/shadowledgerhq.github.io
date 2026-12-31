@@ -1,5 +1,49 @@
 [
   {
+    "run_id": "gb-2026-12-31-IgTmX7I70Go",
+    "week": "2026-12-31",
+    "mode": "gb",
+    "channel_id": "UCuKvtm3f62VN1_katl-WtsA",
+    "player": "Ahmad1195",
+    "channel": "Ahmad1195",
+    "video_id": "IgTmX7I70Go",
+    "video_ids": [
+      "IgTmX7I70Go"
+    ],
+    "published_at": "2026-12-31T16:52:55+01:00",
+    "lang": "en",
+    "score": {
+      "total": 207,
+      "runs": [
+        207
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 1,
+    "notes": "écart OCR zone/image : player_score; écart OCR zone/image : rage_count; final_score relu par gabarits de chiffres; écart OCR zone/image : final_score; RC rejeté du vote (inférieur au RC du HUD 182) : 5; Final Score implausible écarté : 5, 945060665881; somme exacte par gabarits de chiffres : Final Score 121113966279465 (1 combinaison exacte); lecture fusionnée (16 images); RC cohérent avec les dégâts (attendu ≈ 207); groupes inconnus : 2e run non additionnée (205, hbHafk_oVF8); une seule run",
+    "runs_detail": [
+      {
+        "video_id": "IgTmX7I70Go",
+        "published_at": "2026-12-31T16:52:55+01:00",
+        "t": 220,
+        "stage": "Queen Ant",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 121113966279465,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 11,
+        "element": "fire",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 183
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-31-p6DeRnaT9u8",
     "week": "2026-12-31",
     "mode": "gb",
@@ -22,8 +66,8 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 1,
-    "notes": "publiée juste après le reset : semaine précédente ?; écart OCR zone/image : rage_count; rage_count relu par gabarits de chiffres; chasseurs reconnus : 3/6; chasseurs reconnus : 4/6; somme exacte par gabarits de chiffres : Final Score 27411476960365 (1 combinaison exacte); lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 180); une seule run; boss non contrôlé",
+    "rank": 2,
+    "notes": "publiée juste après le reset : semaine précédente ?; écart OCR zone/image : rage_count; rage_count relu par gabarits de chiffres; chasseurs reconnus : 3/6; chasseurs reconnus : 4/6; somme exacte par gabarits de chiffres : Final Score 27411476960365 (1 combinaison exacte); lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 180); une seule run",
     "runs_detail": [
       {
         "video_id": "p6DeRnaT9u8",
@@ -40,50 +84,6 @@
         "element": "dark",
         "element_source": "titre+ecran",
         "hud_rage_count": 157
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-31-hbHafk_oVF8",
-    "week": "2026-12-31",
-    "mode": "gb",
-    "channel_id": "UCuKvtm3f62VN1_katl-WtsA",
-    "player": "Ahmad1195",
-    "channel": "Ahmad1195",
-    "video_id": "hbHafk_oVF8",
-    "video_ids": [
-      "hbHafk_oVF8"
-    ],
-    "published_at": "2026-12-31T09:46:46+01:00",
-    "lang": "en",
-    "score": {
-      "total": 205,
-      "runs": [
-        205
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "debut-fin",
-    "exact": true,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "écart OCR zone/image : player_score; écart OCR zone/image : rage_count; final_score relu par gabarits de chiffres; écart OCR zone/image : final_score; somme exacte par gabarits de chiffres : Final Score 110280748018999 (2 combinaisons exactes); lecture fusionnée (11 images); RC cohérent avec les dégâts (attendu ≈ 205); une seule run; à vérifier : meilleure performance annoncée par une autre vidéo pas encore lue : 207 (IgTmX7I70Go); boss non contrôlé",
-    "runs_detail": [
-      {
-        "video_id": "hbHafk_oVF8",
-        "published_at": "2026-12-31T09:46:46+01:00",
-        "t": 219,
-        "stage": "Queen Ant",
-        "team": null,
-        "score_source": "debut-fin",
-        "exact": true,
-        "damage": 110280748018999,
-        "damage_exact": true,
-        "damage_lu": true,
-        "damage_images": 11,
-        "element": "fire",
-        "element_source": "titre+ecran",
-        "hud_rage_count": 181
       }
     ]
   }
