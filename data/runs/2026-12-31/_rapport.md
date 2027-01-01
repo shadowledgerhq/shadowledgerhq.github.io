@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-31 — passage classement — 2027-01-01 08:02 (Paris)
+# Rapport — semaine 2026-12-31 — passage classement — 2027-01-01 08:03 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -16,7 +16,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : p6DeRnaT9u8 · RaidenShadow · Results lu (203-283 s) · 180 RC sûr · dark
 - Résumé GB : hbHafk_oVF8 · Ahmad1195 · Results lu (220-279 s) · 205 RC sûr · fire
 
-- Semaine : 13 en cours (dont 10 pour le PC), 22 terminée(s), 32 rejetée(s)
+- Semaine : 12 en cours (dont 9 pour le PC), 22 terminée(s), 33 rejetée(s)
 - Classements : boi-hunter 1, boi-sjw 3, bot 10, gb 4, poc 1
 
 ## À vérifier (7)
