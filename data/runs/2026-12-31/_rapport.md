@@ -1,19 +1,16 @@
-# Rapport — semaine 2026-12-31 — passage classement — 2027-01-01 15:09 (Paris)
+# Rapport — semaine 2026-12-31 — passage pc-daily — 2027-01-01 16:00 (Paris)
 
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
-
-## Passage pc-daily — 2027-01-01 08:00 (Paris)
-
-- Top 10 couvert : non (10 vidéos candidates au top 10 restantes)
+- Top 10 couvert : non (9 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
-- Vidéos traitées ce passage : 1 · en_cours restantes : 14 (dont 11 à traiter par le PC)
+- Vidéos traitées ce passage : 0 · en_cours restantes : 18 (dont 13 à traiter par le PC)
 - Erreurs bloquantes : aucune
-- Lancement : planificateur
-- Durée du passage : 11 min
+- Lancement : manuel
+- Durée du passage : 0 min
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
-- Sous-titres en attente : 11 avant la règle → 0 après (11 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
-- Conflit git résolu automatiquement
+- Sous-titres en attente : 1 avant la règle → 0 après (1 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Résumé GB : ujes8jJIOXM · ZORO · aucun Results lu · 195 RC sûr · fire
+- Résumé GB : yjTj0BfAGcU · aucun Results lu · pas classée
 
 - Semaine : 18 en cours (dont 13 pour le PC), 26 terminée(s), 53 rejetée(s)
 - Classements : boi-hunter 1, boi-inconnu 1, boi-sjw 3, bot 12, gb 6, poc 1
@@ -42,4 +39,4 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- 18 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
