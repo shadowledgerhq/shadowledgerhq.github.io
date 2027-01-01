@@ -1,36 +1,36 @@
 {
   "spec": 20,
-  "run_id": "bot-2026-12-31-V5XCWCb-b2Y",
+  "run_id": "gb-2026-12-31-_STIgABlzuA",
   "run_index": 1,
   "week": "2026-12-31",
-  "mode": "bot",
+  "mode": "gb",
   "gate": null,
   "hunter_mode": null,
-  "rank": null,
-  "line_provisional": true,
-  "provisional_rank": 10,
-  "player": "Killerjaddo Gaming ",
-  "channel_id": "UCc2X1EmQtGSLIqte89PHkXQ",
-  "video_id": "V5XCWCb-b2Y",
-  "t_result": null,
+  "rank": 3,
+  "line_provisional": false,
+  "provisional_rank": null,
+  "player": "Monarch_gaming",
+  "channel_id": "UCLBx-NBC7vowYI4SpFjX-Cw",
+  "video_id": "_STIgABlzuA",
+  "t_result": 253,
   "t_composition": null,
   "team": null,
-  "element": null,
+  "element": "dark",
   "rules": {
     "week": "2026-12-31",
     "sjw": true,
     "sjw_skills": null,
     "blessings": null,
-    "shadows": true,
-    "successor": null
+    "shadows": null,
+    "successor": true
   },
   "status": "pas_de_build",
-  "confidence": "a_verifier",
+  "confidence": "sur",
   "sjw": null,
   "hunters": [
     {
       "position": 1,
-      "team_slot": null,
+      "team_slot": "A1",
       "id": null,
       "weapon": {
         "id": null,
@@ -99,7 +99,7 @@
     },
     {
       "position": 2,
-      "team_slot": null,
+      "team_slot": "A2",
       "id": null,
       "weapon": {
         "id": null,
@@ -168,7 +168,214 @@
     },
     {
       "position": 3,
-      "team_slot": null,
+      "team_slot": "A3",
+      "id": null,
+      "weapon": {
+        "id": null,
+        "level": null
+      },
+      "artifacts": [
+        {
+          "slot": "helmet",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "chestplate",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "gloves",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "boots",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "necklace",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "bracelet",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "ring",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "earrings",
+          "set_id": null,
+          "level": null
+        }
+      ],
+      "cores": [
+        {
+          "slot": "mind",
+          "id": null,
+          "level": null
+        },
+        {
+          "slot": "body",
+          "id": null,
+          "level": null
+        },
+        {
+          "slot": "spirit",
+          "id": null,
+          "level": null
+        }
+      ],
+      "stats": {}
+    },
+    {
+      "position": 4,
+      "team_slot": "B1",
+      "id": null,
+      "weapon": {
+        "id": null,
+        "level": null
+      },
+      "artifacts": [
+        {
+          "slot": "helmet",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "chestplate",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "gloves",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "boots",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "necklace",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "bracelet",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "ring",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "earrings",
+          "set_id": null,
+          "level": null
+        }
+      ],
+      "cores": [
+        {
+          "slot": "mind",
+          "id": null,
+          "level": null
+        },
+        {
+          "slot": "body",
+          "id": null,
+          "level": null
+        },
+        {
+          "slot": "spirit",
+          "id": null,
+          "level": null
+        }
+      ],
+      "stats": {}
+    },
+    {
+      "position": 5,
+      "team_slot": "B2",
+      "id": null,
+      "weapon": {
+        "id": null,
+        "level": null
+      },
+      "artifacts": [
+        {
+          "slot": "helmet",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "chestplate",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "gloves",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "boots",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "necklace",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "bracelet",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "ring",
+          "set_id": null,
+          "level": null
+        },
+        {
+          "slot": "earrings",
+          "set_id": null,
+          "level": null
+        }
+      ],
+      "cores": [
+        {
+          "slot": "mind",
+          "id": null,
+          "level": null
+        },
+        {
+          "slot": "body",
+          "id": null,
+          "level": null
+        },
+        {
+          "slot": "spirit",
+          "id": null,
+          "level": null
+        }
+      ],
+      "stats": {}
+    },
+    {
+      "position": 6,
+      "team_slot": "B3",
       "id": null,
       "weapon": {
         "id": null,
@@ -239,7 +446,10 @@
   "set_bonuses": {
     "hunter_1": [],
     "hunter_2": [],
-    "hunter_3": []
+    "hunter_3": [],
+    "hunter_4": [],
+    "hunter_5": [],
+    "hunter_6": []
   },
   "shadows": [
     {
@@ -276,19 +486,19 @@
     "artifacts": false,
     "cores": false,
     "stats": null,
-    "shadows": false,
-    "successor": null,
+    "shadows": null,
+    "successor": false,
     "subjugation_support": null,
     "successor_stats": null,
     "statues": null,
     "gems": null
   },
   "counts": {
-    "hunters": "0/3",
-    "weapons": "0/3",
-    "artifacts": "0/24",
-    "cores": "0/9",
-    "stats": "0/45",
+    "hunters": "0/6",
+    "weapons": "0/6",
+    "artifacts": "0/48",
+    "cores": "0/18",
+    "stats": "0/90",
     "shadows": "0/3"
   },
   "found_at": {},
@@ -306,18 +516,18 @@
     "artifacts": true,
     "cores": true,
     "stats": "fac",
-    "shadows": true,
-    "successor": "fac"
+    "shadows": "fac",
+    "successor": true
   },
   "plafonds": [],
   "erreurs": [],
-  "notes": "ligne non classée (score provisoire); images bot/personnages absentes; images bot/artefacts absentes; images bot/competences absentes; images bot/benedictions absentes; images bot/noyaux absentes; composition non filmée; images de composition non disponibles",
+  "notes": "images gb/personnages absentes; images gb/artefacts absentes; images gb/competences absentes; images gb/benedictions absentes; zones gb/noyaux non définies; composition non filmée; images de composition non disponibles",
   "sources": [
     {
       "type": "video",
-      "video_id": "V5XCWCb-b2Y",
+      "video_id": "_STIgABlzuA",
       "t": null
     }
   ],
-  "dossier": "bot"
+  "dossier": "gb"
 }
