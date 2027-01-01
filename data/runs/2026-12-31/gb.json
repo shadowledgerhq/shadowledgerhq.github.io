@@ -173,7 +173,7 @@
     "exact": true,
     "confidence": "sur",
     "rank": 4,
-    "notes": "écart OCR zone/image : player_score; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; RC rejeté du vote (inférieur au RC du HUD 155) : 7; écart OCR zone/image : rage_count; somme exacte par gabarits de chiffres : Final Score 23861535204294 (8 combinaisons exactes); lecture fusionnée (7 images); RC cohérent avec les dégâts (attendu ≈ 178); une seule run",
+    "notes": "écart OCR zone/image : player_score; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; RC rejeté du vote (inférieur au RC du HUD 155) : 7; écart OCR zone/image : rage_count; somme exacte par gabarits de chiffres : Final Score 23861535204294 (8 combinaisons exactes); lecture fusionnée (7 images); RC cohérent avec les dégâts (attendu ≈ 177); une seule run",
     "runs_detail": [
       {
         "video_id": "_STIgABlzuA",
@@ -209,29 +209,48 @@
     "score": {
       "total": 412,
       "runs": [
-        412
+        215,
+        197
       ],
       "unit": "rage_count"
     },
-    "score_source": "titre",
+    "score_source": "debut-fin",
     "exact": false,
     "confidence": "a_verifier",
     "rank": null,
-    "notes": "score provisoire (titre) : 412 RC; une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (titre : 412 RC ; chapitres : Ténèbres / Feu ; titre : Ténèbres / Feu)",
+    "notes": "écart OCR zone/image : rage_count; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; chasseurs reconnus : 2/6; écart OCR zone/image : player_score; chasseurs reconnus : 3/6; somme exacte par gabarits de chiffres : Final Score 178080297059993 (1 combinaison exacte); lecture fusionnée (10 images); RC cohérent avec les dégâts (attendu ≈ 215); groupe 1 d'après le Personal Record (RC égal); écart OCR zone/image : final_score; lecture fusionnée (2 images); conflit de lecture : hunter_rank_3; RC cohérent avec les dégâts (attendu ≈ 197); groupe 2 d'après le Personal Record (RC égal)",
     "runs_detail": [
       {
         "video_id": "ZT83nzdVPpw",
         "published_at": "2027-01-01T13:36:34+01:00",
-        "t": null,
-        "stage": null,
-        "team": null,
-        "score_source": "titre",
+        "t": 527,
+        "stage": "Queen Ant",
+        "team": 1,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 178080297059993,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 8,
+        "element": "dark",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 189
+      },
+      {
+        "video_id": "ZT83nzdVPpw",
+        "published_at": "2027-01-01T13:36:34+01:00",
+        "t": 248,
+        "stage": "Queen Ant",
+        "team": 2,
+        "score_source": "debut-fin",
         "exact": false,
-        "damage": null,
-        "damage_exact": null,
-        "damage_lu": false,
-        "element": null,
-        "element_source": null
+        "damage": 72242341040219,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 2,
+        "element": "fire",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 172
       }
     ]
   },

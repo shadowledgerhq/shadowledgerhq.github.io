@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-31 — passage classement — 2027-01-01 16:17 (Paris)
+# Rapport — semaine 2026-12-31 — passage classement — 2027-01-01 16:33 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -16,14 +16,14 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : ujes8jJIOXM · ZORO · aucun Results lu · 195 RC sûr · fire
 - Résumé GB : yjTj0BfAGcU · aucun Results lu · pas classée
 
-- Semaine : 14 en cours (dont 9 pour le PC), 28 terminée(s), 55 rejetée(s)
+- Semaine : 13 en cours (dont 8 pour le PC), 29 terminée(s), 55 rejetée(s)
 - Classements : boi-hunter 1, boi-inconnu 1, boi-sjw 3, bot 12, gb 6, poc 1
 
 ## À vérifier (10)
 - bot · Rudik Alex · 17.343 · mU_dyfYgkBw · score provisoire (description) : 17.343s; boss non contrôlé
 - bot · Raksefon · 17.0 · LQ4DMp4oAB8 · score provisoire (description) : 17 sec; chrono incomplet : rang prudent; boss non contrôlé
 - bot · Killerjaddo Gaming  · 167.795 · V5XCWCb-b2Y · score provisoire (description) : 02:47.795; titre arrondi : 02:47; boss non contrôlé
-- gb · Arise Nexus · 412 · ZT83nzdVPpw · score provisoire (titre) : 412 RC; une seule run trouvée; à vérifier : 2 runs annoncées, 1 seule lue (titre : 412 RC ; chapitres : Ténèbres / Feu ; titre : Ténèbres / Feu)
+- gb · Arise Nexus · 412 · ZT83nzdVPpw · écart OCR zone/image : rage_count; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; chasseurs reconnus : 2/6; écart OCR zone/image : player_score; chasseurs reconnus : 3/6; somme exacte par gabarits de chiffres : Final Score 178080297059993 (1 combinaison exacte); lecture fusionnée (10 images); RC cohérent avec les dégâts (attendu ≈ 215); groupe 1 d'après le Personal Record (RC égal); écart OCR zone/image : final_score; lecture fusionnée (2 images); conflit de lecture : hunter_rank_3; RC cohérent avec les dégâts (attendu ≈ 197); groupe 2 d'après le Personal Record (RC égal)
 - gb · HS Retro Gaming · 35 · vpbEzSgIZIE · écart OCR zone/image : player_score; final_score relu par gabarits de chiffres; rage_count relu par gabarits de chiffres; lecture fusionnée (6 images); contrôle sans Hunter Rank; une seule run; à vérifier : élément de la run non identifié; à vérifier : 2 runs annoncées, 1 seule lue (titre : Vent / Eau)
 - boi-sjw · 𐐂露依Rui ルイ 𐐚 · 33 · m-PY4B_i8Nw · score provisoire (titre) : round 33
 - boi-sjw · T · None · kuTE0PnwZYA · round non écrit dans le titre
