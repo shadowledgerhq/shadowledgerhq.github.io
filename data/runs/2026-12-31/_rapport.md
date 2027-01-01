@@ -1,25 +1,25 @@
-# Rapport — semaine 2026-12-31 — passage classement — 2027-01-01 15:09 (Paris)
+# Rapport — semaine 2026-12-31 — passage classement — 2027-01-01 16:17 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
-## Passage pc-daily — 2027-01-01 08:00 (Paris)
+## Passage pc-daily — 2027-01-01 16:00 (Paris)
 
-- Top 10 couvert : non (10 vidéos candidates au top 10 restantes)
+- Top 10 couvert : non (7 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
-- Vidéos traitées ce passage : 1 · en_cours restantes : 14 (dont 11 à traiter par le PC)
+- Vidéos traitées ce passage : 2 · en_cours restantes : 14 (dont 9 à traiter par le PC)
 - Erreurs bloquantes : aucune
 - Lancement : planificateur
 - Durée du passage : 11 min
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
-- Sous-titres en attente : 11 avant la règle → 0 après (11 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
-- Conflit git résolu automatiquement
+- Sous-titres en attente : 12 avant la règle → 1 après (12 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Résumé GB : ujes8jJIOXM · ZORO · aucun Results lu · 195 RC sûr · fire
+- Résumé GB : yjTj0BfAGcU · aucun Results lu · pas classée
 
-- Semaine : 18 en cours (dont 13 pour le PC), 26 terminée(s), 53 rejetée(s)
+- Semaine : 14 en cours (dont 9 pour le PC), 28 terminée(s), 55 rejetée(s)
 - Classements : boi-hunter 1, boi-inconnu 1, boi-sjw 3, bot 12, gb 6, poc 1
 
-## À vérifier (11)
-- bot · 리히온 · 13.0 · JSCXpEy0HQA · score provisoire (titre) : 13초; chrono incomplet : rang prudent; boss non contrôlé
+## À vérifier (10)
 - bot · Rudik Alex · 17.343 · mU_dyfYgkBw · score provisoire (description) : 17.343s; boss non contrôlé
 - bot · Raksefon · 17.0 · LQ4DMp4oAB8 · score provisoire (description) : 17 sec; chrono incomplet : rang prudent; boss non contrôlé
 - bot · Killerjaddo Gaming  · 167.795 · V5XCWCb-b2Y · score provisoire (description) : 02:47.795; titre arrondi : 02:47; boss non contrôlé
