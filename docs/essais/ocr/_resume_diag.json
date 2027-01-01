@@ -1,17 +1,15 @@
 {
  "semaine": "2026-12-31",
  "alertes": [
-  "9 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
-  "filtre avant téléchargement : 2 vidéo(s) sans mode ni score rejetée(s) sans téléchargement (29F0G2wReeg, CW1lVSwzOU0)",
-  "14 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])"
+  "1 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)"
  ],
  "lectures": [
   {
-   "video_id": "JSCXpEy0HQA",
-   "channel_id": "UCXTmMgefIJnkOksH7acBrXQ",
-   "channel_title": "리히온",
-   "published_at": "2027-01-01T10:34:35Z",
-   "lang": "ko",
+   "video_id": "eJwv1dR4_-Y",
+   "channel_id": "UCyTU8kbUMk8QjPdQjPhMD9w",
+   "channel_title": "not rimuru play",
+   "published_at": "2027-01-01T10:30:20Z",
+   "lang": "en",
    "mode": "bot",
    "regles": 22,
    "bot_season_week": null,
@@ -19,44 +17,38 @@
    "damage": null,
    "gate": null,
    "hunter_mode": null,
-   "t": 485,
+   "t": 50,
    "stage": null,
    "team": null,
-   "score": 13.576,
+   "score": 34.312,
    "score_source": "debut-fin",
    "exact": true,
    "confidence": "sur",
    "detail": {
     "phases": [
-     4.671,
-     7.24,
-     13.576
+     7.479,
+     19.013,
+     34.312
     ],
-    "play_time": 13,
-    "armes_sjw_vides": true,
+    "play_time": 34,
     "v27": true,
     "v27_sur": true,
     "par_t": [
-     485,
-     487,
-     489,
-     491,
-     493,
-     495,
-     497
+     50,
+     51,
+     52
     ]
    },
    "notes": [
-    "boss non contrôlé",
-    "écart titre/écran : titre 13.0"
+    "boss non contrôlé"
    ]
   }
  ],
  "processed": {
-  "JSCXpEy0HQA": {
+  "eJwv1dR4_-Y": {
    "week": "2026-12-31",
-   "channel_id": "UCXTmMgefIJnkOksH7acBrXQ",
-   "published_at": "2027-01-01T10:34:35Z",
+   "channel_id": "UCyTU8kbUMk8QjPdQjPhMD9w",
+   "published_at": "2027-01-01T10:30:20Z",
    "first_seen": "2027-01-01",
    "updated_at": "2027-01-01",
    "last_tri": 3,
@@ -67,15 +59,16 @@
    "pc_needed": false,
    "regles": 22,
    "pc": {
-    "sous_titres": "inutile",
     "tri2": "fait",
     "image_taille": [
      1920,
-     1080
+     876
     ],
     "ecran_jeu": true,
     "hud_suite": [],
-    "bot_suite": [],
+    "bot_suite": [
+     51
+    ],
     "palier_suite": [],
     "results_lus": [],
     "hud_amont": [],
@@ -86,13 +79,14 @@
   }
  },
  "fichiers_logs_ocr": [
-  "JSCXpEy0HQA_tri3_485_bot.txt",
-  "JSCXpEy0HQA_tri3_487_bot.txt",
-  "JSCXpEy0HQA_tri3_489_bot.txt",
-  "JSCXpEy0HQA_tri3_491_bot.txt",
-  "JSCXpEy0HQA_tri3_493_bot.txt",
-  "JSCXpEy0HQA_tri3_495_bot.txt",
-  "JSCXpEy0HQA_tri3_497_bot.txt"
+  "eJwv1dR4_-Y_recherche_50_bot.txt",
+  "eJwv1dR4_-Y_recherche_51_bot.txt",
+  "eJwv1dR4_-Y_recherche_52_bot.txt",
+  "eJwv1dR4_-Y_tri3_51_bot.txt"
  ],
- "textes_recherche": {}
+ "textes_recherche": {
+  "eJwv1dR4_-Y_recherche_50_bot.txt": "é J fi a” Episy Time 00:34\nThe Gatekeeper of Hell, Cerberus Ny Wey)\nwe\nPhase 1 00:07.473 G & a i\n< agi Ng i] Z\nPhase 2 00:19.013 Ll —_\n& f 7 ‘ 4\n| Z__> ¥ .\n\nPhase 3 034.312 4 /Q i7- mL: ‘3\n\na 7 =\n\nRimuru hd ORF\n",
+  "eJwv1dR4_-Y_recherche_51_bot.txt": "é F] - - Sérisy Time 00:34\nThe Gatekeeper of Hell, Cerberus ‘ us a\ndf\n= »\nPhase 1 00:07.479 by /\nPhase 2 00:19.013 , LD —_—_\ny GZ <i\nPhase 3 Die J ) = Y my, A\nA i Ne” NP ae\n",
+  "eJwv1dR4_-Y_recherche_52_bot.txt": "& 44 > ja * @ play Time 00:34\nDer of jell>Cerberus “tay / bal * Ps\nThe Gatekeeper of Hell, Cerberus : is a\nPhase 1 00:07.479 “ee 9 a\nPhase 2 00:19.013 yy y 7 F & ee\ni te Pi\nPhase 3 fam J o> |» ae\nNS Me -\n© © 3630 Bie\nqoj22% Renae Ph\nlore Sak “hae\n"
+ }
 }
