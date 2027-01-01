@@ -2,7 +2,7 @@
 
 **Tout va bien.**
 
-_Mis à jour le 01/01 14:01 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 01/01 14:58 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
 - Dernière activité : 01/01 08:00 (il y a 6 h)
@@ -12,14 +12,14 @@ _Mis à jour le 01/01 14:01 (Paris). Page automatique : ne pas modifier. Guide :
 - Erreurs du dernier passage : aucune
 
 ## pc lycée (renfort)
-- Dernière activité : 01/01 13:05 (il y a 55 min)
+- Dernière activité : 01/01 13:05 (il y a 112 min)
 - Prochain passage attendu : 01/01 15:00 (Paris)
 - Dernier passage : début 01/01 13:00, fin 01/01 13:05 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 0 ; lues 0 — rien lu : file vide (aucune vidéo à lire)
 - Erreurs du dernier passage : aucune
 
 ## pc boulot (renfort)
-- Dernière activité : 01/01 14:00 (il y a 0 min)
+- Dernière activité : 01/01 14:00 (il y a 57 min)
 - Prochain passage attendu : 01/01 16:00 (Paris)
 - Dernier passage : début 01/01 14:00, fin 01/01 14:00 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 0 ; lues 0 — rien lu : file vide (aucune vidéo à lire)
