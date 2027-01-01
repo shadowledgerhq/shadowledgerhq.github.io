@@ -1,4 +1,8 @@
-# Rapport — semaine 2026-12-31 — passage classement — 2027-01-01 16:15 (Paris)
+# Rapport — semaine 2026-12-31 — passage classement — 2027-01-01 16:17 (Paris)
+
+Dernier passage du PC (`_rapport_pc.md`, recopié) :
+
+## Passage pc-daily — 2027-01-01 16:00 (Paris)
 
 - Top 10 couvert : non (7 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
@@ -12,7 +16,7 @@
 - Résumé GB : ujes8jJIOXM · ZORO · aucun Results lu · 195 RC sûr · fire
 - Résumé GB : yjTj0BfAGcU · aucun Results lu · pas classée
 
-- Semaine : 16 en cours (dont 11 pour le PC), 28 terminée(s), 53 rejetée(s)
+- Semaine : 14 en cours (dont 9 pour le PC), 28 terminée(s), 55 rejetée(s)
 - Classements : boi-hunter 1, boi-inconnu 1, boi-sjw 3, bot 12, gb 6, poc 1
 
 ## À vérifier (10)
@@ -38,6 +42,4 @@
 - rien
 
 ## Erreurs et alertes
-- 9 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
-- filtre avant téléchargement : 2 vidéo(s) sans mode ni score rejetée(s) sans téléchargement (29F0G2wReeg, CW1lVSwzOU0)
-- 14 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
+- rien
