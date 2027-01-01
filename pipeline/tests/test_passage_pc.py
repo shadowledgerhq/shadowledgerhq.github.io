@@ -94,7 +94,7 @@ def test_redemarrage_et_reparation_automatiques():
     assert lanceur.index("reparer_depot.bat") < lanceur.index("mettre_a_jour_code.bat")
     assert "diagnostic_arret.ps1\" -Auto" in lanceur
     rep = (pc_dir / "reparer_depot.bat").read_text(encoding="utf-8")
-    for m in ("index.lock", "merge --abort", "rebase --abort", "sauvegarde/avant-reparation"):
+    for m in ("index.lock", "merge --abort", "rebase --abort", "sauvegarde-avant-reparation"):
         assert m in rep, m
     assert "pause" not in rep.lower().split()
     for nom in ("installer_taches.ps1", "installer_reseau.ps1"):

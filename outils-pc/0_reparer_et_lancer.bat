@@ -2,7 +2,7 @@
 rem ======================================================================================================
 rem  0_reparer_et_lancer.bat (07/12/2026) : UN double-clic = depot remis a jour + passage complet.
 rem  - Trouve tout seul le depot (perso, lycee, boulot), meme lance depuis un autre dossier ou un raccourci.
-rem  - Ne perd RIEN : fichiers modifies -> "git stash" ; commits locaux -> branche "sauvegarde/..." ;
+rem  - Ne perd RIEN : fichiers modifies -> "git stash" ; commits locaux -> branche "sauvegarde-..." ;
 rem    fusion ou rebase a moitie fait -> annule (copie dans logs\avant_reparation_*.patch).
 rem  - Recupere origin/main par fetch + merge (pas de rebase), sinon force seulement le CODE (pipeline, outils-pc).
 rem  - Puis : modules Python, passage complet (pc.py daily).
@@ -109,8 +109,8 @@ goto fetch
 :fetch_ok
 git merge-base --is-ancestor HEAD origin/main
 if errorlevel 1 (
-  git branch "sauvegarde/avant-reparation-%STAMP%" HEAD
-  echo Commits locaux sauvegardes dans la branche sauvegarde/avant-reparation-%STAMP%
+  git branch "sauvegarde-avant-reparation-%STAMP%" HEAD
+  echo Commits locaux sauvegardes dans la branche sauvegarde-avant-reparation-%STAMP%
 )
 git merge --no-edit origin/main
 if not errorlevel 1 goto remettre

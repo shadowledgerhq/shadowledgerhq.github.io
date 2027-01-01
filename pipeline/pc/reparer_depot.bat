@@ -1,7 +1,7 @@
 @echo off
 rem 10/12 : auto-reparation SILENCIEUSE du depot, appelee par lancer_pc.bat avant chaque passage planifie (aucune question, aucun pause).
 rem Meme logique que outils-pc\0_reparer_et_lancer.bat (etapes 1-3) : verrou git oublie, fusion/rebase a moitie faits, commits locaux hors main.
-rem Ne perd rien : copie du travail en cours dans logs\avant_reparation_*.patch, commits locaux dans une branche sauvegarde/...
+rem Ne perd rien : copie du travail en cours dans logs\avant_reparation_*.patch, commits locaux dans une branche sauvegarde-...
 cd /d "%~dp0\..\.."
 for /f %%t in ('powershell -NoProfile -Command "Get-Date -Format yyyyMMdd-HHmmss"') do set "STAMP=%%t"
 if not defined STAMP set "STAMP=sansdate"
@@ -21,7 +21,7 @@ git fetch origin main >nul 2>nul
 if errorlevel 1 exit /b 0
 git merge-base --is-ancestor HEAD origin/main
 if errorlevel 1 (
-  git branch "sauvegarde/avant-reparation-%STAMP%" HEAD
-  echo [reparer_depot] commits locaux hors main sauvegardes : branche sauvegarde/avant-reparation-%STAMP%
+  git branch "sauvegarde-avant-reparation-%STAMP%" HEAD
+  echo [reparer_depot] commits locaux hors main sauvegardes : branche sauvegarde-avant-reparation-%STAMP%
 )
 exit /b 0
