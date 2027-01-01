@@ -1,20 +1,21 @@
 {
   "pc": "pc-lycee",
   "role": "renfort",
-  "passage": "2027-01-01T16:00:22Z",
+  "passage": "2027-01-01T18:00:40Z",
   "semaine": "2026-12-31",
   "traitees": 0,
-  "ecartees_sans_mode": 1,
-  "uptime_h": 454.7,
-  "fin": "2027-01-01T16:05:39Z",
-  "passage_paris": "01/01 17:00",
+  "ecartees_sans_mode": 2,
+  "uptime_h": 456.7,
+  "fin": "2027-01-01T18:07:01Z",
+  "passage_paris": "01/01 19:00",
   "alertes": [
-    "disque : 10.7 Go libres (alerte sous 15 Go) ; purge auto : cache vidéos ancien : 1 élément(s), 0.21 Go ; pipeline : 3.0 Go (dont cache vidéos 0.9, journaux 0.7) ; hors dépôt : fichier d'échange 11.2 Go, mises à jour Windows 8.1 Go, Firefox 0.2 Go"
+    "disque : 10.7 Go libres (alerte sous 15 Go) ; purge auto : temp de plus de 7 jours : 2 élément(s), 0.00 Go ; pipeline : 3.0 Go (dont cache vidéos 0.9, journaux 0.7) ; hors dépôt : fichier d'échange 11.2 Go, mises à jour Windows 8.1 Go, Firefox 0.2 Go",
+    "2 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)"
   ],
-  "file_vue": 1,
+  "file_vue": 2,
   "verrouillees": 0,
   "laissees": 0,
   "raison_zero": null,
-  "en_attente_disque": 0,
-  "head": "e8f82d61"
+  "en_attente_disque": 2,
+  "head": "c8fb6d70"
 }
