@@ -45,7 +45,20 @@ $verrou = Join-Path $racine "logs\pc.lock"
 $l.Add("--- logs\pc.lock ---"); if (Test-Path $verrou) { $l.Add((Get-Content $verrou -Raw)) } else { $l.Add("(absent)") }
 $journal = Join-Path $racine "logs\pc.log"
 $l.Add("--- logs\pc.log (120 dernieres lignes) ---")
-if (Test-Path $journal) { Get-Content $journal -Tail 120 -Encoding UTF8 | ForEach-Object { $l.Add($_) } } else { $l.Add("(absent)") }
+# 01/01 : le passage de 00:00 manque etait indiagnosticable (les lignes de git pull remplissaient les 120 dernieres lignes).
+if (Test-Path $journal) {
+  Get-Content $journal -Tail 3000 -Encoding UTF8 | Where-Object { $_ -notmatch '^ (create|delete) mode |^ (rename|rewrite) ' -and $_ -notmatch '^ .+\|\s+(\d+|Bin)' } |
+    Select-Object -Last 120 | ForEach-Object { $l.Add($_) }
+} else { $l.Add("(absent)") }
+$l.Add("--- Lancements de lancer_pc.bat (40 derniers : debuts, refus, erreurs git/python) ---")
+if (Test-Path $journal) {
+  Select-String -Path $journal -Pattern '^===== |Passage refus|^fatal:|^Traceback' -Encoding UTF8 | Select-Object -Last 40 | ForEach-Object { $l.Add($_.Line) }
+}
+$l.Add("--- Historique du Planificateur (ShadowLedger) ---")
+$h = Get-WinEvent -FilterHashtable @{LogName='Microsoft-Windows-TaskScheduler/Operational'; StartTime=(Get-Date).AddDays(-2)} -ErrorAction SilentlyContinue |
+  Where-Object { $_.Message -like '*ShadowLedger*' } | Select-Object -First 40 | Sort-Object TimeCreated
+if ($h) { $h | ForEach-Object { $l.Add("$($_.TimeCreated.ToString('MM-dd HH:mm:ss')) id=$($_.Id) $(($_.Message -split "`n")[0])") } }
+else { $l.Add("(historique desactive ou vide)") }
 # Le depot est public : noms de la machine, du compte et du domaine, et adresses, sont masques.
 $prives = @($env:COMPUTERNAME, $env:USERNAME, $env:USERDOMAIN, $env:USERDNSDOMAIN) | Where-Object { $_ -and $_.Length -ge 3 } | Sort-Object Length -Descending
 $propres = foreach ($ligne in $l) {
