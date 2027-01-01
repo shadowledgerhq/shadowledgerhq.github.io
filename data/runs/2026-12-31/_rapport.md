@@ -1,22 +1,17 @@
-# Rapport — semaine 2026-12-31 — passage classement — 2027-01-01 08:10 (Paris)
+# Rapport — semaine 2026-12-31 — passage pc-daily — 2027-01-01 08:00 (Paris)
 
-Dernier passage du PC (`_rapport_pc.md`, recopié) :
-
-## Passage pc-daily — 2026-12-31 16:00 (Paris)
-
-- Top 10 couvert : non (2 vidéos candidates au top 10 restantes)
+- Top 10 couvert : non (10 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
-- Vidéos traitées ce passage : 3 · en_cours restantes : 3 (dont 2 à traiter par le PC)
+- Vidéos traitées ce passage : 1 · en_cours restantes : 14 (dont 11 à traiter par le PC)
 - Erreurs bloquantes : aucune
 - Lancement : planificateur
-- Durée du passage : 22 min
+- Durée du passage : 11 min
 - Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
 - Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
-- Sous-titres en attente : 7 avant la règle → 1 après (6 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
-- Résumé GB : p6DeRnaT9u8 · RaidenShadow · Results lu (203-283 s) · 180 RC sûr · dark
-- Résumé GB : hbHafk_oVF8 · Ahmad1195 · Results lu (220-279 s) · 205 RC sûr · fire
+- Sous-titres en attente : 11 avant la règle → 0 après (11 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Conflit git résolu automatiquement
 
-- Semaine : 15 en cours (dont 12 pour le PC), 22 terminée(s), 40 rejetée(s)
+- Semaine : 14 en cours (dont 11 pour le PC), 22 terminée(s), 41 rejetée(s)
 - Classements : boi-hunter 1, boi-sjw 3, bot 11, gb 5, poc 1
 
 ## À vérifier (9)
@@ -41,4 +36,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - rien
 
 ## Erreurs et alertes
-- rien
+- 2 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
+- 4 vidéo(s) reportée(s) pour les images (limite 8)
+- filtre avant téléchargement : 1 vidéo(s) sans mode ni score rejetée(s) sans téléchargement (pZcf6TdJnoU)
+- 14 vidéo(s) restent en_cours (tris 3-4 : OCR sur l'image entière, recadrages [EN ATTENTE])
