@@ -39505,7 +39505,7 @@
     "published_at": "2027-01-01T12:36:34Z",
     "first_seen": "2027-01-01",
     "updated_at": "2027-01-01",
-    "last_tri": 4,
+    "last_tri": 1,
     "status": "termine",
     "modes": [
       "gb"
@@ -39513,7 +39513,48 @@
     "pc_needed": true,
     "regles": 22,
     "pc": {
-      "sous_titres": "inutile"
+      "tri2": "fait",
+      "hauteurs": [
+        144,
+        180,
+        240,
+        360,
+        480,
+        720,
+        1080,
+        1440,
+        2160
+      ],
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "ecran_jeu": true,
+      "hud_suite": [
+        524,
+        520
+      ],
+      "bot_suite": [],
+      "palier_suite": [],
+      "results_lus": [
+        [
+          230,
+          308
+        ],
+        [
+          526,
+          530
+        ]
+      ],
+      "fin_dense": true,
+      "hud_amont": [
+        248
+      ],
+      "tri3": "fait",
+      "date": "2027-01-01",
+      "tri4": "fait",
+      "rotation": "fait",
+      "rotation_version": 11
     }
   },
   "eJwv1dR4_-Y": {
