@@ -71,3 +71,18 @@ Un bloc par passage PC, le plus récent en bas, jamais effacé. Le passage GitHu
 - Sous-titres en attente : 1 avant la règle → 0 après (1 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Résumé GB : ujes8jJIOXM · ZORO · aucun Results lu · 195 RC sûr · fire
 - Résumé GB : yjTj0BfAGcU · aucun Results lu · pas classée
+
+<!-- passage-pc pc-daily 2027-01-01T15:00:49.508285+00:00 -->
+## Passage pc-daily — 2027-01-01 16:00 (Paris)
+
+- Top 10 couvert : non (7 vidéos candidates au top 10 restantes)
+- **Passage complet : non** (vidéos restantes à traiter)
+- Vidéos traitées ce passage : 2 · en_cours restantes : 14 (dont 9 à traiter par le PC)
+- Erreurs bloquantes : aucune
+- Lancement : planificateur
+- Durée du passage : 11 min
+- Critère de gel n° 3 : 0/2 passage(s) planifié(s) de suite avec top 10 couvert
+- Téléchargements de décision (tri 3, vidéos hors sujet ou > 30 min) : aucun
+- Sous-titres en attente : 12 avant la règle → 1 après (12 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
+- Résumé GB : ujes8jJIOXM · ZORO · aucun Results lu · 195 RC sûr · fire
+- Résumé GB : yjTj0BfAGcU · aucun Results lu · pas classée
