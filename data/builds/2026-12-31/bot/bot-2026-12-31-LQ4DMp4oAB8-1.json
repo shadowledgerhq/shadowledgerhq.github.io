@@ -1,6 +1,6 @@
 {
   "spec": 20,
-  "run_id": "bot-2026-12-31-yb4PV2VuIMM",
+  "run_id": "bot-2026-12-31-LQ4DMp4oAB8",
   "run_index": 1,
   "week": "2026-12-31",
   "mode": "bot",
@@ -8,14 +8,14 @@
   "hunter_mode": null,
   "rank": null,
   "line_provisional": true,
-  "provisional_rank": 6,
+  "provisional_rank": 7,
   "player": "Raksefon",
   "channel_id": "UCUZMOC3aAvVNk3-oBZUtTsw",
-  "video_id": "yb4PV2VuIMM",
+  "video_id": "LQ4DMp4oAB8",
   "t_result": null,
   "t_composition": [
-    2,
-    6
+    0,
+    0
   ],
   "team": null,
   "element": null,
@@ -32,7 +32,7 @@
   "sjw": {
     "weapons": [
       {
-        "id": "the-huntsman",
+        "id": null,
         "level": null
       },
       {
@@ -425,7 +425,7 @@
     "gems": null
   },
   "counts": {
-    "sjw_weapons": "1/2",
+    "sjw_weapons": "0/2",
     "sjw_artifacts": "0/8",
     "sjw_cores": "0/3",
     "sjw_stats": "0/15",
@@ -443,10 +443,18 @@
     {
       "element": "sjw_weapons",
       "owner": "sjw",
+      "slot": 0,
+      "best_id": "radiru-clans-double-edged-spear",
+      "score": 0.675,
+      "crop": "data/builds/2026-12-31/bot/_crops/bot-2026-12-31-LQ4DMp4oAB8-1_sjw_weapons_sjw_0.jpg"
+    },
+    {
+      "element": "sjw_weapons",
+      "owner": "sjw",
       "slot": 1,
       "best_id": "lizard-glaive",
-      "score": 0.628,
-      "crop": "data/builds/2026-12-31/bot/_crops/bot-2026-12-31-yb4PV2VuIMM-1_sjw_weapons_sjw_1.jpg"
+      "score": 0.634,
+      "crop": "data/builds/2026-12-31/bot/_crops/bot-2026-12-31-LQ4DMp4oAB8-1_sjw_weapons_sjw_1.jpg"
     },
     {
       "element": "hunters",
@@ -454,39 +462,39 @@
       "slot": null,
       "best_id": "laura-walker",
       "score": 0.517,
-      "crop": "data/builds/2026-12-31/bot/_crops/bot-2026-12-31-yb4PV2VuIMM-1_hunters_hunter_2.jpg"
+      "crop": "data/builds/2026-12-31/bot/_crops/bot-2026-12-31-LQ4DMp4oAB8-1_hunters_hunter_2.jpg"
     },
     {
       "element": "weapons",
       "owner": "hunter_2",
       "slot": null,
-      "best_id": "suppressed-white-tigers-soul",
-      "score": 0.457,
-      "crop": "data/builds/2026-12-31/bot/_crops/bot-2026-12-31-yb4PV2VuIMM-1_weapons_hunter_2.jpg"
+      "best_id": "unbreakable-will",
+      "score": 0.452,
+      "crop": "data/builds/2026-12-31/bot/_crops/bot-2026-12-31-LQ4DMp4oAB8-1_weapons_hunter_2.jpg"
     },
     {
       "element": "hunters",
       "owner": "hunter_3",
       "slot": null,
       "best_id": "han-song-yi",
-      "score": 0.457,
-      "crop": "data/builds/2026-12-31/bot/_crops/bot-2026-12-31-yb4PV2VuIMM-1_hunters_hunter_3.jpg"
+      "score": 0.451,
+      "crop": "data/builds/2026-12-31/bot/_crops/bot-2026-12-31-LQ4DMp4oAB8-1_hunters_hunter_3.jpg"
     },
     {
       "element": "weapons",
       "owner": "hunter_3",
       "slot": null,
       "best_id": "bunny-bunbun",
-      "score": 0.572,
-      "crop": "data/builds/2026-12-31/bot/_crops/bot-2026-12-31-yb4PV2VuIMM-1_weapons_hunter_3.jpg"
+      "score": 0.571,
+      "crop": "data/builds/2026-12-31/bot/_crops/bot-2026-12-31-LQ4DMp4oAB8-1_weapons_hunter_3.jpg"
     },
     {
       "element": "successor",
       "owner": "successor",
       "slot": null,
       "best_id": "the-monarch-of-shadows",
-      "score": 0.332,
-      "crop": "data/builds/2026-12-31/bot/_crops/bot-2026-12-31-yb4PV2VuIMM-1_successor_successor.jpg"
+      "score": 0.333,
+      "crop": "data/builds/2026-12-31/bot/_crops/bot-2026-12-31-LQ4DMp4oAB8-1_successor_successor.jpg"
     }
   ],
   "attendus": {
@@ -507,14 +515,14 @@
   },
   "plafonds": [],
   "erreurs": [],
-  "notes": "ligne non classée (score provisoire); images bot/artefacts absentes; images bot/competences absentes; images bot/benedictions absentes; images bot/noyaux absentes; hunter_1 reconnu par sa carte, icône lue : aucune (137 correspondances); arme de hunter_1 déduite de l'arme exclusive du chasseur : iron-resolve (icône non lue); shadow_1 reconnu par sa carte, icône lue : kaisel (180 correspondances); shadow_2 reconnu par sa carte, icône lue : aucune (56 correspondances); shadow_3 reconnu par sa carte, icône lue : aucune (33 correspondances); compétences de SJW non lues (méthode en cours); reconnaissance faible : sjw_weapons; reconnaissance faible : shadows; reconnaissance faible : weapons",
+  "notes": "ligne non classée (score provisoire); images bot/artefacts absentes; images bot/competences absentes; images bot/benedictions absentes; images bot/noyaux absentes; hunter_1 reconnu par sa carte, icône lue : aucune (129 correspondances); arme de hunter_1 déduite de l'arme exclusive du chasseur : iron-resolve (icône non lue); shadow_1 reconnu par sa carte, icône lue : kaisel (162 correspondances); shadow_2 reconnu par sa carte, icône lue : kaisel (53 correspondances); shadow_3 reconnu par sa carte, icône lue : aucune (30 correspondances); compétences de SJW non lues (méthode en cours); reconnaissance faible : shadows; reconnaissance faible : weapons",
   "sources": [
     {
       "type": "video",
-      "video_id": "yb4PV2VuIMM",
+      "video_id": "LQ4DMp4oAB8",
       "t": [
-        2,
-        6
+        0,
+        0
       ]
     }
   ],

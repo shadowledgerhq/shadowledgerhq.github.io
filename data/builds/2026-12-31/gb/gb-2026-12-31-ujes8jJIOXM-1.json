@@ -6,19 +6,19 @@
   "mode": "gb",
   "gate": null,
   "hunter_mode": null,
-  "rank": null,
-  "line_provisional": true,
-  "provisional_rank": 3,
+  "rank": 3,
+  "line_provisional": false,
+  "provisional_rank": null,
   "player": "ZORO",
   "channel_id": "UCbcA8bndQM_Z7B5Tg5PorCQ",
   "video_id": "ujes8jJIOXM",
-  "t_result": null,
+  "t_result": 210,
   "t_composition": [
     222,
     254
   ],
   "team": null,
-  "element": null,
+  "element": "fire",
   "rules": {
     "week": "2026-12-31",
     "sjw": true,
@@ -901,11 +901,9 @@
     "shadows": "fac",
     "successor": true
   },
-  "plafonds": [
-    "analyse en cours"
-  ],
+  "plafonds": [],
   "erreurs": [],
-  "notes": "ligne non classée (score provisoire); zones gb/noyaux non définies; compétence skill_2 : glyphe illisible; compétence skill_1 : famille sonic-stream sans élément; compétence qte_3 : glyphe illisible; compétence qte_2 : glyphe illisible; compétence qte_1 : glyphe illisible; hunter_5 reconnu par sa carte, icône lue : aucune (44 correspondances); arme de hunter_5 déduite de l'arme exclusive du chasseur : strategy-for-victory (icône non lue); pièce isolée : chestplate (sjw); pièce isolée : earrings (sjw); compétences de SJW non lues (méthode en cours); analyse en cours; reconnaissance faible : weapons; reconnaissance faible : sjw_artifacts",
+  "notes": "zones gb/noyaux non définies; compétence skill_2 : glyphe illisible; compétence skill_1 : famille sonic-stream sans élément; compétence qte_3 : glyphe illisible; compétence qte_2 : glyphe illisible; compétence qte_1 : glyphe illisible; hunter_5 reconnu par sa carte, icône lue : aucune (44 correspondances); arme de hunter_5 déduite de l'arme exclusive du chasseur : strategy-for-victory (icône non lue); pièce isolée : chestplate (sjw); pièce isolée : earrings (sjw); composition filmée après le résultat; compétences de SJW non lues (méthode en cours); reconnaissance faible : weapons; reconnaissance faible : sjw_artifacts",
   "sources": [
     {
       "type": "video",
