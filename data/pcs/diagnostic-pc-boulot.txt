@@ -1,8 +1,6 @@
-Diagnostic arret - pc-boulot - 2026-12-31 08:00 (heure locale)
+Diagnostic arret - pc-boulot - 2027-01-01 08:00 (heure locale)
 Dernier demarrage de Windows : 2026-12-25 12:54:50
 --- Journal Systeme (arrets 41/1074/6006/6008, demarrage 6005, veille 42/506, reveil 1/107/507, Windows Update 19/43) ---
-12-26 13:05:27 id=43 Installation démarrée : Windows a commencé l'installation de la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.467.182.0) – Canal actuel (large)
-12-26 13:05:37 id=19 Installation réussie : Windows a installé la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.467.182.0) – Canal actuel (large)
 12-27 13:05:51 id=43 Installation démarrée : Windows a commencé l'installation de la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.467.197.0) – Canal actuel (large)
 12-27 13:06:02 id=19 Installation réussie : Windows a installé la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.467.197.0) – Canal actuel (large)
 12-28 13:06:00 id=43 Installation démarrée : Windows a commencé l'installation de la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.469.4.0) – Canal actuel (large)
@@ -16,51 +14,45 @@ Dernier demarrage de Windows : 2026-12-25 12:54:50
 12-30 00:00:57 id=19 Installation réussie : Windows a installé la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.469.20.0) – Canal actuel (large)
 12-30 23:50:56 id=43 Installation démarrée : Windows a commencé l'installation de la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.469.45.0) – Canal actuel (large)
 12-30 23:51:06 id=19 Installation réussie : Windows a installé la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.469.45.0) – Canal actuel (large)
+12-31 09:22:01 id=43 Installation démarrée : Windows a commencé l'installation de la mise à jour suivante : 9NCTDW2W1BH8-Microsoft.RawImageExtension
+12-31 09:22:03 id=19 Installation réussie : Windows a installé la mise à jour suivante : 9NCTDW2W1BH8-Microsoft.RawImageExtension
+12-31 09:22:05 id=43 Installation démarrée : Windows a commencé l'installation de la mise à jour suivante : 9PG2DK419DRG-Microsoft.WebpImageExtension
+12-31 09:22:06 id=19 Installation réussie : Windows a installé la mise à jour suivante : 9PG2DK419DRG-Microsoft.WebpImageExtension
+12-31 23:51:04 id=43 Installation démarrée : Windows a commencé l'installation de la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.469.58.0) – Canal actuel (large)
+12-31 23:51:14 id=19 Installation réussie : Windows a installé la mise à jour suivante : Mise à jour de la sélection disjointe pour Microsoft Defender Antivirus – 2267602 Ko (version 1.469.58.0) – Canal actuel (large)
 --- Sessions (4800 verrouillage, 4801 deverrouillage, 4634 fermeture) ---
 (journal Securite illisible sans droits administrateur)
 --- Taches planifiees ---
-ShadowLedger PC renfort : dernier=12/31/2026 08:00:01 resultat=267009 prochain=12/31/2026 10:00:00 manques=0
+ShadowLedger PC renfort : dernier=01/01/2027 08:00:02 resultat=267009 prochain=01/01/2027 10:00:00 manques=0
 --- logs\pc.lock ---
 (absent)
 --- logs\pc.log (120 dernieres lignes) ---
- .../toKBZLboiSk_tri3_250_gb_results_partiel.jpg    | Bin 0 -> 106173 bytes
- .../toKBZLboiSk_tri3_250_gb_results_partiel.txt    |   4 +
- .../essais/ocr/toKBZLboiSk_tri3_252_gb_results.jpg | Bin 0 -> 92006 bytes
- .../essais/ocr/toKBZLboiSk_tri3_252_gb_results.txt |  23 +
- .../essais/ocr/toKBZLboiSk_tri3_254_gb_results.jpg | Bin 0 -> 92122 bytes
- .../essais/ocr/toKBZLboiSk_tri3_254_gb_results.txt |  24 +
- .../essais/ocr/toKBZLboiSk_tri3_256_gb_results.jpg | Bin 0 -> 149027 bytes
- .../essais/ocr/toKBZLboiSk_tri3_256_gb_results.txt |  14 +
- .../toKBZLboiSk_tri4_150_gb_combat_incertain.jpg   | Bin 0 -> 179252 bytes
- .../toKBZLboiSk_tri4_150_gb_combat_incertain.txt   |  12 +
- .../toKBZLboiSk_tri4_230_gb_combat_incertain.jpg   | Bin 0 -> 185146 bytes
- .../toKBZLboiSk_tri4_230_gb_combat_incertain.txt   |   9 +
- docs/etat_pc.md                                    |  22 +-
- 35 files changed, 810 insertions(+), 515 deletions(-)
- create mode 100644 docs/essais/ocr/toKBZLboiSk_hud_amont_252_gb_results.jpg
- create mode 100644 docs/essais/ocr/toKBZLboiSk_hud_amont_252_gb_results.txt
- create mode 100644 docs/essais/ocr/toKBZLboiSk_recherche_253_gb_results.jpg
- create mode 100644 docs/essais/ocr/toKBZLboiSk_recherche_253_gb_results.txt
- create mode 100644 docs/essais/ocr/toKBZLboiSk_recherche_254_gb_results.jpg
- create mode 100644 docs/essais/ocr/toKBZLboiSk_recherche_254_gb_results.txt
- create mode 100644 docs/essais/ocr/toKBZLboiSk_recherche_255.jpg
- create mode 100644 docs/essais/ocr/toKBZLboiSk_recherche_255.txt
- create mode 100644 docs/essais/ocr/toKBZLboiSk_recherche_257_gb_results.jpg
- create mode 100644 docs/essais/ocr/toKBZLboiSk_recherche_257_gb_results.txt
- create mode 100644 docs/essais/ocr/toKBZLboiSk_tri3_232_gb_combat_incertain.jpg
- create mode 100644 docs/essais/ocr/toKBZLboiSk_tri3_232_gb_combat_incertain.txt
- create mode 100644 docs/essais/ocr/toKBZLboiSk_tri3_250_gb_results_partiel.jpg
- create mode 100644 docs/essais/ocr/toKBZLboiSk_tri3_250_gb_results_partiel.txt
- create mode 100644 docs/essais/ocr/toKBZLboiSk_tri3_252_gb_results.jpg
- create mode 100644 docs/essais/ocr/toKBZLboiSk_tri3_252_gb_results.txt
- create mode 100644 docs/essais/ocr/toKBZLboiSk_tri3_254_gb_results.jpg
- create mode 100644 docs/essais/ocr/toKBZLboiSk_tri3_254_gb_results.txt
- create mode 100644 docs/essais/ocr/toKBZLboiSk_tri3_256_gb_results.jpg
- create mode 100644 docs/essais/ocr/toKBZLboiSk_tri3_256_gb_results.txt
- create mode 100644 docs/essais/ocr/toKBZLboiSk_tri4_150_gb_combat_incertain.jpg
- create mode 100644 docs/essais/ocr/toKBZLboiSk_tri4_150_gb_combat_incertain.txt
- create mode 100644 docs/essais/ocr/toKBZLboiSk_tri4_230_gb_combat_incertain.jpg
- create mode 100644 docs/essais/ocr/toKBZLboiSk_tri4_230_gb_combat_incertain.txt
+ create mode 100644 docs/essais/ocr/_STIgABlzuA_tri4_200_gb_combat_incertain.jpg
+ create mode 100644 docs/essais/ocr/_STIgABlzuA_tri4_200_gb_combat_incertain.txt
+ create mode 100644 docs/essais/ocr/xNzxpn2FdaA_balayage_246_gb_results_partiel.jpg
+ create mode 100644 docs/essais/ocr/xNzxpn2FdaA_balayage_246_gb_results_partiel.txt
+ create mode 100644 docs/essais/ocr/xNzxpn2FdaA_recherche_243_gb_results_partiel.jpg
+ create mode 100644 docs/essais/ocr/xNzxpn2FdaA_recherche_243_gb_results_partiel.txt
+ create mode 100644 docs/essais/ocr/xNzxpn2FdaA_recherche_246.jpg
+ create mode 100644 docs/essais/ocr/xNzxpn2FdaA_recherche_246.txt
+ create mode 100644 docs/essais/ocr/xNzxpn2FdaA_recherche_246_gb_results_partiel.jpg
+ create mode 100644 docs/essais/ocr/xNzxpn2FdaA_recherche_246_gb_results_partiel.txt
+ create mode 100644 docs/essais/ocr/xNzxpn2FdaA_recherche_247_gb_results_partiel.jpg
+ create mode 100644 docs/essais/ocr/xNzxpn2FdaA_recherche_247_gb_results_partiel.txt
+ create mode 100644 docs/essais/ocr/xNzxpn2FdaA_recherche_248_gb_results_partiel.jpg
+ create mode 100644 docs/essais/ocr/xNzxpn2FdaA_recherche_248_gb_results_partiel.txt
+ create mode 100644 docs/essais/ocr/xNzxpn2FdaA_tri3_219_gb_combat_incertain.jpg
+ create mode 100644 docs/essais/ocr/xNzxpn2FdaA_tri3_219_gb_combat_incertain.txt
+ create mode 100644 docs/essais/ocr/xNzxpn2FdaA_tri3_221_gb_combat_incertain.jpg
+ create mode 100644 docs/essais/ocr/xNzxpn2FdaA_tri3_221_gb_combat_incertain.txt
+ create mode 100644 docs/essais/ocr/xNzxpn2FdaA_tri3_225_gb_combat_incertain.jpg
+ create mode 100644 docs/essais/ocr/xNzxpn2FdaA_tri3_225_gb_combat_incertain.txt
+ create mode 100644 docs/essais/ocr/xNzxpn2FdaA_tri3_229_gb_combat_incertain.jpg
+ create mode 100644 docs/essais/ocr/xNzxpn2FdaA_tri3_229_gb_combat_incertain.txt
+ create mode 100644 docs/essais/ocr/xNzxpn2FdaA_tri3_247_gb_results_partiel.jpg
+ create mode 100644 docs/essais/ocr/xNzxpn2FdaA_tri3_247_gb_results_partiel.txt
+ create mode 100644 docs/essais/ocr/xNzxpn2FdaA_tri4_20_gb_combat_incertain.jpg
+ create mode 100644 docs/essais/ocr/xNzxpn2FdaA_tri4_20_gb_combat_incertain.txt
 Already up to date.
 On branch main
 Your branch is up to date with 'origin/main'.
@@ -89,29 +81,40 @@ Untracked files:
 	exports/2026-12-10/
 	exports/2026-12-17/builds/
 	exports/2026-12-24/
+	exports/2026-12-31/
 
 nothing added to commit but untracked files present (use "git add" to track)
-Dropped refs/stash@{0} (3035d66db8ced0e4155d3a0ba3c1d26c462e4d6e)
+Dropped refs/stash@{0} (a5882e2974df32167d06e9174d54b4fa88943e7e)
 Ce PC s'appelle pc-boulot (renfort).
 Taches planifiees deja a jour (version 4) : rien a refaire.
-Vidéos prioritaires à lire d'abord : TAoss9Y0V4o
-Réseau de PC : ce PC = pc-boulot (renfort) ; PC vus : pc-boulot (renfort, vu il y a 0 min), pc-lycee (renfort, vu il y a 51 min), pc-perso (principal, vu il y a 355 min) ; 14 verrou(s) actif(s)
-Passage PC daily — semaine 2026-12-24
+Réseau de PC : ce PC = pc-boulot (renfort) ; PC vus : pc-boulot (renfort, vu il y a 0 min), pc-lycee (renfort, vu il y a 55 min), pc-perso (principal, vu il y a 359 min) ; 22 verrou(s) actif(s)
+Passage PC daily — semaine 2026-12-31
 Sous-titres : désactivés sur ce PC (test anti-bot)
-Images (tris 3-4) : 0 vidéo(s)
+Images (tris 3-4) : 2 vidéo(s)
+[1/2] 0MTz2WhMqyE : verrouillée par un autre PC, ignorée
+[2/2] _STIgABlzuA : verrouillée par un autre PC, ignorée
 cache : 0 vidéo(s) reprise(s) sans téléchargement, 0 lecture(s) OCR reprise(s), 0 nouvelle(s)
-Vidéos prioritaires pas finies (anti-bot, autre PC…) : TAoss9Y0V4o : reprises au prochain passage.
-Réseau de PC : ce PC = pc-boulot (renfort) ; PC vus : pc-boulot (renfort, vu il y a 0 min), pc-lycee (renfort, vu il y a 51 min), pc-perso (principal, vu il y a 0 min) ; 14 verrou(s) actif(s)
-Passage PC daily — semaine 2026-12-24
-Sous-titres : désactivés sur ce PC (test anti-bot)
-Images (tris 3-4) : 0 vidéo(s)
-cache : 0 vidéo(s) reprise(s) sans téléchargement, 0 lecture(s) OCR reprise(s), 0 nouvelle(s)
-Semaine 2026-12-24 : 0 vidéo(s) traitée(s).
-- régime prudent (anti-bot récent sur le réseau) : 3 vidéo(s) par passage, appels YouTube espacés de 420 s
-Builds automatiques : builds déjà faits le 2026-12-30T17:01+00:00 (intervalle 8 h).
-===== 31/12/2026  8:00:02,84 passage daily  
-Saved working directory and index state On main: mise a jour auto 31/12/2026  8:00:07,08
-fatal: unable to access 'https://github.com/shadowledgerhq/shadowledgerhq.github.io/': Could not resolve host: github.com
+Semaine 2026-12-31 : 0 vidéo(s) traitée(s).
+- 1 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)
+Builds automatiques : builds déjà faits le 2026-12-31T17:00+00:00 (intervalle 8 h).
+===== 01/01/2027  8:00:03,14 passage daily  
+Saved working directory and index state On main: mise a jour auto 01/01/2027  8:00:11,32
+From https://github.com/shadowledgerhq/shadowledgerhq.github.io
+ * branch              main       -> FETCH_HEAD
+Updating e1ce20e1..921115af
+Fast-forward
+ data/pcs/pc-lycee.json            |  12 +--
+ data/processed.json               | 151 ++++++++++++++++++++++++++++++++++++++
+ data/rejected/2026-12-31.json     |  11 +++
+ data/runs/2026-12-31/_meta.json   |   2 +-
+ data/runs/2026-12-31/_rapport.md  |   6 +-
+ data/runs/2026-12-31/_videos.json | 143 ++++++++++++++++++++++++++++++++++++
+ data/veille/etat.json             |   2 +-
+ data/veille/netmarble.json        |   2 +-
+ data/veille/nouveautes.md         |   4 +-
+ data/veille/slagate.json          |   2 +-
+ docs/etat_pc.md                   |  18 ++---
+ 11 files changed, 329 insertions(+), 24 deletions(-)
 Already up to date.
 On branch main
 Your branch is up to date with 'origin/main'.
@@ -140,6 +143,7 @@ Untracked files:
 	exports/2026-12-10/
 	exports/2026-12-17/builds/
 	exports/2026-12-24/
+	exports/2026-12-31/
 
 nothing added to commit but untracked files present (use "git add" to track)
-Dropped refs/stash@{0} (56568cab9b7c82a67361bcacc99a5c0549e7daf7)
+Dropped refs/stash@{0} (7cd7b969ca5429d70d201dc8e5bcc85bbee94933)
