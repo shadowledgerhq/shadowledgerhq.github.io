@@ -2,10 +2,10 @@
 
 **Tout va bien.**
 
-_Mis à jour le 01/01 08:07 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 01/01 08:11 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
-- Dernière activité : 01/01 08:00 (il y a 7 min)
+- Dernière activité : 01/01 08:00 (il y a 11 min)
 - Prochain passage attendu : 01/01 16:00 (Paris)
 - Dernier passage : début 31/12 16:00, fin 31/12 16:23 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 5 ; lues 3 ; écartées sans téléchargement 2
@@ -19,13 +19,13 @@ _Mis à jour le 01/01 08:07 (Paris). Page automatique : ne pas modifier. Guide :
 - Erreurs du dernier passage : aucune
 
 ## pc boulot (renfort)
-- Dernière activité : 01/01 08:01 (il y a 6 min)
+- Dernière activité : 01/01 08:01 (il y a 10 min)
 - Prochain passage attendu : 01/01 10:00 (Paris)
 - Dernier passage : début 01/01 08:01, fin 01/01 08:07 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 10 ; lues 1 ; écartées sans téléchargement 9
 - Erreurs du dernier passage : aucune
 
 ## Verrous
-- Vidéos en cours de lecture maintenant : 1
+- Vidéos en cours de lecture maintenant : 0
 - Verrous bloqués (PC éteint en route) : 0
-- Jeton YouTube : pc-boulot (en_cours)
+- Jeton YouTube : pc-boulot (pause)
