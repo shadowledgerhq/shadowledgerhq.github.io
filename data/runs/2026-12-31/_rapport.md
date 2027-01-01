@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-31 — passage classement — 2027-01-01 16:04 (Paris)
+# Rapport — semaine 2026-12-31 — passage classement — 2027-01-01 16:08 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -16,11 +16,10 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : ujes8jJIOXM · ZORO · aucun Results lu · 195 RC sûr · fire
 - Résumé GB : yjTj0BfAGcU · aucun Results lu · pas classée
 
-- Semaine : 18 en cours (dont 13 pour le PC), 26 terminée(s), 53 rejetée(s)
+- Semaine : 17 en cours (dont 12 pour le PC), 27 terminée(s), 53 rejetée(s)
 - Classements : boi-hunter 1, boi-inconnu 1, boi-sjw 3, bot 12, gb 6, poc 1
 
-## À vérifier (11)
-- bot · 리히온 · 13.0 · JSCXpEy0HQA · score provisoire (titre) : 13초; chrono incomplet : rang prudent; boss non contrôlé
+## À vérifier (10)
 - bot · Rudik Alex · 17.343 · mU_dyfYgkBw · score provisoire (description) : 17.343s; boss non contrôlé
 - bot · Raksefon · 17.0 · LQ4DMp4oAB8 · score provisoire (description) : 17 sec; chrono incomplet : rang prudent; boss non contrôlé
 - bot · Killerjaddo Gaming  · 167.795 · V5XCWCb-b2Y · score provisoire (description) : 02:47.795; titre arrondi : 02:47; boss non contrôlé
