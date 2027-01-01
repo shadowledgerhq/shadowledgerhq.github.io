@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-31 — passage classement — 2027-01-01 08:11 (Paris)
+# Rapport — semaine 2026-12-31 — passage classement — 2027-01-01 08:12 (Paris)
 
 - Top 10 couvert : non (10 vidéos candidates au top 10 restantes)
 - **Passage complet : non** (vidéos restantes à traiter)
