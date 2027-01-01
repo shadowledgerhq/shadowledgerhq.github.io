@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-31 — passage daily — 2027-01-01 11:05 (Paris)
+# Rapport — semaine 2026-12-31 — passage classement — 2027-01-01 11:09 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -15,8 +15,6 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Sous-titres en attente : 11 avant la règle → 0 après (11 inutiles : hors sujet ou score déjà lu ; 0 rejetée(s) sur le titre)
 - Conflit git résolu automatiquement
 
-- Quota : 2274 unités
-- Ce passage : 4 vidéo(s) nouvelle(s), 1 rejetée(s), 0 score(s) provisoire(s)
 - Semaine : 7 en cours (dont 3 pour le PC), 25 terminée(s), 50 rejetée(s)
 - Classements : boi-hunter 1, boi-sjw 3, bot 11, gb 5, poc 1
 
