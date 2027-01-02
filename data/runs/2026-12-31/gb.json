@@ -1,5 +1,66 @@
 [
   {
+    "run_id": "gb-2026-12-31-_IF1GwQ6Du8",
+    "week": "2026-12-31",
+    "mode": "gb",
+    "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
+    "player": "Eden(이든)",
+    "channel": "Eden(이든)",
+    "video_id": "_IF1GwQ6Du8",
+    "video_ids": [
+      "_IF1GwQ6Du8",
+      "ylB19vLI5AM"
+    ],
+    "published_at": "2027-01-02T10:23:51+01:00",
+    "lang": "ko",
+    "score": {
+      "total": 368,
+      "runs": [
+        185,
+        183
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "rank": 1,
+    "notes": "écart OCR zone/image : rage_count; somme exacte par gabarits de chiffres : Final Score 38173762548944 (1 combinaison exacte); lecture fusionnée (5 images); RC cohérent avec les dégâts (attendu ≈ 186); final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 32662657472351 (1 combinaison exacte); lecture fusionnée (3 images); RC cohérent avec les dégâts (attendu ≈ 183); élément associé titre + chasseurs",
+    "runs_detail": [
+      {
+        "video_id": "_IF1GwQ6Du8",
+        "published_at": "2027-01-02T10:23:51+01:00",
+        "t": 227,
+        "stage": "여왕개미",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 38173762548944,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 4,
+        "element": "dark",
+        "element_source": "titre+ecran",
+        "hud_rage_count": 163
+      },
+      {
+        "video_id": "ylB19vLI5AM",
+        "published_at": "2027-01-02T10:20:05+01:00",
+        "t": 221,
+        "stage": "여왕개미",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 32662657472351,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 3,
+        "element": "fire",
+        "element_source": "titre"
+      }
+    ]
+  },
+  {
     "run_id": "gb-2026-12-31-p6DeRnaT9u8",
     "week": "2026-12-31",
     "mode": "gb",
@@ -24,7 +85,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 1,
+    "rank": 2,
     "notes": "publiée juste après le reset : semaine précédente ?; écart OCR zone/image : rage_count; rage_count relu par gabarits de chiffres; chasseurs reconnus : 3/6; chasseurs reconnus : 4/6; somme exacte par gabarits de chiffres : Final Score 27411476960365 (1 combinaison exacte); lecture fusionnée (4 images); RC cohérent avec les dégâts (attendu ≈ 180); final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 26096433460268 (4 combinaisons exactes); lecture fusionnée (5 images); RC cohérent avec les dégâts (attendu ≈ 179); élément associé titre + chasseurs",
     "runs_detail": [
       {
@@ -84,7 +145,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 2,
+    "rank": 3,
     "notes": "écart OCR zone/image : player_score; écart OCR zone/image : rage_count; final_score relu par gabarits de chiffres; écart OCR zone/image : final_score; RC rejeté du vote (inférieur au RC du HUD 182) : 5; Final Score implausible écarté : 5, 945060665881; somme exacte par gabarits de chiffres : Final Score 121113966279465 (1 combinaison exacte); lecture fusionnée (16 images); RC cohérent avec les dégâts (attendu ≈ 207); groupes inconnus : 2e run non additionnée (205, hbHafk_oVF8); une seule run",
     "runs_detail": [
       {
@@ -128,7 +189,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 3,
+    "rank": 4,
     "notes": "final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 63694314951876 (1 combinaison exacte); lecture fusionnée (2 images); RC cohérent avec les dégâts (attendu ≈ 195); une seule run",
     "runs_detail": [
       {
@@ -172,7 +233,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 4,
+    "rank": 5,
     "notes": "écart OCR zone/image : player_score; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; RC rejeté du vote (inférieur au RC du HUD 155) : 7; écart OCR zone/image : rage_count; somme exacte par gabarits de chiffres : Final Score 23861535204294 (8 combinaisons exactes); lecture fusionnée (7 images); RC cohérent avec les dégâts (attendu ≈ 177); une seule run",
     "runs_detail": [
       {
@@ -251,49 +312,6 @@
         "element": "fire",
         "element_source": "titre+ecran",
         "hud_rage_count": 172
-      }
-    ]
-  },
-  {
-    "run_id": "gb-2026-12-31-ylB19vLI5AM",
-    "week": "2026-12-31",
-    "mode": "gb",
-    "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
-    "player": "Eden(이든)",
-    "channel": "Eden(이든)",
-    "video_id": "ylB19vLI5AM",
-    "video_ids": [
-      "ylB19vLI5AM"
-    ],
-    "published_at": "2027-01-02T10:20:05+01:00",
-    "lang": "ko",
-    "score": {
-      "total": 183,
-      "runs": [
-        183
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "debut-fin",
-    "exact": true,
-    "confidence": "a_verifier",
-    "rank": null,
-    "notes": "final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 32662657472351 (1 combinaison exacte); lecture fusionnée (3 images); RC cohérent avec les dégâts (attendu ≈ 183); une seule run; à vérifier : meilleure performance annoncée par une autre vidéo pas encore lue : 185 (_IF1GwQ6Du8)",
-    "runs_detail": [
-      {
-        "video_id": "ylB19vLI5AM",
-        "published_at": "2027-01-02T10:20:05+01:00",
-        "t": 221,
-        "stage": "여왕개미",
-        "team": null,
-        "score_source": "debut-fin",
-        "exact": true,
-        "damage": 32662657472351,
-        "damage_exact": true,
-        "damage_lu": true,
-        "damage_images": 3,
-        "element": "fire",
-        "element_source": "titre"
       }
     ]
   },
