@@ -1,23 +1,21 @@
 {
   "pc": "pc-lycee",
   "role": "renfort",
-  "passage": "2027-01-02T14:00:22Z",
+  "passage": "2027-01-02T16:00:26Z",
   "semaine": "2026-12-31",
-  "traitees": 2,
-  "ecartees_sans_mode": 7,
-  "uptime_h": 477.4,
-  "fin": "2027-01-02T14:44:09Z",
-  "passage_paris": "02/01 15:00",
+  "traitees": 0,
+  "ecartees_sans_mode": 0,
+  "uptime_h": 478.7,
+  "fin": "2027-01-02T16:05:21Z",
+  "passage_paris": "02/01 17:00",
   "alertes": [
-    "disque : 10.5 Go libres (alerte sous 15 Go) ; pipeline : 3.2 Go (dont cache vidéos 0.8, journaux 1.0) ; hors dépôt : fichier d'échange 11.2 Go, mises à jour Windows 8.1 Go, Firefox 0.2 Go",
-    "8 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)",
-    "6 vidéo(s) reportée(s) pour les images (limite 4)",
-    "Scklbw-CBbQ : images tri 4 abandonnées après 2 essais (budget dépassé)"
+    "disque : 10.4 Go libres (alerte sous 15 Go) ; purge auto : logs/ocr : 400 élément(s), 0.24 Go ; pipeline : 3.4 Go (dont cache vidéos 1.2, journaux 0.8) ; hors dépôt : fichier d'échange 11.2 Go, mises à jour Windows 8.1 Go, Firefox 0.2 Go",
+    "3 vidéo(s) laissée(s) à un autre PC (sa part, il passe bientôt)"
   ],
-  "file_vue": 10,
+  "file_vue": 1,
   "verrouillees": 1,
   "laissees": 0,
-  "raison_zero": null,
-  "en_attente_disque": 8,
-  "head": "f5664837"
+  "raison_zero": "1 vidéo(s) déjà prises par un autre PC",
+  "en_attente_disque": 3,
+  "head": "6f225dca"
 }
