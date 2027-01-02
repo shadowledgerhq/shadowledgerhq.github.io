@@ -16,7 +16,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : ujes8jJIOXM · ZORO · aucun Results lu · 195 RC sûr · fire
 - Résumé GB : yjTj0BfAGcU · aucun Results lu · pas classée
 
-- Semaine : 19 en cours (dont 14 pour le PC), 30 terminée(s), 76 rejetée(s)
+- Semaine : 17 en cours (dont 12 pour le PC), 30 terminée(s), 78 rejetée(s)
 - Classements : boi-hunter 1, boi-inconnu 1, boi-sjw 3, bot 13, gb 6, poc 1
 
 ## À vérifier (10)
