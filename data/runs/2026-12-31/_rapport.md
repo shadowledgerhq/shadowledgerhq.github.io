@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-31 — passage daily — 2027-01-02 14:42 (Paris)
+# Rapport — semaine 2026-12-31 — passage classement — 2027-01-02 15:06 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -16,9 +16,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : ujes8jJIOXM · ZORO · aucun Results lu · 195 RC sûr · fire
 - Résumé GB : yjTj0BfAGcU · aucun Results lu · pas classée
 
-- Quota : 2275 unités
-- Ce passage : 14 vidéo(s) nouvelle(s), 2 rejetée(s), 1 score(s) provisoire(s)
-- Semaine : 23 en cours (dont 17 pour le PC), 31 terminée(s), 95 rejetée(s)
+- Semaine : 22 en cours (dont 16 pour le PC), 31 terminée(s), 96 rejetée(s)
 - Classements : boi-hunter 1, boi-inconnu 1, boi-sjw 3, bot 13, gb 7, poc 3
 
 ## À vérifier (12)
