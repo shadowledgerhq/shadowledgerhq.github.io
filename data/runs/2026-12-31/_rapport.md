@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-31 — passage classement — 2027-01-02 16:33 (Paris)
+# Rapport — semaine 2026-12-31 — passage classement — 2027-01-02 16:38 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -16,7 +16,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : ujes8jJIOXM · ZORO · aucun Results lu · 195 RC sûr · fire
 - Résumé GB : yjTj0BfAGcU · aucun Results lu · pas classée
 
-- Semaine : 16 en cours (dont 8 pour le PC), 31 terminée(s), 102 rejetée(s)
+- Semaine : 11 en cours (dont 3 pour le PC), 31 terminée(s), 107 rejetée(s)
 - Classements : boi-hunter 1, boi-inconnu 1, boi-sjw 3, bot 13, gb 7, poc 3
 
 ## À vérifier (12)
@@ -28,7 +28,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - boi-sjw · 𐐂露依Rui ルイ 𐐚 · 33 · m-PY4B_i8Nw · score provisoire (titre) : round 33
 - boi-sjw · T · None · kuTE0PnwZYA · round non écrit dans le titre
 - boi-sjw · HS Retro Gaming · None · twRqrWp58zE · round non écrit dans le titre
-- poc · Willian · 19206000 · 7ZSb9gvgFxE · palier et % du titre
+- poc · Willian · 19341229 · 7ZSb9gvgFxE · palier : lu sur une seule image ou lectures différentes (animation ?)
 - poc · 오재논 · 9294484 · dpd8JcjHEjE · palier : lu sur une seule image ou lectures différentes (animation ?)
 - boi-hunter · HS Retro Gaming · None · 3M9HpTog0JM · round non écrit dans le titre
 - boi-inconnu · HunterOnHive · None · 66Vip3lJlhE · round non écrit dans le titre
