@@ -40125,14 +40125,14 @@
     "published_at": "2027-01-02T01:24:14Z",
     "first_seen": "2027-01-02",
     "updated_at": "2027-01-02",
-    "last_tri": 3,
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "boi",
       "gb",
       "poc"
     ],
-    "pc_needed": true,
+    "pc_needed": false,
     "regles": 22,
     "pc": {
       "tri2": "fait",
@@ -40151,9 +40151,10 @@
       "hud_amont": [],
       "tri3": "fait",
       "date": "2027-01-02",
-      "balayage_poc_incomplet": 1,
-      "essais": 1,
-      "tri4": "partiel"
+      "balayage_poc_incomplet": 2,
+      "essais": 2,
+      "tri4": "fait",
+      "balayage_poc": true
     }
   },
   "ydkU5NKkqMY": {
