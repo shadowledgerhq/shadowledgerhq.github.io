@@ -5396,19 +5396,303 @@
     "regles": 22,
     "bot_season_week": null,
     "player_ingame": null,
+    "damage": 32662657472351,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 221,
+    "stage": "여왕개미",
+    "team": null,
+    "score": 183,
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "sur",
+    "detail": {
+      "damage_exact": true,
+      "play_time": "03:00",
+      "new_record": false,
+      "player_score": 12679234767557,
+      "hunter_ranks": [
+        15518990843740,
+        2367621837981,
+        984047530856,
+        606541635707,
+        359719084270,
+        146501772240
+      ],
+      "hunter_ranks_lus": 6,
+      "n_images": 3,
+      "successor_score": 0,
+      "successeur_present": true,
+      "gabarits": {
+        "player_score": [
+          767557,
+          12679234767557
+        ],
+        "hunter_rank_1": [
+          843740,
+          15518990843740
+        ],
+        "hunter_rank_2": [
+          2367621837981
+        ],
+        "hunter_rank_3": [
+          856,
+          843740,
+          4530856,
+          7530856,
+          404530856,
+          984047530856,
+          15518990843740
+        ],
+        "hunter_rank_4": [
+          606541635707
+        ],
+        "hunter_rank_5": [
+          359719084270
+        ],
+        "hunter_rank_6": [
+          146501772240
+        ],
+        "final_score": [
+          32662657472351
+        ]
+      },
+      "rc_texte": [
+        183
+      ],
+      "duree_video_s": 383,
+      "votes": {
+        "stage": [
+          [
+            "여왕개미",
+            3
+          ]
+        ],
+        "player_score": [
+          [
+            12679234767957,
+            1
+          ],
+          [
+            12679234767557,
+            2
+          ]
+        ],
+        "final_score": [
+          [
+            32662657472351,
+            3
+          ]
+        ],
+        "rage_count": [
+          [
+            183,
+            3
+          ]
+        ],
+        "play_time": [
+          [
+            "03:00",
+            3
+          ]
+        ],
+        "hunter_rank_1": [
+          [
+            15518990844740,
+            1
+          ]
+        ],
+        "hunter_rank_2": [
+          [
+            2467621897981,
+            1
+          ],
+          [
+            2967621837981,
+            1
+          ]
+        ],
+        "hunter_rank_3": [
+          [
+            984047530856,
+            2
+          ],
+          [
+            13518990843740,
+            1
+          ]
+        ],
+        "hunter_rank_4": [
+          [
+            606541635707,
+            2
+          ]
+        ],
+        "hunter_rank_5": [
+          [
+            399719084270,
+            2
+          ]
+        ],
+        "hunter_rank_6": [
+          [
+            146501772240,
+            2
+          ]
+        ]
+      },
+      "rc_images": 3,
+      "final_images": 3,
+      "rc_t": {
+        "183": 221
+      },
+      "sequence": {
+        "rage_count": [
+          [
+            221,
+            183
+          ],
+          [
+            222,
+            183
+          ],
+          [
+            223,
+            183
+          ]
+        ],
+        "final_score": [
+          [
+            221,
+            32662657472351
+          ],
+          [
+            222,
+            32662657472351
+          ],
+          [
+            223,
+            32662657472351
+          ]
+        ]
+      },
+      "par_t": [
+        [
+          221,
+          {
+            "stage": "여왕개미",
+            "player_score": 12679234767957,
+            "final_score": 32662657472351,
+            "rage_count": 183,
+            "play_time": "03:00",
+            "hunter_rank_1": 15518990844740,
+            "hunter_rank_2": 2467621897981,
+            "hunter_rank_3": 984047530856,
+            "hunter_rank_4": 606541635707,
+            "hunter_rank_5": 399719084270,
+            "hunter_rank_6": 146501772240
+          }
+        ],
+        [
+          222,
+          {
+            "stage": "여왕개미",
+            "player_score": 12679234767557,
+            "final_score": 32662657472351,
+            "rage_count": 183,
+            "play_time": "03:00",
+            "hunter_rank_2": 2967621837981,
+            "hunter_rank_3": 984047530856,
+            "hunter_rank_4": 606541635707,
+            "hunter_rank_5": 399719084270,
+            "hunter_rank_6": 146501772240
+          }
+        ],
+        [
+          223,
+          {
+            "stage": "여왕개미",
+            "player_score": 12679234767557,
+            "final_score": 32662657472351,
+            "rage_count": 183,
+            "play_time": "03:00",
+            "hunter_rank_3": 13518990843740
+          }
+        ]
+      ],
+      "t_debut": 221,
+      "t_fin": 223
+    },
+    "notes": [
+      "final_score relu par gabarits de chiffres",
+      "somme exacte par gabarits de chiffres : Final Score 32662657472351 (1 combinaison exacte)",
+      "lecture fusionnée (3 images)"
+    ]
+  },
+  {
+    "video_id": "ylB19vLI5AM",
+    "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
+    "channel_title": "Eden(이든)",
+    "published_at": "2027-01-02T09:20:05Z",
+    "lang": "ko",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
     "damage": null,
     "gate": null,
     "hunter_mode": null,
-    "t": null,
+    "t": 234,
     "stage": null,
-    "team": null,
+    "team": 1,
     "score": 183,
-    "score_source": "description",
+    "score_source": "record",
     "exact": false,
     "confidence": "a_verifier",
-    "detail": {},
+    "detail": {
+      "damage_exact": false,
+      "damage_step": null,
+      "total_score": null,
+      "total_score_affiche": null,
+      "total_rage_count": 183,
+      "challenge_count": 1,
+      "time_left": "4d"
+    },
     "notes": [
-      "score provisoire (description) : Rage 183"
+      "contrôle Personal Record : Total Rage Count ≠ somme des RC des groupes joués (ou illisible)"
+    ]
+  },
+  {
+    "video_id": "ylB19vLI5AM",
+    "channel_id": "UCZr5C4ca28DdwZ262h2UBYw",
+    "channel_title": "Eden(이든)",
+    "published_at": "2027-01-02T09:20:05Z",
+    "lang": "ko",
+    "mode": "gb",
+    "regles": 22,
+    "bot_season_week": null,
+    "player_ingame": null,
+    "damage": 32660000000000,
+    "gate": null,
+    "hunter_mode": null,
+    "t": 235,
+    "stage": null,
+    "team": 1,
+    "score": 183,
+    "score_source": "record",
+    "exact": false,
+    "confidence": "a_verifier",
+    "detail": {
+      "damage_exact": false,
+      "damage_step": 10000000000.0,
+      "total_score": 32662657472351,
+      "total_score_affiche": 32662657472351,
+      "total_rage_count": 183,
+      "challenge_count": 1,
+      "time_left": "4d"
+    },
+    "notes": [
+      "contrôle Personal Record : Total Rage Count ≠ somme des RC des groupes joués (ou illisible)"
     ]
   }
 ]
