@@ -54,6 +54,18 @@ $l.Add("--- Lancements de lancer_pc.bat (40 derniers : debuts, refus, erreurs gi
 if (Test-Path $journal) {
   Select-String -Path $journal -Pattern '^===== |Passage refus|^fatal:|^Traceback' -Encoding UTF8 | Select-Object -Last 40 | ForEach-Object { $l.Add($_.Line) }
 }
+# 02/01 : 00:00 non lance. lancements.log (ecrit avant pc.log), reglages et declencheurs des taches (lisibles sans droits administrateur)
+$l.Add("--- logs\lancements.log (30 derniers) ---")
+$lanc = Join-Path $racine "logs\lancements.log"
+if (Test-Path $lanc) { Get-Content $lanc -Tail 30 | ForEach-Object { $l.Add($_) } } else { $l.Add("(absent)") }
+$secours = Join-Path $racine "logs\pc_secours.log"
+if (Test-Path $secours) { $l.Add("--- logs\pc_secours.log (40 dernieres lignes) ---"); Get-Content $secours -Tail 40 -Encoding UTF8 | ForEach-Object { $l.Add($_) } }
+$l.Add("--- Reglages et declencheurs des taches ---")
+Get-ScheduledTask -TaskName 'ShadowLedger PC*' -ErrorAction SilentlyContinue | ForEach-Object {
+  $s = $_.Settings
+  $l.Add("$($_.TaskName) : etat=$($_.State) reveil=$($s.WakeToRun) des_que_possible=$($s.StartWhenAvailable) instances=$($s.MultipleInstances) session=$($_.Principal.LogonType) reseau_requis=$($s.RunOnlyIfNetworkAvailable) inactif_requis=$($s.RunOnlyIfIdle)")
+  foreach ($d in $_.Triggers) { $l.Add("  $($d.CimClass.CimClassName) debut=$($d.StartBoundary) jours=$($d.DaysOfWeek) actif=$($d.Enabled)") }
+}
 $l.Add("--- Historique du Planificateur (ShadowLedger) ---")
 $h = Get-WinEvent -FilterHashtable @{LogName='Microsoft-Windows-TaskScheduler/Operational'; StartTime=(Get-Date).AddDays(-2)} -ErrorAction SilentlyContinue |
   Where-Object { $_.Message -like '*ShadowLedger*' } | Select-Object -First 40 | Sort-Object TimeCreated

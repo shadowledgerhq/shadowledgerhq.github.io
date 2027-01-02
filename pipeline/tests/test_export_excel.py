@@ -152,3 +152,14 @@ def test_gb_colonne_par_element_fixe():
     r2 = {"mode": "gb", "score": {"total": 100, "unit": "rage_count", "runs": [100]}, "runs_detail": [{"element": "fire"}]}
     d2 = ex.ligne(r2, "gb", 1)
     assert d2["Ténèbres"] is None and d2["Feu"] == "Feu" and d2["Feu RC"] == 100
+
+
+def test_titres_onglets_valides(tmp_path):
+    """02/01 : « BOI ? » faisait planter openpyxl (caractère interdit dans un titre d'onglet)."""
+    for cle in list(ex.NOMS) + ["hotm gate 3", "a/b?c*[d]:e" * 5]:
+        t = ex._titre_feuille(cle)
+        assert t and len(t) <= 31 and not set(t) & set("\\/*?:[]"), cle
+    dossier = tmp_path / "data" / "runs" / "2026-12-31"
+    dossier.mkdir(parents=True)
+    (dossier / "boi-inconnu.json").write_text(json.dumps([run("boi", "H", None, "rounds", "a_verifier", runs=[])]), encoding="utf-8")
+    assert ex.exporter("2026-12-31", sortie=tmp_path / "out", racine=tmp_path).exists()
