@@ -16,12 +16,12 @@ _Mis à jour le 02/01 09:06 (Paris). Page automatique : ne pas modifier. Guide :
 ## pc lycée (renfort)
 - Dernière activité : 02/01 09:05 (il y a 1 min)
 - Prochain passage attendu : 02/01 11:00 (Paris)
-- Dernier passage : début 01/01 23:00, fin 01/01 23:06 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 0 ; lues 0 — rien lu : file vide (aucune vidéo à lire)
+- Dernier passage : début 02/01 09:00, fin 02/01 09:06 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 4 ; lues 0 ; écartées sans téléchargement 2 ; prises par un autre PC 2
 - Erreurs du dernier passage : aucune
 
 ## pc boulot (renfort)
-- Dernière activité : 02/01 09:03 (il y a 2 min)
+- Dernière activité : 02/01 09:03 (il y a 3 min)
 - Prochain passage attendu : 02/01 10:00 (Paris)
 - Dernier passage : début 02/01 08:00, fin 02/01 08:21 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 14 ; lues 1 ; écartées sans téléchargement 13
