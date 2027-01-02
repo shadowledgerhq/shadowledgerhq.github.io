@@ -167,50 +167,6 @@
     ]
   },
   {
-    "run_id": "gb-2026-12-31-ujes8jJIOXM",
-    "week": "2026-12-31",
-    "mode": "gb",
-    "channel_id": "UCbcA8bndQM_Z7B5Tg5PorCQ",
-    "player": "ZORO",
-    "channel": "ZORO",
-    "video_id": "ujes8jJIOXM",
-    "video_ids": [
-      "ujes8jJIOXM"
-    ],
-    "published_at": "2027-01-01T05:42:29+01:00",
-    "lang": "en",
-    "score": {
-      "total": 195,
-      "runs": [
-        195
-      ],
-      "unit": "rage_count"
-    },
-    "score_source": "debut-fin",
-    "exact": true,
-    "confidence": "sur",
-    "rank": 4,
-    "notes": "final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 63694314951876 (1 combinaison exacte); lecture fusionnée (2 images); RC cohérent avec les dégâts (attendu ≈ 195); une seule run",
-    "runs_detail": [
-      {
-        "video_id": "ujes8jJIOXM",
-        "published_at": "2027-01-01T05:42:29+01:00",
-        "t": 210,
-        "stage": "Queen Ant",
-        "team": null,
-        "score_source": "debut-fin",
-        "exact": true,
-        "damage": 63694314951876,
-        "damage_exact": true,
-        "damage_lu": true,
-        "damage_images": 2,
-        "element": "fire",
-        "element_source": "titre",
-        "hud_rage_count": 170
-      }
-    ]
-  },
-  {
     "run_id": "gb-2026-12-31-_STIgABlzuA",
     "week": "2026-12-31",
     "mode": "gb",
@@ -233,7 +189,7 @@
     "score_source": "debut-fin",
     "exact": true,
     "confidence": "sur",
-    "rank": 5,
+    "rank": 4,
     "notes": "écart OCR zone/image : player_score; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; RC rejeté du vote (inférieur au RC du HUD 155) : 7; écart OCR zone/image : rage_count; somme exacte par gabarits de chiffres : Final Score 23861535204294 (8 combinaisons exactes); lecture fusionnée (7 images); RC cohérent avec les dégâts (attendu ≈ 177); une seule run",
     "runs_detail": [
       {
@@ -312,6 +268,50 @@
         "element": "fire",
         "element_source": "titre+ecran",
         "hud_rage_count": 172
+      }
+    ]
+  },
+  {
+    "run_id": "gb-2026-12-31-ujes8jJIOXM",
+    "week": "2026-12-31",
+    "mode": "gb",
+    "channel_id": "UCbcA8bndQM_Z7B5Tg5PorCQ",
+    "player": "ZORO",
+    "channel": "ZORO",
+    "video_id": "ujes8jJIOXM",
+    "video_ids": [
+      "ujes8jJIOXM"
+    ],
+    "published_at": "2027-01-01T05:42:29+01:00",
+    "lang": "en",
+    "score": {
+      "total": 195,
+      "runs": [
+        195
+      ],
+      "unit": "rage_count"
+    },
+    "score_source": "debut-fin",
+    "exact": true,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 63694314951876 (1 combinaison exacte); lecture fusionnée (2 images); RC cohérent avec les dégâts (attendu ≈ 195); une seule run; à vérifier : meilleure performance annoncée par une autre vidéo pas encore lue : 205 (RS7yVHABKy0)",
+    "runs_detail": [
+      {
+        "video_id": "ujes8jJIOXM",
+        "published_at": "2027-01-01T05:42:29+01:00",
+        "t": 210,
+        "stage": "Queen Ant",
+        "team": null,
+        "score_source": "debut-fin",
+        "exact": true,
+        "damage": 63694314951876,
+        "damage_exact": true,
+        "damage_lu": true,
+        "damage_images": 2,
+        "element": "fire",
+        "element_source": "titre",
+        "hud_rage_count": 170
       }
     ]
   },

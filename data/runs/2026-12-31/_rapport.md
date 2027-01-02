@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-31 — passage classement — 2027-01-02 17:15 (Paris)
+# Rapport — semaine 2026-12-31 — passage midi — 2027-01-02 17:42 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -16,14 +16,17 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : ujes8jJIOXM · ZORO · aucun Results lu · 195 RC sûr · fire
 - Résumé GB : yjTj0BfAGcU · aucun Results lu · pas classée
 
-- Semaine : 11 en cours (dont 3 pour le PC), 31 terminée(s), 107 rejetée(s)
+- Quota : 2275 unités
+- Ce passage : 17 vidéo(s) nouvelle(s), 1 rejetée(s), 1 score(s) provisoire(s)
+- Semaine : 28 en cours (dont 20 pour le PC), 31 terminée(s), 108 rejetée(s)
 - Classements : boi-hunter 1, boi-inconnu 1, boi-sjw 3, bot 13, gb 7, poc 3
 
-## À vérifier (12)
+## À vérifier (13)
 - bot · Rudik Alex · 17.343 · mU_dyfYgkBw · score provisoire (description) : 17.343s; boss non contrôlé
 - bot · Raksefon · 17.0 · LQ4DMp4oAB8 · score provisoire (description) : 17 sec; chrono incomplet : rang prudent; boss non contrôlé
 - bot · Killerjaddo Gaming  · 167.795 · V5XCWCb-b2Y · score provisoire (description) : 02:47.795; titre arrondi : 02:47; boss non contrôlé
 - gb · Arise Nexus · 412 · ZT83nzdVPpw · écart OCR zone/image : rage_count; rage_count relu par gabarits de chiffres; final_score relu par gabarits de chiffres; chasseurs reconnus : 2/6; écart OCR zone/image : player_score; chasseurs reconnus : 3/6; somme exacte par gabarits de chiffres : Final Score 178080297059993 (1 combinaison exacte); lecture fusionnée (10 images); RC cohérent avec les dégâts (attendu ≈ 215); groupe 1 d'après le Personal Record (RC égal); écart OCR zone/image : final_score; lecture fusionnée (2 images); conflit de lecture : hunter_rank_3; RC cohérent avec les dégâts (attendu ≈ 197); groupe 2 d'après le Personal Record (RC égal)
+- gb · ZORO · 195 · ujes8jJIOXM · final_score relu par gabarits de chiffres; somme exacte par gabarits de chiffres : Final Score 63694314951876 (1 combinaison exacte); lecture fusionnée (2 images); RC cohérent avec les dégâts (attendu ≈ 195); une seule run; à vérifier : meilleure performance annoncée par une autre vidéo pas encore lue : 205 (RS7yVHABKy0)
 - gb · HS Retro Gaming · 35 · vpbEzSgIZIE · écart OCR zone/image : player_score; final_score relu par gabarits de chiffres; rage_count relu par gabarits de chiffres; lecture fusionnée (6 images); contrôle sans Hunter Rank; une seule run; à vérifier : élément de la run non identifié; à vérifier : 2 runs annoncées, 1 seule lue (titre : Vent / Eau)
 - boi-sjw · 𐐂露依Rui ルイ 𐐚 · 33 · m-PY4B_i8Nw · score provisoire (titre) : round 33
 - boi-sjw · T · None · kuTE0PnwZYA · round non écrit dans le titre
