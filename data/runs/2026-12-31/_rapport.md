@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-31 — passage classement — 2027-01-02 15:06 (Paris)
+# Rapport — semaine 2026-12-31 — passage classement — 2027-01-02 15:23 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -16,7 +16,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : ujes8jJIOXM · ZORO · aucun Results lu · 195 RC sûr · fire
 - Résumé GB : yjTj0BfAGcU · aucun Results lu · pas classée
 
-- Semaine : 21 en cours (dont 15 pour le PC), 31 terminée(s), 97 rejetée(s)
+- Semaine : 21 en cours (dont 14 pour le PC), 31 terminée(s), 97 rejetée(s)
 - Classements : boi-hunter 1, boi-inconnu 1, boi-sjw 3, bot 13, gb 7, poc 3
 
 ## À vérifier (12)
