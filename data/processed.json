@@ -40024,13 +40024,61 @@
     "published_at": "2027-01-01T17:00:02Z",
     "first_seen": "2027-01-02",
     "updated_at": "2027-01-02",
-    "last_tri": 1,
+    "last_tri": 4,
     "status": "en_cours",
     "modes": [
       "gb"
     ],
-    "pc_needed": true,
-    "regles": 22
+    "pc_needed": false,
+    "regles": 22,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        1920,
+        1080
+      ],
+      "hud_suite": [],
+      "bot_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "results_vides": [
+        [
+          59,
+          89
+        ],
+        [
+          154,
+          184
+        ],
+        [
+          206,
+          236
+        ],
+        [
+          311,
+          341
+        ],
+        [
+          359,
+          389
+        ],
+        [
+          414,
+          444
+        ],
+        [
+          453,
+          483
+        ]
+      ],
+      "fin_dense": true,
+      "balayage": true,
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2027-01-02",
+      "tri4": "fait",
+      "libelles_inconnus": "en"
+    }
   },
   "kfQgu07DrKk": {
     "week": "2026-12-31",
