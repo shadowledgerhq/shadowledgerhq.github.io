@@ -1,4 +1,4 @@
-# Rapport — semaine 2026-12-31 — passage classement — 2027-01-02 12:43 (Paris)
+# Rapport — semaine 2026-12-31 — passage classement — 2027-01-02 12:47 (Paris)
 
 Dernier passage du PC (`_rapport_pc.md`, recopié) :
 
@@ -17,9 +17,9 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - Résumé GB : yjTj0BfAGcU · aucun Results lu · pas classée
 
 - Semaine : 10 en cours (dont 4 pour le PC), 30 terminée(s), 93 rejetée(s)
-- Classements : boi-hunter 1, boi-inconnu 1, boi-sjw 3, bot 13, gb 7, poc 1
+- Classements : boi-hunter 1, boi-inconnu 1, boi-sjw 3, bot 13, gb 7, poc 2
 
-## À vérifier (11)
+## À vérifier (12)
 - bot · Rudik Alex · 17.343 · mU_dyfYgkBw · score provisoire (description) : 17.343s; boss non contrôlé
 - bot · Raksefon · 17.0 · LQ4DMp4oAB8 · score provisoire (description) : 17 sec; chrono incomplet : rang prudent; boss non contrôlé
 - bot · Killerjaddo Gaming  · 167.795 · V5XCWCb-b2Y · score provisoire (description) : 02:47.795; titre arrondi : 02:47; boss non contrôlé
@@ -29,6 +29,7 @@ Dernier passage du PC (`_rapport_pc.md`, recopié) :
 - boi-sjw · 𐐂露依Rui ルイ 𐐚 · 33 · m-PY4B_i8Nw · score provisoire (titre) : round 33
 - boi-sjw · T · None · kuTE0PnwZYA · round non écrit dans le titre
 - boi-sjw · HS Retro Gaming · None · twRqrWp58zE · round non écrit dans le titre
+- poc · 오재논 · 9294484 · dpd8JcjHEjE · palier : lu sur une seule image ou lectures différentes (animation ?)
 - boi-hunter · HS Retro Gaming · None · 3M9HpTog0JM · round non écrit dans le titre
 - boi-inconnu · HunterOnHive · None · 66Vip3lJlhE · round non écrit dans le titre
 

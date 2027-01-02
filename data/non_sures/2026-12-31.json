@@ -16,8 +16,8 @@
   "joueur": "Eden(이든)",
   "cause": "inconnue",
   "libelle": "final_score relu par gabarits de chiffres ; somme exacte par gabarits de chiffres : Final Score 32662657472351 (1 combinaison exacte) ; lecture fusionnée (3 images) ; RC cohérent avec les dégâts (attendu ≈ 183) ; une seule run ; à vérifier : meilleure performance annoncée par une autre vidéo pas encore lue : 185 (_IF1GwQ6Du8)",
-  "statut": "images_absentes",
-  "images": 0,
+  "statut": "rejouable",
+  "images": 12,
   "score_source": "debut-fin",
   "recherche": "complet, pas de planche de fin"
  },
@@ -31,6 +31,17 @@
   "images": 12,
   "score_source": "debut-fin",
   "recherche": "pas fait, pas de planche de fin"
+ },
+ {
+  "mode": "poc",
+  "video_id": "dpd8JcjHEjE",
+  "joueur": "오재논",
+  "cause": "instable",
+  "libelle": "même temps lu sur une seule image / lectures différentes",
+  "statut": "rejouable",
+  "images": 8,
+  "score_source": "video-complete",
+  "recherche": "coupé, planche de fin à regarder"
  },
  {
   "mode": "bot",

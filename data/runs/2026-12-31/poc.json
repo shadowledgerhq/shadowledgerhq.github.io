@@ -45,5 +45,52 @@
         "element_source": null
       }
     ]
+  },
+  {
+    "run_id": "poc-2026-12-31-dpd8JcjHEjE",
+    "week": "2026-12-31",
+    "mode": "poc",
+    "channel_id": "UC0eDM-GrWgBvXGP0Pq8IhBA",
+    "player": "오재논",
+    "channel": "오재논",
+    "video_id": "dpd8JcjHEjE",
+    "video_ids": [
+      "dpd8JcjHEjE"
+    ],
+    "published_at": "2027-01-02T10:59:01+01:00",
+    "lang": "ko",
+    "score": {
+      "total": 9294484,
+      "runs": [
+        160211743006
+      ],
+      "unit": "rank_score"
+    },
+    "score_source": "video-complete",
+    "exact": false,
+    "confidence": "a_verifier",
+    "rank": null,
+    "notes": "palier : lu sur une seule image ou lectures différentes (animation ?)",
+    "runs_detail": [
+      {
+        "video_id": "dpd8JcjHEjE",
+        "published_at": "2027-01-02T10:59:01+01:00",
+        "t": 620,
+        "stage": null,
+        "team": 2,
+        "score_source": "video-complete",
+        "exact": false,
+        "tier": 10,
+        "total_contribution": 160211743006,
+        "goal_progress": 29.44,
+        "team_pct": [
+          18.04,
+          11.4
+        ],
+        "play_time": "02:00",
+        "element": null,
+        "element_source": null
+      }
+    ]
   }
 ]
