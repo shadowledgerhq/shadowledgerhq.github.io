@@ -40385,12 +40385,31 @@
     "published_at": "2027-01-02T09:59:01Z",
     "first_seen": "2027-01-02",
     "updated_at": "2027-01-02",
-    "last_tri": 1,
+    "last_tri": 3,
     "status": "en_cours",
     "modes": [
       "poc"
     ],
     "pc_needed": true,
-    "regles": 22
+    "regles": 22,
+    "pc": {
+      "tri2": "fait",
+      "image_taille": [
+        2520,
+        1080
+      ],
+      "libelles_inconnus_t": [],
+      "ecran_jeu": true,
+      "hud_suite": [],
+      "bot_suite": [],
+      "palier_suite": [],
+      "results_lus": [],
+      "hud_amont": [],
+      "tri3": "fait",
+      "date": "2027-01-02",
+      "balayage_poc_incomplet": 1,
+      "essais": 1,
+      "tri4": "partiel"
+    }
   }
 }
