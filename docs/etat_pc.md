@@ -2,11 +2,11 @@
 
 **À corriger :** pc perso muet : passage de 08:00 manqué (dernier signe 01/01 16:00 (Paris)) ; sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat
 
-_Mis à jour le 02/01 15:44 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 02/01 16:33 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
-- Dernière activité : 01/01 16:00 (il y a 23 h)
-- Prochain passage attendu : 02/01 16:00 (Paris)
+- Dernière activité : 01/01 16:00 (il y a 24 h)
+- Prochain passage attendu : 03/01 00:00 (Paris)
 - **Muet** : 2 passage(s) attendu(s) sans signe (dernier attendu 02/01 08:00) ; dernier signe 01/01 16:00 (Paris).
 - À faire sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat.
 - Dernier passage : début 01/01 16:00, fin 01/01 16:12 (Paris) ; poussé sur GitHub : oui
@@ -14,20 +14,20 @@ _Mis à jour le 02/01 15:44 (Paris). Page automatique : ne pas modifier. Guide :
 - Erreurs du dernier passage : aucune
 
 ## pc lycée (renfort)
-- Dernière activité : 02/01 15:04 (il y a 40 min)
+- Dernière activité : 02/01 15:04 (il y a 88 min)
 - Prochain passage attendu : 02/01 17:00 (Paris)
 - Dernier passage : début 02/01 15:00, fin 02/01 15:44 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 10 ; lues 2 ; écartées sans téléchargement 7 ; prises par un autre PC 1
 - Erreurs du dernier passage : aucune
 
 ## pc boulot (renfort)
-- Dernière activité : 02/01 14:01 (il y a 103 min)
-- Prochain passage attendu : 02/01 16:00 (Paris)
-- Dernier passage : début 02/01 14:01, fin 02/01 14:01 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 3 ; lues 0 ; prises par un autre PC 3 — rien lu : 3 vidéo(s) déjà prises par un autre PC
+- Dernière activité : 02/01 16:00 (il y a 32 min)
+- Prochain passage attendu : 02/01 18:00 (Paris)
+- Dernier passage : début 02/01 16:00, fin 02/01 16:32 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 8 ; lues 1 ; écartées sans téléchargement 5 ; prises par un autre PC 2
 - Erreurs du dernier passage : aucune
 
 ## Verrous
 - Vidéos en cours de lecture maintenant : 0
 - Verrous bloqués (PC éteint en route) : 0
-- Jeton YouTube : libre
+- Jeton YouTube : pc-boulot (en_cours)
