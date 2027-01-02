@@ -8,6 +8,7 @@ par porte avec données, sinon un onglet vide), Rejetées. Gratuit : `py -3 -m p
 """
 import argparse
 import json
+import re
 import sys
 from datetime import date, timedelta
 from pathlib import Path
@@ -16,7 +17,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 RACINE = Path(__file__).resolve().parents[1]
 MODES = ("poc", "bot", "gb", "boi-sjw", "boi-hunter", "boi-inconnu", "hotm")
 NOMS = {"boi-sjw": "BOI SJW · Battlefield Of Infinity", "boi-hunter": "BOI Hunter · Battlefield Of Infinity",
-        "boi-inconnu": "BOI ? · mode non dit dans le titre",
+        "boi-inconnu": "BOI inconnu · mode non dit dans le titre",
         "poc": "POC · Power Of Calamity", "bot": "BOT · Battlefield Of Time", "gb": "GB · Guild Boss",
         "hotm": "HOTM · Hall Of The Monarchs"}
 EQUIPE = {"poc": "Équipe ", "gb": "Groupe "}
@@ -376,7 +377,8 @@ def _nom_onglet(cle):
 
 
 def _titre_feuille(cle):
-    return _nom_onglet(cle).split(" · ")[0] + (" " + cle.rsplit(" ", 1)[-1] if cle.startswith("hotm gate") else "")
+    titre = _nom_onglet(cle).split(" · ")[0] + (" " + cle.rsplit(" ", 1)[-1] if cle.startswith("hotm gate") else "")
+    return re.sub(r"[\\/*?:\[\]]", "", titre).strip()[:31]      # Excel : caractères interdits, 31 au plus (plantage « BOI ? », 02/01)
 
 
 def _semaine_txt(semaine):
