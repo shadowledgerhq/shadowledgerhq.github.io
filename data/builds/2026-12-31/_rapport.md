@@ -33,7 +33,7 @@
 ## poc
 
 - build_complet : 0 · build_partiel : 1 · pas_de_build : 0
-- À vérifier : poc-2026-12-31-yN3JOdXMpFQ-1 (images poc/artefacts absentes; images poc/competences absentes; images poc/benedictions absentes; images poc/noyaux absentes; hunter_2 reconnu par sa carte, icône lue : aucune (93 correspondances); hunter_3 reconnu par sa carte, icône lue : aucune (87 correspondances); arme prankster écartée sur hunter_2 (arme exclusive de charlotte); arme de hunter_2 déduite de l'arme exclusive du chasseur : the-weight-of-responsibility (icône non lue); arme prankster écartée sur hunter_3 (arme exclusive de charlotte); arme de hunter_3 déduite de l'arme exclusive du chasseur : distorted-dreams (icône non lue); shadow_2 reconnu par sa carte, icône lue : aucune (44 correspondances); shadow_3 reconnu par sa carte, icône lue : kaisel (48 correspondances); équipe de la composition non lue; compétences de SJW non lues (méthode en cours); règles poc inconnues; reconnaissance faible : shadows; reconnaissance faible : weapons)
+- À vérifier : poc-2026-12-31-yN3JOdXMpFQ-1 (images poc/artefacts absentes; images poc/competences absentes; images poc/benedictions absentes; images poc/noyaux absentes; hunter_2 reconnu par sa carte, icône lue : aucune (93 correspondances); hunter_3 reconnu par sa carte, icône lue : aucune (87 correspondances); arme prankster écartée sur hunter_2 (arme exclusive de charlotte); arme de hunter_2 déduite de l'arme exclusive du chasseur : the-weight-of-responsibility (icône non lue); arme prankster écartée sur hunter_3 (arme exclusive de charlotte); arme de hunter_3 déduite de l'arme exclusive du chasseur : distorted-dreams (icône non lue); shadow_2 reconnu par sa carte, icône lue : aucune (44 correspondances); shadow_3 reconnu par sa carte, icône lue : kaisel (48 correspondances); équipe de la composition non lue; compétences de SJW non lues (méthode en cours); reconnaissance faible : shadows; reconnaissance faible : weapons)
 - Icônes non reconnues : hunters ×1, sjw_weapons ×1, successor ×1
   - hunters : data/builds/2026-12-31/poc/_crops/poc-2026-12-31-yN3JOdXMpFQ-1_hunters_hunter_1.jpg
   - sjw_weapons : data/builds/2026-12-31/poc/_crops/poc-2026-12-31-yN3JOdXMpFQ-1_sjw_weapons_sjw_1.jpg
@@ -75,13 +75,13 @@
 - exports\2026-12-31\builds\gb\01-p6DeRnaT9u8-en.pptx
 - exports\2026-12-31\builds\gb\02-IgTmX7I70Go-fr.pptx
 - exports\2026-12-31\builds\gb\02-IgTmX7I70Go-en.pptx
-- exports\2026-12-31\builds\gb\03-_STIgABlzuA-fr.pptx
-- exports\2026-12-31\builds\gb\03-_STIgABlzuA-en.pptx
 - exports\2026-12-31\builds\gb\03-ujes8jJIOXM-fr.pptx
 - exports\2026-12-31\builds\gb\03-ujes8jJIOXM-en.pptx
+- exports\2026-12-31\builds\gb\04-_STIgABlzuA-fr.pptx
+- exports\2026-12-31\builds\gb\04-_STIgABlzuA-en.pptx
 - exports\2026-12-31\builds\gb\p01-ZT83nzdVPpw-fr.pptx
 - exports\2026-12-31\builds\gb\p01-ZT83nzdVPpw-en.pptx
-- exports\2026-12-31\builds\gb\p05-vpbEzSgIZIE-fr.pptx
-- exports\2026-12-31\builds\gb\p05-vpbEzSgIZIE-en.pptx
+- exports\2026-12-31\builds\gb\p06-vpbEzSgIZIE-fr.pptx
+- exports\2026-12-31\builds\gb\p06-vpbEzSgIZIE-en.pptx
 - exports\2026-12-31\builds\poc\01-yN3JOdXMpFQ-fr.pptx
 - exports\2026-12-31\builds\poc\01-yN3JOdXMpFQ-en.pptx

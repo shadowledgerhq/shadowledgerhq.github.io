@@ -19,7 +19,14 @@
   ],
   "team": 1,
   "element": null,
-  "rules": null,
+  "rules": {
+    "week": "2026-12-31",
+    "sjw": null,
+    "sjw_skills": null,
+    "blessings": null,
+    "shadows": true,
+    "successor": null
+  },
   "status": "build_partiel",
   "confidence": "a_verifier",
   "sjw": {
@@ -471,15 +478,13 @@
     "artifacts": true,
     "cores": true,
     "stats": "fac",
-    "shadows": "fac",
+    "shadows": true,
     "successor": "fac",
     "subjugation_support": "fac"
   },
-  "plafonds": [
-    "règles poc inconnues"
-  ],
+  "plafonds": [],
   "erreurs": [],
-  "notes": "images poc/artefacts absentes; images poc/competences absentes; images poc/benedictions absentes; images poc/noyaux absentes; hunter_2 reconnu par sa carte, icône lue : aucune (93 correspondances); hunter_3 reconnu par sa carte, icône lue : aucune (87 correspondances); arme prankster écartée sur hunter_2 (arme exclusive de charlotte); arme de hunter_2 déduite de l'arme exclusive du chasseur : the-weight-of-responsibility (icône non lue); arme prankster écartée sur hunter_3 (arme exclusive de charlotte); arme de hunter_3 déduite de l'arme exclusive du chasseur : distorted-dreams (icône non lue); shadow_2 reconnu par sa carte, icône lue : aucune (44 correspondances); shadow_3 reconnu par sa carte, icône lue : kaisel (48 correspondances); équipe de la composition non lue; compétences de SJW non lues (méthode en cours); règles poc inconnues; reconnaissance faible : shadows; reconnaissance faible : weapons",
+  "notes": "images poc/artefacts absentes; images poc/competences absentes; images poc/benedictions absentes; images poc/noyaux absentes; hunter_2 reconnu par sa carte, icône lue : aucune (93 correspondances); hunter_3 reconnu par sa carte, icône lue : aucune (87 correspondances); arme prankster écartée sur hunter_2 (arme exclusive de charlotte); arme de hunter_2 déduite de l'arme exclusive du chasseur : the-weight-of-responsibility (icône non lue); arme prankster écartée sur hunter_3 (arme exclusive de charlotte); arme de hunter_3 déduite de l'arme exclusive du chasseur : distorted-dreams (icône non lue); shadow_2 reconnu par sa carte, icône lue : aucune (44 correspondances); shadow_3 reconnu par sa carte, icône lue : kaisel (48 correspondances); équipe de la composition non lue; compétences de SJW non lues (méthode en cours); reconnaissance faible : shadows; reconnaissance faible : weapons",
   "sources": [
     {
       "type": "video",
