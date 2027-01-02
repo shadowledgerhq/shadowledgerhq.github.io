@@ -2,7 +2,7 @@
 
 **À corriger :** pc perso muet : passage de 00:00 manqué (dernier signe 01/01 16:00 (Paris)) ; sur ce PC (allumé, hors veille) : double-clic sur outils-pc\0_demarrer.bat, puis outils-pc\8_verifier_taches.bat et outils-pc\4_journal.bat
 
-_Mis à jour le 02/01 08:02 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
+_Mis à jour le 02/01 08:22 (Paris). Page automatique : ne pas modifier. Guide : docs/GUIDE_3_PC.md._
 
 ## pc perso (principal)
 - Dernière activité : 01/01 16:00 (il y a 16 h)
@@ -14,17 +14,17 @@ _Mis à jour le 02/01 08:02 (Paris). Page automatique : ne pas modifier. Guide :
 - Erreurs du dernier passage : aucune
 
 ## pc lycée (renfort)
-- Dernière activité : 01/01 23:05 (il y a 8 h)
+- Dernière activité : 01/01 23:05 (il y a 9 h)
 - Prochain passage attendu : 02/01 09:00 (Paris)
 - Dernier passage : début 01/01 23:00, fin 01/01 23:06 (Paris) ; poussé sur GitHub : oui
 - Vidéos : file vue au départ 0 ; lues 0 — rien lu : file vide (aucune vidéo à lire)
 - Erreurs du dernier passage : aucune
 
 ## pc boulot (renfort)
-- Dernière activité : 02/01 08:00 (il y a 1 min)
+- Dernière activité : 02/01 08:00 (il y a 21 min)
 - Prochain passage attendu : 02/01 10:00 (Paris)
-- Dernier passage : début 01/01 22:00, fin 01/01 22:00 (Paris) ; poussé sur GitHub : oui
-- Vidéos : file vue au départ 0 ; lues 0 — rien lu : file vide (aucune vidéo à lire)
+- Dernier passage : début 02/01 08:00, fin 02/01 08:21 (Paris) ; poussé sur GitHub : oui
+- Vidéos : file vue au départ 14 ; lues 1 ; écartées sans téléchargement 13
 - Erreurs du dernier passage : aucune
 
 ## Verrous
